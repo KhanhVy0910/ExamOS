@@ -5,7 +5,7 @@ import { ListFilter, Play, Search } from 'lucide-react'
 import { db } from '@/lib/db'
 import { applyFilter, chapterKey, difficultyOf, emptyFilter, type Filter } from '@/lib/grade'
 import { chapterShort, subjectColor, TYPE_LABEL, useCore, useQuestions } from '@/lib/kb'
-import { useHistory, useMarks } from '@/lib/hooks'
+import { useHistory, useMarks, useSetting } from '@/lib/hooks'
 import { createSession } from '@/lib/session'
 import { dateVi, shuffled } from '@/lib/util'
 import { Badge, Button, Card, Chip, Dialog, Dot, Empty, input, Page, Segmented, Select, Toggle } from '@/ui/ui'
@@ -24,7 +24,7 @@ export default function Practice() {
 }
 function Bank({ sid, cid }: { sid: string; cid: string | null }) {
   const qs = useQuestions(sid), { chapters, subjects } = useCore(), C = chapters.filter(c => c.sid === sid), hist = useHistory([sid]), marks = useMarks(), nav = useNavigate()
-  const [f, setF] = useState<Filter>({ ...emptyFilter, cids: cid ? [cid] : [] }), [n, setN] = useState(20), [order, setOrder] = useState<'mix' | 'seq'>('mix'), [show, setShow] = useState(30), [view, setView] = useState<Question | null>(null), [busy, setBusy] = useState(false)
+  const [f, setF] = useState<Filter>({ ...emptyFilter, cids: cid ? [cid] : [] }), [n, setN] = useState(20), [order, setOrder] = useState<'mix' | 'seq'>('mix'), [show, setShow] = useState(30), [view, setView] = useState<Question | null>(null), [busy, setBusy] = useState(false), [instant, setInstant] = useSetting('instant', true)
   const df = useDeferredValue(f), set = (p: Partial<Filter>) => { setF({ ...f, ...p }); setShow(30) }, tog = (k: 'cids' | 'types' | 'diffs', v: string) => set({ [k]: f[k].includes(v) ? f[k].filter(x => x !== v) : [...f[k], v], ...(k === 'cids' ? { topics: [] } : {}) })
   const list = useMemo(() => applyFilter(qs, df, hist || new Map(), marks || new Set()), [qs, df, hist, marks])
   const topics = useMemo(() => { const m = new Map<string, number>(); for (const q of qs) if (q.topic && (!f.cids.length || f.cids.includes(chapterKey(q)))) m.set(q.topic, (m.get(q.topic) || 0) + 1); return [...m].sort((a, b) => b[1] - a[1]) }, [qs, f.cids])
@@ -43,6 +43,7 @@ function Bank({ sid, cid }: { sid: string; cid: string | null }) {
       <div><p className="mb-1.5 text-sm font-medium">Dạng câu</p><div className="flex flex-wrap gap-1.5">{types.map(t => <Chip key={t} on={f.types.includes(t)} onClick={() => tog('types', t)}>{TYPE_LABEL[t]}</Chip>)}</div></div>
       <div><p className="mb-1.5 text-sm font-medium">Độ khó</p><div className="flex flex-wrap gap-1.5">{diffs.map(t => <Chip key={t} on={f.diffs.includes(t)} onClick={() => tog('diffs', t)}>{t}</Chip>)}</div>{diffs.includes('Chưa rõ') && <p className="mt-1.5 text-xs text-faint">Câu chưa có độ khó sẽ được ước lượng sau khi bạn làm ít nhất 2 lần.</p>}</div>
       <div><Toggle on={f.pastOnly} onChange={v => set({ pastOnly: v })}>Chỉ câu từng ra đề</Toggle><Toggle on={f.sureOnly} onChange={v => set({ sureOnly: v })}>Bỏ câu có đáp án suy luận</Toggle></div>
+      <div className="border-t pt-3"><Toggle on={instant} onChange={setInstant}>Chọn là hiện đáp án ngay</Toggle></div>
     </Card>
     <div className="min-w-0">
       <Card className="mb-4 flex flex-wrap items-center gap-3 p-4"><p className="mr-auto text-lg"><b className="font-num text-3xl font-bold tabular-nums">{list.length}</b> câu phù hợp</p><Segmented label="Thứ tự" value={order} onChange={setOrder} items={[{ k: 'mix', t: 'Trộn' }, { k: 'seq', t: 'Theo thứ tự' }]} /><Select className="w-32" value={n} onChange={e => setN(+e.target.value)} aria-label="Số câu">{[10, 20, 40, 60].map(x => <option key={x} value={x}>{x} câu</option>)}<option value={0}>Tất cả</option></Select><Button v="main" disabled={!list.length || busy} onClick={() => void start()}><Play className="size-4" />Bắt đầu luyện</Button></Card>

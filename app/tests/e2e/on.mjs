@@ -7,7 +7,7 @@ export default {
   },
   async 'cau-sai'({ p, U, assert }) {
     await p.goto(U + '/luyen?mon=os&chuong=os-ch01'); await p.getByRole('button', { name: 'Một đáp án', exact: true }).first().click(); await p.getByLabel('Số câu', { exact: true }).selectOption('10'); await p.getByRole('button', { name: 'Bắt đầu luyện' }).click()
-    for (let i = 1; i <= 4; i++) { await p.getByText(`Câu ${i}/10`).waitFor(); await p.keyboard.press('1'); await p.keyboard.press('Enter'); await p.getByRole('button', { name: 'Câu tiếp' }).waitFor(); await p.keyboard.press('Enter') }
+    for (let i = 1; i <= 4; i++) { await p.getByText(`Câu ${i}/10`).waitFor(); await p.keyboard.press('1'); await p.getByRole('button', { name: 'Câu tiếp' }).waitFor(); await p.keyboard.press('Enter') }
     await p.goto(U + '/on?mon=os&tab=sai'); await p.getByRole('button', { name: /Làm lại \d+ câu/ }).click(); await p.getByText('Chữa câu sai').first().waitFor(); assert.ok(p.url().includes('/luyen/s/'))
   },
 }

@@ -1,7 +1,7 @@
 import { addTime, db, uid, type Answer, type Attempt, type Session } from './db'
 import { grade, isAuto, isCounted, isEmpty } from './grade'
 import type { Question } from './types'
-export async function createSession(p: Pick<Session, 'kind' | 'title' | 'sids' | 'qids' | 'minutes'> & { setId?: string | null }) {
+export async function createSession(p: Pick<Session, 'kind' | 'title' | 'sids' | 'qids' | 'minutes'> & { setId?: string | null; instant?: boolean }) {
   const s: Session = { setId: null, ...p, id: uid(), startedAt: Date.now(), answers: {}, flags: [], scores: {}, spent: {}, index: 0, finishedAt: null }
   await db.sessions.add(s); return s.id
 }
@@ -15,7 +15,7 @@ export async function submitExam(id: string, qs: Question[], now = Date.now()) {
     const s = await db.sessions.get(id); if (!s || s.finishedAt) return
     const end = s.minutes ? Math.min(now, s.startedAt + s.minutes * 60_000) : now, scores = { ...s.scores }
     for (const q of qs) {
-      if (!isAuto(q)) { if (isCounted(q) && isEmpty(s.answers[q.id])) scores[q.id] = 0; continue }
+      if (!isAuto(q)) { const v = scores[q.id]; if (v != null) await saveAttempt(q, s.answers[q.id] ?? '', v, 'exam', id, s.spent[q.id] || 0, end); else if (isCounted(q) && isEmpty(s.answers[q.id])) scores[q.id] = 0; continue }
       scores[q.id] = grade(q, s.answers[q.id])
       if (!isEmpty(s.answers[q.id])) await saveAttempt(q, s.answers[q.id], scores[q.id]!, 'exam', id, s.spent[q.id] || 0, end)
     }

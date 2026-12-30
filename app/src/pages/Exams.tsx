@@ -5,6 +5,7 @@ import { Shuffle, Timer } from 'lucide-react'
 import { db } from '@/lib/db'
 import { isAuto, isChoice, isCounted, mixExam } from '@/lib/grade'
 import { chapterShort, EXAM_KIND, subjectColor, useCore, useQuestions } from '@/lib/kb'
+import { useSetting } from '@/lib/hooks'
 import { createSession } from '@/lib/session'
 import type { ExamSet, Question } from '@/lib/types'
 import { dateVi, dur } from '@/lib/util'
@@ -17,7 +18,7 @@ export default function Exams() {
   const [sp, setSp] = useSearchParams(), { subjects } = useCore(), sid = subjects.some(s => s.id === sp.get('mon')) ? sp.get('mon')! : (localStorage.getItem('examos-mon') || 'ce')
   useEffect(() => localStorage.setItem('examos-mon', sid), [sid])
   const all = useLiveQuery(() => db.sessions.where('kind').equals('exam').reverse().sortBy('startedAt'), []) || [], open = all.filter(s => !s.finishedAt), done = all.filter(s => s.finishedAt)
-  return <Page title="Thi thử" sub="Có giờ, không hiện đáp án cho tới khi nộp. Bài làm tự lưu, lỡ đóng tab vẫn vào lại được.">
+  return <Page title="Thi thử" sub="Chọn xem đáp án ngay từng câu, hoặc thi như thật rồi xem sau khi nộp. Bài làm tự lưu, lỡ đóng tab vẫn vào lại được.">
     {open.map(s => <Card key={s.id} className="mb-5 flex flex-wrap items-center gap-3 border-main bg-main-soft px-5 py-4"><Timer className="size-5 text-main" /><span className="min-w-0 flex-1"><b className="font-semibold">Đang thi: {s.title}</b><span className="block text-sm text-soft">Bắt đầu {new Date(s.startedAt).toLocaleString('vi-VN', { hour: '2-digit', minute: '2-digit', day: '2-digit', month: '2-digit' })}, đồng hồ vẫn chạy</span></span><Link className={btn('main')} to={`/thi/s/${s.id}`}>Vào làm tiếp</Link></Card>)}
     <div className="mb-6 flex flex-wrap gap-2">{subjects.map(s => <Chip key={s.id} on={s.id === sid} onClick={() => setSp({ mon: s.id })}><Dot color={subjectColor(s.id)} />{s.short}</Chip>)}</div>
     <Sets key={sid} sid={sid} />
@@ -40,13 +41,14 @@ function Sets({ sid }: { sid: string }) {
   </div>
 }
 function Start({ title, set, sid, chapters, build, onClose }: { title: string; set?: ExamSet; sid: string; chapters?: { id: string; t: string }[]; build: (n: number, c: string[], open: boolean) => Question[]; onClose: () => void }) {
-  const nav = useNavigate(), [n, setN] = useState('40'), [c, setC] = useState<string[]>([]), [open, setOpen] = useState(false), [min, setMin] = useState<string | null>(null), [free, setFree] = useState(false), [busy, setBusy] = useState(false)
+  const nav = useNavigate(), [n, setN] = useState('40'), [c, setC] = useState<string[]>([]), [open, setOpen] = useState(false), [min, setMin] = useState<string | null>(null), [free, setFree] = useState(false), [busy, setBusy] = useState(false), [instant, setInstant] = useSetting('examInstant', true)
   const preview = useMemo(() => build(Math.max(1, Math.min(200, +n || 1)), c, open), [n, c, open]) // eslint-disable-line
   const sug = set?.minutes || suggestMinutes(preview), m = min ?? String(sug), ok = preview.length > 0 && (free || (+m >= 1 && +m <= 600))
-  const go = async () => { if (busy || !ok) return; setBusy(true); nav('/thi/s/' + await createSession({ kind: 'exam', title, sids: [sid], qids: preview.map(q => q.id), minutes: free ? null : Math.round(+m), setId: set?.id })) }
+  const go = async () => { if (busy || !ok) return; setBusy(true); nav('/thi/s/' + await createSession({ kind: 'exam', title, sids: [sid], qids: preview.map(q => q.id), minutes: free ? null : Math.round(+m), setId: set?.id, instant })) }
   return <Dialog open onOpenChange={o => !o && onClose()} title={title} desc={`${preview.length} câu${set?.notes ? '. ' + set.notes : ''}`}><form onSubmit={e => { e.preventDefault(); void go() }} className="grid gap-4">
     {chapters && <><Field label="Số câu"><input className={input} type="number" min={1} max={200} value={n} onChange={e => setN(e.target.value)} /></Field><div><p className="mb-1.5 text-sm font-medium">Chương (để trống là cả môn)</p><div className="flex flex-wrap gap-1.5">{chapters.map(x => <Chip key={x.id} on={c.includes(x.id)} onClick={() => setC(c.includes(x.id) ? c.filter(y => y !== x.id) : [...c, x.id])}>{x.t}</Chip>)}</div></div><Toggle on={open} onChange={setOpen}>Thêm cả câu tự luận, tự chấm sau khi nộp</Toggle></>}
     <Field label="Thời gian (phút)" hint={set?.minutes ? 'Theo thời lượng ghi trong đề.' : 'Đề không ghi thời lượng. Số này ước theo dạng câu, bạn sửa cho giống thi thật.'}><input className={input} type="number" min={1} max={600} disabled={free} value={free ? '' : m} onChange={e => setMin(e.target.value)} /></Field>
     <Toggle on={free} onChange={setFree}>Không giới hạn thời gian</Toggle>
+    <div><Toggle on={instant} onChange={setInstant}>Xem đáp án ngay từng câu</Toggle><p className="text-sm text-soft">{instant ? 'Chọn phương án là hiện đáp án và giải thích, câu đó sẽ khóa lại. Câu nhiều đáp án và tự luận có nút Xem đáp án.' : 'Thi như thật: chỉ xem đáp án sau khi nộp.'}</p></div>
     <Button type="submit" v="main" disabled={!ok || busy}>Bắt đầu thi</Button></form></Dialog>
 }

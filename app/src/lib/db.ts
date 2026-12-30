@@ -8,6 +8,7 @@ export type Session = {
   /** phút, null = không giới hạn */ minutes: number | null
   answers: Record<string, Answer>; flags: string[]; scores: Record<string, number | null>; spent: Record<string, number>
   index: number; finishedAt: number | null; setId: string | null
+  /** Thi thử có xem đáp án từng câu, và những câu đã xem */ instant?: boolean; shown?: string[]
 }
 export type LessonProgress = { lessonId: string; sid: string; cid: string | null; status: 'reading' | 'done'; at: number; scroll: number }
 export type CardState = { id: string; sid: string; cid: string | null; due: number; interval: number; ease: number; reps: number; lapses: number; at: number }
