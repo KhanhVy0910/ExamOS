@@ -15,16 +15,18 @@ Web ôn thi cuối kỳ chạy trên máy tính của bạn: bài học, luyện
 Bỏ qua bước này nếu máy đã có thư mục ExamOS.
 
 ```bash
-git clone -b knowledge-base-data https://github.com/KhanhVy0910/ExamOS.git
+git clone -c core.longpaths=true -b knowledge-base-data https://github.com/KhanhVy0910/ExamOS.git
 ```
 
-Cần có `-b knowledge-base-data` vì ứng dụng nằm ở nhánh này. Kho nặng vài trăm MB do có tài liệu gốc.
+- Chạy ở thư mục có đường dẫn ngắn, ví dụ ổ `E:\`. Một số tệp PDF có tên rất dài, thiếu `core.longpaths=true` thì Windows có thể báo `Filename too long` và tải thiếu tệp.
+- `-b knowledge-base-data` là nhánh chứa ứng dụng.
+- Kho nặng vài trăm MB do có tài liệu gốc.
 
 ### 3. Mở ứng dụng
 
 Vào thư mục `app`, bấm đúp **`ExamOS.bat`**.
 
-- Lần đầu, máy tự cài thư viện (cần mạng) rồi dựng giao diện, nên sẽ lâu hơn.
+- Lần đầu, máy tự cài thư viện (cần mạng) rồi dựng giao diện, mất khoảng 2 phút trở lên tùy mạng. Lỡ đóng giữa chừng thì mở lại, máy cài lại từ đầu.
 - Trình duyệt tự mở http://localhost:5180
 - Giữ cửa sổ đen mở trong lúc học. Đóng cửa sổ đó là tắt ứng dụng.
 
@@ -46,7 +48,7 @@ npm start
 git pull
 ```
 
-Nếu bản mới báo thiếu thư viện, chạy `npm ci` trong thư mục `app`.
+Nếu bản mới dùng thêm thư viện, `ExamOS.bat` tự cài (cần mạng).
 
 ## Sao lưu dữ liệu học
 
@@ -59,8 +61,9 @@ Tiến độ, lịch, ghi chú nằm trong trình duyệt bạn dùng để mở
 
 | Hiện tượng | Cách xử lý |
 |---|---|
+| `git clone` báo `Filename too long` | Xóa thư mục vừa tải, chạy lại đúng lệnh ở bước 2 |
 | Báo cần cài Node.js | Cài Node.js, rồi mở lại `ExamOS.bat` |
-| Báo cài đặt lỗi ở lần đầu | Kiểm tra mạng, xóa thư mục `app/node_modules` nếu có, mở lại `ExamOS.bat` |
+| Báo cài đặt lỗi ở lần đầu | Kiểm tra mạng rồi mở lại `ExamOS.bat`, máy tự cài lại từ đầu |
 | Trang không mở được | Kiểm tra cửa sổ đen còn mở không, rồi vào http://localhost:5180 |
 | Không thấy tiến độ cũ | Mở đúng trình duyệt đã dùng trước đó, đúng địa chỉ `http://localhost:5180` |
 | Cổng 5180 bị phần mềm khác chiếm | Tắt phần mềm đó. Nên giữ nguyên cổng, vì đổi cổng thì web không thấy dữ liệu cũ |
