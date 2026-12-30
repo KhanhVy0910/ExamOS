@@ -3,6 +3,10 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync, statSync, readdirSy
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { composeLesson, makeRelated, readFixes, readLessons, readSolutions, splitSteps } from './solutions.mjs'
+
+/** Dòng "@nhớ …" trong content/bai-hoc thay cho khung trọng tâm của bài gốc. */
+const NHO = /^@nhớ .+\n?/gm
+const keyPoints = (l, extra) => { const k = extra?.match(NHO); return k ? k.map(x => x.slice(5).trim()) : l.key_points }
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..'), KB = join(ROOT, '../knowledge-base'), OUT = join(ROOT, '.generated/kb')
 const TYPES = new Set(['mcq', 'multi_select', 'true_false', 'short_answer', 'essay', 'coding_problem'])
 
@@ -59,7 +63,7 @@ export function buildData({ force = false, quiet = false } = {}) {
       diff: q.difficulty, practice: q.practice, past: inPast.get(q.id) || 0, seen: (q.occurrences || []).filter(o => srcId.has(o.source_id)).map(o => ({ s: o.source_id, p: o.pages || [], no: o.no })),
     })))
     W('s-' + s.id, {
-      lessons: f(lessons).map(l => ({ id: l.id, sid: l.subject_id, cid: l.chapter_id, order: l.order, title: l.title, overview: l.is_overview, md: mdImg(composeLesson(l.content_md, add.out.get(l.id))), keyPoints: l.key_points, minutes: l.estimated_read_minutes })),
+      lessons: f(lessons).map(l => ({ id: l.id, sid: l.subject_id, cid: l.chapter_id, order: l.order, title: l.title, overview: l.is_overview, md: mdImg(composeLesson(l.content_md, add.out.get(l.id)?.replace(NHO, ''))), keyPoints: keyPoints(l, add.out.get(l.id)), minutes: l.estimated_read_minutes })),
       concepts: f(concepts).map(c => ({ id: c.id, cid: c.chapter_id, term: c.term, def: c.definition, refs: refs(c.source_refs) })),
       formulas: f(formulas).map(c => ({ id: c.id, cid: c.chapter_id, name: c.name, latex: c.latex, vars: c.variables || [], cond: c.conditions, ex: c.example, refs: refs(c.source_refs) })),
       cards: f(flashcards).map(c => ({ id: c.id, sid: c.subject_id, cid: c.chapter_id, front: c.front, back: c.back, hint: c.hint, refs: refs(c.source_refs) })),

@@ -1,4 +1,9 @@
 @thay
+@nhớ Bốn bước: kiểm tra, ghi lại, gọi tiếp, **hoàn tác**.
+@nhớ Cắt nhánh khi cận dưới **không nhỏ hơn** kỷ lục.
+@nhớ Cận dưới không bao giờ được cao hơn giá trị thật.
+@nhớ Xe buýt: đi đủ $2n$ điểm mới ghi nhận, $C_{min}$ không tính đường chéo.
+@nhớ Xe tải: xong khi số cạnh bằng $N$ cộng số xe dùng.
 # Chương 3: Quay lui, nhánh và cận
 
 ## Quay lui là gì

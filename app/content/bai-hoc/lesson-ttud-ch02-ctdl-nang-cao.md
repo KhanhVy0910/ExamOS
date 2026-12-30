@@ -1,4 +1,8 @@
 @thay
+@nhớ Tổng đoạn: $S_j-S_{i-1}$, với $S_0=0$.
+@nhớ Hai con trỏ ngược chiều cần dãy **đã sắp**, cùng chiều cần dãy **không âm**.
+@nhớ Sparse Table chỉ dùng cho dãy **không đổi**, trả lời trong $O(1)$.
+@nhớ Cây phân đoạn cho cả hỏi lẫn sửa trong $O(\log n)$, cần mảng `4 * N`.
 # Chương 2: Cộng dồn, hai con trỏ, RMQ, cây phân đoạn
 
 ## Chọn công cụ

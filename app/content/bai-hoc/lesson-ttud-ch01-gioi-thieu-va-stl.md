@@ -1,4 +1,9 @@
 @thay
+@nhớ `lower_bound(k)` tìm số nhỏ nhất từ `k` trở lên, `upper_bound(k)` tìm số nhỏ nhất lớn hơn `k`.
+@nhớ Kiểm tra khác `end()` trước khi đọc giá trị.
+@nhớ Đọc `M[k]` sẽ tạo khóa mới. Muốn kiểm tra thì dùng `M.count(k)`.
+@nhớ `priority_queue` mặc định lấy **lớn nhất**, muốn lấy nhỏ nhất phải thêm `greater`.
+@nhớ `substr(pos, len)`: số thứ hai là độ dài.
 # Chương 1: Giới thiệu và thư viện STL
 
 ## Chọn cấu trúc nào
