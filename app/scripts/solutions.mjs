@@ -78,10 +78,14 @@ export function readLessons(dir) {
   return { out, mtime }
 }
 const PAGES = / ?\((?:[\w-]+ )?(?:tr\.|trang) ?[\d][\d–\-, ]*\)/g
+/** Bỏ dòng siêu dữ liệu và chú thích nội bộ của kho kiến thức, không giúp gì cho người học. */
+export const tidy = md => md
+  .replace(/^- \*\*(?:ID bài học|Nguồn|Phương pháp trích xuất|Câu hỏi tự luận liên quan)\*\*:[^\n]*\n/gm, '')
+  .replace(/ ?\(Claude (?:tính|bổ sung)\)/g, '').replace(/, (?:tr\.|trang) ?\d[\d–-]*(?=\))/g, '').replace(/ — xem câu \d+ `[^`]+`!?/g, '')
 /** Bỏ số trang chen giữa câu cho dễ đọc, gom số trang theo mục về bảng tra ở cuối bài. */
 export function composeLesson(base, extra) {
   if (extra?.startsWith('@thay')) return insertCode(extra.slice(5).trim(), base) + '\n'
   const idx = [...base.matchAll(/^## (.+?) \(tr\. ([\d–\-, ]+)\)\s*$/gm)].map(m => `| ${m[1].replace(/^\d+\. /, '')} | ${m[2]} |`)
-  const body = base.replace(PAGES, '').replace(/^## Lưu ý khi làm bài \([^)]*\)/m, '## Lưu ý khi làm bài\n\n*Ghi chú bổ sung, không lấy từ bài giảng.*\n').trim()
+  const body = tidy(base).replace(PAGES, '').replace(/^## Lưu ý khi làm bài \([^)]*\)/m, '## Lưu ý khi làm bài\n\n*Ghi chú bổ sung, không lấy từ bài giảng.*\n').trim()
   return body + (extra ? '\n\n' + extra : '') + (idx.length ? '\n\n## Tra trong bài giảng\n\n| Mục | Trang |\n|---|---|\n' + idx.join('\n') : '') + '\n'
 }
