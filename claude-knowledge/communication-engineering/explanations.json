@@ -1,0 +1,8091 @@
+{
+ "ce-exam-chua-de:c0c15d": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Chuỗi đầy đủ gồm bộ chuyển đổi đầu vào (bản tin → tín hiệu điện), bộ phát, kênh truyền, bộ thu, bộ chuyển đổi đầu ra. Bài giảng nêu ba khối chính là phát, kênh, thu; hai bộ chuyển đổi là phần mở rộng ở hai đầu.",
+  "why_wrong": {
+   "A": "Thiếu bộ phát, và nguồn tin nằm ngoài hệ thống.",
+   "B": "Bản tin là thứ được truyền, không phải khối của hệ thống; thiếu các bộ chuyển đổi.",
+   "D": "Đúng ba khối cốt lõi nhưng thiếu hai bộ chuyển đổi nên chưa \"hoàn chỉnh\"."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     16,
+     17
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:439329": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "Theo người chữa: biểu diễn hai miền cho biết phổ của tín hiệu, từ đó xác định băng thông và thiết kế hệ thống phù hợp.",
+  "why_wrong": {
+   "A": "Thông lượng của kênh phụ thuộc băng thông và SNR, không suy ra được chỉ từ dạng tín hiệu.",
+   "B": "Nói quá: \"đầy đủ\" mọi tính chất, ví dụ tính ngẫu nhiên phải mô tả bằng xác suất.",
+   "C": "Biểu diễn này là của tín hiệu, không phải của nguồn tin hay kênh truyền."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     14,
+     15
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     148
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:ff02cb": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Định nghĩa 10.1: băng thông của tín hiệu là vùng tần số chứa phần quan trọng nhất của mật độ phổ công suất.",
+  "why_wrong": {
+   "A": "Đó là phổ tần được cấp phép, thuộc quản lý tần số.",
+   "B": "Đó là tốc độ dữ liệu, đơn vị bit/s chứ không phải Hz.",
+   "D": "Đó là dung lượng kênh."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     190
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:x-2psk": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "2-PSK dùng hai sóng cosine cùng tần số, cùng biên độ, pha lệch nhau $\\pi$.",
+  "why_wrong": {
+   "B": "Gần đúng nhưng thiếu ý chính: pha của tín hiệu cosine (sóng mang).",
+   "C": "Thay đổi tần số là FSK.",
+   "D": "Đã có A đúng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     62
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     226
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:x-white": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "\"Trắng\" nghĩa là mật độ phổ công suất hằng số $N_0/2$ ở mọi tần số.",
+  "why_wrong": {
+   "A": "Đã có C đúng.",
+   "B": "Phổ của nhiễu trắng không khác nhau ở vùng tần số thấp.",
+   "D": "Phổ của nhiễu trắng không khác nhau ở vùng tần số cao."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     72
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:441358": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Gram–Schmidt vừa trực giao hoá vừa chuẩn hoá năng lượng về 1 nên cho cơ sở trực chuẩn.",
+  "why_wrong": {
+   "A": "Trực giao mới là một nửa; thuật toán còn chuẩn hoá.",
+   "C": "Biểu diễn tổ hợp tuyến tính là việc làm sau khi đã có cơ sở.",
+   "D": "Đã có B đúng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     74,
+     75,
+     76,
+     77
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:8eb338": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Lọc với $h(t)=b_j(T-t)$ rồi lấy mẫu tại $t=T$ cho đúng hình chiếu $\\rho_j$ của tín hiệu nhận lên $b_j$.",
+  "why_wrong": {
+   "A": "Biểu diễn véc-tơ là kết quả ghép các hình chiếu lại, không phải phép tính của từng bộ lọc.",
+   "C": "Vùng Voronoi do khối quyết định dùng, không do bộ lọc tính.",
+   "D": "Chống ISI là nhiệm vụ của thiết kế xung theo tiêu chuẩn Nyquist."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     108,
+     109
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:x-bpsk": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "BPSK có m = 2 ký hiệu nên $k=\\log_22=1$ bit/ký hiệu.",
+  "why_wrong": {
+   "B": "4 bit/ký hiệu cần m = 16.",
+   "C": "2 bit/ký hiệu là 4-PSK (QPSK).",
+   "D": "Đã có A đúng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     227
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:x-isi": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "ISI là intersymbol interference: nhiễu liên ký hiệu.",
+  "why_wrong": {
+   "A": "\"Signaling\" là báo hiệu, không phải ký hiệu.",
+   "C": "\"Signal\" không đúng: nhiễu xảy ra giữa các ký hiệu.",
+   "D": "Đã có B đúng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     170
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:de6a9f": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Điều chế tuyến tính dịch phổ lên tần số sóng mang (A đúng), khiến phổ nằm quanh $+f_0$ và $-f_0$ (B đúng), nên chọn \"A và B\". Chữ A, B ở đây là nhãn phát biểu trong đề gốc.",
+  "why_wrong": {
+   "B": "Phát biểu này đúng nhưng chưa đủ, vì phát biểu còn lại cũng đúng.",
+   "C": "Phát biểu này đúng nhưng chưa đủ, vì phát biểu còn lại cũng đúng.",
+   "D": "Đã có đáp án đúng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     217
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:dde562": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Hệ thống tốt cần cả ba: tốc độ cao, tin cậy (BER thấp) và công suất truyền thấp.",
+  "why_wrong": {
+   "B": "Đúng nhưng chỉ là một trong ba điều kiện.",
+   "C": "Đúng nhưng chỉ là một trong ba điều kiện.",
+   "D": "Đúng nhưng chỉ là một trong ba điều kiện."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     50,
+     51,
+     52
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     125
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:x-noise": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Bài giảng nêu nhiễu trắng, cộng, tuân theo phân phối Gauss và có tính ergodic.",
+  "why_wrong": {
+   "B": "Thiếu tính ergodic.",
+   "C": "Nhiễu nhiệt là tự nhiên, không phải nhân tạo.",
+   "D": "Thiếu Gauss và ergodic."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     72
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:a30a8f": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Tín hiệu lặp lại như sóng sin là ví dụ điển hình của tín hiệu công suất.",
+  "why_wrong": {
+   "A": "Không cần hội tụ về một giá trị: sóng sin dao động mãi vẫn là tín hiệu công suất.",
+   "C": "Một tín hiệu không thể vừa là tín hiệu năng lượng vừa là tín hiệu công suất.",
+   "D": "Biên độ không cần phân kỳ; điều cần là công suất trung bình hữu hạn khác 0."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     37,
+     38,
+     39,
+     40
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:x-conv": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Tích chập theo thời gian tương ứng phép nhân phổ: $x=p\\otimes q\\Rightarrow X(f)=P(f)Q(f)$.",
+  "why_wrong": {
+   "A": "Không có \"miền phẳng\" trong phép biến đổi này.",
+   "C": "Miền không gian không liên quan tới biến đổi Fourier theo thời gian.",
+   "D": "Tích chập đang thực hiện trong miền thời gian, nên phép nhân nằm ở miền tần số."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     180
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:496b27": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Bộ lọc thông thấp giữ các tần số dưới tần số cắt và chặn phần cao hơn.",
+  "why_wrong": {
+   "B": "Đó là bộ lọc thông cao.",
+   "C": "Đó là bộ lọc thông tất, không chọn tần số.",
+   "D": "Đó là bộ lọc thông cao."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     177
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:a9670d": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Bộ lọc RRC có đáp ứng xung là hàm root raised cosine, theo đúng tên gọi.",
+  "why_wrong": {
+   "A": "Hàm chữ nhật là đáp ứng tần số của bộ lọc thông thấp lý tưởng.",
+   "B": "Đáp ứng xung RRC không phải hàm sin đơn thuần.",
+   "D": "Raised cosine là kết quả khi ghép hai bộ lọc RRC phát và thu."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     181
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:3d3464": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Dùng RRC ở cả hai phía cho đáp ứng tổng thể raised cosine, thoả Nyquist nên triệt ISI tại thời điểm lấy mẫu.",
+  "why_wrong": {
+   "B": "RRC là bộ lọc thông thấp, không khuếch đại thành phần tần số thấp.",
+   "C": "Nhiễu nằm trong dải thông vẫn đi qua nên không thể giảm \"tất cả\".",
+   "D": "Đã có A đúng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     181,
+     182
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:aa54ce": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Theo người chữa và phần kết luận chương 9, raised cosine và root raised cosine là hai lựa chọn hiện thực hoá điều kiện Nyquist. Chặt chẽ hơn: RRC chỉ thoả khi dùng thành cặp phát–thu.",
+  "why_wrong": {
+   "B": "Raised cosine thoả tiêu chuẩn, nhưng đề coi RRC cũng đúng nên chọn cả hai.",
+   "C": "RRC được tính là đúng khi dùng cả hai phía, nhưng chưa đủ vì còn raised cosine.",
+   "D": "Không có \"bộ lọc cosine\" trong bài giảng như một bộ lọc thoả Nyquist."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     178
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     181,
+     182
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:99fd74": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Symbol rate $R=1/T$ là tốc độ truyền ký hiệu, tức số ký hiệu mỗi giây.",
+  "why_wrong": {
+   "A": "Tốc độ ký hiệu nói về phía truyền, không phải tỉ lệ nhận.",
+   "C": "Băng thông liên quan tới R nhưng là đại lượng khác, đơn vị Hz.",
+   "D": "ISI là mức nhiễu giữa các ký hiệu, không đo bằng symbol rate."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     126
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:2c8747": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Chồng phổ xảy ra khi $f_s<2f_{\\max}$, tức tốc độ lấy mẫu nhỏ hơn hai lần băng thông.",
+  "why_wrong": {
+   "B": "Chính định lý Nyquist–Shannon cho điều kiện này.",
+   "C": "Đây là điều kiện để KHÔNG bị aliasing.",
+   "D": "\"Thưa\" là cách nói định tính, không nêu được ngưỡng hai lần băng thông."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     33
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:x-snr": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "SNR = signal to noise ratio, tỉ số tín hiệu trên nhiễu.",
+  "why_wrong": {
+   "A": "S là signal chứ không phải serial; N là noise chứ không phải notch.",
+   "C": "S là signal chứ không phải serial.",
+   "D": "N là noise (nhiễu) chứ không phải notch."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     19
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:x-mf-shape": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "$h(t)=s(T-t)$: lật $s(t)$ rồi dịch T. Vì s tăng từ 0 đến 1 nên h giảm từ 1 (tại 0) về 0 (tại T).",
+  "why_wrong": {
+   "A": "Dạng tăng rồi giảm không phải bản lật của xung răng cưa.",
+   "B": "Đây là chính $s(t)$, chưa lật.",
+   "D": "Chỉ dịch sang trái chứ chưa lật, lại nằm ở thời gian âm nên không nhân quả."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     108,
+     109,
+     110
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:d4d4f6": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "Cả ba phát biểu đều đúng: bộ lọc tương đương phép tương quan, được thiết kế khớp với tín hiệu vào, và $h(t)=s(T-t)$ phụ thuộc hình dạng tín hiệu.",
+  "why_wrong": {
+   "A": "Đúng nhưng chưa đủ, B và C cũng đúng.",
+   "B": "Đúng nhưng chưa đủ, A và C cũng đúng.",
+   "C": "Đúng nhưng chưa đủ, A và B cũng đúng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     108,
+     109,
+     110
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:3b6d0f": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "$E=A^2(1+2)=3A^2$, $SNR_{\\max}=\\frac E{N_0/2}=\\frac{6A^2}{N_0}$.",
+  "why_wrong": {
+   "B": "$2A^2/N_0$ ứng với E = A², tức chỉ tính đoạn [0,1].",
+   "C": "$4A^2/N_0$ ứng với E = 2A², tức chỉ tính đoạn [2,4].",
+   "D": "$A^2/N_0$ vừa thiếu năng lượng vừa thiếu hệ số 2."
+  },
+  "lecture_refs": [],
+  "ref_note": "công thức $SNR_{max}=2E/N_0$ lấy từ lời giải trong nguồn; bài giảng chỉ nêu bộ lọc phối hợp cực đại SNR (tr. 195)",
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:a48bea": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "$S(\\omega)=\\frac2{1+\\omega^2}$ và bộ lọc thích nghi có $|H|=|S|$ nên $|Y|=|S|^2=\\frac4{(1+\\omega^2)^2}$. Người chữa trong nguồn khoanh A.",
+  "why_wrong": {
+   "A": "Đây mới là phổ của tín hiệu vào, chưa nhân với bộ lọc.",
+   "B": "Quên bình phương hệ số 2 ở tử.",
+   "D": "Thiếu hệ số 2 và chưa nhân với bộ lọc."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     108,
+     109,
+     110
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     180
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:x-rx-process": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Ba bước của bộ thu: chiếu lên cơ sở trực chuẩn, chọn tín hiệu gần nhất, ánh xạ ngược ra bit.",
+  "why_wrong": {
+   "A": "Thiếu bước chiếu để có véc-tơ; Voronoi và ML là cùng một bước quyết định.",
+   "C": "Đã có B đúng.",
+   "D": "ML chỉ là bước quyết định, thiếu bước chiếu và ánh xạ ngược."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     105,
+     106,
+     107
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:x-digital-adv": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Bài giảng nêu tín hiệu số chống chịu nhiễu tốt và dễ xử lý bằng máy tính, nên áp dụng được các kỹ thuật xử lý tín hiệu tiên tiến.",
+  "why_wrong": {
+   "B": "Hệ thống số thường phức tạp hơn.",
+   "C": "Lượng tử hoá gây mất mát nên không nâng độ trung thực so với bản tin gốc.",
+   "D": "Bảo mật là lợi ích có thể thêm vào, không phải ưu điểm tổng quát nhất trong các phương án."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     14
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     34
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:x-ortho-basis": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "Cơ sở trực chuẩn: trực giao từng đôi, năng lượng đơn vị, số phần tử nhỏ nhất đủ biểu diễn mọi tín hiệu trong chùm.",
+  "why_wrong": {
+   "A": "\"Năng lượng hữu hạn\" chưa đủ, phải bằng 1.",
+   "B": "Đã có D đúng.",
+   "C": "Thiếu điều kiện năng lượng đơn vị và số phần tử nhỏ nhất."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     73,
+     74
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:x-digital-dis": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Truyền số thường cần nhiều băng thông hơn (mỗi mẫu thành nhiều bit) và cần thêm số hoá, mã hoá, đồng bộ nên phức tạp hơn.",
+  "why_wrong": {
+   "A": "Chi phí thấp là ưu điểm, không phải nhược điểm.",
+   "B": "Đúng nhưng thiếu ý băng thông.",
+   "D": "Đúng nhưng thiếu ý phức tạp."
+  },
+  "lecture_refs": [],
+  "ref_note": "theo người chữa trong nguồn; bài giảng không có mục riêng về nhược điểm này",
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:x-eye": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Biểu đồ mắt cho thấy thời điểm mắt mở rộng nhất, đó là thời điểm lấy mẫu tối ưu ở đầu ra bộ lọc phối hợp.",
+  "why_wrong": {
+   "A": "Đã có B đúng.",
+   "C": "Tần suất lấy mẫu do tốc độ ký hiệu R quyết định, không đọc từ biểu đồ mắt.",
+   "D": "Biểu đồ mắt quan sát ở phía thu, không quyết định lúc truyền."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     196
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:x-mpsk": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "M-PSK dùng m giá trị pha khác nhau của tín hiệu cosine để biểu diễn dữ liệu.",
+  "why_wrong": {
+   "B": "Gần đúng nhưng thiếu ý pha của tín hiệu cosine (sóng mang).",
+   "C": "Đã có A đúng.",
+   "D": "Thay đổi tần số là FSK."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     62
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     252,
+     253,
+     254
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:x-why-isi": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Giới hạn phổ cho vừa kênh truyền làm xung bị trải ra theo thời gian và chồng lên các ký hiệu bên cạnh.",
+  "why_wrong": {
+   "B": "Tần số cao tự nó không gây ISI.",
+   "C": "Biên độ lớn chỉ làm tín hiệu mạnh hơn, không làm xung kéo dài.",
+   "D": "Truyền nhanh làm ISI nặng thêm khi băng thông bị giới hạn, nhưng nguyên nhân gốc là việc lọc/giới hạn băng tần."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     166
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:x-tcpip": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Điều chế, dạng sóng, bộ thu là việc truyền bit qua môi trường vật lý, thuộc tầng Vật lý.",
+  "why_wrong": {
+   "B": "Tầng Liên kết dữ liệu lo đóng khung và điều khiển truy nhập, dựa trên dịch vụ của tầng Vật lý.",
+   "C": "Đã có A đúng.",
+   "D": "Tầng Mạng và Giao vận làm việc với gói tin, không với tín hiệu."
+  },
+  "lecture_refs": [],
+  "ref_note": "bài giảng Kỹ thuật truyền thông không trình bày mô hình TCP/IP",
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:x-why-basis": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Cơ sở trực chuẩn biến mỗi tín hiệu thành một điểm trong $\\mathbb R^d$, việc tìm bit đã phát trở thành tìm véc-tơ tương ứng.",
+  "why_wrong": {
+   "B": "Mục đích là tránh phải so sánh trực tiếp dạng sóng.",
+   "C": "Nói chung chung, không nêu cơ chế.",
+   "D": "Cơ sở phục vụ biểu diễn và quyết định, không tự làm truyền bit hiệu quả hơn."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     78
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     125
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:x-4ask": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "4-ASK dùng 4 mức biên độ của sóng mang cosine (hoặc sin).",
+  "why_wrong": {
+   "A": "Thiếu sóng mang: 4 mức biên độ không sóng mang là 4-PAM.",
+   "C": "4 mức tần số là 4-FSK.",
+   "D": "\"Mức giá trị\" không nói rõ đại lượng nào thay đổi."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     61,
+     62
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:x-digitize": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Chuyển tín hiệu tương tự sang dạng số được gọi là số hoá (digitization).",
+  "why_wrong": {
+   "A": "Rời rạc hoá mới chỉ là lấy mẫu theo thời gian.",
+   "B": "Lượng tử hoá chỉ là một bước của số hoá, chưa thành chuỗi bit.",
+   "D": "Điều chế là đưa dữ liệu lên dạng sóng để truyền."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     14,
+     15
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:x-diff": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Theo người chữa: trong mô hình kênh của môn học $r(t)=s(t)+n(t)$, tạp âm là thứ làm r khác s.",
+  "why_wrong": {
+   "A": "Nhiễu nhân tạo không có trong mô hình AWGN.",
+   "C": "Chỉ nói nhiễu tự nhiên nói chung, không gọi tên tạp âm.",
+   "D": "Trong thực tế D cũng hợp lý và rộng hơn B; người chữa chọn B vì mô hình môn học chỉ xét tạp âm. Câu này có thể gây tranh cãi."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     52
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     72
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:x-fsk": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "FSK (frequency shift keying) dùng hai tần số cho hai giá trị nhị phân.",
+  "why_wrong": {
+   "A": "PSK thay đổi pha.",
+   "B": "ASK thay đổi biên độ.",
+   "D": "Đã có C đúng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     63
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:x-env": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Tín hiệu số chống chịu nhiễu tốt nên ít bị ảnh hưởng khi môi trường thay đổi.",
+  "why_wrong": {
+   "A": "Vẫn có ảnh hưởng: nhiễu đủ lớn vẫn gây lỗi bit.",
+   "C": "Đã có B đúng.",
+   "D": "Mẫn cảm là đặc điểm của truyền thông tương tự."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     14
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:x-power-sig": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "Tín hiệu công suất có năng lượng vô hạn, công suất trung bình hữu hạn.",
+  "why_wrong": {
+   "A": "Năng lượng hữu hạn là tín hiệu năng lượng; tuần hoàn cũng không bắt buộc.",
+   "B": "Tồn tại trong khoảng hữu hạn thì năng lượng hữu hạn, không phải tín hiệu công suất.",
+   "C": "Đã có D đúng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     37
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:x-ser-ber": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Tốc độ ký hiệu bằng tốc độ bit khi mỗi ký hiệu mang 1 bit; sai ký hiệu thì sai bit nên SER = BER.",
+  "why_wrong": {
+   "A": "Đã có C đúng.",
+   "B": "Ký hiệu dài gấp nhiều lần bit nghĩa là mang nhiều bit, khi đó SER và BER thường khác nhau.",
+   "D": "Bit không thể dài hơn ký hiệu trong các sơ đồ này."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     135
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     126
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:x-digital-msg": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Theo người chữa: file nhạc đã lưu dạng số (chuỗi bit).",
+  "why_wrong": {
+   "B": "Người chữa hiểu là bản ghi trên băng từ, dạng tương tự.",
+   "C": "Nhiệt độ đo được biến thiên liên tục, là đại lượng tương tự.",
+   "D": "Bản ghi âm thanh theo nghĩa băng/đĩa truyền thống là tương tự."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     14
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     34
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:x-temp": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Bài giảng nêu $N_0=kT$: nhiệt độ càng thấp thì nhiễu càng nhỏ, SNR càng cao. Người chữa trong nguồn khoanh A nên cần hỏi lại giảng viên.",
+  "why_wrong": {
+   "A": "Trái với $N_0=kT$: nhiễu nhiệt tăng theo nhiệt độ nên có ảnh hưởng.",
+   "C": "Nhiệt độ cao làm nhiễu tăng.",
+   "D": "Đã có B phù hợp."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     72
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:x-awgn": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "AWGN = Additive White Gaussian Noise (nhiễu trắng cộng tính theo phân phối Gauss).",
+  "why_wrong": {
+   "A": "Phải là \"Additive\" và \"Gaussian\".",
+   "B": "\"Gauss\" phải là \"Gaussian\".",
+   "D": "\"Additional\" (thêm) khác nghĩa với \"Additive\" (có tính cộng)."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     72
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:x-bitrate": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Số bit truyền trong một giây là tốc độ bit $R_b$, tức tốc độ truyền dữ liệu.",
+  "why_wrong": {
+   "A": "Mã hoá là biến đổi dữ liệu, không phải số bit truyền mỗi giây.",
+   "B": "Tốc độ điều chế đếm số ký hiệu mỗi giây.",
+   "D": "Đã có C đúng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     51
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:x-ergodic": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Theo người chữa: ergodic là trung bình theo thời gian bằng trung bình thống kê, tức hai loại thuộc tính như nhau.",
+  "why_wrong": {
+   "A": "Chiều thực tế là suy thống kê từ thời gian, nhưng câu chữ ở đây lộn xộn và chỉ nêu một chiều.",
+   "B": "Ngược với cách dùng: ta suy đặc trưng thống kê từ một mẫu theo thời gian.",
+   "D": "A và B không diễn đạt đúng định nghĩa nên không thể \"tất cả đều đúng\"."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     70,
+     71
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:x-cycle": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "$f=mR$ nên một chu kỳ dài $1/(mR)$ giây, số bit truyền được là $R\\cdot\\frac1{mR}=\\frac1m$.",
+  "why_wrong": {
+   "A": "Thừa R: kết quả còn đơn vị bit/s.",
+   "B": "$1/(mR)$ là độ dài chu kỳ tính bằng giây.",
+   "C": "$mR$ là chính tần số tín hiệu."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     51
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:gk2-01": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Phổ chữ nhật rộng $1/T$ khi lặp lại ghép khít nhau thành hằng số, đúng tiêu chuẩn Nyquist miền tần số.",
+  "why_wrong": {
+   "B": "Không có khoảng trống hay chồng lấn khi $f_{\\max}=1/2T$ nên tiêu chuẩn thoả mãn."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     176,
+     177
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:gk2-02": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Khi $f_{\\max}>1/2T$ (ở đây lớn hơn 1/T), các bản sao phổ chồng nhau và vẫn chọn được x(t) sao cho tổng phẳng, nên loại được ISI.",
+  "why_wrong": {
+   "A": "Chỉ chắc chắn bị ISI khi $f_{\\max}<1/2T$, vì có khoảng trống phổ.",
+   "C": "B đúng.",
+   "D": "A và B trái ngược nhau."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     175,
+     176,
+     177,
+     178
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:gk2-03": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Hàm raised cosine thoả Nyquist miền thời gian với mọi $0\\le\\alpha\\le1$, kể cả 0.01.",
+  "why_wrong": {
+   "A": "Đã đủ dữ kiện: chỉ cần $\\alpha$ nằm trong [0,1].",
+   "B": "$\\alpha$ nhỏ chỉ làm phổ gần chữ nhật hơn, vẫn thoả tiêu chuẩn."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     178
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:gk2-04": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Bộ lọc RRC làm hiệu quả sử dụng phổ giảm $(1+\\alpha)$ lần, nên $\\alpha$ lớn thì giảm nhiều.",
+  "why_wrong": {
+   "B": "$\\alpha$ tăng thì băng thông tăng, hiệu suất không thể giữ nguyên."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     194
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:gk2-05": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "PSK, QAM, FSK đều dùng sóng mang $f_0\\ne0$ nên là điều chế dải qua.",
+  "why_wrong": {
+   "A": "M-PAM là băng cơ sở.",
+   "B": "2-PAM là băng cơ sở.",
+   "D": "Đã có C đúng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     208
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     217
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     63
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:gk2-06": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Nhân với sóng mang dịch phổ tới quanh $f_0\\ne0$.",
+  "why_wrong": {
+   "B": "Phổ dịch tới $\\pm f_0$, không phải mọi bội $nf_0$.",
+   "C": "Quanh tần số 0 là băng cơ sở.",
+   "D": "Đã có A đúng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     217
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     165
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:gk2-07": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "2-PAM có 2 dạng sóng nên $k=\\log_22=1$ bit.",
+  "why_wrong": {
+   "B": "2 bit cần 4 dạng sóng (4-PAM).",
+   "C": "3 bit cần 8 dạng sóng (8-PAM).",
+   "D": "4 bit cần 16 dạng sóng (16-PAM)."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     188,
+     189
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:gk2-12": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "2-PAM là đối cực: $\\frac12\\mathrm{erfc}\\sqrt{E_b/N_0}$. 2-FSK là trực giao: $\\frac12\\mathrm{erfc}\\sqrt{E_b/2N_0}$. Đối cực lợi 3 dB nên lỗi nhỏ hơn.",
+  "why_wrong": {
+   "A": "Hai công thức khác nhau hệ số 2 trong căn.",
+   "B": "Ngược lại: 2-FSK mới có lỗi lớn hơn.",
+   "D": "Hai công thức BER đều đã biết nên so sánh được ở cùng $E_b/N_0$."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     143,
+     144
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:gk2-16": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "PSK gắn các bit với pha của sóng mang.",
+  "why_wrong": {
+   "A": "Tần số là FSK.",
+   "C": "Biên độ là ASK.",
+   "D": "Cả pha và biên độ là QAM."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     226
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     248
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:gk2-20": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Theo người chữa: tốc độ bit $R_b$ do nguồn dữ liệu quyết định; thêm số mức chỉ làm tốc độ ký hiệu $R=R_b/k$ giảm. Đề ghi \"số lượng sóng mang\", nhiều khả năng là số dạng sóng (số mức).",
+  "why_wrong": {
+   "A": "Nếu giữ nguyên tốc độ ký hiệu/băng thông thì tốc độ bit có tăng, nhưng đề không giả thiết điều đó.",
+   "B": "Không có lý do làm tốc độ bit giảm.",
+   "D": "Theo cách hiểu $R_b$ cố định thì kết luận được."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     51
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     211
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:gk2-21": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "2-ASK trong bài giảng là đối cực ($\\pm A\\cos$), giống 2-PAM và 2-PSK, cùng BER $\\frac12\\mathrm{erfc}\\sqrt{E_b/N_0}$.",
+  "why_wrong": {
+   "B": "Nhân sóng mang chỉ dịch phổ, không đổi khoảng cách giữa hai điểm khi cùng $E_b$.",
+   "C": "Cùng lý do với B: hai chòm sao đều là $\\pm\\alpha$.",
+   "D": "Hai công thức BER đã biết nên so sánh được."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     235
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     198
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:gk2-22": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Phổ của tín hiệu có sóng mang nằm đối xứng quanh $+f_0$ và $-f_0$.",
+  "why_wrong": {
+   "A": "Quanh 0 Hz là phổ của PAM.",
+   "B": "Thiếu nửa phổ quanh $-f_0$ (tín hiệu thực có phổ đối xứng).",
+   "D": "Đã có C đúng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     217
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:gk2-23": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "128-ASK có k = 7, $B=R=R_b/7$. Đề không cho $R_b$ nên không tính được số Hz.",
+  "why_wrong": {
+   "A": "1 Hz chỉ đúng nếu $R_b=7$ bit/s.",
+   "B": "2 Hz chỉ đúng nếu $R_b=14$ bit/s.",
+   "C": "7 là số bit mỗi ký hiệu, không phải băng thông."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     218
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:gk2-25": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Đầu ra bộ lọc phối hợp đạt giá trị hình chiếu tại $t=(n+1)T$, tức cuối mỗi chu kỳ.",
+  "why_wrong": {
+   "A": "Đầu chu kỳ bộ lọc chưa tích luỹ tín hiệu của ký hiệu này.",
+   "B": "Giữa chu kỳ mới tích luỹ một phần năng lượng.",
+   "D": "Lấy mẫu lệch thời điểm làm giảm SNR và sinh ISI."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     109
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     112,
+     113
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-chua-de:gk2-27": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "4-PSK gồm hai nhánh 2-PSK độc lập trên I và Q, mỗi bit có cùng $E_b$ nên BER như nhau (với nhãn Gray).",
+  "why_wrong": {
+   "A": "2-PSK không tốt hơn về BER theo $E_b/N_0$; nó chỉ có SER thấp hơn.",
+   "C": "2-PSK cũng không kém hơn.",
+   "D": "Bài giảng đã chứng minh hai BER bằng nhau."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     250
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20211:01": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "Tín hiệu số rời rạc cả thời gian lẫn biên độ, chỉ hình (4) thoả cả hai.",
+  "why_wrong": {
+   "A": "(2) còn liên tục theo thời gian, (3) còn liên tục theo biên độ.",
+   "B": "(4) đúng nhưng (2) vẫn liên tục theo thời gian.",
+   "C": "(2) chỉ mới rời rạc biên độ."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     34
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     51
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20211:20": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "BER = bit error rate, tỉ lệ lỗi bit.",
+  "why_wrong": {
+   "A": "\"Relay\" không đúng.",
+   "B": "E là error, không phải evaluation.",
+   "D": "E là error, không phải efficient."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     52
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20231:902042": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Nhân sóng mang dịch phổ tới $\\pm f_0$, cả hai dải biên đều chiếm chỗ nên băng thông gấp đôi băng cơ sở.",
+  "why_wrong": {
+   "A": "Ngược: băng thông tăng gấp đôi chứ không giảm một nửa.",
+   "B": "Chỉ bằng nếu bỏ một dải biên, không phải ASK thông thường.",
+   "D": "Đã có C đúng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     217,
+     218
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20231:3d020f": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "\"Gauss\" nói về phân phối của biên độ: phân phối chuẩn.",
+  "why_wrong": {
+   "A": "Nhiễu xanh là tên gọi theo dạng phổ, không liên quan phân phối.",
+   "C": "\"Trắng\" nói về phổ phẳng. AWGN có cả hai tính chất nhưng nhiễu Gauss không nhất thiết trắng.",
+   "D": "Nhiễu đỏ cũng là tên theo dạng phổ."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     72,
+     73
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20231:fe0658": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Tần số lớn nhất là 2500 Hz, $f_s=5000$ Hz, $T_s=1/5000=0.2$ ms.",
+  "why_wrong": {
+   "B": "0.4 ms ứng với $f_s=2500$ Hz, quên nhân đôi.",
+   "C": "0.3 ms xấp xỉ $1/3000$, chỉ tính cho thành phần 1500 Hz.",
+   "D": "0.1 ms ứng với 10 kHz, dư gấp đôi mức cần."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     33
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20231:896ae3": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Data signaling rate (tốc độ báo hiệu dữ liệu) là số bit dữ liệu truyền mỗi giây.",
+  "why_wrong": {
+   "B": "Tốc độ điều chế đếm ký hiệu mỗi giây (baud).",
+   "C": "Mã hoá là phép biến đổi, không phải tốc độ.",
+   "D": "Đã có A đúng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     51
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20231:e66750": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Đưa tín hiệu lên tần số cao để truyền được đi xa là mục đích chung nhất. Độ tin cậy thấp: A và C cũng là mục đích của điều chế, có thể đề gốc hỏi \"KHÔNG dùng để\" (khi đó chọn D).",
+  "why_wrong": {
+   "A": "Đây cũng là một lợi ích (tách các kênh theo tần số), nhưng không bao quát bằng B.",
+   "C": "Đây cũng là một lợi ích (tần số cao cho ăng-ten ngắn), và là cách để đạt B.",
+   "D": "Sai: điều chế thông dải làm băng thông tăng gấp đôi so với băng cơ sở."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     165
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     217
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20231:a6a5bb": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Bộ thu phối hợp chỉ cần 2 bộ lọc (bằng số chiều), còn bộ thu tương quan phải nhân và tích phân với từng tín hiệu trong 512 tín hiệu nên phức tạp hơn.",
+  "why_wrong": {
+   "A": "2 véc-tơ cơ sở biểu diễn được vô số tín hiệu bằng các tổ hợp tuyến tính khác nhau.",
+   "B": "Số bộ lọc bằng số véc-tơ cơ sở (2), không phải số tín hiệu.",
+   "D": "Không cần bộ lọc cho từng tín hiệu, chỉ cần 2."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     109,
+     110,
+     111,
+     112
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     116,
+     117
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20231:bdb9f2": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "Định lý Nyquist–Shannon: $f_s\\ge2f_m$ thì các bản sao phổ không chồng nhau.",
+  "why_wrong": {
+   "A": "$f_s$ giữa $f_m$ và $2f_m$ vẫn chồng phổ.",
+   "B": "Còn thấp hơn mức yêu cầu bốn lần.",
+   "C": "Lấy mẫu quá thưa, chắc chắn chồng phổ."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     33
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20231:d32601": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Các tín hiệu cơ sở trực giao và không gian tín hiệu là tập mọi tổ hợp tuyến tính của tất cả chúng.",
+  "why_wrong": {
+   "A": "Bỏ bớt một tín hiệu cơ sở thì mất một chiều, không sinh đủ không gian.",
+   "C": "Định nghĩa trong môn học yêu cầu cả trực giao lẫn năng lượng đơn vị.",
+   "D": "Đã có B đúng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     73,
+     74,
+     75,
+     76,
+     77
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20231:e03ff3": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Dữ liệu nằm ở biên độ, mà nhiễu cộng tác động thẳng vào biên độ nên ASK dễ lỗi.",
+  "why_wrong": {
+   "B": "Đây là đặc điểm của ASK, không phải lý do trực tiếp khiến ít dùng.",
+   "C": "ON/OFF chỉ là một dạng (OOK), và cũng không phải lý do.",
+   "D": "Đã có A đúng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     218
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     231
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20231:f3d4ce": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "Phương án ghi \"Cả A và C\" theo nhãn trong đề gốc: đổi thứ tự cho cơ sở khác (nhãn A) và luôn định nghĩa được tích vô hướng để một cơ sở thành trực chuẩn (nhãn C); cả hai đều đúng.",
+  "why_wrong": {
+   "A": "Sai: Gram–Schmidt phụ thuộc véc-tơ khởi tạo nên thứ tự khác cho cơ sở khác.",
+   "B": "Phát biểu này đúng nhưng chưa đủ, phát biểu về tích vô hướng cũng đúng.",
+   "C": "Phát biểu này đúng nhưng chưa đủ, phát biểu về thứ tự cũng đúng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     76
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20231:d22c72": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Khi m tăng vô hạn, các điểm trên đường tròn sát nhau, vùng quyết định co về 0 nên hầu như luôn chọn sai ký hiệu: SER tiến tới 1.",
+  "why_wrong": {
+   "B": "\"Giới hạn\" không nêu giá trị nào.",
+   "C": "Ngược: lỗi tăng theo m khi giữ nguyên năng lượng.",
+   "D": "Đã có A đúng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     255,
+     256,
+     257,
+     258,
+     259,
+     260
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20231:f7ec09": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Điều kiện cần để năng lượng hữu hạn là biên độ tiến tới 0 theo thời gian (theo bài giảng).",
+  "why_wrong": {
+   "A": "Tín hiệu năng lượng có thể liên tục, ví dụ $e^{-t^2}$.",
+   "C": "Biên độ không giới hạn khi $t\\to\\infty$ làm năng lượng vô hạn.",
+   "D": "Đã có B đúng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     37
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20231:e5fec0": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "Ba cách nói đều chỉ lượng thông tin (bit) truyền trong một đơn vị thời gian.",
+  "why_wrong": {
+   "A": "Đúng nhưng B, C cũng đúng.",
+   "B": "Đúng nhưng A, C cũng đúng.",
+   "C": "Đúng nhưng A, B cũng đúng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     51
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20231:c8062d": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Time jitter là các xung lệch khỏi vị trí thời gian đúng của chúng.",
+  "why_wrong": {
+   "A": "Đó là trôi/lệch tần số.",
+   "B": "Đó là nhiễu biên độ.",
+   "D": "A và B sai nên không thể chọn tất cả."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     196
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     220
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20231:45c9d2": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "16-PSK mang 4 bit/ký hiệu nên $R=M/4$; với RRC, $B=R(1+\\alpha)=\\frac M4(1+\\alpha)$ kHz.",
+  "why_wrong": {
+   "A": "Không chia cho 4 mà còn nhân 2.",
+   "B": "Quên chia cho số bit mỗi ký hiệu; đúng cho 2-PSK.",
+   "C": "Rút gọn thành $M(1+\\alpha)$, cũng quên chia 4."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     229
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     255,
+     256
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20231:1cc19": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Định lý Parseval: năng lượng tính theo thời gian bằng năng lượng tính theo tần số.",
+  "why_wrong": {
+   "A": "x(t) và X(f) là cặp biến đổi Fourier nên có quan hệ chặt.",
+   "B": "Đẳng thức chỉ đúng cho tích phân toàn miền, không đúng từng điểm.",
+   "D": "Không có bất đẳng thức từng điểm giữa hai miền khác nhau."
+  },
+  "lecture_refs": [],
+  "ref_note": "bài giảng không trình bày định lý Parseval",
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20232:x-snr-2pam": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "$\\frac SN=\\frac{E_b}{N_0}\\cdot\\frac{R_b}B=10\\cdot2=20\\approx13$ dB, vì 2-PAM với bộ lọc lý tưởng có hiệu suất phổ 2 bps/Hz.",
+  "why_wrong": {
+   "A": "26 dB là $20\\log_{10}20$: SNR công suất phải dùng $10\\log_{10}$.",
+   "B": "10 dB mới là $E_b/N_0$, chưa nhân hiệu suất phổ.",
+   "C": "14 dB ứng với tỉ số khoảng 25, không khớp 20."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     126,
+     127
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     189,
+     190,
+     191,
+     192,
+     193,
+     194
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20232:8d6652": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Theo người chữa. C có đối số $E_b/N_0$ và hệ số 1/2 khớp với BER chuẩn $\\frac12\\mathrm{erfc}\\sqrt{E_b/N_0}$; số mũ 2 nhiều khả năng do in sai. Không phương án nào đúng hoàn toàn.",
+  "why_wrong": {
+   "A": "Đối số $E_b/2N_0$ là của tín hiệu trực giao.",
+   "B": "Đối số $2E_b/N_0$ là đối số của hàm Q, không phải erfc.",
+   "D": "$\\frac14\\mathrm{erfc}^2$ chỉ là số hạng hiệu chỉnh nhỏ trong $P_s=\\mathrm{erfc}-\\frac14\\mathrm{erfc}^2$."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     250
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20232:60f737": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "Tần số lớn nhất là 2500 Hz (từ $\\cos5000\\pi t$) nên $f_N=5000$ Hz.",
+  "why_wrong": {
+   "A": "1500 Hz là tần số của thành phần sin.",
+   "B": "3000 Hz là hai lần 1500 Hz, bỏ sót thành phần 2500 Hz.",
+   "C": "2500 Hz là $f_{\\max}$, chưa nhân đôi."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     33
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20241:9fcc80": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "PAM mang dữ liệu trên biên độ xung ở băng cơ sở, tức $f_0=0$.",
+  "why_wrong": {
+   "B": "Biên độ cố định thì không mang được dữ liệu theo kiểu PAM.",
+   "C": "Đổi biên độ với $f_0\\ne0$ là ASK.",
+   "D": "Biên độ cố định trái với định nghĩa PAM."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     188
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     208
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20241:8f7d5a": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Độ mở dọc phản ánh SNR, độ mở ngang phản ánh sai lệch thời gian, số mức/số mắt cho biết kiểu điều chế, nên tất cả đều đúng.",
+  "why_wrong": {
+   "A": "Đúng nhưng chưa đủ.",
+   "B": "Đúng nhưng chưa đủ.",
+   "D": "Đúng nhưng chưa đủ."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     196
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     213,
+     214
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20241:x-spectral-unit": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "$\\eta=R_b/B$ có đơn vị bit/s/Hz.",
+  "why_wrong": {
+   "A": "Bài giảng ghi rõ đơn vị bit/s/Hz.",
+   "C": "Chia cho ký hiệu là số bit mỗi ký hiệu, không phải hiệu suất phổ.",
+   "D": "Chia cho công suất là hiệu suất năng lượng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     126,
+     127
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20241:c8ae9b": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "ML chỉ tối ưu khi các tín hiệu đồng xác suất. Nếu biết xác suất tiên nghiệm không đều, MAP cho lỗi nhỏ hơn.",
+  "why_wrong": {
+   "A": "ML duyệt toàn bộ tập tín hiệu hữu hạn nên không kẹt ở cực trị cục bộ.",
+   "B": "ML áp dụng cho mọi kênh có hàm khả năng; AWGN chỉ làm nó rút gọn thành khoảng cách ngắn nhất.",
+   "C": "ML là quy tắc chọn tín hiệu, không phải cách tính xác suất lỗi nhỏ nhất."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     93,
+     94,
+     95,
+     96,
+     97
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20241:413836": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "$N=N_0B=2.5\\cdot10^{-3}\\cdot4000=10$ W. (Số mũ trong ảnh đề mờ; nếu là $10^{-6}$ thì kết quả là 10 mW.)",
+  "why_wrong": {
+   "B": "5 W là do chia thêm cho 2.",
+   "C": "10 mW sai đơn vị một nghìn lần so với dữ kiện đọc được.",
+   "D": "Vừa chia 2 vừa sai đơn vị."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     126,
+     127
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20241:872d18": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "Độ trễ của bộ lọc được bù bằng cách dời thời điểm lấy mẫu nên tự nó không gây ISI. Đáp án suy luận, nguồn không có khoá.",
+  "why_wrong": {
+   "A": "Tiêu chuẩn Nyquist phụ thuộc dạng xung, không \"luôn\" thoả.",
+   "B": "Cũng phụ thuộc dạng xung và thời điểm lấy mẫu, không \"luôn\" thoả.",
+   "C": "Trễ thuần tuý không làm xung chồng nhau tại thời điểm lấy mẫu đã bù."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     112,
+     113
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     180
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20241:16029a": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "PAM là điều chế băng cơ sở, không có sóng mang nên $f_0=0$.",
+  "why_wrong": {
+   "B": "Tần số khác 0 thì đã là điều chế thông dải (ASK).",
+   "C": "Tần số khác 0 thì đã là điều chế thông dải (ASK).",
+   "D": "Tần số khác 0 thì đã là điều chế thông dải (ASK)."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     208
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     217,
+     218
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20241:fc4853": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Gray là một cách gán nhãn nhị phân sao cho các ký hiệu liền kề chỉ khác 1 bit.",
+  "why_wrong": {
+   "B": "Giải mã chỉ dùng ánh xạ ngược của nhãn đã chọn ở phía phát.",
+   "C": "Vị trí ký hiệu trên chòm sao do kiểu điều chế quyết định; Gray chỉ đặt nhãn bit cho chúng.",
+   "D": "Khoảng cách Hamming có định nghĩa riêng, không cần mã Gray."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     148
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     210
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20241:88c018": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Bộ lọc phối hợp cực đại hoá SNR tại thời điểm lấy mẫu.",
+  "why_wrong": {
+   "A": "Đã có C đúng.",
+   "B": "Với nhiễu trắng cộng, đây chính là bộ lọc tối ưu.",
+   "D": "Nó tối đa tỉ số tín hiệu/nhiễu, không chỉ hạ công suất nhiễu (lọc hết mọi thứ thì nhiễu bằng 0 nhưng vô dụng)."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     195
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     182
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20241:2827c6": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "$\\eta=R_b/B$ tính cho một phương pháp điều chế cụ thể: số bit mỗi giây trên mỗi Hz.",
+  "why_wrong": {
+   "B": "Thiếu băng thông, đó là tốc độ bit.",
+   "C": "Thiếu thời gian.",
+   "D": "Gần giống A nhưng không nói gắn với phương pháp điều chế; A đầy đủ hơn."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     126,
+     127
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20241:e3b14e": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Băng cơ sở nghĩa là phổ nằm quanh 0 Hz, không nhân sóng mang.",
+  "why_wrong": {
+   "B": "$f_0\\ne0$ là điều chế thông dải.",
+   "C": "10 Hz vẫn là $f_0\\ne0$.",
+   "D": "50 Hz vẫn là $f_0\\ne0$."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     208
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     217
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20241:x-rise-time": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "Đáp án suy luận: mạch thực không thể đổi mức điện áp tức thời nên thời gian chuyển giao khác 0. Phần đề bị mất nên cần đối chiếu lại đề gốc.",
+  "why_wrong": {
+   "A": "Chuyển mức lý tưởng (tức thời) không làm được trong thực tế.",
+   "B": "Khác 0 là đúng, nhưng sườn lên và sườn xuống không nhất thiết bằng nhau.",
+   "C": "Bằng 0 là trường hợp lý tưởng."
+  },
+  "lecture_refs": [],
+  "ref_note": "đề bài không chụp được, bài giảng không có mục về thời gian chuyển mức",
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": true
+ },
+ "ce-exam-ck20241:1ae01b": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "Có tín hiệu không thuộc loại nào, ví dụ $g(t)=t$ có cả năng lượng lẫn công suất vô hạn. Thí sinh trong ảnh chọn A.",
+  "why_wrong": {
+   "A": "Hai loại loại trừ nhau nhưng không phủ hết mọi tín hiệu.",
+   "B": "Năng lượng bằng 0 chỉ có ở tín hiệu không; định nghĩa thường yêu cầu $0<E<\\infty$.",
+   "C": "Năng lượng hữu hạn thì công suất trung bình bằng 0, nên không thể là tín hiệu công suất."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     36,
+     37,
+     38,
+     39
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20241:7daab": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "$E[3X]=3\\mu$ và $\\mathrm{Var}(3X)=9\\sigma^2$.",
+  "why_wrong": {
+   "B": "Quên bình phương hệ số khi tính phương sai.",
+   "C": "Kỳ vọng cũng phải nhân 3, và phương sai nhân 9.",
+   "D": "Phương sai đúng nhưng kỳ vọng phải là $3\\mu$."
+  },
+  "lecture_refs": [],
+  "ref_note": "tính chất của kỳ vọng và phương sai, bài giảng dùng nhưng không trình bày riêng",
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20241:b08d": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "$B=\\frac{1+\\alpha}{2T}$; với $\\alpha=0$ bộ lọc cos nâng trở thành bộ lọc thông thấp lý tưởng.",
+  "why_wrong": {
+   "A": "$\\alpha>0$ tốn thêm băng thông nên không bao giờ tốt hơn bộ lọc lý tưởng.",
+   "C": "$\\alpha=1$ tốn gấp đôi băng thông.",
+   "D": "$\\alpha=1/2$ tốn thêm 50% băng thông."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     178,
+     179
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20241:39e": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "Mật độ $N_0$ phẳng nên $N=N_0\\cdot B$ với $B=f_2-f_1$.",
+  "why_wrong": {
+   "A": "Thừa hệ số 2.",
+   "B": "Chia 2 chỉ khi dùng mật độ hai phía mà chỉ tính một nửa trục tần số; đề cho mật độ là $N_0$.",
+   "C": "Sai thứ nguyên: phải nhân chứ không chia."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     126,
+     127
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20241:4f": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Nhiễu kênh có thể làm bộ thu chọn sai tín hiệu đã phát. Bài giảng nêu nếu $s_R=s_T$ thì chuỗi bit chắc chắn đúng. Thí sinh trong ảnh chọn C.",
+  "why_wrong": {
+   "B": "Ánh xạ ngược là song ánh cố định nên tự nó không sinh lỗi.",
+   "C": "Bước ánh xạ ngược chỉ truyền tiếp lỗi đã có, không tạo lỗi mới.",
+   "D": "Phần cứng lý tưởng không loại bỏ được nhiễu của kênh."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     127,
+     128,
+     129
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20241:cedc7d": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Kênh nhân biên độ với h nên năng lượng bit thu được là $|h|^2E_b$, thay vào công thức đối cực.",
+  "why_wrong": {
+   "A": "Đặt $|h|^2$ ở mẫu: kênh càng tốt lỗi lại càng tăng, vô lý.",
+   "C": "$|h|^2$ phải nằm trong erfc, không phải hệ số nhân bên ngoài.",
+   "D": "Trong căn đã là năng lượng, đưa ra ngoài phải là $|h|$ chứ không phải $|h|^2$."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     135
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     131,
+     132,
+     133,
+     134
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20241:35f7c0": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Cùng tốc độ ký hiệu, PAM băng cơ sở cần $R/2$, PSK thông dải cần $R$.",
+  "why_wrong": {
+   "A": "Tỉ lệ đúng là 1/2, không phải 1/3.",
+   "B": "Ngược chiều.",
+   "D": "Ngược chiều và sai tỉ lệ."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     211
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     228
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     255,
+     256
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20241:x-white-noise": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "Nhiễu tồn tại mãi theo thời gian nên là tín hiệu công suất; mật độ phổ phẳng nên công suất đo được phụ thuộc độ rộng băng tần xét. B gần giống, ảnh đề có hai lựa chọn khác nhau.",
+  "why_wrong": {
+   "A": "Không phải tín hiệu năng lượng: năng lượng vô hạn.",
+   "B": "Công thức $N=N_0B$ đúng khi xét trong băng thông B, nhưng không nêu được sự phụ thuộc vào băng tần như D.",
+   "C": "Không phải tín hiệu năng lượng, và phổ không phụ thuộc tần số."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     72
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20241:0cd592": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "$P_e=\\frac12\\mathrm{erfc}(0)=\\frac12$: không còn tín hiệu, bộ thu chỉ đoán giữa hai khả năng.",
+  "why_wrong": {
+   "A": "Luôn sai thì chỉ cần đảo bit là luôn đúng, nên không thể vượt 1/2.",
+   "C": "Đoán giữa hai giá trị đồng xác suất sai một nửa, không phải 1/4.",
+   "D": "Cùng lý do, không phải 1/8."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     134,
+     135
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20241:x-labeling-error": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Gán nhãn là ánh xạ 1-1 xác định; bài giảng nêu quá trình này không xảy ra lỗi.",
+  "why_wrong": {
+   "B": "Xác suất lỗi bằng 0, không phải một giá trị nhỏ khác 0.",
+   "C": "Lỗi nằm ở bước quyết định ML, không ở gán nhãn.",
+   "D": "Lỗi nằm ở bước quyết định ML, không ở gán nhãn."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     58
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     129
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20241:f7909c": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Hiệu suất sử dụng phổ là tỉ số tốc độ bit trên băng thông, đơn vị bps/Hz.",
+  "why_wrong": {
+   "B": "Nó đo mức sử dụng hiệu quả, không phải mức hao phí.",
+   "C": "Bài giảng dùng đơn vị bit/s/Hz.",
+   "D": "Đã có A đúng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     126,
+     127
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-ck20241:557841": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "$\\mathrm{Var}(Z)=0.5^2(\\mathrm{Var}X+\\mathrm{Var}Y)=0.25\\cdot2=0.5$.",
+  "why_wrong": {
+   "A": "0.25 chỉ tính phương sai của một thành phần.",
+   "C": "1 là do nhân 0.5 thay vì $0.5^2$.",
+   "D": "2 là do quên hệ số 0.5."
+  },
+  "lecture_refs": [],
+  "ref_note": "tính chất của phương sai, bài giảng không trình bày riêng",
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-gk20231:d1-01": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Biểu đồ giá theo ngày thể hiện giá trị biến thiên theo thời gian, được coi là dạng tương tự. Độ tin cậy thấp: đề không kèm đáp án.",
+  "why_wrong": {
+   "A": "Mã Morse chỉ dùng một tập hữu hạn ký hiệu nên là bản tin số.",
+   "B": "Kết quả \"có vượt ngưỡng hay không\" chỉ có hai giá trị.",
+   "D": "Dữ liệu ra LED 7 thanh là các mã chữ số hữu hạn."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     34
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-gk20231:d1-02": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Tương tự/số và tuần hoàn/không tuần hoàn là hai cách phân loại độc lập; sóng sin là tín hiệu tương tự và tuần hoàn.",
+  "why_wrong": {
+   "A": "Phản ví dụ: $\\sin t$ là tương tự nhưng lặp lại."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     34,
+     35,
+     36
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-gk20231:d1-03": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Tín hiệu số chỉ có một số mức hữu hạn nên nhiễu nhỏ không làm bộ thu nhận sai.",
+  "why_wrong": {
+   "B": "Nhiễu cộng vào tín hiệu tương tự không tách ra được.",
+   "C": "Bài giảng nêu rõ khả năng chống nhiễu là lý do ưu tiên tín hiệu số."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     14
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-gk20231:d1-05": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "$E=\\int_0^3(1-t/3)^2dt=1$, hữu hạn và khác 0.",
+  "why_wrong": {
+   "B": "Tín hiệu bị chặn và chỉ tồn tại trong [0,3] nên năng lượng không thể vô hạn."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     36,
+     37
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-gk20231:d1-10": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "Đường dẫn nhiệt không mang được sóng điện từ hay ánh sáng để truyền dữ liệu.",
+  "why_wrong": {
+   "A": "Cáp đồng trục là kênh có dây.",
+   "B": "Cáp quang là kênh có dây, băng thông rất lớn.",
+   "C": "Sóng vô tuyến truyền được trong chân không, ví dụ liên lạc vệ tinh."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     17
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     50
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-gk20231:d2-02": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Tín hiệu số không nhất thiết lặp lại, ví dụ dạng sóng của một chuỗi bit ngẫu nhiên.",
+  "why_wrong": {
+   "A": "Tính số chỉ nói về rời rạc thời gian và biên độ, không nói về chu kỳ."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     34,
+     35,
+     36
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-gk20231:d2-04": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Tín hiệu có năng lượng hữu hạn (E = 1) nên công suất trung bình bằng 0: là tín hiệu năng lượng.",
+  "why_wrong": {
+   "A": "Tín hiệu công suất phải có năng lượng vô hạn và $0<P<\\infty$."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     36,
+     37,
+     38,
+     39
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-gk20231:d2-05": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Bộ chuyển đổi đầu vào (như micro, camera) biến bản tin vật lý thành tín hiệu điện.",
+  "why_wrong": {
+   "A": "Chuyển tương tự sang số là bộ ADC, bước sau đó.",
+   "B": "Lọc nhiễu là việc của bộ lọc.",
+   "D": "Đã có C đúng."
+  },
+  "lecture_refs": [],
+  "ref_note": "bài giảng không có mục về bộ chuyển đổi đầu vào",
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-gk20231:d2-10": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Định lý Nyquist–Shannon: $f_s\\ge2f_{\\max}$.",
+  "why_wrong": {
+   "A": "Lấy mẫu bằng $f_{\\max}$ gây chồng phổ.",
+   "C": "4 lần vẫn khôi phục được nhưng không phải mức tối thiểu.",
+   "D": "8 lần vẫn khôi phục được nhưng không phải mức tối thiểu."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     33
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-gk20231:k2-01": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Đáp ứng xung $\\mathrm{sinc}(t/T)$ bằng 1 tại t = 0 và bằng 0 tại mọi $kT$, $k\\ne0$.",
+  "why_wrong": {
+   "B": "Các điểm lấy mẫu $kT$ rơi đúng vào các điểm 0 của hàm sinc nên tiêu chuẩn thoả."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     173
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     176,
+     177,
+     178
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-gk20231:k2-02": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "Muốn không có ISI thì $f_{\\max}\\ge1/2T$; trong các phương án chỉ $1/2T$ thoả.",
+  "why_wrong": {
+   "A": "$1/4T<1/2T$ nên phổ có khoảng trống, chắc chắn có ISI.",
+   "B": "$1/3T<1/2T$ nên cũng vi phạm.",
+   "C": "Nhỏ hơn $1/2T$ chính là trường hợp không thể triệt ISI."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     175,
+     176,
+     177
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-gk20231:k2-03": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Bộ lọc cos nâng thoả Nyquist với mọi $\\alpha\\in[0,1]$, gồm cả 0.99.",
+  "why_wrong": {
+   "A": "$\\alpha$ đã cho nằm trong [0,1] nên kết luận được.",
+   "C": "$\\alpha$ lớn chỉ làm tốn băng thông, không gây ISI."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     178
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-gk20231:k2-04": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Với $\\alpha=0.5$ băng thông gấp 1.5 lần nên hiệu suất phổ thấp hơn bộ lọc lý tưởng 1.5 lần.",
+  "why_wrong": {
+   "A": "Chỉ bằng nhau khi $\\alpha=0$."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     194
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     179
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-gk20231:k2-05": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "Trong các kỹ thuật liệt kê chỉ PAM là băng cơ sở, và không phương án nào chỉ gồm PAM.",
+  "why_wrong": {
+   "A": "2-PSK, 2-QAM có sóng mang.",
+   "B": "4-QAM, BPSK đều có sóng mang.",
+   "C": "PSK, QAM, FSK đều là điều chế dải qua."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     208
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     217
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     63
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-gk20231:k2-06": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Băng cơ sở có phổ tập trung quanh tần số 0.",
+  "why_wrong": {
+   "A": "Quanh $nf_0$ không phải là băng cơ sở.",
+   "B": "Dải qua tập trung quanh $\\pm f_0$, không phải mọi bội $nf_0$.",
+   "D": "Đã có C đúng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     165
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     217
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-gk20231:k2-07": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "$s_1=-\\alpha$, $s_2=+\\alpha$: hai tín hiệu ngược dấu nhau, tức đối cực.",
+  "why_wrong": {
+   "A": "Trực giao đòi hỏi tích vô hướng bằng 0; ở đây là $-\\alpha^2$.",
+   "C": "Hai tính chất này không thể cùng xảy ra với tín hiệu khác 0.",
+   "D": "Đã biết chùm tín hiệu nên kết luận được."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     188,
+     189
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     149
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-gk20231:k2-08": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "Xung vuông không tuần hoàn nên phổ là hàm sinc liên tục, trải trên vô số tần số, không đếm được.",
+  "why_wrong": {
+   "A": "Một tần số là phổ của sóng sin thuần.",
+   "B": "Phổ xung vuông không gồm hữu hạn vạch.",
+   "C": "Phổ xung vuông không gồm hữu hạn vạch."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     15
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     164
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-gk20231:k2-11": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Mắt mở rộng nghĩa là SNR cao, ít méo, ít ISI nên xác suất lỗi thấp.",
+  "why_wrong": {
+   "B": "Mắt khép lại mới làm hiệu năng giảm.",
+   "C": "Quan hệ này là một chiều: mở càng lớn càng tốt."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     196
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-gk20231:k2-13": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Tám mức đối xứng qua gốc tạo thành bốn cặp trái dấu: $\\pm\\alpha,\\pm3\\alpha,\\pm5\\alpha,\\pm7\\alpha$.",
+  "why_wrong": {
+   "B": "Tất cả nằm trên một trục nên không có cặp nào trực giao.",
+   "C": "Không có cặp trực giao.",
+   "D": "Đã biết chòm sao nên kết luận được."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     209
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-gk20231:k2-16": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "PAM gắn bit với biên độ. (PAM là băng cơ sở nên chính xác là biên độ xung, không phải \"sóng mang\".)",
+  "why_wrong": {
+   "A": "Tần số là FSK.",
+   "B": "Pha là PSK.",
+   "D": "Cả pha và biên độ là QAM."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     188
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     208
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-gk20231:k2-17": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "FSK (frequency shift keying) gắn bit với tần số sóng mang.",
+  "why_wrong": {
+   "B": "Pha là PSK.",
+   "C": "Biên độ là ASK.",
+   "D": "Cả pha và biên độ là QAM."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     63
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-gk20231:k2-21": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Hiểu \"số lượng sóng mang\" là số mức m: muốn giữ nguyên xác suất lỗi, m càng lớn càng cần $E_b/N_0$ cao (256-PAM cần hơn 2-PAM khoảng 34 dB). Đề diễn đạt mơ hồ nên độ tin cậy trung bình.",
+  "why_wrong": {
+   "B": "Ngược: thêm mức thì các điểm sát nhau hơn, phải tăng năng lượng để bù.",
+   "C": "$E_b=\\frac{(m^2-1)\\alpha^2}{3\\log_2m}$ thay đổi theo m.",
+   "D": "Công thức trên cho thấy $E_b$ tăng theo m khi giữ khoảng cách giữa các điểm."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     215,
+     216
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     81
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-gk20231:k2-22": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "4-ASK có 4 mức như 4-PAM, các điểm gần nhau hơn khi cùng $E_b$ nên lỗi nhiều hơn 2-PAM.",
+  "why_wrong": {
+   "A": "Chỉ giống nhau khi cùng số mức (4-ASK và 4-PAM).",
+   "C": "Ít mức hơn thì chống nhiễu tốt hơn, không phải kém hơn.",
+   "D": "Bài giảng so sánh được theo $E_b/N_0$."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     215
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     217,
+     218
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-exam-gk20231:k2-24": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "4-PAM có $\\eta=2k=4$ bps/Hz, 4-ASK có $\\eta=k=2$ bps/Hz, tức giảm một nửa.",
+  "why_wrong": {
+   "A": "ASK chiếm băng thông gấp đôi nên không bằng nhau.",
+   "C": "Hiệu suất giảm chứ không tăng.",
+   "D": "Ngược chiều."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     211
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     218
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:1.8": {
+  "answer": [
+   "B",
+   "C"
+  ],
+  "why_correct": "Sóng ngắn phản xạ nhiều lần giữa tầng điện li và mặt đất nên đi được rất xa trên mặt đất. Sóng trung cũng bị tầng điện li phản xạ vào ban đêm nên dùng được cho liên lạc mặt đất.",
+  "why_wrong": {
+   "A": "Sóng dài bị vật trên mặt đất hấp thụ mạnh; nó hợp với liên lạc dưới nước.",
+   "D": "Sóng cực ngắn xuyên qua tầng điện li nên hợp với liên lạc vệ tinh, vũ trụ."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     27
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:2.13": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Khai triển được $x[n]=x[0]+n$, nên $E\\{x[n]\\}=E\\{x[0]\\}+n=0+n=n$.",
+  "why_wrong": {
+   "B": "Chỉ $x[0]$ có kỳ vọng 0; mỗi bước lại cộng thêm 1.",
+   "C": "Đếm thiếu một bước: từ $x[0]$ tới $x[n]$ có đúng $n$ lần cộng 1.",
+   "D": "Chỉ đúng khi $n=1$."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     40
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:2.20": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Mỗi $x[n]$ là tổ hợp tuyến tính của $x[0]$ và $x[1]$, hai biến đều có kỳ vọng 0, nên $E\\{x[n]\\}=0$ với mọi $n$.",
+  "why_wrong": {
+   "B": "$x[2]=(x[0]+x[1])/2$ là Gauss nhưng có phương sai $1/2$, không phải 1.",
+   "C": "$V\\{x[2]\\}=\\frac14(1+1)=\\frac12$.",
+   "D": "$x[2]$ chứa $x[1]$: $\\mathrm{Cov}(x[2],x[1])=\\frac12\\ne0$ nên phụ thuộc nhau."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     40
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:3.14": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "$c_1=(1,0,1,0,1,0,0)$ và $c_2=(0,1,0,1,0,1,1)$. Hai từ mã khác nhau ở cả 7 vị trí nên $d_H=7$.",
+  "why_wrong": {
+   "A": "3 là khoảng cách tối thiểu của mã Hamming (7,4), không phải khoảng cách của cặp này.",
+   "B": "Hai thông điệp đã khác nhau ở 4 bit nên khoảng cách không thể nhỏ hơn 4.",
+   "C": "Hai thông điệp đã khác nhau ở 4 bit nên khoảng cách không thể nhỏ hơn 4."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     57,
+     58
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:6.1": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Theo bất đẳng thức Cauchy–Schwarz, SNR tại $t=T$ lớn nhất khi $h(t)$ tỉ lệ với $s^*(T-t)$.",
+  "why_wrong": {
+   "B": "Thiếu phép đảo thời gian; chỉ trùng với A khi $s(t)$ đối xứng quanh $T/2$.",
+   "C": "Bộ lọc $\\delta(t)$ cho tín hiệu đi thẳng qua, không gom năng lượng và không hạn chế nhiễu.",
+   "D": "Hàm hằng chỉ phối hợp với xung chữ nhật."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     108,
+     109
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:6.2": {
+  "answer": [
+   "A",
+   "B",
+   "D"
+  ],
+  "why_correct": "Đầu ra là tích chập với $h(t)=b_j(T-t)$ nên hệ tuyến tính (A). Mẫu tại $t=T$ đúng bằng phép chiếu lên $b_j(t)$ (B). Trong AWGN nó cho SNR lớn nhất tại thời điểm lấy mẫu (D).",
+  "why_wrong": {
+   "C": "Nhiễu không bị loại bỏ; mẫu đầu ra vẫn chứa thành phần nhiễu, chỉ là SNR đạt cực đại."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     108,
+     109
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     117
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:6.3": {
+  "answer": [
+   "B",
+   "C"
+  ],
+  "why_correct": "Đầu ra là tích chập $x\\otimes h$. Đổi biến $\\tau\\to t-\\tau$ biến B thành C, nên hai biểu thức bằng nhau.",
+  "why_wrong": {
+   "A": "Đây chỉ là một con số: giá trị đầu ra tại $t=T$, không phải hàm $y(t)$.",
+   "D": "Tổng hai đối số là $2t$ chứ không phải $t$ nên không phải tích chập."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     108
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:6.4": {
+  "answer": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "why_correct": "Đổi biến cho tính giao hoán; đổi thứ tự tích phân cho tính kết hợp; tích phân tuyến tính cho tính phân phối; tính chất lọc của $\\delta$ cho D. Cả bốn đều đúng.",
+  "why_wrong": {},
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     108
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     120
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:6.5": {
+  "answer": [
+   "A",
+   "B",
+   "D"
+  ],
+  "why_correct": "Bài giảng nêu đủ ba nhược điểm: phải biết chính xác dạng xung, pha, thời điểm truyền; suy giảm khi có nhiễu màu, fading, đa đường; độ phức tạp tính toán cao hơn bộ tích phân.",
+  "why_wrong": {
+   "C": "Ngược với tính chất chính: trong AWGN bộ lọc phối hợp cho SNR cực đại."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     114
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:6.6": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "$h(t)=s(T-t)$ với $T=1$ cho $h(t)=1-t$ trên $[0,1)$.",
+  "why_wrong": {
+   "A": "Là $s(t)$ chưa đảo thời gian.",
+   "C": "Đổi dấu biên độ chứ không đảo thời gian.",
+   "D": "Đảo thời gian nhưng sai dấu; bằng $-s(1-t)$."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     108,
+     109
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:6.7": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "$SNR_{max}=E_s/(N_0/2)=2E_s/N_0$ với $E_s=A^2T$, được $2A^2T/N_0$.",
+  "why_wrong": {
+   "B": "Dùng phương sai nhiễu $N_0$ thay vì $N_0/2$.",
+   "C": "Sai thứ nguyên: năng lượng tỉ lệ thuận với $T$.",
+   "D": "Thừa một thừa số $T$; năng lượng xung là $A^2T$."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     108,
+     109
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:6.8": {
+  "answer": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "why_correct": "Bốn ý mô tả đúng trình tự của bộ thu: chiếu lên $d$ cơ sở bằng bộ nhân và tích phân, quyết định ML, và cấu trúc này tối ưu trong AWGN khi các ký hiệu đồng xác suất.",
+  "why_wrong": {},
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     105,
+     106,
+     107
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:6.9": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Với nhiễu Gauss, hàm hợp lẽ tỉ lệ với $\\exp(-d_E^2(\\mathbf r,s_i)/N_0)$ nên lớn nhất khi khoảng cách Euclid nhỏ nhất.",
+  "why_wrong": {
+   "A": "Bỏ qua tín hiệu thu được; luôn chọn cùng một ký hiệu.",
+   "B": "Bộ thu không biết nhiễu nên không tính được tương quan này.",
+   "D": "Chỉ so biên độ mà không trừ $\\frac12E_{s_i}$ thì sai khi các tín hiệu khác năng lượng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     96,
+     97
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     105
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:6.10": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Bộ thu nhân tín hiệu thu với từng tín hiệu mẫu rồi tích phân trong một chu kỳ; kết quả chính là giá trị tương quan.",
+  "why_wrong": {
+   "B": "Sai số hạng năng lượng: công thức đúng là trừ $\\frac12E_{s_i}$.",
+   "C": "Cần $m$ bộ tương quan (một bộ cho mỗi tín hiệu, $m\\ge d$); $d$ là số bộ lọc của bộ thu dùng bộ lọc phối hợp.",
+   "D": "Số nhánh $m\\ge d$, khi số tín hiệu mẫu lớn thì tốn nhiều tính toán hơn."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     115,
+     116,
+     117
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:6.11": {
+  "answer": [
+   "A",
+   "C",
+   "D"
+  ],
+  "why_correct": "Ký hiệu thứ $n$ nằm trong $[nT,(n+1)T)$ nên cơ sở phải dịch $nT$ (A). Lấy mẫu đúng lúc cần biết tốc độ ký hiệu và pha (C); lệch thời điểm thì giá trị chiếu sai (D).",
+  "why_wrong": {
+   "B": "Phải lấy mẫu ở cuối ký hiệu, tại $t=(n+1)T$, khi bộ lọc đã gom đủ năng lượng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     110,
+     111,
+     112,
+     113
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:6.12": {
+  "answer": [
+   "A",
+   "C",
+   "D"
+  ],
+  "why_correct": "A và C là các nhược điểm bài giảng nêu cho bộ lọc phối hợp; D là kết luận ở mục so sánh các bộ thu.",
+  "why_wrong": {
+   "B": "Vế đầu đúng nhưng vế sau sai: bộ thu tương quan cần $m$ nhánh, trong khi bộ thu dùng cơ sở trực chuẩn chỉ cần $d\\le m$ nhánh."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     114
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     116,
+     117
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:6.13": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "$r_1=\\int_0^T5\\cdot\\frac1{\\sqrt T}\\,dt=5\\sqrt T$.",
+  "why_wrong": {
+   "A": "Không phụ thuộc $T$ và sai biên độ.",
+   "B": "Chỉ đúng nếu $T=\\frac1{10}$; đề không cho giá trị này.",
+   "D": "Quên hệ số chuẩn hóa; chỉ đúng khi $T=1$."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     78
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     105
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:6.14": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Theo định nghĩa, bộ lọc phối hợp là bản đảo thời gian của tín hiệu, trễ $T$: $h(t)=\\rho(T-t)$.",
+  "why_wrong": {
+   "B": "Có thêm hệ số chuẩn hóa $1/\\sqrt T$; hệ số này không làm đổi SNR nhưng không nằm trong định nghĩa cơ bản.",
+   "C": "Không viết phép đảo thời gian; với xung chữ nhật thì trùng B về giá trị nhưng không đúng dạng định nghĩa.",
+   "D": "$P(t)$ không được định nghĩa rõ độ rộng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     108,
+     109
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:6.15": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Tích chập hai xung chữ nhật cùng độ rộng là xung tam giác: tăng $A^2t$ tới đỉnh $A^2T$ tại $t=T$ rồi giảm $A^2(2T-t)$ về 0 tại $2T$.",
+  "why_wrong": {
+   "A": "Không giảm trong $(T,2T]$ và gián đoạn tại $2T$.",
+   "B": "Tại $t=T^+$ bằng 0 nên gián đoạn, sau đó âm.",
+   "D": "Gián đoạn tại $T$ và lại tăng tới $2T$."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     108,
+     109
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:8.1": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "$S(f)=2\\int_0^\\infty e^{-t}\\cos(2\\pi ft)\\,dt=\\dfrac2{1+(2\\pi f)^2}$. Kiểm tra: $S(0)=\\int e^{-|t|}dt=2$.",
+  "why_wrong": {
+   "A": "Cho $S(0)=1/\\pi$, trong khi diện tích dưới $s(t)$ bằng 2.",
+   "C": "Chỉ tính một nửa trục thời gian, $S(0)=1$.",
+   "D": "Cho $S(0)=2\\pi$, sai hệ số."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     148
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:8.2": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "$\\cos(2\\pi f_0t)$ có phổ $\\frac12[\\delta(f-f_0)+\\delta(f+f_0)]$. Nhân với $e^{-j2\\pi f_1t}$ dịch phổ sang trái $f_1$, tức thay $f$ bằng $f+f_1$.",
+  "why_wrong": {
+   "B": "Sai cả hướng dịch lẫn hệ số $\\frac12$.",
+   "C": "Dịch sang phải; đúng cho $e^{+j2\\pi f_1t}$.",
+   "D": "Đúng hướng dịch nhưng thiếu hệ số $\\frac12$ của hàm cosin."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     148
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     154
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:8.3": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "$|S(f)|\\approx\\frac{AT}2[\\mathrm{sinc}(T(f-f_0))+\\mathrm{sinc}(T(f+f_0))]$, PSD $=|S(f)|^2/T$ cho hệ số $A^2T/4$ (bỏ tích chéo khi $f_0\\gg1/T$). Tích phân theo $f$ được $A^2/2$, đúng bằng công suất của cosin.",
+  "why_wrong": {
+   "B": "Tích phân cho công suất $A^2$, gấp đôi thực tế.",
+   "C": "Sai lũy thừa của $T$: tích phân cho $A^2/(2T^2)$.",
+   "D": "Sai lũy thừa của $T$: tích phân cho $A^2/T^2$."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     148
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     154,
+     155
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:8.4": {
+  "answer": [
+   "A",
+   "B",
+   "D"
+  ],
+  "why_correct": "A là quan hệ Wiener–Khinchin. B là định nghĩa nhiễu trắng ($N_0/2$ ở mọi tần số). D: công suất trung bình bằng tích phân PSD theo tần số.",
+  "why_wrong": {
+   "C": "Tích phân PSD cho công suất; tín hiệu dừng rộng có năng lượng vô hạn. Năng lượng tính từ mật độ phổ năng lượng $|S(f)|^2$."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     148,
+     149
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:8.5": {
+  "answer": [
+   "B",
+   "D"
+  ],
+  "why_correct": "Gray yêu cầu hai nhãn kề nhau khác đúng 1 bit. D là mã Gray phản xạ chuẩn. B là chính mã D viết ngược thứ tự bit nên vẫn thỏa mãn.",
+  "why_wrong": {
+   "A": "Gán nhãn tự nhiên: 0001 và 0010 khác nhau 2 bit.",
+   "C": "0000 và 0011 đã khác nhau 2 bit."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     147
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:8.6": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "$E_s=\\frac{4\\cdot2\\alpha^2+4\\cdot\\alpha^2}8=1{,}5\\alpha^2$, $E_b=E_s/3=\\alpha^2/2$. Mỗi điểm có 2 láng giềng ở $d_{min}=\\alpha$. $P_s\\approx\\frac12\\cdot2\\,\\mathrm{erfc}\\sqrt{\\frac{\\alpha^2}{4N_0}}=\\mathrm{erfc}\\sqrt{\\frac{E_b}{2N_0}}$.",
+  "why_wrong": {
+   "A": "Chỉ tính 1 láng giềng gần nhất.",
+   "B": "Tính 4 láng giềng; chùm này thiếu tâm nên mỗi điểm chỉ có 2.",
+   "D": "Sai đối số: $d_{min}^2/4=\\alpha^2/4=E_b/2$ chứ không phải $E_b$."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     145,
+     146
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:8.7": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Đối cực: $\\frac12\\mathrm{erfc}\\sqrt{E_b/N_0}$; trực giao: $\\frac12\\mathrm{erfc}\\sqrt{E_b/2N_0}$. Để bằng nhau, hệ trực giao cần $E_b/N_0$ gấp 2, tức 3 dB.",
+  "why_wrong": {
+   "A": "Ngược lại: cùng $E_b/N_0$ thì hệ trực giao có BER lớn hơn.",
+   "C": "Khoảng cách hai điểm khác nhau ($2\\sqrt{E_b}$ và $\\sqrt{2E_b}$) nên BER khác nhau.",
+   "D": "Ngược chiều: hệ trực giao cần công suất gấp đôi."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     142,
+     143,
+     144
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:8.8": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Ký hiệu độc lập, kỳ vọng 0 nên phổ chỉ còn thành phần liên tục $\\sigma_a^2|P(f)|^2/T$: năng lượng mỗi xung chia cho chu kỳ $T$.",
+  "why_wrong": {
+   "B": "Nhân với $T$ thay vì chia; sai thứ nguyên.",
+   "C": "$P(f)$ có thể phức hoặc âm, PSD phải thực và không âm.",
+   "D": "Sai cả lũy thừa của $T$ lẫn $P(f)$."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     149,
+     150,
+     151,
+     152
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:8.9": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Lỗi thường gặp nhất là nhầm sang ký hiệu lân cận; nhãn Gray làm lỗi đó chỉ gây sai 1 bit nên $BER\\approx SER/k$.",
+  "why_wrong": {
+   "B": "Nhãn chỉ là cách đặt tên bit, vị trí các điểm không đổi.",
+   "C": "Phổ do dạng xung và thống kê ký hiệu quyết định.",
+   "D": "Bộ lọc phối hợp phụ thuộc dạng xung, không phụ thuộc nhãn."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     147
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:8.10": {
+  "answer": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "why_correct": "Hai điểm kề cách nhau $2A$; mỗi điểm có 2 láng giềng, mỗi láng giềng khác 1 bit nên $A_{min}=2$, $w_{min}=2$. $P_b\\approx\\frac12\\cdot\\frac{w_{min}}k\\mathrm{erfc}\\sqrt{\\frac{(2A)^2}{4N_0}}=\\frac12\\mathrm{erfc}\\frac A{\\sqrt{N_0}}$. Cả bốn đều đúng.",
+  "why_wrong": {},
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     145,
+     146,
+     147
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:8.11": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Nhãn mới theo vòng: 00, 01, 10, 11. Khoảng cách Hamming các cặp kề: 1, 2, 1, 2, nên mỗi điểm có tổng $w_{min}=3$. $P_b\\approx\\frac12\\cdot\\frac32\\,\\mathrm{erfc}\\frac A{\\sqrt{N_0}}=\\frac34\\mathrm{erfc}\\frac A{\\sqrt{N_0}}$.",
+  "why_wrong": {
+   "B": "Là BER của nhãn Gray, khi $w_{min}=2$.",
+   "C": "Ứng với $w_{min}=2{,}5$, không khớp nhãn mới.",
+   "D": "Ứng với $w_{min}=3{,}5$, không khớp nhãn mới."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     145,
+     146,
+     147
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:9.1": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "ISI viết tắt của Intersymbol Interference: nhiễu giữa các ký hiệu liên tiếp.",
+  "why_wrong": {
+   "A": "Sai thuật ngữ: chữ S là \"symbol\".",
+   "C": "Sai thuật ngữ: nhiễu xảy ra giữa các ký hiệu của cùng một tín hiệu.",
+   "D": "Nhiễu giữa các hệ thống là hiện tượng khác."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     163
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     168
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:9.2": {
+  "answer": [
+   "A",
+   "C"
+  ],
+  "why_correct": "Bộ lọc không phù hợp làm đáp ứng tổng thể $x(t)$ khác 0 tại các thời điểm lấy mẫu khác. Truyền quá nhanh ($R>2B$) khiến không thể thỏa mãn tiêu chuẩn Nyquist.",
+  "why_wrong": {
+   "B": "Tần số sóng mang cao hay thấp chỉ dịch phổ, không tạo ISI.",
+   "D": "Biên độ chỉ nhân hệ số lên mọi mẫu, tỉ lệ ISI không đổi."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     168,
+     169,
+     170
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     176,
+     177
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:9.3": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "RRC đặc trưng bởi hệ số $\\frac{4\\alpha}{\\pi\\sqrt T}$ và mẫu số $1-(4\\alpha t/T)^2$; chỉ A có dạng này.",
+  "why_wrong": {
+   "B": "Là bộ lọc raised cosine (RC), tức tích của RRC phát và RRC thu.",
+   "C": "Mẫu số phải chứa $4\\alpha t/T$, không phải $2\\alpha t/T$.",
+   "D": "Chỉ là hàm sinc có băng thông rộng hơn, không có số hạng cosin của vùng chuyển tiếp."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     181
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:9.4": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Điều kiện là $x(0)=1$ và $x(iT)=0$ với $i\\ne0$, nên mẫu của một ký hiệu không chứa phần của ký hiệu khác.",
+  "why_wrong": {
+   "A": "Nói về giới hạn phổ khi lấy mẫu, không phải điều kiện ISI trong miền thời gian.",
+   "C": "Lẫn với định lý lấy mẫu, lại so sánh chu kỳ với tần số.",
+   "D": "Phổ phẳng không bắt buộc; raised cosine không phẳng ở vùng chuyển tiếp mà vẫn thỏa mãn."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     173
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:9.5": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Biến đổi Fourier ngược của phổ chữ nhật bằng 1 trên $[-f_0,f_0]$ là $\\int_{-f_0}^{f_0}e^{j2\\pi ft}df=\\frac{\\sin(2\\pi f_0t)}{\\pi t}$, tại $t=0$ bằng $2f_0$.",
+  "why_wrong": {
+   "A": "Hàm mũ phức ứng với một vạch phổ, không phải bộ lọc thông thấp.",
+   "B": "Chỉ là trường hợp riêng $f_0=\\frac12$ Hz.",
+   "D": "Không phải đáp ứng của bộ lọc giới hạn băng; tín hiệu giới hạn băng phải kéo dài vô hạn."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     176,
+     177
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:9.6": {
+  "answer": [
+   "A",
+   "D"
+  ],
+  "why_correct": "Hàm sinc trải từ $-\\infty$ đến $+\\infty$ nên bộ lọc phi nhân quả (A). Nhìn ở miền tần số, đó là sườn cắt thẳng đứng mà linh kiện thực không tạo được (D).",
+  "why_wrong": {
+   "B": "Ngược lại: đáp ứng khác 0 khi $t<0$ nên phi nhân quả.",
+   "C": "Băng thông có thể chọn tùy ý, không phải nguyên nhân."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     177,
+     178
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:9.7": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "−3 dB ứng với một nửa công suất, tức biên độ còn $1/\\sqrt2\\approx0{,}707$ giá trị cực đại.",
+  "why_wrong": {
+   "A": "Đáp ứng bằng 0 ứng với $-\\infty$ dB.",
+   "B": "Tần số cắt là đặc tính của bộ lọc, không phải của tín hiệu vào.",
+   "C": "Công suất còn một nửa chứ không phải bằng 0."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     190,
+     191
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:9.8": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "RRC ở phát kết hợp RRC ở thu tạo thành raised cosine, thỏa mãn tiêu chuẩn Nyquist nên triệt ISI.",
+  "why_wrong": {
+   "A": "Đây là tác dụng chung của mọi bộ lọc thông thấp, không phải mục đích của RRC.",
+   "C": "Bộ lọc không khuếch đại phần tần số thấp.",
+   "D": "Nhiễu nằm trong băng thông tín hiệu vẫn đi qua."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     181,
+     182
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:9.9": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "Các bản sao phổ cách nhau $1/T$; muốn tổng bằng hằng số thì phổ phải phủ ít nhất tới $\\frac1{2T}$. Tại đúng $\\frac1{2T}$, phổ chữ nhật thỏa mãn.",
+  "why_wrong": {
+   "A": "Nhỏ hơn $\\frac1{2T}$ nên giữa các bản sao có khoảng trống, tổng không thể là hằng số.",
+   "B": "Nhỏ hơn $\\frac1{2T}$, cùng lý do như A.",
+   "C": "Là trường hợp tổng quát của A và B; luôn có ISI."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     174,
+     175,
+     176,
+     177
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:9.10": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Biến đổi điều kiện $x(iT)=\\delta[i]$ sang miền tần số cho $\\sum_nX(f-\\frac nT)=T$.",
+  "why_wrong": {
+   "B": "Đủ nhưng không cần: raised cosine không phải chữ nhật mà vẫn thỏa mãn.",
+   "C": "Không bắt buộc; raised cosine với $\\alpha>0$ có phổ vượt $\\frac1{2T}$.",
+   "D": "Điều kiện là từng mẫu khác tâm bằng 0, không phải chỉ tổng bằng 1."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     173,
+     174
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:9.11": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "$B=\\frac{1+\\alpha}{2T}=\\frac R2(1+\\alpha)=1\\cdot1{,}25=1{,}25$ MHz.",
+  "why_wrong": {
+   "A": "Là $R/2$, trường hợp lý tưởng $\\alpha=0$.",
+   "C": "Là $R$, ứng với $\\alpha=1$.",
+   "D": "Cộng $R+\\alpha$, không đúng công thức."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     178,
+     179
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     194
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:9.12": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Tích hai RRC là raised cosine nên không có ISI; đồng thời bộ lọc thu trùng dạng xung phát (đối xứng) nên chính là bộ lọc phối hợp.",
+  "why_wrong": {
+   "A": "Phía thu phải thêm một bộ lọc, không giảm tính toán.",
+   "B": "Khôi phục sóng mang là việc của khối đồng bộ, không do cách chia bộ lọc.",
+   "D": "Bộ lọc tuyến tính cố định không thể loại bỏ hoàn toàn nhiễu màu."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     179,
+     180,
+     181
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:9.13": {
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "why_correct": "Raised cosine có $x(iT)=0$ với mọi $\\alpha\\in[0,1]$ (A). $y(t)$ là tam giác đỉnh tại $T$, bằng 0 tại 0 và $2T$ nên các mẫu lân cận bằng 0 (B). $|x(t)|^2=A^2$ không đổi nên công suất trung bình bằng $A^2$ (C).",
+  "why_wrong": {
+   "D": "Biên độ không đổi trên toàn trục thời gian nên năng lượng vô hạn; đây là tín hiệu công suất."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     178
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     173
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     36,
+     37,
+     38,
+     39
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:9.14": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "Phổ $X(f)=T$ trên $|f|\\le\\frac1{2T}$ nên băng thông băng cơ sở một phía là $\\frac1{2T}=\\frac R2$.",
+  "why_wrong": {
+   "A": "Là băng thông của raised cosine với hệ số cuốn $\\alpha$.",
+   "B": "Là băng thông raised cosine ở thông dải.",
+   "C": "Là băng thông lý tưởng ở thông dải, hoặc độ rộng hai phía."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     176,
+     177
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:10.1": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Mọi tín hiệu m-PAM đều là bội của cùng một xung $p(t)$ nên chỉ cần một véc-tơ cơ sở.",
+  "why_wrong": {
+   "B": "Hai chiều là của m-PSK ($m>2$) và QAM.",
+   "C": "Số chiều không tăng theo $m$; các mức chỉ khác nhau hệ số.",
+   "D": "Số chiều không tăng theo $m$; các mức chỉ khác nhau hệ số."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     208
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:10.2": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Jitter là sai lệch về thời điểm; trên biểu đồ mắt nó làm mắt hẹp lại theo phương ngang.",
+  "why_wrong": {
+   "A": "Đó là nhiễu hoặc điều chế biên độ.",
+   "C": "Pha tuyến tính chỉ gây trễ không đổi, không phải dao động ngẫu nhiên.",
+   "D": "Đó là suy hao đường truyền."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     196
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:10.3": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Tín hiệu có dạng $s(t)=\\sum_na[n]\\,p(t-nT)$ (nhân thêm $\\cos2\\pi f_0t$ nếu thông dải), tuyến tính theo $a[n]$.",
+  "why_wrong": {
+   "B": "Là FSK, một điều chế phi tuyến.",
+   "C": "Biên độ không đổi là đặc điểm của điều chế góc, không phải định nghĩa tuyến tính.",
+   "D": "PAM, ASK, PSK đều là điều chế số tuyến tính."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     216,
+     217
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:10.4": {
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "why_correct": "PAM và ASK viết được thành $\\sum a[n]p(t-nT)$; PSK cũng vậy với ký hiệu phức (hai nhánh I/Q).",
+  "why_wrong": {
+   "D": "FSK đổi tần số theo dữ liệu nên tín hiệu không tuyến tính theo ký hiệu."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     216,
+     217
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     235
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:10.5": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Phổ tín hiệu tập trung quanh 0 Hz, ví dụ m-PAM và các mã đường truyền NRZ, RZ.",
+  "why_wrong": {
+   "A": "Là điều chế thông dải.",
+   "B": "Là PSK, một điều chế thông dải.",
+   "D": "PAM và mã đường truyền là tín hiệu số ở băng cơ sở."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     188
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     218
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:10.6": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "Số mắt chồng theo chiều dọc cho biết số mức điều chế; độ nhòe ngang cho biết jitter; độ mở dọc cho biết SNR. Cả A, B, C đều đúng.",
+  "why_wrong": {
+   "A": "Đúng nhưng chưa đủ.",
+   "B": "Đúng nhưng chưa đủ.",
+   "C": "Đúng nhưng chưa đủ."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     195,
+     196,
+     197
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     213
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:10.7": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Mắt mở rộng cả dọc lẫn ngang nghĩa là các mẫu tách xa ngưỡng và lệch thời điểm một chút vẫn quyết định đúng.",
+  "why_wrong": {
+   "A": "Độ mở là khoảng cách giữa các mức sau khi trừ nhiễu và ISI, không phải biên độ trung bình.",
+   "C": "Lệch thời điểm lấy mẫu là vấn đề của bộ thu; mắt mở to lại chịu được lệch tốt hơn.",
+   "D": "Nhiễu pha làm mắt khép lại."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     195,
+     196
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:10.8": {
+  "answer": [
+   "A",
+   "D"
+  ],
+  "why_correct": "Bài giảng nêu đúng hai lý do này: kém chống chịu nhiễu biên độ và fading; hiệu quả sử dụng phổ thấp hơn m-PAM ($k$ so với $2k$ bps/Hz) và kém m-QAM.",
+  "why_wrong": {
+   "B": "m-ASK cần băng thông $R(1+\\alpha)$, bằng m-PSK và m-QAM cùng tốc độ ký hiệu.",
+   "C": "m-ASK là điều chế số và vẫn dùng trong các hệ thống đơn giản."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     218
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:10.9": {
+  "answer": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "why_correct": "Bốn yếu tố đều đọc được từ biểu đồ mắt: méo đỉnh, dự trữ nhiễu, méo điểm qua không, độ mở dọc và ngang.",
+  "why_wrong": {},
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     195,
+     196
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:10.10": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "$B=\\frac R2(1+\\alpha)$ nên $R=\\frac{2B}{1+\\alpha}$. Với $k=2$: $R_b=2R=\\frac{4B}{1+\\alpha}$, $\\eta=\\frac4{1+\\alpha}$.",
+  "why_wrong": {
+   "A": "Là kết quả của 2-PAM ($k=1$).",
+   "C": "Hệ số cuốn làm giảm chứ không tăng tốc độ.",
+   "D": "Thiếu cả hệ số 2 của băng cơ sở lẫn $k=2$."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     194
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     210
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     215
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:10.11": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Độ mở đứng là khoảng cách giữa các mức tại thời điểm lấy mẫu, tức dự trữ chống nhiễu.",
+  "why_wrong": {
+   "A": "Do độ mở ngang thể hiện.",
+   "B": "Do độ dốc của các đường chuyển mức thể hiện.",
+   "D": "Do độ nhòe quanh điểm qua không thể hiện."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     195,
+     196
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:10.12": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "$\\eta_{id}=2k$ tăng theo $k=\\log_2m$, nhưng với cùng $E_b$ các mức nằm gần nhau hơn nên xác suất lỗi tăng.",
+  "why_wrong": {
+   "A": "Không thể được cả hai: khoảng cách tối thiểu giảm khi $m$ tăng.",
+   "B": "Sai cả hai chiều.",
+   "D": "Sai cả hai vế."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     215
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:10.13": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "$\\eta=\\frac{R_b}B=\\frac{kR}{\\frac R2(1+\\alpha)}=\\frac{2k}{1+\\alpha}$.",
+  "why_wrong": {
+   "A": "Chỉ đúng với bộ lọc lý tưởng $\\alpha=0$.",
+   "B": "Là công thức cho điều chế thông dải (m-ASK, m-PSK).",
+   "D": "Đặt hệ số 2 xuống mẫu, sai băng thông cơ sở."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     210
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     215
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:10.14": {
+  "answer": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "why_correct": "Mỗi tín hiệu có $|s|=\\frac12$ trên 4 giây nên $E=\\frac14\\cdot4=1$. Tích của từng cặp có hai giây dương và hai giây âm nên tích phân bằng 0, tức trực giao từng đôi. Cả bốn đều đúng.",
+  "why_wrong": {},
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     73
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     79
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:10.15": {
+  "answer": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "why_correct": "Cả hai dãy nhãn A và D đều có hai nhãn kề khác 1 bit. Hai điểm rìa có 1 biên, hai điểm giữa có 2 biên: $P_s=\\frac{1+2+2+1}4\\cdot\\frac12\\mathrm{erfc}\\frac\\alpha{\\sqrt{N_0}}=\\frac34\\mathrm{erfc}\\frac\\alpha{\\sqrt{N_0}}$. Nhãn Gray cho $P_b\\approx P_s/2$.",
+  "why_wrong": {},
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     147
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     213,
+     214
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:11.1": {
+  "answer": [
+   "A",
+   "B",
+   "D"
+  ],
+  "why_correct": "m-PSK cần $m$ điểm cách đều trên một đường tròn, pha ban đầu tùy ý. A là 8-PSK, B là 16-PSK. D gồm $\\pm1\\pm j$: bốn điểm cùng bán kính $\\sqrt2$ cách nhau 90°, tức 4-PSK.",
+  "why_wrong": {
+   "C": "Pha không phụ thuộc $k$ nên cả 8 \"tín hiệu\" trùng một điểm, không mang thông tin."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     252,
+     253
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:11.2": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "BPSK có $m=2$ pha (0 và $\\pi$) nên $k=\\log_22=1$ bit.",
+  "why_wrong": {
+   "A": "Là 4-PSK.",
+   "C": "Là 256 mức.",
+   "D": "Là 16 mức, ví dụ 16-PSK."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     225
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:11.3": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Điều chế biến dữ liệu thành dạng sóng phù hợp với kênh truyền, nhờ đó thông tin đi xa được; đây là mục đích tổng quát nhất trong bốn phương án.",
+  "why_wrong": {
+   "A": "Là lợi ích của việc chia tần số giữa nhiều tín hiệu, một ứng dụng cụ thể.",
+   "C": "Là lợi ích của việc đưa tín hiệu lên tần số cao, chỉ đúng cho kênh vô tuyến.",
+   "D": "Điều chế không nhằm giảm băng thông; chuyển lên thông dải còn làm băng thông gấp đôi băng cơ sở."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     16,
+     17
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:11.4": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Thông tin nằm ở pha của sóng mang $f_0$, phổ tập trung quanh $\\pm f_0$ nên là điều chế thông dải.",
+  "why_wrong": {
+   "A": "Không có loại điều chế này trong bài giảng; phổ PSK bị giới hạn cả hai phía quanh $f_0$.",
+   "C": "Thông thấp (băng cơ sở) là m-PAM.",
+   "D": "Chặn dải là loại bộ lọc, không phải điều chế."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     225
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     252
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:11.5": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Bài giảng dùng cơ sở trực chuẩn: các tín hiệu trực giao, năng lượng đơn vị và sinh ra toàn bộ không gian tín hiệu.",
+  "why_wrong": {
+   "A": "Bỏ bớt một tín hiệu cơ sở thì không gian sinh ra có số chiều nhỏ hơn.",
+   "C": "Trực giao là yêu cầu bắt buộc của cơ sở trực chuẩn.",
+   "D": "Phương án B đúng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     73
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     77
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:11.6": {
+  "answer": [
+   "A",
+   "C",
+   "D"
+  ],
+  "why_correct": "Gram–Schmidt bắt đầu từ véc-tơ đầu tiên nên đổi thứ tự nói chung cho cơ sở khác (A). Luôn có thể đặt $\\langle e_i,e_j\\rangle=\\delta_{ij}$ để cơ sở cho trước thành trực chuẩn (C). Luôn có ma trận khả nghịch đưa cơ sở này sang cơ sở trực chuẩn (D).",
+  "why_wrong": {
+   "B": "Ngược với A: chỉ đúng trong trường hợp tập đã trực giao."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     74,
+     75,
+     76
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:11.7": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Các điểm nằm sát nhau hơn trên đường tròn ($d_{min}=2\\sqrt{E_s}\\sin(\\pi/m)$ giảm) nên dễ nhầm hơn.",
+  "why_wrong": {
+   "B": "Ngược chiều: khoảng cách tối thiểu giảm chứ không tăng.",
+   "C": "Chỉ có BER của 2-PSK và 4-PSK bằng nhau; từ $m=8$ trở đi lỗi tăng.",
+   "D": "Có công thức tiệm cận cho mọi $m$ nên xác định được."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     259
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:11.8": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "$d_{min}=2\\sqrt{E_b}$, mỗi điểm có 2 láng giềng: $P_s\\approx\\frac12\\cdot2\\,\\mathrm{erfc}\\sqrt{\\frac{4E_b}{4N_0}}=\\mathrm{erfc}\\sqrt{\\frac{E_b}{N_0}}$.",
+  "why_wrong": {
+   "A": "Sai cả hệ số lẫn đối số.",
+   "B": "Sai cả hệ số lẫn đối số.",
+   "C": "Là xác suất lỗi bit với nhãn Gray, không phải lỗi ký hiệu."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     145,
+     146
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     249,
+     250
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:11.9": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "m-PSK chỉ đổi pha, giữ nguyên biên độ, nên các điểm cách đều nhau trên đường tròn bán kính $\\sqrt{E_s}$.",
+  "why_wrong": {
+   "A": "Là m-PAM hoặc m-ASK.",
+   "B": "Là m-QAM.",
+   "D": "Là điều chế biên độ với mức không âm."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     252,
+     253
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:11.10": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "$\\eta_{id}=k$ tăng, còn $k\\sin^2(\\pi/m)$ giảm từ 4-PSK trở đi nên BER tăng ở cùng $E_b/N_0$.",
+  "why_wrong": {
+   "A": "Sai cả hai chiều.",
+   "C": "Vế sau sai: các điểm gần nhau hơn nên BER tăng.",
+   "D": "Cả hai đại lượng đều đổi theo $m$."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     259,
+     260
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:11.11": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Điều chế thông dải có $B_{id}=R$ nên $\\eta_{id}=R_b/R=k=\\log_24=2$ bps/Hz.",
+  "why_wrong": {
+   "A": "Là 2-PSK.",
+   "C": "Là 4-PAM ở băng cơ sở ($2k$) hoặc 16-PSK.",
+   "D": "Không ứng với điều kiện lý tưởng của sơ đồ nào ở đây."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     218
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     258
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:11.12": {
+  "answer": [
+   "A",
+   "C"
+  ],
+  "why_correct": "$E=\\frac{10^2T}2=50T$ cho cả hai tín hiệu (C). Chuẩn hóa $s_1$ được $b(t)=\\frac{s_1(t)}{\\sqrt{50T}}$ (A).",
+  "why_wrong": {
+   "B": "Quên hệ số $\\frac12$ của $\\cos^2$.",
+   "D": "Với phương sai $\\sigma^2=2N_0$: $P_s=\\frac12\\mathrm{erfc}\\frac{\\sqrt{50T}}{\\sqrt2\\,\\sigma}=\\frac12\\mathrm{erfc}\\sqrt{\\frac{50T}{4N_0}}$."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     74
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     79
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     131
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-lec:11.13": {
+  "answer": [
+   "A",
+   "C"
+  ],
+  "why_correct": "Cả bốn điểm đều có $\\alpha_1^2+\\beta_1^2$ (A). Lỗi trên hai trục độc lập với $p_1=\\frac12\\mathrm{erfc}\\sqrt{\\alpha_1^2/N_0}$, $p_2=\\frac12\\mathrm{erfc}\\sqrt{\\beta_1^2/N_0}$, nên $P_s=1-(1-p_1)(1-p_2)=p_1+p_2-p_1p_2$ (C).",
+  "why_wrong": {
+   "B": "Hệ số $\\frac12$ thừa: đây là năng lượng mỗi bit $E_b$.",
+   "D": "Bỏ số hạng $p_1p_2$; chỉ là xấp xỉ khi nhiễu nhỏ."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     79
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     249,
+     250
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-ontap:I.1": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Với hệ tuyến tính bất biến, $y(t)=x(t)\\otimes h(t)$.",
+  "why_wrong": {
+   "A": "Không có quan hệ nghịch đảo giữa đầu vào và đầu ra.",
+   "B": "Thông dải là loại bộ lọc, không phải phép toán.",
+   "D": "Biến đổi Fourier đổi một tín hiệu sang miền tần số; ở miền đó quan hệ vào/ra là phép nhân $Y=XH$."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     108
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-ontap:I.2": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Nhiễu trắng có mật độ phổ $N_0/2$ như nhau ở mọi tần số.",
+  "why_wrong": {
+   "A": "Thay đổi theo tần số là nhiễu màu.",
+   "C": "Mật độ phổ là đặc trưng thống kê, không theo từng giá trị biên độ.",
+   "D": "Công suất nhiễu $N=N_0B$ mới phụ thuộc băng thông, mật độ phổ thì không."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     72
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     160
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-ontap:I.3": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "$|x(t)|^2=A^2$ không đổi nên công suất trung bình là $A^2$, năng lượng vô hạn.",
+  "why_wrong": {
+   "A": "Năng lượng vô hạn vì tín hiệu kéo dài mãi.",
+   "C": "Không phải tín hiệu năng lượng; $0{,}5A^2$ là công suất của cosin thực.",
+   "D": "Tín hiệu tuần hoàn với chu kỳ $1/f_0$; hơn nữa tính tuần hoàn không phải điều kiện của tín hiệu công suất."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     36,
+     37,
+     38,
+     39
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-ontap:I.4": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Tích hai biến Gauss độc lập không còn là Gauss. $V(X)=E\\{X_1^2X_2^2\\}=E\\{X_1^2\\}E\\{X_2^2\\}=\\sigma_1^2\\sigma_2^2$ (kỳ vọng bằng 0).",
+  "why_wrong": {
+   "A": "Đúng cho tổng $X_1+X_2$, không phải tích.",
+   "B": "Phương sai của tích là tích hai phương sai, không phải tổng.",
+   "D": "Phương sai đúng nhưng phân phối không phải Gauss."
+  },
+  "lecture_refs": [],
+  "ref_note": "Bài giảng chỉ xét tổng hai biến Gauss; tính trực tiếp từ định nghĩa phương sai",
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-ontap:I.5": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "8-PAM có $k=3$ nên tốc độ ký hiệu $R=M/3$. Trong bốn phương án chỉ D ứng với $k=3$ (lấy $B=R$).",
+  "why_wrong": {
+   "A": "Ứng với 1 bit mỗi ký hiệu.",
+   "B": "Ứng với 2 bit mỗi ký hiệu.",
+   "C": "Băng thông không thể tăng khi mỗi ký hiệu mang nhiều bit hơn."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     194
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     208,
+     209,
+     210
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-ontap:I.6": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "BPSK là 2-PSK: dữ liệu quyết định pha sóng mang là 0 hay $\\pi$.",
+  "why_wrong": {
+   "A": "Chùm tín hiệu giống 2-PAM (đối cực, một chiều) nhưng PAM là điều chế băng cơ sở, còn BPSK là thông dải.",
+   "B": "PAM không có sóng mang.",
+   "D": "Phương án C đúng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     225
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-ontap:I.7": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Phổ m-PAM tập trung quanh 0 Hz (băng cơ sở) nên là điều chế thông thấp.",
+  "why_wrong": {
+   "A": "Cấm dải là loại bộ lọc.",
+   "B": "Thông dải là m-ASK, m-PSK, có sóng mang.",
+   "D": "Phổ nằm ở tần số thấp, không phải cao."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     188
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     218
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-ontap:I.8": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "$\\eta_{id}=2k$ tăng theo $m$; để giữ nguyên xác suất lỗi thì $E_b/N_0$ cần thiết cũng tăng theo $m$.",
+  "why_wrong": {
+   "A": "Vế đầu đúng; SNR cần thiết tăng chứ không giảm.",
+   "B": "Hiệu quả sử dụng phổ tăng theo $m$.",
+   "D": "Hiệu quả sử dụng phổ tăng theo $m$."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     215
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-ontap:I.10": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Phổ m-PSK tập trung quanh tần số sóng mang $f_0$.",
+  "why_wrong": {
+   "A": "Phổ bị giới hạn cả hai phía quanh $f_0$.",
+   "C": "Chặn dải là loại bộ lọc.",
+   "D": "Thông thấp là m-PAM."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     225
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     252
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-ontap:I.13": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Nhiều điểm hơn trên cùng một đường tròn nên mỗi vùng quyết định hẹp lại, nhiễu dễ đẩy điểm thu sang vùng khác.",
+  "why_wrong": {
+   "B": "Nhiễu nhiệt do nhiệt độ và băng thông quyết định, không phụ thuộc $m$.",
+   "C": "ML vẫn tối ưu với mọi $m$ khi các ký hiệu đồng xác suất.",
+   "D": "Phương án A đúng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     99
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     259
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-ontap:I.14": {
+  "answer": [],
+  "why_correct": "16-PSK có $k=4$ nên $R=M/4$; thông dải với RRC: $B=R(1+\\alpha)=M(1+\\alpha)/4$ kHz. Không phương án nào khớp.",
+  "why_wrong": {
+   "A": "Ứng với 1 bit mỗi ký hiệu (2-PSK).",
+   "B": "Không ứng với số bit nguyên nào.",
+   "C": "Lớn gấp 8 lần giá trị đúng.",
+   "D": "Ứng với 4-PSK ($k=2$)."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     258
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     218
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": true
+ },
+ "ce-ontap:I.15": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "$d_{min}=2\\sqrt{E_s}\\sin(\\pi/m)$ giảm khi $m$ tăng nên xác suất lỗi tăng.",
+  "why_wrong": {
+   "A": "Chiều thay đổi xác định được: tăng.",
+   "B": "Ngược chiều.",
+   "D": "Phương án C đúng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     259
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-ontap:I.16": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Phép chiếu là phép tuyến tính (tích phân); biến đổi tuyến tính của quá trình Gauss vẫn là Gauss.",
+  "why_wrong": {
+   "A": "Không có phép tuyến tính nào biến Gauss thành phân phối đều.",
+   "B": "Phân phối mũ xuất hiện khi lấy bình phương biên độ, không phải khi chiếu.",
+   "D": "Phương án C đúng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     88,
+     89,
+     90
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-ontap:I.17": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Trong ngữ cảnh lấy mẫu, đây là tần số lấy mẫu tối thiểu $f_s=2f_{max}$ để khôi phục được tín hiệu.",
+  "why_wrong": {
+   "A": "Tần số góc là $\\omega=2\\pi f$, khái niệm khác."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     15
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     33
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-ontap:I.18": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Lý tưởng: $B=\\frac R2$; với RRC: $B=\\frac R2(1+\\alpha)$.",
+  "why_wrong": {
+   "B": "Ngược chiều.",
+   "C": "Chỉ đúng khi $\\alpha=0$.",
+   "D": "Băng thông tăng chứ không giảm."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     194
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     178,
+     179
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-ontap:I.19": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "2-FSK (trực giao) cần $E_b/N_0$ gấp 2 lần (3 dB) so với 2-PSK (đối cực) để đạt cùng xác suất lỗi.",
+  "why_wrong": {
+   "A": "Bằng nhau là sai: đối số erfc khác nhau hệ số 2.",
+   "B": "Không có nghĩa trong so sánh tỉ số.",
+   "D": "3 là số dB, không phải số lần."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     142,
+     143,
+     144
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-ontap:I.20": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Lấy mẫu với chu kỳ $T$ làm phổ lặp lại mỗi $\\frac1T$; $x(0)=1$ và $x(iT)=0$ tương đương tổng bằng $T$.",
+  "why_wrong": {
+   "B": "Khoảng dịch phải là $\\frac1T$, không phải $\\frac2T$.",
+   "C": "Tổng $0{,}5T$ ứng với $x(0)=0{,}5$, sai chuẩn hóa.",
+   "D": "Khoảng dịch $\\frac1{2T}$ ứng với lấy mẫu mỗi $2T$."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     173,
+     174
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-ontap:I.21": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Khi $f_s<2f_{max}$, các bản sao của phổ đè lên nhau nên không khôi phục đúng tín hiệu.",
+  "why_wrong": {
+   "A": "Không phải thuật ngữ của hiện tượng này.",
+   "B": "Biên độ sai là hệ quả của chồng phổ, không phải bản chất.",
+   "D": "Hiện tượng được định nghĩa ở phổ, không phải ở pha."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     33
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-ontap:I.22": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Hiểu là tổng $X=X_1+X_2$: tổng hai biến Gauss độc lập vẫn là Gauss, phương sai cộng lại $\\sigma_1^2+\\sigma_2^2$.",
+  "why_wrong": {
+   "A": "Phương sai của tổng là tổng, không phải giá trị lớn nhất.",
+   "C": "Tổng hai biến Gauss độc lập vẫn là Gauss; phương sai cũng không phải giá trị nhỏ nhất.",
+   "D": "Phương sai không phải giá trị nhỏ nhất."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     100
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     43
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-bt01:13": {
+  "answer": [
+   "B",
+   "C",
+   "D"
+  ],
+  "why_correct": "Cả ba có $\\int|x|^2dt$ hữu hạn: B bị chặn bởi $\\int e^{-4|t|}dt=\\frac12$; C cho $\\int\\frac{dt}{(1+t^2)^2}=\\frac\\pi2$; D cho $\\int t^2e^{-2t^2}dt=\\frac{\\sqrt{2\\pi}}8$.",
+  "why_wrong": {
+   "A": "Dao động mãi với $t>0$: năng lượng vô hạn, công suất $\\frac14$, là tín hiệu công suất.",
+   "E": "Năng lượng vô hạn, công suất $\\frac12$, là tín hiệu công suất.",
+   "F": "Tăng vô hạn khi $t\\to-\\infty$ nên không là tín hiệu năng lượng, cũng không là tín hiệu công suất."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     36,
+     37,
+     38,
+     39
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c1:01": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Viễn thông ghép hai yếu tố \"khoảng cách\" và \"giao tiếp\": trao đổi thông tin giữa các điểm ở xa nhau nhờ phương tiện kỹ thuật.",
+  "why_wrong": {
+   "A": "Đây là khái niệm truyền thông (giao tiếp) nói chung, thiếu yếu tố khoảng cách và phương tiện kỹ thuật.",
+   "B": "Câu quảng bá về trải nghiệm số, không phải định nghĩa viễn thông.",
+   "D": "Mã hoá để bảo mật chỉ là một chức năng có thể có trong hệ thống, không phải khái niệm viễn thông."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     13
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c1:02": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Số hoá gồm lấy mẫu (rời rạc thời gian), lượng tử hoá (rời rạc biên độ), mã hoá (thành chuỗi bit).",
+  "why_wrong": {
+   "A": "Thiếu lượng tử hoá: mẫu vẫn có biên độ thực liên tục nên chưa mã hoá được bằng số bit hữu hạn.",
+   "C": "Đây là các bước đi từ dữ liệu tới tri thức trong tháp dữ liệu, không phải số hoá.",
+   "D": "Chỉ lượng tử hoá thì chưa có lấy mẫu và chưa có chuỗi bit."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     14,
+     15
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     34
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c1:03": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Mã hoá nguồn loại bỏ phần dư thừa để biểu diễn tín hiệu đã số hoá bằng ít bit nhất.",
+  "why_wrong": {
+   "A": "Đó là mã hoá kênh: thêm bit dư thừa để phát hiện và sửa lỗi.",
+   "C": "Đó là quá trình số hoá, diễn ra trước mã hoá nguồn.",
+   "D": "Tách đồng pha/vuông pha thuộc điều chế cầu phương."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     17
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c1:04": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Giải mã kênh dùng các bit dư do mã hoá kênh thêm vào để tìm và sửa bit lỗi.",
+  "why_wrong": {
+   "A": "Đó là giải mã nguồn, thực hiện sau giải mã kênh.",
+   "C": "Đó là vai trò của bộ lọc phối hợp.",
+   "D": "Đó là lượng tử hoá ở phía phát."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     18
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c1:05": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "1G dùng tín hiệu tương tự; 2G (GSM) là thế hệ đầu tiên chuyển sang tín hiệu số.",
+  "why_wrong": {
+   "A": "1G vẫn là analog.",
+   "C": "3G đã là số, nhưng không phải thế hệ đầu tiên.",
+   "D": "4G đã là số, nhưng ra đời sau 2G và 3G."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     20
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c1:06": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "5G được mô tả với tốc độ tới 10 Gbps và thời gian truyền lan 1 ms (4G là 50 ms).",
+  "why_wrong": {
+   "A": "Tốc độ 2.4 kbps, thoại tương tự là đặc trưng của 1G.",
+   "B": "GSM là nền tảng của 2G.",
+   "D": "100 Mbps – 1 Gbps là đặc trưng của 4G."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     21
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c1:07": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "LEO bay ở 200–2.000 km nên quãng đường truyền ngắn, độ trễ dưới 50 ms.",
+  "why_wrong": {
+   "A": "GEO ở khoảng 35.786 km, độ trễ cao (khoảng 250 ms).",
+   "B": "MEO ở 2.000–20.000 km, độ trễ trung bình.",
+   "D": "GPS là hệ thống định vị, không phải một loại quỹ đạo trong cách phân loại này."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     23,
+     24
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c1:08": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "SNR = 30 dB = 1000 lần, nên $C=20\\cdot10^6\\log_2(1+1000)\\approx199.345$ Mbps.",
+  "why_wrong": {
+   "B": "99.084 Mbps không đúng: có thể do thay thẳng SNR = 30 vào công thức mà quên đổi dB ($20\\log_231\\approx99.08$).",
+   "C": "Vừa quên đổi dB, vừa sai đơn vị.",
+   "D": "Đúng con số nhưng sai đơn vị: B tính theo MHz nên kết quả là Mbps."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     19
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c1:09": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Công suất nhiễu $N_0B=10^{-9}\\cdot10^7=10^{-2}$ W, SNR $=0.1/0.01=10$, nên $C=10^7\\log_2 11\\approx34.59$ Mbps.",
+  "why_wrong": {
+   "A": "132.88 Mbps ứng với SNR = 10000 ($10^7\\log_2 10^4$), không khớp với SNR = 10 của đề.",
+   "C": "Sai cả giá trị lẫn đơn vị.",
+   "D": "Đúng con số nhưng đơn vị phải là Mbps."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     19
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     29
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c1:10": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "SNR = 35 dB ≈ 3162, $B=C/\\log_2(1+SNR)=1.5\\cdot10^9/11.63\\approx129$ MHz, xấp xỉ 130 MHz.",
+  "why_wrong": {
+   "A": "Đúng con số nhưng sai đơn vị: 130 Hz không thể đạt 1.5 Gbps.",
+   "B": "291 MHz là kết quả gần với việc quên đổi dB ($1.5\\cdot10^9/\\log_2 36\\approx290$ MHz).",
+   "D": "Quên đổi dB và sai đơn vị."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     19
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c1:11": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Tín hiệu rời rạc (theo thời gian) có được nhờ lấy mẫu: thời gian rời rạc, mỗi mẫu vẫn nhận giá trị thực liên tục.",
+  "why_wrong": {
+   "A": "Thời gian liên tục thì không phải tín hiệu rời rạc.",
+   "C": "Đây là tín hiệu tương tự.",
+   "D": "Rời rạc cả thời gian lẫn biên độ là tín hiệu số (đã lượng tử hoá)."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     31,
+     32,
+     33
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c1:12": {
+  "answer": [
+   "A",
+   "B"
+  ],
+  "why_correct": "Bài giảng nêu hai lý do chính: tín hiệu số dễ xử lý bằng máy tính (A) và chống chịu nhiễu tốt (B).",
+  "why_wrong": {
+   "C": "Chống nhiễu tốt chứ không hoàn toàn: khi nhiễu đủ lớn vẫn có lỗi bit.",
+   "D": "Tốc độ lan truyền do môi trường quyết định, không phụ thuộc tín hiệu là số hay tương tự."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     14
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c1:13": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "GEO ở xa nhất (khoảng 35.786 km) nên độ trễ lớn nhất, khoảng 250 ms.",
+  "why_wrong": {
+   "B": "MEO thấp hơn GEO nên độ trễ ở mức trung bình.",
+   "C": "LEO gần Trái Đất nhất, độ trễ thấp nhất (dưới 50 ms).",
+   "D": "Độ trễ tăng theo độ cao nên ba loại không thể bằng nhau."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     23,
+     24
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c1:14": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Bluetooth dùng trải phổ nhảy tần FHSS trên 79 kênh, mỗi kênh 1 MHz, ở băng 2.4 GHz.",
+  "why_wrong": {
+   "A": "DSSS trải phổ bằng cách nhân với chuỗi trực tiếp; bài giảng nêu Bluetooth dùng FHSS.",
+   "C": "OFDM là ghép kênh theo tần số trực giao, không phải kỹ thuật trải phổ của Bluetooth.",
+   "D": "CDMA là kỹ thuật đa truy nhập theo mã."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     23,
+     24
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c1:15": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "Câu hỏi tìm phát biểu SAI. Ít mức lượng tử hơn thì bước lượng tử lớn hơn, sai số tăng và độ chính xác giảm, nên D sai.",
+  "why_wrong": {
+   "A": "Phát biểu đúng: đó chính là định nghĩa lượng tử hoá.",
+   "B": "Phát biểu đúng: sai số tối đa bằng nửa bước, bước nhỏ thì sai số nhỏ.",
+   "C": "Phát biểu đúng: thêm bit thì thêm mức, nhiễu lượng tử giảm nên SQNR tăng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     15
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     35
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c1:16": {
+  "answer": [
+   "C",
+   "D"
+  ],
+  "why_correct": "Câu hỏi tìm phát biểu SAI. C sai vì nhiễu nằm trong dải thông vẫn lọt qua bộ lọc. D sai vì nếu cắt mất tần số có ích, hoặc bộ lọc thực không phẳng, tín hiệu sẽ méo.",
+  "why_wrong": {
+   "A": "Phát biểu đúng: khi không có chồng phổ, bộ lọc thông thấp giữ lại phổ gốc và khôi phục được tín hiệu.",
+   "B": "Phát biểu đúng: loại thành phần ngoài dải quan tâm giúp tiết kiệm băng thông."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     27
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     177
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c1:17": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Hamming (7,4) thêm bit kiểm tra để phát hiện, sửa lỗi; thêm dư thừa có chủ đích là việc của mã hoá kênh.",
+  "why_wrong": {
+   "A": "Mã hoá nguồn làm điều ngược lại: bỏ bớt dư thừa.",
+   "C": "Giải mã nguồn khôi phục dữ liệu đã nén ở phía thu.",
+   "D": "Giải mã kênh là bước kiểm tra và sửa lỗi ở phía thu; việc thêm 3 bit diễn ra ở phía phát."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     17
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c1:18": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "$n$ bit cho $2^n$ mức, bước lượng tử $\\Delta=B/2^n$. Làm tròn về mức gần nhất sai tối đa $\\Delta/2=B/2^{n+1}$.",
+  "why_wrong": {
+   "A": "$B/2^n$ là cả bước lượng tử, gấp đôi sai số tối đa.",
+   "B": "Số mức là $2^n$ chứ không phải $2n$.",
+   "C": "Số mức là $2^n$ chứ không phải $n^2$."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     15
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     28
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c2:01": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Tín hiệu liên tục theo thời gian có giá trị xác định tại mọi thời điểm trong khoảng xét.",
+  "why_wrong": {
+   "A": "Đó là tín hiệu rời rạc theo thời gian.",
+   "B": "Đó là cách biểu diễn tín hiệu số.",
+   "D": "Biên độ hữu hạn mức là đặc điểm của lượng tử hoá, không liên quan tới tính liên tục theo thời gian."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     31,
+     32
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c2:02": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Yếu tố phân biệt là biên độ: tương tự nhận giá trị liên tục, số chỉ nhận một tập hữu hạn giá trị.",
+  "why_wrong": {
+   "A": "Miền thời gian là tiêu chí phân biệt liên tục/rời rạc. Một tín hiệu rời rạc theo thời gian vẫn có thể có biên độ liên tục, tức chưa phải tín hiệu số.",
+   "C": "Ngược lại: tín hiệu số mới dễ xử lý bằng máy tính.",
+   "D": "Tín hiệu số chống nhiễu tốt hơn nhưng vẫn bị nhiễu ảnh hưởng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     34
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c2:03": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Ba bước chuẩn: lấy mẫu, lượng tử hoá, mã hoá.",
+  "why_wrong": {
+   "A": "Đồng bộ pha và lọc không thay cho lấy mẫu và lượng tử hoá.",
+   "C": "Biến đổi Fourier là công cụ phân tích phổ, không phải bước số hoá.",
+   "D": "Lọc phối hợp là xử lý ở bộ thu."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     14,
+     15
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     34
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c2:04": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Kênh có dây ít bị nhiễu nên tin cậy hơn, và cáp quang cho băng thông rất lớn.",
+  "why_wrong": {
+   "A": "Linh hoạt, dễ triển khai, phạm vi rộng là ưu điểm của kênh không dây.",
+   "C": "Đây là nhược điểm, và là của kênh không dây.",
+   "D": "Đây là nhược điểm, và là của kênh không dây."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     50
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c2:05": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "$\\cos^2(8\\pi t)=\\frac12+\\frac12\\cos(16\\pi t)$ có tần số 8 Hz. Các thành phần là 4, 7 và 8 Hz nên $f_{\\max}=8$ Hz, $f_s=16$ Hz.",
+  "why_wrong": {
+   "A": "8 Hz mới là $f_{\\max}$, chưa nhân đôi.",
+   "B": "7 Hz là tần số của $\\cos(14\\pi t)$, không phải tần số lớn nhất và chưa nhân đôi.",
+   "C": "14 Hz = 2×7, bỏ sót thành phần 8 Hz sinh ra từ $\\cos^2$."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     33
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c2:06": {
+  "answer": [
+   "B",
+   "C"
+  ],
+  "why_correct": "B là công thức công suất trung bình với giới hạn $T\\to\\infty$. C đúng vì tín hiệu tuần hoàn (khác 0) có năng lượng vô hạn, công suất trung bình hữu hạn.",
+  "why_wrong": {
+   "A": "Chiều ngược lại không đúng: có tín hiệu công suất không tuần hoàn, ví dụ nhiễu hoặc dạng sóng của chuỗi bit ngẫu nhiên.",
+   "D": "Hai loại loại trừ nhau: năng lượng hữu hạn thì công suất bằng 0."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     37,
+     38,
+     39
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c2:07": {
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "why_correct": "A tuần hoàn, B là hằng số khác 0, C có $|s(t)|=1$ với mọi t: cả ba kéo dài vô hạn, công suất hữu hạn khác 0.",
+  "why_wrong": {
+   "D": "$P_T(t)$ là xung vuông hữu hạn dài T, năng lượng hữu hạn nên là tín hiệu năng lượng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     37,
+     38,
+     39,
+     40
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c2:08": {
+  "answer": [
+   "A",
+   "C"
+  ],
+  "why_correct": "$T_b=1/R_b=1/(8\\cdot10^6)=0.125\\cdot10^{-6}$ s $=0.125\\,\\mu s=125$ ns, nên A và C là cùng một giá trị.",
+  "why_wrong": {
+   "B": "0.125 s ứng với 8 bit/s.",
+   "D": "125 ps ứng với 8 Gbps."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     51
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c2:09": {
+  "answer": [
+   "C",
+   "D"
+  ],
+  "why_correct": "Cần $f_s\\ge2\\cdot16=32$ kHz nhưng chỉ có 16 kHz, nên các bản sao phổ chồng lên nhau (D) và không khôi phục được tín hiệu gốc (C).",
+  "why_wrong": {
+   "A": "Chỉ khôi phục được khi $f_s\\ge32$ kHz.",
+   "B": "Vẫn thu được dãy mẫu và tín hiệu đầu ra, chỉ là bị sai lệch."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     33
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c2:10": {
+  "answer": [
+   "B",
+   "C"
+  ],
+  "why_correct": "$E=\\int_0^\\infty A^2e^{-2at}dt=\\frac{A^2}{2a}$, hữu hạn nên là tín hiệu năng lượng. Đề ngầm hiểu $t\\ge0$; nếu lấy cả $t<0$ thì tích phân phân kỳ.",
+  "why_wrong": {
+   "A": "Thiếu hệ số 2 xuất hiện khi bình phương hàm mũ.",
+   "D": "Năng lượng hữu hạn thì công suất trung bình bằng 0."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     36,
+     37
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c2:11": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "$X(f)=\\int_{-1/2}^{1/2}e^{-j2\\pi ft}dt=\\frac{\\sin\\pi f}{\\pi f}$, bằng 1 tại $f=0$. Phổ biên độ là trị tuyệt đối nên phải có dấu $|\\cdot|$.",
+  "why_wrong": {
+   "A": "Biểu thức này nhận giá trị âm (ví dụ $1<f<2$) và không xác định tại $f=0$.",
+   "B": "Đã bổ sung $f=0$ nhưng vẫn âm ở một số tần số, trong khi biên độ không thể âm.",
+   "D": "Phổ phẳng bằng 1 là phổ của xung Dirac."
+  },
+  "lecture_refs": [],
+  "ref_note": "bài giảng dùng hàm sinc và phổ xung vuông (tr. 5, 164) nhưng không có mục tính riêng phổ biên độ của rect",
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c2:12": {
+  "answer": [
+   "B",
+   "C",
+   "D"
+  ],
+  "why_correct": "$x_2,x_3,x_4$ đều bị hàm mũ kéo tắt nhanh về 0 nên $\\int|x|^2dt$ hữu hạn (thừa số $t$ ở $x_4$ không thắng được $e^{-|t|}$).",
+  "why_wrong": {
+   "A": "$\\sin(2\\pi t)$ tuần hoàn, không tắt, năng lượng vô hạn: là tín hiệu công suất."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     36,
+     37
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c2:13": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Theo định lý Nyquist–Shannon, $f_s\\ge2f_{\\max}$, nên mức nhỏ nhất là $2f_{\\max}$.",
+  "why_wrong": {
+   "A": "Chỉ đúng khi tỉ số $T_s/T$ hữu tỉ. Ví dụ $\\cos(t)$ lấy mẫu với $T_s=1$ cho $\\cos(n)$ không tuần hoàn.",
+   "C": "Không luôn đúng: có tín hiệu gồm các xung hẹp dần đặt đúng thời điểm lấy mẫu, năng lượng hữu hạn nhưng tổng bình phương các mẫu phân kỳ.",
+   "D": "Dãy mẫu không cho biết tín hiệu biến đổi thế nào giữa các mẫu, nên $x(t)$ có thể không tuần hoàn."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     33
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c2:14": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Đặt $u=2t-3$, $dt=du/2$, nên $E_y=\\int x^2(2t-3)dt=\\frac E2$. Dịch thời gian không đổi năng lượng, nén 2 lần thì giảm một nửa.",
+  "why_wrong": {
+   "A": "Chỉ đúng nếu chỉ dịch mà không nén.",
+   "C": "$E/4$ sẽ ứng với nén 4 lần.",
+   "D": "$2E$ ứng với giãn 2 lần, tức $x(t/2)$."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     36
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     41,
+     42
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c2:15": {
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "why_correct": "Tổng hai tín hiệu năng lượng vẫn có năng lượng hữu hạn (A). Nhân với hàm bị chặn như $e^{-2|t|}\\le1$ (B) hay $|\\sin|\\le1$ (C) không làm tăng năng lượng.",
+  "why_wrong": {
+   "D": "$3x(t)+1$ tiến về 1 chứ không về 0 khi $x$ tắt, nên năng lượng vô hạn."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     36,
+     37
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c2:16": {
+  "answer": [
+   "A",
+   "C"
+  ],
+  "why_correct": "A: tuần hoàn thì năng lượng vô hạn, công suất hữu hạn. C: co trục thời gian không làm đổi công suất trung bình nên $x(2t)$ vẫn là tín hiệu công suất.",
+  "why_wrong": {
+   "B": "Lặp lại mãi mãi nên năng lượng vô hạn, không thể là tín hiệu năng lượng.",
+   "D": "Nếu $x(t)\\to L>0$ thì $\\int x^2dt$ phân kỳ."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     37,
+     38,
+     39
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     42
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c2:17": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Các tần số là 1; 1.5; 2 Hz nên $f_{\\max}=2$ Hz và $f_s=4$ Hz.",
+  "why_wrong": {
+   "A": "1 Hz là tần số của thành phần đầu tiên.",
+   "B": "1.5 Hz là tần số của thành phần thứ hai.",
+   "D": "2 Hz là $f_{\\max}$, chưa nhân đôi."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     33
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c2:18": {
+  "answer": [
+   "A",
+   "C",
+   "D"
+  ],
+  "why_correct": "A có chu kỳ $\\pi$. C có chu kỳ 0.5. D có góc tăng $\\pi/2$ mỗi mẫu nên lặp lại sau 4 mẫu.",
+  "why_wrong": {
+   "B": "Cần số nguyên N sao cho $2N=2\\pi k$, tức $N=\\pi k$, không có N nguyên dương nào vì $\\pi$ vô tỉ."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     35,
+     36
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c3:01": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "$R_b$ là số bit mỗi giây nên mỗi bit kéo dài $T_b=1/R_b$.",
+  "why_wrong": {
+   "A": "Sai thứ nguyên: thời gian không thể bằng tốc độ.",
+   "C": "Tốc độ càng cao thì mỗi bit phải càng ngắn, biểu thức này lại cho điều ngược lại.",
+   "D": "Thừa hệ số 2: trong $2/R_b$ giây truyền được 2 bit."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     51
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     126
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c3:02": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "k bit có $2^k$ tổ hợp nên cần $m=2^k$ tín hiệu; mỗi ký hiệu chở k bit nên dài $T=kT_b$.",
+  "why_wrong": {
+   "A": "Số tổ hợp là $2^k$, không phải $k^2$; T cũng thiếu $T_b$.",
+   "B": "Một ký hiệu mang k bit nên dài gấp k lần bit, không phải ngắn đi k lần.",
+   "D": "Đảo lẫn hai công thức."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     56
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c3:03": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Khoảng cách Hamming đếm số vị trí mà hai chuỗi cùng độ dài khác nhau.",
+  "why_wrong": {
+   "A": "Tổng bình phương hiệu là cách tính kiểu Euclid, không phải định nghĩa khoảng cách Hamming.",
+   "B": "Đếm vị trí giống nhau là ngược với định nghĩa.",
+   "D": "Khoảng cách Euclid dùng cho không gian tín hiệu."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     57,
+     58
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c3:04": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "BER (bit error rate) đo tỉ lệ bit sai trong dãy bit truyền qua kênh.",
+  "why_wrong": {
+   "A": "$R_b$ đo tốc độ, không đo lỗi.",
+   "B": "Băng thông là tài nguyên tần số.",
+   "C": "Độ phức tạp nói về chi phí xử lý."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     52
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c3:05": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Bài giảng nêu m-PAM là điều chế băng tần cơ sở, không gian tín hiệu 1 chiều, thông tin nằm ở biên độ xung.",
+  "why_wrong": {
+   "A": "Thông dải 2 chiều là đặc điểm của 4-PSK trở lên hoặc QAM.",
+   "B": "Thông dải 1 chiều là m-ASK.",
+   "D": "Mọi tín hiệu m-PAM đều tỉ lệ với cùng một xung p(t) nên chỉ có 1 chiều."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     208
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c3:06": {
+  "answer": [
+   "A",
+   "B"
+  ],
+  "why_correct": "Hai điều kiện: các bit độc lập thống kê (A) và bit 0, bit 1 cùng xác suất 0.5 (B).",
+  "why_wrong": {
+   "C": "Luôn là bit 1 thì chuỗi hoàn toàn xác định, không mang thông tin.",
+   "D": "Chuỗi ngẫu nhiên không có chu kỳ; nếu có chu kỳ thì các bit phụ thuộc nhau."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     54
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c3:07": {
+  "answer": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "why_correct": "Cả bốn đều đúng: gán nhãn là song ánh giữa $H_k$ và M (B) và thường dùng kiểu Gray để lỗi sang ký hiệu lân cận chỉ sai 1 bit (A); bộ tạo dạng xung quyết định băng thông (C) và biến các giá trị rời rạc thành dạng sóng tương tự (D).",
+  "why_wrong": {},
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     58,
+     59,
+     60
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     148
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     212
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c3:08": {
+  "answer": [
+   "B",
+   "C",
+   "D"
+  ],
+  "why_correct": "So từng vị trí 10110 và 11011: khác ở vị trí 2, 3, 5 nên $d_H=3$ (C). Định nghĩa là số vị trí khác nhau (B) và được dùng để xác định khả năng phát hiện, sửa lỗi của mã (D).",
+  "why_wrong": {
+   "A": "Ngược với định nghĩa."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     57,
+     58
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c3:09": {
+  "answer": [
+   "B",
+   "C"
+  ],
+  "why_correct": "Gán nhãn đúng phải là song ánh: 4 tín hiệu nhận 4 nhãn 2 bit khác nhau. B và C đều thoả. (Đề in $s_4=-\\cos(2\\pi f_0t+\\pi/2)$, đúng ra bằng $s_2$; có lẽ ý đề là $-\\sin$ như ví dụ trong bài giảng.)",
+  "why_wrong": {
+   "A": "Dùng lẫn nhãn 1 bit và 2 bit; với m = 4 mọi nhãn phải dài 2 bit.",
+   "D": "$s_1$ và $s_3$ cùng nhận nhãn 10, bên thu không phân biệt được."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     58,
+     59
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c3:10": {
+  "answer": [
+   "C",
+   "D"
+  ],
+  "why_correct": "Gán nhãn nhị phân là ánh xạ 1-1 giữa véc-tơ k bit và tín hiệu trong chùm (C). Nhãn Gray khiến ký hiệu lân cận chỉ khác 1 bit nên nhầm sang bên cạnh chỉ sai 1 bit (D).",
+  "why_wrong": {
+   "A": "Sinh ra dạng sóng $s(t)$ là việc của khối tạo dạng xung, sau bước gán nhãn.",
+   "B": "Gán nhãn chỉ đặt tên bit cho các điểm, không làm thay đổi năng lượng của chúng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     58
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     148
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c3:11": {
+  "answer": [
+   "A",
+   "C",
+   "D"
+  ],
+  "why_correct": "A: $E=0\\cdot\\frac12+1\\cdot\\frac12=\\frac12$. D: chính là tính độc lập. C: các bit độc lập thì không tương quan nên phổ trải đều (bỏ qua vạch tần số 0 do trung bình khác 0).",
+  "why_wrong": {
+   "B": "Vì $u^2=u$ khi $u\\in\\{0,1\\}$ nên $E[u^2]=\\frac12$. Giá trị $\\frac14$ là phương sai."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     54
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c3:12": {
+  "answer": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "why_correct": "Khoảng cách Hamming là một metric nên cả bốn tính chất đều đúng: đối xứng (A), bằng 0 khi và chỉ khi trùng nhau (B, C), và bất đẳng thức tam giác (D).",
+  "why_wrong": {},
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     57,
+     58
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c3:13": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Mỗi véc-tơ trong $2^k$ véc-tơ có đúng k véc-tơ khác nó 1 bit, tổng $k2^k$. Mỗi cặp được đếm hai lần nên còn $k2^{k-1}$.",
+  "why_wrong": {
+   "A": "$2^k$ là số véc-tơ, không phải số cặp.",
+   "C": "Thiếu hệ số k (k vị trí bit có thể khác nhau).",
+   "D": "k chỉ là số véc-tơ cách một véc-tơ cho trước 1 bit."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     57,
+     58
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c3:14": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Bốn tín hiệu cùng sóng mang $\\cos(2\\pi f_0t)$ và khác nhau ở biên độ ±V, ±3V: đó là 4-ASK.",
+  "why_wrong": {
+   "A": "PAM có cùng các mức biên độ nhưng không có sóng mang (băng cơ sở).",
+   "B": "PSK giữ biên độ không đổi, chỉ đổi pha; ở đây có hai độ lớn V và 3V.",
+   "D": "FSK dùng các tần số khác nhau; ở đây chỉ có $f_0$."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     61,
+     62
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c3:15": {
+  "answer": [
+   "A",
+   "B"
+  ],
+  "why_correct": "4 mức nên mỗi ký hiệu mang $\\log_24=2$ bit (A), dữ liệu nằm ở 4 giá trị biên độ sóng mang (B).",
+  "why_wrong": {
+   "C": "Thay đổi tần số là FSK.",
+   "D": "Ngược lại: $R=R_b/2$, tốc độ ký hiệu bằng nửa tốc độ bit."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     61,
+     62
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     56
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c3:16": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "2-FSK dùng $\\cos(2\\pi f_1t)$ và $\\cos(2\\pi f_2t)$ cho hai giá trị bit.",
+  "why_wrong": {
+   "A": "2-PSK dùng một tần số, hai pha.",
+   "B": "2-ASK dùng một tần số, hai biên độ.",
+   "D": "PAM là điều chế băng cơ sở, thay đổi biên độ xung."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     63
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c4:01": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Cả bốn tín hiệu là bội số của cùng một hàm $P_T(t)\\cos(2\\pi f_0t)$ nên một véc-tơ cơ sở là đủ.",
+  "why_wrong": {
+   "A": "4 là số tín hiệu trong chùm, không phải số chiều.",
+   "B": "Cần thêm thành phần độc lập, ví dụ $\\sin(2\\pi f_0t)$, mới có 2 chiều.",
+   "D": "Không có ba tín hiệu nào độc lập tuyến tính ở đây."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     74,
+     75,
+     76,
+     77
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c4:02": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Trong cơ sở trực chuẩn, $s=(1,2)$ nên $E=1^2+2^2=5$.",
+  "why_wrong": {
+   "B": "$\\sqrt5$ là độ dài (chuẩn) của véc-tơ, năng lượng là bình phương của nó.",
+   "C": "3 là tổng các hệ số, quên bình phương.",
+   "D": "$\\sqrt3$ không ứng với phép tính năng lượng nào ở đây."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     79,
+     80
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c4:03": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Toạ độ là hệ số theo đúng thứ tự $b_1,b_2$: $(3,-4)$.",
+  "why_wrong": {
+   "A": "Đảo thứ tự và mất dấu âm.",
+   "B": "Sai dấu cả hai hệ số.",
+   "D": "Đảo thứ tự và sai dấu số 3."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     78
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c4:04": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "cos và sin trực giao khi $f_0=1/T$. Năng lượng của $P_T\\cos$ là $T/2$ nên phải nhân $\\sqrt{2/T}$ để có năng lượng 1.",
+  "why_wrong": {
+   "B": "Trực giao nhưng năng lượng mỗi tín hiệu là $V^2T/2$, chưa chuẩn hoá.",
+   "C": "Hai tín hiệu có năng lượng $T/2$ và $2T$, không phải 1.",
+   "D": "Hai tín hiệu tỉ lệ nhau nên phụ thuộc tuyến tính, lại thiếu thành phần sin."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     73,
+     74,
+     75,
+     76
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c4:05": {
+  "answer": [
+   "A",
+   "B",
+   "D"
+  ],
+  "why_correct": "Gram–Schmidt dựng hệ trực chuẩn từ hệ tín hiệu cho trước (D), kết quả là một cơ sở của không gian tín hiệu (B). Sau khi loại các véc-tơ bằng 0, số véc-tơ còn lại chính là số chiều (A). Bài làm trong nguồn chỉ chọn B, D và chưa được chấm.",
+  "why_wrong": {
+   "C": "Phép chiếu là phép tính trung gian bên trong thuật toán. Tìm hình chiếu lên một cơ sở đã có chỉ cần tích phân $\\int a(t)b_j(t)dt$, không cần Gram–Schmidt."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     74,
+     75,
+     76,
+     77
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": true,
+  "answer_added": false
+ },
+ "ce-quiz-c4:06": {
+  "answer": [
+   "A",
+   "D"
+  ],
+  "why_correct": "Không gian tín hiệu là tập mọi tổ hợp tuyến tính của cơ sở (A), và cũng là tập mọi tổ hợp tuyến tính của các tín hiệu sinh (D).",
+  "why_wrong": {
+   "B": "Hệ số $\\alpha_i^2\\ge0$ nên thiếu các tín hiệu có hệ số âm.",
+   "C": "Không chắc $s_1,s_2$ độc lập. Nếu $s_2$ tỉ lệ với $s_1$ thì chúng chỉ sinh ra không gian 1 chiều."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     77
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c4:07": {
+  "answer": [
+   "A",
+   "C",
+   "D"
+  ],
+  "why_correct": "A là định nghĩa không gian tín hiệu. C là cách tính toạ độ $s_{ij}=\\int s_i(t)b_j(t)dt$. D: các tín hiệu trực giao khác 0 luôn độc lập tuyến tính.",
+  "why_wrong": {
+   "B": "Hệ trực chuẩn phải sinh ra đúng không gian S. Hệ thiếu phần tử hoặc nằm ngoài S thì không là cơ sở của S."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     73,
+     74,
+     75,
+     76,
+     77,
+     78
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c4:08": {
+  "answer": [
+   "C",
+   "D"
+  ],
+  "why_correct": "C: tích vô hướng $(1\\cdot2-2\\cdot1)/5=0$ và mỗi tín hiệu có năng lượng $(1+4)/5=1$. D chỉ đổi thứ tự. Cả hai đều trực chuẩn và sinh ra S.",
+  "why_wrong": {
+   "A": "Trực giao nhưng mỗi tín hiệu có năng lượng 2, phải chia cho $\\sqrt2$.",
+   "B": "Tích vô hướng $1\\cdot1-1\\cdot2=-1\\ne0$ nên không trực giao."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     73,
+     74,
+     75,
+     76
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c4:09": {
+  "answer": [
+   "B",
+   "D"
+  ],
+  "why_correct": "Ergodic nghĩa là trung bình theo thời gian của một mẫu bằng trung bình thống kê, $\\overline{X_n}=\\overline X$ (D), nên chỉ cần một mẫu đủ dài để suy ra đặc trưng thống kê (B).",
+  "why_wrong": {
+   "A": "Các mẫu độc lập với nhau không bảo đảm trung bình thời gian bằng trung bình thống kê.",
+   "C": "Cùng phân phối cũng chưa đủ. Ví dụ mỗi mẫu là một hằng số ngẫu nhiên: cùng phân phối nhưng không ergodic."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     70,
+     71
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c4:10": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "\"Chuẩn\" nghĩa là mỗi tín hiệu cơ sở có năng lượng bằng 1.",
+  "why_wrong": {
+   "A": "Bằng 0 thì tín hiệu là tín hiệu không, bị loại khỏi cơ sở.",
+   "B": "Hai tín hiệu khác nhau phải trực giao, tích phân tích bằng 0.",
+   "D": "Tổng năng lượng bằng số phần tử cơ sở d, không phải số tín hiệu m."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     73,
+     74
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c4:11": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Gram–Schmidt lần lượt trừ hình chiếu rồi chuẩn hoá để tạo cơ sở trực chuẩn từ chùm tín hiệu bất kỳ.",
+  "why_wrong": {
+   "A": "Nyquist–Shannon là định lý lấy mẫu.",
+   "B": "Viterbi dùng để giải mã mã chập.",
+   "D": "Lượng tử hoá làm rời rạc biên độ."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     74,
+     75,
+     76,
+     77
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c4:12": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "Mỗi toạ độ $a_j$ là hình chiếu của $a(t)$ lên $b_j(t)$, tính bằng $\\int_0^Ta(t)b_j(t)dt$.",
+  "why_wrong": {
+   "A": "Biến đổi Fourier cho phổ tần số.",
+   "B": "Nhân với chuỗi Dirac là lấy mẫu theo thời gian.",
+   "C": "Hàm tự tương quan dùng để tính mật độ phổ công suất."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     77,
+     78,
+     79
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c4:13": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Định lý 4.1: năng lượng được bảo toàn khi chiếu lên cơ sở trực chuẩn, $\\int a^2(t)dt=\\sum a_j^2$.",
+  "why_wrong": {
+   "A": "Căn của năng lượng là độ dài véc-tơ.",
+   "C": "Không có hệ số 2 vì mỗi $b_j$ có năng lượng 1.",
+   "D": "Không nhân với số chiều d."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     79,
+     80
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c4:14": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "$k=\\log_216=4$ bit mỗi ký hiệu nên $E_b=E_s/k=E_s/4$.",
+  "why_wrong": {
+   "B": "Chỉ đúng khi mỗi ký hiệu mang 1 bit (m = 2).",
+   "C": "Chia cho k chứ không chia cho m.",
+   "D": "Ngược: $E_s=kE_b$."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     81
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c4:15": {
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "why_correct": "Bài giảng liệt kê: tuyến tính, bất biến theo thời gian (A); $H(f)=1$ (B); nhiễu cộng $r=s+n$ (C).",
+  "why_wrong": {
+   "D": "Nhiễu trắng có mật độ phổ hằng số $N_0/2$ ở mọi tần số."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     72
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c4:16": {
+  "answer": [
+   "A",
+   "B",
+   "D"
+  ],
+  "why_correct": "Trực giao từng đôi (A) và năng lượng đơn vị (B) là định nghĩa. D đúng vì đổi tín hiệu khởi tạo sẽ cho cơ sở khác.",
+  "why_wrong": {
+   "C": "d là số tín hiệu độc lập tuyến tính, $d\\le m$. Ví dụ 2-PAM có m = 2 nhưng d = 1."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     73,
+     74,
+     75,
+     76
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c5:01": {
+  "answer": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "why_correct": "Cả bốn đều đúng: nhiễu có phần $e(t)$ ngoài S nên $r(t)\\notin S$ (A); $n_S$ và $e$ độc lập (B); $r_S$ đủ thống kê (C); các $n_j$ độc lập, phương sai $N_0/2$ (D).",
+  "why_wrong": {},
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     88,
+     89,
+     90,
+     91,
+     92
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c5:02": {
+  "answer": [
+   "A",
+   "C",
+   "D"
+  ],
+  "why_correct": "MAP cực tiểu xác suất lỗi (A). Khi các tín hiệu đồng xác suất, MAP và ML cho cùng kết quả (C). ML chọn $s_i$ cực đại $P(r=\\rho|s_T=s_i)$ (D).",
+  "why_wrong": {
+   "B": "Ngược lại: ML không dùng xác suất tiên nghiệm; MAP mới cần."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     93,
+     94,
+     95,
+     96,
+     97
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c5:03": {
+  "answer": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "why_correct": "Mật độ Gauss giảm theo khoảng cách bình phương, nên cực đại khả năng tương đương cực tiểu $d_E^2$ (A, B, C); giả thiết nhiễu $n_j\\sim N(0,N_0/2)$ là D.",
+  "why_wrong": {},
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     89
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     97,
+     98
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c5:04": {
+  "answer": [
+   "A",
+   "B"
+  ],
+  "why_correct": "Khi $s_T=s_i$, $r_j=s_{ij}+n_j$ có kỳ vọng $s_{ij}$, phương sai $N_0/2$ (A) và các thành phần độc lập (B). Câu A diễn đạt lẫn giữa $n_j$ và $r_j$: riêng $n_j$ có kỳ vọng 0.",
+  "why_wrong": {
+   "C": "r có d thành phần nên mật độ là Gauss nhiều biến, không phải đơn biến.",
+   "D": "Mật độ tỉ lệ với $\\exp(-d_E^2/N_0)$, tức giảm khi khoảng cách tăng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     89,
+     90
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     98
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c5:05": {
+  "answer": [
+   "A",
+   "C",
+   "D"
+  ],
+  "why_correct": "A và D là định nghĩa vùng quyết định. C: trên biên, điểm cách đều hai hay nhiều tín hiệu.",
+  "why_wrong": {
+   "B": "Phải là khoảng cách nhỏ hơn hoặc bằng, không phải lớn hơn hoặc bằng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     99
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c5:06": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "ML chọn điểm gần r nhất. Tới (1,0): $0.5^2+0.4^2=0.41$, nhỏ nhất.",
+  "why_wrong": {
+   "A": "$d^2=1.5^2+0.4^2=2.41$.",
+   "C": "$d^2=0.5^2+0.6^2=0.61$, lớn hơn 0.41.",
+   "D": "$d^2=0.5^2+1.4^2=2.21$."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     97,
+     98
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c5:07": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Biên chỉ phụ thuộc vị trí các điểm tín hiệu nên cố định; nhiễu lớn hơn thì điểm thu dễ vượt biên hơn.",
+  "why_wrong": {
+   "A": "Biên không dịch chuyển theo nhiễu.",
+   "C": "Vùng Voronoi và $d_{\\min}$ do chòm sao quyết định, không đổi khi nhiễu tăng.",
+   "D": "Vế sau sai: xác suất hậu nghiệm trên biên không trở thành 0 khi nhiễu tăng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     99
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     249
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c5:08": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Bài giảng: $r_S(t)$, hình chiếu của $r(t)$ lên S, chứa thống kê đầy đủ; phần $e(t)$ ngoài S độc lập với tín hiệu nên bỏ được.",
+  "why_wrong": {
+   "A": "$r(t)$ còn lẫn $e(t)$ không mang thông tin. Nó vẫn chứa đủ thông tin theo nghĩa hiển nhiên, nhưng không phải đại lượng rút gọn mà bài giảng gọi là thống kê đầy đủ.",
+   "C": "Loại vì theo cách dùng của bài giảng chỉ B được chọn. Nếu hiểu chặt theo toán học, $r(t)$ cũng là thống kê đủ hiển nhiên nên câu này có thể gây tranh cãi.",
+   "D": "Đã có B đúng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     91,
+     92
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c5:09": {
+  "answer": [
+   "A",
+   "B"
+  ],
+  "why_correct": "$s_4=(-1,1)$ kề $s_3=(0,1)$ và $s_5=(-1,0)$, trung trực là $x=-\\frac12$ và $y=\\frac12$ nên A đúng. Tương tự $V(s_2)=\\{x\\ge\\frac12,y\\ge\\frac12\\}$, nằm trong góc phần tư thứ nhất nên B đúng.",
+  "why_wrong": {
+   "C": "$V(s_4)$ kéo dài vô hạn ra ngoài, ví dụ (-5,5), nên không nằm trong ô vuông này.",
+   "D": "$V(s_4)$ không bị chặn nên không nằm trong hình tròn."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     99
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c5:10": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Khoảng cách bình phương tới (0,1): $0.2^2+0.3^2=0.13$, nhỏ nhất.",
+  "why_wrong": {
+   "B": "$(0.507)^2+(0.007)^2\\approx0.257$.",
+   "C": "$(0.907)^2+(0.007)^2\\approx0.823$.",
+   "D": "$0.8^2+0.7^2=1.13$."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     97,
+     98,
+     99
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c5:11": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Biên giữa $+\\alpha$ và $-\\alpha$ là x = 0 nên $V(s_2)$ là nửa trục âm.",
+  "why_wrong": {
+   "A": "Đó là vùng của $s_1=+\\alpha$.",
+   "C": "Vùng này nằm bên phía $s_1$.",
+   "D": "Quá hẹp: các điểm trong $(-\\alpha,0)$ cũng gần $s_2$ hơn."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     99
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     132
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c5:12": {
+  "answer": [
+   "A",
+   "B"
+  ],
+  "why_correct": "Không nhiễu thì $r=hs$ với $0<h<1$: biên độ nhỏ đi (A) và năng lượng $h^2E_s<E_s$ vẫn hữu hạn (B).",
+  "why_wrong": {
+   "C": "Trung bình của r là $hs$ nên phải tìm s làm nhỏ nhất $d_E(r,hs)$, không phải $d_E(r,s)$.",
+   "D": "Công suất tín hiệu bị nhân $h^2<1$ trong khi nhiễu giữ nguyên, nên SNR nhỏ hơn."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     97,
+     98
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     36
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c7:01": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "4 tín hiệu nên mỗi ký hiệu 2 bit. Phát 00|01|10|11, thu 01|01|11|10: sai ký hiệu 1, 3, 4 nên tỉ lệ lỗi ký hiệu là 3/4.",
+  "why_wrong": {
+   "B": "3/8 là tỉ lệ lỗi bit (3 bit sai trong 8 bit).",
+   "C": "1/4 là tỉ lệ ký hiệu đúng.",
+   "D": "5/8 là tỉ lệ bit đúng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     127,
+     128,
+     129
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c7:02": {
+  "answer": [
+   "A",
+   "C"
+  ],
+  "why_correct": "Hai công thức chỉ khác hệ số 2 trong căn: cùng BER, trực giao cần $E_b/N_0$ gấp 2 lần, tức 3 dB (A); cùng $E_b/N_0$, đối cực có đối số erfc lớn hơn nên BER thấp hơn (C).",
+  "why_wrong": {
+   "B": "erfc là hàm giảm nên đối cực có BER thấp hơn, không phải lớn hơn.",
+   "D": "Ngược: trực giao cần nhiều hơn chứ không phải một nửa."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     143,
+     144
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c7:03": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Định nghĩa: $\\mathrm{erfc}(x)=\\frac2{\\sqrt\\pi}\\int_x^\\infty e^{-z^2}dz$.",
+  "why_wrong": {
+   "A": "Đây là hàm mật độ của phân phối chuẩn.",
+   "C": "Sai hệ số và cận dưới phải là x.",
+   "D": "Không phải tích phân, và cũng không phải mật độ chuẩn đúng (thiếu hệ số 2)."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     130
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c7:04": {
+  "answer": [
+   "A",
+   "B"
+  ],
+  "why_correct": "A là công thức xác suất toàn phần. Với $P(s_i)=1/m$ nó trở thành B.",
+  "why_wrong": {
+   "C": "Chỉ là xác suất lỗi có điều kiện khi đã phát $s_i$, chưa lấy trung bình trên mọi ký hiệu.",
+   "D": "Cũng là xác suất có điều kiện theo $s_i$."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     127,
+     128,
+     129
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c7:05": {
+  "answer": [
+   "A",
+   "B"
+  ],
+  "why_correct": "Biên độ trên cơ sở trực chuẩn là $5\\sqrt T$, phương sai nhiễu ở đề là $N_0$: $P=P(n>5\\sqrt T)=\\frac12\\mathrm{erfc}\\sqrt{\\frac{25T}{2N_0}}$. Mỗi ký hiệu 1 bit nên $P_b=P_s$, cả A và B đúng.",
+  "why_wrong": {
+   "C": "Thiếu T: năng lượng của $5P_T(t)$ là $25T$.",
+   "D": "Cùng lỗi thiếu T như C."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     131,
+     132,
+     133,
+     134,
+     135
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c7:06": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Đây là mật độ của phân phối chuẩn với trung bình $\\mu$, độ lệch chuẩn $\\sigma$.",
+  "why_wrong": {
+   "B": "Cực đại nằm tại $x=\\mu$.",
+   "C": "Đó là hàm mũ của một đa thức bậc hai, không phải đa thức bậc hai.",
+   "D": "$\\sigma$ quyết định độ rộng và chiều cao của đường cong."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     130,
+     131
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c7:07": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "Đổi biến $t=\\frac{u-\\mu}{\\sigma\\sqrt2}$: $P(X>x)=\\frac1{\\sqrt\\pi}\\int_{\\frac{x-\\mu}{\\sigma\\sqrt2}}^\\infty e^{-t^2}dt=\\frac12\\mathrm{erfc}(\\cdot)$. Kiểm tra: tại $x=\\mu$ được 1/2.",
+  "why_wrong": {
+   "A": "Tại $x=\\mu$ cho giá trị 1, trong khi đúng phải là 1/2.",
+   "B": "Đây là $P(X\\le x)$.",
+   "C": "Tại $x=\\mu$ cho giá trị 0."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     130,
+     131
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c7:08": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Khoảng cách tới biên là $\\alpha$ nên mỗi phía lỗi $q=\\frac12\\mathrm{erfc}(\\alpha/\\sqrt{N_0})$. Hai điểm trong lỗi $2q$, hai điểm ngoài lỗi $q$: trung bình $\\frac{6q}4=\\frac34\\mathrm{erfc}(\\alpha/\\sqrt{N_0})$.",
+  "why_wrong": {
+   "A": "Sai hệ số, và dùng $2\\alpha$ (khoảng cách giữa hai điểm) thay cho $\\alpha$ (tới biên).",
+   "B": "Hệ số đúng nhưng đối số dùng $2\\alpha$.",
+   "D": "Sai cả hệ số lẫn đối số."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     127,
+     128,
+     129,
+     130,
+     131,
+     132,
+     133,
+     134
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     209,
+     210,
+     211,
+     212,
+     213,
+     214,
+     215
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c7:09": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "$P_s=\\frac{m-1}m\\mathrm{erfc}(\\alpha/\\sqrt{N_0})=\\frac{15}{16}\\mathrm{erfc}(\\cdot)$. $E_s=\\frac{m^2-1}3\\alpha^2=85\\alpha^2$, $E_b=E_s/4$ nên $\\alpha^2=\\frac{4E_b}{85}$.",
+  "why_wrong": {
+   "A": "Hệ số 15/8 gấp đôi và đối số ứng với chòm sao 4 mức.",
+   "C": "Quên $k=4$: dùng $E_b$ thay cho $E_s$.",
+   "D": "Sai hệ số, mẫu số 5 là của m = 4 chứ không phải m = 16."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     81
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     209,
+     210,
+     211,
+     212,
+     213,
+     214,
+     215
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-c7:10": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Mỗi điểm có 2 láng giềng cách $\\alpha\\sqrt2$, tới biên $\\alpha/\\sqrt2$, với $\\alpha^2=E_s=2E_b$. Mỗi láng giềng góp $\\frac12\\mathrm{erfc}\\sqrt{E_b/N_0}$, tổng $\\mathrm{erfc}\\sqrt{E_b/N_0}$.",
+  "why_wrong": {
+   "B": "Hệ số 3/4 là của 4-PAM.",
+   "C": "Hệ số 3/2 tương ứng 3 láng giềng gần nhất, trong khi 4-PSK chỉ có 2.",
+   "D": "Hệ số 2 tương ứng 4 láng giềng gần nhất."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     145,
+     146,
+     147
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     250
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-20251:9.2": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Truyền quá nhanh, tức $R>2B$, thì các bản dịch của phổ không lấp kín trục tần số, không thể thỏa mãn tiêu chuẩn Nyquist, nên ký hiệu lân cận chồng lên nhau tại thời điểm lấy mẫu.",
+  "why_wrong": {
+   "A": "Lọc phù hợp với kênh chính là cách để tránh ISI. Bản in trong bài giảng ghi \"không phù hợp\" nên ở bản đó A mới đúng, cần đọc kỹ chữ \"không\".",
+   "B": "Tần số sóng mang cao hay thấp chỉ dịch phổ, không tạo ISI.",
+   "D": "Biên độ chỉ nhân cùng một hệ số lên mọi mẫu, tỉ lệ ISI không đổi."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     168,
+     169,
+     170
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     176,
+     177
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-20251:9.3": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "RRC đặc trưng bởi hệ số $\\frac{4\\alpha}{\\pi\\sqrt T}$, mẫu số $1-(4\\alpha t/T)^2$ và số hạng sin nhân với $\\frac T{4\\alpha t}$; chỉ A có dạng này.",
+  "why_wrong": {
+   "B": "Là bộ lọc raised cosine, tức tích của RRC phát và RRC thu trong miền tần số.",
+   "C": "Mẫu số phải chứa $4\\alpha t/T$, không phải $2\\alpha t/T$.",
+   "D": "Chỉ là hàm sinc có băng thông rộng hơn, không có số hạng cosin của vùng chuyển tiếp."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     181
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-20251:11.13": {
+  "answer": [
+   "A",
+   "C"
+  ],
+  "why_correct": "Cả bốn điểm đều có $E_s=\\alpha_1^2+\\beta_1^2$, nên A đúng. Đặt $p_1=\\frac12\\mathrm{erfc}\\sqrt{\\alpha_1^2/N_0}$ và $p_2=\\frac12\\mathrm{erfc}\\sqrt{\\beta_1^2/N_0}$ là xác suất lỗi trên từng trục. Công thức chính xác là $P_s=p_1+p_2-p_1p_2$. Khi nhiễu nhỏ, $p_1p_2$ không đáng kể nên $P_s\\approx p_1+p_2$, chính là C. Không phương án nào ghi đủ ba số hạng, nên C là lựa chọn hợp lý nhất.",
+  "why_wrong": {
+   "B": "Hệ số $\\frac12$ thừa: đây là năng lượng mỗi bit $E_b$.",
+   "D": "Thiếu số hạng $p_2=\\frac12\\mathrm{erfc}\\sqrt{\\beta_1^2/N_0}$, nên bỏ sót lỗi trên trục $b_2$."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     79
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     249,
+     250
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ }
+}

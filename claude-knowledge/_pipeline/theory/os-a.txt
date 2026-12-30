@@ -1,0 +1,681 @@
+@@ch 1 Tổng quan về hệ điều hành
+@@src os-lec-ch01
+## 1. Vị trí và chức năng (tr. 6–19)
+- Hệ thống máy tính gồm bốn lớp: phần cứng → **hệ điều hành** → chương trình ứng dụng và hệ thống → người dùng (tr. 11–12).
+- Hai chức năng chính (tr. 16):
+  - **Giả lập một máy tính mở rộng**: che chi tiết phần cứng, mỗi chương trình như có máy riêng (tr. 17–18).
+  - **Quản lý tài nguyên**: cấp phát, thu hồi, bảo đảm dùng chung hiệu quả và an toàn (tr. 19).
+
+{fig:12|Các lớp của hệ thống máy tính}
+
+## 2. Lịch sử phát triển (tr. 29–38)
+| Giai đoạn | Đặc điểm |
+|---|---|
+| Phần cứng đắt, nhân công rẻ | Xử lý theo lô; vào ra bằng băng từ; DMA và ngắt; **đa chương trình** để CPU không rỗi (tr. 30–34) |
+| Phần cứng rẻ, nhân công đắt | **Phân chia thời gian**, tương tác qua terminal (tr. 35) |
+| Phần cứng rất rẻ | Máy tính cá nhân (tr. 36) |
+| Mạng | Hệ phân tán (tr. 37) |
+| Thiết bị nhỏ | Hệ di động, nhúng (tr. 38) |
+
+## 3. Khái niệm nền tảng (tr. 42–59)
+- **Tiến trình** là chương trình đang thực hiện; chương trình trên đĩa là thực thể thụ động (tr. 42).
+- **Luồng** là dòng thực hiện trong tiến trình, có con trỏ lệnh, thanh ghi, ngăn xếp riêng (tr. 46).
+- **Tài nguyên** là mọi thứ tiến trình cần để thực hiện được: không gian lưu trữ và thời gian (tr. 48).
+
+| Khả năng dùng chung | Ví dụ (tr. 52) |
+|---|---|
+| Dùng chung được | bộ nhớ, file chương trình |
+| Không dùng chung nhưng **phân chia được** | processor |
+| Không dùng chung và **không phân chia được** | máy in |
+
+- **Tài nguyên ảo**: cung cấp cho tiến trình dưới dạng khác tài nguyên thật, ví dụ máy in ảo (tr. 53).
+- **Shell**: bộ xử lý lệnh, nhận lệnh người dùng và gọi chương trình tương ứng (tr. 55).
+- **Lời gọi hệ thống**: giao diện giữa tiến trình và hệ điều hành (tr. 57).
+
+## 4. Phân loại hệ điều hành (tr. 65–71)
+| Loại | Đặc điểm nhận dạng |
+|---|---|
+| Lô đơn chương trình | Lần lượt từng chương trình; CPU rỗi khi vào ra |
+| Lô đa chương trình | Nhiều chương trình trong bộ nhớ; CPU chuyển sang chương trình khác khi có vào ra |
+| Phân chia thời gian | Chuyển CPU giữa các tiến trình thường xuyên theo lượng tử; cho phép tương tác |
+| Song song (SMP) | Nhiều processor dùng chung bộ nhớ và thiết bị |
+| Phân tán | Mỗi máy có bộ nhớ riêng, liên lạc qua mạng |
+| Thời gian thực | Phải trả kết quả đúng hạn (deadline) |
+
+## 5. Tính chất cơ bản (tr. 73–82)
+Tin cậy cao · An toàn · Hiệu quả · Tổng quát theo thời gian (dễ mở rộng, kế thừa) · Thuận tiện.
+
+## 6. Cấu trúc hệ điều hành (tr. 85–111)
+- **Tám thành phần** (tr. 85–93): quản lý tiến trình, bộ nhớ chính, vào ra, file, bộ nhớ ngoài, mạng, bảo vệ, bộ thông dịch lệnh.
+- **Dịch vụ chính** (tr. 95–99): thi hành chương trình, vào ra, hệ thống file, truyền thông, phát hiện lỗi. **Dịch vụ phụ trợ** (tr. 100): cấp phát tài nguyên, thống kê, bảo vệ.
+- Nhóm lời gọi hệ thống (tr. 102–103): tiến trình, bộ nhớ, file, vào ra, thông tin hệ thống, truyền thông.
+
+| Kiến trúc | Ví dụ (tr. 105) |
+|---|---|
+| Đơn giản | MS-DOS, UNIX đầu tiên |
+| Phân lớp | UNIX, OS/2 |
+| Máy ảo | MS-DOS trên nền Windows, máy ảo Java |
+| Client–Server (vi nhân) | Windows NT |
+
+{fig:110|Mô hình Client–Server}
+
+## 7. Nguyên tắc xây dựng (tr. 113)
+Modul · Tương đối trong định vị · Macroprocessor · Khởi tạo trong cài đặt · Lặp chức năng · Giá trị chuẩn · Bảo vệ nhiều mức.
+@@tips
+- Hỏi "đa chương trình" thì mục tiêu là **tận dụng CPU**; hỏi "phân chia thời gian" thì mục tiêu là **tương tác, đáp ứng nhanh**.
+- Hệ song song dùng chung bộ nhớ, hệ phân tán thì không: đây là chỗ hay gài phương án sai.
+- Dịch vụ và lời gọi hệ thống khác nhau: dịch vụ là việc hệ điều hành làm, lời gọi là cách tiến trình yêu cầu việc đó.
+@@terms
+Hệ điều hành :: Hệ chương trình nằm giữa phần cứng và người dùng/ứng dụng, giả lập máy tính mở rộng và quản lý tài nguyên :: 16,62-63
+Tài nguyên hệ thống :: Tất cả những gì cần thiết để một tiến trình có thể thực hiện được :: 48
+Tài nguyên ảo :: Tài nguyên cung cấp cho tiến trình dưới dạng đã biến đổi, không phải tài nguyên vật lý trực tiếp, ví dụ máy in ảo :: 53
+Shell (bộ xử lý lệnh) :: Chương trình nhận lệnh của người dùng và yêu cầu hệ điều hành thực hiện :: 55
+Lời gọi hệ thống (system call) :: Giao diện để tiến trình yêu cầu dịch vụ của hệ điều hành :: 57
+Xử lý theo lô (batch) :: Các công việc được gom lại và thực hiện lần lượt, người dùng không tương tác :: 66
+Đa chương trình :: Giữ nhiều chương trình trong bộ nhớ, khi một chương trình chờ vào ra thì CPU chuyển sang chương trình khác :: 67
+Phân chia thời gian :: CPU luân chuyển thường xuyên giữa các tiến trình theo khoảng thời gian ngắn, cho phép tương tác :: 68
+Hệ song song (SMP) :: Nhiều processor cùng dùng chung bộ nhớ và thiết bị :: 69
+Hệ phân tán :: Các máy có bộ nhớ riêng, phối hợp qua mạng truyền thông :: 70
+Hệ thời gian thực :: Hệ thống phải đưa ra kết quả trong khoảng thời gian xác định trước :: 71
+@@cards
+Hai chức năng chính của hệ điều hành? :: Giả lập máy tính mở rộng và quản lý tài nguyên. :: 16
+Processor và máy in khác nhau thế nào về khả năng dùng chung? :: Cả hai đều không dùng chung đồng thời; processor phân chia được, máy in thì không. :: 52
+Đa chương trình giải quyết vấn đề gì của xử lý lô đơn chương trình? :: CPU rỗi trong lúc chương trình duy nhất chờ vào ra. :: 66-67
+Kể năm tính chất cơ bản của hệ điều hành. :: Tin cậy cao, an toàn, hiệu quả, tổng quát theo thời gian, thuận tiện. :: 73-82
+Kể các kiến trúc hệ điều hành và ví dụ. :: Đơn giản (MS-DOS), phân lớp (UNIX, OS/2), máy ảo (Java), Client–Server (Windows NT). :: 105
+
+@@ch 2 Quản lý tiến trình
+@@src os-lec-ch02
+## 1. Tiến trình và trạng thái (tr. 7–25)
+- Tiến trình là một chương trình đang thực hiện, trải qua một dãy thay đổi trạng thái (tr. 7).
+
+| Trạng thái | Ý nghĩa (tr. 22) |
+|---|---|
+| New | đang khởi tạo |
+| Ready | chờ được cấp CPU |
+| Running | lệnh đang được thực hiện |
+| Waiting | chờ sự kiện, ví dụ vào ra xong |
+| Terminated | kết thúc |
+
+- Các chuyển đổi đáng nhớ: Running → Ready khi hết lượng tử hoặc bị ngắt; Running → Waiting khi yêu cầu vào ra; Waiting → Ready khi vào ra xong. **Không có** Waiting → Running.
+- **PCB** lưu trạng thái, bộ đếm lệnh, thanh ghi, thông tin điều phối, bộ nhớ, vào ra của tiến trình (tr. 25).
+
+{fig:24|Lưu đồ thay đổi trạng thái tiến trình}
+
+## 2. Bộ điều phối và chuyển ngữ cảnh (tr. 32–39)
+| Bộ điều phối | Việc | Tần suất |
+|---|---|---|
+| Dài hạn (job scheduler) | đưa tiến trình từ đĩa vào hàng đợi sẵn sàng; kiểm soát **mức đa chương trình** | giây, phút (tr. 35–36) |
+| Ngắn hạn (CPU scheduler) | chọn tiến trình sẵn sàng để cấp CPU | mili giây, phải rất nhanh (tr. 37) |
+| Trung hạn (swapping) | đưa tiến trình ra khỏi và trở lại bộ nhớ | khi cần (tr. 38) |
+
+- **Chuyển ngữ cảnh**: cất ngữ cảnh tiến trình cũ vào PCB, nạp ngữ cảnh tiến trình mới; là chi phí thuần túy (tr. 39).
+
+{fig:33|Các hàng đợi tiến trình}
+
+## 3. Thao tác và hợp tác tiến trình (tr. 42–55)
+- Tiến trình cha tạo tiến trình con, tạo thành **cây tiến trình**. Con kết thúc bằng `exit`, cha có thể dừng con bằng `abort` (tr. 42–43).
+- Tiến trình **độc lập** không ảnh hưởng nhau; tiến trình **hợp tác** có dùng chung dữ liệu nên cần đồng bộ (tr. 51).
+- Bài toán kinh điển: **Producer–Consumer** với bộ đệm có giới hạn (tr. 53–55).
+
+## 4. Truyền thông liên tiến trình (tr. 57–74)
+| | Bộ nhớ dùng chung | Trao đổi thông điệp (IPC) |
+|---|---|---|
+| Ai cài đặt | người lập trình | hệ điều hành (send/receive) |
+| Đồng bộ | tự lo | hệ điều hành hỗ trợ |
+| Hợp với | cùng một máy | cả hệ phân tán |
+
+- **Trực tiếp**: ghi rõ tên bên kia, mỗi cặp một liên kết (tr. 61). **Gián tiếp**: qua hòm thư, một liên kết có thể gắn với nhiều tiến trình (tr. 63).
+- Send/receive có thể **blocking** (đồng bộ) hoặc **non-blocking** (tr. 66).
+- Hàng đợi thông điệp: dung lượng 0, có giới hạn, không giới hạn (tr. 67).
+- Client–Server: **socket** (IP kèm số hiệu cổng), RPC, RMI (tr. 68–74).
+
+## 5. Luồng (tr. 89–114)
+| | Tiến trình | Luồng |
+|---|---|---|
+| Không gian địa chỉ | riêng | dùng chung mã, dữ liệu, file mở |
+| Riêng của từng cái | tất cả | ID, bộ đếm lệnh, thanh ghi, ngăn xếp (tr. 89) |
+| Tạo, chuyển ngữ cảnh | tốn kém | rẻ |
+
+- Lợi ích: đáp ứng nhanh, chia sẻ tài nguyên, kinh tế, tận dụng đa xử lý (tr. 100).
+
+| Mô hình | Đặc điểm |
+|---|---|
+| Nhiều–một | hiệu quả nhưng một luồng bị chặn thì cả tiến trình bị chặn; không chạy song song (tr. 112) |
+| Một–một | song song thật; mỗi luồng người dùng cần một luồng nhân (Windows NT/2000/XP) (tr. 113) |
+| Nhiều–nhiều | kết hợp ưu điểm hai mô hình trên (tr. 114) |
+
+## 6. Khái niệm điều phối CPU (tr. 135–144)
+- Tiến trình xen kẽ chu kỳ tính toán và chu kỳ chờ vào ra (tr. 135).
+- Quyết định điều phối xảy ra khi (tr. 137): (1) Running → Waiting; (2) Running → Ready; (3) Waiting → Ready; (4) kết thúc.
+- Chỉ (1) và (4): **không trưng dụng**. Có thêm (2), (3): **trưng dụng**.
+- Tiêu chuẩn: độ sử dụng CPU và thông lượng càng lớn càng tốt; thời gian hoàn thành, chờ đợi, đáp ứng càng nhỏ càng tốt (tr. 143–144).
+
+## 7. Các thuật toán điều phối (tr. 146–152)
+| Thuật toán | Nguyên tắc | Ưu, nhược |
+|---|---|---|
+| **FCFS** | đến trước phục vụ trước, không trưng dụng | đơn giản; tiến trình ngắn phải chờ tiến trình dài |
+| **SJF** | chu kỳ CPU ngắn nhất trước, không trưng dụng | chờ trung bình nhỏ nhất; khó biết trước độ dài |
+| **SRTF** | SJF có trưng dụng: thời gian còn lại ngắn nhất | tối ưu khi đến không cùng lúc |
+| **Ưu tiên** | độ ưu tiên cao nhất trước | có thể **đói**; khắc phục bằng tăng dần ưu tiên theo thời gian chờ |
+| **RR** | mỗi lần tối đa một lượng tử $\tau$ rồi về cuối hàng đợi | đáp ứng tốt; $\tau$ lớn thành FCFS, $\tau$ nhỏ tốn chuyển ngữ cảnh |
+| **Đa mức** | mỗi tiến trình cố định ở một hàng đợi (tr. 150) | hàng đợi thấp có thể đói |
+| **Hồi tiếp đa mức** | tiến trình di chuyển giữa các hàng đợi (tr. 152) | linh hoạt, nhiều tham số |
+
+Ví dụ:
+- FCFS với P1 = 24, P2 = 3, P3 = 3 (tr. 146): thứ tự P1, P2, P3 chờ trung bình $(0+24+27)/3=17$; thứ tự P2, P3, P1 chỉ còn $(6+0+3)/3=3$.
+- RR cùng dữ liệu với $\tau=4$ (tr. 149): $(6+4+7)/3\approx5{,}66$.
+
+{fig:153|Hàng đợi hồi tiếp đa mức}
+
+## 8. Đa xử lý (tr. 155)
+Đa xử lý **không đối xứng**: một processor truy nhập cấu trúc dữ liệu hệ thống. **Đối xứng**: các processor tự điều phối, phải đồng bộ khi truy nhập dữ liệu chung.
+@@tips
+- Cách làm bài điều phối: vẽ biểu đồ Gantt → tìm thời điểm hoàn thành từng tiến trình → tính thời gian lưu lại rồi thời gian chờ.
+- Ví dụ SRTF trang 147 (P1 8 đến 0; P2 4 đến 1; P3 9 đến 2; P4 5 đến 3): thứ tự P1, P2, P4, P1, P3; chờ 9, 0, 15, 2; trung bình 6,5. Nếu SJF không trưng dụng: trung bình 7,75.
+- Ví dụ ưu tiên trang 148 (số nhỏ là ưu tiên cao): thứ tự P2, P5, P1, P3, P4; chờ trung bình 8,2. Đề có thể quy ước ngược, cần đọc kỹ.
+- RR khi tiến trình mới đến đúng lúc hết lượng tử: thường xếp tiến trình mới đến trước tiến trình vừa bị thu hồi CPU; nếu đề quy ước khác thì theo đề.
+- SRTF tối ưu về thời gian chờ trung bình, không phải thời gian đáp ứng.
+@@terms
+Tiến trình (process) :: Chương trình đang được thực hiện, có trạng thái và ngữ cảnh riêng :: 7
+PCB :: Khối điều khiển tiến trình, cấu trúc dữ liệu hệ điều hành dùng để lưu mọi thông tin về một tiến trình :: 25
+Mức đa chương trình :: Số tiến trình cùng nằm trong bộ nhớ, do bộ điều phối dài hạn kiểm soát :: 36
+Chuyển ngữ cảnh :: Cất ngữ cảnh tiến trình đang chạy và nạp ngữ cảnh tiến trình được chọn :: 39
+Swapping :: Đưa tiến trình ra bộ nhớ ngoài rồi nạp lại sau để giảm mức đa chương trình :: 38
+Tiến trình hợp tác :: Tiến trình có thể ảnh hưởng hoặc bị ảnh hưởng bởi tiến trình khác, thường do dùng chung dữ liệu :: 51
+IPC :: Cơ chế để tiến trình trao đổi thông điệp và đồng bộ mà không cần dùng chung biến :: 57-59
+Socket :: Đầu mút truyền thông, xác định bởi địa chỉ IP và số hiệu cổng :: 68-70
+Luồng (thread) :: Đơn vị sử dụng CPU cơ bản, có ID, bộ đếm lệnh, thanh ghi và ngăn xếp riêng, dùng chung phần còn lại của tiến trình :: 89
+Luồng mức người dùng :: Luồng do thư viện quản lý, nhân không biết; nhanh nhưng một luồng chờ thì cả tiến trình chờ :: 108
+Luồng mức nhân :: Luồng do nhân hệ điều hành quản lý và điều phối :: 109
+Điều phối trưng dụng :: CPU có thể bị thu hồi khi tiến trình chưa tự nhường :: 137,140
+Lượng tử thời gian :: Khoảng thời gian CPU tối đa cấp cho tiến trình mỗi lượt trong Round Robin, thường 10–100 ms :: 149
+Đói CPU (starvation) :: Tiến trình ưu tiên thấp chờ rất lâu, có thể không bao giờ được thực hiện :: 148
+@@formulas
+Thời gian lưu lại trong hệ thống :: t_{ht}=t_{kết\,thúc}-t_{đến} :: Mọi thuật toán :: t_ht: thời gian hoàn thành (turnaround) :: 143
+Thời gian chờ đợi :: t_{chờ}=t_{ht}-t_{CPU} :: Tiến trình chỉ có một chu kỳ CPU, không vào ra (giả thiết của slide) :: t_CPU: tổng thời gian dùng CPU :: 144
+Thời gian chờ trung bình :: \bar t_{chờ}=\frac1n\sum_{i=1}^{n}t_{chờ,i} :: Dùng để so sánh các thuật toán :: n: số tiến trình :: 144 :: FCFS với 24, 3, 3 cho 17
+Chờ tối đa giữa hai lượt trong RR :: t_{max}=(n-1)\tau :: Có n tiến trình trong hàng đợi sẵn sàng, bỏ qua thời gian chuyển ngữ cảnh :: n: số tiến trình; τ: lượng tử :: 149
+Tỉ lệ CPU lãng phí do điều phối :: \frac{t_s}{t_s+t_p} :: Mỗi lần điều phối mất t_s, sau đó tiến trình chạy t_p :: t_s: thời gian điều phối; t_p: thời gian tiến trình chạy :: 37 :: 10/(100+10) ≈ 9%
+@@cards
+Vì sao không có chuyển trạng thái Waiting → Running? :: Xong vào ra tiến trình chỉ về Ready, phải được bộ điều phối chọn mới được chạy. :: 22-23
+Bộ điều phối nào quyết định mức đa chương trình? :: Bộ điều phối dài hạn. :: 36
+Luồng trong cùng tiến trình dùng chung gì, có riêng gì? :: Chung mã, dữ liệu, file; riêng ID, bộ đếm lệnh, thanh ghi, ngăn xếp. :: 89
+Nhược điểm của mô hình luồng nhiều–một? :: Một luồng bị chặn thì cả tiến trình bị chặn, không chạy song song trên nhiều processor. :: 112
+Bốn thời điểm điều phối CPU, thời điểm nào không trưng dụng? :: Running→Waiting, Running→Ready, Waiting→Ready, kết thúc; trường hợp đầu và cuối là không trưng dụng. :: 137
+Chọn lượng tử τ quá lớn hoặc quá nhỏ thì sao? :: Quá lớn: RR thành FCFS. Quá nhỏ: tốn nhiều thời gian chuyển ngữ cảnh. :: 149
+Khắc phục nạn đói trong điều phối ưu tiên? :: Tăng dần độ ưu tiên theo thời gian tiến trình ở trong hệ thống. :: 148
+Đa mức và hồi tiếp đa mức khác nhau ở đâu? :: Đa mức gắn cố định tiến trình vào một hàng đợi; hồi tiếp cho phép chuyển giữa các hàng đợi. :: 150-152
+
+@@ch 3 Đồng bộ tiến trình và bế tắc
+@@src os-lec-ch03
+## 1. Tài nguyên găng và đoạn găng (tr. 15–28)
+- **Race condition**: kết quả phụ thuộc thứ tự truy nhập dữ liệu dùng chung, ví dụ `Counter++` và `Counter--` xen kẽ ở mức lệnh máy (tr. 15–26).
+- **Tài nguyên găng**: tài nguyên hạn chế, số tiến trình phục vụ cùng lúc có giới hạn (tr. 23). **Đoạn găng**: đoạn chương trình sử dụng tài nguyên găng (tr. 27).
+
+| Yêu cầu của giải thuật điều độ (tr. 28) | Nội dung |
+|---|---|
+| Loại trừ lẫn nhau | không quá số tiến trình cho phép ở trong đoạn găng |
+| Tiến triển | tài nguyên còn khả năng phục vụ thì tiến trình muốn vào phải được vào |
+| Chờ đợi hữu hạn | tiến trình chờ không bị đợi vô hạn |
+
+## 2. Công cụ cấp thấp (tr. 30–46)
+| Phương pháp | Ý tưởng | Nhận xét |
+|---|---|---|
+| Khóa trong (tr. 33–36) | mỗi tiến trình có biến khóa riêng | bản đơn giản **sai**: kiểm tra và xác lập tách rời, hoặc cả hai cùng chờ |
+| Dekker (tr. 38–39) | khóa + biến ưu tiên `turn` | đúng với 2 tiến trình; phức tạp; **chờ đợi tích cực** |
+| Test-and-Set, Swap (tr. 42–45) | lệnh phần cứng nguyên tử | đơn giản, nhiều tiến trình; vẫn chờ tích cực, bản đơn giản không bảo đảm chờ hữu hạn |
+| Test-and-Set với `Waiting[]` (tr. 46) | trao quyền cho tiến trình đợi kế tiếp | thỏa cả ba yêu cầu |
+
+{fig:46|Test-and-Set cho nhiều tiến trình}
+
+## 3. Đèn báo – semaphore (tr. 48–62)
+```c
+P(S): S.value--;                     V(S): S.value++;
+      if (S.value < 0) {                   if (S.value <= 0) {
+          đưa tiến trình vào S.Ptr;            lấy P từ S.Ptr;
+          block(); }                           wakeup(P); }
+```
+- P, V phải **nguyên tử**. Dùng `block`/`wakeup` nên tránh chờ đợi tích cực (tr. 51–54).
+- `S.value` âm: trị tuyệt đối là **số tiến trình đang chờ** (tr. 55–60).
+
+| Mục đích | Khởi tạo | Cách dùng |
+|---|---|---|
+| Loại trừ lẫn nhau (tr. 49) | 1 | `P(S)` → đoạn găng → `V(S)` |
+| P1 xong rồi mới đến P2 (tr. 50) | 0 | P1 làm rồi `V(S)`; P2 `P(S)` rồi làm |
+| Tài nguyên có n đơn vị | n | `P` khi lấy, `V` khi trả |
+
+- Sai thứ tự hoặc quên P/V: mất loại trừ, hoặc bế tắc (tr. 62).
+
+## 4. Các bài toán đồng bộ kinh điển (tr. 77–123)
+**Producer–Consumer** (tr. 97): `full = 0`, `empty = N`, `mutex = 1`.
+```c
+Producer: tạo; P(empty); P(mutex); đặt vào; V(mutex); V(full);
+Consumer: P(full); P(mutex); lấy ra; V(mutex); V(empty); dùng;
+```
+- **Readers–Writers** (tr. 98): nhiều người đọc cùng lúc, người ghi phải độc chiếm.
+- **Barrier** (tr. 104), **H2O** (tr. 105), thợ cắt tóc ngủ gật (tr. 99): dùng đèn báo để hẹn gặp.
+- **Triết gia ăn tối** (tr. 113–123): 5 người, 5 đĩa; nếu cùng lấy đĩa bên trái thì **bế tắc**. Cách tránh: đưa việc lấy hai đĩa vào đoạn găng, hoặc người chẵn và lẻ lấy khác thứ tự.
+
+{fig:97|Producer–Consumer với ba đèn báo}
+
+## 5. Monitor (tr. 130–135)
+Kiểu dữ liệu trừu tượng gồm biến dùng chung và thủ tục truy nhập; **mỗi thời điểm chỉ một tiến trình hoạt động trong monitor**. Biến điều kiện có `wait()` và `signal()`; `signal` khi không có ai chờ thì **không có tác dụng**, khác với V của đèn báo.
+
+## 6. Bế tắc: khái niệm và điều kiện (tr. 140–174)
+- Trình tự dùng tài nguyên: yêu cầu → sử dụng → giải phóng (tr. 140).
+- **Bế tắc**: hai hay nhiều tiến trình cùng chờ sự kiện không bao giờ xảy ra (tr. 156).
+- **Bốn điều kiện cần, phải đồng thời có** (tr. 158): tài nguyên găng; giữ và chờ; không trưng dụng; chờ đợi vòng tròn.
+- **Đồ thị cung cấp tài nguyên** (tr. 161–174): cung yêu cầu P → R, cung sử dụng R → P.
+  - Không chu trình ⇒ không bế tắc.
+  - Có chu trình, mỗi tài nguyên **một** đơn vị ⇒ bế tắc; **nhiều** đơn vị ⇒ có thể bế tắc.
+
+{fig:165|Ký hiệu trong đồ thị cung cấp tài nguyên}
+
+## 7. Phòng ngừa và phòng tránh (tr. 176–270)
+| Điều kiện bị phá (tr. 178–188) | Biện pháp |
+|---|---|
+| Tài nguyên găng | giảm mức găng bằng SPOOL |
+| Giữ và chờ | cấp đủ ngay từ đầu, hoặc trả hết rồi mới xin |
+| Không trưng dụng | cho phép trưng dụng |
+| Chờ vòng tròn | đánh số tài nguyên, xin theo thứ tự tăng dần |
+
+- **Trạng thái an toàn**: tồn tại **chuỗi an toàn**, tức thứ tự để mọi tiến trình đều hoàn thành (tr. 201–216). Không an toàn chỉ là **có khả năng** bế tắc (tr. 216).
+- Mỗi tài nguyên một đơn vị: dùng đồ thị có **cung đòi hỏi**, chỉ cấp nếu không sinh chu trình (tr. 219–231).
+- **Banker** (tr. 233–236):
+  1. `Work = Available`, mọi `Finish = false`.
+  2. Tìm i có `Finish[i] = false` và `Need[i] ≤ Work`.
+  3. `Work += Allocation[i]`, `Finish[i] = true`, quay lại bước 2.
+  4. Mọi `Finish = true` thì an toàn.
+- **Xử lý yêu cầu** (tr. 251): kiểm `Request ≤ Need` (sai: lỗi) → `Request ≤ Available` (sai: phải đợi) → giả sử cấp → an toàn thì cấp thật, không thì hoàn lại.
+
+Ví dụ (tr. 237–270), tổng tài nguyên (10, 5, 7), Available = (3, 3, 2):
+
+| | Max | Allocation | Need |
+|---|---|---|---|
+| P0 | 7 5 3 | 0 1 0 | 7 4 3 |
+| P1 | 3 2 2 | 2 0 0 | 1 2 2 |
+| P2 | 9 0 2 | 3 0 2 | 6 0 0 |
+| P3 | 2 2 2 | 2 1 1 | 0 1 1 |
+| P4 | 4 3 3 | 0 0 2 | 4 3 1 |
+
+Chuỗi an toàn P1, P3, P4, P0, P2.
+
+## 8. Nhận biết và khắc phục (tr. 274–320)
+- Tài nguyên một đơn vị: tìm chu trình trong **đồ thị chờ đợi**, độ phức tạp $n^2$ (tr. 274–280).
+- Tài nguyên nhiều đơn vị: như Banker nhưng thay `Need` bằng `Request` **hiện tại** (tr. 285).
+- Khắc phục: **hủy tiến trình** (tất cả hoặc lần lượt, tr. 315) hoặc **trưng dụng tài nguyên**; cần chọn nạn nhân, quay lui, tránh đói (tr. 320).
+@@tips
+- Trong Producer–Consumer phải gọi `P(empty)`/`P(full)` **trước** `P(mutex)`; đảo lại có thể bế tắc. Trang 97 minh họa Consumer gọi `wait(mutex)` trước `wait(full)`: đó là thứ tự gây bế tắc khi bộ đệm rỗng.
+- Phân biệt: phòng ngừa làm một điều kiện cần không thể xảy ra; phòng tránh xét từng yêu cầu dựa trên nhu cầu tối đa; nhận biết để bế tắc xảy ra rồi xử lý.
+- Chuỗi an toàn có thể không duy nhất; đề trắc nghiệm có thể đưa chuỗi khác, cần thử từng phương án.
+- Với tài nguyên một loại m đơn vị, n tiến trình mỗi cái cần tối đa k: chắc chắn không bế tắc khi $m\ge n(k-1)+1$.
+@@terms
+Race condition :: Tình huống kết quả phụ thuộc vào trật tự truy nhập dữ liệu dùng chung của các tiến trình :: 26
+Tài nguyên găng :: Tài nguyên hạn chế về khả năng sử dụng chung, cần cho nhiều tiến trình cùng lúc :: 23
+Đoạn găng (critical section) :: Đoạn chương trình sử dụng tài nguyên găng :: 27
+Loại trừ lẫn nhau :: Không để số tiến trình trong đoạn găng vượt quá khả năng phục vụ của tài nguyên :: 28
+Chờ đợi tích cực (busy waiting) :: Tiến trình liên tục kiểm tra điều kiện trong vòng lặp nên vẫn tốn CPU khi đang chờ :: 39
+Test-and-Set :: Lệnh phần cứng nguyên tử vừa đọc giá trị cũ vừa đặt khóa bằng true :: 42
+Đèn báo (semaphore) :: Biến nguyên chỉ truy nhập được qua hai thao tác nguyên tử P và V :: 48
+block và wakeup :: Thao tác tạm dừng tiến trình đang chạy và đánh thức tiến trình đang chờ :: 51
+Monitor :: Kiểu dữ liệu trừu tượng bảo đảm mỗi thời điểm chỉ một tiến trình thực hiện bên trong :: 130-131
+Bế tắc (deadlock) :: Tình trạng các tiến trình chờ đợi lẫn nhau một sự kiện không bao giờ xảy ra :: 156
+Trạng thái an toàn :: Trạng thái có thể cấp tài nguyên cho từng tiến trình theo một thứ tự nào đó mà không bế tắc :: 205
+Chuỗi an toàn :: Thứ tự tiến trình mà nhu cầu còn lại của mỗi tiến trình được đáp ứng bởi tài nguyên rỗi và tài nguyên các tiến trình trước nó trả lại :: 206
+Đồ thị cung cấp tài nguyên :: Đồ thị có hướng gồm đỉnh tiến trình, đỉnh tài nguyên, cung yêu cầu và cung sử dụng :: 161-165
+Đồ thị chờ đợi :: Đồ thị chỉ gồm tiến trình; cung Pi → Pj nghĩa là Pi chờ tài nguyên Pj đang giữ :: 274-276
+@@formulas
+Nhu cầu còn lại :: Need_{i,j}=Max_{i,j}-Allocation_{i,j} :: Biết trước nhu cầu tối đa của mọi tiến trình :: i: tiến trình; j: kiểu tài nguyên :: 233-234 :: P0: (7,5,3) − (0,1,0) = (7,4,3)
+Tài nguyên còn rỗi :: Available_j=Total_j-\sum_i Allocation_{i,j} :: Tính tại thời điểm xét :: Total: tổng số đơn vị của tài nguyên j :: 237 :: (10,5,7) − (7,2,5) = (3,3,2)
+Điều kiện chọn tiến trình trong Banker :: Need_i\le Work :: So sánh theo từng thành phần, mọi loại tài nguyên đều phải thỏa :: Work: tài nguyên rỗi giả định :: 235-236
+Cập nhật Work :: Work\leftarrow Work+Allocation_i :: Sau khi giả định Pi hoàn thành và trả tài nguyên :: Allocation_i: tài nguyên Pi đang giữ :: 236
+Số tiến trình đang chờ ở đèn báo :: n_{chờ}=\max(0,-S.value) :: Cài đặt có block/wakeup, giá trị được phép âm :: S.value: giá trị hiện tại của đèn báo :: 55-60
+@@cards
+Ba yêu cầu của giải thuật điều độ đoạn găng? :: Loại trừ lẫn nhau, tiến triển, chờ đợi hữu hạn. :: 28
+Đèn báo dùng để loại trừ và để ép thứ tự được khởi tạo bằng mấy? :: Loại trừ: 1. Ép thứ tự: 0. :: 49-50
+S.value = −3 nghĩa là gì? :: Có ba tiến trình đang chờ ở đèn báo S. :: 55-60
+Giá trị đầu của full, empty, mutex trong Producer–Consumer? :: 0, N (kích thước bộ đệm), 1. :: 97
+Bốn điều kiện cần của bế tắc? :: Có tài nguyên găng, giữ và chờ, không trưng dụng, chờ đợi vòng tròn. :: 158
+Đồ thị có chu trình thì chắc chắn bế tắc không? :: Chỉ chắc chắn khi mỗi tài nguyên có một đơn vị; nhiều đơn vị thì mới là có thể. :: 174
+Trạng thái không an toàn có phải là bế tắc? :: Không, chỉ là có khả năng dẫn tới bế tắc. :: 216
+Khác biệt giữa thuật toán Banker và thuật toán nhận biết bế tắc? :: Banker dùng Need (nhu cầu tối đa còn lại), nhận biết dùng Request (yêu cầu hiện tại). :: 236,285
+Cách phá điều kiện chờ đợi vòng tròn? :: Đánh số các tài nguyên và chỉ cho xin theo thứ tự tăng dần. :: 184-188
+
+@@ch 4 Quản lý bộ nhớ
+@@src os-lec-ch04
+## 1. Địa chỉ và gắn kết địa chỉ (tr. 40–46)
+- Chương trình đi qua: mã nguồn → dịch → liên kết → nạp → thực hiện (tr. 40).
+- Địa chỉ có ba dạng: **biểu tượng**, **tương đối**, **tuyệt đối** (tr. 41). Có thể xác định địa chỉ vật lý lúc **dịch**, lúc **nạp** hoặc lúc **thực hiện** (tr. 42).
+- **Địa chỉ logic** do CPU sinh ra; **MMU** chuyển thành **địa chỉ vật lý** (tr. 46).
+
+## 2. Cấu trúc chương trình (tr. 48–74)
+| Cấu trúc | Cách làm | Nhận xét |
+|---|---|---|
+| Tuyến tính | liên kết tất cả thành một, nạp hết | nhanh, đơn giản; tốn bộ nhớ; không dùng chung thư viện (tr. 49–50) |
+| Nạp động | nạp modul khi được gọi | tiết kiệm; người lập trình tự quản lý (tr. 51–57) |
+| Liên kết động | liên kết khi chạy qua **stub** | nhiều tiến trình dùng chung modul, ví dụ DLL (tr. 58) |
+| Overlay | chia mức, các modul cùng mức thay nhau dùng một vùng | người dùng phải khai báo cấu trúc (tr. 61–74) |
+
+- Bộ nhớ cho overlay bằng tổng kích thước modul **lớn nhất của từng mức**. Ví dụ tr. 70: 80K + 80K + 120K = 280K.
+
+{fig:70|Ví dụ cấu trúc overlay}
+
+## 3. Phân chương (tr. 83–127)
+| | Phân chương cố định | Phân chương động |
+|---|---|---|
+| Kích thước chương | định trước | cấp đúng yêu cầu |
+| Phân đoạn (mảnh) | **trong** | **ngoài** |
+| Số tiến trình | tối đa bằng số chương | thay đổi |
+
+- Chọn vùng trống (tr. 98): **First-fit** vùng đầu tiên đủ; **Best-fit** vùng nhỏ nhất đủ; **Worst-fit** vùng lớn nhất.
+- **Buddy** (tr. 99–123): kích thước là lũy thừa của 2; chia đôi khi cấp, hợp hai nửa kề cùng gốc khi thu hồi. Xin 735 byte được 1K, xin 1205 byte được 2K.
+- Chống phân đoạn ngoài: **bố trí lại bộ nhớ** (tr. 124), chỉ làm được khi địa chỉ gắn lúc thực hiện; hoặc dùng phân trang.
+
+## 4. Phân đoạn (tr. 134–170)
+- Chương trình là tập đoạn theo cấu trúc logic; địa chỉ `<s, d>`.
+- Bảng đoạn **SCB**: M (đã nạp chưa), A (địa chỉ đầu), L (độ dài).
+- Truy nhập: kiểm `s` với STLR → đọc `SCB[s]` → M = 0 thì lỗi thiếu đoạn → `d ≥ L` thì lỗi truy nhập → địa chỉ = A + d (tr. 163).
+- Ví dụ (tr. 152–161): `<3,345>` → 3545; `<2,120>` → 4420; `<2,450>` → lỗi vì vượt độ dài đoạn.
+- Ưu: bảo vệ và **dùng chung** theo đơn vị logic (tr. 166); đoạn chung phải cùng số hiệu (tr. 169). Nhược: **phân đoạn ngoài** (tr. 170).
+
+{fig:165|Chuyển đổi địa chỉ trong phân đoạn}
+
+## 5. Phân trang (tr. 173–223)
+- Bộ nhớ vật lý chia thành **frame**, chương trình chia thành **trang** cùng kích thước $2^k$ (tr. 186).
+- Địa chỉ `<p, d>`; bảng trang cho số frame f; địa chỉ vật lý = $f\times2^k+d$.
+- M = 0 gây **lỗi trang**: nạp trang rồi thực hiện lại lệnh (tr. 190).
+- Ví dụ (tr. 182): trang 4 byte, địa chỉ logic 6 ⇒ p = 1, d = 2; trang 1 ở frame 6 ⇒ 6 × 4 + 2 = 26.
+- Ưu: **không phân đoạn ngoài** (tr. 198), dùng chung trang (40 người dùng: 8000K còn 2150K, tr. 203). Nhược: **phân đoạn trong** ở trang cuối, bảng trang lớn (tr. 209).
+- **Trang hai mức** (tr. 212–214): `<p1, p2, d>` = 10 + 10 + 12 bit; mỗi lần truy nhập dữ liệu mất 3 lần truy nhập bộ nhớ.
+- **TLB** (tr. 218): bộ đệm liên kết lưu cặp (trang, frame) mới dùng, khoảng 98% truy nhập đi qua TLB.
+
+{fig:194|Chuyển đổi địa chỉ trong phân trang}
+
+## 6. Kết hợp phân đoạn và phân trang (tr. 225–231)
+Mỗi đoạn được phân trang, địa chỉ `<s, p, d>`. SCB chỉ tới bảng trang của đoạn. Tránh phân đoạn ngoài, vẫn giữ cấu trúc logic; tốn hai bảng.
+
+{fig:230|Truy nhập khi kết hợp phân đoạn và phân trang}
+
+## 7. Bộ nhớ ảo và đổi trang (tr. 238–248)
+- Chỉ nạp phần cần dùng, chương trình có thể lớn hơn bộ nhớ thật (tr. 238).
+- Xử lý lỗi trang: tìm trang trên đĩa → tìm frame rỗi, nếu hết thì chọn trang đổi ra (ghi lại nếu đã sửa) → nạp → cập nhật bảng trang → chạy lại lệnh (tr. 239–241).
+
+| Thuật toán | Trang bị thay | Nhận xét |
+|---|---|---|
+| **FIFO** | vào bộ nhớ sớm nhất | đơn giản; có **nghịch lý Belady** (tr. 243–244) |
+| **OPT** | lâu nhất nữa mới dùng tới | ít lỗi nhất; không cài được vì cần biết tương lai (tr. 245) |
+| **LRU** | lâu nhất chưa dùng | không có Belady; cần bộ đếm hoặc dãy số hiệu trang (tr. 246–247) |
+| **LFU / MFU** | dùng ít nhất / nhiều nhất | dựa trên bộ đếm tần suất (tr. 248) |
+
+- Belady: dãy 1 2 3 4 1 2 5 1 2 3 4 5 theo FIFO, 3 frame có 9 lỗi nhưng 4 frame có 10 lỗi.
+
+## 8. Bộ xử lý Intel (tr. 252)
+Chế độ thực: địa chỉ = Segment × 16 + Offset, tối đa 1 MB. 80286: phân đoạn. Từ 80386: phân đoạn kết hợp phân trang.
+@@tips
+- "Phân đoạn" trong tài liệu môn này dùng cho hai nghĩa: *segmentation* (chiến lược) và *fragmentation* (mảnh nhớ lãng phí). Đọc theo ngữ cảnh.
+- Đổi địa chỉ phân trang: lấy địa chỉ chia cho kích thước trang, thương là p, dư là d. Nếu cho dạng nhị phân hoặc hex, tách thẳng k bit cuối.
+- Dãy tham chiếu trang 244 với 3 frame: FIFO 9, LRU 10, OPT 7 lỗi; với 4 frame: FIFO 10, LRU 8, OPT 6 lỗi (Claude tính).
+- Thời gian truy nhập trung bình có TLB (Claude bổ sung): $\alpha(t_{TLB}+t_m)+(1-\alpha)(t_{TLB}+2t_m)$ với bảng trang một mức và tỉ lệ trúng $\alpha$.
+- Những lần nạp trang đầu tiên vào frame còn trống cũng tính là lỗi trang.
+@@terms
+Địa chỉ logic :: Địa chỉ do CPU sinh ra khi thực hiện chương trình :: 46
+Địa chỉ vật lý :: Địa chỉ của ô nhớ thật, đưa tới bộ điều khiển bộ nhớ :: 46
+MMU :: Phần cứng chuyển địa chỉ logic thành địa chỉ vật lý khi thực hiện :: 46
+Stub :: Đoạn mã nhỏ trong chương trình dùng để tìm và gọi modul thư viện liên kết động :: 58
+Overlay :: Cấu trúc cho các modul không dùng đồng thời thay nhau chiếm cùng một vùng nhớ :: 61
+Phân đoạn trong (internal fragmentation) :: Phần nhớ thừa nằm trong vùng đã cấp cho tiến trình, ví dụ ở trang cuối khi phân trang :: 209
+Phân đoạn ngoài (external fragmentation) :: Tổng vùng trống đủ nhưng bị chia nhỏ, không liên tục nên không cấp được :: 127
+Buddy allocation :: Cấp phát theo khối kích thước lũy thừa của 2, chia đôi khi cấp và hợp lại khi thu hồi :: 99
+SCB :: Bảng quản lý đoạn, mỗi phần tử gồm dấu hiệu M, địa chỉ đầu A và độ dài L :: 137
+Frame (trang vật lý) :: Khối kích thước cố định của bộ nhớ vật lý, bằng kích thước trang :: 175
+Lỗi trang (page fault) :: Sự kiện truy nhập trang chưa có trong bộ nhớ vật lý (M = 0) :: 190
+TLB :: Tập thanh ghi liên kết lưu ánh xạ trang → frame của các trang mới truy nhập :: 218
+Trang nhiều mức :: Kỹ thuật phân trang chính bảng quản lý trang :: 212
+Bộ nhớ ảo :: Kỹ thuật cho phép thực hiện chương trình khi chỉ một phần nằm trong bộ nhớ thật :: 238
+Nghịch lý Belady :: Tăng số frame mà số lỗi trang lại tăng, xảy ra với FIFO :: 244
+@@formulas
+Địa chỉ vật lý khi phân đoạn :: ĐCVL=SCB[s].A+d :: s hợp lệ, M = 1 và d < SCB[s].L :: s: số hiệu đoạn; d: độ lệch; A: địa chỉ đầu; L: độ dài :: 163 :: <3,345> với A = 3200 cho 3545
+Tách địa chỉ khi phân trang :: p=\left\lfloor\frac{ĐC}{2^k}\right\rfloor,\quad d=ĐC\bmod 2^k :: Kích thước trang bằng 2^k byte :: ĐC: địa chỉ logic; p: số hiệu trang; d: độ lệch :: 182-186 :: Địa chỉ 6, trang 4 byte: p = 1, d = 2
+Địa chỉ vật lý khi phân trang :: ĐCVL=f\times2^k+d :: Trang p đã nạp (M = 1) vào frame f :: f: số hiệu frame :: 182-190 :: f = 6, d = 2, trang 4 byte cho 26
+Số phần tử của bảng trang :: \frac{2^n}{2^k}=2^{n-k} :: Bảng trang một mức phủ hết không gian địa chỉ n bit :: n: số bit địa chỉ; k: số bit độ lệch :: 209 :: 2^32 / 2^12 = 2^20
+Phân đoạn trong khi phân trang :: \left\lceil\frac{S}{2^k}\right\rceil2^k-S :: Chỉ phát sinh ở trang cuối cùng :: S: kích thước chương trình :: 209
+Bộ nhớ cần cho overlay :: \sum_{i}\max_j(S_{i,j}) :: Mỗi mức chỉ có một modul trong bộ nhớ tại một thời điểm :: S_ij: kích thước modul j ở mức i :: 61-74 :: 80 + 80 + 120 = 280K
+Kích thước khối Buddy :: 2^{\lceil\log_2 S\rceil} :: Khối nhỏ nhất là lũy thừa của 2 không nhỏ hơn S :: S: kích thước yêu cầu :: 99-123 :: 735 byte được 1024; 1205 byte được 2048
+Địa chỉ chế độ thực Intel :: ĐCVL=Seg\times16+Ofs :: Chế độ thực, thanh ghi 16 bit, địa chỉ tối đa 20 bit :: Seg: đoạn; Ofs: độ lệch :: 252
+@@cards
+Phân chương cố định và động gây loại mảnh nào? :: Cố định: phân đoạn trong. Động: phân đoạn ngoài. :: 83-127
+Điều kiện để bố trí lại bộ nhớ? :: Địa chỉ phải được xác định khi thực hiện chương trình. :: 124
+Khi nào phân đoạn báo lỗi truy nhập? :: Số hiệu đoạn vượt bảng, hoặc độ lệch d ≥ độ dài đoạn L. :: 163
+Phân trang loại bỏ loại mảnh nào, còn loại nào? :: Hết phân đoạn ngoài; còn phân đoạn trong ở trang cuối. :: 198,209
+Trang hai mức cần mấy lần truy nhập bộ nhớ cho một dữ liệu? :: Ba lần (hai lần bảng trang, một lần dữ liệu), nếu không có TLB. :: 214
+Vì sao OPT không cài đặt được? :: Cần biết trước dãy truy nhập trong tương lai. :: 245
+Thuật toán đổi trang nào có nghịch lý Belady? :: FIFO; LRU và OPT không có. :: 244-247
+Phân đoạn và phân trang khác nhau về cách chia thế nào? :: Đoạn theo cấu trúc logic, độ dài khác nhau; trang có kích thước cố định do phần cứng quyết định. :: 186
+
+@@ch 5 Quản lý hệ thống file
+@@src os-lec-ch05
+## 1. File và thao tác (tr. 11–51)
+- **File**: tập thông tin có tên, lưu trên bộ nhớ ngoài; là đơn vị lưu trữ logic nhỏ nhất với người dùng (tr. 11). Thuộc tính: tên, kiểu, vị trí, kích thước, bảo vệ, thời gian (tr. 12–19).
+- Sáu thao tác cơ bản (tr. 22): tạo, ghi, đọc, định vị (seek), xóa, thu gọn (truncate). Các thao tác khác như copy ghép từ chúng (tr. 50).
+- `open` đưa thông tin file vào **bảng file mở** và trả về chỉ số; `close` loại bỏ. Bảng có hai mức: toàn hệ thống và theo tiến trình (tr. 51).
+
+## 2. Thư mục (tr. 53–67)
+| Cấu trúc | Đặc điểm |
+|---|---|
+| Một mức (tr. 56) | đơn giản; dễ trùng tên |
+| Hai mức (tr. 57) | mỗi người dùng một thư mục riêng |
+| Cây (tr. 61) | nhóm được file; đường dẫn tuyệt đối hoặc tương đối |
+| Dùng chung – đồ thị (tr. 62) | một file có nhiều đường dẫn (link); phức tạp khi xóa |
+
+- Cài đặt: **danh sách tuyến tính** (đơn giản, tìm chậm) hoặc **bảng băm** (nhanh, phải xử lý đụng độ) (tr. 65–67).
+
+## 3. Phân phối vùng lưu trữ (tr. 69–92)
+| | Liên tục | Liên kết | Chỉ mục |
+|---|---|---|---|
+| Thư mục lưu | khối đầu, số khối | khối đầu, khối cuối | khối chỉ mục |
+| Truy nhập trực tiếp | có | **không** | có |
+| Phân đoạn ngoài | **có** | không | không |
+| Tăng kích thước | khó | dễ | dễ |
+| Nhược khác | phải biết trước kích thước | mất một con trỏ là mất phần sau | tốn khối chỉ mục |
+
+- **UNIX** (tr. 92): 12 khối trực tiếp, rồi gián tiếp đơn, đôi, ba.
+
+{fig:92|Sơ đồ kết hợp của UNIX}
+
+## 4. Quản lý vùng trống (tr. 94)
+**Bit vector** (theo slide: 1 là rỗi, 0 là đã cấp) · Danh sách liên kết · Nhóm · Đếm.
+
+## 5. Đĩa từ và phân vùng (tr. 99–141)
+- Tọa độ (H, C, S): mặt và rãnh đánh số **từ 0**, sector đánh số **từ 1** (tr. 99, 124). Boot sector đĩa mềm là <0, 0, 1> (tr. 121).
+- Số hiệu sector tăng theo thứ tự **Sector → Header → Cylinder** (tr. 124).
+- **MBR** (tr. 133): sector 0 của đĩa, gồm chương trình nhận biết, **bảng phân chương 64 byte = 4 × 16 byte**, chữ ký 55AA.
+
+| Offset trong phần tử (tr. 134) | Ý nghĩa |
+|---|---|
+| 0 (1B) | 80h: tích cực; 0: không |
+| 1–3 | địa chỉ đầu (mặt, sector và cylinder) |
+| 4 (1B) | loại: 05/0F mở rộng, 06 Big DOS, 07 NTFS, 0B FAT32 |
+| 5–7 | địa chỉ cuối |
+| 8 (4B) | số hiệu sector đầu |
+| 12 (4B) | số sector của phân vùng |
+
+- Phân vùng mở rộng chứa chuỗi phân vùng logic (tr. 137).
+- **GPT** (tr. 141): LBA 0 là MBR bảo vệ, LBA 1 là header, 128 phần tử × 128 byte, địa chỉ LBA 8 byte.
+
+{fig:133|Cấu trúc Master Boot Record}
+
+## 6. Hệ thống FAT (tr. 143–205)
+- Bố cục FAT12/16: **Boot sector | FAT1 | FAT2 | ROOT | DATA**. Trong FAT32, thư mục gốc nằm trong vùng dữ liệu (tr. 144).
+- **Boot sector** (tr. 146): bảng tham số đĩa (BPB), chương trình mồi, chữ ký 55AA.
+
+| Offset BPB (tr. 147) | Nội dung |
+|---|---|
+| 11 (2B) | số byte một sector |
+| 13 (1B) | số sector một cluster |
+| 14 (2B) | số sector để dành trước FAT |
+| 16 (1B) | số bảng FAT |
+| 17 (2B) | số phần tử ROOT (FAT32: 0) |
+| 22 (2B) | số sector một bảng FAT |
+| 28 (4B) | số sector ẩn trước phân vùng |
+| 32 (4B) | tổng số sector |
+
+- **Bảng FAT** (tr. 199), giá trị phần tử N (dạng FAT12):
+
+| Giá trị | Cluster N |
+|---|---|
+| 000 | rỗi |
+| 002–FEF | đang dùng; giá trị là **cluster kế tiếp** |
+| FF7 | hỏng |
+| FF8–FFF | cluster cuối của file |
+
+- Cluster dữ liệu đầu tiên mang **số 2**. Đọc file: lấy cluster đầu từ thư mục rồi lần theo FAT tới khi gặp FF8–FFF (tr. 200–205).
+
+{fig:201|Liên kết các cluster của file}
+
+## 7. Phần tử thư mục FAT, 32 byte (tr. 209–222)
+| Offset | Nội dung (tr. 210) |
+|---|---|
+| 0 (8B), 8 (3B) | tên, phần mở rộng |
+| 11 (1B) | thuộc tính |
+| 20 (2B) | cluster đầu, phần cao (FAT32) |
+| 22 (2B), 24 (2B) | giờ, ngày cập nhật cuối |
+| 26 (2B) | cluster đầu, phần thấp |
+| 28 (4B) | kích thước (byte) |
+
+- Byte đầu của tên (tr. 211): E5h đã xóa; 00h chưa dùng; 2Eh thư mục `.`/`..`.
+- Byte thuộc tính (tr. 218), từ bit 0: Read-only, Hidden, System, Volume, Directory, Archive. **0Fh** là phần tử tên dài (LFN), mỗi phần tử chứa 13 ký tự (tr. 221).
+- Ví dụ: 15:34:45 → 7C56h (tr. 219); 17/5/2011 → 3EB1h (tr. 220).
+
+{fig:210|Cấu trúc một phần tử thư mục}
+@@tips
+- Số nguyên trên đĩa lưu theo **little-endian**: đọc `56 7C` là 7C56h.
+- Số sector đầu vùng dữ liệu phải trừ 2 khi đổi từ cluster, vì cluster đầu tiên là số 2.
+- Tr. 147 chú thích số sector một bảng FAT là 209; hai byte mẫu D1 09 đọc đúng là 09D1h = 2513.
+- Giây trong trường thời gian lưu theo đơn vị 2 giây nên luôn mất lẻ 1 giây.
+- Xóa file trong FAT chỉ đổi byte đầu thành E5h và trả cluster về 0; dữ liệu còn nên có thể cứu được.
+- Quy ước 1 = rỗi của bit vector không thống nhất giữa các sách; theo slide là 1 = rỗi, 0 = đã cấp.
+@@terms
+File :: Tập hợp thông tin có liên quan, có tên, lưu trên bộ nhớ ngoài :: 11
+Bảng file mở :: Bảng chứa thông tin các file đang mở để không phải tìm lại trong thư mục mỗi lần truy nhập :: 51
+Phân phối liên tục :: File chiếm dãy khối liên tiếp trên thiết bị :: 72-75
+Phân phối liên kết :: Mỗi khối chứa con trỏ tới khối tiếp theo :: 83
+Phân phối chỉ mục :: Các con trỏ tới khối dữ liệu tập trung trong khối chỉ mục :: 90
+Cylinder :: Tập các rãnh cùng bán kính trên mọi mặt đĩa :: 124
+Sector :: Đơn vị thông tin nhỏ nhất hệ thống dùng làm việc với đĩa :: 121
+MBR :: Sector đầu tiên của đĩa, chứa chương trình nhận biết, bảng phân chương và chữ ký 55AA :: 133
+GPT :: Bảng phân vùng dùng địa chỉ LBA 8 byte, 128 phần tử, khắc phục giới hạn của MBR :: 141
+Boot sector :: Sector đầu tiên của phân vùng, gồm bảng tham số đĩa, chương trình mồi và chữ ký 55AA :: 146
+Cluster :: Nhóm sector liên tiếp, đơn vị cấp phát cho file :: 143
+Bảng FAT :: Bảng mà mỗi phần tử cho biết trạng thái và cluster kế tiếp của cluster tương ứng :: 197-199
+Long File Name :: Tên dài lưu trong các phần tử thư mục có thuộc tính 0Fh, mỗi phần tử 13 ký tự :: 221-222
+@@formulas
+Số hiệu sector từ tọa độ :: \#=(S-1)+N_S\,(H+N_H\,C) :: S đánh số từ 1; H, C từ 0; thứ tự Sector → Header → Cylinder :: N_S: số sector một rãnh; N_H: số mặt đĩa :: 121,124 :: 8 sector/rãnh: <1,0,1> cho #8
+Truy nhập khối i khi phân phối liên tục :: khối=b+i-1 :: i tính từ 1, 1 ≤ i ≤ số khối của file :: b: khối bắt đầu :: 75
+Sector đầu vùng dữ liệu FAT12/16 :: D=R+n_F\,S_F+\frac{32\,E}{B} :: Tính từ đầu phân vùng :: R: số sector để dành; n_F: số bảng FAT; S_F: số sector một FAT; E: số phần tử ROOT; B: byte một sector :: 144,147 :: 1 + 2·2513 + 32 = 5059
+Sector đầu của cluster N :: s=D+(N-2)\,S_C :: N ≥ 2 :: D: sector đầu vùng dữ liệu; S_C: số sector một cluster :: 144-147,205
+Trường thời gian :: T=h\cdot2^{11}+m\cdot2^5+\left\lfloor\frac{s}{2}\right\rfloor :: Số 16 bit: 5 bit giờ, 6 bit phút, 5 bit giây/2 :: h: giờ; m: phút; s: giây :: 219 :: 15:34:45 cho 7C56h
+Trường ngày tháng :: D=(Y-1980)\cdot2^9+M\cdot2^5+d :: Số 16 bit: 7 bit năm, 4 bit tháng, 5 bit ngày :: Y: năm; M: tháng; d: ngày :: 220 :: 17/5/2011 cho 3EB1h
+Số khối tối đa của file UNIX :: 12+k+k^2+k^3 :: Có đủ gián tiếp đơn, đôi, ba :: k: số địa chỉ trong một khối, bằng kích thước khối chia kích thước địa chỉ :: 92
+Số cluster của file :: \left\lceil\frac{kích\ thước\ file}{kích\ thước\ cluster}\right\rceil :: Cluster cuối có thể dùng không hết :: - :: 143
+@@cards
+Phương pháp phân phối nào không truy nhập trực tiếp được? :: Phân phối liên kết. :: 83-84
+Phương pháp phân phối nào gây phân đoạn ngoài? :: Phân phối liên tục. :: 72-75
+Bảng phân chương trong MBR có bao nhiêu phần tử, mỗi phần tử bao nhiêu byte? :: 4 phần tử, mỗi phần tử 16 byte. :: 133
+Phần tử FAT12 bằng FF7, FFF, 000 nghĩa là gì? :: Cluster hỏng; cluster cuối của file; cluster rỗi. :: 199
+Cluster dữ liệu đầu tiên mang số mấy? :: Số 2. :: 205
+Byte thuộc tính 0Fh cho biết điều gì? :: Phần tử này dùng cho tên file dài (LFN). :: 218
+Byte đầu tên file là E5h và 00h khác nhau thế nào? :: E5h: phần tử đã bị xóa; 00h: phần tử chưa từng dùng. :: 211
+Thư mục gốc của FAT16 và FAT32 khác nhau thế nào? :: FAT16 có vùng ROOT riêng kích thước cố định; FAT32 đặt trong vùng dữ liệu như file thường. :: 144
+Ưu điểm chính của GPT so với MBR? :: 128 phân vùng và địa chỉ 8 byte, dùng được đĩa lớn hơn. :: 141
+
+@@ch 6 Quản lý vào ra
+@@src os-lec19-ch05
+## 1. Thiết bị và bộ điều khiển (tr. 6–14)
+- **Thiết bị khối** (đĩa): truy nhập theo khối, có thể ngẫu nhiên. **Thiết bị ký tự** (bàn phím, máy in): luồng ký tự tuần tự (tr. 6).
+- **Thiết bị điều khiển** (controller) là phần cứng nối thiết bị với hệ thống, có thanh ghi dữ liệu, trạng thái, điều khiển (tr. 7–11). **Driver** là phần mềm trong nhân, gồm mức cao và mức thấp (tr. 12).
+
+| Cách biết thiết bị xong việc (tr. 14) | Hoạt động | Nhận xét |
+|---|---|---|
+| Ngắt | thiết bị phát tín hiệu cho CPU | CPU làm việc khác trong lúc chờ |
+| Thăm dò (polling) | CPU định kỳ đọc thanh ghi trạng thái | lãng phí nếu vào ra không thường xuyên |
+
+Thiết bị mạng tốc độ cao kết hợp cả hai: ngắt ở gói đầu, thăm dò các gói sau.
+
+## 2. Ngắt (tr. 16–18)
+- **Ngắt**: dừng đột xuất chương trình đang chạy để chuyển sang chương trình xử lý một sự kiện (tr. 16).
+
+| Tiêu chí (tr. 17) | Loại |
+|---|---|
+| Nguồn gốc | trong / ngoài |
+| Thiết bị | cứng / mềm |
+| Khả năng quản lý | che được / không che được |
+| Thời điểm | yêu cầu / báo cáo |
+
+- **Năm bước xử lý** (tr. 18): ghi đặc trưng sự kiện → lưu trạng thái tiến trình bị ngắt → nạp địa chỉ chương trình xử lý ngắt (bảng vector ngắt) → thực hiện → khôi phục tiến trình.
+
+## 3. Vùng đệm (tr. 21–24)
+- Mục đích: thiết bị chậm hơn CPU, nên giảm số lần vào ra, làm song song vào ra với tính toán, đọc trước dữ liệu (tr. 21).
+
+| Tiêu chí | Loại |
+|---|---|
+| Chiều dữ liệu (tr. 22) | đệm vào / đệm ra |
+| Nơi gắn (tr. 23) | gắn với **thiết bị** (tạo khi mở, xóa khi đóng) / gắn với **hệ thống** (tồn tại suốt, dùng chung, là tài nguyên găng) |
+| Cấu trúc (tr. 24) | trung chuyển / xử lý / vòng tròn |
+
+- **Vùng đệm vòng tròn** gồm ba vùng: vào, ra, xử lý, luân phiên đổi vai trò (tr. 24).
+
+## 4. Quản lý lỗi (tr. 26–27)
+Kiểm tra chẵn lẻ, tổng kiểm tra. Gặp lỗi thì thử lại nhiều lần; lỗi ổn định thì khôi phục thông tin hoặc báo lỗi qua **mã trả về**.
+
+## 5. SPOOL (tr. 29–31)
+- *Simultaneous Peripheral Operation On-Line*: dùng phần mềm mô phỏng thiết bị; dữ liệu ghi tạm ra đĩa rồi mới đưa ra thiết bị thật.
+- Tạo hiệu ứng dùng **song song** cho thiết bị chỉ dùng tuần tự, ví dụ máy in ảo. Nhờ đó giảm mức độ găng của tài nguyên.
+
+{fig:30|SPOOL với máy in ảo}
+
+## 6. Điều phối truy nhập đĩa (tr. 35–45)
+- Thời gian truy nhập = **định vị** (seek) + **trễ quay** (tr. 35). Điều phối nhằm giảm tổng quãng đường di chuyển đầu từ (tr. 36).
+
+| Thuật toán | Cách chọn | Nhận xét |
+|---|---|---|
+| **FCFS** (tr. 39) | theo thứ tự đến | công bằng, không hiệu quả |
+| **SSTF** (tr. 40) | yêu cầu gần đầu từ nhất | tốt hơn FCFS; có thể **đói** |
+| **SCAN** (tr. 41) | quét tới tận biên rồi quay lại, phục vụ cả hai chiều | không đói |
+| **C-SCAN** (tr. 42–43) | quét một chiều, quay về đầu bên kia **không phục vụ** | thời gian chờ đồng đều hơn |
+| **LOOK / C-LOOK** (tr. 44) | như SCAN/C-SCAN nhưng chỉ tới yêu cầu xa nhất | bỏ quãng đường thừa |
+
+Ví dụ (tr. 38): yêu cầu 98, 183, 37, 122, 14, 124, 65, 67; đầu từ ở 53; đĩa 0–199.
+- SSTF: 53 → 65 → 67 → 37 → 14 → 98 → 122 → 124 → 183, tổng **236**.
+- Chọn thuật toán (tr. 45): SSTF phổ biến; SCAN/C-SCAN tốt khi nhiều yêu cầu; SSTF hoặc LOOK hợp làm mặc định.
+
+{fig:44|Minh họa C-LOOK}
+@@tips
+- Tr. 39 ghi tổng FCFS là 630; cộng đúng các đoạn 45 + 85 + 146 + 85 + 108 + 110 + 59 + 2 được **640**.
+- Tr. 41 ghi tổng SCAN là 235, đoạn đầu ghi 15; đúng là 53 → 37 = 16, tổng 53 + 183 = **236**.
+- Cùng ví dụ (Claude tính): LOOK đi về 0 trước: 39 + 169 = 208. C-SCAN và C-LOOK tùy đề có tính quãng quay về hay không, cần đọc kỹ.
+- Khác chương trình con: ngắt xảy ra bất ngờ, còn gọi chương trình con là do chương trình chủ động.
+- Chương này trong bộ slide 2019 đánh số là chương 5; kho dữ liệu xếp là chương 6.
+@@terms
+Thiết bị điều khiển (controller) :: Vi mạch điều khiển hoạt động và trao đổi dữ liệu với thiết bị ngoại vi :: 7-10
+Driver :: Phần mềm trong nhân làm việc trực tiếp với một loại thiết bị :: 12
+Ngắt (interrupt) :: Hiện tượng dừng đột xuất chương trình để chuyển sang chương trình khác ứng với một sự kiện :: 16
+Thăm dò (polling) :: Hệ điều hành định kỳ kiểm tra thanh ghi trạng thái của thiết bị :: 14
+Vector ngắt :: Địa chỉ dùng để tìm chương trình xử lý tương ứng với tín hiệu ngắt :: 14,18
+Vùng đệm (buffer) :: Vùng nhớ trung gian lưu thông tin trong các thao tác vào ra :: 21
+SPOOL :: Kỹ thuật mô phỏng thiết bị ngoại vi bằng phần mềm để dùng song song thiết bị tuần tự :: 29
+Seek time :: Thời gian dịch chuyển đầu từ tới cylinder chứa sector cần truy nhập :: 35
+Trễ quay (rotational latency) :: Thời gian chờ đĩa quay tới sector cần truy nhập :: 35
+SSTF :: Phục vụ yêu cầu có thời gian định vị từ vị trí hiện tại nhỏ nhất :: 40
+C-SCAN :: Quét một chiều, coi các cylinder như danh sách vòng :: 42
+@@formulas
+Thời gian truy nhập đĩa :: t=t_{seek}+t_{quay} :: Chưa kể thời gian truyền dữ liệu :: t_seek: thời gian định vị; t_quay: trễ quay :: 35
+Tổng dịch chuyển đầu từ :: \sum_{i=1}^{n}|c_i-c_{i-1}| :: c_0 là vị trí đầu từ ban đầu; SCAN và C-SCAN phải tính cả điểm biên :: c_i: cylinder phục vụ thứ i :: 36-41 :: SSTF với ví dụ trang 38 cho 236
+@@cards
+Khi nào thăm dò kém hơn ngắt? :: Khi thao tác vào ra không thường xuyên, CPU tốn chu kỳ thăm dò vô ích. :: 14
+Năm bước xử lý ngắt? :: Ghi đặc trưng sự kiện, lưu trạng thái tiến trình, nạp địa chỉ chương trình xử lý, thực hiện, khôi phục. :: 18
+Vì sao vùng đệm gắn với hệ thống phải được điều độ? :: Vì nhiều file và thiết bị dùng chung nên nó là tài nguyên găng. :: 23
+SPOOL đem lại lợi ích gì cho máy in? :: Nhiều tiến trình in đồng thời vào máy in ảo, dữ liệu xếp hàng rồi mới ra máy in thật. :: 29-30
+Thuật toán điều phối đĩa nào có thể gây đói? :: SSTF. :: 40
+SCAN và LOOK khác nhau ở đâu? :: SCAN đi tới tận cylinder biên; LOOK quay lại ngay sau yêu cầu xa nhất. :: 41-44
+C-SCAN khác SCAN ở điểm nào? :: Chiều quay về không phục vụ yêu cầu nào, nên thời gian chờ đồng đều hơn. :: 42

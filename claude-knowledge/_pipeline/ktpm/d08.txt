@@ -1,0 +1,276 @@
+481 07 q100-p1-064 
+Hoàn chỉnh phát biểu sau: "...... là cách biểu diễn tốt để mô tả luồng hoạt động trong một usecase và thường được dùng trong mô hình nghiệp vụ"
+ A Biểu đồ lớp (class diagram)
+ B Biểu đồ trạng thái (state diagram)
+ C Biểu đồ cộng tác (collaboration diagram)
+*D Biểu đồ hoạt động (activity diagram)
+#482 07 lms-0703-005 [HÌNH lms-0703-p003-01] 
+Hình sau minh họa các thành phần của một hệ thống phần mềm được phát triển và triển khai trên nền tảng điện toán đám mây (cloud computing). Hãy xác định kiểu kiến trúc phù hợp?
+ A Data-Centered Architecture
+ B Data-Flow Architecture
+*C Layered Architecture
+ D Call and Return Architecture
+#483 07 q100-p1-006 [HÌNH q100-p1-p004-01] 
+Hình sau thuộc loại biểu đồ nào trong UML?
+ A Activity Diagram
+ B Class Diagram
+ C Object Diagram
+*D State Machine Diagram
+#484 07 q100-p1-009 [HÌNH q100-p1-p006-01] 
+Hình sau thuộc loại biểu đồ nào trong UML?
+ A Object Diagram
+*B Class Diagram
+ C Deployment Diagram
+ D Component Diagram
+#485 07 q100-p1-012 
+Hình sau thuộc loại biểu đồ nào trong UML?
+ A Deployment Diagram
+*B Activity Diagram
+ C Class Diagram
+ D Package Diagram
+#486 07 q100-p1-079 
+Hình sau thuộc loại biểu đồ nào trong UML?
+ A Object Diagram
+*B Component Diagram
+ C Package Diagram
+ D Profile Diagram
+#487 07 q100-p1-085 
+Hình sau thuộc loại biểu đồ nào trong UML?
+ A Package Diagram
+ B Component Diagram
+ C Object Diagram
+*D Deployment Diagram
+#488 07 q100-p1-100 [HÌNH q100-p1-p048-01] 
+Hình sau thuộc loại biểu đồ nào trong UML?
+*A Package Diagram
+ B Use-Case Diagram
+ C Deployment Diagram
+ D Object Diagram 101 Vấn đề được phát hiện càng muộn trong quá trình phát triển phần mềm thì càng khó khắc phục. Giải thích ngắn gọn lý do? Chi phí tăng cao: Sửa lỗi ở giai đoạn sau càng tốn kém hơn, vì nó có thể đòi hỏi phải thay đổi nhiều phần của hệ thống đã được xây dựng. Thời gian tăng lên: Sửa lỗi ở giai đoạn muộn có thể làm trễ lịch trình phát triển, ảnh hưởng đến các công việc khác và gây trễ hạn. Khả năng tương tác: Càng gần cuối quá trình phát triển, các thành viên trong nhóm phát triển có thể đã chuyển sang các dự án mới hoặc không còn hiểu rõ về mã nguồn cũ, làm tăng khả năng gặp khó khăn khi giải quyết vấn đề. Ảnh hưởng đến chất lượng sản phẩm: Việc sửa lỗi ở giai đoạn muộn có thể dẫn đến việc triển khai sản phẩm với chất lượng thấp hơn, ảnh hưởng đến trải nghiệm người dùng và uy tín của sản phẩm. Rủi ro về tính bảo mật: Nếu vấn đề liên quan đến bảo mật, việc phát hiện muộn có thểlà tă bịtấ ô h ặ ất dữliệ t 102 Xem xét hai thành phần phần mềm A và B. Hai kỹ sư phần mềm, Linh và Hùng, đo lường sự phụ thuộc giữa A và B. Linh sử dụng những sự phụ thuộc này khi tính toán mức độ gắn kết (cohesion) và Hùng sử dụng những sự phụ thuộc này khi tính toán mức độ liên kết (coupling). Điều này có khả thi không khi sử dụng cùng các phụ thuộc giữa A và B để tính toán cho cohesion và coupling, nếu cả hai kỹ sư đang thực hiện những phép tính hợp lý và hữu ích? Trong 1–2 câu, giải thích tại sao có hoặc tại sao không. Không khả thi. Mức độ gắn kết (cohesion) và mức độ liên kết (coupling) là hai khái niệm đối lập trong thiết kế phần mềm. Mức độ gắn kết đo lường sự liên quan chặt chẽ giữa các thành phần bên trong một module, trong khi mức độ liên kết đo lường mức độ phụ thuộc giữa các module khác nhau. Do đó, sự phụ thuộc giữa A và B sẽ được sử dụng khác nhau khi tính toán cho cohesion và coupling. Linh và Hùng sử dụng những sự phụ thuộc này để đo lường các khía cạnh khác nhau của thiết kế hầ ề à khô thểth thếlẫ h t á tí h t á à 103 Luật Hôn nhân và gia đình năm 2014 của Việt Nam quy định về điều kiện đăng ký kết hôn, theo đó: độ tuổi đăng ký kết hôn đối với nam là từ đủ 20 tuổi, còn đối với nữ là từ đủ 18 tuổi. Một lập trình viên xây dựng một phương thức như sau với hai tham số vào là tuổi người nam và tuổi người nữ, kết quả trả về là số năm phải chờ đợi để đủ tuổi kết hôn theo quy định của pháp luật. Hãy giúp lập trình viên này xây dựng testcase để kiểm thử cho phương thức theo kỹ thuật kiểm thử luồng điều khiển của kiểm thử hộp trắng trong 2 tình a) Bao phủ lệnh b) Bao phủ nhánh Enter your answer 104 Vì sao nói kiểm nghiệm phần mềm không khẳng định được phần mềm không còn khiếm khuyết, chỉ khẳng định được phần mềm có lỗi và giảm thiểu lỗi? 1 số lý do: Không thể kiểm tra tất cả các trường hợp: Phần mềm thường phức tạp, với hàng triệu dòng mã và nhiều kịch bản sử dụng khác nhau. Kiểm thử không thể kiểm tra mọi trường hợp có thể xảy ra trong mọi điều kiện sử dụng. Hạn chế về thời gian và nguồn lực: Kiểm thử thường bị hạn chế về thời gian và nguồn lực, điều này có thể làm giảm khả năng kiểm tra mọi khía cạnh của phần mềm và bỏ qua một số trường hợp lỗi. Ngôn ngữ và logic hạn chế của con người: Người kiểm thử thường chỉ có thể tập trung vào một số lượng giới hạn các trường hợp kiểm thử và không thể dự đoán mọi tình huống mà người dùng có thể gặp phải. Thay đổi liên tục: Phần mềm thường xuyên trải qua sự thay đổi, cập nhật, và mở rộng. Các thay đổi này có thể đưa vào những lỗi mới mà kiểm thử trước đó không phát hiện. Chưa thể kiểm soát mọi yếu tố: Có nhiều yếu tố không thể kiểm soát được trong ôi t ờ th tế h khô đồ hất ủ ề tả khô hắ hắ 105 Có nhiều mô hình quy trình phần mềm, làm thế nào để biết được một mô hình có phù hợp với một dự án phần mềm cụ thể hay không? Việc chọn một mô hình quy trình phần mềm phù hợp cho một dự án cụ thể đòi hỏi sự xem xét cẩn thận về các yếu tố khác nhau. Dưới đây là một số bước và yếu tố để xác định xem một mô hình quy trình phần mềm có thích hợp hay không: 1.Yêu cầu dự án: Đánh giá yêu cầu của dự án phần mềm. Mức độ chi tiết và sự biến động của yêu cầu có thể ảnh hưởng đến việc chọn mô hình. 2.Độ phức tạp của dự án: Nếu dự án có độ phức tạp cao, có nhiều sự thay đổi và mở rộng dự kiến, mô hình linh hoạt như Scrum hoặc Agile có thể phù hợp hơn. 3.Thời gian và nguồn lực: Xác định thời gian và nguồn lực có sẵn cho dự án. Các mô hình như Waterfall có thể yêu cầu nhiều thời gian hơn, trong khi các mô hình linh hoạt có thể phù hợp với các dự án có hạn nguồn lực và thời gian ngắn. 4.Tính ổn định của yêu cầu: Nếu yêu cầu dự án ổn định và ít thay đổi, mô hình Waterfall hoặc mô hình V-Model có thể phù hợp. 5.Quản lý dự án và nhóm phát triển: Đánh giá kỹ năng và kinh nghiệm của đội ngũ phát triển và phong cách quản lý dự án. Mô hình như Scrum yêu cầu sự linh hoạt và tương tác liên tục, trong khi Waterfall yêu cầu kế hoạch cẩn thận và quản lý chi tiết. 6.Yêu cầu về kiểm soát và đảm bảo chất lượng: Nếu kiểm soát và đảm bảo chất lượng là yếu tố quan trọng, các mô hình như Six Sigma hoặc mô hình V-Model có thể được xem xét. 7.Phản hồi từ khách hàng: Nếu sự tương tác liên tục và phản hồi từ khách hàng là quan trọng, các mô hình Agile như Scrum có thể là lựa chọn tốt. 8.Đặc điểm của ngành công nghiệp: Một số ngành công nghiệp yêu cầu các tiêu chuẩn cụ thể, và các mô hình quy trình phần mềm có thể được chọn dựa trên sự tuân thủ với các tiêu chuẩn đó. 9.Sự linh hoạt và sự thay đổi: Nếu dự án đối mặt với sự thay đổi thường xuyên, mô hình linh hoạt như Agile có thểlà l h hù h This content is created by the owner of the form. The data you submit will be sent to the form owner. Microsoft is not responsible for the privacy or security practices of its customers, including those of this form owner. Never give out your password. Microsoft Forms | AI-Powered surveys, quizzes and polls Create my own form Privacy and cookies | Terms of use
+#489 07 exam20221-027 [HÌNH exam20221-p011-01] ?
+Hình ảnh sau đây mô tả kiến trúc đơn giản của một hệ điều hành, hãy cho biết hình ảnh phù hợp với kiểu kiến trúc nào?
+ A Kiến trúc lấy dữ liệu làm trung tâm
+ B Kiến trúc luồng dữ liệu (đường ống và bộ lọc)
+ C Kiến trúc phân lớp
+ D Kiến trúc gọi và trả về
+#490 07 exam20221m-006 [HÌNH exam20221-mock-p003,exam20221-mock-p011] ?
+Hình ảnh sau đây tương ứng với kiểu kiến trúc hệ thống nào?
+ A Kiến trúc lấy dữ liệu làm trung tâm
+ B Kiến trúc luồng dữ liệu (đường ống và bộ lọc)
+ C Kiến trúc gọi và trả về
+ D Kiến trúc phân lớp
+#491 07 q100-p1-070 
+Khái niệm về hệ thống (system) là?
+*A Một tập hợp các thành phần liên kết với nhau, thể hiện trong một phạm vi xác định, hoạt động liên kết với nhau nhằm tạo tới mục đích xác định
+ B Một phần mềm hoàn chỉnh
+ C Một tập hợp của nhiều thành phần độc lập
+ D Một tập hợp của nhiều tổ chức
+#492 07 exam20221-023 ?
+Khái niệm về thiết kế phần mềm:
+ A Là các thiết kế tổng thể và thiết kế chi tiết
+ B Thiết kế chương trình, dữ liệu và giao diện
+ C Là 1 trong các giai đoạn của vòng đời phần mềm
+ D Là giai đoạn tiếp theo của PT nhằm xây dựng mô hình vật lý của PM về xử lý, dữ liệu, giao diện
+#493 07 lms-ch07-end-001 [HÌNH lms-ch07-end-p001-01] 
+Khảo sát một hệ thống thương mại điện tử, trong đó chức năng đặt hàng mới được gửi đến xử lý dưới dạng một thông điệp. Các đơn hàng được mã hóa để ngăn chặn những kẻ nghe trộm theo dõi đơn đặt hàng của khách hàng. Đơn hàng cũng chứa thông tin xác thực dưới dạng chứng chỉ số để đảm bảo rằng các đơn hàng chỉ được đặt bởi những khách hàng đáng tin cậy. Ngoài ra các đơn hàng trùng lặp (có thể do khách hàng vô tình nhấp vào nút ’Đặt hàng ngay’ nhiều lần) cũng cần xử lý loại bỏ. Chức năng này được thiết kế như hình minh họa dưới đây. Hãy xác định kiểu kiến trúc phù hợp?
+ A Data-Centered Architecture
+ B Layered systems
+ C Call and Return
+*D Pipes and filters
+#494 07 lms-0703-002 
+Kiểu kiến trúc nào hỗ trợ tốt nhất cho sự thay đổi trong thuật toán (cách thực hiện tính toán)?
+ A Data abstraction
+ B Data store or repository
+ C Call and return
+*D Pipes & filters
+#495 07 q100-p1-036 
+Kiểu liên kết nào được thể hiện trong sơ đồ lớp sau?
+ A Tất cả các lựa chọn còn lại
+ B Mỗi Instructor có một hoặc nhiều Student
+*C Mỗi Student có thể liên kết với nhiều Instructor
+ D Nhiều Student có thể được liên kết với mỗi Instructor
+#496 07 q100-p1-081 
+Ký hiệu sau được sử dụng trong biểu đồ UML nào?
+*A Biểu đồ hoạt động
+ B Biểu đồ ca sử dụng
+ C Biểu đồ trình tự
+ D Biểu đồ lớp
+#497 07 q100-p1-031 
+Liên kết (Coupling) là một chỉ báo chất lượng cho biết mức độ một module ...
+ A Tập trung vào một nhiệm vụ duy nhất
+ B Có thể hoàn thành chức năng của nó trong một cách thức phù hợp về thời gian
+ C Có thể được xây dựng một cách vững chắc
+*D Kết nối với module khác và môi trường bên ngoài
+#498 07 lms-0704-004 
+Liên kết (Coupling) là một chỉ báo chất lượng cho biết mức độ một mô-đun ...?
+ A Tập trung vào một nhiệm vụ duy nhất
+ B Có thể được xây dựng một cách vững chắc
+*C Kết nối với mô-đun khác và môi trường bên ngoài
+ D Có thể hoàn thành chức năng của nó trong một cách thức phù hợp về thời gian
+#499 07 q100-p1-082 
+Loại biểu đồ nào thường dùng để nắm bắt các luồng sự kiện (flow of event) của một usecase?
+ A Relationship diagram
+ B Class diagram
+*C Activity diagram
+ D Deployment diagram
+#500 07 q100-p2-045 
+Loại mô hình nào không được có trong kiến trúc phần mềm
+*A Dữ liệu
+ B Động
+ C Xử lý
+ D Cấu trúc
+#501 07 lms-0707-005 
+Loại mẫu thử nào sau đây được tạo lập với mục đích phối màu cho các thành phần đơn sắc?
+ A Bản phác thảo
+ B Bản đơn sắc
+*C Bản phối máu
+ D Lưới thông tin
+#502 07 lms-0707-004 
+Loại mẫu thử nào sau đây được tạo lập với mục đích định hình bố cục màn hình giao diện?
+*A Bản phác thảo
+ B Lưới thông tin
+ C Bản phối máu
+ D Bản đơn sắc
+#503 07 lms-0701-004 
+Lựa chọn nào không phải là một nguyên tắc của thiết kế phần mềm?
+ A Thiết kế nên được cấu trúc để thích ứng với thay đổi
+ B Thiết kế không nên ”phát minh lại bánh xe”
+*C Thiết kế chính là lập trình, kết quả thiết kế được biểu diễn bằng mã nguồn
+ D Thiết kế nên có thể truy ngược về mô hình phân tích
+#504 07 lms-0702-001 
+Lựa chọn nào không phải là một phần của các yếu tố thiết kế giao diện (Interface design elements)
+ A Đặc tả giao thức bên ngoài đến các hệ thống khác
+*B Thông tin về miền ứng dụng của phần mềm được xây dựng
+ C Đặc tả tương tác nội bộ giữa các thành phần
+ D Các màn hình tương tác của người dùng
+#505 07 lms-0701-005 
+Lựa chọn nào không phải là đặc trưng của một thiết kế tốt?
+ A Thiết kế nên cung cấp một bức tranh hoàn chỉnh của phần mềm
+*B Thiết kế không nên mô-đun hóa, phần mềm nên được xem xét như một khối tổng thể để đảm bảo nhất quán
+ C Thiết kế phải thực hiện tất cả các yêu cầu rõ ràng chứa trong mô hình phân tích
+ D Thiết kế phải là một hướng dẫn dễ hiểu, dễ đọc cho lập trình viên, người kiểm thử và người triển khai, vận hành phần mềm
+#506 07 lms-0704-001 [HÌNH lms-0704-p001-01] 
+Lựa chọn nào không được ngụ ý bởi sơ đồ lớp minh họa dưới đây?
+ A Một số giáo viên có thể dạy ba khóa học
+*B Một giáo viên chỉ dạy hai khóa học
+ C Một số giáo viên có thể không dạy bất kỳ khóa học nào
+ D Mỗi khóa học được giảng dạy bởi chính xác hai giáo viên
+#507 07 exam20221-041 ?
+Mô tả nào sau đây không phải là một hoạt động chính trong quy trình thiết kế giao diện người dùng?
+ A System prototyping (Phát triển một loạt các bản mẫu để thử nghiệm)
+ B User analysis (Tìm hiểu người dùng sẽ làm gì với hệ thống)
+ C Interface evaluation (Thử nghiệm các bản mẫu cùng với người dùng)
+ D Interface programming (Lập trình giao diện)
+#508 07 lms-0706-005 
+Mô tả sau đây thuộc loại nào: Sinh viên: Thông tin chung: - Độ tuổi: 18-22 - Trình độ văn hóa: tốt nghiệp trung học phổ thông - Hiện đang theo học tại các trường đại học tại Hà Nội, và có làm thêm (bán thời gian). Vai trò: - Người thực hiện công việc Mục đích / mục tiêu tương tác: - Được nhắc nhở thời hạn hoàn thành các bài tập, bài kiểm tra - Theo dõi lịch học - Tìm kiếm giải pháp hỗ trợ cân bằng trách nhiệm học tập với các hoạt động xã hội và lợi ích cá nhân.
+ A Báo cáo về nhu cầu người dùng
+ B Bản mô tả bối cảnh sử dụng
+ C Bản mô tả yêu cầu xuất phát từ nhu cầu của người dùng và bối cảnh sử dụng
+*D Hồ sơ người dùng
+#509 07 lms-0703-004 
+Mô tả về việc chỉ ra chi tiết và đầy đủ về thành phần, tạo điều kiện xây dựng phần mềm trong pha sau, được gọi là?
+ A Thiết kế hệ thống
+*B Thiết kế mức thành phần
+ C Thiết kế kiến trúc
+ D Thiết kế hướng đối tượng
+#510 07 q100-p1-024 
+Mẫu kiến trúc (kiểu kiến trúc) nhấn mạnh tới những nội dung?
+ A Tập hợp những thành phần
+ B Ràng buộc hay kết nối giữa các thành phần
+*C Tất cả các lựa chọn còn lại
+ D Mô hình ngữ nghĩa
+#511 07 lms-0705-002 
+Mệnh đề nào sau đây không đúng với quy trình thiết kế giao diện ?
+ A Tạo mẫu thử là một bước của quy trình thiết kế giao diện
+*B Hệ tương tác là trung tâm trong các hoạt động của quy trình thiết kế giao diện
+ C Quy trình thiết kế giao diện là quy trình lặp
+ D Xác định bối cảnh và yêu cầu sử dụng là một bước của quy trình thiết kế giao diện
+#512 07 q100-p2-063 
+Mối quan hệ thường thấy giữa độ kết dính (cohesion) và tính liên kết (coupling) là gì?
+ A Khi độ kết dính tăng, độ liên kết cũng tăng
+ B Không có mối liên quan cụ thể nào giữa độ kết dính và tính liên kết
+*C Khi độ kết dính tăng, độ liên kết sẽ giảm
+#513 07 lms-0703-003 
+Mỗi kiểu kiến trúc hay phong cách kiến trúc bao gồm?
+ A Một tập hợp các thành phần
+ B Các ràng buộc và các mô hình ngữ nghĩa
+*C Tất cả các phương án còn lại
+ D Một tập hợp các kết nối
+#514 07 lms-ch07-end-012 
+Một số lớp được phát hiện trong giai đoạn phân tích có thể được lược bỏ trong giai đoạn thiết kế.
+ A Sai
+*B Đúng
+#515 07 lms-0701-003 
+Một đặc trưng của thiết kế tốt là?
+ A Bao gồm đầy đủ các testcase cho tất cả thành phần phần mềm
+ B Cho thấy sự liên kết mạnh giữa các mô-đun
+ C Thiết kế được biểu diễn bằng mã nguồn nhằm mục đích mô tả
+*D Thực hiện tất cả các yêu cầu rõ ràng chứa trong mô hình phân tích
+#516 07 q100-p1-028 
+Mục đích của biểu đồ gói (package diagram) là?
+ A Biểu diễn các đối tượng cộng tác trong một usecase như thế nào
+ B Cung cấp một vài kỹ thuật hữu ích cho phân tích, thiết kế và viết mã
+ C Cung cấp định nghĩa chặt chẽ mục đích các hành vi và trạng thái hợp lệ của lớp
+*D Biểu diễn cho nhóm các lớp và các phụ thuộc giữa chúng
+#517 07 exam20221-007 ?
+Nhiệm vụ của thiết kế chi tiết:
+ A Là thiết kế đi sau thiết kế tổng thể chuẩn bị cho bước cài đặt
+ B Là thiết các lớp/mô đun cùng với giải thuật và cấu trúc dữ liệu; thiết kế giao diện
+ C Là thiết kế cơ sở dữ liệu
+ D Tất cả các mục trên
+#518 07 lms-0702-003 
+Nhận xét nào là không phù hợp liên quan đến việc phân hoạch mô-đun trong giai đoạn thiết kế chương trình?
+ A Trong thiết kế cấu trúc phân tầng, một mô-đun gọi đến mô-đun khác, cần chú ý tới độ sâu ở một giới hạn xác định
+*B Số lượng mô-đun không giới hạn, kích thước một mô-đun càng nhỏ càng tốt
+ C Số các mô-đun thành phần mà một mô-đun có thể gọi đến phải giới hạn
+ D Giao diện giữa các mô-đun phải được đơn giản hóa
+#519 07 lms-ch07-end-008 
+Những nguyên lý thiết kế giao diện cho phép người dùng ít phải ghi nhớ?
+*A Tất cả các lựa chọn còn lại
+ B Xác định những lối tắt trực quan
+ C Biểu lộ thông tin theo cách diễn tiến (tăng dần)
+ D Thiết lập những trường hợp mặc định có ý nghĩa
+#520 07 lms-ch07-end-017 
+Những phần tử mô hình thiết kế nào được sử dụng để mô tả mô hình thông tin được trình bày từ góc nhìn của người dùng?
+*A Data design elements
+ B Interface design elements
+ C Architectural design elements
+ D Component-level design elements
+#521 07 q100-p1-066 
+Nếu muốn tổ chức các phần tử vào trong các nhóm được sử dụng lại với sự che dấu thông tin đầy đủ, có thể sử dụng một trong các cấu trúc nào của UML?
+ A Class
+ B Package
+*C Subsystem hoặc Component
+ D Class và interface
+#522 07 lms-ch07-end-005 
+Phát biểu ”Một mô đun (thành phần) nên được mở cho sự mở rộng nhưng nên đóng cho các thay đổi” phù hợp với nguyên lý thiết kế nào?
+*A Nguyên lý mở-đóng (OCP)
+ B Nguyên lý tráo đổi phụ thuộc (DIP)
+ C Nguyên lý đóng chung (CCP)
+ D Nguyên lý tái sử dụng chung (CRP)
+#523 07 q100-p2-062 
+Phát biểu nào dưới đây mô tả phù hợp nhất cho nguyên lý mở-đóng (OCP) trong các nguyên lý thiết kế cơ bản ?
+ A Nhiều giao diện con cụ thể thì tốt hơn một giao diện lớn tổng quát.
+*B Một mô-đun (thành phần) nên được thiết kế thuận tiện cho việc mở rộng nhưng nên đóng cho việc hiệu chỉnh.
+ C Các lớp không được tái sử dụng cùng nhau thì không nên nhóm lại với nhau.
+ D Các lớp con nên được thiết kế để thay thế được các lớp cha.
+#524 07 q100-p1-055 
+Phát biểu nào sau đây là sai khi nói về thiết kế?
+ A Thiết kế không là code, code không là thiết kế
+*B Thiết kế phải chỉ ra được hệ thống thực thi như thế nào, các yêu cầu được hiện thực hóa ra sao
+ C Mô hình thiết kế cung cấp chi tiết về kiến trúc (architecture), giao diện (interfaces) và thành phần (component) cần thiết để cài đặt phần mềm
+ D Thiết kế phải được đánh giá chất lượng khi nó đang được tạo không phải khi nó có vấn đề
+#525 07 maianh-p2-012 [HÌNH maianh-gf-p021-01] ?
+Phát biểu nào sau đây là đúng cho biểu đồ class dưới đây
+ A Tồn tại các thể hiện của lớp B không liên kết với bất kỳ một thể hiện nào của lớp A1
+ B Tồn tại các thể hiện của lớp B không liên kết với bất kỳ một thể hiện nào của lớp A1 và A2
+ C Tồn tại các thể hiện của lớp B liên kết với cả thể hiện của lớp A1 và A2
+ D Một thể hiện của lớp A1 có thể trực tiếp liên kết với một thể hiện của lớp B
+ E Một thể hiện không trực tiếp của lớp A có thể liên kết với một thể hiện của lớp A2
+ F Một đối tượng của lớp A1 có quan hệ với lớp A thông qua quan hệ "là-một"
+#526 07 maianh-p2-010 [HÌNH maianh-gf-p019-01] ?
+Phát biểu nào sau đây là đúng cho biểu đồ dưới đây?
+ A Một Flat có thể liên kết với nhiều Tenant thông qua cùng 1 Leasing Contract
+ B Nếu 1 Tenant bị xoá thì toàn bộ Leasing Contract liên kết với nó cũng bị xoá theo
+ C Một Flat có thể liên kết với nhiều Tenant thông qua các Leasing Contract khác nhau
+ D Nếu 1 Flat bị xoá thì toàn bộ Leasing Contract liên kết với nó cũng bị xoá theo
+ E Một Tenant có thể liên kết với cùng 1 Flat nhiều lần qua các Leasing Contract khác nhau

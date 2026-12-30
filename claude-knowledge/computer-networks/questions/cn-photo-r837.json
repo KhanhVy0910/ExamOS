@@ -1,0 +1,46 @@
+{
+ "doc": "cn-photo-r837",
+ "source": "computer-networks/past-exams/đề chụp/Hình rnh837.jpg",
+ "questions": [
+  {
+   "id": "cn-photo-r837:b1a",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Địa chỉ IP",
+   "type": "short",
+   "stem": "(Bài 1a – trong bài 4 điểm) Cho đồ hình mạng như hình vẽ. Sử dụng địa chỉ 192.168.9.0/24 để chia mạng con. Cho biết số lượng mạng con cần chia, gán địa chỉ mạng, mặt nạ mạng, và dải địa chỉ có thể sử dụng cho mỗi mạng con.",
+   "options": [],
+   "answer": "Cần 6 mạng con, mượn 3 bit, mặt nạ 255.255.255.224 (/27). Các mạng: .0 (dùng được .1–.30), .32 (.33–.62), .64 (.65–.94), .96 (.97–.126), .128 (.129–.158), .160 (.161–.190); còn dư .192 (.193–.222), .224 (.225–.254).",
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-r837",
+     "pages": [
+      1
+     ],
+     "no": "b1a"
+    },
+    {
+     "doc": "cn-photo-mmt",
+     "pages": [
+      1
+     ],
+     "no": "Bài 1a"
+    },
+    {
+     "doc": "cn-photo-mmt6",
+     "pages": [
+      1
+     ],
+     "no": "Bài 1a"
+    }
+   ],
+   "note": "Lời giải chép từ hai bài làm viết tay (ảnh nhóm r837–r845 và mmt*), khớp nhau và đúng quy tắc.",
+   "images": [
+    "assets/questions/cn-photo-r837_b1a-1.webp"
+   ]
+  }
+ ],
+ "shared_question_refs": []
+}

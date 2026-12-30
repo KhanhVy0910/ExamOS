@@ -1,0 +1,279 @@
+{
+ "doc": "is-quiz-05",
+ "source": "information-security/exercises/Quiz 5 - Các chế độ của mật mã khóa đối xứng _ Quiz 5 - Các chế độ của mật mã khóa đối xứng _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+ "questions": [
+  {
+   "id": "is-quiz-05:01",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Chế độ mật mã khối",
+   "type": "single",
+   "stem": "Chế độ mã ECB chống lại được (những) dạng tấn công nào dưới đây?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tấn công chọn trước bản rõ(CPA)"
+    },
+    {
+     "key": "B",
+     "text": "Tấn công chọn trước bản mật(CCA)"
+    },
+    {
+     "key": "C",
+     "text": "Tấn công biết trước bản rõ(KPA)"
+    },
+    {
+     "key": "D",
+     "text": "Không chống được loại tấn công nào đã liệt kê"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-05",
+     "pages": [
+      1
+     ],
+     "no": 1,
+     "platform_id": "#1320e6"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-05:02",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Chế độ mật mã khối",
+   "type": "single",
+   "stem": "Hạn chế của chế độ mã ECB so với CBC là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tốc độ thực hiện chậm hơn"
+    },
+    {
+     "key": "B",
+     "text": "Không an toàn để sử dụng"
+    },
+    {
+     "key": "C",
+     "text": "Không có cơ chế kiểm tra toàn vẹn"
+    },
+    {
+     "key": "D",
+     "text": "Kích thước bản gốc phải chia hết cho kích thước của khối"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-05",
+     "pages": [
+      1
+     ],
+     "no": 2,
+     "platform_id": "#59d3f2"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-05:03",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Chế độ mật mã khối",
+   "type": "multiple",
+   "stem": "Ưu điểm của chế độ mã CTR so với CBC là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tốc độ mã hóa nhanh hơn"
+    },
+    {
+     "key": "B",
+     "text": "Không cần thêm phần đệm"
+    },
+    {
+     "key": "C",
+     "text": "An toàn hơn trước tấn công CCA"
+    },
+    {
+     "key": "D",
+     "text": "Không cần giữ mật giá trị IV"
+    }
+   ],
+   "answer": [
+    "A",
+    "B"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-05",
+     "pages": [
+      1
+     ],
+     "no": 3,
+     "platform_id": "#9ca9a6"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-05:04",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Chế độ mật mã khối",
+   "type": "short",
+   "stem": "Sử dụng mật mã 3DES ở chế độ CBC cho bản tin có kích thước 200 byte. Phần đệm có kích thước bao nhiêu byte?",
+   "options": [],
+   "answer": "8",
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-05",
+     "pages": [
+      1
+     ],
+     "no": 4,
+     "platform_id": "#573cf7"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-05:05",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Chế độ mật mã khối",
+   "type": "short",
+   "stem": "Sử dụng mật mã AES ở chế độ CBC cho bản tin có kích thước 201 byte. Nếu dùng chuẩn PKCS#7, giá trị phần đệm viết dưới dạng hexa là bao nhiêu?",
+   "options": [],
+   "answer": "07070707070707",
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-05",
+     "pages": [
+      2
+     ],
+     "no": 5,
+     "platform_id": "#a0c449"
+    }
+   ],
+   "source_feedback": "07070707070707"
+  },
+  {
+   "id": "is-quiz-05:06",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Chế độ mật mã khối",
+   "type": "single",
+   "stem": "Giả sử khi sử dụng chế độ CBC và CTR, giá trị IV là giá trị thời gian hiện tại của hệ thống. Phát biểu nào sau đây là đúng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cả 2 chế độ mã là an toàn trước tấn công CPA"
+    },
+    {
+     "key": "B",
+     "text": "Mã ở chế độ CBC là không an toàn trước tấn công CPA, còn CTR vẫn an toàn"
+    },
+    {
+     "key": "C",
+     "text": "Mã ở chế độ CBC là an toàn trước tấn công CPA, còn CTR thì không"
+    },
+    {
+     "key": "D",
+     "text": "Cả 2 chế độ mã không an toàn trước tấn công CPA"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-05",
+     "pages": [
+      2
+     ],
+     "no": 6,
+     "platform_id": "#ed6398"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-05:07",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Chế độ mật mã khối",
+   "type": "single",
+   "stem": "Giả sử khi sử dụng chế độ CBC và CTR, giá trị IV được xác định bằng cách mã hóa giá trị thời gian hiện tại của hệ thống. Phát biểu nào sau đây là đúng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cả 2 chế độ mã là an toàn trước tấn công CPA"
+    },
+    {
+     "key": "B",
+     "text": "Mã ở chế độ CBC là không an toàn trước tấn công CPA, còn CTR vẫn an toàn"
+    },
+    {
+     "key": "C",
+     "text": "Mã ở chế độ CBC là an toàn trước tấn công CPA, còn CTR thì không"
+    },
+    {
+     "key": "D",
+     "text": "Cả 2 chế độ mã không an toàn trước tấn công CPA"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-05",
+     "pages": [
+      2
+     ],
+     "no": 7,
+     "platform_id": "#5e067b"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-05:08",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Chế độ mật mã khối",
+   "type": "short",
+   "stem": "Nếu sử dụng mật mã AES ở chế độ CBC, để xác suất tấn công CPA là không đáng kể thì sau khi mã hóa 2^x khối phải đổi khóa. Giá trị x là bao nhiêu?",
+   "options": [],
+   "answer": "24",
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-05",
+     "pages": [
+      2
+     ],
+     "no": 8,
+     "platform_id": "#98db48"
+    }
+   ]
+  }
+ ]
+}

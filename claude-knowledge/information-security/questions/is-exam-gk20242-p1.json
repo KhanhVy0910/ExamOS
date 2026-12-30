@@ -1,0 +1,1528 @@
+{
+ "doc": "is-exam-gk20242-p1",
+ "questions": [
+  {
+   "id": "is-exam-gk20242-p1:01",
+   "subject": "information-security",
+   "chapter": 1,
+   "topic": "Khái niệm cơ bản về ATTT",
+   "type": "single",
+   "stem": "Tính bí mật (Confidentiality) và tính sẵn sàng (Availability) trong mô hình CIA có điểm khác biệt nào khi áp dụng vào một hệ thống ngân hàng trực tuyến?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bí mật ngăn chặn truy cập trái phép vào tài khoản, trong khi sẵn sàng đảm bảo khách hàng có thể giao dịch bất kỳ lúc nào."
+    },
+    {
+     "key": "B",
+     "text": "Bí mật đảm bảo giao dịch luôn khả dụng, trong khi sẵn sàng bảo vệ dữ liệu khách hàng."
+    },
+    {
+     "key": "C",
+     "text": "Bí mật yêu cầu hệ thống từ chối mọi truy cập, còn sẵn sàng cho phép truy cập không giới hạn."
+    },
+    {
+     "key": "D",
+     "text": "Bí mật và sẵn sàng đều tập trung vào việc xác thực danh tính người dùng."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20242-p1",
+     "pages": [
+      1
+     ],
+     "no": 1
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "is-exam-gk20242-p1:02",
+   "subject": "information-security",
+   "chapter": 1,
+   "topic": "Khái niệm cơ bản về ATTT",
+   "type": "single",
+   "stem": "Nếu một hệ thống chỉ đạt được tính xác thực (Authenticity) mà không có tính bí mật (Confidentiality), điều gì có thể xảy ra trong một giao dịch ngân hàng trực tuyến?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Giao dịch sẽ không thể thực hiện vì thiếu xác thực danh tính."
+    },
+    {
+     "key": "B",
+     "text": "Hệ thống sẽ từ chối mọi giao dịch để đảm bảo an toàn."
+    },
+    {
+     "key": "C",
+     "text": "Danh tính người dùng được xác minh, nhưng nội dung giao dịch có thể bị đọc trộm."
+    },
+    {
+     "key": "D",
+     "text": "Nội dung giao dịch sẽ tự động được mã hóa mà không cần bí mật."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20242-p1",
+     "pages": [
+      1
+     ],
+     "no": 2
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "is-exam-gk20242-p1:03",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Cơ bản về mật mã",
+   "type": "single",
+   "stem": "Tại sao việc sử dụng thư viện chuẩn như OpenSSL quan trọng hơn so với tự viết lại giải thuật mật mã?",
+   "options": [
+    {
+     "key": "A",
+     "text": "OpenSSL đã được kiểm chứng và tối ưu, giảm nguy cơ lỗi, trong khi tự viết mã dễ tạo lỗ hổng do thiếu kiểm tra toàn diện."
+    },
+    {
+     "key": "B",
+     "text": "OpenSSL và tự viết mã có độ an toàn giống nhau"
+    },
+    {
+     "key": "C",
+     "text": "Tự viết mã an toàn hơn vì không ai biết cách hoạt động"
+    },
+    {
+     "key": "D",
+     "text": "OpenSSL làm hệ thống chậm hơn, giảm hiệu quả bảo mật"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20242-p1",
+     "pages": [
+      1
+     ],
+     "no": 3
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "is-exam-gk20242-p1:04",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Cơ bản về mật mã",
+   "type": "single",
+   "stem": "Mật mã học và thám mã có mối quan hệ như thế nào trong việc cải thiện an toàn của một hệ thống mật mã?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thám mã chỉ phá hoại, không giúp cải thiện mật mã học."
+    },
+    {
+     "key": "B",
+     "text": "Mật mã học không cần thám mã vì hệ thống luôn an toàn tuyệt đối."
+    },
+    {
+     "key": "C",
+     "text": "Mật mã học thiết kế hệ thống an toàn, còn thám mã tìm cách phá vỡ để kiểm tra và cải thiện độ bền của hệ thống."
+    },
+    {
+     "key": "D",
+     "text": "Mật mã học và thám mã đều nhằm phá vỡ hệ thống để tìm lỗ hổng."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20242-p1",
+     "pages": [
+      2
+     ],
+     "no": 4
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "is-exam-gk20242-p1:05",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã cổ điển",
+   "type": "single",
+   "stem": "Tại sao Vigenère Cipher được coi là an toàn hơn Caesar Cipher trong lịch sử?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cả hai đều có độ an toàn như nhau vì đều dựa trên thay thế."
+    },
+    {
+     "key": "B",
+     "text": "Caesar Cipher sử dụng khóa dài hơn, nhưng Vigenère Cipher đơn giản hơn."
+    },
+    {
+     "key": "C",
+     "text": "Vigenère Cipher dễ bị phá hơn vì dùng nhiều bảng chữ cái."
+    },
+    {
+     "key": "D",
+     "text": "Vigenère Cipher có thể gây rối loạn thống kê, trong khi Caesar Cipher dễ bị phân tích."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20242-p1",
+     "pages": [
+      2
+     ],
+     "no": 5
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "is-exam-gk20242-p1:06",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa công khai",
+   "type": "single",
+   "stem": "Tại sao RSA-OAEP được coi là an toàn hơn RSA trước các cuộc tấn công?",
+   "options": [
+    {
+     "key": "A",
+     "text": "RSA-OAEP thêm đệm ngẫu nhiên để chống tấn công CCA"
+    },
+    {
+     "key": "B",
+     "text": "RSA-OAEP chỉ an toàn hơn khi khóa ngắn hơn RSA tiêu chuẩn"
+    },
+    {
+     "key": "C",
+     "text": "RSA tiêu chuẩn và RSA-OAEP có độ an toàn giống nhau"
+    },
+    {
+     "key": "D",
+     "text": "RSA tiêu chuẩn an toàn hơn vì không cần đệm phức tạp"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20242-p1",
+     "pages": [
+      2
+     ],
+     "no": 6
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "is-exam-gk20242-p1:07",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Mã xác thực thông điệp (MAC)",
+   "type": "single",
+   "stem": "Tại sao MAC trong Tripwire có thể hoạt động mà không cần truyền bản tin qua mạng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cả hai đều yêu cầu truyền bản tin qua mạng để xác minh tính toàn vẹn"
+    },
+    {
+     "key": "B",
+     "text": "Tripwire dùng MAC để kiểm tra bản tin tại chỗ, không cần truyền vì so sánh trực tiếp trên máy"
+    },
+    {
+     "key": "C",
+     "text": "Tripwire cần truyền MAC qua mạng để kiểm tra file"
+    },
+    {
+     "key": "D",
+     "text": "MAC trong Tripwire phức tạp hơn vì phải kiểm tra nhiều file cùng lúc so với chuyển khoản"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20242-p1",
+     "pages": [
+      3
+     ],
+     "no": 7
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "is-exam-gk20242-p1:08",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Mã xác thực thông điệp (MAC)",
+   "type": "single",
+   "stem": "So sánh tác động của tấn công phát lại và tấn công thay thế trong một hệ thống xác thực thông điệp?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tấn công phát lại sử dụng bản tin hợp lệ cũ, trong khi tấn công thay thế sửa đổi nội dung"
+    },
+    {
+     "key": "B",
+     "text": "Cả hai tấn công đều dễ phát hiện nếu hệ thống kiểm tra danh tính người gửi"
+    },
+    {
+     "key": "C",
+     "text": "Tấn công thay thế khó phát hiện hơn vì nội dung thay đổi nhỏ, còn tấn công phát lại luôn bị chặn bởi xác thực nguồn gốc"
+    },
+    {
+     "key": "D",
+     "text": "Tấn công phát lại không cần dấu thời gian vì bản tin hợp lệ sẽ tự động bị từ chối"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20242-p1",
+     "pages": [
+      3
+     ],
+     "no": 8
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "is-exam-gk20242-p1:09",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "Phân phối khóa công khai",
+   "type": "single",
+   "stem": "Giao thức 3.2 có thể phát hiện một kẻ tấn công chặn và thay thế khóa công khai trong giao thức 3.1 như thế nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Giao thức 3.2 kiểm tra từng phần thông điệp trước khi xác nhận"
+    },
+    {
+     "key": "B",
+     "text": "Giao thức 3.2 không thể phát hiện vì giống giao thức 3.1"
+    },
+    {
+     "key": "C",
+     "text": "Giao thức 3.2 sử dụng hàm băm mạnh hơn"
+    },
+    {
+     "key": "D",
+     "text": "Giao thức 3.2 yêu cầu KDC xác thực khóa"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20242-p1",
+     "pages": [
+      3
+     ],
+     "no": 9
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "is-exam-gk20242-p1:10",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "Giao thức phân phối khóa",
+   "type": "single",
+   "stem": "Nếu một giao thức bảo mật không làm chậm thông báo lỗi như khuyến nghị, điều gì có thể xảy ra?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Giao thức vẫn an toàn vì thông báo lỗi không ảnh hưởng đến mã hóa"
+    },
+    {
+     "key": "B",
+     "text": "Giao thức dễ bị tấn công thăm dò"
+    },
+    {
+     "key": "C",
+     "text": "Giao thức sẽ tự động sửa lỗi"
+    },
+    {
+     "key": "D",
+     "text": "Giao thức không bị ảnh hưởng vì lỗi không liên quan đến bảo mật"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20242-p1",
+     "pages": [
+      4
+     ],
+     "no": 10
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "is-exam-gk20242-p1:11",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "Giao thức phân phối khóa",
+   "type": "single",
+   "stem": "Điều gì có thể xảy ra nếu đồng hồ của các bên trong giao thức 2.3 không đồng bộ?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Giao thức 2.3 dễ bị tấn công phát lại hơn"
+    },
+    {
+     "key": "B",
+     "text": "Giao thức 2.3 sẽ từ chối mọi thông điệp"
+    },
+    {
+     "key": "C",
+     "text": "Giao thức không bị ảnh hưởng vì có xác thực"
+    },
+    {
+     "key": "D",
+     "text": "Giao thức 2.3 tự động chuyển sang dùng nonce"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20242-p1",
+     "pages": [
+      4
+     ],
+     "no": 11
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "is-exam-gk20242-p1:12",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "Phân phối khóa công khai",
+   "type": "single",
+   "stem": "Điều gì có thể xảy ra nếu PKA trong giao thức 4.1 bị tấn công, hoặc CA trong giao thức 4.3 bị tấn công?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Giao thức 4.1 mất an toàn toàn bộ, còn giao thức 4.3 vẫn hoạt động nhờ chứng thư số"
+    },
+    {
+     "key": "B",
+     "text": "Giao thức 4.3 mất an toàn hơn vì chứng thư số dễ bị giả mạo"
+    },
+    {
+     "key": "C",
+     "text": "Cả hai giao thức đều mất an toàn vì phụ thuộc vào bên thứ ba"
+    },
+    {
+     "key": "D",
+     "text": "Giao thức 4.1 tự động chuyển sang giao thức 4.3 để khắc phục"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20242-p1",
+     "pages": [
+      4
+     ],
+     "no": 12
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "is-exam-gk20242-p1:13",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "Giao thức phân phối khóa",
+   "type": "single",
+   "stem": "Điểm nào của giao thức 2.3 (Denning) giúp giảm nguy cơ tấn công phát lại?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Giao thức 2.3 yêu cầu xác thực hai chiều liên tục"
+    },
+    {
+     "key": "B",
+     "text": "Giao thức 2.3 không cần nonce, giảm độ phức tạp"
+    },
+    {
+     "key": "C",
+     "text": "Giao thức 2.3 thêm dấu thời gian để kiểm tra tính mới"
+    },
+    {
+     "key": "D",
+     "text": "Giao thức 2.3 sử dụng khóa dài hạn thay vì khóa phiên"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20242-p1",
+     "pages": [
+      5
+     ],
+     "no": 13
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "is-exam-gk20242-p1:14",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "PKI và chứng thư số",
+   "type": "single",
+   "stem": "Nếu Root CA trong kiến trúc phân cấp hoặc CA trong kiến trúc đơn CA bị xâm phạm, điều gì có thể xảy ra?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cả hai kiến trúc đều mất an toàn toàn bộ vì phụ thuộc vào CA chính"
+    },
+    {
+     "key": "B",
+     "text": "Phân cấp tự động thay thế Root CA, còn đơn CA dừng hoạt động"
+    },
+    {
+     "key": "C",
+     "text": "Phân cấp mất an toàn toàn bộ, còn đơn CA chỉ mất an toàn một phần"
+    },
+    {
+     "key": "D",
+     "text": "Phân cấp ít bị ảnh hưởng hơn nếu CA con vẫn an toàn, còn đơn CA mất an toàn hoàn toàn"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20242-p1",
+     "pages": [
+      5
+     ],
+     "no": 14
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "is-exam-gk20242-p1:15",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "PKI và chứng thư số",
+   "type": "single",
+   "stem": "Giữa việc kiểm tra chữ ký trên chứng thư số và kiểm tra trạng thái thu hồi, bước nào quan trọng hơn để phát hiện chứng thư giả mạo?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cả hai đều không quan trọng vì CA tự động phát hiện giả mạo"
+    },
+    {
+     "key": "B",
+     "text": "Kiểm tra chữ ký quan trọng hơn vì nó đảm bảo chứng thư không bị sửa đổi"
+    },
+    {
+     "key": "C",
+     "text": "Kiểm tra trạng thái thu hồi quan trọng hơn vì nó xác định chứng thư còn hiệu lực"
+    },
+    {
+     "key": "D",
+     "text": "Kiểm tra chữ ký và trạng thái thu hồi có tác dụng giống nhau"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20242-p1",
+     "pages": [
+      5
+     ],
+     "no": 15
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "is-exam-gk20242-p1:16",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "PKI và chứng thư số",
+   "type": "single",
+   "stem": "So với xác thực trực tiếp trong đơn CA, chuỗi xác thực trong kiến trúc phân cấp có lợi thế gì trong hệ thống lớn?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chuỗi xác thực không cần chữ ký số, còn xác thực trực tiếp yêu cầu chữ ký"
+    },
+    {
+     "key": "B",
+     "text": "Chuỗi xác thực hỗ trợ nhiều cấp CA, còn xác thực trực tiếp chỉ dùng một CA"
+    },
+    {
+     "key": "C",
+     "text": "Chuỗi xác thực và xác thực trực tiếp có hiệu quả giống nhau"
+    },
+    {
+     "key": "D",
+     "text": "Chuỗi xác thực đơn giản hơn, còn xác thực trực tiếp phức tạp hơn"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20242-p1",
+     "pages": [
+      6
+     ],
+     "no": 16
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "is-exam-gk20242-p1:17",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Chế độ mật mã khối",
+   "type": "single",
+   "stem": "Chế độ hoạt động nào cho phép mã hóa được thực hiện song song, giúp mã hóa nhanh hơn các chế độ khác?",
+   "options": [
+    {
+     "key": "A",
+     "text": "OFB"
+    },
+    {
+     "key": "B",
+     "text": "CTR"
+    },
+    {
+     "key": "C",
+     "text": "CFB"
+    },
+    {
+     "key": "D",
+     "text": "CBC"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20242-p1",
+     "pages": [
+      6
+     ],
+     "no": 17
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "is-exam-gk20242-p1:18",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Chế độ mật mã khối",
+   "type": "single",
+   "stem": "Chế độ hoạt động nào tạo ra luồng khóa sau đó được XOR với văn bản thuần túy để tạo ra văn bản mã hóa?",
+   "options": [
+    {
+     "key": "A",
+     "text": "ECB"
+    },
+    {
+     "key": "B",
+     "text": "CTR"
+    },
+    {
+     "key": "C",
+     "text": "CBC"
+    },
+    {
+     "key": "D",
+     "text": "CFB"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20242-p1",
+     "pages": [
+      6
+     ],
+     "no": 18
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "is-exam-gk20242-p1:19",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Chế độ mật mã khối",
+   "type": "single",
+   "stem": "Nhược điểm đáng kể của việc sử dụng chế độ ECB để mã hóa dữ liệu lớn là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chậm hơn các chế độ khác."
+    },
+    {
+     "key": "B",
+     "text": "Cần phải có các lược đồ đệm phức tạp."
+    },
+    {
+     "key": "C",
+     "text": "Có chi phí tính toán cao."
+    },
+    {
+     "key": "D",
+     "text": "Các khối văn bản gốc giống nhau tạo ra các khối văn bản mã giống nhau, dẫn đến rò rỉ mẫu."
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20242-p1",
+     "pages": [
+      7
+     ],
+     "no": 19
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "is-exam-gk20242-p1:20",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Chế độ mật mã khối",
+   "type": "single",
+   "stem": "Chế độ hoạt động nào thường không được khuyến khích sử dụng do thiếu khả năng truyền lỗi?",
+   "options": [
+    {
+     "key": "A",
+     "text": "OFB"
+    },
+    {
+     "key": "B",
+     "text": "CFB"
+    },
+    {
+     "key": "C",
+     "text": "ECB"
+    },
+    {
+     "key": "D",
+     "text": "CBC"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20242-p1",
+     "pages": [
+      7
+     ],
+     "no": 20
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "is-exam-gk20242-p1:21",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã cổ điển",
+   "type": "single",
+   "stem": "Chiến lược nào sau đây có thể giúp cải thiện hiệu quả của phân tích tần suất so với mật mã đa chữ cái?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sử dụng vũ lực để đoán khóa"
+    },
+    {
+     "key": "B",
+     "text": "Chỉ phân tích tần suất một chữ cái"
+    },
+    {
+     "key": "C",
+     "text": "Nhóm văn bản mã hóa thành các phân đoạn dựa trên các mẫu lặp lại"
+    },
+    {
+     "key": "D",
+     "text": "Bỏ qua dấu câu và khoảng trắng"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20242-p1",
+     "pages": [
+      7
+     ],
+     "no": 21
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "is-exam-gk20242-p1:22",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã cổ điển",
+   "type": "single",
+   "stem": "Trong bối cảnh phân tích tần suất, chữ cái nào sau đây có khả năng có tần suất cao nhất trong văn bản được mã hóa bằng mật mã thay thế đơn giản?",
+   "options": [
+    {
+     "key": "A",
+     "text": "E"
+    },
+    {
+     "key": "B",
+     "text": "Q"
+    },
+    {
+     "key": "C",
+     "text": "X"
+    },
+    {
+     "key": "D",
+     "text": "Z"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20242-p1",
+     "pages": [
+      8
+     ],
+     "no": 22
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "is-exam-gk20242-p1:23",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã cổ điển",
+   "type": "single",
+   "stem": "Thách thức chính khi áp dụng phân tích tần suất cho các ngôn ngữ khác ngoài tiếng Anh là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tính khả dụng của khóa mã hóa"
+    },
+    {
+     "key": "B",
+     "text": "Tần suất và cấu trúc chữ cái khác nhau trong ngôn ngữ"
+    },
+    {
+     "key": "C",
+     "text": "Độ phức tạp của ngữ pháp ngôn ngữ"
+    },
+    {
+     "key": "D",
+     "text": "Độ dài của văn bản mã hóa"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20242-p1",
+     "pages": [
+      8
+     ],
+     "no": 23
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "is-exam-gk20242-p1:24",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã cổ điển",
+   "type": "single",
+   "stem": "Trong bối cảnh phân tích mật mã, thuật ngữ \"phân tích n-gram\" ám chỉ điều gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Phân tích tần suất của các chữ cái đơn lẻ"
+    },
+    {
+     "key": "B",
+     "text": "Kiểm tra tần suất của các cặp chữ cái hoặc bộ ba"
+    },
+    {
+     "key": "C",
+     "text": "So sánh các phương pháp mã hóa khác nhau"
+    },
+    {
+     "key": "D",
+     "text": "Đo lường Chỉ số trùng hợp"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20242-p1",
+     "pages": [
+      8
+     ],
+     "no": 24
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "is-exam-gk20242-p1:25",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã cổ điển",
+   "type": "single",
+   "stem": "Kỹ thuật nào có thể giúp xác định các mẫu trong văn bản mã hóa để cải thiện phân tích tần suất?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Kéo dài khóa"
+    },
+    {
+     "key": "B",
+     "text": "Phân tích khuếch tán"
+    },
+    {
+     "key": "C",
+     "text": "Kiểm tra Kasiski"
+    },
+    {
+     "key": "D",
+     "text": "Lấy mẫu ngẫu nhiên"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20242-p1",
+     "pages": [
+      9
+     ],
+     "no": 25
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "is-exam-gk20242-p1:26",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã cổ điển",
+   "type": "single",
+   "stem": "Kỹ thuật phân tích mật mã nào tập trung vào phân phối thống kê của các chữ cái và mẫu trong văn bản mã hóa?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tấn công văn bản thuần túy đã biết"
+    },
+    {
+     "key": "B",
+     "text": "Kiểm tra Kasiski"
+    },
+    {
+     "key": "C",
+     "text": "Tấn công văn bản thuần túy được chọn"
+    },
+    {
+     "key": "D",
+     "text": "Phân tích tần suất"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20242-p1",
+     "pages": [
+      9
+     ],
+     "no": 26
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "is-exam-gk20242-p1:27",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã cổ điển",
+   "type": "single",
+   "stem": "Chức năng chính của cuốn sách đầu tiên về mật mã được biết đến, \"Polygraphia\", do Johannes Trithemius viết là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Phác thảo lịch sử chiến tranh."
+    },
+    {
+     "key": "B",
+     "text": "Mô tả các phương pháp mã hóa bằng số."
+    },
+    {
+     "key": "C",
+     "text": "Dạy cách tạo mã hóa và giải mã thông điệp."
+    },
+    {
+     "key": "D",
+     "text": "Làm tác phẩm văn học về thơ ca."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20242-p1",
+     "pages": [
+      9
+     ],
+     "no": 27
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "is-exam-gk20242-p1:28",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã cổ điển",
+   "type": "single",
+   "stem": "Với văn bản thuần túy \"SIMPLE\", thì văn bản mã hóa sử dụng mật mã Playfair với khóa \"KEYWORD\" là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "KBRNFM"
+    },
+    {
+     "key": "B",
+     "text": "JXCRUI"
+    },
+    {
+     "key": "C",
+     "text": "KYCIMP"
+    },
+    {
+     "key": "D",
+     "text": "KPRLMM"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20242-p1",
+     "pages": [
+      10
+     ],
+     "no": 28
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "is-exam-gk20242-p1:29",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã cổ điển",
+   "type": "single",
+   "stem": "Kỹ thuật nào mà mật mã chuyển vị dựa vào để mã hóa một thông điệp?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thay đổi từng chữ cái."
+    },
+    {
+     "key": "B",
+     "text": "Sắp xếp lại thứ tự các chữ cái."
+    },
+    {
+     "key": "C",
+     "text": "Thêm các ký hiệu bổ sung."
+    },
+    {
+     "key": "D",
+     "text": "Thay đổi ngôn ngữ của văn bản."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20242-p1",
+     "pages": [
+      10
+     ],
+     "no": 29
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "is-exam-gk20242-p1:30",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã cổ điển",
+   "type": "single",
+   "stem": "Câu nào sau đây mô tả tốt nhất về Mật mã Atbash?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Một mật mã mã hóa số thành chữ cái."
+    },
+    {
+     "key": "B",
+     "text": "Một mật mã đa chữ cái phức tạp."
+    },
+    {
+     "key": "C",
+     "text": "Một mật mã thay thế đơn chữ cái đơn giản."
+    },
+    {
+     "key": "D",
+     "text": "Một mật mã chuyển vị sử dụng lưới."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20242-p1",
+     "pages": [
+      10
+     ],
+     "no": 30
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "is-exam-gk20242-p1:31",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã cổ điển",
+   "type": "single",
+   "stem": "Sử dụng mật mã chuyển vị cột với từ khóa \"CIPHER\", văn bản mã hóa cho văn bản rõ \"GẶP TÔI VÀO BÌNH MINH\" là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "ATMTWEMEAD"
+    },
+    {
+     "key": "B",
+     "text": "AEMTWDTAEM"
+    },
+    {
+     "key": "C",
+     "text": "TEAWNMEAMT"
+    },
+    {
+     "key": "D",
+     "text": "TEAAEDMMNWT"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20242-p1",
+     "pages": [
+      11
+     ],
+     "no": 31
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "is-exam-gk20242-p1:32",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa đối xứng",
+   "type": "single",
+   "stem": "AES được coi là loại thuật toán nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thay thế"
+    },
+    {
+     "key": "B",
+     "text": "Đối xứng"
+    },
+    {
+     "key": "C",
+     "text": "Không đối xứng"
+    },
+    {
+     "key": "D",
+     "text": "Mã hóa luồng"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20242-p1",
+     "pages": [
+      11
+     ],
+     "no": 32
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "is-exam-gk20242-p1:33",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Chế độ mật mã khối",
+   "type": "single",
+   "stem": "Chế độ hoạt động nào sau đây là hợp lệ đối với AES?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tất cả các câu ANSWER trên"
+    },
+    {
+     "key": "B",
+     "text": "CBC (Chuỗi khối mã hóa)"
+    },
+    {
+     "key": "C",
+     "text": "ECB (Sổ mã điện tử)"
+    },
+    {
+     "key": "D",
+     "text": "CFB (Phản hồi mã hóa)"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20242-p1",
+     "pages": [
+      11
+     ],
+     "no": 33
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "is-exam-gk20242-p1:34",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa đối xứng",
+   "type": "single",
+   "stem": "AES sử dụng bao nhiêu vòng xử lý với khóa 128 bit?",
+   "options": [
+    {
+     "key": "A",
+     "text": "12"
+    },
+    {
+     "key": "B",
+     "text": "16"
+    },
+    {
+     "key": "C",
+     "text": "10"
+    },
+    {
+     "key": "D",
+     "text": "14"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20242-p1",
+     "pages": [
+      12
+     ],
+     "no": 34
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "is-exam-gk20242-p1:35",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa đối xứng",
+   "type": "single",
+   "stem": "Nếu đầu ra của S-box 0 là \"1100\" thì đầu vào 6 bit tương ứng là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "100111"
+    },
+    {
+     "key": "B",
+     "text": "011010"
+    },
+    {
+     "key": "C",
+     "text": "110010"
+    },
+    {
+     "key": "D",
+     "text": "010001"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20242-p1",
+     "pages": [
+      12
+     ],
+     "no": 35
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "is-exam-gk20242-p1:36",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa đối xứng",
+   "type": "single",
+   "stem": "AES sử dụng kỹ thuật nào để cung cấp tính bảo mật?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thay thế và chuyển vị"
+    },
+    {
+     "key": "B",
+     "text": "Băm"
+    },
+    {
+     "key": "C",
+     "text": "Mã hóa khóa công khai"
+    },
+    {
+     "key": "D",
+     "text": "Thuật ẩn mã"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20242-p1",
+     "pages": [
+      12
+     ],
+     "no": 36
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "is-exam-gk20242-p1:37",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Hàm băm",
+   "type": "essay",
+   "stem": "Một giao thức bảo mật sử dụng hàm băm H để tạo mã xác thực HMAC(k, m), nhưng H chỉ có tính kháng đụng độ yếu. Tại sao HMAC vẫn có thể bảo vệ hệ thống tốt hơn so với việc chỉ dùng hàm băm H(k || m)? Hãy trình bày phương án tấn công mở rộng kích thước giao thức này.",
+   "options": [],
+   "answer": "Tấn công mở rộng độ dài vào H(k || m): các hàm băm kiểu lặp (MD5, SHA-1, SHA-2) có giá trị băm chính là trạng thái trong cuối cùng. Biết h1 = H(k || m1), length(k) và length(m1), kẻ tấn công đặt trạng thái đầu bằng h1 rồi băm tiếp m2, thu được H(k || m1 || đệm || m2) mà không cần biết k; đó là mã xác thực hợp lệ của thông điệp dài hơn. HMAC(k, m) = H((k ⊕ opad) || H((k ⊕ ipad) || m)): giá trị băm trong không lộ ra và phải qua lần băm ngoài có khóa, nên không nối thêm được. Ngoài ra độ an toàn của HMAC dựa vào tính giả ngẫu nhiên của hàm nén có khóa, không dựa trực tiếp vào tính kháng đụng độ của H (kẻ tấn công không tự tính được giá trị băm trong vì thiếu k), nên điểm yếu về đụng độ của H ít ảnh hưởng hơn.",
+   "answer_source": "derived",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20242-p1",
+     "pages": [
+      13
+     ],
+     "no": 37
+    }
+   ],
+   "images": [],
+   "explanation": "Bài giảng: is-lec-b03 trang 52–55.",
+   "student_answer": "Có thể tính được H(k||(m1||m2)) nếu biết length(k), length(m1) và h1 = H(k||m1). Kẻ tấn công có thể thay m1 bằng m1||m2 và tính được mã băm dù không biết k. Các hàm băm bị ảnh hưởng: MD5, SHA-1, SHA-2. Thay đổi: H(m||k). An toàn hơn: Sử dụng HMAC. HMAC an toàn hơn, bảo vệ hệ thống tốt hơn so với việc chỉ dùng hàm băm H(k||m) là vì HMAC là xây dựng MAC dựa trên hàm băm. Nó có tính đụng độ chắc chắn hơn, có thể chống lại length extension attack. Thêm vào đó, tốc độ tính toán của HMAC nhanh hơn và kích thước giá trị tag được tạo bởi HMAC lớn hơn nên sẽ an toàn hơn trước các tấn công."
+  },
+  {
+   "id": "is-exam-gk20242-p1:38",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Hàm băm",
+   "type": "short",
+   "stem": "Giả sử một kẻ tấn công mất 47 năm để tìm ra 2 bản tin đụng độ của một hàm băm an toàn khi sử dụng tấn công dựa trên nghịch lý ngày sinh. Để hắn phải mất 81475 năm mới có thể làm được điều tương tự thì hàm băm phải thay đổi để kích thước mã băm tăng lên tối thiểu bao nhiêu bit?",
+   "options": [],
+   "answer": "22",
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20242-p1",
+     "pages": [
+      13
+     ],
+     "no": 38
+    }
+   ],
+   "images": [],
+   "explanation": "Công sức tấn công ngày sinh tỉ lệ với 2^(n/2). Cần 2^(Δn/2) ≥ 81475/47 ≈ 1733,5 → Δn ≥ 2·log2(1733,5) ≈ 21,52 → tối thiểu 22 bit. Tính lại độc lập, khớp đáp án thí sinh đã điền. Bài giảng: is-lec-b03 trang 57–59."
+  }
+ ]
+}

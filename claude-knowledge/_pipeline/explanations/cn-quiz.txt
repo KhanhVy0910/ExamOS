@@ -1,0 +1,398 @@
+@q cn-quiz-01:01
+ref=cn-lec-ch01:13;cn-lec-ch02:7
+why=Băng tần là toàn bộ dải tần số truyền được; dải càng rộng thì tốc độ truyền có thể đạt càng cao.
+A=Băng tần là một dải tần số, không phải chỉ tần số cao nhất.
+@q cn-quiz-01:02
+ref=cn-lec-ch01:13
+why=BER là tỉ lệ bit lỗi, càng thấp thì đường truyền càng đáng tin.
+A=Thông lượng là tốc độ truyền thực tế.
+B=Suy hao là mức giảm tín hiệu, một nguyên nhân gây lỗi.
+C=Tốc độ truyền tối đa là băng thông.
+E=Độ trễ là thời gian truyền tin.
+@q cn-quiz-01:04
+ref=cn-lec-ch01:75
+why=Băng thông là tốc độ truyền tối đa của kết nối.
+A=Tốc độ thực tế tại một thời điểm là thông lượng.
+C=Dải tần số là băng tần.
+D=B đúng.
+@q cn-quiz-02:02
+ref=cn-lec-ch01:76
+why=Thông lượng là tốc độ truyền dữ liệu thực tế qua một điểm.
+A=Lượng dữ liệu chưa chia cho thời gian thì không phải tốc độ.
+C=Tốc độ cao nhất là băng thông.
+D=B đúng.
+@q cn-quiz-02:05
+ref=cn-lec-ch05:67;cn-lec-ch01:74;cn-lec-ch01:81
+why=Hàng đợi đầy làm gói phải chờ lâu, bị hủy và phải gửi lại nên thông lượng giảm.
+A=Băng thông là đặc tính của đường truyền, không đổi theo tải.
+C=Thông lượng chỉ tăng theo tải khi mạng chưa tắc nghẽn.
+@q cn-quiz-02:06
+ref=cn-lec-ch01:84
+why=Gói càng lớn càng dễ chứa bit lỗi và phải truyền lại cả gói.
+A=Đụng độ do nhiều nút cùng truyền.
+B=MTU nhỏ làm tỉ lệ tiêu đề tăng, không tăng tốc độ.
+D=Tắc nghẽn do tổng lưu lượng, không do kích thước một gói.
+@q cn-quiz-02:07
+ref=cn-lec-ch01:89-90
+why=Tầng trên dùng dịch vụ của tầng dưới qua SAP.
+A=Tầng trên không quan tâm tầng dưới thực hiện thế nào.
+C=Thứ tự các tầng cố định.
+D=Giao thức tầng trên dùng dịch vụ của giao thức tầng dưới.
+@q cn-quiz-02:08
+ref=cn-lec-ch01:91-97
+why=Bên gửi thêm tiêu đề lần lượt từ trên xuống; hai bên phải dùng cùng giao thức ở mỗi tầng.
+A=Mỗi tầng dùng dịch vụ của tầng dưới.
+B=Mỗi tầng có giao thức riêng.
+@q cn-quiz-02:09
+ref=cn-lec-ch01:14
+why=Giao thức quy định khuôn dạng, cách xử lý và thứ tự truyền dữ liệu.
+A=Giao thức không phụ thuộc hệ điều hành.
+B=Giao thức không quy định loại thiết bị.
+@q cn-quiz-02:10
+ref=cn-lec-ch01:92-95
+why=Mỗi tầng thêm tiêu đề của mình vào gói nhận từ tầng trên.
+A=Đóng gói không nén dữ liệu.
+B=Tiêu đề cũ được giữ nguyên bên trong.
+C=Tầng nào cũng thêm tiêu đề.
+@q cn-quiz-03:01
+ref=cn-lec-ch02:3
+why=Tầng vật lý biến bit thành tín hiệu và truyền trên đường truyền.
+A=Đây là việc của tầng liên kết dữ liệu.
+B=Đây là việc của tầng giao vận.
+C=Đây là việc của tầng mạng.
+@q cn-quiz-03:02
+ref=cn-lec-ch02:8-10
+why=Cáp quang suy hao thấp nên đi xa hơn, băng tần rộng nên nhanh hơn, và không bị nhiễu điện từ.
+A=Sợi quang dễ gãy hơn.
+E=Cáp quang đắt hơn.
+@q cn-quiz-03:03
+ref=cn-lec-ch02:21-30
+why=Bipolar NRZ và Manchester biến bit thành tín hiệu số.
+A=CRC là mã phát hiện lỗi.
+C=Parity là mã phát hiện lỗi.
+E=Checksum là mã phát hiện lỗi.
+@q cn-quiz-03:04
+ref=cn-lec-ch02:25-27
+why=Manchester là mã đường truyền của tầng vật lý, luôn đổi mức ở giữa chu kỳ bit.
+A=Đây là kỹ thuật thay chuỗi bit 0 của mã khác; Manchester luôn đổi mức nên không cần.
+C=Đây là mã lưỡng cực AMI.
+D=Về mức 0 ở giữa chu kỳ là mã RZ.
+@q cn-quiz-04:01
+ref=cn-lec-ch03:4-7
+why=Tầng liên kết dữ liệu truyền khung tin giữa hai nút trên một liên kết vật lý.
+A=Đây là việc của tầng mạng.
+C=Đây là việc của tầng giao vận.
+D=Đây là việc của tầng vật lý.
+@q cn-quiz-04:04
+ref=cn-lec-ch03:11-14
+why=Cộng các nhóm 4 bit: 6 + 8 + 11 + 5 + 1 = 31 = 1 1111. Cộng phần nhớ: 1111 + 1 = 1 0000, cộng tiếp phần nhớ được 0001. Kết quả không phải 1111 nên có lỗi.
+B=Không lỗi thì tổng phải là 1111.
+@q cn-quiz-05:01
+ref=cn-lec-ch03:44;cn-lec-ch03:49;cn-lec-ch03:8
+why=Store-and-forward kiểm tra lỗi trước; địa chỉ FF-... là quảng bá nên gửi ra mọi cổng còn lại.
+A=Địa chỉ quảng bá không gắn với một cổng.
+C=Địa chỉ quảng bá là hợp lệ.
+D=Bảng chỉ ghi địa chỉ nguồn.
+@q cn-quiz-05:03
+ref=cn-lec-ch03:43-44
+why=Switch học địa chỉ nguồn, tra cổng theo địa chỉ đích, và quảng bá khi chưa biết đích.
+A=Phân mảnh là việc của tầng mạng.
+@q cn-quiz-05:05
+ref=cn-lec-ch03:55;cn-lec-ch02:9
+why=Phát biểu B sai: cáp xoắn đôi chỉ nối được khoảng 100 mét.
+A=Phát biểu đúng: chữ T là twisted pair.
+C=Phát biểu đúng: Ethernet dùng CSMA/CD.
+D=Phát biểu đúng: 1000 Mbps = 1 Gbps.
+@q cn-quiz-05:06
+ref=cn-lec-ch03:55
+why=Fast Ethernet có tốc độ 100 Mbps nên tên bắt đầu bằng 100BASE.
+A=1000BASE-CX là Gigabit Ethernet.
+C=10BASE-5 là Ethernet 10 Mbps.
+D=10BASE-2 là Ethernet 10 Mbps.
+E=1000BASE-T là Gigabit Ethernet.
+@q cn-quiz-05:07
+ref=cn-lec-ch03:55;cn-lec-ch02:8-10
+why=Chữ T trong 100BASE-T là twisted pair.
+A=10BASE2 dùng cáp đồng trục gầy.
+B=10BASE5 dùng cáp đồng trục béo.
+D=Chữ F là cáp quang.
+E=802.11n là mạng không dây.
+@q cn-quiz-05:08
+ref=cn-lec-ch03:54
+why=Preamble báo hiệu bắt đầu khung và giúp bên nhận đồng bộ đồng hồ với bên gửi. Hệ thống chấm cả B là đúng, có thể vì coi việc đồng bộ tốc độ này là "điều khiển luồng".
+A=Phát hiện lỗi là việc của trường FCS.
+@q cn-quiz-06:01
+ref=cn-lec-ch04:4-9
+why=Tầng mạng đưa gói tin qua nhiều mạng nối với nhau.
+A=Đây là việc của tầng giao vận.
+B=Đây là việc của tầng liên kết dữ liệu.
+C=Đây là việc của tầng vật lý.
+E=A, B, C sai.
+F=D đúng.
+@q cn-quiz-06:02
+ref=cn-lec-ch04:4-9
+why=Tầng mạng có hai chức năng chính: định tuyến và chuyển tiếp.
+A=Kiểm soát luồng ở tầng liên kết dữ liệu và tầng giao vận.
+D=Điều khiển truy nhập đường truyền ở tầng liên kết dữ liệu.
+E=B và C đúng.
+@q cn-quiz-06:03
+ref=cn-lec-ch04:9
+why=IP không báo nhận và không hướng liên kết.
+B=Có thực hiện: chuyển gói xuống tầng dưới.
+D=Có thực hiện: đóng gói dữ liệu.
+@q cn-quiz-06:05
+ref=cn-lec-ch04:11-13
+why=Địa chỉ IPv4 gồm 4 số, mỗi số từ 0 đến 255: B có số 261, D chỉ có 3 số.
+A=Dạng hợp lệ (địa chỉ loopback).
+C=Dạng hợp lệ (địa chỉ mạng riêng).
+E=B và D là địa chỉ không hợp lệ.
+@q cn-quiz-07:01
+ref=cn-lec-ch04:15;cn-lec-ch04:18-21
+why=Địa chỉ mạng có phần máy trạm toàn 0: 64 chia hết cho khối 32 (/27), 128 chia hết cho khối 128 (/17).
+A=/11 chia octet hai theo khối 32; 4 không phải bội nên mạng là 100.0.0.0.
+C=/18 chia octet ba theo khối 64; 32 không phải bội nên mạng là 140.31.0.0.
+@q cn-quiz-07:02
+ref=cn-lec-ch04:15;cn-lec-ch04:18-21
+why=Địa chỉ quảng bá có phần máy trạm toàn 1. B: cuối khối /24. C: mạng 80.48.0.0/12 kết thúc ở 80.63.255.255. E: mạng .144/28 kết thúc ở .159.
+A=Với /8, địa chỉ quảng bá là 80.255.255.255.
+D=Với /20, địa chỉ quảng bá là 134.25.15.255.
+@q cn-quiz-07:03
+ref=cn-lec-ch04:15;cn-lec-ch04:18-21
+why=Mạng 172.16.0.0/21 trải tới 172.16.7.255, nên 172.16.3.255 là địa chỉ máy bình thường.
+A=Đây là địa chỉ mạng.
+B=230.x là địa chỉ multicast.
+C=Với /22, đây là địa chỉ quảng bá.
+E=Đây là địa chỉ mạng (64 chia hết cho 16).
+F=Đây là địa chỉ mạng.
+@q cn-quiz-07:05
+ref=cn-lec-ch04:16
+why=Lớp B có octet đầu từ 128 đến 191.
+A=120 thuộc lớp A.
+C=115 thuộc lớp A.
+E=198 thuộc lớp C.
+@q cn-quiz-07:06
+ref=cn-lec-ch04:16
+why=Lớp C có octet đầu từ 192 đến 223.
+A=230 thuộc lớp D (multicast).
+B=95 thuộc lớp A.
+E=154 thuộc lớp B.
+@q cn-quiz-07:07
+ref=cn-lec-ch04:18-21;cn-lec-ch04:28
+why=Mạng là 116.12.34.112/28, địa chỉ .113 là máy đầu tiên nên gán được; /28 là 28 bit phần mạng.
+A=Mạng .128/28 gồm .128 đến .143.
+D=Không thuộc dải địa chỉ riêng nên dùng được trên Internet.
+@q cn-quiz-07:08
+ref=cn-lec-ch04:28
+why=192.168/16 là địa chỉ riêng, 169.254/16 là liên kết nội bộ, 127/8 là loopback.
+A=Địa chỉ công cộng.
+C=Địa chỉ công cộng.
+F=172.12 nằm ngoài dải riêng 172.16 đến 172.31.
+@q cn-quiz-07:09
+ref=cn-lec-ch04:18-21
+why=Với /20, octet ba chia theo khối 16: 100 và 110 cùng thuộc mạng 172.16.96.0/20.
+A=Thuộc mạng 172.16.144.0/21.
+B=Thuộc mạng 172.16.136.0/21.
+C=Thuộc mạng 172.16.128.0/21.
+D=Thuộc mạng 172.16.112.0/20.
+@q cn-quiz-07:10
+ref=cn-lec-ch04:22-27
+why=255.255.252.0 là /22, mượn 22 - 19 = 3 bit: 2^3 = 8 mạng con.
+B=6 = 2^3 - 2, cách tính cũ bỏ hai mạng đầu cuối.
+C=19 là độ dài phần mạng cũ.
+D=22 là độ dài phần mạng mới.
+E=3 là số bit mượn.
+@q cn-quiz-07:11
+ref=cn-lec-ch04:21-27
+why=/22 còn 10 bit máy trạm: 2^10 - 2 = 1022.
+A=3 là số bit mượn.
+C=8 là số mạng con.
+D=22 là độ dài phần mạng.
+E=1024 quên trừ địa chỉ mạng và quảng bá.
+@q cn-quiz-07:12
+ref=cn-lec-ch04:22-27
+why=Các mạng con cách nhau 4 ở octet ba (64, 68, 72, 76, ...). 74 và 70 không chia hết cho 4.
+A=72 chia hết cho 4 nên là địa chỉ mạng con.
+B=76 chia hết cho 4 nên là địa chỉ mạng con.
+E=68 chia hết cho 4 nên là địa chỉ mạng con.
+@q cn-quiz-08:01
+ref=cn-lec-ch04:32-34
+why=Mỗi router giảm TTL đi 1, về 0 thì hủy gói; nên TTL là số chặng tối đa.
+A=TTL không ghi thời điểm gửi.
+C=TTL đếm ngược số chặng còn lại.
+D=TTL không dùng để đồng bộ.
+@q cn-quiz-08:03
+ref=cn-lec-ch04:32-39
+why=Bên nhận kiểm tra checksum tiêu đề và hợp các mảnh lại.
+A=IP không có báo nhận.
+D=Bên nhận bỏ tiêu đề, không thêm.
+@q cn-quiz-08:05
+ref=cn-lec-ch04:42-48
+why=Bảng chuyển tiếp do định tuyến hoặc người quản trị tạo; không biết đường thì gói bị hủy.
+A=Có thực hiện: checksum của tiêu đề.
+C=Có thực hiện: tra bảng theo địa chỉ đích.
+D=Có thực hiện với IPv4.
+E=Có thực hiện: giảm TTL rồi kiểm tra.
+@q cn-quiz-08:06
+ref=cn-lec-ch04:48;cn-lec-ch01:74
+why=Lỗi checksum, hết TTL, không có đường hoặc hàng đợi đầy đều khiến gói bị hủy.
+A=Gói đã phân mảnh vẫn được chuyển tiếp bình thường.
+@q cn-quiz-08:08
+ref=cn-lec-ch04:54-59
+why=Máy chủ cần một địa chỉ công cộng cố định để bên ngoài truy cập, NAT tĩnh đáp ứng điều đó.
+A=PAT dùng chung một địa chỉ cho nhiều máy truy cập ra ngoài, bên ngoài không chủ động kết nối vào được.
+C=NAT động có địa chỉ công cộng thay đổi.
+D=A và C không phù hợp.
+@q cn-quiz-08:09
+ref=cn-lec-ch04:51-59
+why=Bảng ánh xạ 192.168.1.10 sang 112.24.11.203. Gói đi từ trong ra nên đổi địa chỉ nguồn.
+A=192.168.2.20 không phải địa chỉ công cộng tương ứng.
+C=Gói đi ra không đổi địa chỉ đích.
+D=Địa chỉ đích chỉ đổi với gói đi từ ngoài vào.
+@q cn-quiz-10:01
+ref=cn-lec-ch04:133-140
+why=Máy trạm quảng bá DHCP Discover để tìm máy chủ.
+B=Offer do máy chủ gửi để giới thiệu địa chỉ.
+C=Release dùng để trả lại địa chỉ.
+D=Request gửi sau khi đã nhận Offer.
+@q cn-quiz-10:02
+ref=cn-lec-ch04:133-140
+why=DHCP Offer mang bộ thông số địa chỉ mà máy chủ giới thiệu.
+B=Request do máy trạm gửi để xin dùng địa chỉ.
+C=NAK là thông điệp từ chối.
+D=ACK là thông điệp chấp nhận cấp phát, sau Request.
+@q cn-quiz-10:04
+ref=cn-lec-ch04:152-153
+why=ARP tìm địa chỉ MAC từ địa chỉ IP trong cùng mạng.
+A=Đây là việc của ICMP.
+C=Ngược chiều: ARP đã biết IP, cần tìm MAC.
+D=Đây là việc của giao thức định tuyến.
+@q cn-quiz-10:05
+ref=cn-lec-ch04:152-154
+why=Chưa biết địa chỉ MAC đích nên phải hỏi mọi nút trong mạng.
+A=ARP không dùng nhóm multicast.
+C=Unicast dùng cho ARP Reply.
+@q cn-quiz-10:06
+ref=cn-lec-ch04:142-146
+why=ping gửi Echo Request và chờ Echo Reply.
+B=Echo Reply là thông điệp máy đích trả lời.
+C=Đây là thông báo lỗi do router gửi.
+D=Đây là thông báo lỗi do router gửi.
+@q cn-quiz-10:08
+ref=cn-lec-ch04:142-150
+why=TTL về 0 thì gói bị hủy và nút gửi Time Exceeded về nguồn; traceroute dựa vào cơ chế này.
+A=Phân mảnh là hoạt động bình thường, không báo lỗi.
+C=Hàng đợi đầy không dùng thông điệp này.
+D=Trường hợp này dùng Destination Unreachable.
+@q cn-quiz-11:02
+ref=cn-lec-ch05:6-7;cn-lec-ch05:12
+why=Hai ứng dụng này cần nhanh, mất vài gói cũng không sao.
+A=Dữ liệu quan trắc cần đủ và đúng.
+C=Sao lưu phải chính xác tuyệt đối.
+@q cn-quiz-11:03
+ref=cn-lec-ch05:12-14
+why=UDP ở tầng giao vận, truyền theo datagram, gửi liên tục không chờ báo nhận.
+A=UDP không có time-out vì không phát lại.
+E=UDP không thiết lập liên kết.
+@q cn-quiz-11:04
+ref=cn-lec-ch05:12;cn-lec-ch05:15
+why=Gói bị lỗi hay mất thì mất luôn, không được truyền lại.
+A=Đây là thiếu kiểm soát luồng.
+B=Chỉ cho thấy UDP không hướng liên kết.
+C=Báo nhận chỉ là phương tiện để biết khi nào cần truyền lại; theo khóa, việc không truyền lại mới là điều quyết định.
+E=UDP có kiểm tra lỗi bằng checksum.
+@q cn-quiz-11:05
+ref=cn-lec-ch05:39;cn-lec-ch05:62-69
+why=TCP có báo nhận và phát lại, có kiểm soát luồng và kiểm soát tắc nghẽn.
+A=TCP chậm hơn UDP vì phải bắt tay, báo nhận.
+@q cn-quiz-11:06
+ref=cn-lec-ch05:39
+why=Checksum phát hiện lỗi, ACK báo đã nhận, phát lại khi có lỗi.
+A=Kiểm soát tắc nghẽn để không làm quá tải mạng.
+D=Kiểm soát luồng để không làm quá tải bên nhận.
+@q cn-quiz-11:07
+ref=cn-lec-ch05:40
+why=SYN mở đầu quá trình bắt tay ba bước.
+A=FIN báo kết thúc gửi dữ liệu.
+B=PSH yêu cầu chuyển dữ liệu lên ứng dụng ngay.
+C=ACK dùng để báo nhận.
+E=RST hủy liên kết đột ngột.
+F=URG đánh dấu dữ liệu khẩn cấp.
+@q cn-quiz-11:08
+ref=cn-lec-ch05:40
+why=Bước hai của bắt tay là gói SYN/ACK: báo nhận yêu cầu và đồng bộ chiều ngược lại.
+A=FIN báo kết thúc gửi dữ liệu.
+C=RST dùng để từ chối hoặc hủy liên kết.
+D=URG đánh dấu dữ liệu khẩn cấp.
+F=PSH yêu cầu chuyển dữ liệu lên ứng dụng ngay.
+@q cn-quiz-11:09
+ref=cn-lec-ch05:46
+why=FIN báo bên gửi không còn dữ liệu để gửi.
+A=SYN dùng để thiết lập liên kết.
+B=PSH yêu cầu chuyển dữ liệu lên ứng dụng ngay.
+C=URG đánh dấu dữ liệu khẩn cấp.
+E=RST hủy liên kết đột ngột.
+F=ACK dùng để báo nhận.
+@q cn-quiz-11:10
+ref=cn-lec-ch05:41-42
+why=Cờ ACK được bật và ACK Number là số thứ tự byte tiếp theo muốn nhận.
+A=SYN dùng để thiết lập liên kết.
+D=Bên nhận không gửi trả gói đã nhận.
+@q cn-quiz-11:12
+ref=cn-lec-ch05:45;cn-lec-ch05:69
+why=Ba ACK trùng cho biết mất gói sớm hơn nhiều so với chờ time-out.
+A=Lượng gửi luôn bị giới hạn bởi cửa sổ nhận.
+C=Vẫn phải tuân theo cửa sổ gửi.
+D=Sau hồi phục nhanh, TCP chuyển sang chính giai đoạn tránh tắc nghẽn.
+@q cn-quiz-12:02
+ref=cn-lec-ch05:64-65
+why=Hết chỗ nên phải bỏ gói tin, gửi lại ACK cũ với Rwnd = 0 để bên gửi dừng.
+A=Dữ liệu trong bộ đệm chưa được ứng dụng đọc, không được xóa.
+D=Gói vừa tới bị loại nên không được xác nhận.
+E=Rwnd là chỗ còn trống, không phải lượng dữ liệu đang có.
+@q cn-quiz-12:03
+ref=cn-lec-ch05:68-69
+why=B sai vì giai đoạn tránh tắc nghẽn vẫn tăng 1 MSS mỗi lượt. C sai vì time-out đưa về Slow Start.
+A=Phát biểu đúng: mỗi ACK thêm 1 MSS nên mỗi lượt cwnd gấp đôi.
+D=Phát biểu đúng.
+@q cn-quiz-12:07
+ref=cn-lec-ch05:68-70
+why=Cwnd rơi về 1 ở lượt 10 và lượt 23, sau đó tăng gấp đôi.
+B=Từ lượt 14 cwnd tăng đều 1 đơn vị: tránh tắc nghẽn.
+C=Lượt 19 giảm còn một nửa rồi tăng đều: hồi phục nhanh.
+@q cn-quiz-12:09
+ref=cn-lec-ch05:39;cn-lec-ch05:62-69
+why=TCP có báo nhận và phát lại, có kiểm soát luồng và kiểm soát tắc nghẽn.
+A=TCP chậm hơn UDP vì phải bắt tay, báo nhận.
+@q cn-quiz-12:10
+ref=cn-lec-ch05:39
+why=Checksum phát hiện lỗi, ACK báo đã nhận, phát lại khi có lỗi.
+A=Kiểm soát tắc nghẽn để không làm quá tải mạng.
+D=Kiểm soát luồng để không làm quá tải bên nhận.
+@q cn-quiz-12:11
+ref=cn-lec-ch05:40
+why=SYN mở đầu quá trình bắt tay ba bước.
+A=FIN báo kết thúc gửi dữ liệu.
+B=PSH yêu cầu chuyển dữ liệu lên ứng dụng ngay.
+C=ACK dùng để báo nhận.
+E=RST hủy liên kết đột ngột.
+F=URG đánh dấu dữ liệu khẩn cấp.
+@q cn-quiz-12:12
+ref=cn-lec-ch05:40
+why=Bước hai của bắt tay là gói SYN/ACK: báo nhận yêu cầu và đồng bộ chiều ngược lại.
+A=FIN báo kết thúc gửi dữ liệu.
+C=RST dùng để từ chối hoặc hủy liên kết.
+D=URG đánh dấu dữ liệu khẩn cấp.
+F=PSH yêu cầu chuyển dữ liệu lên ứng dụng ngay.
+@q cn-quiz-12:13
+ref=cn-lec-ch05:46
+why=FIN báo bên gửi không còn dữ liệu để gửi.
+A=SYN dùng để thiết lập liên kết.
+B=PSH yêu cầu chuyển dữ liệu lên ứng dụng ngay.
+C=URG đánh dấu dữ liệu khẩn cấp.
+E=RST hủy liên kết đột ngột.
+F=ACK dùng để báo nhận.
+@q cn-quiz-12:14
+ref=cn-lec-ch05:41-42
+why=Cờ ACK được bật và ACK Number là số thứ tự byte tiếp theo muốn nhận.
+A=SYN dùng để thiết lập liên kết.
+D=Bên nhận không gửi trả gói đã nhận.

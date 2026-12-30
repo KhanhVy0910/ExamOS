@@ -1,0 +1,33 @@
+{
+ "doc": "cn-photo-s02",
+ "source": "computer-networks/past-exams/đề chụp/02.jpg",
+ "questions": [
+  {
+   "id": "cn-photo-s02:b1c1",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Địa chỉ IP",
+   "type": "short",
+   "stem": "(Báo cáo thực hành – Bài 1, câu 1) Cho sơ đồ mạng như hình vẽ, sử dụng địa chỉ mạng 167.203.0.0 để gán cho các giao diện và thiết bị. Xác định: lớp của dải địa chỉ; mặt nạ mặc định; số lượng mạng con ở topology (không tính kết nối Internet); số bit cần mượn tối thiểu (không dùng VLSM); subnet mask của các mạng con; số mạng con tạo ra; số địa chỉ IP dùng được trong mỗi mạng con.",
+   "options": [],
+   "answer": "Lớp B; 255.255.0.0; 6 mạng con; 3 bit; 255.255.224.0; 8 mạng con; 8190 địa chỉ",
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-s02",
+     "pages": [
+      1
+     ],
+     "no": "b1c1"
+    }
+   ],
+   "explanation": "2^3 = 8 ≥ 6; còn 13 bit host → 2^13 − 2 = 8190.",
+   "note": "Ảnh chụp ngang; hình là toàn bộ ảnh nguồn.",
+   "images": [
+    "assets/questions/cn-photo-s02_b1c1-1.webp"
+   ]
+  }
+ ],
+ "shared_question_refs": []
+}

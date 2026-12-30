@@ -1,0 +1,697 @@
+{
+ "doc": "cn-photo-t06",
+ "source": "computer-networks/past-exams/đề chụp/6.jpg",
+ "questions": [
+  {
+   "id": "cn-photo-t06:01",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Đóng khung và tầng liên kết",
+   "type": "single",
+   "stem": "Dịch vụ nào được cung cấp bởi Link layer cho Internetwork layer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Next hop delivery"
+    },
+    {
+     "key": "B",
+     "text": "Framing"
+    },
+    {
+     "key": "C",
+     "text": "Error Control"
+    },
+    {
+     "key": "D",
+     "text": "Flow Control"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t06",
+     "pages": [
+      1
+     ],
+     "no": "01"
+    }
+   ],
+   "explanation": "Dịch vụ cung cấp cho tầng mạng là chuyển gói tới nút kế tiếp; đóng khung, kiểm soát lỗi/luồng là chức năng nội bộ của tầng liên kết.",
+   "note": "Độ tin cậy trung bình: đề ghi \"có thể có nhiều lựa chọn đúng\"."
+  },
+  {
+   "id": "cn-photo-t06:02",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "UDP",
+   "type": "single",
+   "stem": "Vì sao chức năng điều khiển luồng được thực hiện trong UDP?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Giảm trễ"
+    },
+    {
+     "key": "B",
+     "text": "Đảm bảo độ tin cậy"
+    },
+    {
+     "key": "C",
+     "text": "Tránh tắc nghẽn"
+    },
+    {
+     "key": "D",
+     "text": "Không sử dụng"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t06",
+     "pages": [
+      1
+     ],
+     "no": "02"
+    }
+   ]
+  },
+  {
+   "id": "cn-photo-t06:03",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Hình trạng mạng",
+   "type": "single",
+   "stem": "Topology nào hoạt động ở chế độ broadcasting?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mesh"
+    },
+    {
+     "key": "B",
+     "text": "Star"
+    },
+    {
+     "key": "C",
+     "text": "Bus"
+    },
+    {
+     "key": "D",
+     "text": "Ring"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t06",
+     "pages": [
+      1
+     ],
+     "no": "03"
+    }
+   ],
+   "student_selected": [
+    "C",
+    "D"
+   ],
+   "explanation": "Trong bus mọi trạm dùng chung một môi trường nên tín hiệu tới tất cả. Bài làm chọn thêm Ring."
+  },
+  {
+   "id": "cn-photo-t06:04",
+   "subject": "computer-networks",
+   "chapter": 2,
+   "topic": "Tín hiệu và kênh truyền",
+   "type": "single",
+   "stem": "Truyền hình quảng bá tương tự là một ví dụ của ______ transmission.",
+   "options": [
+    {
+     "key": "A",
+     "text": "simplex"
+    },
+    {
+     "key": "B",
+     "text": "half-duplex"
+    },
+    {
+     "key": "C",
+     "text": "full-duplex"
+    },
+    {
+     "key": "D",
+     "text": "automatic"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t06",
+     "pages": [
+      1
+     ],
+     "no": "04"
+    }
+   ]
+  },
+  {
+   "id": "cn-photo-t06:05",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Hình trạng mạng",
+   "type": "single",
+   "stem": "Khái niệm ______ chỉ sự sắp xếp vật lý của một mạng.",
+   "options": [
+    {
+     "key": "A",
+     "text": "Data flow"
+    },
+    {
+     "key": "B",
+     "text": "Mode of operation"
+    },
+    {
+     "key": "C",
+     "text": "Topology"
+    },
+    {
+     "key": "D",
+     "text": "Không lựa chọn nào đúng"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t06",
+     "pages": [
+      1
+     ],
+     "no": "05"
+    }
+   ]
+  },
+  {
+   "id": "cn-photo-t06:06",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Giao thức",
+   "type": "single",
+   "stem": "Khái niệm ______ là một tập hợp các quy tắc điều chỉnh việc trao đổi dữ liệu",
+   "options": [
+    {
+     "key": "A",
+     "text": "forum"
+    },
+    {
+     "key": "B",
+     "text": "protocol"
+    },
+    {
+     "key": "C",
+     "text": "standard"
+    },
+    {
+     "key": "D",
+     "text": "không lựa chọn nào đúng"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t06",
+     "pages": [
+      1
+     ],
+     "no": "06"
+    }
+   ]
+  },
+  {
+   "id": "cn-photo-t06:07",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Kiến trúc phân tầng",
+   "type": "single",
+   "stem": "Khi gói dữ liệu chuyển từ lớp trên xuống lớp dưới, phần tiêu đề được ______.",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thêm vào"
+    },
+    {
+     "key": "B",
+     "text": "Bớt đi"
+    },
+    {
+     "key": "C",
+     "text": "Sắp xếp lại"
+    },
+    {
+     "key": "D",
+     "text": "Thay đổi"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t06",
+     "pages": [
+      1
+     ],
+     "no": "07"
+    }
+   ]
+  },
+  {
+   "id": "cn-photo-t06:08",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "Tổng quan tầng giao vận",
+   "type": "single",
+   "stem": "Để chuyển một bản tin đến đúng một trình ứng dụng đang chạy trên một host, địa chỉ ______ phải được sử dụng.",
+   "options": [
+    {
+     "key": "A",
+     "text": "port"
+    },
+    {
+     "key": "B",
+     "text": "IP"
+    },
+    {
+     "key": "C",
+     "text": "physical"
+    },
+    {
+     "key": "D",
+     "text": "không lựa chọn nào đúng"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t06",
+     "pages": [
+      1
+     ],
+     "no": "08"
+    }
+   ]
+  },
+  {
+   "id": "cn-photo-t06:09",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Kiến trúc phân tầng",
+   "type": "single",
+   "stem": "Lớp ______ là lớp gần nhất với môi trường truyền dẫn.",
+   "options": [
+    {
+     "key": "A",
+     "text": "Physical"
+    },
+    {
+     "key": "B",
+     "text": "Data link"
+    },
+    {
+     "key": "C",
+     "text": "Network"
+    },
+    {
+     "key": "D",
+     "text": "Transport"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t06",
+     "pages": [
+      1
+     ],
+     "no": "09"
+    }
+   ]
+  },
+  {
+   "id": "cn-photo-t06:10",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "Tổng quan tầng giao vận",
+   "type": "single",
+   "stem": "Lớp ______ chịu trách nhiệm vận chuyển một bản tin từ tiến trình này đến tiến trình khác.",
+   "options": [
+    {
+     "key": "A",
+     "text": "physical"
+    },
+    {
+     "key": "B",
+     "text": "transport (host-to-host)"
+    },
+    {
+     "key": "C",
+     "text": "network"
+    },
+    {
+     "key": "D",
+     "text": "không lựa chọn nào đúng"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t06",
+     "pages": [
+      1
+     ],
+     "no": "10"
+    }
+   ]
+  },
+  {
+   "id": "cn-photo-t06:11",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Điều khiển truy nhập đường truyền",
+   "type": "single",
+   "stem": "Trong phương pháp ______, một trạm có frame cần gửi sẽ \"lắng nghe\" đường truyền. Nếu đường truyền rỗi, nó truyền ngay lập tức. Nếu đường truyền bận, nó đợi một khoảng thời gian ngẫu nhiên và sau đó tiếp tục cảm nhận đường truyền.",
+   "options": [
+    {
+     "key": "A",
+     "text": "non-persistent"
+    },
+    {
+     "key": "B",
+     "text": "1-persistent"
+    },
+    {
+     "key": "C",
+     "text": "p-persistent"
+    },
+    {
+     "key": "D",
+     "text": "không lựa chọn nào đúng"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t06",
+     "pages": [
+      1
+     ],
+     "no": "11"
+    }
+   ]
+  },
+  {
+   "id": "cn-photo-t06:12",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Điều khiển truy nhập đường truyền",
+   "type": "single",
+   "stem": "Phương pháp ______ yêu cầu mỗi trạm lắng nghe kênh truyền trước khi gửi.",
+   "options": [
+    {
+     "key": "A",
+     "text": "MA"
+    },
+    {
+     "key": "B",
+     "text": "CSMA"
+    },
+    {
+     "key": "C",
+     "text": "FDMA"
+    },
+    {
+     "key": "D",
+     "text": "CDMA"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t06",
+     "pages": [
+      1
+     ],
+     "no": "12"
+    }
+   ]
+  },
+  {
+   "id": "cn-photo-t06:13",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Mạng LAN: Ethernet, không dây, WAN",
+   "type": "single",
+   "stem": "Chiều dài frame tối đa của 10-Mbps Ethernet là ______ bytes.",
+   "options": [
+    {
+     "key": "A",
+     "text": "1518"
+    },
+    {
+     "key": "B",
+     "text": "1500"
+    },
+    {
+     "key": "C",
+     "text": "1200"
+    },
+    {
+     "key": "D",
+     "text": "không lựa chọn nào đúng"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t06",
+     "pages": [
+      1
+     ],
+     "no": "13"
+    }
+   ],
+   "explanation": "1500 byte dữ liệu + 14 byte tiêu đề + 4 byte FCS."
+  },
+  {
+   "id": "cn-photo-t06:14",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Đóng khung và tầng liên kết",
+   "type": "single",
+   "stem": "Trong mạng Ethernet, mục đích của ______ là để cung cấp dịch vụ điều khiển luồng và kiểm soát lỗi cho các giao thức lớp trên có yêu cầu các dịch vụ đó.",
+   "options": [
+    {
+     "key": "A",
+     "text": "MAC"
+    },
+    {
+     "key": "B",
+     "text": "LLC"
+    },
+    {
+     "key": "C",
+     "text": "LLU"
+    },
+    {
+     "key": "D",
+     "text": "không lựa chọn nào đúng"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t06",
+     "pages": [
+      1
+     ],
+     "no": "14"
+    }
+   ]
+  },
+  {
+   "id": "cn-photo-t06:15",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Địa chỉ IP",
+   "type": "single",
+   "stem": "Tìm tổng số địa chỉ trong một block nếu biết một địa chỉ trong block đó là 12.2.2.7/30.",
+   "options": [
+    {
+     "key": "A",
+     "text": "2"
+    },
+    {
+     "key": "B",
+     "text": "4"
+    },
+    {
+     "key": "C",
+     "text": "8"
+    },
+    {
+     "key": "D",
+     "text": "không lựa chọn nào đúng"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t06",
+     "pages": [
+      1
+     ],
+     "no": "15"
+    }
+   ]
+  },
+  {
+   "id": "cn-photo-t06:16",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Địa chỉ IP",
+   "type": "single",
+   "stem": "Đâu là địa chỉ cuối cùng trong block nếu biết một địa chỉ trong block đó là 12.2.2.127/28?",
+   "options": [
+    {
+     "key": "A",
+     "text": "12.2.2.16"
+    },
+    {
+     "key": "B",
+     "text": "12.2.2.112"
+    },
+    {
+     "key": "C",
+     "text": "12.2.2.127"
+    },
+    {
+     "key": "D",
+     "text": "không lựa chọn nào đúng"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t06",
+     "pages": [
+      1
+     ],
+     "no": "16"
+    }
+   ],
+   "explanation": "Khối /28 chứa 12.2.2.112 – 12.2.2.127."
+  },
+  {
+   "id": "cn-photo-t06:17",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Phân mảnh IP",
+   "type": "single",
+   "stem": "Trong IPv4, nếu trường fragment offset có giá trị là 100, nghĩa là ______.",
+   "options": [
+    {
+     "key": "A",
+     "text": "Gói dữ liệu đã không bị chia đoạn"
+    },
+    {
+     "key": "B",
+     "text": "Gói dữ liệu có kích thước 100B"
+    },
+    {
+     "key": "C",
+     "text": "Byte đầu tiên của gói dữ liệu là byte thứ 100"
+    },
+    {
+     "key": "D",
+     "text": "Byte đầu tiên của gói dữ liệu là byte thứ 800"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t06",
+     "pages": [
+      1
+     ],
+     "no": "17"
+    }
+   ],
+   "explanation": "Offset tính theo đơn vị 8 byte: 100×8 = 800."
+  }
+ ],
+ "shared_question_refs": []
+}

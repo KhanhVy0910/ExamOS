@@ -1,0 +1,208 @@
+{
+ "doc": "cn-quiz-04",
+ "source": "computer-networks/exercises/quizzz hằng tuần/Quiz 4 - Tầng liên kết dữ liệu (1) _ Quiz 4 - Tầng liên kết dữ liệu (1) _ Chương trình học của IT3080 _ MOOC daotao.ai.pdf",
+ "questions": [
+  {
+   "id": "cn-quiz-04:01",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Tầng liên kết dữ liệu (1)",
+   "type": "single",
+   "stem": "Trong kiến trúc phân tầng TCP/IP, tầng liên kết dữ liệu thực hiện chức năng nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Điều khiển truyền dữ liệu qua các mạng"
+    },
+    {
+     "key": "B",
+     "text": "Điều khiển truyền dữ liệu giữa các nút trên kết nối vật lý"
+    },
+    {
+     "key": "C",
+     "text": "Điều khiển truyền dữ liệu giữa các ứng dụng"
+    },
+    {
+     "key": "D",
+     "text": "Điều khiển truyền tín hiệu trên đường truyền"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-04",
+     "pages": [
+      1
+     ],
+     "no": 1,
+     "platform_id": "#5518d0"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-04:02",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Tầng liên kết dữ liệu (1)",
+   "type": "single",
+   "stem": "Loại mã phát hiện lỗi nào sau đây cho phép phát hiện nhiều vị trí lỗi nhất trên gói dữ liệu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "CRC-16"
+    },
+    {
+     "key": "B",
+     "text": "Parity"
+    },
+    {
+     "key": "C",
+     "text": "Checksum"
+    },
+    {
+     "key": "D",
+     "text": "CRC-32"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-04",
+     "pages": [
+      1
+     ],
+     "no": 2,
+     "platform_id": "#ba3f29"
+    }
+   ],
+   "source_feedback": "Câu hỏi #ff 423 (đạt 1/1 điểm, tích lũy vào tiến trình học) Phát biểu nào sau đây là đúng về địa chỉ MAC? Thay đổi tùy thuộc theo địa chỉ của mạng mà nút mạng đang kết nối Dùng để phân biệt các nút khác nhau trong cùng mạng Có thể cấp phát bởi dịch vụ DHCP Có kích thước 48 bit"
+  },
+  {
+   "id": "cn-quiz-04:03",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Tầng liên kết dữ liệu (1)",
+   "type": "short",
+   "stem": "Tính checksum 4 bit cho chuỗi 1011 0101 1000 0000",
+   "options": [],
+   "answer": "0110",
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-04",
+     "pages": [
+      1,
+      2
+     ],
+     "no": 3,
+     "platform_id": "#a6037c"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-04:04",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Tầng liên kết dữ liệu (1)",
+   "type": "single",
+   "stem": "Một nút mạng nhận được chuỗi bit 0110 1000 1011 0101 0001, trong đó 4 bit cuối là checksum. Chuỗi bit này có lỗi không?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Có"
+    },
+    {
+     "key": "B",
+     "text": "Không"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-04",
+     "pages": [
+      2
+     ],
+     "no": 4,
+     "platform_id": "#5e28f1"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-04:05",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Tầng liên kết dữ liệu (1)",
+   "type": "short",
+   "stem": "Tính mã CRC cho chuỗi bit 1010010001 với đa thức sinh là x^4 + x + 1",
+   "options": [],
+   "answer": "101",
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-04",
+     "pages": [
+      2
+     ],
+     "no": 5,
+     "platform_id": "#5af0d5"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-04:06",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Tầng liên kết dữ liệu (1)",
+   "type": "single",
+   "stem": "Điều gì làm cho phương pháp điều khiển truy nhập Slotted Aloha có hiệu quả cao hơn Pure Aloha?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Kiểm tra trạng thái đường truyền trước khi đưa dữ liệu lên"
+    },
+    {
+     "key": "B",
+     "text": "Đồng bộ thời gian giữa các nút"
+    },
+    {
+     "key": "C",
+     "text": "Truyền nhiều hơn một khung tin trong một khe thời gian (frame time)"
+    },
+    {
+     "key": "D",
+     "text": "Thiết lập mức ưu tiên truyền của các nút"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-04",
+     "pages": [
+      2
+     ],
+     "no": 6,
+     "platform_id": "#140040"
+    }
+   ]
+  }
+ ]
+}

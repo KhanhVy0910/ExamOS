@@ -1,0 +1,26 @@
+{
+  "subject": "tthcm",
+  "items": [
+    {
+      "source_id": "src-tthcm-de-cuong",
+      "file": "Tư_tưởng_Hồ_Chí_Minh.pdf",
+      "source_path": "input-materials/tu-tuong-ho-chi-minh/thi full tự luận/Tư_tưởng_Hồ_Chí_Minh.pdf",
+      "status": "PROCESSED",
+      "total_pages": 14,
+      "processed_pages": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14],
+      "unprocessed_pages": [],
+      "outputs": [
+        "tu-tuong-ho-chi-minh/metadata.json",
+        "tu-tuong-ho-chi-minh/lessons/00-tong-quan.md",
+        "tu-tuong-ho-chi-minh/lessons/ch02-co-so-ly-luan.md",
+        "tu-tuong-ho-chi-minh/lessons/ch03-cach-mang-giai-phong-dan-toc.md",
+        "tu-tuong-ho-chi-minh/lessons/ch04-dang-va-nha-nuoc.md",
+        "tu-tuong-ho-chi-minh/lessons/ch05-dai-doan-ket-dan-toc.md",
+        "tu-tuong-ho-chi-minh/lessons/ch06-dao-duc-va-van-hoa.md",
+        "tu-tuong-ho-chi-minh/questions/question-bank.json"
+      ],
+      "assets_extracted": 0,
+      "notes": "Đã đọc và kiểm tra toàn bộ 14 trang (Mục lục + 11 câu tự luận thuộc Chương 2–6)."
+    }
+  ]
+}

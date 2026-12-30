@@ -1,0 +1,47 @@
+{
+ "doc": "os-exam-gk-bang",
+ "source": "operating-systems/past-exams/drive-download-20261229T133743Z-1-001.zip!/OS - giữa kì thầy Bằng.pdf",
+ "questions": [
+  {
+   "id": "os-exam-gk-bang:C18",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Liên kết chương trình",
+   "type": "single",
+   "stem": "Linker (trình biên tập) có nhiệm vụ gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Biên dịch mã nguồn"
+    },
+    {
+     "key": "B",
+     "text": "Kết nối các module đối tượng và thư viện"
+    },
+    {
+     "key": "C",
+     "text": "Thực thi chương trình"
+    },
+    {
+     "key": "D",
+     "text": "Debug chương trình"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-bang",
+     "pages": [
+      2
+     ],
+     "no": "C18"
+    }
+   ]
+  }
+ ],
+ "shared_question_refs": []
+}

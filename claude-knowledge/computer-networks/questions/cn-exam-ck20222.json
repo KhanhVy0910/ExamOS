@@ -1,0 +1,197 @@
+{
+ "doc": "cn-exam-ck20222",
+ "source": "computer-networks/past-exams/mmt-cki(2022.2).docx",
+ "questions": [
+  {
+   "id": "cn-exam-ck20222:6ab310",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Địa chỉ IP",
+   "type": "short",
+   "stem": "Given a network with subnet address 199.99.94.0/27, what is the broadcast address of that network? (Enter the IP address in decimal format, for example: 192.168.1.0)",
+   "options": [],
+   "answer": "199.99.94.31",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-ck20222",
+     "pages": [
+      1
+     ],
+     "no": "6ab310"
+    }
+   ],
+   "explanation": "5 host bits all set to 1: …000/1 1111 = .31. Thí sinh nhập 199.99.94.32 (sai)."
+  },
+  {
+   "id": "cn-exam-ck20222:a55ad8",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Phân mảnh IP",
+   "type": "short",
+   "stem": "If an IP packet with a size of 5246 bytes is sent into a network with an MTU of 1192 bytes, and assuming the IP header size is 20 bytes, what is the amount of data in the last IP fragment? (Enter an integer without any unit, for example: 52)",
+   "options": [],
+   "answer": "554",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-ck20222",
+     "pages": [
+      1
+     ],
+     "no": "a55ad8"
+    }
+   ],
+   "explanation": "Dữ liệu = 5246 − 20 = 5226 byte. Mỗi mảnh tối đa ⌊1172/8⌋·8 = 1168 byte. 5226 − 4×1168 = 554 byte.",
+   "note": "Nếu hiểu 5246 là kích thước payload (như bản tiếng Việt của dạng câu này) thì mảnh cuối là 574 byte. Thí sinh nhập 478."
+  },
+  {
+   "id": "cn-exam-ck20222:dd1f51",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "DHCP",
+   "type": "single",
+   "stem": "What DHCP message does a client send first when it connects to the network and requests a new IP address?",
+   "options": [
+    {
+     "key": "A",
+     "text": "DHCP Request"
+    },
+    {
+     "key": "B",
+     "text": "DHCP Discover"
+    },
+    {
+     "key": "C",
+     "text": "DHCP Offer"
+    },
+    {
+     "key": "D",
+     "text": "DHCP ACK"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-ck20222",
+     "pages": [
+      3
+     ],
+     "no": "dd1f51"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-ck20222:p11a",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Phát hiện và sửa lỗi",
+   "type": "short",
+   "stem": "The data of a transmitted packet is 011010100101 (in binary form). What is the 4-bit checksum to be assigned to the data? (Only write the checksum in binary form, without adding any additional characters.)",
+   "options": [],
+   "answer": "1001",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-ck20222",
+     "pages": [
+      11
+     ],
+     "no": "p11a"
+    }
+   ],
+   "explanation": "0110 + 1010 + 0101 = 1 0101 → 0101 + 1 = 0110 → bù 1 = 1001."
+  },
+  {
+   "id": "cn-exam-ck20222:db1",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Chia mạng con",
+   "type": "short",
+   "stem": "How many subnets are possible for a network with address 172.18.0.0/16 if the network mask used is 255.255.255.0? (Enter the number of subnets, for example: 2)",
+   "options": [],
+   "answer": "256",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-ck20222",
+     "pages": [
+      12
+     ],
+     "no": "db1"
+    }
+   ],
+   "explanation": "2^(24−16) = 256."
+  },
+  {
+   "id": "cn-exam-ck20222:7adc2b",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Địa chỉ IP",
+   "type": "short",
+   "stem": "What network mask should be used to minimize IP address waste for 103 machine that needs to be assigned an address? (Enter the network mask in decimal format, for example: 255.255.255.0)",
+   "options": [],
+   "answer": "255.255.255.128",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-ck20222",
+     "pages": [
+      16
+     ],
+     "no": "7adc2b"
+    }
+   ]
+  }
+ ],
+ "shared_question_refs": [
+  "cn-bank-c:s36",
+  "cn-exam-ck20221:c78edc",
+  "cn-bank-c:s07",
+  "cn-bank-c:s42",
+  "cn-exam-ck20221:2a9a51",
+  "cn-bank-c:s41",
+  "cn-exam-ck20221:41cce9",
+  "cn-bank-c:s43",
+  "cn-bank-c:s38",
+  "cn-bank-c:s49",
+  "cn-exam-ck20221:24",
+  "cn-bank-c:s09",
+  "cn-bank-c:s39",
+  "cn-exam-ck20221:2d2bcf",
+  "cn-bank-c:s40",
+  "cn-bank-c:s06",
+  "cn-bank-c:s10",
+  "cn-exam-ck20221:d70fe9",
+  "cn-exam-ck20221:48b20c",
+  "cn-exam-ck20221:5bac6f",
+  "cn-bank-c:s44",
+  "cn-exam-ck20221:6e9746",
+  "cn-bank-c:s29",
+  "cn-bank-c:s13",
+  "cn-exam-ck20221:fedc",
+  "cn-bank-c:s23",
+  "cn-exam-ck20221:eb63d5",
+  "cn-exam-ck20221:532dc5",
+  "cn-bank-c:s50",
+  "cn-exam-ck20221:d58713",
+  "cn-bank-c:s22",
+  "cn-exam-ck20221:ea80b1",
+  "cn-exam-ck20221:f54a19",
+  "cn-bank-c:s34",
+  "cn-exam-ck20221:f15f2e",
+  "cn-bank-c:s14",
+  "cn-bank-c:s33",
+  "cn-exam-ck20221:af51fb",
+  "cn-bank-c:s18"
+ ]
+}

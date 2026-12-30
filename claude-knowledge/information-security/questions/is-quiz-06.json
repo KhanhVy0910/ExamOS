@@ -1,0 +1,267 @@
+{
+ "doc": "is-quiz-06",
+ "source": "information-security/exercises/Quiz 6 - Mật mã khóa công khai _ Quiz 6 - Mật mã khóa công khai _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+ "questions": [
+  {
+   "id": "is-quiz-06:01",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa công khai",
+   "type": "multiple",
+   "stem": "Trong thuật toán sinh khóa RSA, cho p = 5, q= 7. Giá trị khóa công khai {e, n} có thể lựa chọn là bao nhiêu? (Chọn tất cả đáp án đúng)",
+   "options": [
+    {
+     "key": "A",
+     "text": "{9, 35}"
+    },
+    {
+     "key": "B",
+     "text": "{11, 35}"
+    },
+    {
+     "key": "C",
+     "text": "{13, 35}"
+    },
+    {
+     "key": "D",
+     "text": "{15, 35}"
+    },
+    {
+     "key": "E",
+     "text": "{17, 35}"
+    }
+   ],
+   "answer": [
+    "B",
+    "C",
+    "E"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-06",
+     "pages": [
+      1
+     ],
+     "no": 1,
+     "platform_id": "#e63903"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-06:02",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa công khai",
+   "type": "short",
+   "stem": "Trong hệ mật RSA, giả sử giá trị khóa công khai là {37, 77}. Giá trị d của khóa cá nhân là bao nhiêu?",
+   "options": [],
+   "answer": "13",
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-06",
+     "pages": [
+      1
+     ],
+     "no": 2,
+     "platform_id": "#e225c6"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-06:03",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa công khai",
+   "type": "short",
+   "stem": "Trong hệ mật RSA, giả sử giá trị khóa công khai là (7, 55). Nếu bản gốc M = 8 thì giá trị bản mã C là bao nhiêu?",
+   "options": [],
+   "answer": "2",
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-06",
+     "pages": [
+      1
+     ],
+     "no": 3,
+     "platform_id": "#bc683f"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-06:04",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa công khai",
+   "type": "single",
+   "stem": "Ưu điểm của phương pháp mã hóa RSA-OEAP so với phương pháp RSA gốc là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "An toàn hơn"
+    },
+    {
+     "key": "B",
+     "text": "Tốc độ thực hiện nhanh hơn"
+    },
+    {
+     "key": "C",
+     "text": "Có thể mã hóa bản tin có độ dài bất kỳ"
+    },
+    {
+     "key": "D",
+     "text": "Tất cả các đáp án trên"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-06",
+     "pages": [
+      1,
+      2
+     ],
+     "no": 4,
+     "platform_id": "#b90652"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-06:05",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa công khai",
+   "type": "multiple",
+   "stem": "Để chống lại các hành vi nghe lén trong quá trình truyền tin tới phía nhận, phía gửi có thể thực hiện bằng một trong những cách nào sau đây?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mã hóa bằng thuật toán AES với khóa đã chia sẻ trước"
+    },
+    {
+     "key": "B",
+     "text": "Mã hóa bằng thuật toán RSA với khóa cá nhân của người gửi"
+    },
+    {
+     "key": "C",
+     "text": "Mã hóa bằng thuật toán RSA với khóa công khai của người nhận"
+    },
+    {
+     "key": "D",
+     "text": "Mã hóa bằng thuật toán RSA với khóa công khai của người gửi"
+    },
+    {
+     "key": "E",
+     "text": "Mã hóa bằng thuật toán RSA với khóa cá nhân của người nhận"
+    }
+   ],
+   "answer": [
+    "A",
+    "C"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-06",
+     "pages": [
+      2
+     ],
+     "no": 5,
+     "platform_id": "#0d5826"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-06:06",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa công khai",
+   "type": "single",
+   "stem": "Hệ mật mã nào sau đây sử dụng khóa mã hóa và giải mã khác nhau?",
+   "options": [
+    {
+     "key": "A",
+     "text": "AES"
+    },
+    {
+     "key": "B",
+     "text": "DES"
+    },
+    {
+     "key": "C",
+     "text": "3DES"
+    },
+    {
+     "key": "D",
+     "text": "RSA"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-06",
+     "pages": [
+      2
+     ],
+     "no": 6,
+     "platform_id": "#ac06e3"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-06:07",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa công khai",
+   "type": "single",
+   "stem": "Ưu điểm của mật mã khóa công khai so với mật mã khóa đối xứng là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tốc độ nhanh hơn"
+    },
+    {
+     "key": "B",
+     "text": "Không thể bị tấn công vét cạn"
+    },
+    {
+     "key": "C",
+     "text": "Không cần kênh bí mật để trao đổi khóa mã hóa"
+    },
+    {
+     "key": "D",
+     "text": "An toàn hơn"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-06",
+     "pages": [
+      2
+     ],
+     "no": 7,
+     "platform_id": "#32c4fd"
+    }
+   ]
+  }
+ ]
+}

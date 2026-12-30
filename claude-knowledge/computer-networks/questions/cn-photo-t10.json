@@ -1,0 +1,33 @@
+{
+ "doc": "cn-photo-t10",
+ "source": "computer-networks/past-exams/đề chụp/10.jpg",
+ "questions": [
+  {
+   "id": "cn-photo-t10:ping",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "ICMP",
+   "type": "short",
+   "stem": "(Báo cáo thực hành) Giả sử PC3 thực hiện lệnh Ping tới địa chỉ của PC1, hãy điền thông tin còn thiếu trong gói tin được gửi từ PC3 (5 ô bỏ trống): MAC đích, MAC nguồn, IP nguồn, IP đích, kiểu bản tin ICMP (xem sơ đồ ở cn-photo-s02).",
+   "options": [],
+   "answer": "MAC đích: MAC của router chặng kế tiếp trong LAN của PC3 (Router 3, E0: 0A:11:17:B2:5E:77); MAC nguồn: 00:A5:17:EC:18:44 (PC3); IP nguồn: 167.203.0.7; IP đích: 167.203.160.8; ICMP: Echo Request (type 8)",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t10",
+     "pages": [
+      1
+     ],
+     "no": "ping"
+    }
+   ],
+   "explanation": "PC1 ở mạng khác nên khung được gửi tới router trong cùng LAN; IP nguồn/đích giữ nguyên đầu cuối. Gói PC3 gửi đi là yêu cầu (Request).",
+   "note": "Bài làm ghi MAC đích là 0A:11:17:B4:6E:12 (Router 5) và ICMP \"Reply\" — không đúng.",
+   "images": [
+    "assets/questions/cn-photo-t10_ping-1.webp"
+   ]
+  }
+ ],
+ "shared_question_refs": []
+}

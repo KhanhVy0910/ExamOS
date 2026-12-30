@@ -15,11 +15,12 @@ Web ôn thi cuối kỳ chạy trên máy tính của bạn: bài học, luyện
 Bỏ qua bước này nếu máy đã có thư mục ExamOS.
 
 ```bash
-git clone -c core.longpaths=true --single-branch https://github.com/KhanhVy0910/ExamOS.git
+git clone -c core.longpaths=true -b knowledge-base-data https://github.com/KhanhVy0910/ExamOS.git
 ```
 
 - Chạy ở thư mục có đường dẫn ngắn, ví dụ ổ `E:\`. Một số tệp PDF có tên rất dài, thiếu `core.longpaths=true` thì Windows có thể báo `Filename too long` và tải thiếu tệp.
-- `--single-branch` để chỉ tải nhánh `main`, gồm web và tài liệu gốc, nặng vài trăm MB. Dữ liệu trung gian và bộ kiểm thử nằm ở nhánh `knowledge-base-data`.
+- `-b knowledge-base-data` là nhánh đầy đủ, có cả dữ liệu trung gian và bộ kiểm thử. Chỉ cần web và tài liệu gốc thì dùng nhánh `main`, thay đoạn `-b knowledge-base-data` bằng `--single-branch`.
+- Kho nặng vài trăm MB do có tài liệu gốc.
 
 ### 3. Mở ứng dụng
 
@@ -74,13 +75,16 @@ Chạy trong thư mục `app`:
 | Lệnh | Việc |
 |---|---|
 | `npm run dev` | Chạy chế độ phát triển, tự cập nhật khi sửa mã (đóng `ExamOS.bat` trước vì dùng chung cổng) |
-| `npm run data` | Tạo lại dữ liệu từ `knowledge-base/` và `app/content/` |
-| `npm run build` | Kiểm kiểu và dựng giao diện |
+| `npm test` | Kiểm thử logic |
+| `npm run e2e` | Kiểm thử trên trình duyệt Edge |
+| `npm run scan` | Quét lỗi công thức và ảnh trong toàn bộ nội dung |
 
 ## Cấu trúc thư mục
 
 | Thư mục | Nội dung |
 |---|---|
-| `app/` | Mã nguồn web, lời giải và nội dung bài học bổ sung trong `app/content/` |
-| `knowledge-base/` | Bài học, câu hỏi, thẻ, lịch thi và hình mà web đọc |
+| `app/` | Mã nguồn web. Xem [kiến trúc](app/docs/KIEN-TRUC.md) và [kế hoạch](app/docs/KE-HOACH.md) |
+| `knowledge-base/` | Bài học, câu hỏi, thẻ, lịch thi mà web đọc |
 | `input-materials/` | Tài liệu gốc, web dùng để mở đúng trang bài giảng |
+| `claude-knowledge/`, `antigravity-knowledge/` | Dữ liệu trung gian khi xử lý tài liệu |
+| `orchestration/`, `reports/` | Phân công và báo cáo xử lý tài liệu |

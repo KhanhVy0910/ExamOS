@@ -1,0 +1,1356 @@
+@q os-bank-326:001
+ref=os-lec-ch02:7-10
+why=Trạng thái hệ thống là toàn bộ giá trị thanh ghi, bộ nhớ và thiết bị tại một thời điểm.
+A=Bộ nhớ đệm chỉ là một phần của bộ nhớ.
+C=Kết nối mạng chỉ là trạng thái của một thiết bị.
+D=Bộ đếm lệnh chỉ là một thanh ghi.
+@q os-bank-326:002
+ref=os-lec-ch02:7-14
+why=Thực hiện từng lệnh làm hệ thống đi từ trạng thái này sang trạng thái khác; dãy thay đổi đó là tiến trình.
+A=Tệp mã nguồn chưa phải chương trình chạy được.
+B=Tiến trình không phải phần cứng.
+C=Dữ liệu tĩnh trên đĩa là đặc điểm của chương trình.
+@q os-bank-326:003
+ref=os-lec-ch02:11-14
+why=Chương trình là thực thể thụ động lưu trên đĩa, chỉ thành tiến trình khi được nạp và chạy.
+B=Chưa chạy thì chưa được cấp CPU.
+C=Chủ động, có bộ đếm lệnh là đặc điểm của tiến trình.
+D=Heap chỉ có khi tiến trình đã được nạp.
+@q os-bank-326:004
+ref=os-lec-ch02:11-14;os-lec-ch02:94-99
+why=Bộ nhớ cấp phát động khi chạy lấy từ heap.
+A=Stack chứa biến cục bộ và tham số hàm.
+C=Code chứa mã lệnh.
+D=Thanh ghi trạng thái chứa cờ của CPU.
+@q os-bank-326:005
+ref=os-lec-ch02:11-14;os-lec-ch02:94-99
+why=Mỗi lần gọi hàm, tham số và biến cục bộ được đặt vào stack.
+A=Device queue là hàng đợi thiết bị.
+C=File header nằm trong tệp trên đĩa.
+D=Text là vùng mã lệnh.
+@q os-bank-326:006
+ref=os-lec-ch02:11-14;os-lec-ch01:48-51
+why=Muốn chạy phải có mã và dữ liệu trong bộ nhớ, cùng CPU với các thanh ghi.
+A=Chương trình có thể không cần thiết bị nhập.
+C=Chương trình có thể không dùng mạng.
+D=CPU không thực hiện lệnh trực tiếp từ ổ cứng.
+@q os-bank-326:007
+ref=os-lec-ch02:11-14;os-lec-ch02:42
+why=Mỗi lần chạy, hoặc mỗi lần tạo tiến trình con, là một tiến trình với ngữ cảnh riêng.
+A=Chạy hai lần đã có hai tiến trình.
+B=Không có con số cố định.
+D=Chạy chương trình luôn tạo tiến trình.
+@q os-bank-326:008
+ref=os-lec-ch02:15-21
+why=Loader tạo không gian địa chỉ, đưa mã và dữ liệu vào rồi chuyển điều khiển cho chương trình.
+A=Cấp phát socket do lời gọi mạng thực hiện.
+C=Loader không động tới file nguồn.
+D=Sắp xếp CPU là việc của bộ điều phối.
+@q os-bank-326:009
+ref=os-lec-ch02:16-21
+why=_start() là điểm vào của file thực thi, chuẩn bị xong thì gọi main().
+A=fork() tạo tiến trình con.
+C=wait() đợi tiến trình con.
+D=_exit() kết thúc tiến trình.
+@q os-bank-326:010
+ref=os-lec-ch02:16-21
+why=Tham số dòng lệnh và biến môi trường được đặt lên stack trước khi vào main().
+A=Cache do phần cứng quản lý, chương trình không đặt dữ liệu vào đó theo ý mình.
+C=Bảng thiết bị không liên quan tham số chương trình.
+D=Vùng mã chỉ đọc nên không chứa tham số thay đổi mỗi lần chạy.
+@q os-bank-326:011
+ref=os-lec-ch02:22-23
+why=New (khởi tạo) là lúc tiến trình đang được tạo ra.
+A=Đã kết thúc là Terminated.
+B=Đang đợi vào ra là Waiting.
+C=Đang nhận CPU là Running.
+@q os-bank-326:012
+ref=os-lec-ch02:22-23
+why=Ready là đã đủ mọi thứ, chỉ còn đợi processor.
+A=Chờ sự kiện vào ra là Waiting.
+B=Đang thực hiện lệnh là Running.
+D=Đã kết thúc là Terminated.
+@q os-bank-326:013
+ref=os-lec-ch02:22-23
+why=Running là các câu lệnh của tiến trình đang được processor thực hiện.
+B=Chưa được nạp thì mới ở New.
+C=Bị xóa là sau khi Terminated.
+D=Đợi thiết bị là Waiting.
+@q os-bank-326:014
+ref=os-lec-ch02:22-23
+why=Waiting là đợi một sự kiện, ví dụ vào ra hoàn thành.
+B=PCB được giải phóng khi tiến trình kết thúc.
+C=Đang được tạo là New.
+D=Đang nhận CPU là Running.
+@q os-bank-326:015
+ref=os-lec-ch02:22-23
+why=Terminated là tiến trình đã thực hiện xong.
+A=Đang chờ vào ra là Waiting.
+B=Đang khởi tạo là New.
+D=Hết quantum mà chưa xong thì về Ready.
+@q os-bank-326:016
+ref=os-lec-ch02:23-24
+why=Bộ điều phối chọn tiến trình và giao CPU cho nó.
+B=Bị kết thúc thì chuyển sang Terminated.
+C=Vào ra chưa xong thì vẫn ở Waiting.
+D=Tạo tiến trình con không tự đưa tiến trình lên Running.
+@q os-bank-326:017
+ref=os-lec-ch02:23-24
+why=Bị ngắt (ví dụ hết thời gian) tiến trình vẫn sẵn sàng chạy tiếp nên về Ready.
+B=Ngắt không làm tiến trình kết thúc.
+C=Waiting chỉ khi tiến trình tự yêu cầu vào ra hoặc đợi sự kiện.
+D=New chỉ có lúc mới tạo.
+@q os-bank-326:018
+ref=os-lec-ch02:23-24;os-lec-ch02:34
+why=Phải đợi vào ra hoàn thành nên tiến trình rời CPU sang Waiting.
+A=New chỉ có lúc mới tạo.
+C=Chưa có kết quả vào ra nên chưa sẵn sàng.
+D=Yêu cầu vào ra không phải kết thúc.
+@q os-bank-326:019
+ref=os-lec-ch02:23-24
+why=Có kết quả vào ra rồi, tiến trình chỉ còn thiếu CPU.
+B=Tiến trình còn chạy tiếp.
+C=New chỉ có lúc mới tạo.
+D=Phải qua Ready và được điều phối, vì CPU có thể đang phục vụ tiến trình khác.
+@q os-bank-326:020
+ref=os-lec-ch02:23
+why=Một processor mỗi thời điểm chỉ thực hiện một tiến trình.
+A=Số tiến trình đang chạy bị giới hạn bởi số processor.
+C=Hai cần ít nhất hai processor.
+D=Các tiến trình Ready đang đợi, không chạy.
+@q os-bank-326:021
+ref=os-lec-ch02:25
+why=PCB: Process Control Block, khối điều khiển tiến trình.
+A=Không có thuật ngữ này trong bài giảng.
+B=Không có thuật ngữ này trong bài giảng.
+D=Không có thuật ngữ này trong bài giảng.
+@q os-bank-326:022
+ref=os-lec-ch02:25
+why=PCB cho phép xác định duy nhất một tiến trình và chứa mọi thông tin để quản lý nó.
+B=Gói tin mạng nằm ở bộ đệm mạng.
+C=Mã nguồn nằm trong tệp.
+D=Tệp đã xóa do hệ thống file quản lý.
+@q os-bank-326:023
+ref=os-lec-ch02:25
+why=Bộ đếm lệnh và thanh ghi được lưu để khôi phục tiến trình.
+A=Nội dung ổ đĩa quá lớn và không thuộc tiến trình.
+B=Mật khẩu BIOS thuộc phần cứng máy.
+C=Mã nguồn nằm trong tệp.
+@q os-bank-326:024
+ref=os-lec-ch02:25
+why=Thông tin điều phối gồm độ ưu tiên và con trỏ tới hàng đợi.
+A=Sóng WiFi không liên quan điều phối.
+B=Độ phân giải màn hình không liên quan điều phối.
+C=Giá bộ nhớ không phải thông tin hệ thống.
+@q os-bank-326:025
+ref=os-lec-ch02:28
+why=Tiến trình đơn luồng chỉ có một dòng thực hiện.
+A=Từ hai luồng trở lên là đa luồng.
+B=Số luồng không phụ thuộc số CPU.
+C=Mỗi tiến trình phải có ít nhất một luồng.
+@q os-bank-326:026
+ref=os-lec-ch02:29
+why=Nhiều luồng cùng thực hiện bên trong một tiến trình.
+A=Luồng không phải khái niệm về CPU vật lý và đĩa.
+B=Một luồng duy nhất là đơn luồng.
+C=Luồng phải thuộc một tiến trình.
+@q os-bank-326:027
+ref=os-lec-ch02:31
+why=Khi tiến trình này chờ, CPU chuyển cho tiến trình khác nên ít bị rỗi.
+A=Đa nhiệm cần hàng đợi.
+C=Để CPU rỗi trái với mục đích.
+D=Chạy tuần tự là hệ đơn chương trình.
+@q os-bank-326:028
+ref=os-lec-ch02:32
+why=Job queue là tập các tiến trình trong hệ thống.
+A=Chờ ổ đĩa là device queue.
+B=Luồng nhân không phải nội dung của job queue.
+C=Tiến trình đã kết thúc rời hệ thống.
+@q os-bank-326:029
+ref=os-lec-ch02:32
+why=Ready queue gồm tiến trình trong bộ nhớ, đang đợi CPU.
+A=Tiến trình đã kết thúc rời hệ thống.
+B=Mã nguồn nằm trên đĩa.
+C=Yêu cầu mạng thuộc hàng đợi thiết bị mạng.
+@q os-bank-326:030
+ref=os-lec-ch02:32-34
+why=Device queue gồm tiến trình đang đợi một thiết bị vào ra.
+A=Tiến trình chỉ tính toán không đợi thiết bị.
+B=Tiến trình đã giải phóng bộ nhớ không còn nằm hàng đợi.
+D=Tệp thực thi nằm trên đĩa.
+@q os-bank-326:031
+ref=os-lec-ch02:23-24;os-lec-ch02:34
+why=Tiến trình chưa xong và vẫn sẵn sàng nên về ready queue.
+A=New chỉ có lúc mới tạo.
+B=Không yêu cầu vào ra thì không vào hàng đợi thiết bị.
+D=Hết thời gian CPU không phải hết việc.
+@q os-bank-326:032
+ref=os-lec-ch02:34;os-lec-ch02:42
+why=Cha chuyển sang chờ cho tới khi có sự kiện con kết thúc.
+B=Chọn đợi thì không chạy tiếp.
+C=New chỉ có lúc mới tạo.
+D=Đợi con không làm cha kết thúc.
+@q os-bank-326:033
+ref=os-lec-ch02:34;os-lec-ch02:43
+why=Tài nguyên được trả lại hệ thống, PCB bị giải phóng.
+B=Giữ mãi sẽ làm cạn tài nguyên.
+C=Waiting là trạng thái của tiến trình, không phải CPU.
+D=Tiến trình đã xong không quay lại Ready.
+@q os-bank-326:034
+ref=os-lec-ch02:36
+why=Điều phối công việc là điều phối dài hạn (long-term).
+B=Interrupt handler xử lý ngắt.
+C=Dispatcher thực hiện việc chuyển CPU sau khi đã chọn.
+D=Short-term scheduler là bộ điều phối CPU.
+@q os-bank-326:035
+ref=os-lec-ch02:36
+why=Các công việc chưa nạp được giữ ở vùng đệm trên đĩa, bộ điều phối chọn từ đó.
+A=Card mạng không phải nơi chứa công việc.
+B=Stack là dữ liệu của tiến trình đang chạy.
+C=Thanh ghi chỉ chứa trạng thái CPU.
+@q os-bank-326:036
+ref=os-lec-ch02:36
+why=Nó quyết định số tiến trình có mặt trong bộ nhớ.
+B=Tốc độ bus do phần cứng quyết định.
+C=Chu kỳ đồng hồ do phần cứng quyết định.
+D=Số pixel do màn hình quyết định.
+@q os-bank-326:037
+ref=os-lec-ch02:36-37
+why=Điều phối công việc theo giây/phút, điều phối CPU theo mili giây.
+A=Nó chạy nhiều lần, mỗi khi cần nạp công việc mới.
+B=Hai bộ có tần suất rất khác nhau.
+D=Ngược lại: bộ điều phối CPU chạy thường xuyên hơn.
+@q os-bank-326:038
+ref=os-lec-ch02:36
+why=Tiến trình hướng vào ra dành phần lớn thời gian cho vào ra, mỗi lần dùng CPU rất ngắn.
+B=Ngược lại, nó dùng thiết bị ngoại vi nhiều.
+C=Chỉ tính toán là tiến trình hướng CPU.
+D=CPU burst dài là của tiến trình hướng CPU.
+@q os-bank-326:039
+ref=os-lec-ch02:36
+why=Tiến trình hướng CPU dành phần lớn thời gian cho tính toán.
+B=Nó cần CPU nhiều nhất.
+C=Đọc bàn phím là vào ra.
+D=Dùng ổ đĩa là vào ra.
+@q os-bank-326:040
+ref=os-lec-ch02:36
+why=Trộn hai loại thì cả CPU và thiết bị đều có việc.
+A=Chỉ có việc vào ra thì CPU rỗi.
+B=Thiết bị rỗng là lãng phí.
+C=Tiến trình tương tác vẫn cần chạy.
+@q os-bank-326:041
+ref=os-lec-ch02:37
+why=Bộ điều phối CPU chọn từ các tiến trình trong bộ nhớ đang sẵn sàng.
+B=File đã xóa không phải tiến trình.
+C=Tiến trình Waiting chưa chạy được.
+D=Chọn từ công việc chưa nạp là việc của bộ điều phối dài hạn.
+@q os-bank-326:042
+ref=os-lec-ch02:37
+why=Nó chạy sau mỗi khoảng ngắn, nếu chậm thì phần lớn CPU bị phí cho việc điều phối.
+A=Nó chạy rất nhiều lần.
+C=Mục đích của nó chính là chuyển CPU.
+D=Nó chọn tiến trình cho CPU, không làm việc với ổ đĩa.
+@q os-bank-326:043
+ref=os-lec-ch02:39
+why=Lưu ngữ cảnh vào PCB cũ và nạp ngữ cảnh từ PCB mới.
+B=Hệ điều hành không bị thay đổi.
+C=PCB cần giữ để tiến trình cũ chạy tiếp.
+D=CPU vật lý vẫn là một.
+@q os-bank-326:044
+ref=os-lec-ch02:39
+why=Ngắt thời gian hay lời gọi hệ thống trao quyền cho hệ điều hành, từ đó có thể đổi tiến trình.
+A=Sao chép file có thể kéo theo lời gọi hệ thống nhưng không phải nguyên nhân riêng.
+B=Tắt nguồn thì hệ thống dừng.
+C=Tạo thư mục không phải nguyên nhân riêng.
+@q os-bank-326:045
+ref=os-lec-ch02:39
+why=Trong lúc chuyển, CPU không làm việc cho tiến trình nào nên là chi phí phụ.
+A=Thời gian chuyển thường ngắn hơn vào ra rất nhiều.
+C=Lưu và nạp ngữ cảnh luôn tốn thời gian.
+D=Nó làm giảm hiệu suất chứ không tăng tốc CPU.
+@q os-bank-326:046
+ref=os-lec-ch02:38
+why=Swapping đưa tiến trình ra đĩa để giải phóng bộ nhớ rồi nạp lại sau.
+A=Chọn tiến trình cho CPU là việc của short-term scheduler.
+B=Lập trình USB không liên quan điều phối.
+D=Ngôn ngữ mã nguồn không liên quan điều phối.
+@q os-bank-326:047
+ref=os-lec-ch02:42
+why=Con lại tạo con khác nên hình thành cây tiến trình.
+A=Quan hệ cha con không tạo thành vòng.
+B=Hàng đợi thiết bị là cấu trúc khác.
+D=Không liên quan tệp nén.
+@q os-bank-326:048
+ref=os-lec-ch02:42
+why=fork() tạo tiến trình con trong UNIX.
+A=printf() in dữ liệu.
+C=malloc() cấp phát bộ nhớ.
+D=close() đóng file.
+@q os-bank-326:049
+ref=os-lec-ch02:42
+why=Bài giảng nêu hai khả năng: cha tiếp tục đồng thời với con, hoặc cha đợi con kết thúc.
+B=Con không thể hoàn thành trước khi được tạo.
+C=Cha vẫn chạy tiếp được.
+D=Cha có thể đợi con.
+@q os-bank-326:050
+ref=os-lec-ch02:43
+why=Tiến trình gọi exit() yêu cầu hệ điều hành xóa nó.
+A=malloc() cấp phát bộ nhớ.
+B=signal() là thao tác đồng bộ.
+D=listen() lắng nghe kết nối mạng.
+@q os-bank-326:051
+ref=os-lec-ch02:43
+why=Cha kết thúc và hệ điều hành không cho con tồn tại thì con bị kết thúc theo.
+B=Đây là kết thúc, không phải sinh tiến trình.
+C=Không liên quan độ ưu tiên.
+D=Tiến trình bị kết thúc không về Ready.
+@q os-bank-326:052
+ref=os-lec-ch02:44
+why=CreateProcess() tạo tiến trình mới.
+A=Sleep() tạm ngừng luồng.
+B=WaitForSingleObject() đợi một đối tượng.
+D=socket() tạo socket.
+@q os-bank-326:053
+ref=os-lec-ch02:46
+why=WaitForSingleObject() đợi tới khi đối tượng được báo hiệu hoặc hết thời gian.
+A=CreateThread() tạo luồng.
+B=TerminateProcess() kết thúc tiến trình.
+D=fork() là hàm của UNIX.
+@q os-bank-326:054
+ref=os-lec-ch02:44
+why=TerminateProcess() kết thúc tiến trình theo thẻ được truyền vào.
+A=bind() gán địa chỉ cho socket.
+B=CreateProcess() tạo tiến trình.
+C=GetMessage() lấy thông điệp cửa sổ.
+@q os-bank-326:055
+ref=os-lec-ch02:51
+why=Độc lập là không ảnh hưởng và không bị ảnh hưởng bởi tiến trình khác.
+A=Mỗi tiến trình có định danh riêng.
+C=Dùng biến chung là tiến trình hợp tác.
+D=Đợi nhau là có ảnh hưởng.
+@q os-bank-326:056
+ref=os-lec-ch02:51
+why=Hợp tác là ảnh hưởng hoặc chịu ảnh hưởng của tiến trình khác.
+A=Mọi tiến trình đều có trạng thái.
+C=Hợp tác đòi hỏi truyền thông.
+D=Tiến trình hợp tác là tiến trình song song.
+@q os-bank-326:057
+ref=os-lec-ch02:53
+why=Producer tạo sản phẩm và đặt vào vùng đệm.
+A=Không liên quan địa chỉ IP.
+B=Cấp CPU là việc của bộ điều phối.
+D=Lấy dữ liệu ra là việc của consumer.
+@q os-bank-326:058
+ref=os-lec-ch02:53-55
+why=Vùng đệm hữu hạn chỉ chứa được số phần tử nhất định, producer phải đợi khi đầy.
+B=Vẫn cần đồng bộ, thậm chí thêm trường hợp đầy.
+C=Số phần tử thay đổi theo hoạt động.
+D=Producer vẫn tồn tại.
+@q os-bank-326:059
+ref=os-lec-ch02:57
+why=Mô hình bộ nhớ phân chia: các tiến trình chia sẻ vùng nhớ chính.
+A=Aging là kỹ thuật chống đói.
+B=SRTF là thuật toán điều phối.
+D=Round Robin là thuật toán điều phối.
+@q os-bank-326:060
+ref=os-lec-ch02:57
+why=Mô hình thứ hai là truyền thông điệp.
+A=CPU burst là chu kỳ dùng CPU.
+B=Deadlock recovery là khắc phục bế tắc.
+C=TLB là bộ nhớ đệm bảng trang.
+@q os-bank-326:061
+ref=os-lec-ch02:58-60
+why=Hệ thống truyền thông điệp cung cấp send(msg) và receive(msg).
+A=Đây là cặp cấp phát bộ nhớ.
+B=Đây là cặp tạo và kết thúc tiến trình.
+C=Đây là thao tác với socket.
+@q os-bank-326:062
+ref=os-lec-ch02:58-60
+why=Phải có đường liên kết giữa hai tiến trình rồi mới gửi và nhận.
+A=Hai tiến trình luôn có PID khác nhau.
+B=Mỗi tiến trình có stack riêng.
+C=Hai tiến trình có thể ở hai máy khác nhau.
+@q os-bank-326:063
+ref=os-lec-ch02:61-62
+why=Trực tiếp: gọi tên tiến trình nhận/gửi một cách tường minh.
+A=Tên thư mục không định danh tiến trình.
+C=Phải xác định được đối tác.
+D=Không liên quan địa chỉ IP.
+@q os-bank-326:064
+ref=os-lec-ch02:63-65
+why=Gián tiếp: thông điệp gửi tới và lấy từ hòm thư (mailbox/port).
+A=Thanh ghi trạng thái là cờ của CPU.
+B=Bộ đếm lệnh chỉ chứa địa chỉ lệnh.
+C=Ngăn xếp là vùng riêng của tiến trình.
+@q os-bank-326:065
+ref=os-lec-ch02:63-65
+why=Liên kết chỉ được thiết lập khi các tiến trình có chung một hòm thư.
+A=Tiến trình đã kết thúc không truyền thông được.
+B=Độ ưu tiên không liên quan.
+D=CPU burst không liên quan.
+@q os-bank-326:066
+ref=os-lec-ch02:63-65
+why=Ba thao tác: tạo hòm thư, gửi/nhận qua hòm thư, hủy hòm thư.
+A=Bật tắt mạng không phải thao tác hòm thư.
+C=Biên dịch, liên kết thuộc xử lý chương trình.
+D=Cấp CPU, hoán đổi thuộc điều phối.
+@q os-bank-326:067
+ref=os-lec-ch02:66
+why=Blocking là truyền thông đồng bộ.
+B=Không có thuật ngữ này cho send/receive.
+C=Không liên quan độ ưu tiên.
+D=Không đồng bộ là non-blocking.
+@q os-bank-326:068
+ref=os-lec-ch02:66
+why=Tiến trình nhận đợi tới khi có thông báo.
+A=Trả về ngay (có thể null) là non-blocking.
+C=Tiến trình chỉ đợi, không bị hủy.
+D=Không liên quan việc cấp CPU.
+@q os-bank-326:069
+ref=os-lec-ch02:66
+why=Non-blocking receive trả về thông báo có giá trị hoặc null.
+A=Lệnh nhận không tạo tiến trình.
+B=Lệnh nhận không tạo khóa.
+D=Lệnh nhận không cấp CPU.
+@q os-bank-326:070
+ref=os-lec-ch02:67
+why=Thông điệp nằm trong hàng đợi tạm thời của liên kết.
+A=Program counter chỉ chứa địa chỉ lệnh.
+B=Bộ định thời chỉ tạo ngắt.
+C=ROM không ghi được khi chạy.
+@q os-bank-326:071
+ref=os-lec-ch02:69
+why=Socket gồm cặp địa chỉ IP và cổng.
+B=Đây là số liệu điều phối CPU.
+C=PID và PCB chỉ có nghĩa trong một máy.
+D=MAC không cho biết tiến trình nào.
+@q os-bank-326:072
+ref=os-lec-ch02:74
+why=accept() chấp nhận một kết nối.
+A=malloc() cấp phát bộ nhớ.
+B=sendto() gửi datagram.
+C=exit() kết thúc tiến trình.
+@q os-bank-326:073
+ref=os-lec-ch02:74
+why=connect() kết nối tới server.
+A=fork() tạo tiến trình.
+B=wait() đợi.
+C=signal() báo hiệu.
+@q os-bank-326:074
+ref=os-lec-ch02:86-99
+why=Nhiều luồng cùng tồn tại, mỗi luồng làm một nhiệm vụ.
+A=Các luồng dùng chung dữ liệu của tiến trình.
+C=Mỗi luồng có ngữ cảnh riêng.
+D=Một chuỗi lệnh là đơn luồng.
+@q os-bank-326:075
+ref=os-lec-ch02:89-99
+why=Các luồng có thể chạy cùng một hàm nhưng với thanh ghi và ngăn xếp riêng.
+A=Đoạn mã là phần dùng chung.
+B=Các luồng dùng chung mã.
+C=Mỗi luồng có stack riêng.
+@q os-bank-326:076
+ref=os-lec-ch02:108
+why=Thư viện quản lý luồng trong không gian người dùng, nhân không biết sự tồn tại của chúng.
+A=Luồng là khái niệm phần mềm.
+C=Nhân coi cả tiến trình là một đơn vị, không phải mỗi luồng một tiến trình.
+D=Không liên quan mạng.
+@q os-bank-326:077
+ref=os-lec-ch02:108;os-lec-ch02:116
+why=Thư viện hỗ trợ tạo, hủy, điều phối và đợi luồng.
+A=Xóa tiến trình là việc của nhân.
+B=Không liên quan ổ đĩa.
+D=Tải DLL là việc khác.
+@q os-bank-326:078
+ref=os-lec-ch02:112
+why=Nhiều luồng người dùng ánh xạ tới một luồng hệ thống.
+A=Một luồng chỉ thuộc một tiến trình.
+B=Không liên quan máy khác.
+C=Vẫn có một luồng hệ thống.
+@q os-bank-326:079
+ref=os-lec-ch02:112
+why=Bài giảng: toàn bộ tiến trình bị khóa nếu một luồng bị khóa.
+A=Mô hình này tạo được nhiều luồng tùy ý.
+B=Các luồng vẫn dùng chung mã.
+D=Chỉ cần một luồng nhân.
+@q os-bank-326:080
+ref=os-lec-ch02:112
+why=Chỉ một luồng truy nhập nhân tại một thời điểm nên không chạy song song.
+A=Mỗi luồng có stack riêng, và stack không quyết định điều này.
+C=Không có quy định như vậy.
+D=Trái với bài giảng.
+@q os-bank-326:081
+ref=os-lec-ch02:113
+why=Mỗi luồng người dùng ứng với một luồng hệ thống.
+B=Đây là mô hình nhiều-một.
+C=Mô hình này cần luồng của nhân.
+D=Bài giảng không có ánh xạ kiểu này.
+@q os-bank-326:082
+ref=os-lec-ch02:113
+why=Luồng khác vẫn chạy khi một luồng đợi, và chạy song song được trên nhiều bộ xử lý.
+A=Mỗi luồng vẫn tốn bộ nhớ.
+C=Vẫn có chuyển ngữ cảnh.
+D=Nhiều luồng cùng hoạt động.
+@q os-bank-326:083
+ref=os-lec-ch02:114
+why=Nhiều luồng người dùng ánh xạ tới một số luồng hệ thống.
+A=Tiến trình không trở thành CPU.
+C=Một luồng nhân duy nhất là nhiều-một.
+D=Luồng người dùng được gắn với luồng nhân khi chạy.
+@q os-bank-326:084
+ref=os-lec-ch02:111-114
+why=Hai mức là nhiều-nhiều kết hợp cho phép gắn trực tiếp một số luồng theo kiểu một-một. Bài giảng chỉ nêu ba mô hình cơ bản.
+A=Vẫn cần nhân hệ điều hành.
+B=Có nhiều luồng nhân.
+C=Vẫn có luồng người dùng.
+@q os-bank-326:085
+ref=os-lec-ch02:116
+why=CreateThread() tạo luồng mới.
+B=fork() là hàm UNIX tạo tiến trình.
+C=accept() chấp nhận kết nối.
+D=CreateProcess() tạo tiến trình.
+@q os-bank-326:086
+ref=os-lec-ch02:116
+why=Bài giảng: CREATE_SUSPENDED làm luồng ở trạng thái tạm ngừng; 0 thì chạy ngay.
+A=Cờ này dùng lúc tạo, không hủy luồng.
+B=Không đổi chế độ nhân.
+C=Không liên quan file.
+@q os-bank-326:087
+ref=os-lec-ch02:131-139
+why=Nhiều tiến trình sẵn sàng cùng cần một processor nên phải chọn.
+A=Nếu chỉ có một tiến trình thì không cần điều phối.
+B=Chờ vào ra xảy ra thường xuyên.
+D=Tiến trình luân phiên giữa tính toán và chờ.
+@q os-bank-326:088
+ref=os-lec-ch02:135-136
+why=Tiến trình luân phiên giữa chu kỳ dùng CPU và chu kỳ chờ vào ra.
+A=New và terminated chỉ xảy ra một lần.
+B=Đây là công việc cụ thể, không phải chu kỳ chung.
+D=Bộ nhớ và mạng không phải cặp chu kỳ.
+@q os-bank-326:089
+ref=os-lec-ch02:135-136
+why=Tiến trình bắt đầu bằng chu kỳ CPU rồi mới tới vào ra.
+A=Chưa chạy lệnh nào thì chưa có gì để chờ.
+C=Giải phóng bộ nhớ xảy ra khi kết thúc.
+D=Kết thúc nằm ở cuối.
+@q os-bank-326:090
+ref=os-lec-ch02:135-136
+why=Phần lớn chu kỳ CPU ngắn, rất ít chu kỳ dài.
+A=Chu kỳ ngắn chiếm đa số.
+C=Độ dài các chu kỳ rất khác nhau.
+D=Chu kỳ dài là số ít.
+@q os-bank-326:091
+ref=os-lec-ch02:37;os-lec-ch02:131-139
+why=Bộ điều phối chọn trong các tiến trình sẵn sàng.
+A=New chưa đủ điều kiện chạy.
+B=Waiting còn thiếu sự kiện.
+D=Terminated đã xong.
+@q os-bank-326:092
+ref=os-lec-ch02:137-141
+why=CPU được giải phóng nên phải chọn tiến trình khác.
+B=Không có gì bị xóa.
+C=Tiến trình vừa vào Waiting không thể nhận CPU.
+D=Đây chính là lúc cần bộ điều phối.
+@q os-bank-326:093
+ref=os-lec-ch02:137-141
+why=Tiến trình vừa sẵn sàng có thể ưu tiên hơn tiến trình đang chạy, nên chỉ điều phối trưng dụng mới xét lại.
+B=Không liên quan trình biên dịch.
+C=Không trưng dụng thì tiến trình đang chạy vẫn giữ CPU.
+D=Không có tiến trình nào phải kết thúc.
+@q os-bank-326:094
+ref=os-lec-ch02:140
+why=Tiến trình giữ CPU tới khi kết thúc hoặc chuyển sang chờ đợi.
+A=Cướp CPU là trưng dụng.
+C=Đổi sau mỗi lệnh máy không phải chính sách nào.
+D=Buộc đổi theo thời gian là trưng dụng.
+@q os-bank-326:095
+ref=os-lec-ch02:143
+why=Bài giảng: mức sử dụng CPU càng lớn càng tốt.
+B=Đây là một tiêu chuẩn điều phối.
+C=Bằng 0 là CPU hoàn toàn rỗi.
+D=1% là quá thấp.
+@q os-bank-326:096
+ref=os-lec-ch02:143
+why=Thông lượng là số tiến trình hoàn thành trong một đơn vị thời gian.
+A=Thời gian tới đáp ứng đầu tiên là response time.
+B=Không liên quan socket.
+C=Không liên quan dung lượng RAM.
+@q os-bank-326:097
+ref=os-lec-ch02:143
+why=Tính từ lúc gửi tới hệ thống tới lúc hoàn thành.
+A=Số lần chuyển ngữ cảnh không phải thời gian.
+C=Còn gồm cả thời gian chờ.
+D=Thời gian chờ chỉ là một phần.
+@q os-bank-326:098
+ref=os-lec-ch02:144
+why=Tổng thời gian nằm trong hàng đợi sẵn sàng.
+A=Không liên quan nguồn điện.
+C=Tính theo tiến trình, không theo máy.
+D=Thời gian thực hiện là lúc không chờ.
+@q os-bank-326:099
+ref=os-lec-ch02:144
+why=Từ lúc gửi yêu cầu tới khi có trả lời đầu tiên.
+A=Số lần chạy không phải thời gian.
+B=Tới khi hoàn thành là turnaround time.
+C=Swap out là việc của bộ nhớ.
+@q os-bank-326:100
+ref=os-lec-ch02:146
+why=Đến trước phục vụ trước.
+A=Burst ngắn trước là SJF.
+B=Đây không phải nguyên tắc của thuật toán nào.
+D=Ưu tiên cao trước là điều phối ưu tiên.
+@q os-bank-326:101
+ref=os-lec-ch02:146
+why=Tiến trình giữ CPU cho tới khi xong hoặc vào ra.
+A=FCFS chỉ có một hàng đợi.
+B=Thu hồi khi có việc ngắn hơn là SRTF.
+C=Trưng dụng theo quantum là Round Robin.
+@q os-bank-326:102
+ref=os-lec-ch02:147
+why=SJF chọn tiến trình có chu kỳ CPU tiếp theo ngắn nhất.
+B=PID không phải tiêu chí.
+C=Đến muộn không phải tiêu chí.
+D=Bộ nhớ không phải tiêu chí.
+@q os-bank-326:103
+ref=os-lec-ch02:147
+why=Độ dài chu kỳ CPU kế tiếp chỉ có thể dự báo.
+A=Có rất nhiều chu kỳ ngắn.
+B=SJF vẫn dùng hàng đợi sẵn sàng.
+D=SJF tối ưu về thời gian chờ trung bình.
+@q os-bank-326:104
+ref=os-lec-ch02:148
+why=Mỗi tiến trình gắn một độ ưu tiên, cao nhất được chọn.
+B=Kích thước hàng đợi vào ra không phải tiêu chí.
+C=Tên file không phải tiêu chí.
+D=Số trang không phải tiêu chí.
+@q os-bank-326:105
+ref=os-lec-ch02:148
+why=Tiến trình ưu tiên thấp có thể đợi mãi.
+A=Không liên quan thiết bị.
+B=Không làm CPU nhanh lên.
+C=Đói là không được chạy.
+@q os-bank-326:106
+ref=os-lec-ch02:148
+why=Đợi càng lâu, độ ưu tiên càng tăng, nên cuối cùng cũng được chọn.
+A=Giảm ưu tiên làm tình trạng đói nặng hơn.
+B=Vẫn cần hàng đợi sẵn sàng.
+C=Không cấp CPU chính là gây đói.
+@q os-bank-326:107
+ref=os-lec-ch02:149
+why=Mỗi tiến trình chạy tối đa một lượng tử rồi nhường lượt.
+A=Chọn việc ngắn nhất là SJF.
+B=RR là thuật toán trưng dụng.
+D=PID không phải tiêu chí.
+@q os-bank-326:108
+ref=os-lec-ch02:149
+why=Tiến trình về cuối hàng đợi sẵn sàng để chờ lượt sau.
+A=Waiting chỉ khi có yêu cầu vào ra.
+B=Chưa xong nên chưa kết thúc.
+C=Job queue dành cho công việc chưa nạp.
+@q os-bank-326:109
+ref=os-lec-ch02:149
+why=Quantum lớn thì mọi tiến trình xong trong một lượt, giống FCFS.
+A=Peterson là giải thuật điều độ đoạn găng.
+B=SJF trưng dụng còn xét thời gian còn lại.
+C=Banker là thuật toán tránh bế tắc.
+@q os-bank-326:110
+ref=os-lec-ch02:149
+why=Chuyển tiến trình liên tục nên tốn nhiều thời gian chuyển ngữ cảnh.
+A=Số processor không đổi.
+B=Số loại tài nguyên không đổi.
+C=Dung lượng đĩa không đổi.
+@q os-bank-326:111
+ref=os-lec-ch02:150
+why=Hàng đợi sẵn sàng được chia thành nhiều hàng đợi nhỏ.
+A=Hàng đợi thiết bị là cấu trúc khác.
+B=CPU không chia thành ổ cứng.
+D=Hệ có nhiều tiến trình.
+@q os-bank-326:112
+ref=os-lec-ch02:150
+why=Tiến trình được ấn định cố định cho một hàng đợi theo tính chất của nó.
+A=Một tiến trình chỉ ở một hàng đợi.
+B=Chuyển lên xuống là hàng đợi hồi tiếp đa mức.
+C=Có nhiều hàng đợi.
+@q os-bank-326:113
+ref=os-lec-ch02:150
+why=Ví dụ foreground dùng RR, background dùng FCFS.
+A=Semaphore dùng để đồng bộ.
+C=Mỗi tiến trình có PCB riêng.
+D=Banker không phải thuật toán điều phối CPU.
+@q os-bank-326:114
+ref=os-lec-ch02:150
+why=Hàng đợi thấp chỉ chạy khi các hàng đợi cao đã rỗng.
+A=Trái với ưu tiên cố định.
+B=Tắt CPU thì không gì chạy được.
+C=Luôn có bộ điều phối.
+@q os-bank-326:115
+ref=os-lec-ch02:150
+why=Hàng đợi cao luôn có việc thì hàng đợi thấp đợi mãi.
+A=Có ưu tiên rõ ràng giữa các hàng đợi.
+C=Foreground thường là hàng đợi cao.
+D=Vẫn có chuyển ngữ cảnh.
+@q os-bank-326:116
+ref=os-lec-ch02:150;os-lec-ch02:152
+why=Hồi tiếp đa mức cho phép tiến trình dịch chuyển giữa các hàng đợi.
+A=MLFQ vẫn dựa trên ưu tiên.
+B=MLFQ dựa vào mức sử dụng CPU.
+C=Cố định trong một hàng đợi là MLQ.
+@q os-bank-326:117
+ref=os-lec-ch02:152
+why=Dùng quá nhiều CPU thì bị chuyển xuống hàng đợi ưu tiên thấp.
+B=Ngược với nguyên tắc của MLFQ.
+C=Tiến trình vẫn được chạy tiếp.
+D=Tiến trình vẫn ở trong bộ nhớ.
+@q os-bank-326:118
+ref=os-lec-ch02:152
+why=Tiến trình vào ra nhiều được đặt ở hàng đợi ưu tiên cao để đáp ứng nhanh.
+B=Vào ra xong thì về Ready.
+C=Không có lý do để xóa.
+D=Vào ra xong tiến trình về Ready bình thường.
+@q os-bank-326:119
+ref=os-lec-ch02:152
+why=Đợi quá lâu thì được chuyển lên hàng đợi cao hơn, tránh đói CPU.
+A=Số CPU vật lý không đổi.
+B=Xóa PCB là hủy tiến trình.
+D=Giữ mãi ở dưới gây đói.
+@q os-bank-326:120
+ref=os-lec-ch02:155
+why=Phải quyết định thêm tiến trình chạy trên processor nào và chia tải.
+A=Vẫn cần hàng đợi sẵn sàng.
+C=Nhiều CPU chính là để chạy song song.
+D=Vẫn có chuyển ngữ cảnh.
+@q os-bank-326:121
+ref=os-lec-ch02:155
+why=Chia tải để không có CPU rỗi trong khi CPU khác quá tải.
+B=Dồn vào một CPU là mất cân bằng.
+C=Giữ CPU rỗi là lãng phí.
+D=Cân bằng tải có thể cần chuyển tiến trình.
+@q os-bank-326:122
+ref=os-lec-ch02:155
+why=Mỗi processor có hàng đợi sẵn sàng riêng, đơn giản nhưng dễ lệch tải.
+A=Hệ vẫn chạy nhiều tiến trình.
+B=Một hàng đợi chung là global queue.
+C=Mỗi hàng đợi vẫn cần điều phối.
+@q os-bank-326:123
+ref=os-lec-ch02:155
+why=Mọi processor lấy tiến trình từ cùng một hàng đợi sẵn sàng.
+B=Hàng đợi vào ra là device queue.
+C=Tiến trình đã kết thúc không nằm hàng đợi.
+D=Hàng đợi riêng là mô hình ngược lại.
+@q os-bank-326:124
+ref=os-lec-ch03:23-25
+why=Khả năng dùng chung bị hạn chế trong khi nhiều tiến trình cùng cần.
+A=Tính găng không phụ thuộc việc đã cấp hay chưa.
+B=Vô hạn bản sao thì không ai phải chờ.
+C=Chương trình truy cập được qua đoạn găng.
+@q os-bank-326:125
+ref=os-lec-ch03:23-25
+why=Có thể là thiết bị như máy in, hoặc dữ liệu dùng chung như biến đếm.
+A=Địa chỉ IP không phải ví dụ điển hình, và "chỉ" là sai.
+C=Màn hình chỉ là một ví dụ thiết bị.
+D=CPU chỉ là một ví dụ.
+@q os-bank-326:126
+ref=os-lec-ch03:23-26
+why=Nhiều tiến trình cùng sửa dữ liệu chung, kết quả tùy vào thứ tự xen kẽ.
+B=Lỗi file là lỗi thông thường.
+C=Mất CPU chỉ là điều kiện để xen kẽ xảy ra.
+D=Kết quả có thể khác nhau giữa các lần chạy.
+@q os-bank-326:127
+ref=os-lec-ch03:23-29
+why=Đồng bộ buộc các tiến trình truy cập theo trật tự để dữ liệu nhất quán.
+A=Đoạn găng vẫn còn, chỉ được bảo vệ.
+B=Truy cập không kiểm soát là nguyên nhân gây lỗi.
+C=Dữ liệu cần được giữ đúng, không phải xóa.
+@q os-bank-326:128
+ref=os-lec-ch03:27
+why=Đoạn găng là đoạn mã sử dụng tài nguyên găng.
+A=Thời gian chờ không phải đoạn mã.
+C=Hàng đợi là cấu trúc quản lý tiến trình.
+D=Đĩa là thiết bị.
+@q os-bank-326:129
+ref=os-lec-ch03:27-28
+why=Tài nguyên găng phục vụ một tiến trình thì trong đoạn găng cũng chỉ được có một tiến trình.
+B=Không nhằm kết thúc tiến trình.
+C=Cùng vào sẽ gây sai dữ liệu.
+D=Các tiến trình vẫn cần chia sẻ dữ liệu.
+@q os-bank-326:130
+ref=os-lec-ch03:28
+why=Số tiến trình trong đoạn găng không vượt khả năng phục vụ của tài nguyên.
+A=Chờ vô hạn vi phạm yêu cầu chờ hữu hạn.
+B=Loại trừ không nói về dùng CPU.
+C=Vẫn phải có tiến trình được vào.
+@q os-bank-326:131
+ref=os-lec-ch03:28
+why=Tài nguyên còn khả năng phục vụ thì tiến trình muốn vào phải được vào.
+B=Tiến triển xét khi tài nguyên đang rỗi.
+C=Hai tiến trình cùng vào vi phạm loại trừ.
+D=Chờ mãi là trái với tiến triển.
+@q os-bank-326:132
+ref=os-lec-ch03:28
+why=Tiến trình đợi vào đoạn găng phải được vào sau thời gian hữu hạn.
+A=Nhiều tiến trình đều được yêu cầu.
+B=Vẫn có thể có hàng đợi.
+D=Bị bỏ đói là vi phạm yêu cầu này.
+@q os-bank-326:133
+ref=os-lec-ch03:29
+why=Phần vào là nơi tiến trình xin phép trước đoạn găng.
+B=Exit section nằm sau đoạn găng.
+C=CPU dispatch là việc của hệ điều hành.
+D=Remainder section là phần còn lại.
+@q os-bank-326:134
+ref=os-lec-ch03:29
+why=Phần ra giải phóng quyền để tiến trình khác vào.
+A=Không đổi trạng thái về New.
+C=Giữ khóa mãi làm tiến trình khác chờ vô hạn.
+D=Không cần tạo tiến trình.
+@q os-bank-326:135
+ref=os-lec-ch03:33-37
+why=Mỗi tiến trình dùng một biến trong vùng nhớ chung để báo mình đang dùng tài nguyên găng.
+B=Dự đoán burst là việc của SJF.
+C=Khóa không thay định danh.
+D=Không liên quan mạng.
+@q os-bank-326:136
+ref=os-lec-ch03:33-37
+why=Phải xem tiến trình khác có đang khóa không, rồi mới đóng khóa của mình và vào.
+A=Khóa phải còn để tiến trình khác biết.
+B=Vào không kiểm tra thì mất loại trừ.
+C=Không cần khởi tạo lại hệ điều hành.
+@q os-bank-326:137
+ref=os-lec-ch03:33-37
+why=Nếu bị ngắt giữa lúc kiểm tra và đặt khóa, tiến trình kia cũng thấy khóa mở, cả hai cùng vào.
+A=Chính là không an toàn.
+B=Không liên quan nguồn điện.
+C=Tiến trình nào cũng có PCB.
+@q os-bank-326:138
+ref=os-lec-ch03:39-40;os-lec-ch03:45
+why=Tiến trình lặp kiểm tra, vẫn tốn CPU trong lúc chờ.
+A=Ngủ không tốn CPU là cách của block().
+C=Chờ đợi tích cực không giải phóng tài nguyên.
+D=Đợi bằng ngắt không phải lặp kiểm tra.
+@q os-bank-326:139
+ref=os-lec-ch03:42-43
+why=Đây là phương pháp kiểm tra và xác lập, dựa trên lệnh máy không phân chia được.
+A=Banker dùng để tránh bế tắc.
+B=Không dùng hòm thư.
+C=RR là điều phối CPU.
+@q os-bank-326:140
+ref=os-lec-ch03:42-43
+why=Thao tác được thực hiện trọn vẹn, không bị xen giữa.
+A=Tính nguyên tử không liên quan chờ vô hạn.
+B=Nguyên tử là một thao tác liền khối.
+C=CPU có lệnh nguyên tử.
+@q os-bank-326:141
+ref=os-lec-ch03:45-46
+why=Tiến trình phải lặp kiểm tra; ai vào tiếp là ngẫu nhiên nên có thể chờ không hữu hạn.
+B=Bản cơ bản không có thứ tự công bằng.
+C=Nó khóa được.
+D=Độ phức tạp không tăng theo số tiến trình, vẫn dùng được cho nhiều tiến trình.
+@q os-bank-326:142
+ref=os-lec-ch03:48
+why=Đèn báo là semaphore.
+A=Mailbox là hòm thư.
+C=Quantum là lượng tử thời gian.
+D=PCB là khối điều khiển tiến trình.
+@q os-bank-326:143
+ref=os-lec-ch03:51-53
+why=block() ngừng tiến trình và đưa vào hàng đợi của đèn báo.
+A=Không làm tăng CPU burst.
+B=Không tạo đèn báo mới.
+C=Không liên quan socket.
+@q os-bank-326:144
+ref=os-lec-ch03:51-53
+why=wakeup(P) đưa P ra khỏi hàng đợi để chạy tiếp.
+A=P không bị xóa.
+C=P còn chạy tiếp nên không kết thúc.
+D=Không liên quan biên dịch.
+@q os-bank-326:145
+ref=os-lec-ch03:51-53
+why=Được đánh thức rồi, tiến trình chỉ còn đợi CPU.
+A=New chỉ có lúc mới tạo.
+B=Không bị đưa ra đĩa vĩnh viễn.
+C=Tiến trình chưa xong.
+@q os-bank-326:146
+ref=os-lec-ch03:51-53;os-lec-ch03:62-68
+why=Tiến trình chờ nằm trong hàng đợi, không phải lặp kiểm tra.
+A=Vẫn phải lần lượt vào đoạn găng.
+B=Dùng sai thứ tự P vẫn có thể bế tắc.
+D=P và V vẫn phải không phân chia được.
+@q os-bank-326:147
+ref=os-lec-ch03:62-68
+why=Cấm ngắt trong lúc thực hiện P, V để không bị xen giữa.
+A=Tắt mãi bộ điều phối thì hệ thống ngừng hoạt động.
+C=Đổi tên không bảo vệ gì.
+D=Giảm RAM không liên quan.
+@q os-bank-326:148
+ref=os-lec-ch03:69-73
+why=CreateSemaphore() tạo đèn báo.
+B=CreateProcess() tạo tiến trình.
+C=Không có hàm Win32 tên này.
+D=CreateThread() tạo luồng.
+@q os-bank-326:149
+ref=os-lec-ch03:69-73
+why=ReleaseSemaphore() tăng giá trị đèn báo, tương ứng thao tác V.
+B=TerminateProcess() kết thúc tiến trình.
+C=WaitForSingleObject() tương ứng thao tác P.
+D=GetLastError() lấy mã lỗi.
+@q os-bank-326:150
+ref=os-lec-ch03:75-97
+why=empty đếm số ô còn trống, producer phải P(empty) trước khi thêm.
+A=Số producer không cần đếm.
+B=Số phần tử đầy là full.
+C=Không liên quan CPU.
+@q os-bank-326:151
+ref=os-lec-ch03:75-97
+why=full đếm số sản phẩm đang có, consumer phải P(full) trước khi lấy.
+A=Số ô trống là empty.
+B=Không liên quan PID.
+D=Không liên quan chuyển ngữ cảnh.
+@q os-bank-326:152
+ref=os-lec-ch03:75-97
+why=Chưa có sản phẩm nào nên full = 0.
+A=1 là giá trị khởi tạo của mutex.
+C=N là giá trị khởi tạo của empty.
+D=Giá trị khởi tạo không âm.
+@q os-bank-326:153
+ref=os-lec-ch03:75-97
+why=Cả N ô đều trống nên empty = N.
+B=Bộ đệm chỉ có N ô.
+C=Giá trị khởi tạo không âm.
+D=0 là giá trị khởi tạo của full.
+@q os-bank-326:154
+ref=os-lec-ch03:78-79;os-lec-ch03:95-97
+why=mutex đảm bảo mỗi lúc chỉ một tiến trình sửa bộ đệm và các biến chung.
+A=mutex không đếm tiến trình.
+C=mutex không đếm CPU.
+D=Lập lịch dài hạn là việc khác.
+@q os-bank-326:155
+ref=os-lec-ch03:75-97
+why=Đợi có ô trống trước, rồi mới giữ mutex để ghi.
+A=wait(full) là việc của consumer.
+B=Chưa có sản phẩm thì không được báo.
+D=Bỏ mutex có thể làm sai dữ liệu chung.
+@q os-bank-326:156
+ref=os-lec-ch03:75-97
+why=Có thêm một sản phẩm nên V(full) để đánh thức consumer.
+B=Available thuộc Banker.
+C=priority thuộc điều phối.
+D=empty vừa bị producer giảm.
+@q os-bank-326:157
+ref=os-lec-ch03:75-97
+why=P(full) đảm bảo có ít nhất một sản phẩm.
+A=PCB không phải đèn báo.
+B=empty là đèn báo producer đợi.
+D=turnaround là số đo thời gian.
+@q os-bank-326:158
+ref=os-lec-ch03:75-97
+why=Có thêm một ô trống nên V(empty) để đánh thức producer.
+B=mutex chỉ được trả đúng một lần.
+C=full vừa bị consumer giảm.
+D=quantum là lượng tử thời gian.
+@q os-bank-326:159
+ref=os-lec-ch03:113-126
+why=Mỗi đũa là tài nguyên găng dùng chung giữa hai người cạnh nhau.
+A=Không liên quan socket.
+B=Không liên quan phân trang.
+C=Không liên quan FCFS.
+@q os-bank-326:160
+ref=os-lec-ch03:129-135
+why=Monitor nằm ngoài tiến trình, hệ thống đảm bảo việc điều độ.
+B=Không phải thuật toán điều phối CPU.
+C=Không phải khối điều khiển tiến trình.
+D=Không phải thiết bị.
+@q os-bank-326:161
+ref=os-lec-ch03:129-135
+why=Monitor gồm các thủ tục, dữ liệu cục bộ và đoạn mã khởi tạo.
+A=Max và Allocation thuộc Banker.
+B=Bộ đếm lệnh và thanh ghi thuộc ngữ cảnh.
+C=IP và port thuộc socket.
+@q os-bank-326:162
+ref=os-lec-ch03:129-135
+why=Chỉ một tiến trình hoạt động bên trong monitor tại một thời điểm.
+B=Nhiều tiến trình cùng vào thì mất loại trừ.
+C=Không thể có hai.
+D=Monitor cho phép một tiến trình vào.
+@q os-bank-326:163
+ref=os-lec-ch03:132
+why=Biến điều kiện cho tiến trình đợi bên trong monitor.
+A=Program counter chứa địa chỉ lệnh.
+B=CPU utilization là số đo.
+C=Quantum là lượng tử thời gian.
+@q os-bank-326:164
+ref=os-lec-ch03:132
+why=Biến điều kiện chỉ dùng qua wait() và signal().
+A=Max, Need là ma trận của Banker.
+B=fork, exec tạo và nạp tiến trình.
+C=send, connect là thao tác mạng.
+@q os-bank-326:165
+ref=os-lec-ch03:132
+why=wait() luôn ngừng tiến trình gọi cho tới khi có signal().
+A=Không làm tăng CPU burst.
+B=Monitor vẫn còn, tiến trình khác vào được.
+D=Biến điều kiện không bị hủy.
+@q os-bank-326:166
+ref=os-lec-ch03:132
+why=signal() đánh thức đúng một tiến trình đang chờ; nếu không ai chờ thì không có tác dụng.
+A=Không đưa CPU về rỗi.
+B=Không tạo tiến trình.
+C=Không xóa tài nguyên.
+@q os-bank-326:167
+ref=os-lec-ch03:23-29;os-lec-ch03:158
+why=Tiến trình xin tài nguyên, dùng, rồi trả lại.
+A=Không thể trả trước khi xin.
+B=Xin mà không dùng là lãng phí.
+D=Phải xin thì hệ thống mới quản lý được.
+@q os-bank-326:168
+ref=os-lec-ch03:156-158
+why=Mỗi bên giữ thứ bên kia cần, không ai tiến được.
+A=Hoàn thành hết thì không có bế tắc.
+C=Không dùng chung thì không ai chờ ai.
+D=CPU rỗi không đồng nghĩa bế tắc.
+@q os-bank-326:169
+ref=os-lec-ch03:158
+why=Tài nguyên dùng theo kiểu không phân chia, mỗi lúc một tiến trình.
+A=Chia sẻ được thì không ai phải chờ.
+C=Không ai yêu cầu thì không bế tắc.
+D=Tự thu hồi được là phá điều kiện khác.
+@q os-bank-326:170
+ref=os-lec-ch03:158
+why=Trong khi chờ, tiến trình vẫn chiếm giữ tài nguyên đã được cấp.
+A=Không giữ gì khi chờ là đã phá điều kiện này.
+C=Điều kiện này nói về giữ và chờ tài nguyên.
+D=Tài nguyên rỗi thì không phải chờ.
+@q os-bank-326:171
+ref=os-lec-ch03:158
+why=Tài nguyên chỉ được trả bởi tiến trình đang giữ.
+B=Bế tắc luôn có tiến trình chờ.
+C=Cấp được ngay thì không bế tắc.
+D=Thu hồi tùy ý là phá điều kiện này.
+@q os-bank-326:172
+ref=os-lec-ch03:158
+why=P0 đợi P1, P1 đợi P2, cuối cùng quay lại P0.
+A=Vòng chờ luôn có cung yêu cầu.
+B=Độc lập thì không chờ nhau.
+C=CPU burst không liên quan.
+@q os-bank-326:173
+ref=os-lec-ch03:158
+why=Phải có đủ bốn điều kiện, thiếu một thì không bế tắc.
+A=Hai là thiếu.
+B=Bài giảng chỉ nêu bốn điều kiện.
+C=Một là thiếu.
+@q os-bank-326:174
+ref=os-lec-ch03:161-165
+why=Đồ thị có hướng với hai loại đỉnh: tiến trình và tài nguyên.
+A=Không phải cây tìm kiếm.
+B=Không phải danh sách PCB.
+D=Đồ thị có hướng và không có đỉnh CPU riêng.
+@q os-bank-326:175
+ref=os-lec-ch03:161-165
+why=Cung yêu cầu: Pi → Rj.
+A=Bộ điều phối không phải đỉnh của đồ thị.
+B=Từ tài nguyên tới tiến trình là cung sử dụng.
+C=PCB và file nguồn không phải đỉnh.
+@q os-bank-326:176
+ref=os-lec-ch03:161-165
+why=Cung sử dụng: Rj → Pi.
+A=Từ tiến trình tới tài nguyên là cung yêu cầu.
+C=Tệp và BIOS không phải đỉnh.
+D=Cung giữa tiến trình thuộc đồ thị chờ đợi.
+@q os-bank-326:177
+ref=os-lec-ch03:161-174
+why=Cung Pi → Rj đổi chiều thành Rj → Pi.
+B=Quan hệ đã thay đổi nên đồ thị phải đổi.
+C=Tiến trình vẫn còn.
+D=Đồ thị không có CPU.
+@q os-bank-326:178
+ref=os-lec-ch03:161-174
+why=Tiến trình không còn giữ nên cung Rj → Pi bị xóa.
+A=Trả tài nguyên không tạo cung mới.
+C=Trả xong không phải là xin lại.
+D=Tiến trình vẫn còn.
+@q os-bank-326:179
+ref=os-lec-ch03:165
+why=Mỗi đơn vị là một dấu chấm trong hình chữ nhật tài nguyên.
+A=PID không dùng để biểu diễn tài nguyên.
+B=Màu không có ý nghĩa trong đồ thị.
+C=CPU không dùng để biểu diễn đơn vị.
+@q os-bank-326:180
+ref=os-lec-ch03:161-174
+why=Không có chu trình thì không có chờ vòng tròn.
+A=Đồ thị cho phép kết luận.
+C=Tiến trình vẫn có thể đang chạy.
+D=Không có chu trình là trường hợp không bế tắc.
+@q os-bank-326:181
+ref=os-lec-ch03:161-174
+why=Mỗi tài nguyên một đơn vị thì chu trình là điều kiện đủ của bế tắc.
+A=Trái với kết luận trên.
+B=Đang bế tắc thì không an toàn.
+C=Các tiến trình trong chu trình đều đang chờ.
+@q os-bank-326:182
+ref=os-lec-ch03:161-174
+why=Tiến trình ngoài chu trình có thể trả một đơn vị và phá thế chờ.
+A=Chỉ chắc chắn khi mỗi loại một đơn vị.
+B=Vẫn có thể bế tắc.
+C=Đồ thị cho phép nhiều đơn vị.
+@q os-bank-326:183
+ref=os-lec-ch03:176-179
+why=Phòng ngừa đặt quy tắc để ít nhất một điều kiện cần không xảy ra.
+A=Quan sát sau là nhận biết.
+B=Chấp nhận rồi khôi phục là nhận biết và khắc phục.
+D=Cấp mọi yêu cầu có thể dẫn tới bế tắc.
+@q os-bank-326:184
+ref=os-lec-ch03:176;os-lec-ch03:201-215
+why=Phòng tránh xét từng yêu cầu, chỉ cấp nếu hệ vẫn an toàn.
+A=Không liên quan CPU.
+B=Kiểm tra yêu cầu chính là bản chất của phòng tránh.
+C=Hủy sau bế tắc là khắc phục.
+@q os-bank-326:185
+ref=os-lec-ch03:176;os-lec-ch03:274-323
+why=Cho phép bế tắc xảy ra, phát hiện rồi xử lý.
+B=Phải theo dõi mới nhận biết được.
+C=Cấm yêu cầu thì tiến trình không chạy được.
+D=Cấp hết từ đầu là một cách phòng ngừa.
+@q os-bank-326:186
+ref=os-lec-ch03:176-179
+why=Thiếu một điều kiện là bế tắc không thể xảy ra.
+A=Tăng tốc CPU không liên quan.
+B=Phá một là đủ.
+C=Đổi tên không có tác dụng.
+@q os-bank-326:187
+ref=os-lec-ch03:177-179
+why=Giảm bớt mức độ găng, ví dụ cho nhiều tiến trình cùng đọc hoặc dùng SPOOL.
+B=Cấm chia sẻ làm tính găng tăng.
+C=Tăng chờ không phá điều kiện nào.
+D=Vòng chờ là một điều kiện gây bế tắc.
+@q os-bank-326:188
+ref=os-lec-ch03:180
+why=Bài giảng nêu hai cách: cung cấp trước toàn bộ, hoặc giải phóng rồi mới xin.
+A=Vòng chờ là điều cần tránh.
+B=Không thể cấm mọi tiến trình.
+C=Đây chính là điều kiện cần phá.
+@q os-bank-326:189
+ref=os-lec-ch03:180-181
+why=Tài nguyên chỉ dùng ở cuối vẫn bị giữ từ đầu, hiệu quả thấp.
+A=Ngược lại, tài nguyên bị bỏ không.
+B=Tài nguyên găng vẫn còn.
+D=Thông lượng thường giảm.
+@q os-bank-326:190
+ref=os-lec-ch03:180
+why=Giải phóng tất cả rồi xin lại cùng tài nguyên mới, nên không vừa giữ vừa chờ.
+A=Vòng chờ là điều cần tránh.
+B=Giữ mãi chính là giữ và chờ.
+D=Cần tài nguyên thì phải xin.
+@q os-bank-326:191
+ref=os-lec-ch03:183-187
+why=Chỉ áp dụng cho tài nguyên lưu và khôi phục được trạng thái như CPU, bộ nhớ; khó với máy in.
+A=Phải lưu trạng thái để khôi phục.
+B=Tài nguyên vẫn tồn tại.
+D=Máy in đang in dở mà bị thu hồi thì hỏng kết quả.
+@q os-bank-326:192
+ref=os-lec-ch03:201-204
+why=Phải biết trước nhu cầu của tiến trình mới dự báo được trạng thái sau khi cấp.
+A=Cần biết số tài nguyên.
+B=Cần biết trạng thái hiện tại.
+C=Tên file không cho biết nhu cầu.
+@q os-bank-326:193
+ref=os-lec-ch03:233-251
+why=Mỗi tiến trình phải khai báo nhu cầu lớn nhất (Max).
+A=Số file mở không đủ.
+C=CPU burst dùng cho SJF.
+D=Độ ưu tiên dùng cho điều phối.
+@q os-bank-326:194
+ref=os-lec-ch03:201-215
+why=Có ít nhất một dãy để mọi tiến trình lần lượt đủ tài nguyên và xong.
+A=Số đơn vị không quyết định tính an toàn.
+B=Không cần mọi tiến trình đang chạy.
+C=Hết tài nguyên không phải là an toàn.
+@q os-bank-326:195
+ref=os-lec-ch03:201-215
+why=Mỗi tiến trình trong dãy dùng tài nguyên còn lại cộng với phần các tiến trình trước đã trả.
+A=Không liên quan ngắt.
+B=Dãy an toàn không phụ thuộc thứ tự đến.
+D=Dãy an toàn không phụ thuộc PID.
+@q os-bank-326:196
+ref=os-lec-ch03:201-215
+why=Không an toàn chỉ là có khả năng bế tắc, vì tiến trình có thể không xin tới mức tối đa.
+A=Không liên quan nguồn điện.
+B=Trạng thái này có thể xảy ra.
+C=Bế tắc là không an toàn, nhưng chiều ngược lại không đúng.
+@q os-bank-326:197
+ref=os-lec-ch03:233
+why=Thuật toán dùng cho tài nguyên nhiều đơn vị, nhiều loại.
+A=Không giới hạn ở semaphore.
+C=File nguồn không phải tài nguyên được xét.
+D=CPU burst không phải tài nguyên được xét.
+@q os-bank-326:198
+ref=os-lec-ch03:251-267
+why=Yêu cầu bị hoãn, tiến trình đợi tới khi cấp mà vẫn an toàn.
+B=Cấp vô điều kiện có thể gây bế tắc.
+C=Kiểm tra an toàn là bước bắt buộc.
+D=Không xóa bộ nhớ.
+@q os-bank-326:199
+ref=os-lec-ch03:233-235
+why=Available là véc tơ số đơn vị còn rỗi của mỗi loại tài nguyên.
+A=Không phải danh sách tiến trình.
+B=Nhu cầu tối đa là Max.
+D=Phần đã cấp là Allocation.
+@q os-bank-326:200
+ref=os-lec-ch03:233-235
+why=Max[i][j] là nhu cầu lớn nhất của Pi với Rj.
+A=Phần đang cấp là Allocation.
+B=Thời gian chờ thuộc điều phối.
+D=Phần còn lại là Available.
+@q os-bank-326:201
+ref=os-lec-ch03:233-235
+why=Allocation[i][j] là số đơn vị Rj mà Pi đang giữ.
+B=Phần chưa cấp là Need.
+C=CPU utilization thuộc điều phối.
+D=Tài nguyên rỗi là Available.
+@q os-bank-326:202
+ref=os-lec-ch03:233-235
+why=Need[i][j] là phần Pi còn có thể xin thêm.
+A=Không liên quan luồng.
+B=Phần đã cấp là Allocation.
+D=Thời gian chờ thuộc điều phối.
+@q os-bank-326:203
+ref=os-lec-ch03:233-235
+why=Còn cần = nhu cầu tối đa trừ phần đã cấp.
+A=Available không tham gia tính Need.
+C=Phải trừ chứ không cộng.
+D=Đây là phần cập nhật Work khi tiến trình trả tài nguyên.
+@q os-bank-326:204
+ref=os-lec-ch03:235-236
+why=Bắt đầu mô phỏng từ số tài nguyên đang rỗi.
+A=Request chỉ dùng khi xét một yêu cầu.
+B=Max là nhu cầu tối đa.
+C=Need là nhu cầu còn lại.
+@q os-bank-326:205
+ref=os-lec-ch03:235-236
+why=Finish[i] = true khi mô phỏng cho thấy Pi kết thúc được.
+A=Không liên quan PID.
+C=Không nói về tính chia sẻ.
+D=Không nói về số CPU.
+@q os-bank-326:206
+ref=os-lec-ch03:235-236
+why=Chọn tiến trình chưa xong mà tài nguyên hiện có đủ cho nhu cầu còn lại.
+A=Allocation không cần bằng 0.
+B=PID không phải tiêu chí.
+D=Ngược cả hai điều kiện.
+@q os-bank-326:207
+ref=os-lec-ch03:235-236
+why=Pi xong sẽ trả hết phần đang giữ.
+A=Tài nguyên tăng lên chứ không giảm.
+B=Work không về 0.
+C=Need không phải phần được trả lại.
+@q os-bank-326:208
+ref=os-lec-ch03:235-236
+why=Mọi tiến trình đều có thể kết thúc nên hệ an toàn.
+B=Bế tắc thì không thể có mọi Finish bằng true.
+C=Vẫn có tiến trình, chúng đều xong được.
+D=Không an toàn khi còn Finish bằng false.
+@q os-bank-326:209
+ref=os-lec-ch03:236-250
+why=Ví dụ kinh điển với Available (3,3,2): P1, P3, P4, P0, P2 lần lượt đủ tài nguyên. Số "slide 301" theo cách đánh số của ngân hàng câu hỏi, khác số trang ở đây.
+B=P2 cần (6,0,0), vượt (3,3,2) nên không thể chạy đầu tiên.
+C=P0 cần (7,4,3), vượt (3,3,2) nên không thể chạy đầu tiên.
+D=P4 cần (4,3,1), vượt (3,3,2) nên không thể chạy đầu tiên.
+@q os-bank-326:210
+ref=os-lec-ch03:251
+why=Xin quá mức đã khai báo là lỗi của tiến trình.
+B=Không suy ra được tính an toàn.
+C=Yêu cầu bị từ chối.
+D=Không ảnh hưởng tiến trình khác.
+@q os-bank-326:211
+ref=os-lec-ch03:251
+why=Tài nguyên không đủ thì tiến trình đợi.
+A=Thiếu tài nguyên tạm thời chưa phải bế tắc.
+C=Max của tiến trình khác không bị sửa.
+D=Không có đủ để cấp.
+@q os-bank-326:212
+ref=os-lec-ch03:251
+why=Giả sử đã cấp rồi chạy thuật toán kiểm tra an toàn.
+A=Tên file không liên quan.
+B=Số luồng không liên quan.
+D=Mức dùng CPU không liên quan.
+@q os-bank-326:213
+ref=os-lec-ch03:251
+why=Trạng thái mới an toàn thì cấp thật.
+B=Không có lý do từ chối.
+C=Tiến trình được chạy tiếp.
+D=Không liên quan swap.
+@q os-bank-326:214
+ref=os-lec-ch03:251
+why=Khôi phục trạng thái cũ và cho tiến trình đợi.
+A=Hệ điều hành vẫn chạy.
+C=Bảng Need cần cho các lần sau.
+D=Giữ nguyên thì có nguy cơ bế tắc.
+@q os-bank-326:215
+ref=os-lec-ch03:176;os-lec-ch03:274-323
+why=Không ngăn trước mà kiểm tra định kỳ và xử lý khi phát hiện.
+B=Phải theo dõi mới phát hiện được.
+C=Loại bỏ điều kiện là phòng ngừa.
+D=Ngăn từ đầu là phòng ngừa.
+@q os-bank-326:216
+ref=os-lec-ch03:276-283
+why=Mỗi loại một đơn vị thì chu trình đồng nghĩa bế tắc.
+A=CPU burst không liên quan.
+B=Tên tiến trình không liên quan.
+C=Số socket không liên quan.
+@q os-bank-326:217
+ref=os-lec-ch03:276-283
+why=Đồ thị chờ đợi bỏ đỉnh tài nguyên, chỉ còn tiến trình.
+B=CPU và ổ cứng không phải đỉnh.
+C=Đỉnh tài nguyên đã bị bỏ.
+D=Đèn báo không phải đỉnh.
+@q os-bank-326:218
+ref=os-lec-ch03:276-283
+why=Pi đợi Pj giải phóng tài nguyên mà Pi cần.
+B=Cung không thể hiện quan hệ cha con.
+C=Ngược chiều.
+D=Pi đang chờ chứ chưa kết thúc.
+@q os-bank-326:219
+ref=os-lec-ch03:284-314
+why=Dùng tài nguyên rỗi, phần đã cấp và yêu cầu hiện tại.
+A=Max và Need dùng cho phòng tránh.
+B=Đây là ngữ cảnh CPU.
+D=Đây là thông tin điều phối.
+@q os-bank-326:220
+ref=os-lec-ch03:284-314
+why=Không có cách nào thỏa yêu cầu của Pi nên Pi đang bế tắc.
+B=Pi không thể xong.
+C=Tiến trình không giữ gì được đánh dấu Finish = true từ đầu.
+D=Không nói gì về CPU.
+@q os-bank-326:221
+ref=os-lec-ch03:315-318
+why=Hủy tiến trình thì tài nguyên nó giữ được trả lại.
+A=Mã nguồn không liên quan.
+B=Cấm vào ra không giải quyết bế tắc hiện có.
+D=Giữ vòng chờ là để nguyên bế tắc.
+@q os-bank-326:222
+ref=os-lec-ch03:315-318
+why=Phá bế tắc ngay nhưng mất hết phần việc đã làm.
+A=Chi phí lớn nên không tối ưu.
+B=Tài nguyên được trả lại hết.
+C=Công việc đang làm bị mất.
+@q os-bank-326:223
+ref=os-lec-ch03:315-318
+why=Sau mỗi lần hủy phải chạy lại thuật toán nhận biết và phải chọn tiến trình để hủy.
+B=Phải kiểm tra lại sau mỗi lần.
+C=Vẫn mất công việc của tiến trình bị hủy.
+D=Tốn thời gian hơn vì kiểm tra nhiều lần.
+@q os-bank-326:224
+ref=os-lec-ch03:320-323
+why=Lấy tài nguyên của tiến trình bế tắc cấp cho tiến trình khác tới khi hết bế tắc.
+A=Đồ thị chỉ là công cụ nhận biết.
+B=Tài nguyên là hữu hạn.
+C=Tăng ưu tiên không trả tài nguyên.
+@q os-bank-326:225
+ref=os-lec-ch03:320-323
+why=Tiến trình bị lấy tài nguyên phải quay lại trạng thái trước đó rồi chạy lại.
+A=Đổi tên không khôi phục được gì.
+B=Không biên dịch lại hệ điều hành.
+C=Hệ thống vẫn nhận yêu cầu mới.
+@q os-bank-326:226
+ref=os-lec-ch03:320-323
+why=Luôn chọn cùng một nạn nhân thì nó không bao giờ xong; nên tính cả số lần bị thu hồi.
+A=Trái với hiện tượng đói.
+B=Vẫn có yêu cầu tài nguyên.
+C=Không liên quan RR.

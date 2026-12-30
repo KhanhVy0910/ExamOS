@@ -1,0 +1,326 @@
+@q cn-exam-k53:a01
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=Báo hiệu kênh chung gom tín hiệu báo hiệu của nhiều kênh thoại lên một đường riêng.
+A=Báo hiệu đi chung với thoại là báo hiệu kênh kết hợp (CAS).
+@q cn-exam-k53:a02
+ref=cn-lec-ch01:54-68
+why=Chuyển mạch kênh thiết lập đường cố định cho cả cuộc nối; chuyển mạch gói xử lý từng gói độc lập.
+A=Hai kỹ thuật khác nhau về cách cấp tài nguyên và chọn đường.
+B=Chuyển mạch kênh truyền dòng dữ liệu trên kênh dành riêng, không chia thành gói.
+@q cn-exam-k53:a03
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=Theo khóa là ATM, tiêu đề ATM có trường GFC (điều khiển luồng chung). Lưu ý: X.25 cũng có điều khiển luồng bằng cửa sổ, nên đề chưa chặt chẽ.
+A=Khóa không chọn, dù X.25 thực tế có điều khiển luồng.
+C=MPLS chỉ chuyển gói theo nhãn, không điều khiển luồng.
+@q cn-exam-k53:a04
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=Bản tin đi qua điểm chuyển tiếp (STP) nên phải mang mã điểm nguồn (OPC) và mã điểm đích (DPC) để định tuyến. Đề ghi nhầm tên hai mã.
+B=Thiếu mã điểm thì STP không biết chuyển đi đâu.
+C=CCS7 có quy định DPC và OPC trong nhãn định tuyến.
+@q cn-exam-k53:a05
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=Chuyển mạch T ghi và đọc mẫu thoại qua RAM, nên cả ba hạn chế đều đúng.
+A=Đúng nhưng chưa đủ: mẫu thoại phải chờ trong bộ nhớ.
+B=Đúng nhưng chưa đủ: số khe thời gian có hạn.
+C=Đúng nhưng chưa đủ: tốc độ đọc ghi RAM quyết định dung lượng.
+@q cn-exam-k53:a06
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=BORSCHT là các chức năng của mạch giao tiếp thuê bao SLC.
+B=Khóa chọn tên cụ thể của mạch là SLC; card giao tiếp thuê bao là nơi chứa các mạch này.
+C=Phân hệ ứng dụng không nối trực tiếp với đường dây.
+D=Khóa chỉ nhận A.
+@q cn-exam-k53:a07
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=Theo khóa là dùng mã đường dây đặc biệt (ISDN dùng mã 2B1Q). Lưu ý: tài liệu viễn thông thường nêu TDD và triệt tiếng vọng là hai cách truyền hai chiều trên một đôi dây, nên khóa này chưa chắc chắn.
+A=Khóa không chọn, dù TDD cho phép truyền hai chiều luân phiên trên một đôi dây.
+B=Khóa không chọn, dù triệt tiếng vọng cho phép truyền hai chiều đồng thời.
+D=Lọc số chỉ hỗ trợ xử lý tín hiệu, không tách hai chiều truyền.
+@q cn-exam-k53:a08
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=RAS (đăng ký, cấp phép, trạng thái) là báo hiệu giữa đầu cuối H.323 và Gatekeeper.
+B=Q.931 thiết lập cuộc gọi, có thể đi thẳng giữa hai đầu cuối.
+C=H.245 thỏa thuận kênh truyền, có thể đi thẳng giữa hai đầu cuối.
+@q cn-exam-k53:a09
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=Theo khóa, không con số nào trong ba phương án đúng: số kênh phục vụ được phụ thuộc lưu lượng báo hiệu và bị giới hạn.
+A=Tốc độ 64 kb/s có hạn nên số kênh phải có giới hạn.
+B=2048 không phải giới hạn theo khóa.
+C=4096 là số giá trị của mã nhận dạng kênh CIC 12 bit, không phải năng lực của đường báo hiệu.
+@q cn-exam-k53:a10
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=Trường EXP trong nhãn MPLS dài 3 bit: 2^3 = 8 lớp dịch vụ.
+A=Chưa nêu con số cụ thể.
+B=16 lớp cần 4 bit.
+@q cn-exam-k53:a11
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=Chuyển mạch sắp xếp lại được nối được mọi hoán vị đầu vào với đầu ra, với điều kiện có thể phải đổi đường các cuộc nối đang có.
+B=Đây là chuyển mạch hoàn toàn không phong tỏa.
+C=Chưa nêu việc nối đồng thời mọi hoán vị.
+D=Đây là mô tả của chuyển mạch không phong tỏa.
+@q cn-exam-k53:a12
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=Báo hiệu số 7 là hệ thống báo hiệu kênh chung (CCS).
+A=CAS là báo hiệu kênh kết hợp.
+C=R2 là một hệ báo hiệu thuộc loại CAS.
+@q cn-exam-k53:a13
+ans=C
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=Máy điện thoại có mạch sai động để tách thoại đi và về; giao tiếp thuê bao tổng đài cũng có, chính là chữ H (Hybrid) trong BORSCHT. Khóa chỉ chọn A.
+A=Đúng nhưng chưa đủ.
+B=Đúng nhưng chưa đủ.
+@q cn-exam-k53:a14
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=ATM chỉ kiểm tra lỗi phần tiêu đề (HEC); lỗi dữ liệu do thiết bị đầu cuối xử lý.
+A=ATM bỏ bớt kiểm soát lỗi để chuyển mạch nhanh.
+@q cn-exam-k53:a15
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=VPI/VCI được thay ở mỗi nút chuyển mạch nên chỉ có giá trị trên từng chặng.
+A=Không phải số nhận dạng dùng chung cho toàn mạng.
+@q cn-exam-k53:a16
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=N-ISDN có hai dạng truy nhập: cơ sở 2B+D và sơ cấp 30B+D.
+A=Đúng nhưng chưa đủ.
+B=Đúng nhưng chưa đủ.
+D=A và B đều đúng.
+@q cn-exam-k53:a17
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=Mã điểm báo hiệu theo chuẩn ITU dài 14 bit: 2^14 điểm.
+A=Mã điểm dài 14 bit, không phải 12.
+C=32 bit là độ dài địa chỉ IPv4.
+D=Số điểm bị giới hạn bởi độ dài mã.
+@q cn-exam-k53:a18
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=MG chỉ chuyển đổi luồng thoại; báo hiệu SS7 được đưa tới bộ điều khiển.
+B=Softswitch xử lý báo hiệu.
+C=MGC xử lý báo hiệu để điều khiển MG.
+@q cn-exam-k53:a19
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=Trường TTL trong nhãn MPLS dài 8 bit nên số nút bị giới hạn trong 2^8 = 256.
+A=TTL giảm dần qua từng nút nên có giới hạn.
+B=64 không ứng với TTL 8 bit.
+@q cn-exam-k53:a20
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=MG (Media Gateway) chuyển đổi và truyền luồng thoại.
+B=Softswitch chỉ điều khiển cuộc gọi.
+C=MGC chỉ điều khiển MG.
+@q cn-exam-k53:a21
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=Theo khóa, IP/MPLS/MPLS là mô hình sai. Lưu ý: MPLS cho phép xếp chồng nhãn, nên câu này tùy cách hiểu của đề.
+B=Mô hình có thật: IP chạy trên ATM.
+C=Theo khóa đây là mô hình hợp lệ, kết hợp MPLS với ATM.
+@q cn-exam-k53:a22
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=X.25 đánh số gói để kiểm soát lỗi và luồng.
+A=IP chỉ có số nhận dạng để ghép mảnh, không đánh số thứ tự.
+C=MPLS chỉ gắn nhãn.
+@q cn-exam-k53:a23
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=Mỗi tế bào AAL3/4 chở 44 byte dữ liệu. Thêm 8 byte phần đầu và phần cuối: (500 + 8)/44 = 11,5, làm tròn lên 12.
+A=10 tế bào chỉ chở 440 byte.
+B=11 tế bào chỉ chở 484 byte.
+@q cn-exam-k53:a24
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=BHCA = tải x 60 / thời gian mỗi cuộc = 1000 x 60 / 2 = 30000.
+A=2000 = 1000 x 2, sai công thức.
+C=60000 = 1000 x 60, quên chia cho 2.
+@q cn-exam-k53:a25
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=Tải = 10 x 4 phút / (24 x 60 phút) = 0,0278, khoảng 0,027 Er.
+A=0,067 = 4/60, là tải của một cuộc trong một giờ.
+B=0,667 = 40/60, là khi dồn cả 10 cuộc vào một giờ.
+@q cn-exam-k53:b01
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=Tổng đài lớp 4 đến lớp 1 chuyển tiếp cuộc gọi giữa các tổng đài khác.
+B=Tổng đài nội hạt là lớp 5.
+C=Tổng đài vệ tinh phụ thuộc tổng đài nội hạt.
+@q cn-exam-k53:b02
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=Đặt bộ khuếch đại ở vài điểm trên đường để tín hiệu không quá yếu hoặc quá mạnh.
+A=Khuếch đại quá lớn ở đầu phát gây méo, và đường dài vẫn suy hao.
+B=Tới điểm thu tín hiệu đã yếu, khuếch đại sẽ tăng cả nhiễu.
+@q cn-exam-k53:b03
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=Mạng viễn thông gồm chuyển mạch, truyền dẫn và thiết bị cuối.
+B=Đường trung kế và đường thuê bao đều thuộc phần truyền dẫn; còn thiếu thiết bị cuối.
+C=Mạng truy nhập chỉ là một phần của truyền dẫn.
+@q cn-exam-k53:b04
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=Mạng IN tách phần dịch vụ khỏi phần chuyển mạch nên dễ tạo dịch vụ mới độc lập.
+A=Không phải mục tiêu chính của IN.
+B=Tính cước linh hoạt chỉ là một khả năng.
+@q cn-exam-k53:b05
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=N-ISDN có hai dạng truy nhập: cơ sở 2B+D và sơ cấp 30B+D.
+A=Đúng nhưng chưa đủ.
+B=Đúng nhưng chưa đủ.
+@q cn-exam-k53:b06
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=Báo hiệu số 7 là hệ thống báo hiệu kênh chung (CCS).
+A=CAS là báo hiệu kênh kết hợp.
+C=R2 là một hệ báo hiệu thuộc loại CAS.
+@q cn-exam-k53:b07
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=Báo hiệu đường dây thuê bao đi giữa máy điện thoại và tổng đài, trong đó có số bị gọi.
+B=Khóa không chọn: chỉ nêu giám sát nhấc đặt máy, thiếu thông tin địa chỉ.
+C=Đây là báo hiệu liên đài.
+@q cn-exam-k53:b08
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=Báo hiệu kênh chung gom tín hiệu báo hiệu của nhiều kênh thoại lên một đường riêng.
+A=Báo hiệu đi chung với thoại là báo hiệu kênh kết hợp (CAS).
+@q cn-exam-k53:b09
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=Bản tin đi qua điểm chuyển tiếp (STP) nên phải mang mã điểm nguồn (OPC) và mã điểm đích (DPC) để định tuyến. Đề ghi nhầm tên hai mã.
+B=Thiếu mã điểm thì STP không biết chuyển đi đâu.
+@q cn-exam-k53:b10
+ans=B
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=FISU là bản tin lấp chỗ, gửi liên tục khi không có gì để truyền, nhờ đó giữ đường báo hiệu hoạt động. Khóa chọn C, không khớp với chức năng này.
+A=MSU mang bản tin báo hiệu.
+C=LSU (LSSU) mang trạng thái của đường báo hiệu, dùng khi khởi tạo hoặc có sự cố.
+@q cn-exam-k53:b11
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=TCAP quản lý việc trao đổi giao dịch giữa các ứng dụng ở các nút khác nhau.
+B=SCCP bổ sung khả năng đánh địa chỉ cho MTP.
+@q cn-exam-k53:b12
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=SCCP nằm trên MTP, thêm các chức năng đánh địa chỉ và truyền có hoặc không có kết nối.
+A=TCAP nằm trên SCCP, phục vụ giao dịch giữa các ứng dụng.
+@q cn-exam-k53:b13
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=FSN/BSN là số thứ tự thuận và ngược, FIB/BIB là bit chỉ thị yêu cầu phát lại.
+B=SIF, SIO mang nội dung và loại dịch vụ, không dùng để sửa lỗi.
+C=SIO, SIF không dùng để sửa lỗi.
+@q cn-exam-k53:b14
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=BORSCHT là bảy chức năng của mạch giao tiếp thuê bao.
+B=Giao tiếp trung kế có nhóm chức năng khác.
+C=Điều khiển báo hiệu là phần riêng.
+@q cn-exam-k53:b15
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=Giám sát (S) theo dõi trạng thái nhấc, đặt máy; kiểm tra đứt dây thuộc chức năng kiểm thử (T).
+A=Kiểm tra hỏng dây là chữ T (Test).
+@q cn-exam-k53:b16
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=Bộ nhớ này bù độ lệch pha khung giữa luồng đến và đồng hồ của tổng đài.
+A=Có đệm dữ liệu, nhưng mục đích là bù lệch pha.
+C=Khôi phục nhịp là việc của khối khác.
+@q cn-exam-k53:b17
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=Các tế bào của một kết nối xuất hiện khi có dữ liệu, không theo chu kỳ cố định.
+A=Chưa giải thích: bản thân đường truyền vật lý vẫn có thể đồng bộ.
+B=Tế bào ATM có kích thước cố định 53 byte.
+@q cn-exam-k53:b18
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=ATM chỉ kiểm tra lỗi phần tiêu đề (HEC); lỗi dữ liệu do thiết bị đầu cuối xử lý.
+A=ATM bỏ bớt kiểm soát lỗi để chuyển mạch nhanh.
+@q cn-exam-k53:b19
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=VPI/VCI được thay ở mỗi nút chuyển mạch nên chỉ có giá trị trên từng chặng.
+A=Không phải số nhận dạng dùng chung cho toàn mạng.
+@q cn-exam-k53:b20
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=Softswitch là phần mềm trên máy chủ, tách phần điều khiển cuộc gọi khỏi phần cứng chuyển mạch.
+B=Media Gateway chuyển luồng thoại; MGCP là giao thức để softswitch điều khiển nó.
+@q cn-exam-k53:b21
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=Trở kháng không khớp làm một phần tín hiệu dội ngược về, nghe thành tiếng vọng.
+B=Hiện tượng đặc trưng là tiếng vọng, không phải suy giảm biên độ.
+C=Mất phối hợp không gây trễ.
+@q cn-exam-k53:b22
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=HEC (Header Error Control) phát hiện lỗi và sửa được lỗi một bit ở tiêu đề.
+A=CLP cho biết mức ưu tiên khi phải bỏ tế bào.
+C=VPC không phải trường kiểm soát lỗi.
+D=HEC đúng.
+@q cn-exam-k53:b23
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=Đầu ra còn rỗi nhưng đường bên trong đã bị các cuộc nối khác chiếm.
+A=Đây là truyền tới nhiều điểm.
+C=Phong tỏa chỉ xảy ra trong một số tình huống, không phải mọi lúc.
+@q cn-exam-k53:b24
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=Theo khóa: luôn nối được đầu vào tới bất kỳ đầu ra nào còn rỗi. Lưu ý: ý B cũng gần như cùng nghĩa.
+A=Đây là chuyển mạch có thể sắp xếp lại.
+B=Khóa không chọn, dù nội dung gần như trùng với D.
+C=Đầu ra đang bận thì không nối được.
+@q cn-exam-k53:b25
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=Chuyển mạch S không đổi được khe thời gian nên thường ghép với chuyển mạch T, ví dụ T-S-T.
+A=Dùng một mình sẽ dễ bị phong tỏa vì không đổi khe thời gian.
+B=Trong tổng đài số, S làm việc với tín hiệu số.
+@q cn-exam-k53:b26
+ref=cn-lec-ch01:54-68
+why=Chuyển mạch kênh dành sẵn tài nguyên khi thiết lập; kênh ảo chỉ định đường, tài nguyên được dùng theo nhu cầu.
+B=Đúng về tên gọi nhưng chưa nêu được khác biệt.
+C=Kênh ảo là chuyển mạch gói.
+@q cn-exam-k53:b27
+ref=cn-lec-ch01:54-68
+why=Chuyển mạch kênh thiết lập đường cố định cho cả cuộc nối; chuyển mạch gói xử lý từng gói độc lập.
+A=Hai kỹ thuật khác nhau về cách cấp tài nguyên và chọn đường.
+B=Chuyển mạch kênh truyền dòng dữ liệu trên kênh dành riêng, không chia thành gói.
+@q cn-exam-k53:b28
+ans=C
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=Phát biểu C sai: gói tin trong kênh ảo chỉ cần mang số hiệu VCI, không cần đầy đủ thông tin đích. Khóa chọn A, nhưng A là đặc điểm đúng của kênh ảo.
+A=Phát biểu đúng: phải thiết lập kênh ảo trước.
+B=Phát biểu đúng: VCI cho biết gói thuộc cuộc nối nào.
+@q cn-exam-k53:b29
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=Chuyển mạch sắp xếp lại được nối được mọi hoán vị đầu vào với đầu ra, với điều kiện có thể phải đổi đường các cuộc nối đang có.
+B=Đây là chuyển mạch hoàn toàn không phong tỏa.
+C=Chưa nêu việc nối đồng thời mọi hoán vị.
+D=Đây là mô tả của chuyển mạch không phong tỏa.
+@q cn-exam-k53:b30
+ref=cn-lec-ch03:42-44;cn-lec-ch04:42-48
+why=Tùy công nghệ, thông tin đó có thể là địa chỉ đích, nhãn hoặc số hiệu kênh ảo trong tiêu đề.
+A=Chỉ dùng router mặc định khi không có đường cụ thể.
+B=Chỉ đúng với mạng IP, chưa tổng quát.
+C=Không chọn theo tải của giao diện.
+@q cn-exam-k53:b31
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=FISU dài 48 bit và LSSU dài 56 hoặc 64 bit (tính một cờ). 72 bit dài hơn nên là MSU.
+A=FISU chỉ dài 48 bit.
+B=LSSU chỉ dài 56 hoặc 64 bit.
+@q cn-exam-k53:b32
+ans=C
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=IAM (Initial Address Message) là bản tin địa chỉ khởi đầu, mang số thuê bao bị gọi. Khóa chọn ACM, không khớp với chức năng này.
+A=CON báo cuộc gọi đã được kết nối.
+B=ACM báo đã nhận đủ địa chỉ.
+@q cn-exam-k53:b33
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=BHCA = 10000 x 60 / 1,5 = 400000.
+A=20000 không khớp công thức.
+B=200000 ứng với 3 phút mỗi cuộc.
+@q cn-exam-k53:b34
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=Cứ 6 khung lấy 1 bit của mỗi kênh để báo hiệu: 8000/6 = 1333 b/s.
+A=500 b/s ứng với 1 bit mỗi 16 khung.
+B=1000 b/s ứng với 1 bit mỗi 8 khung.
+@q cn-exam-k53:b35
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=Theo khóa là ATM, tiêu đề ATM có trường GFC (điều khiển luồng chung). Lưu ý: X.25 cũng có điều khiển luồng bằng cửa sổ, nên đề chưa chặt chẽ.
+A=Khóa không chọn, dù X.25 thực tế có điều khiển luồng.
+C=MPLS chỉ chuyển gói theo nhãn, không điều khiển luồng.
+@q cn-exam-k53:b36
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=Chuyển mạch T ghi và đọc mẫu thoại qua RAM, nên cả ba hạn chế đều đúng.
+A=Đúng nhưng chưa đủ: mẫu thoại phải chờ trong bộ nhớ.
+B=Đúng nhưng chưa đủ: số khe thời gian có hạn.
+C=Đúng nhưng chưa đủ: tốc độ đọc ghi RAM quyết định dung lượng.
+@q cn-exam-k53:b37
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=Trường TTL trong nhãn MPLS dài 8 bit nên số nút bị giới hạn trong 2^8 = 256.
+A=TTL giảm dần qua từng nút nên có giới hạn.
+B=64 không ứng với TTL 8 bit.
+@q cn-exam-k53:b38
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=Trường EXP trong nhãn MPLS dài 3 bit: 2^3 = 8 lớp dịch vụ.
+A=Chưa nêu con số cụ thể.
+B=16 lớp cần 4 bit.
+@q cn-exam-k53:b39
+ref=none|Đề môn Mạng thông tin (viễn thông), nội dung không có trong bài giảng Mạng máy tính.
+why=Mã điểm báo hiệu theo chuẩn ITU dài 14 bit: 2^14 điểm.
+A=Mã điểm dài 14 bit, không phải 12.
+C=32 bit là độ dài địa chỉ IPv4.
+D=Số điểm bị giới hạn bởi độ dài mã.

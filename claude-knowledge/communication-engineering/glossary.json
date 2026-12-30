@@ -1,0 +1,1306 @@
+[
+ {
+  "id": "concept-ce-ch01-01",
+  "subject": "communication-engineering",
+  "chapter": 1,
+  "term": "Dữ liệu (data)",
+  "definition": "Tập hợp các giá trị rời rạc hoặc liên tục mô tả sự vật, sự việc",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     14
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch01-02",
+  "subject": "communication-engineering",
+  "chapter": 1,
+  "term": "Tín hiệu (signal)",
+  "definition": "Sự thay đổi của đại lượng vật lý theo thời gian, dùng để mang dữ liệu",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     14
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch01-03",
+  "subject": "communication-engineering",
+  "chapter": 1,
+  "term": "Lấy mẫu (sampling)",
+  "definition": "Đọc giá trị tín hiệu liên tục tại các thời điểm rời rạc cách đều nhau",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     15
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch01-04",
+  "subject": "communication-engineering",
+  "chapter": 1,
+  "term": "Lượng tử hóa (quantization)",
+  "definition": "Làm tròn giá trị mẫu về một trong số hữu hạn mức định trước",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     15,
+     16
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch01-05",
+  "subject": "communication-engineering",
+  "chapter": 1,
+  "term": "Aliasing",
+  "definition": "Méo do lấy mẫu dưới 2f_max, làm tín hiệu khôi phục bị sai",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     15
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch01-06",
+  "subject": "communication-engineering",
+  "chapter": 1,
+  "term": "Mã hóa nguồn (source coding)",
+  "definition": "Loại bỏ dư thừa để giảm số bit biểu diễn dữ liệu",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     17
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch01-07",
+  "subject": "communication-engineering",
+  "chapter": 1,
+  "term": "Mã hóa kênh (channel coding)",
+  "definition": "Thêm bit dư thừa để phát hiện và sửa lỗi do kênh",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     17
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch01-08",
+  "subject": "communication-engineering",
+  "chapter": 1,
+  "term": "Fading diện rộng (large-scale fading)",
+  "definition": "Suy hao theo khoảng cách và che khuất bởi vật thể lớn",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     18
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch01-09",
+  "subject": "communication-engineering",
+  "chapter": 1,
+  "term": "Fading diện hẹp (small-scale fading)",
+  "definition": "Biến đổi ngẫu nhiên do kết hợp nhiều đường truyền từ phát tới thu",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     18
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch01-10",
+  "subject": "communication-engineering",
+  "chapter": 1,
+  "term": "Dung lượng Shannon",
+  "definition": "Giới hạn lý thuyết của tốc độ dữ liệu trên kênh có nhiễu mà vẫn truyền không lỗi",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     19
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch02-01",
+  "subject": "communication-engineering",
+  "chapter": 2,
+  "term": "Tín hiệu rời rạc (discrete-time signal)",
+  "definition": "Tín hiệu chỉ xác định tại các thời điểm rời rạc",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     32
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch02-02",
+  "subject": "communication-engineering",
+  "chapter": 2,
+  "term": "Tín hiệu số (digital signal)",
+  "definition": "Rời rạc theo thời gian và biên độ chỉ nhận một tập hữu hạn giá trị",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     34
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch02-03",
+  "subject": "communication-engineering",
+  "chapter": 2,
+  "term": "Nhiễu lượng tử (quantization noise)",
+  "definition": "Sai lệch giữa giá trị thật của mẫu và mức lượng tử gần nhất",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     35
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch02-04",
+  "subject": "communication-engineering",
+  "chapter": 2,
+  "term": "Tín hiệu tuần hoàn",
+  "definition": "Tín hiệu lặp lại sau mỗi chu kỳ T0",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     35,
+     36
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch02-05",
+  "subject": "communication-engineering",
+  "chapter": 2,
+  "term": "Tín hiệu năng lượng (energy signal)",
+  "definition": "Có tổng năng lượng hữu hạn, công suất trung bình bằng 0",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     36,
+     37
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch02-06",
+  "subject": "communication-engineering",
+  "chapter": 2,
+  "term": "Tín hiệu công suất (power signal)",
+  "definition": "Có năng lượng vô hạn nhưng công suất trung bình hữu hạn, khác 0",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     37,
+     39
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch02-07",
+  "subject": "communication-engineering",
+  "chapter": 2,
+  "term": "Tín hiệu ngẫu nhiên (random signal)",
+  "definition": "Tín hiệu không dự đoán trước được, chỉ mô tả bằng xác suất",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     40,
+     41
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch02-08",
+  "subject": "communication-engineering",
+  "chapter": 2,
+  "term": "Hàm tự tương quan (autocorrelation)",
+  "definition": "Mức liên hệ giữa giá trị tín hiệu tại hai thời điểm khác nhau",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     41
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch02-09",
+  "subject": "communication-engineering",
+  "chapter": 2,
+  "term": "Time scaling",
+  "definition": "Nén hoặc giãn tín hiệu theo trục thời gian, y(t) = x(kt)",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     42
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch03-01",
+  "subject": "communication-engineering",
+  "chapter": 3,
+  "term": "Tốc độ bit (bit rate)",
+  "definition": "Số bit truyền qua kênh trong một giây, ký hiệu R_b",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     51
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch03-02",
+  "subject": "communication-engineering",
+  "chapter": 3,
+  "term": "Tỉ lệ lỗi bit (BER)",
+  "definition": "Tỉ lệ bit bị sai trong dãy bit nhận được",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     52
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch03-03",
+  "subject": "communication-engineering",
+  "chapter": 3,
+  "term": "Chùm tín hiệu (signal set)",
+  "definition": "Tập hữu hạn m tín hiệu dùng để biểu diễn dữ liệu, thường m = 2^k",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     56
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch03-04",
+  "subject": "communication-engineering",
+  "chapter": 3,
+  "term": "Không gian Hamming H_k",
+  "definition": "Tập tất cả véc-tơ nhị phân dài k bit, gồm 2^k phần tử",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     57
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch03-05",
+  "subject": "communication-engineering",
+  "chapter": 3,
+  "term": "Khoảng cách Hamming",
+  "definition": "Số vị trí mà hai chuỗi nhị phân cùng độ dài khác nhau",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     57,
+     58
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch03-06",
+  "subject": "communication-engineering",
+  "chapter": 3,
+  "term": "Gán nhãn nhị phân (binary labelling)",
+  "definition": "Ánh xạ 1–1 giữa véc-tơ k bit và các tín hiệu trong chùm",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     58
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch03-07",
+  "subject": "communication-engineering",
+  "chapter": 3,
+  "term": "Dạng sóng truyền (transmitted waveform)",
+  "definition": "Tín hiệu s(t) tạo bằng cách ghép nối các tín hiệu ứng với từng nhóm bit",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     59
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch03-08",
+  "subject": "communication-engineering",
+  "chapter": 3,
+  "term": "NRZ",
+  "definition": "Mã giữ nguyên mức điện áp suốt chu kỳ bit, không trở về 0",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     60
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch03-09",
+  "subject": "communication-engineering",
+  "chapter": 3,
+  "term": "RZ",
+  "definition": "Mã trở về mức 0 ở nửa sau chu kỳ bit",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     61
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch04-01",
+  "subject": "communication-engineering",
+  "chapter": 4,
+  "term": "Quá trình ergodic",
+  "definition": "Quá trình ngẫu nhiên có trung bình theo thời gian bằng trung bình theo tập hợp",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     71
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch04-02",
+  "subject": "communication-engineering",
+  "chapter": 4,
+  "term": "Kênh AWGN",
+  "definition": "Mô hình kênh cộng nhiễu trắng phân phối Gauss vào tín hiệu, r(t) = s(t) + n(t)",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     72
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch04-03",
+  "subject": "communication-engineering",
+  "chapter": 4,
+  "term": "Định lý giới hạn trung tâm",
+  "definition": "Tổng của nhiều biến ngẫu nhiên độc lập cùng phân phối tiến tới phân phối Gauss",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     73
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch04-04",
+  "subject": "communication-engineering",
+  "chapter": 4,
+  "term": "Cơ sở trực chuẩn (orthonormal basis)",
+  "definition": "Tập tín hiệu đôi một trực giao, năng lượng đơn vị, đủ biểu diễn mọi tín hiệu của chùm",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     73,
+     74
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch04-05",
+  "subject": "communication-engineering",
+  "chapter": 4,
+  "term": "Thuật toán Gram–Schmidt",
+  "definition": "Cách dựng cơ sở trực chuẩn từ chùm tín hiệu bằng chiếu, trừ và chuẩn hóa",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     74,
+     76
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch04-06",
+  "subject": "communication-engineering",
+  "chapter": 4,
+  "term": "Versor",
+  "definition": "Véc-tơ cơ sở đã chuẩn hóa về năng lượng đơn vị",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     74
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch04-07",
+  "subject": "communication-engineering",
+  "chapter": 4,
+  "term": "Không gian tín hiệu",
+  "definition": "Tập mọi tín hiệu là tổ hợp tuyến tính của các tín hiệu cơ sở",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     77
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch05-01",
+  "subject": "communication-engineering",
+  "chapter": 5,
+  "term": "Thống kê đầy đủ (sufficient statistic)",
+  "definition": "Phần r_S(t) của tín hiệu nhận chứa đủ thông tin để quyết định s(t)",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     91
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch05-02",
+  "subject": "communication-engineering",
+  "chapter": 5,
+  "term": "Xác suất tiên nghiệm (a priori)",
+  "definition": "Xác suất phát của mỗi tín hiệu trước khi quan sát, Pr(X = x)",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     93
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch05-03",
+  "subject": "communication-engineering",
+  "chapter": 5,
+  "term": "Khả năng xảy ra (likelihood)",
+  "definition": "Xác suất quan sát được y khi biết đã phát x, Pr(Y = y | X = x)",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     93
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch05-04",
+  "subject": "communication-engineering",
+  "chapter": 5,
+  "term": "Tiêu chuẩn MAP",
+  "definition": "Chọn x làm cực đại xác suất hậu nghiệm Pr(X = x | Y = y)",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     94,
+     95
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch05-05",
+  "subject": "communication-engineering",
+  "chapter": 5,
+  "term": "Tiêu chuẩn ML",
+  "definition": "Chọn x làm cực đại khả năng Pr(Y = y | X = x)",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     95,
+     96
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch05-06",
+  "subject": "communication-engineering",
+  "chapter": 5,
+  "term": "Vùng Voronoi",
+  "definition": "Tập các điểm gần một tín hiệu hơn mọi tín hiệu khác trong chùm",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     99
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch06-01",
+  "subject": "communication-engineering",
+  "chapter": 6,
+  "term": "Bộ lọc phối hợp (matched filter)",
+  "definition": "Bộ lọc có h(t) = b_j(T − t), cực đại hóa SNR tại thời điểm lấy mẫu",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     108,
+     109
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch06-02",
+  "subject": "communication-engineering",
+  "chapter": 6,
+  "term": "Đồng bộ ký hiệu (symbol synchronization)",
+  "definition": "Khôi phục tốc độ và pha ký hiệu để lấy mẫu đúng thời điểm t = (n+1)T",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     112,
+     113
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch06-03",
+  "subject": "communication-engineering",
+  "chapter": 6,
+  "term": "Bộ thu tương quan (correlation receiver)",
+  "definition": "Bộ thu tính tương quan của tín hiệu nhận với từng tín hiệu mẫu rồi chọn giá trị lớn nhất",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     114,
+     116
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch06-04",
+  "subject": "communication-engineering",
+  "chapter": 6,
+  "term": "Ánh xạ ngược",
+  "definition": "Phép đổi tín hiệu đã quyết định thành nhóm bit, e^{-1}(s_R)",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     106
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch07-01",
+  "subject": "communication-engineering",
+  "chapter": 7,
+  "term": "Hiệu suất sử dụng phổ (spectral efficiency)",
+  "definition": "Số bit truyền mỗi giây trên một Hz băng thông, η = R_b/B",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     127
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch07-02",
+  "subject": "communication-engineering",
+  "chapter": 7,
+  "term": "Tỉ lệ lỗi ký hiệu (SER)",
+  "definition": "Xác suất bên thu quyết định sai ký hiệu",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     127,
+     129
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch07-03",
+  "subject": "communication-engineering",
+  "chapter": 7,
+  "term": "Tỉ lệ lỗi bit (BER)",
+  "definition": "Tỉ lệ bit sai trung bình, phụ thuộc cả SER lẫn cách gán nhãn",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     129,
+     130
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch07-04",
+  "subject": "communication-engineering",
+  "chapter": 7,
+  "term": "Hàm erfc",
+  "definition": "Hàm lỗi bù, dùng để tính xác suất của biến Gauss vượt một ngưỡng",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     130
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch07-05",
+  "subject": "communication-engineering",
+  "chapter": 7,
+  "term": "Tín hiệu đối cực (antipodal)",
+  "definition": "Chùm hai tín hiệu đối xứng qua gốc, s1 = −s2",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     131
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     135
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch08-01",
+  "subject": "communication-engineering",
+  "chapter": 8,
+  "term": "Tín hiệu trực giao",
+  "definition": "Hai tín hiệu có tích phân của tích bằng 0 trên một chu kỳ",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     143
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch08-02",
+  "subject": "communication-engineering",
+  "chapter": 8,
+  "term": "Khoảng cách tối thiểu d_min",
+  "definition": "Khoảng cách Euclid nhỏ nhất giữa hai tín hiệu trong chùm",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     145
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch08-03",
+  "subject": "communication-engineering",
+  "chapter": 8,
+  "term": "A_min",
+  "definition": "Số tín hiệu láng giềng nằm ở khoảng cách d_min",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     145
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch08-04",
+  "subject": "communication-engineering",
+  "chapter": 8,
+  "term": "w_min",
+  "definition": "Tổng khoảng cách Hamming từ nhãn đang xét tới nhãn các láng giềng ở khoảng cách d_min",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     145
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch08-05",
+  "subject": "communication-engineering",
+  "chapter": 8,
+  "term": "Gán nhãn Gray",
+  "definition": "Cách gán nhãn để hai tín hiệu kề nhau khác đúng một bit",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     147
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch08-06",
+  "subject": "communication-engineering",
+  "chapter": 8,
+  "term": "Mật độ phổ công suất (PSD)",
+  "definition": "Phân bố công suất trung bình của tín hiệu theo tần số",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     148
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch08-07",
+  "subject": "communication-engineering",
+  "chapter": 8,
+  "term": "Hệ LTI",
+  "definition": "Hệ tuyến tính bất biến theo thời gian, đặc trưng bởi đáp ứng tần số H(f)",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     153,
+     154
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch09-01",
+  "subject": "communication-engineering",
+  "chapter": 9,
+  "term": "Nhiễu liên ký hiệu (ISI)",
+  "definition": "Ký hiệu nhận được bị ảnh hưởng bởi các ký hiệu trước và sau nó",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     166,
+     170
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch09-02",
+  "subject": "communication-engineering",
+  "chapter": 9,
+  "term": "Tiêu chuẩn Nyquist (không ISI)",
+  "definition": "Điều kiện để đáp ứng tổng hợp bằng 0 tại mọi thời điểm lấy mẫu khác 0",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     173
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch09-03",
+  "subject": "communication-engineering",
+  "chapter": 9,
+  "term": "Bộ lọc thông thấp lý tưởng",
+  "definition": "Bộ lọc phổ chữ nhật, băng thông 1/(2T), không ISI nhưng không thực hiện được chính xác",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     176,
+     178
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch09-04",
+  "subject": "communication-engineering",
+  "chapter": 9,
+  "term": "Bộ lọc cốt nâng (raised cosine)",
+  "definition": "Bộ lọc thỏa Nyquist, có vùng chuyển tiếp mượt điều khiển bởi α",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     178
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch09-05",
+  "subject": "communication-engineering",
+  "chapter": 9,
+  "term": "Hệ số cuốn (roll-off)",
+  "definition": "Tham số α từ 0 đến 1, quyết định phần băng thông vượt quá mức Nyquist",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     178,
+     179
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch09-06",
+  "subject": "communication-engineering",
+  "chapter": 9,
+  "term": "Bộ lọc căn cốt nâng (RRC)",
+  "definition": "Bộ lọc có phổ là căn bậc hai của RC, đặt ở cả phát và thu",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     181
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch10-01",
+  "subject": "communication-engineering",
+  "chapter": 10,
+  "term": "2-PAM",
+  "definition": "Điều chế biên độ xung hai mức đối xứng qua gốc",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     188,
+     189
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch10-02",
+  "subject": "communication-engineering",
+  "chapter": 10,
+  "term": "Băng thông −3 dB",
+  "definition": "Dải tần tới mức công suất còn một nửa giá trị cực đại",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     190,
+     191
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch10-03",
+  "subject": "communication-engineering",
+  "chapter": 10,
+  "term": "Biểu đồ mắt (eye diagram)",
+  "definition": "Hình chồng các đoạn tín hiệu sau bộ lọc thu, dùng đánh giá nhiễu, ISI và đồng bộ",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     195,
+     196
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch10-04",
+  "subject": "communication-engineering",
+  "chapter": 10,
+  "term": "Mã Manchester",
+  "definition": "Mã đổi mức điện áp giữa mỗi chu kỳ bit, không có thành phần một chiều",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     202,
+     204
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch10-05",
+  "subject": "communication-engineering",
+  "chapter": 10,
+  "term": "Mã đơn cực (unipolar)",
+  "definition": "Mã dùng một mức điện áp và mức 0",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     204,
+     207
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch10-06",
+  "subject": "communication-engineering",
+  "chapter": 10,
+  "term": "m-PAM",
+  "definition": "Điều chế biên độ xung m mức, mỗi ký hiệu mang log2 m bit",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     208
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch10-07",
+  "subject": "communication-engineering",
+  "chapter": 10,
+  "term": "Điều chế tuyến tính",
+  "definition": "Nhân tín hiệu băng cơ sở với sóng mang để dịch phổ lên quanh f0",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     216,
+     217
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch10-08",
+  "subject": "communication-engineering",
+  "chapter": 10,
+  "term": "m-ASK",
+  "definition": "Điều chế có được khi áp dụng điều chế tuyến tính cho m-PAM",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     217,
+     218
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch11-01",
+  "subject": "communication-engineering",
+  "chapter": 11,
+  "term": "2-PSK (BPSK)",
+  "definition": "Khóa dịch pha hai mức, hai tín hiệu lệch pha π",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     226
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch11-02",
+  "subject": "communication-engineering",
+  "chapter": 11,
+  "term": "Đồng bộ sóng mang",
+  "definition": "Khôi phục đúng tần số và pha của sóng mang ở bên thu",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     232
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch11-03",
+  "subject": "communication-engineering",
+  "chapter": 11,
+  "term": "Điều chế cầu phương",
+  "definition": "Truyền hai thành phần I và Q trên hai sóng mang trực giao cos và sin",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     235,
+     238
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch11-04",
+  "subject": "communication-engineering",
+  "chapter": 11,
+  "term": "Thành phần I / Q",
+  "definition": "Thành phần cùng pha (nhân cos) và vuông pha (nhân sin)",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     238
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch11-05",
+  "subject": "communication-engineering",
+  "chapter": 11,
+  "term": "Đường bao phức (complex envelope)",
+  "definition": "Biểu diễn băng cơ sở i(t) − jq(t) của tín hiệu thông dải",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     238
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch11-06",
+  "subject": "communication-engineering",
+  "chapter": 11,
+  "term": "4-PSK (QPSK)",
+  "definition": "Khóa dịch pha bốn mức, mỗi ký hiệu mang 2 bit",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     240,
+     242
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch11-07",
+  "subject": "communication-engineering",
+  "chapter": 11,
+  "term": "Chòm sao điều chế",
+  "definition": "Hình biểu diễn các tín hiệu dưới dạng điểm trong mặt phẳng I–Q",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     242
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-ce-ch12-01",
+  "subject": "communication-engineering",
+  "chapter": 12,
+  "term": "Mô phỏng Monte Carlo (đếm lỗi)",
+  "definition": "Truyền nhiều bit ngẫu nhiên qua mô hình kênh rồi lấy tỉ lệ bit sai làm ước lượng BER",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     270
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     278
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ }
+]

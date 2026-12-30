@@ -1,0 +1,384 @@
+417 06 maianh-s025 [HÌNH maianh-slide-p056] ?
+The following Use Case Diagram was modeled according to UML2 standard. Which combinations of actors communicate with Use Case K?
+ A U ∧ U ∧ U
+ B S ∧ R ∧ U
+ C U
+ D R ∧ U ∧ U
+ E U ∧ U
+ F U ∧ R
+ G R
+#418 06 lms-0601-004 
+Thế nào là yêu cầu chức năng?
+*A Là yêu cầu về các tính năng của hệ thống tương tác với người dùng và các tác nhân trong hệ thống
+ B Là yêu cầu về hiệu năng và độ tin cậy của một hệ thống
+ C Là yêu cầu về giao diện và trải nghiệm người dùng
+ D Là yêu cầu về khả năng mã nguồn phải dễ đọc dễ hiểu
+#419 06 lms-0602-005 
+Tiêu chí đánh giá chất lượng của hồ sơ đặc tả yêu cầu phần mềm?
+*A Tất cả các đáp án
+ B Tính phù hợp
+ C Tính rõ ràng, chính xác
+ D Tính đầy đủ, hoàn thiện
+#420 06 q100-p1-026 
+Trong biểu đồ ca sử dụng (usecase diagram) các loại quan hệ có thể sử dụng là?
+ A Quan hệ mở rộng (extends relationship)
+*B Tất cả các lựa chọn còn lại
+ C Quan hệ bao gồm (includes relationship)
+ D Quan hệ tổng quát hoá (generalization relationship)
+#421 06 q100-p1-080 
+Trong biểu đồ luồng dữ liệu (DFD), một chức năng / xử lý được biểu diễn bởi?
+ A Một hình chữ nhật
+*B Một hình tròn hay một hình oval
+ C Một hình bình hành
+ D Một hình thoi
+#422 06 q100-p1-005 
+Trong biểu đồ usecase, một tác nhân đại diện cho:
+ A Cùng một người dùng thực hiện nhiều hành động khác nhau
+ B Một hệ thống vật lý hoặc một thiết bị phần cứng cùng với các giao diện của nó
+*C Một vai trò là một người, một thiết bị phần cứng hoặc hệ thống khác
+ D Một người dùng, khách hàng và không quan tâm đến vai trò của họ
+#423 06 lms-0604-003 
+Trong các lựa chọn dưới đây, đâu là các phần trong báo cáo khả thi?
+ A Khả năng triển khai được
+*B Tất cả các đáp án đều đúng
+ C Tính khả thi về mặt kỹ thuật
+ D Tính khả thi về mặt ngân sách
+#424 06 lms-0608-005 /
+Trong các lựa chọn dưới đây, đâu là một ví dụ cụ thể về ca sử dụng trong hệ thống quản lý thư viện ?
+*A Trả sách
+ B Lựa chọn một quyển sách để xem thông tin chi tiết
+ C Xác nhận mượn sách
+*D Mượn sách
+#425 06 lms-0605-001 [HÌNH lms-0605-p001-01] 
+Trong hình vẽ dưới đây, đâu là phát biểu đúng?
+*A B kế thừa mọi quan hệ từ A
+ B A không được là abstract
+ C B được gọi là base-use-case
+ D A kế thừa mọi quan hệ từ B
+#426 06 lms-0605-002 [HÌNH lms-0605-p002-01] 
+Trong hình vẽ dưới đây, đâu là phát biểu đúng?
+ A B mở rộng A
+ B B luôn luôn gọi tới A
+ C A không thể thực hiện mà không có
+*D Khi thực hiện B có thể hoặc không gọi tới A
+#427 06 lms-pr05-005 [HÌNH lms-pr05-p003-01] ≈425 
+   A A=B kế thừa mọi  B=A kế thừa mọi  C=A không được l D=B được gọi là 
+#428 06 lms-0604-001 
+Trong lược đồ DFDs, các tương tác giữa người dùng với hệ thống được biểu thị bằng:
+ A Hình chữ nhật
+ B Mũi tên
+*C Khoanh tròn
+ D Tam giác
+#429 06 lms-ch06-end-009 
+Trong sơ đồ use-case của UML, mối quan hệ tổng quát hoá (generalization relationship) giữa usecase A và usecase B (được hiểu là B là một trường hợp đặc biệt của A) có nghĩa là:
+ A A kế thừa tất cả các mối quan hệ từ B
+ B B có thể được thực thi thay vì A
+ C A không được trừu tượng
+*D B kế thừa tất cả các mối quan hệ từ A
+#430 06 lms-ch06-end-008 
+Trong sơ đồ use-case của UML, một usecase A bao gồm (includes) một usecase B có nghĩa là:
+*A B không thể được thực hiện mà không có A
+ B Hành vi của A luôn phải được chèn vào hành vi của B
+ C B được thực hiện đầu tiên sau đó A sẽ được thực hiện
+ D Hành vi của B luôn phải được chèn vào hành vi của A
+#431 06 maianh-p1-012 ≈430 
+   B A=B không thể đư B=Hành vi của B  C=Hành vi của A  D=B được thực hi
+#432 06 q100-p2-072 
+Trong yêu cầu phi chức năng, phát biểu "Yêu cầu về các chuẩn phải tuân theo, các yêu cầu về ngôn ngữ lập trình, phương pháp thiết kế, yêu cầu về phân phát...." là:
+ A Các yêu cầu về sản phẩm
+ B Yêu cầu về phương pháp thiết kế và lập trình.
+ C Các yêu cầu ngoại lai,
+*D Yêu cầu về quá trình phát triển phần mềm.
+#433 06 q100-p2-054 ~
+Trong yêu cầu phi chức năng, phát biểu "Yêu cầu về hệ thống được phát triển như tốc độ, bộ nhớ, độ tin cậy, tính di chuyển được, tính dùng lại được,.." là:
+ A Yêu cầu về quá trình phát triển phần mềm
+ B Các yêu cầu ngoại lai.
+*C Các yêu cầu về sản phẩm
+ D Yêu cầu về phương pháp lập trình.
+#434 06 lms-pr01-003 
+Tài liệu SRS dùng để mô tả cho:
+*A Cụ thể phần mềm/hệ thống là ”Cái gì”?
+ B Yêu cầu của hệ thống
+ C Tính toán chi phí và lập kế hoạch cho hệ thống/phần mềm
+ D ”Làm thế nào” để thiết kế hệ thống?
+#435 06 maianh-p1-029 [HÌNH maianh-p011-01] 
+Use case dưới đây được mô hình hóa theo Tiêu chuẩn UML 2. Những tổ hợp tác nhân nào giao tiếp với Use case B?
+ A X
+ B Y ^ Y ^ Y
+ C X ^ X ^ X
+*D X ^ Y
+*E Y ^ Y
+ F X v (Y ^ Y)
+*G (X v Y) ^ Y
+ H X ^ X
+ I X ^ (X v Y)
+ J Y
+#436 06 q100-p2-044 ≈435 
+   DEG A=X B=Y ^ Y ^ Y C=X ^ X ^ X D=X ^ Y E=Y ^ Y F=X v (Y ^ Y) G=(X v Y) ^ Y H=X ^ X I=X ^ (X v Y) J=Y
+#437 06 maianh-p1-030 [HÌNH maianh-p012-01] 
+Use case dưới đây được mô hình hóa theo Tiêu chuẩn UML 2. tổ hợp tác nhân nào giao tiếp với Use case C?
+ A R
+ B S
+*C U
+ D S ^ U
+ E U ^ T
+ F U ^ R ^ S
+ G T
+ H U ^ R
+ I T ^ T
+#438 06 q100-p2-005 ≈437 
+   C A=R B=S C=U D=S ^ U E=U ^ T F=U ^ R ^ S G=T H=U ^ R I=T ^ T
+#439 06 lms-0602-001 
+Việc tìm hiểu yêu cầu của phần mềm thông qua khảo sát các hệ thống đang tồn tại nhằm:
+ A Tận dụng các yêu cầu của các hệ thống đó
+ B Phân tích các yêu cầu dư thừa mà các hệ thống đó thực hiện
+*C Hiểu rõ nghiệp vụ của các yêu cầu chung và tái sử dụng các thành phần sẵn có nếu có thể
+ D Tìm hiểu các yêu cầu của khách hàng
+#440 06 exam20231gk-004 [HÌNH exam20231-gk-p002,exam20231-gk-p003] ?
+Which of the following statements about the given diagram clipping are correct? 1) X and Y can execute B together 2) X and Y can execute A together 3) X and Y can execute A separately 4) X and Y can execute B separately 5) Y cannot communicate with B as there is no association between actor Y and use case B 6) X cannot communicate with B as there is no association between actor X and use case B 7) X can either execute A or B 8) Y can either execute A or B
+ A 1 and 2
+ B 3 and 4
+ C 5 and 6
+ D 7 and 8
+ E 3, 4, 7 and 8
+ F None of the above
+#441 06 maianh-s020 [HÌNH maianh-slide-p051] ?
+Which of the following statements about the given diagram clipping are true?
+ A B inherits the behavior of A and can override and expand it.
+ B B should not be abstract.
+ C B is called "sub use case".
+ D A inherits all relationships from B.
+ E B is called "base use case".
+ F A must not be abstract.
+ G B inherits all relationships from A.
+#442 06 exam20231gk-001 [HÌNH exam20231-gk-p001] ?
+Which of the following statements allow to describe exactly the UML use- case view? 1) The use-case view describes the functionality of the system from the perspective of developers. 2) The use-case view represents the functionality of the system which are perceived by external actors. 3) The use-case view provides a brief description about what a user can do with the system. 4) The desired functionality of the system is described as a number of use cases, sometimes with support from the activity diagrams. 5) The system’s functional requirements are captured by use cases and dynamic behaviors through sequence diagrams. 6) The designed use cases in use case view should conform to other views of the system such as logical view, deployment view.
+ A 1 and 4
+ B 2 and 3
+ C 3 and 5
+ D 3 and 6
+ E 2 and 5
+ F 4 and 5
+ G 2 and 4
+ H 5 and 6
+ I None of the above
+#443 06 maianh-s023 [HÌNH maianh-slide-p054] ?
+Which of the following use cases are correct use cases when you want to design a use case diagram for an online book shop?
+ A Enter credit card details
+ B Do not order a book
+ C Enter book title
+ D Cancel order
+ E Look for a book
+ F Order a book
+ G Login
+#444 06 maianh-s019 [HÌNH maianh-slide-p050] ?
+With which use cases does actor T communicate - no matter if other actors are also involved?
+ A J
+ B C
+ C B
+#445 06 q100-p2-058 ~
+"Xác định yêu cầu chức năng”, nghĩa là
+ A Đặc tả trừu tượng các ràng buộc mà hệ thống phải tuân theo.
+ B Đặc tả các yêu cầu của người dùng
+*C Đặc tả trừu tượng các dịch vụ mà hệ thống phải cung cấp.
+ D Đặc tả trừu tượng các nhu cầu của người dùng mà hệ thống phải cung cấp
+#446 06 q100-p2-090 ≈445 
+   D A=Đặc tả các yêu B=Đặc tả trừu tư C=Đặc tả trừu tư D=Đặc tả trừu tư
+#447 06 lms-0601-003 
+Xác định yêu cầu phần mềm rõ ràng đóng vai trò quan trọng trong quá trình phát triển phần mềm. Phát biểu nào sau đây là đúng nhất?
+ A Vì khách hàng hay thay đổi yêu cầu
+ B Vì xác định yêu cầu phần mềm phụ thuộc vào khách hàng
+ C Vì hiểu rõ yêu cầu của phần mềm giúp đội dự án dễ dàng xây dựng giao diện
+*D Vì đáp ứng yêu cầu phần mềm quyết định sự thành công của dự án
+#448 06 q100-p2-022 
+Yêu cầu nào là yêu cầu chức năng?
+ A Cảnh báo người dùng khi dung lượng trống trên đĩa còn 20%
+*B Thực hiện thao tác thêm, xem, xóa, sửa dữ liệu nghiệp vụ
+ C Cảnh báo ngày hệ thống bị sai
+ D Yêu cầu chỉnh lại ngày giờ hệ thống mỗi khi làm việc
+#449 06 exam20211-015 [HÌNH exam20211-scan-p018] ?
+Yêu cầu phi chức năng nào phù hợp với quan điểm của đội phát triển về một sản phẩm phần mềm?
+ A Tính kiểm thử được
+ B Tính sử dụng được
+ C Tính linh hoạt
+ D Tính sẵn có
+#450 06 lms-0601-002 ≈449 
+   C A=Tính sẵn có B=Tính sử dụng đ C=Tính kiểm thử  D=Tính linh hoạt
+#451 06 lms-0601-005 
+Yêu cầu phi chức năng nào sau đây là đúng?
+ A Tính kiểm thử được
+ B Tính tái sử dụng
+ C Tính bảo trì được
+*D Tính dễ sử dụng được
+#452 06 q100-p2-092 
+Điều gì trong các điều sau là phát biểu không đúng về thiết kế cấu trúc?
+ A Thiết kế cấu trúc tập trung vào việc phân rã các thủ tục
+ B Ưu điểm là biểu diễn được luồng dữ liệu
+ C Thiết kế cấu trúc tuân theo biểu đồ cấu trúc
+*D Không có đáp án nào sai
+#453 06 lms-pr01-005 
+Điều nào sau đây không được xác định trong tài liệu Đặc tả yêu cầu phần mềm (SRS) tốt?
+*A Thuật toán triển khai phần mềm
+ B Yêu cầu phi chức năng
+ C Yêu cầu về chức năng
+ D Mục tiêu thực hiện
+#454 06 maianh-p1-009 
+Điều nào sau đây là một yêu cầu chức năng (functional requirement)?
+ A Khả năng bảo trì.
+ B Tính di động.
+ C Độ bền.
+*D Không yêu cầu nào trong số được đề cập trên.
+#455 06 lms-0607-001 
+Đâu không phải là quan hệ đúng giữa các ca sử dụng trong biểu đồ ca sử dụng UML2?
+ A Quan hệ bao gồm giữa các ca sử dụng
+ B Quan hệ kế thừa giữa các ca sử dụng
+*C Quan hệ liên kết giữa ca sử dụng và ca sử dụng
+ D Quan hệ mở rộng giữa các ca sử dụng
+#456 06 lms-ch06-end-005 
+Đâu là bước đầu tiên trong quá trình phân tích yêu cầu phần mềm?
+*A Xác định các bên liên quan trong hệ thống
+ B Liệt kê các yêu cầu
+ C Tất cả các lựa chọn trên đều đúng
+ D Thu thập các yêu cầu
+#457 06 q100-p2-020 
+Đâu là giải pháp cho thiết kế cấu trúc?
+ A Mô hình đặc tả theo sơ đồ luồng dữ liệu
+ B Các thủ tục được thể hiện dưới dạng các bubbles
+*C Mô hình đặc tả là biểu đồ cấu trúc hiển thị phân cấp gọi và phân luồng dữ liệu đến và đi của các thủ tục
+ D Nhấn mạnh vào phân rã các thủ tục
+#458 06 lms-ch06-end-018 [HÌNH lms-ch06-end-p011-02] 
+Đâu là phát biểu đúng?
+*A B kế thừa mọi quan hệ từ A
+ B B được gọi là base-use-case
+ C A không được là abstract
+ D A kế thừa mọi quan hệ từ B
+#459 06 lms-ch06-end-019 [HÌNH lms-ch06-end-p012-01] 
+Đâu là phát biểu đúng?
+ A B mở rộng A
+*B Khi thực hiện B có thể hoặc không gọi tới A
+ C B luôn luôn gọi tới A
+ D A không thể thực hiện mà không có
+#460 06 lms-0606-001 
+Đâu là phát biểu đúng về biểu đồ hoạt động trong UML? (1) Nút chia của sơ đồ hoạt động UML2 được sử dụng để mô hình hóa các luồng song song và tạo mã thông báo cho tất cả các cạnh đi ra. (2) Nút chia là một nút thay thế cho nút quyết định và chỉ hợp lệ khi được kết hợp với nút nối. (3) Một nút ghép giúp đồng bộ hóa nhiều luồng thay thế. (4) Nút ghép hợp nhất các mã thông báo ngay khi chúng có sẵn trên tất cả các cạnh đến (5) Nút cuối cùng của hoạt động chỉ có thể được mô hình hóa một lần trong mỗi mô hình (6) Các phân vùng không được có độ sâu phân cấp nhiều hơn một.
+ A 5 và 6
+ B 1, 3 và 4
+ C 2 và 3
+*D 1 và 4
+ E 1 và 2
+#461 06 lms-0606-003 /
+Đâu là phát biểu đúng về nút quyết định trong biểu đồ hoạt động UML2?
+*A Giúp phân nhánh các luồng sự kiện tuỳ theo một giá trị cụ thể của các ràng buộc tại nút quyết định
+*B Một nút quyết định cũng chính là một nút hoạt động của biểu đồ hoạt động tại đó có điều kiện cần phải kiểm chứng
+ C Giúp biểu diễn các luồng khác nhau của 1 sự kiện cụ thể
+ D Mỗi nút quyết định chỉ có thể biểu diễn với 1 ràng buộc hoặc điều kiện để kiểm chứng
+#462 06 lms-0605-003 
+Đâu là phát biểu đúng về quan hệ association giữa một actor và usecase trong biểu đồ UML?
+ A Đôi khi được biểu diễn bằng một đường nét đứt
+ B Quan hệ này có thể có chiều, thể hiện chiều phụ thuộc của actor vào usecase
+*C Quan hệ này có thể có định lượng (cardinalities) thể hiện số lượng actor có thể tham gia vào usecase - định lượng này được ghi chú ở phía đầu của actor
+#463 06 lms-0607-002 
+Đâu là quan hệ đúng trong biểu đồ ca sử dụng của UML2?
+ A Quan hệ liên kết giữa các ca sử dụng
+ B Quan hệ bao gồm giữa tác nhân và ca sử dụng
+*C Quan hệ liên kết giữa một hoặc nhiều tác nhân với ca sử dụng
+ D Quan hệ kế thừa giữa tác nhân và ca sử dụng
+#464 07 q100-p2-010 
+Biểu đồ dịch chuyển trạng thái:
+ A Đưa ra hình ảnh về các đối tượng dữ liệu
+ B Đưa ra hình ảnh chức năng biến đổi luồng dữ liệu
+ C Chỉ ra hình ảnh dữ liệu được biến đổi như thế nào bởi hệ thống
+*D Chỉ ra những tương tác của hệ thống đối với sự kiện bên ngoài
+#465 07 q100-p1-059 ?
+Biểu đồ Lớp UML nào sau đây mô hình hóa chính xác nhất cho phát biểu: "A Person keeps animals as pets. An animal as a single person as its owner".
+ A Option 3
+ B Option 4
+ C Option 2
+ D Option 1
+#466 07 lms-0706-004 
+Báo cáo về nhu cầu của từng nhóm người dùng liên quan đến các khía cạnh nhận thức, sinh lý, xã hội là một thành phần của:
+ A Bản mô tả bối cảnh sử dụng
+*B Báo cáo về nhu cầu người dùng
+ C Hồ sơ người dùng
+ D Bản mô tả yêu cầu xuất phát từ nhu cầu của người dùng và bối cảnh sử dụng
+#467 07 q100-p1-054 
+Cho biết ký hiệu trong hình biểu diễn cho quan hệ nào?
+ A Association (kết hợp)
+*B Aggregation (kết tập)
+ C Composition (hợp thành)
+ D Generalization (tổng quát hóa)
+#468 07 lms-0708-004 [HÌNH lms-0708-p003-01] 
+Cho bố cục màn hình như sau. Vùng nào trên màn hình dễ tìm thấy thông tin nhất và dễ truy cập nhất?
+ A 4, 5, 6
+ B 1, 2, 3
+ C 2, 5, 8
+*D 5
+#469 07 lms-pr05-004 
+Các biểu đồ nào của UML thể hiện góc nhìn tĩnh (static view) của hệ thống?
+ A Biểu đồ ca sử dụng
+*B Biểu đồ lớp và biểu đồ triển khai
+ C Biểu đồ cộng tác
+ D Biểu đồ máy hữu hạn
+#470 07 exam20221m-023 [HÌNH exam20221-mock-p013] ?
+Các kết quả trong giai đoạn thiết kế biểu diễn một bức tranh hoàn chỉnh của phần mềm, bao gồm:
+ A Giao diện
+ B Kiến trúc
+ C Tất cả các đáp án
+ D Dữ liệu
+#471 07 lms-ch07-end-009 [HÌNH lms-ch07-end-p006-01] 
+Các minh họa (mockup) của 3 màn hình trong một ứng dụng sau mắc phải lỗi thiết kế giao diện nào?
+ A Quá nhiều ghi nhớ
+ B Không có hướng dẫn / giúp đỡ
+ C Đáp ứng kém
+*D Thiếu nhất quán
+#472 07 lms-pr07-002 
+Các thành phần của một sơ đồ thực thể - quan hệ (ER diagram)?
+ A Bảng, dòng, cột
+ B Tài liệu, chỉ mục (index), tập hợp
+ C Đối tượng, trạng thái, thao tác
+*D Tập thực thể, thuộc tính, quan hệ
+#473 07 lms-ch07-end-016 
+Các yếu tố thiết kế mức thành phần?
+ A Giao diện cho phép truy cập vào tất cả các hoạt động (hành vi) của thành phần
+*B Tất cả các lựa chọn còn lại
+ C Chi tiết thuật toán xử lý
+ D Cấu trúc dữ liệu
+#474 07 q100-p1-020 
+Cách viết chú thích nào sau đây là phù hợp?
+ A Chú thích cho từng câu lệnh đơn trong chương trình
+ B Chú thích mô tả phân công nhiệm vụ của người lập trình viên
+*C Chú thích ở đầu các module / hàm, mô tả mục đích, chức năng của module, tham số, giá trị trả về
+ D Chú thích cho tất cả các biến khai báo trong chương trình
+#475 07 lms-0707-003 
+Cô A. cần thiết kế một cửa sổ thông báo có kích thước tuân thủ tỉ lệ vàng. Tỉ lệ kích thước của cửa số đó là:
+ A (1:1.732)
+ B (1:2)
+*C (1:1.618)
+ D (1:1)
+#476 07 lms-ch07-end-007 [HÌNH lms-ch07-end-p005-01,lms-ch07-end-p005-02] 
+Giả sử bạn cần thiết kế một hệ thống quản lý tệp tin đơn giản. Hai thành phần chính cần quản lý trong thiết kế là các tập tin và thư mục. Thư mục có thể chứa 0 hoặc nhiều tập tin hoặc thư mục con khác. Các thư mục và tệp tin cần được xử lý một cách thống nhất, ví dụ: cả hai đều có tên và cung cấp các thao tác để truyền nội dung vào (streamIn) và ra (streamOut) cũng như liệt kê các phần tử con (listChildren). Lựa chọn nào là thiết kế phù hơp với mô tả trên?
+*A 
+ B c. d.
+#477 07 lms-0704-005 [HÌNH lms-0704-p003-01] 
+Hai lớp B và C có quan hệ như trong hình minh họa. Phát biểu nào là đúng về mối quan hệ giữa hai lớp này?
+ A Khi lớp B bị hủy, lớp C được tham chiếu cũng bị hủy
+ B Khi một đối tượng của lớp B bị hủy, các đối tượng được tham chiếu của lớp C cũng bị hủy
+*C Một đối tượng của lớp B chứa các tham chiếu đến hai đối tượng của lớp C
+ D Lớp B chứa một tham chiếu đến hai lớp kiểu C
+#478 07 maianh-s002 [HÌNH maianh-slide-p033] 
+How do you model the following situation with a UML2 use case diagram: A mother cooks dinner together with her daughter. In the course of that, the mother also always has to mix the cocktails.
+ A [Diagram A] Actors 'daughter' and 'mother' both associate with 'cook dinner'. Dashed arrow labeled «include» from 'cook dinner' pointing to 'mix cocktails'. No direct association between 'mother' and 'mix cocktails'.
+ B [Diagram B] Actors 'mother' and 'daughter' both generalize (hollow triangle arrow) to '{abstract} both'. '{abstract} both' associates with 'cook dinner' with multiplicity '2'. Dashed arrow labeled «include» from 'cook dinner' pointing to 'mix cocktails'.
+ C [Diagram C] Actors 'mother' and 'daughter' both generalize to '{abstract} both', which associates with 'mix cocktails'. Both 'mother' and 'daughter' also associate directly with 'cook dinner'. Dashed arrow labeled «include» from 'cook dinner' pointing up to 'mix cocktails'.
+*D [Diagram D] Actors 'daughter' and 'mother' both associate with 'cook dinner', and 'mother' also has a direct association to 'mix cocktails'. Dashed arrow labeled «include» from 'cook dinner' pointing down to 'mix cocktails'.
+#479 07 maianh-s004 [HÌNH maianh-slide-p035] 
+How do you model the following situation with a UML2 use case diagram: A teacher is conducting an interview with a student. In the course of that, the teacher always has to grade the student.
+ A [Diagram A] Actors 'student' and 'teacher' both associate with 'conduct interview'; 'teacher' also associates with 'grade'. Dashed arrow labeled «extend» from 'conduct interview' pointing down to 'grade'.
+ B [Diagram B] Actors 'student' and 'teacher' both associate with 'conduct interview'; 'teacher' also associates with 'grade'. Solid directed arrow (open V-shaped arrowhead, no stereotype) from 'conduct interview' pointing down to 'grade'.
+*C [Diagram C] Actors 'student' and 'teacher' both associate with 'conduct interview'; 'teacher' also associates with 'grade'. Dashed arrow labeled «include» from 'conduct interview' pointing down to 'grade'.
+ D [Diagram D] Actors 'student' and 'teacher' both associate with 'conduct interview'; 'teacher' also associates with 'grade'. Solid generalization line with hollow triangle arrowhead from 'grade' pointing up to 'conduct interview'.
+#480 07 lms-ch07-end-020 
+Hoàn chỉnh phát biểu sau: ”... là cách biểu diễn tốt để mô tả hành vi của một số đối tượng. Nó rất tốt để mô tả hành vi liên quan đến một số đối tượng hợp tác với nhau không cần biểu diễn rõ trình tự thời gian”
+ A Biểu đồ trạng thái (state diagram)
+*B Biểu đồ giao tiếp (communication diagram)
+ C Biểu đồ trình tự (sequence diagram)
+ D Biểu đồ hoạt động (activity diagram)

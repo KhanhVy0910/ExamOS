@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0.0",
+  "subject": "ktpm",
+  "banks": [
+    {
+      "name": "lms-quizzes",
+      "file": "questions/lms-quizzes.json",
+      "entries": 428,
+      "verified_answers": 371,
+      "with_images": 103,
+      "description": "59 file PDF quiz LMS (Chương 3–9 & Pr01–Pr12, gồm quizktchuong4.pdf scan) + 38 ảnh câu hỏi LMS tuần 1–2."
+    },
+    {
+      "name": "quiz-collections",
+      "file": "questions/quiz-collections.json",
+      "entries": 275,
+      "verified_answers": 129,
+      "with_images": 49,
+      "description": "Quiz 100 câu (Phần 1 20231: 100/100 + Phần 2 OCR: 96 câu) và Quiz cô Mai Anh (3 phần: Forms + Google Forms + 31 slide)."
+    },
+    {
+      "name": "past-exams",
+      "file": "questions/past-exams.json",
+      "entries": 83,
+      "verified_answers": 2,
+      "with_images": 53,
+      "description": "Toàn bộ đề thi 20191, 20211, 20221 (chính + thi thử), 20231 giữa kỳ, 20231/20232 tự luận cuối kỳ + lời giải DOCX."
+    },
+    {
+      "name": "exercise-bank",
+      "file": "questions/exercise-bank.json",
+      "entries": 8,
+      "verified_answers": 8,
+      "with_images": 5,
+      "description": "8 chương bài tập thực hành từ 08. Bo Bai Tap.pdf (tr. 9–110) kèm 15 trang sơ đồ mẫu."
+    }
+  ],
+  "totals": {
+    "total_entries": 794,
+    "total_verified_answers": 510,
+    "total_entries_with_images": 210
+  }
+}

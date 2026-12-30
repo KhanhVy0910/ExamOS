@@ -1,0 +1,96 @@
+@doc cn-lab
+Q|L1.1|11|2|Môi trường truyền dẫn
+Lab 1 – Reflection: Which part of making cables did you find the most difficult?
+note=Câu hỏi cảm nhận cá nhân sau khi bấm cáp, không có đáp án chung. Các lỗi thường gặp tài liệu nêu (trang 10): dây quá dài, vỏ cáp không nằm trong đầu nối, dây không chạm tới cuối đầu nối.
+Q|L1.2|11|2|Môi trường truyền dẫn
+Lab 1 – Reflection: Why do you have to learn how to make a cable if you can easily buy pre-made cables?
+src=derived
+exp=Để có cáp đúng độ dài cần dùng, sửa được cáp hỏng tại chỗ, tiết kiệm chi phí khi đi dây nhiều, và hiểu chuẩn EIA/TIA-568A/B để phân biệt cáp thẳng với cáp chéo.
+Q|L2|18,19,20|3|Chuyển mạch LAN
+Lab 2 – Report: PC1 (192.168.1.2/24), PC2 (192.168.1.3/24), PC3 (192.168.254.2/24), PC4 (172.168.1.5/16) cùng nối vào một switch. Quan sát bảng địa chỉ MAC của switch (`sh mac address-table interface Fa0/1`) trước và sau khi: 1. PC1 ping PC2; 2. PC2 ping PC3; 3. PC3 ping PC4.
+fig=18:0,.5,1,1
+src=derived
+exp=Phần thiết bị đo được phải lấy từ buổi thực hành. Về nguyên lý: 1) PC1 và PC2 cùng mạng 192.168.1.0/24 nên ARP và ping thành công; switch học MAC của PC1 và PC2 ở hai cổng tương ứng. 2) PC2 (192.168.1.0/24) và PC3 (192.168.254.0/24) khác mạng, không có router nên ping thất bại. 3) PC3 và PC4 khác mạng nên cũng thất bại. Switch học MAC nguồn từ mọi khung nó nhận được, kể cả ARP quảng bá, không phụ thuộc ping có thành công hay không. Bài giảng: cn-lec-ch04 tr. 152–154.
+Q|L3.1|25,26,31|4|Địa chỉ IP
+Lab 3 – Question 1: Assign appropriate IP addresses to sg-workstation, hn-workstation, and router interfaces (Hanoi-eth0, Saigon-eth1). IP ranges: Saigon 10.1.0.0, mask 255.255.0.0; Hanoi 10.2.0.0, mask 255.255.0.0.
+fig=25:0,.18,1,.95
+ans=Ví dụ: hn-workstation 10.2.0.10, router Hanoi-eth0 10.2.0.1; sg-workstation 10.1.0.10, router Saigon-eth1 10.1.0.1; tất cả mặt nạ 255.255.0.0|src=derived
+exp=Trạm và cổng router nối cùng một switch phải cùng mạng con. Các địa chỉ này khớp kết quả traceroute mẫu ở trang 30 (10.1.0.1, 10.2.0.10).
+Q|L3.2|26,27,31|4|Cấu hình địa chỉ IP
+Lab 3 – Question 2: Use ifconfig to activate and assign IPs to interfaces as per your IP plan (Hà nội workstation, Sài gòn workstation).
+ans=hn-workstation: `sudo ifconfig eth0 10.2.0.10 netmask 255.255.0.0 up`; sg-workstation: `sudo ifconfig eth0 10.1.0.10 netmask 255.255.0.0 up`|src=derived
+exp=Cú pháp theo trang 23. Tên cổng (eth0) phải thay bằng tên thật trên máy.
+Q|L3.3|27,31|4|Cấu hình địa chỉ IP
+Lab 3 – Question 3: Use commands to set IP addresses on the router interfaces (Hà nội router, Sài gòn router).
+ans=Hanoi: `ip/address/add address=10.2.0.1/16 interface=<cổng nối LAN>`; Saigon: `ip/address/add address=10.1.0.1/16 interface=<cổng nối LAN>`|src=derived
+exp=Cú pháp router Mikrotik theo trang 24. Nếu router là máy Linux thì dùng ifconfig như câu 2.
+Q|L3.4|27,31|4|Bảng định tuyến
+Lab 3 – Question 4: Verify routing rules on workstations using route -n. What is the result?
+ans=Ví dụ trên hn-workstation: đích 10.2.0.0, gateway 0.0.0.0, genmask 255.255.0.0, iface eth0|src=derived
+exp=Luật tới mạng nối trực tiếp được tự thêm khi kích hoạt cổng. Trên sg-workstation là 10.1.0.0/16.
+Q|L3.5|27|4|ICMP
+Lab 3 – Question 5: Use ping to test if each workstation can reach its own router.
+ans=hn-workstation: `ping 10.2.0.1`; sg-workstation: `ping 10.1.0.1`; cả hai phải nhận được trả lời|src=derived
+exp=Ping dùng thông điệp ICMP Echo Request/Reply (cn-lec-ch04 tr. 145–147). Phần này yêu cầu trình diễn.
+Q|L3.6|28,32|4|Địa chỉ IP
+Lab 3 – Question 6: Choose IPs for router interfaces on the leased line (Hanoi-eth1, Saigon-eth0).
+fig=28:0,.08,1,.42
+ans=Ví dụ: Hanoi-eth1 10.10.0.2, Saigon-eth0 10.10.0.1, mặt nạ 255.255.255.0|src=derived
+exp=Hai đầu đường thuê riêng dùng địa chỉ tùy ý miễn cùng một mạng, và mạng đó khác hai mạng LAN. 10.10.0.2 xuất hiện trong traceroute mẫu ở trang 30.
+Q|L3.7|28,29,32|4|Cấu hình địa chỉ IP
+Lab 3 – Question 7: Write down the commands to set these IPs on router's interfaces that connect to the leased line.
+ans=Hanoi: `ip/address/add address=10.10.0.2/24 interface=<cổng leased line>`; Saigon: `ip/address/add address=10.10.0.1/24 interface=<cổng leased line>`|src=derived
+Q|L3.8|29,32|4|Định tuyến tĩnh
+Lab 3 – Question 8: Add a route on the Hanoi router to reach Saigon LAN. Add a route on the Saigon router to reach Hanoi LAN.
+ans=Hanoi: `ip/route/add dst-address=10.1.0.0/16 gateway=10.10.0.1`; Saigon: `ip/route/add dst-address=10.2.0.0/16 gateway=10.10.0.2`|src=derived
+exp=Next hop là địa chỉ của router bên kia trên đường thuê riêng.
+Q|L3.9|29,30,32|4|Định tuyến tĩnh
+Lab 3 – Question 9: Set routing rules on workstations: command on hn-workstation to add route to LAN Saigon or default route; command on sg-workstation to add route to LAN Hanoi or default route.
+ans=hn-workstation: `sudo route add -net 10.1.0.0 netmask 255.255.0.0 gw 10.2.0.1` hoặc `sudo route add default gw 10.2.0.1`; sg-workstation: `sudo route add -net 10.2.0.0 netmask 255.255.0.0 gw 10.1.0.1` hoặc `sudo route add default gw 10.1.0.1`|src=derived
+exp=Cú pháp theo trang 23. Gateway là cổng router nằm trong chính LAN của trạm.
+Q|L4.1|42|6|DNS
+Lab 4 – Question 1: Trong thông điệp DNS Query cho tên miền của website, xác định: số thứ tự gói, giao thức tầng giao vận, địa chỉ IP nguồn, cổng nguồn, địa chỉ IP đích, cổng đích (ứng với dịch vụ nào?), Transaction ID, kiểu truy vấn (Type).
+fig=42:0,.28,1,.52
+ans=Giao thức UDP; IP đích là máy chủ DNS đã cấu hình; cổng đích 53 (dịch vụ DNS); cổng nguồn do hệ điều hành cấp ngẫu nhiên; kiểu truy vấn A (IPv4) hoặc AAAA (IPv6)|src=derived
+exp=Các giá trị còn lại lấy từ tệp Wireshark của từng người. Bài giảng: cn-lec-ch06 tr. 20–33.
+Q|L4.2|43|6|DNS
+Lab 4 – Question 2: Trong thông điệp DNS Response trả lời truy vấn ở câu 1, xác định các thông tin tương tự cùng tên miền được hỏi và địa chỉ IP. Which IP address is the domain nct.soict.hust.edu.vn resolved to?
+src=derived
+exp=Địa chỉ và cổng nguồn/đích đảo ngược so với truy vấn (cổng nguồn 53), Transaction ID giống hệt truy vấn để ghép cặp hỏi–đáp. Địa chỉ IP nằm trong phần Answers, bản ghi kiểu A; giá trị phụ thuộc thời điểm đo.
+Q|L4.3|43|6|DNS
+Lab 4 – Question 3:
+- Which transport layer protocol does the DNS resolution service use to transmit its messages?
+- Before performing the domain name query, do the parties establish a connection?
+- After sending a DNS message, can each party confirm successful receipt by the other?
+- Why, in addition to the query for nct.soict.hust.edu.vn triggered by accessing http://nct.soict.hust.edu.vn/mmt/lab05/, are there queries for other domain names?
+ans=UDP; không thiết lập kết nối; không xác nhận ở tầng giao vận; vì trang web nhúng đối tượng nằm trên máy chủ khác|src=derived
+exp=UDP là không kết nối, không có báo nhận. Bên hỏi chỉ biết truy vấn tới nơi khi nhận được DNS Response; bên trả lời không biết response có tới hay không. Trình duyệt phải phân giải thêm tên miền của các ảnh, script, CSS nhúng; ngoài ra trình duyệt và hệ điều hành cũng tự gửi truy vấn nền.
+Q|L4.4|44|6|HTTP
+Lab 4 – Question 4: How many HTTP Request messages were sent? List No., Method, Requested object of each request and No., Response Code, Description of each response. Among the HTTP Request messages, are there any sent consecutively without waiting for a response from the server? If so, why does the browser on the workstation behave this way?
+fig=44:0,.08,1,.4
+src=derived
+exp=Số thông điệp lấy từ tệp đo. Nếu có các request gửi liên tiếp thì do trình duyệt tải song song nhiều đối tượng nhúng: mở nhiều kết nối TCP cùng lúc, hoặc dùng pipeline của HTTP/1.1, nhằm giảm thời gian tải trang. Bài giảng: cn-lec-ch06 tr. 45–48.
+Q|L4.5|44,45|6|HTTP
+Lab 4 – Question 5: Với HTTP Request đầu tiên gửi tới máy chủ web, cho biết: giao thức tầng giao vận, cổng đích, phiên bản HTTP; giải thích ý nghĩa và giá trị các tiêu đề Host, Connection.
+ans=TCP; cổng 80; HTTP/1.1; Host: nct.soict.hust.edu.vn; Connection: thường là keep-alive|src=derived
+exp=Host cho biết tên miền được truy cập, cần thiết khi một máy chủ chứa nhiều website. Connection: keep-alive yêu cầu giữ kết nối TCP sau phản hồi để dùng lại cho các request sau; close thì đóng. Bài giảng: cn-lec-ch06 tr. 40–47.
+Q|L4.6|45|6|HTTP
+Lab 4 – Question 6: Với HTTP Response tương ứng, cho biết phiên bản HTTP; ý nghĩa và giá trị các tiêu đề Accept-Ranges, Content-Length, Keep-Alive, Connection, Content-Type. Which TCP packet sequence numbers encapsulate this message? After this message is sent, is the TCP connection maintained?
+src=derived
+exp=Accept-Ranges: máy chủ cho phép tải từng phần (thường là bytes). Content-Length: kích thước phần thân tính theo byte. Keep-Alive: tham số giữ kết nối (timeout, max). Connection: keep-alive hoặc close. Content-Type: kiểu dữ liệu của thân, ví dụ text/html. Các gói TCP chứa thông điệp xem ở dòng "Reassembled TCP Segments" của Wireshark. Kết nối được giữ nếu Connection là keep-alive.
+Q|L4.7|45|6|HTTP
+Lab 4 – Question 7: Besides exchanging data with the website nct.soict.hust.edu.vn, which other website's domain name does the workstation send HTTP Request messages to? Why are these messages sent? Examine the headers of the above HTTP Request message and provide the value of the Referer header. What is the meaning of this header?
+src=derived
+exp=Tên miền cụ thể xem trong tệp đo. Lý do: mã HTML trả về tham chiếu tới đối tượng nằm trên website khác nên trình duyệt phải gửi request tới đó. Referer chứa URL của trang đã dẫn tới request này, ở đây là http://nct.soict.hust.edu.vn/mmt/lab05/.
+Q|L4.8|46|5|TCP
+Lab 4 – Question 8: Before the first HTTP message is sent to the server nct.soict.hust.edu.vn, did the workstation and server perform a TCP connection establishment process? Describe the packets exchanged by both parties during this process (IP, port, flags in binary, set flags, sequence number, ACK number, payload length).
+ans=Có, bắt tay ba bước: SYN → SYN+ACK → ACK|src=derived
+exp=Bên khởi tạo là trạm (cổng ngẫu nhiên), bên đáp là máy chủ (cổng 80). Gói 1: cờ SYN, seq = x, không tải. Gói 2: SYN, ACK, seq = y, ack = x+1, không tải. Gói 3: ACK, seq = x+1, ack = y+1. Cờ dạng nhị phân 6 bit thấp (URG ACK PSH RST SYN FIN): 000010, 010010, 010000. Wireshark hiển thị số tương đối 0/1. Bài giảng: cn-lec-ch05 tr. 38–40.
+Q|L4.9|47|5|TCP
+Lab 4 – Question 9: Với một gói TCP chứa HTTP Request ở câu 5, xác định số gói, địa chỉ và cổng nguồn/đích, Sequence Number, ACK Number, kích thước tiêu đề, kích thước dữ liệu, các cờ. Are the address parameters of this packet consistent with those in the connection establishment process? Was this packet successfully delivered? Find the acknowledgment packet to prove it. Which observed information proves the transmission was successful?
+ans=Trùng với các tham số khi thiết lập kết nối; bằng chứng là gói từ máy chủ có cờ ACK và ACK Number = Sequence Number + kích thước dữ liệu của gói đã gửi|src=derived
+exp=Gói báo nhận có địa chỉ và cổng nguồn/đích đảo ngược. ACK Number là số thứ tự byte kế tiếp mà bên nhận chờ; giá trị lớn hơn hoặc bằng seq + kích thước dữ liệu nghĩa là toàn bộ dữ liệu đã tới. Bài giảng: cn-lec-ch05 tr. 38–45.
+Q|L4.10|47,48|5|TCP
+Lab 4 – Question 10: Identify the packets used to terminate the connection observed in Question 8. For each packet provide: No., flags field in binary, set flags, sequence number, ACK number, payload length.
+src=derived
+exp=Thông thường gồm: bên A gửi FIN (kèm ACK), bên B trả ACK, bên B gửi FIN (kèm ACK), bên A trả ACK. ACK Number = Sequence Number của gói FIN + 1 vì cờ FIN chiếm một số thứ tự. Hai gói giữa có thể gộp làm một; kết nối cũng có thể bị ngắt bằng cờ RST. Bài giảng: cn-lec-ch05 tr. 46–47.

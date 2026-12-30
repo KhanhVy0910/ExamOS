@@ -1,0 +1,262 @@
+@q is-exam-gk20242-p1:01
+ref=is-lec-b01:19
+why=Bí mật là tài nguyên chỉ được tiếp cận bởi bên được ủy quyền; sẵn sàng là tài nguyên dùng được khi có yêu cầu. Áp vào ngân hàng: chặn người lạ xem tài khoản, và khách giao dịch được khi cần.
+B=Đảo ngược hai khái niệm: luôn khả dụng là sẵn sàng, bảo vệ dữ liệu khỏi người lạ là bí mật.
+C=Bí mật chỉ từ chối truy cập không được ủy quyền, không phải mọi truy cập; sẵn sàng cũng không có nghĩa là truy cập không giới hạn.
+D=Xác thực danh tính là Authenticity trong mô hình AAA, không phải mục tiêu của hai tính chất này.
+@q is-exam-gk20242-p1:02
+ans=C
+ref=is-lec-b01:19-20
+why=Xác thực chỉ khẳng định danh tính chủ thể. Thiếu bí mật thì nội dung truyền đi không được che giấu nên người nghe lén đọc được.
+A=Đề nói hệ thống đã đạt tính xác thực nên không thể thiếu xác thực danh tính.
+B=Thiếu bí mật không làm hệ thống tự từ chối giao dịch; giao dịch vẫn chạy nhưng lộ nội dung.
+D=Xác thực không tự sinh ra mã hóa; không có cơ chế bí mật thì nội dung ở dạng rõ.
+@q is-exam-gk20242-p1:03
+ref=is-lec-b02:60
+why=Bài giảng khuyên chỉ dùng thuật toán chuẩn và thư viện được phê chuẩn (có OpenSSL): mã đã qua kiểm chứng rộng rãi, còn mã tự viết dễ có lỗi cài đặt.
+B=Cùng thuật toán nhưng cài đặt khác nhau thì độ an toàn khác nhau; mã tự viết thiếu kiểm tra.
+C=Giấu cách hoạt động không tạo ra an toàn, trái với nguyên lý Kerckhoffs.
+D=OpenSSL được tối ưu, thường nhanh hơn mã tự viết; tốc độ cũng không làm giảm độ bảo mật.
+@q is-exam-gk20242-p1:04
+ref=is-lec-b02:24-27;is-lec-b02:5
+why=Mật mã học thiết kế hệ mật, thám mã tìm cách phá. Các mô hình tấn công (COA, KPA, CPA, CCA) chính là thước đo để kiểm chứng và cải tiến hệ mật.
+A=Kết quả thám mã chỉ ra điểm yếu để sửa, nên có giúp cải thiện.
+B=Hầu hết hệ mật thực tế chỉ an toàn theo tính toán, không tuyệt đối, nên vẫn cần thám mã để đánh giá.
+D=Mật mã học nhằm bảo vệ thông tin, không nhằm phá hệ thống.
+@q is-exam-gk20242-p1:05
+ans=D
+ref=is-lec-b02:9;is-lec-b02:31-34
+why=Vigenère thay thế trên nhiều bảng chữ cái: cùng một ký tự rõ cho nhiều ký tự mã nên tần suất bị xáo trộn. Caesar chỉ dịch một lượng cố định, giữ nguyên hình dạng tần suất nên dễ phân tích, lại chỉ có 25 khóa.
+A=Cùng là thay thế nhưng một bên đơn bảng, một bên đa bảng nên độ an toàn khác nhau.
+B=Ngược lại: khóa Caesar chỉ là một số, khóa Vigenère là cả một từ khóa.
+C=Dùng nhiều bảng chữ cái làm mã khó phá hơn; câu này cũng mâu thuẫn với đề bài.
+@q is-exam-gk20242-p1:06
+ref=is-lec-b02:56
+why=RSA thuần là hàm xác định. OAEP thêm khối đệm và giá trị ngẫu nhiên trước khi mã hóa, bài giảng nêu rõ là chống được tấn công CCA.
+B=An toàn đến từ phần đệm ngẫu nhiên; khóa ngắn làm yếu đi.
+C=RSA thuần mã cùng bản tin luôn ra cùng bản mã nên yếu hơn.
+D=Thiếu đệm chính là điểm yếu của RSA thuần.
+@q is-exam-gk20242-p1:07
+ref=is-lec-b03:12
+why=Tripwire tính MAC của tệp lúc cài đặt rồi lúc khởi động tính lại và so sánh ngay trên máy, nên không cần gửi tệp qua mạng.
+A=Trái với đề bài và với cách Tripwire hoạt động.
+C=Giá trị MAC được lưu và kiểm tra tại máy, không gửi qua mạng.
+D=Số tệp nhiều hay ít không giải thích vì sao không cần truyền bản tin.
+@q is-exam-gk20242-p1:08
+ref=is-lec-b03:6;is-lec-b03:25-26
+why=Phát lại: gửi lại nguyên bản tin đã được chứng thực ở phiên trước. Thay thế: chặn thông điệp, sửa nội dung rồi chuyển tiếp.
+B=Bản tin phát lại đúng là do người gửi thật tạo ra nên kiểm tra danh tính vẫn cho qua.
+C=Ngược lại: MAC phát hiện được sửa đổi, còn không chống được phát lại.
+D=Bản tin hợp lệ không tự bị từ chối; cần nonce hoặc tem thời gian.
+@q is-exam-gk20242-p1:09
+ans=A
+ref=is-lec-b04:33-34
+why=Giao thức 3.2 bắt mỗi bên gửi bản mã làm hai phần, chỉ gửi phần sau khi đã nhận phần của bên kia. Kẻ đứng giữa chưa có đủ bản mã thì không giải mã để mã lại bằng khóa khác được, nên việc tráo khóa bị lộ khi kiểm tra f(N1), g(N2).
+B=3.2 khác 3.1 ở bước chia đôi bản tin, chính bước này giúp phát hiện.
+C=Giao thức 3.2 không dùng thêm hàm băm mạnh hơn.
+D=Giao thức 3.2 là phân phối không tập trung, chỉ có A và B, không có KDC.
+@q is-exam-gk20242-p1:10
+ref=is-lec-b04:60
+why=Bài giảng khuyên làm chậm thông báo lỗi và không nêu nguyên nhân cụ thể. Nếu báo lỗi ngay, kẻ tấn công gửi nhiều bản tin thử và suy ra thông tin từ phản hồi.
+A=Thông báo lỗi làm lộ thông tin về quá trình giải mã, dù thuật toán mã hóa không đổi.
+C=Giao thức không có khả năng tự sửa lỗi.
+D=Lỗi và thời điểm báo lỗi là kênh rò rỉ thông tin nên có liên quan đến bảo mật.
+@q is-exam-gk20242-p1:11
+ref=is-lec-b04:26
+why=Giao thức Denning dựa vào nhãn thời gian T để biết bản tin còn mới. Đồng hồ lệch thì bản tin cũ có thể vẫn được coi là mới, mở đường cho phát lại.
+B=Chỉ các bản tin bị coi là quá hạn mới bị từ chối, không phải mọi bản tin.
+C=Mã hóa có xác thực chứng minh nguồn gốc, không chứng minh tính mới khi đồng hồ sai.
+D=Giao thức không có cơ chế tự chuyển; dùng nonce là giao thức khác (Needham-Schroeder).
+@q is-exam-gk20242-p1:12
+ref=is-lec-b04:36;is-lec-b04:40-41
+why=Hai bên chỉ tin khóa công khai của nhau vì PKA hoặc CA đã ký. Lộ khóa cá nhân của bên thứ ba thì kẻ tấn công ký được khóa giả trong cả hai giao thức.
+A=Chứng thư số do CA ký; CA bị chiếm thì chứng thư giả vẫn qua được kiểm tra.
+B=Giao thức 4.1 cũng hỏng theo cách tương tự nên không thể nói riêng 4.3 kém hơn.
+D=Không có cơ chế tự chuyển giữa hai giao thức.
+@q is-exam-gk20242-p1:13
+ref=is-lec-b04:26
+why=KDC đặt nhãn thời gian T vào các bản tin chứa kS; A và B giải mã rồi kiểm tra T nên bản tin chứa khóa phiên cũ bị phát hiện.
+A=Xác thực hai chiều chỉ làm một lần ở bước 5–6, không liên tục.
+B=Giao thức vẫn dùng nonce N1 ở bước 5–6.
+D=Dữ liệu vẫn được mã bằng khóa phiên kS; khóa dài hạn chỉ để nhận kS.
+@q is-exam-gk20242-p1:14
+ans=A
+ref=is-lec-b04:53-54;is-lec-b04:56-57
+why=Trong kiến trúc phân cấp mọi chuỗi xác thực bắt đầu từ Root CA, nên bài giảng yêu cầu Root CA phải an toàn tuyệt đối. Đơn CA chỉ có một CA. Mất nút gốc hoặc CA duy nhất đều làm mất toàn bộ niềm tin.
+B=Không có cơ chế tự động thay Root CA; phải phân phối lại chứng thư gốc.
+C=Đơn CA mất CA duy nhất cũng là mất toàn bộ, không phải một phần.
+D=CA con còn an toàn cũng không cứu được: kẻ giữ khóa Root CA tự ký ra CA con giả hợp lệ. Nhận xét này chỉ đúng khi CA bị chiếm là một CA con.
+@q is-exam-gk20242-p1:15
+ref=is-lec-b04:48-49
+why=Chứng thư giả mạo là chứng thư không do CA ký hoặc đã bị sửa. Bài giảng ghi rõ kiểm tra chữ ký để đảm bảo chứng thư không bị sửa đổi, làm giả.
+A=Bên sử dụng phải tự kiểm tra; CA không theo dõi từng lần dùng chứng thư.
+C=Trạng thái thu hồi cho biết chứng thư thật còn hiệu lực hay không, không cho biết chứng thư có bị làm giả.
+D=Hai bước có mục đích khác nhau và phải làm cả hai.
+@q is-exam-gk20242-p1:16
+ref=is-lec-b04:53-54;is-lec-b04:56
+why=Phân cấp cho phép nhiều cấp CA, mỗi CA chứng thực cấp dưới nên dễ mở rộng; đơn CA chỉ có một CA và không mở rộng được.
+A=Mỗi mắt xích trong chuỗi đều phải kiểm tra chữ ký số.
+C=Với hệ thống lớn, một CA sẽ quá tải nên hiệu quả không giống nhau.
+D=Ngược lại: chuỗi phải kiểm tra nhiều chứng thư nên phức tạp hơn.
+@q is-exam-gk20242-p1:17
+ref=is-lec-b02:44;is-lec-b02:42;is-lec-b02:46
+why=CTR mã các giá trị đếm độc lập nhau nên mọi khối tính song song được.
+A=OFB: luồng khóa khối sau tính từ đầu ra khối trước nên phải tuần tự.
+C=CFB: khối sau cần bản mã khối trước nên mã hóa tuần tự (chỉ giải mã song song được).
+D=CBC: mỗi khối rõ XOR với bản mã khối trước nên mã hóa tuần tự.
+@q is-exam-gk20242-p1:18
+ans=B
+ref=is-lec-b02:44;is-lec-b02:41-42
+why=CTR mã hóa bộ đếm thành luồng khóa rồi XOR luồng này với bản rõ, giống mật mã dòng.
+A=ECB đưa thẳng bản rõ vào hàm mã khối, không có luồng khóa.
+C=CBC XOR bản rõ với bản mã khối trước rồi mới mã hóa, đầu ra của hàm mã chính là bản mã.
+D=CFB cũng XOR đầu ra hàm mã với bản rõ, nhưng giá trị đó phụ thuộc bản mã trước đó, không phải luồng khóa sinh độc lập. Trong bốn phương án CTR khớp nhất.
+@q is-exam-gk20242-p1:19
+ref=is-lec-b02:41-42;is-lec-b02:59
+why=ECB mã từng khối độc lập với cùng khóa, khối rõ giống nhau cho khối mã giống nhau nên lộ mẫu (ví dụ ảnh mã ECB trong bài giảng).
+A=ECB nhanh và chạy song song được.
+B=Đệm của ECB giống CBC, không phức tạp hơn.
+C=Mỗi khối chỉ một lần mã, không tốn hơn chế độ khác.
+@q is-exam-gk20242-p1:20
+ref=is-lec-b02:41;is-lec-b02:59
+why=ECB không móc nối các khối nên lỗi hay thay đổi ở một khối không lan sang khối khác; đây cũng là chế độ bài giảng xếp vào nhóm sai lầm khi sử dụng.
+A=OFB cũng không lan lỗi nhưng vẫn là chế độ dùng được, không thuộc loại bị khuyến cáo tránh.
+B=CFB có lan lỗi sang khối kế tiếp.
+D=CBC có móc xích, lỗi một khối mã ảnh hưởng hai khối rõ.
+@q is-exam-gk20242-p1:21
+ref=is-lec-b02:9;is-lec-b02:30
+why=Với mã đa bảng, trước hết dùng các cụm lặp lại để đoán độ dài khóa, rồi chia bản mã thành các nhóm cùng ký tự khóa. Mỗi nhóm là một mã đơn bảng nên phân tích tần suất lại có tác dụng.
+A=Vét cạn là cách khác, không cải thiện phân tích tần suất.
+B=Tần suất đơn ký tự trên toàn bản mã đa bảng bị san phẳng.
+D=Bỏ dấu câu chỉ là bước chuẩn bị, không xử lý được việc dùng nhiều bảng.
+@q is-exam-gk20242-p1:22
+ref=is-lec-b02:30
+why=Trong tiếng Anh E có tần suất cao nhất. Câu hỏi hiểu theo nghĩa ký tự gốc: ký tự xuất hiện nhiều nhất trong bản mã nhiều khả năng là ảnh của E. (Ký tự hiện ra trong bản mã phụ thuộc khóa, nên đề diễn đạt chưa chặt.)
+B=Q thuộc nhóm hiếm nhất (v, k, j, x, q, z).
+C=X thuộc nhóm hiếm nhất.
+D=Z thuộc nhóm hiếm nhất.
+@q is-exam-gk20242-p1:23
+ref=is-lec-b02:30
+why=Phân tích tần suất dựa vào thống kê của chính ngôn ngữ. Ngôn ngữ khác có bộ chữ và tần suất khác nên phải có bảng thống kê riêng.
+A=Khóa là thứ cần tìm, luôn không có sẵn ở mọi ngôn ngữ.
+C=Phương pháp đếm ký tự, cụm ký tự, không cần phân tích ngữ pháp.
+D=Độ dài bản mã ảnh hưởng độ chính xác ở mọi ngôn ngữ, không riêng ngoài tiếng Anh.
+@q is-exam-gk20242-p1:24
+ref=is-lec-b02:30
+why=n-gram là cụm n ký tự liên tiếp: bigram (th, he, in), trigram (the, ing, and); đếm tần suất của chúng để đối chiếu.
+A=Đó là phân tích đơn ký tự (n = 1).
+C=So sánh phương pháp mã hóa không liên quan đến cụm ký tự.
+D=Chỉ số trùng hợp (IC) là đại lượng khác, tính từ tần suất đơn ký tự.
+@q is-exam-gk20242-p1:25
+ref=none|Bài giảng không trình bày kiểm tra Kasiski; trang 9 của is-lec-b02 chỉ giới thiệu mật mã Vigenère.
+why=Kiểm tra Kasiski tìm các cụm lặp lại trong bản mã, từ khoảng cách giữa chúng suy ra độ dài khóa, sau đó phân tích tần suất từng nhóm.
+A=Kéo dài khóa là biện pháp phòng thủ, không phải cách phân tích.
+B=Khuếch tán là tính chất thiết kế nhằm che thống kê, không phải kỹ thuật tìm mẫu.
+D=Lấy mẫu ngẫu nhiên phá mất vị trí tương đối của các cụm lặp.
+@q is-exam-gk20242-p1:26
+ref=is-lec-b02:30-34
+why=Phân tích tần suất đếm phân bố ký tự, cụm ký tự trong bản mã rồi so với thống kê của ngôn ngữ.
+A=Biết trước bản rõ dựa vào các cặp (rõ, mã) đã có.
+B=Kasiski tập trung vào khoảng cách cụm lặp để tìm độ dài khóa, không phải phân phối thống kê chữ cái.
+C=Chọn trước bản rõ là quyền truy cập thành phần mã hóa, không phải thống kê bản mã.
+@q is-exam-gk20242-p1:27
+ref=none|Bài giảng không nhắc đến Polygraphia. Giải thích dựa trên kiến thức chung về lịch sử mật mã.
+why=Polygraphia (in năm 1518) là sách in đầu tiên về mật mã, trình bày các bảng và cách mã hóa, giải mã, trong đó có tabula recta.
+A=Sách không viết về lịch sử chiến tranh.
+B=Nội dung dùng bảng chữ và từ thay thế, không phải mã hóa bằng số.
+D=Các câu kinh, từ ngữ trong sách là vật che giấu thông điệp, không phải tác phẩm thơ.
+@q is-exam-gk20242-p1:28
+ans=-
+ref=none|Bài giảng không trình bày mật mã Playfair.
+why=Bảng khóa 5×5 (I/J chung ô): KEYWO / RDABC / FGHIL / MNPQS / TUVXZ. Tách SI MP LE: SI → QL, MP → NQ, LE → GO, bản mã đúng là QLNQGO. Không phương án nào khớp; có thể đề dùng quy ước khác hoặc soạn sai.
+A=KB không phải ảnh của cặp SI (đúng là QL).
+B=JX không thể xuất hiện vì S và I nằm ở hàng 4 và 3 của bảng khóa.
+C=KY sai cặp đầu; phương án còn giữ nguyên các chữ IMP của bản rõ.
+D=KP sai cặp đầu; cặp cuối MM cũng không thể có vì Playfair không sinh hai chữ giống nhau trong một cặp.
+@q is-exam-gk20242-p1:29
+ref=none|Bài giảng không có trang riêng về mật mã chuyển vị; is-lec-b02 trang 28 chỉ trình bày mật mã thay thế.
+why=Chuyển vị giữ nguyên các chữ cái và chỉ đổi vị trí của chúng.
+A=Thay từng chữ cái là mật mã thay thế.
+C=Thêm ký hiệu không phải nguyên lý của chuyển vị.
+D=Dịch sang ngôn ngữ khác không phải mã hóa.
+@q is-exam-gk20242-p1:30
+ref=is-lec-b02:28
+why=Atbash đổi A↔Z, B↔Y, …: mỗi chữ luôn thay bằng đúng một chữ khác, tức thay thế đơn bảng (bài giảng chỉ nói về đơn bảng thế nói chung).
+A=Atbash đổi chữ thành chữ, không dùng số.
+B=Chỉ có một bảng thế cố định nên không phải đa bảng.
+D=Vị trí chữ không đổi, không có lưới.
+@q is-exam-gk20242-p1:31
+ans=-
+ref=none|Bài giảng không trình bày mật mã chuyển vị cột.
+why=Mã chuyển vị giữ nguyên tập chữ cái của bản rõ. Bản rõ GAPTOIVAOBINHMINH có G, P, O, V, B, H; viết theo 6 cột, đọc theo thứ tự C-E-H-I-P-R được GVHOIHTBNAAMPOIIN. Không phương án nào đúng; các phương án có W, D, E cho thấy đề dịch bản rõ từ tiếng Anh mà không dịch phương án.
+A=Có W, E, D không có trong bản rõ và chỉ 10 ký tự thay vì 17.
+B=Có E, W, D không có trong bản rõ.
+C=Có E, W không có trong bản rõ.
+D=Có E, D, W không có trong bản rõ và chỉ 11 ký tự.
+@q is-exam-gk20242-p1:32
+ref=is-lec-b02:40;is-lec-b02:21
+why=AES dùng cùng một khóa để mã hóa và giải mã, thuộc nhóm khóa đối xứng.
+A=Thay thế (ByteSub) chỉ là một bước trong AES, không phải tên loại.
+C=Khóa bất đối xứng là RSA, dùng cặp khóa công khai/cá nhân.
+D=AES là mã khối 128 bit, không phải mã dòng.
+@q is-exam-gk20242-p1:33
+ref=is-lec-b02:41-46
+why=ECB, CBC, CFB là các chế độ dùng cho mã khối bất kỳ nên đều áp dụng được với AES.
+B=Đúng nhưng chưa đủ: ECB và CFB cũng hợp lệ.
+C=Đúng nhưng chưa đủ: CBC và CFB cũng hợp lệ.
+D=Đúng nhưng chưa đủ: CBC và ECB cũng hợp lệ.
+@q is-exam-gk20242-p1:34
+ref=is-lec-b02:40
+why=Số vòng của AES là 10, 12, 14 ứng với khóa 128, 192, 256 bit.
+A=12 vòng ứng với khóa 192 bit.
+B=16 là số vòng của DES.
+D=14 vòng ứng với khóa 256 bit.
+@q is-exam-gk20242-p1:35
+ans=C
+ref=none|Bài giảng chỉ có sơ đồ DES (is-lec-b02 trang 39), không in bảng S-box.
+why=Hiểu "S-box 0" là hộp S thứ nhất của DES (S1). Bit đầu và cuối chọn hàng, bốn bit giữa chọn cột. 110010: hàng 10₂ = 2, cột 1001₂ = 9, S1 = 12 = 1100.
+A=100111: hàng 3, cột 3, S1 = 2 = 0010.
+B=011010: hàng 0, cột 13, S1 = 9 = 1001.
+D=010001: hàng 1, cột 8, S1 = 10 = 1010.
+@q is-exam-gk20242-p1:36
+ref=is-lec-b02:40
+why=Mỗi vòng AES gồm ByteSub (thay thế), ShiftRow (chuyển vị), MixColumn và cộng khóa vòng.
+B=Băm là hàm một chiều không khóa, không giải mã được.
+C=AES dùng khóa đối xứng.
+D=Ẩn mã giấu sự tồn tại của thông tin, AES chỉ biến đổi nội dung.
+@q is-exam-gk20242-p3:40
+ref=is-lec-b01:49-50;is-lec-b01:55
+why=Giao diện dễ dùng giúp người dùng ít mắc lỗi; mặc định an toàn bảo đảm khi có ngoại lệ thì hệ thống từ chối. Hai nguyên tắc bù nhau: một bên giảm lỗi, một bên hạn chế hậu quả.
+A=Dễ sử dụng làm hệ thống đơn giản hơn với người dùng; mặc định an toàn dùng danh sách trắng thay vì danh sách đen.
+B=Kiểm soát toàn diện (kiểm tra mọi truy cập) là một nguyên tắc riêng.
+D=Dễ sử dụng không có nghĩa là luôn cho phép; mặc định an toàn vẫn cho truy cập đã được cấp quyền.
+@q is-exam-gk20242-p5:42
+ref=is-lec-b01:23;is-lec-b01:36-40
+why=Mô hình đe dọa trả lời bảo vệ cái gì, trước ai, qua lỗ hổng nào; từ đó xác định rủi ro và chọn biện pháp tương xứng.
+A=Mục đích là xếp ưu tiên theo rủi ro, không phải bỏ qua đe dọa để giảm chi phí.
+B=Mối đe dọa thay đổi nên vẫn phải giám sát, đánh giá lại.
+D=Không thể loại bỏ mọi tấn công, và vẫn cần cơ chế bảo vệ.
+@q is-exam-gk20192:06
+ref=is-lec-b02:55
+why=Đây đúng là bài toán RSA: cho N, e và y ngẫu nhiên, tìm căn bậc e của y mod N. Giả thiết nói bài toán này khó.
+B=Dễ: chọn x bất kỳ (ví dụ x = 1) rồi tính y = x^e mod N.
+C=Không suy ra được từ giả thiết: y = 8 là giá trị cố định chứ không ngẫu nhiên. Với e = 3 có ngay x = 2. Với e khác, bài toán được tin là khó nhưng đó không phải hệ quả của giả thiết RSA.
+D=Dễ: chính là phép mã hóa, chỉ cần lũy thừa nhanh.
+@q is-exam-gk20222:04
+ref=none|Bài giảng không trình bày nhóm cyclic; phần Diffie-Hellman (is-lec-b04 trang 19) chỉ dùng phần tử sinh.
+why=Phần tử sinh phải tạo ra đủ 16 phần tử của nhóm. Các dãy lũy thừa của 3, 5, 7, 6 đều gồm 16 giá trị khác nhau.
+A=Dãy của 2 lặp lại sau 8 giá trị (2^8 = 256 ≡ 1 mod 17) nên chỉ sinh nhóm con cấp 8.
+@q is-exam-gk20222:07
+ref=is-lec-b04:19
+why=Đây chính là bài toán logarit rời rạc với y ngẫu nhiên, theo giả thiết là khó.
+B=Dễ: lũy thừa nhanh y^x rồi nhân với g.
+C=Dễ: tính g^x bằng lũy thừa nhanh.
+D=Dễ: tự chọn x (ví dụ x = 1) rồi tính y = g^x.
+@q is-exam-gk20222:17
+ref=is-lec-b03:39
+why=Từ một đụng độ của H″ phải suy ra được đụng độ của H hoặc H′. A: phần 0…0 cố định nên đụng độ của H″ là đụng độ của H. B: nếu H′(x) ≠ H′(y) thì đó là đụng độ của H, ngược lại là đụng độ của H′. C: hai nửa đều phải bằng nhau nên là đụng độ của cả hai hàm.
+D=Không bảo đảm: nếu H′ = H thì H″(x) = 0 với mọi x, mọi cặp đều đụng độ.
+@q is-exam-gk20222:18
+ref=is-lec-b03:71
+why=Chữ ký hợp lệ khi σ^e mod n = m. 6292^131 mod 9797 = 123 và 1424^131 mod 9797 = 4333.
+B=4768^131 mod 9797 = 9644 ≠ 4333.

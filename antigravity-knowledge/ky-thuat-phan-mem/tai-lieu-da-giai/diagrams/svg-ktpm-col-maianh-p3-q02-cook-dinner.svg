@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" width="680" height="420">
+  <rect x="0" y="0" width="680" height="420" fill="#ffffff"/>
+  
+  <defs>
+    <style>
+      .title { font-family: "Segoe UI", Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #1e293b; }
+      .sub { font-family: "Segoe UI", Arial, sans-serif; font-size: 11px; fill: #475569; }
+      .label { font-family: "Segoe UI", Arial, sans-serif; font-size: 11.5px; fill: #0f172a; }
+      .label-b { font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #0f172a; }
+      .label-sm { font-family: "Segoe UI", Arial, sans-serif; font-size: 10px; fill: #1e293b; }
+      .stereo { font-family: "Segoe UI", Arial, sans-serif; font-size: 9.5px; font-style: italic; fill: #334155; }
+      .mult { font-family: "Segoe UI", Arial, sans-serif; font-size: 11px; font-weight: 600; fill: #0f172a; }
+      .annot { font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #b91c1c; }
+      .cls-box { fill: #f8fafc; stroke: #1e293b; stroke-width: 1.5; }
+      .cls-blue { fill: #e0f2fe; stroke: #0369a1; stroke-width: 1.5; }
+      .uc { fill: #f1f5f9; stroke: #334155; stroke-width: 1.4; }
+      .boundary { fill: #ffffff; stroke: #475569; stroke-width: 1.3; }
+      .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.2; rx: 6; }
+      .line { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+      .dashed { stroke: #334155; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+      .annot-line { stroke: #b91c1c; stroke-width: 1.6; stroke-dasharray: 6,4; fill: none; }
+    </style>
+    <marker id="arrow-open" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M1,1 L9,5 L1,9" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+    </marker>
+    <marker id="arrow-solid" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arrow-red" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,1 L8,4.5 L0,8 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="gen" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#1e293b" stroke-width="1.4"/>
+    </marker>
+    <marker id="agg-start" markerWidth="16" markerHeight="12" refX="1" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M1,6 L8,1 L15,6 L8,11 z" fill="#ffffff" stroke="#1e293b" stroke-width="1.4"/>
+    </marker>
+    <marker id="comp-start" markerWidth="16" markerHeight="12" refX="1" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M1,6 L8,1 L15,6 L8,11 z" fill="#1e293b" stroke="#1e293b" stroke-width="1.2"/>
+    </marker>
+    <marker id="agg-end" markerWidth="16" markerHeight="12" refX="15" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M1,6 L8,1 L15,6 L8,11 z" fill="#ffffff" stroke="#1e293b" stroke-width="1.4"/>
+    </marker>
+    <marker id="comp-end" markerWidth="16" markerHeight="12" refX="15" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M1,6 L8,1 L15,6 L8,11 z" fill="#1e293b" stroke="#1e293b" stroke-width="1.2"/>
+    </marker>
+  </defs>
+
+  <text x="340" y="22" text-anchor="middle" class="title">Q2: Mother &amp; daughter – cook dinner / mix cocktails</text>
+  <rect x="20" y="38" width="310" height="176" rx="6" class="card"/>
+  <text x="30" y="56" class="label-b" fill="#0f766e">Option A (Sai)</text>
+  <rect x="150" y="64" width="164" height="134" class="boundary"/>
+  <circle cx="66" cy="74.8" r="6.8" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="66" y1="81.5" x2="66" y2="95.8" class="line"/>
+  <line x1="56.2" y1="86.0" x2="75.8" y2="86.0" class="line"/>
+  <line x1="66" y1="95.8" x2="58.5" y2="105.5" class="line"/>
+  <line x1="66" y1="95.8" x2="73.5" y2="105.5" class="line"/>
+  <text x="66" y="118.5" text-anchor="middle" class="label-sm">daughter</text>
+  <circle cx="66" cy="140.8" r="6.8" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="66" y1="147.5" x2="66" y2="161.8" class="line"/>
+  <line x1="56.2" y1="152.0" x2="75.8" y2="152.0" class="line"/>
+  <line x1="66" y1="161.8" x2="58.5" y2="171.5" class="line"/>
+  <line x1="66" y1="161.8" x2="73.5" y2="171.5" class="line"/>
+  <text x="66" y="184.5" text-anchor="middle" class="label-sm">mother</text>
+  <ellipse cx="216" cy="94" rx="48" ry="22" class="uc"/>
+  <text x="216" y="91.5" text-anchor="middle" class="label-sm">cook</text>
+  <text x="216" y="104.5" text-anchor="middle" class="label-sm">dinner</text>
+  <ellipse cx="248" cy="162" rx="48" ry="22" class="uc"/>
+  <text x="248" y="159.5" text-anchor="middle" class="label-sm">mix</text>
+  <text x="248" y="172.5" text-anchor="middle" class="label-sm">cocktails</text>
+  <line x1="84" y1="84" x2="168" y2="90" class="line"/>
+  <line x1="84" y1="148" x2="174" y2="106" class="line"/>
+  <line x1="224" y1="116" x2="240" y2="140" class="dashed" marker-end="url(#arrow-open)"/>
+  <text x="258" y="128" text-anchor="middle" class="stereo">«include»</text>
+  <rect x="350" y="38" width="310" height="176" rx="6" class="card"/>
+  <text x="360" y="56" class="label-b" fill="#0f766e">Option B (Sai)</text>
+  <rect x="498" y="64" width="146" height="134" class="boundary"/>
+  <circle cx="420" cy="68.1" r="6.1" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="420" y1="74.2" x2="420" y2="87.2" class="line"/>
+  <line x1="411.2" y1="78.3" x2="428.8" y2="78.3" class="line"/>
+  <line x1="420" y1="87.2" x2="413.2" y2="96.0" class="line"/>
+  <line x1="420" y1="87.2" x2="426.8" y2="96.0" class="line"/>
+  <text x="420" y="109.0" text-anchor="middle" class="stereo">{abstract}</text>
+  <text x="420" y="121.0" text-anchor="middle" class="label-sm">both</text>
+  <circle cx="390" cy="150.1" r="6.1" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="390" y1="156.2" x2="390" y2="169.2" class="line"/>
+  <line x1="381.2" y1="160.3" x2="398.8" y2="160.3" class="line"/>
+  <line x1="390" y1="169.2" x2="383.2" y2="178.0" class="line"/>
+  <line x1="390" y1="169.2" x2="396.8" y2="178.0" class="line"/>
+  <text x="390" y="191.0" text-anchor="middle" class="label-sm">mother</text>
+  <circle cx="450" cy="150.1" r="6.1" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="450" y1="156.2" x2="450" y2="169.2" class="line"/>
+  <line x1="441.2" y1="160.3" x2="458.8" y2="160.3" class="line"/>
+  <line x1="450" y1="169.2" x2="443.2" y2="178.0" class="line"/>
+  <line x1="450" y1="169.2" x2="456.8" y2="178.0" class="line"/>
+  <text x="450" y="191.0" text-anchor="middle" class="label-sm">daughter</text>
+  <ellipse cx="556" cy="96" rx="46" ry="22" class="uc"/>
+  <text x="556" y="93.5" text-anchor="middle" class="label-sm">cook</text>
+  <text x="556" y="106.5" text-anchor="middle" class="label-sm">dinner</text>
+  <ellipse cx="588" cy="164" rx="46" ry="22" class="uc"/>
+  <text x="588" y="161.5" text-anchor="middle" class="label-sm">mix</text>
+  <text x="588" y="174.5" text-anchor="middle" class="label-sm">cocktails</text>
+  <line x1="436" y1="84" x2="510" y2="92" class="line"/>
+  <text x="458" y="79" text-anchor="middle" class="mult">2</text>
+  <line x1="396" y1="142" x2="412" y2="116" class="line" marker-end="url(#gen)"/>
+  <line x1="444" y1="142" x2="428" y2="116" class="line" marker-end="url(#gen)"/>
+  <line x1="566" y1="118" x2="580" y2="142" class="dashed" marker-end="url(#arrow-open)"/>
+  <text x="598" y="130" text-anchor="middle" class="stereo">«include»</text>
+  <rect x="20" y="228" width="310" height="176" rx="6" class="card"/>
+  <text x="30" y="246" class="label-b" fill="#0f766e">Option C (Sai)</text>
+  <rect x="172" y="254" width="142" height="134" class="boundary"/>
+  <circle cx="90" cy="258.1" r="6.1" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="90" y1="264.2" x2="90" y2="277.2" class="line"/>
+  <line x1="81.2" y1="268.3" x2="98.8" y2="268.3" class="line"/>
+  <line x1="90" y1="277.2" x2="83.2" y2="286.0" class="line"/>
+  <line x1="90" y1="277.2" x2="96.8" y2="286.0" class="line"/>
+  <text x="90" y="299.0" text-anchor="middle" class="stereo">{abstract}</text>
+  <text x="90" y="311.0" text-anchor="middle" class="label-sm">both</text>
+  <circle cx="56" cy="342.1" r="6.1" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="56" y1="348.2" x2="56" y2="361.2" class="line"/>
+  <line x1="47.2" y1="352.3" x2="64.8" y2="352.3" class="line"/>
+  <line x1="56" y1="361.2" x2="49.2" y2="370.0" class="line"/>
+  <line x1="56" y1="361.2" x2="62.8" y2="370.0" class="line"/>
+  <text x="56" y="383.0" text-anchor="middle" class="label-sm">mother</text>
+  <circle cx="122" cy="342.1" r="6.1" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="122" y1="348.2" x2="122" y2="361.2" class="line"/>
+  <line x1="113.2" y1="352.3" x2="130.8" y2="352.3" class="line"/>
+  <line x1="122" y1="361.2" x2="115.2" y2="370.0" class="line"/>
+  <line x1="122" y1="361.2" x2="128.8" y2="370.0" class="line"/>
+  <text x="122" y="383.0" text-anchor="middle" class="label-sm">daughter</text>
+  <ellipse cx="232" cy="286" rx="46" ry="22" class="uc"/>
+  <text x="232" y="283.5" text-anchor="middle" class="label-sm">mix</text>
+  <text x="232" y="296.5" text-anchor="middle" class="label-sm">cocktails</text>
+  <ellipse cx="258" cy="354" rx="46" ry="22" class="uc"/>
+  <text x="258" y="351.5" text-anchor="middle" class="label-sm">cook</text>
+  <text x="258" y="364.5" text-anchor="middle" class="label-sm">dinner</text>
+  <line x1="108" y1="274" x2="186" y2="282" class="line"/>
+  <line x1="72" y1="354" x2="212" y2="356" class="line"/>
+  <line x1="138" y1="350" x2="212" y2="348" class="line"/>
+  <line x1="66" y1="334" x2="82" y2="306" class="line" marker-end="url(#gen)"/>
+  <line x1="116" y1="334" x2="98" y2="306" class="line" marker-end="url(#gen)"/>
+  <line x1="252" y1="332" x2="238" y2="308" class="dashed" marker-end="url(#arrow-open)"/>
+  <text x="272" y="320" text-anchor="middle" class="stereo">«include»</text>
+  <rect x="350" y="228" width="310" height="176" rx="6" class="card"/>
+  <text x="360" y="246" class="label-b" fill="#0f766e">Option D ★ Đúng</text>
+  <rect x="480" y="254" width="164" height="134" class="boundary"/>
+  <circle cx="396" cy="264.8" r="6.8" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="396" y1="271.5" x2="396" y2="285.8" class="line"/>
+  <line x1="386.2" y1="276.0" x2="405.8" y2="276.0" class="line"/>
+  <line x1="396" y1="285.8" x2="388.5" y2="295.5" class="line"/>
+  <line x1="396" y1="285.8" x2="403.5" y2="295.5" class="line"/>
+  <text x="396" y="308.5" text-anchor="middle" class="label-sm">daughter</text>
+  <circle cx="396" cy="330.8" r="6.8" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="396" y1="337.5" x2="396" y2="351.8" class="line"/>
+  <line x1="386.2" y1="342.0" x2="405.8" y2="342.0" class="line"/>
+  <line x1="396" y1="351.8" x2="388.5" y2="361.5" class="line"/>
+  <line x1="396" y1="351.8" x2="403.5" y2="361.5" class="line"/>
+  <text x="396" y="374.5" text-anchor="middle" class="label-sm">mother</text>
+  <ellipse cx="546" cy="284" rx="48" ry="22" class="uc"/>
+  <text x="546" y="281.5" text-anchor="middle" class="label-sm">cook</text>
+  <text x="546" y="294.5" text-anchor="middle" class="label-sm">dinner</text>
+  <ellipse cx="578" cy="352" rx="48" ry="22" class="uc"/>
+  <text x="578" y="349.5" text-anchor="middle" class="label-sm">mix</text>
+  <text x="578" y="362.5" text-anchor="middle" class="label-sm">cocktails</text>
+  <line x1="414" y1="274" x2="498" y2="280" class="line"/>
+  <line x1="414" y1="338" x2="504" y2="296" class="line"/>
+  <line x1="414" y1="350" x2="530" y2="352" class="line"/>
+  <line x1="554" y1="306" x2="570" y2="330" class="dashed" marker-end="url(#arrow-open)"/>
+  <text x="590" y="318" text-anchor="middle" class="stereo">«include»</text>
+</svg>

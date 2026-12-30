@@ -1,0 +1,1303 @@
+{
+ "doc": "cn-exam-ck20221",
+ "source": "computer-networks/past-exams/Mạng máy tính - cuối kì 20221.pdf",
+ "questions": [
+  {
+   "id": "cn-exam-ck20221:bb96cc",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "UDP",
+   "type": "multiple",
+   "stem": "Ưu điểm của giao thức UDP so với TCP là gì? (Chọn 2 đáp án)",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tốc độ truyền nhanh hơn"
+    },
+    {
+     "key": "B",
+     "text": "Đơn giản hơn"
+    },
+    {
+     "key": "C",
+     "text": "Tin cậy hơn"
+    },
+    {
+     "key": "D",
+     "text": "Không gây tắc nghẽn (congestion) đường truyền"
+    }
+   ],
+   "answer": [
+    "A",
+    "B"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-ck20221",
+     "pages": [
+      1
+     ],
+     "no": "bb96cc"
+    },
+    {
+     "doc": "cn-exam-ck20241",
+     "pages": [
+      19
+     ],
+     "no": "105"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-ck20221:6e9746",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Địa chỉ IP",
+   "type": "single",
+   "stem": "Làm thế nào để kiểm tra xem địa chỉ IP của gói tin có nằm trong một mạng cục bộ không?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Gửi bản tin RARP với địa chỉ IP của gói tin"
+    },
+    {
+     "key": "B",
+     "text": "Không có cách nào đúng"
+    },
+    {
+     "key": "C",
+     "text": "Kiểm tra địa chỉ IP và mặt nạ mạng"
+    },
+    {
+     "key": "D",
+     "text": "Gửi gói tin đến Default Gateway"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-ck20221",
+     "pages": [
+      1
+     ],
+     "no": "6e9746"
+    },
+    {
+     "doc": "cn-exam-ck20222",
+     "pages": [
+      10
+     ],
+     "no": "25"
+    },
+    {
+     "doc": "cn-exam-ck20241",
+     "pages": [
+      19
+     ],
+     "no": "106"
+    }
+   ],
+   "student_selected": [
+    "A"
+   ]
+  },
+  {
+   "id": "cn-exam-ck20221:41cce9",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Kiểm soát luồng và lỗi ARQ",
+   "type": "short",
+   "stem": "Ánh xạ các mô tả vào các kỹ thuật tương ứng (Cửa sổ trượt – Sliding windows / Loại bỏ chọn lọc – Selective Reject / Dừng và chờ – Stop-and-wait / Go back N):\n(1) Phía gửi được phép gửi nhiều gói tin mà không cần chờ báo nhận\n(2) Phía gửi chỉ được phép gửi một gói tin và phải chờ báo nhận\n(3) Phía gửi phải gửi lại đúng gói tin bị lỗi\n(4) Phía gửi phải gửi lại một số gói tin gồm cả gói tin không bị lỗi",
+   "options": [],
+   "answer": "(1) Sliding windows; (2) Stop-and-wait; (3) Selective Reject; (4) Go back N",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-ck20221",
+     "pages": [
+      2
+     ],
+     "no": "41cce9"
+    },
+    {
+     "doc": "cn-exam-ck20222",
+     "pages": [
+      4,
+      5
+     ],
+     "no": "10"
+    },
+    {
+     "doc": "cn-exam-ck20241",
+     "pages": [
+      20
+     ],
+     "no": "109"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-ck20221:f54a19",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Kiến trúc phân tầng",
+   "type": "short",
+   "stem": "Hãy lựa chọn thứ tự của từng tầng trong mô hình OSI khi liệt kê theo thứ tự từ dưới lên (đáp án lựa chọn là 1–7 cho mỗi tầng, các tầng được sắp xếp không theo thứ tự): Tầng ứng dụng, Tầng trình diễn, Tầng liên kết dữ liệu, Tầng vật lý, Tầng phiên, Tầng giao vận, Tầng liên mạng.",
+   "options": [],
+   "answer": "Vật lý 1; Liên kết dữ liệu 2; Liên mạng 3; Giao vận 4; Phiên 5; Trình diễn 6; Ứng dụng 7",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-ck20221",
+     "pages": [
+      2,
+      3
+     ],
+     "no": "f54a19"
+    },
+    {
+     "doc": "cn-exam-ck20222",
+     "pages": [
+      14
+     ],
+     "no": "38"
+    },
+    {
+     "doc": "cn-exam-ck20241",
+     "pages": [
+      20
+     ],
+     "no": "110"
+    },
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      16,
+      17
+     ],
+     "no": "55"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-ck20221:5bac6f",
+   "subject": "computer-networks",
+   "chapter": 6,
+   "topic": "Mô hình ứng dụng",
+   "type": "multiple",
+   "stem": "Điểm khác biệt khi triển khai dịch vụ theo mô hình P2P so với mô hình Client-Server là gì? (Chọn 3 đáp án)",
+   "options": [
+    {
+     "key": "A",
+     "text": "Không cần tất cả các nút mạng thành phần phải duy trì kết nối liên tục"
+    },
+    {
+     "key": "B",
+     "text": "Không cần quản lý tài nguyên tập trung"
+    },
+    {
+     "key": "C",
+     "text": "Các nút mạng có thể vừa gửi yêu cầu dịch vụ, vừa cung cấp dịch vụ cho các nút khác"
+    },
+    {
+     "key": "D",
+     "text": "Có điểm thắt nút cổ chai"
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-ck20221",
+     "pages": [
+      3
+     ],
+     "no": "5bac6f"
+    },
+    {
+     "doc": "cn-exam-ck20222",
+     "pages": [
+      10
+     ],
+     "no": "23"
+    },
+    {
+     "doc": "cn-exam-ck20241",
+     "pages": [
+      20
+     ],
+     "no": "112"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-ck20221:b28fa7",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Điều khiển truy nhập đường truyền",
+   "type": "multiple",
+   "stem": "Đặc điểm của phương pháp CSMA là gì? (Chọn 2 đáp án)",
+   "options": [
+    {
+     "key": "A",
+     "text": "Các nút sử dụng đường truyền một cách ngẫu nhiên"
+    },
+    {
+     "key": "B",
+     "text": "Lắng nghe tín hiệu sóng mang (carrier) trên đường truyền trước khi gửi"
+    },
+    {
+     "key": "C",
+     "text": "Các nút sử dụng đường truyền đồng thời, mỗi nút mạng sử dụng một mã để truyền tin"
+    },
+    {
+     "key": "D",
+     "text": "Không có đáp án đúng"
+    }
+   ],
+   "answer": [
+    "A",
+    "B"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-ck20221",
+     "pages": [
+      4
+     ],
+     "no": "b28fa7"
+    },
+    {
+     "doc": "cn-exam-ck20241",
+     "pages": [
+      21
+     ],
+     "no": "115"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-ck20221:c78edc",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Phát hiện và sửa lỗi",
+   "type": "single",
+   "stem": "Mã Checksum được sử dụng để làm gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sửa lỗi phát sinh do quá trình truyền dữ liệu"
+    },
+    {
+     "key": "B",
+     "text": "Phát hiện lỗi phát sinh do quá trình truyền dữ liệu"
+    },
+    {
+     "key": "C",
+     "text": "Báo hiệu cho bên gửi dữ liệu rằng dữ liệu có lỗi"
+    },
+    {
+     "key": "D",
+     "text": "Bảo mật cho dữ liệu"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-ck20221",
+     "pages": [
+      4,
+      5
+     ],
+     "no": "c78edc"
+    },
+    {
+     "doc": "cn-exam-ck20222",
+     "pages": [
+      2
+     ],
+     "no": "4"
+    },
+    {
+     "doc": "cn-exam-ck20241",
+     "pages": [
+      21
+     ],
+     "no": "116"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-ck20221:2a9a51",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Tham số đường truyền",
+   "type": "single",
+   "stem": "Các yếu tố nào sau đây ảnh hưởng đến trễ khứ hồi (Round Trip Time) trong mạng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tốc độ xử lý của các thiết bị mạng"
+    },
+    {
+     "key": "B",
+     "text": "Tất cả các yếu tố đã được đề cập"
+    },
+    {
+     "key": "C",
+     "text": "Tải trên đường truyền"
+    },
+    {
+     "key": "D",
+     "text": "Tốc độ xử lý của nút nhận"
+    },
+    {
+     "key": "E",
+     "text": "Băng thông đường truyền"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-ck20221",
+     "pages": [
+      5
+     ],
+     "no": "2a9a51"
+    },
+    {
+     "doc": "cn-exam-ck20222",
+     "pages": [
+      3
+     ],
+     "no": "8"
+    },
+    {
+     "doc": "cn-exam-ck20241",
+     "pages": [
+      10
+     ],
+     "no": "52"
+    }
+   ],
+   "student_selected": [
+    "D"
+   ]
+  },
+  {
+   "id": "cn-exam-ck20221:eb63d5",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Tổng quan tầng mạng",
+   "type": "single",
+   "stem": "Trường nào trong tiêu đề của gói tin IP được dùng để xác định loại dữ liệu (payload) mà gói tin IP đang vận chuyển?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Type of service"
+    },
+    {
+     "key": "B",
+     "text": "Checksum"
+    },
+    {
+     "key": "C",
+     "text": "Identification"
+    },
+    {
+     "key": "D",
+     "text": "Protocol"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-ck20221",
+     "pages": [
+      5
+     ],
+     "no": "eb63d5"
+    },
+    {
+     "doc": "cn-exam-ck20222",
+     "pages": [
+      12
+     ],
+     "no": "31"
+    },
+    {
+     "doc": "cn-exam-ck20241",
+     "pages": [
+      21
+     ],
+     "no": "117"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-ck20221:p6a",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Phát hiện và sửa lỗi",
+   "type": "short",
+   "stem": "Dữ liệu của một gói tin gửi đi là 101000110111 (dạng nhị phân). Hệ thống sử dụng mã checksum 4-bit để kiểm tra lỗi. Hãy cho biết mã checksum cần được đính kèm với dữ liệu. (Chỉ ghi mã checksum dưới dạng nhị phân, không thêm bất cứ kí tự nào)",
+   "options": [],
+   "answer": "1010",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-ck20221",
+     "pages": [
+      6
+     ],
+     "no": "p6a"
+    },
+    {
+     "doc": "cn-exam-ck20241",
+     "pages": [
+      22
+     ],
+     "no": "118"
+    }
+   ],
+   "explanation": "Chia khối 4 bit: 1010 + 0011 + 0111 = 1 0100; cộng nhớ quay vòng: 0100 + 1 = 0101; lấy bù 1 → 1010."
+  },
+  {
+   "id": "cn-exam-ck20221:d70fe9",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Kiểm soát luồng và lỗi ARQ",
+   "type": "multiple",
+   "stem": "Để có thể yêu cầu phía gửi phát lại dữ liệu khi có lỗi, kỹ thuật nào sau đây có thể được áp dụng? (Chọn 2 đáp án)",
+   "options": [
+    {
+     "key": "A",
+     "text": "Dừng và chờ (Stop-and-wait)"
+    },
+    {
+     "key": "B",
+     "text": "Go back N"
+    },
+    {
+     "key": "C",
+     "text": "Checksum"
+    },
+    {
+     "key": "D",
+     "text": "Slowstart"
+    }
+   ],
+   "answer": [
+    "A",
+    "B"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-ck20221",
+     "pages": [
+      6
+     ],
+     "no": "d70fe9"
+    },
+    {
+     "doc": "cn-exam-ck20222",
+     "pages": [
+      8
+     ],
+     "no": "21"
+    },
+    {
+     "doc": "cn-exam-ck20241",
+     "pages": [
+      6
+     ],
+     "no": "29"
+    }
+   ],
+   "student_selected": [
+    "B",
+    "D"
+   ]
+  },
+  {
+   "id": "cn-exam-ck20221:9f05ad",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "DHCP",
+   "type": "single",
+   "stem": "Thông điệp DHCP nào được client gửi đi khi vừa kết nối vào mạng và xin cấp phát địa chỉ IP mới?",
+   "options": [
+    {
+     "key": "A",
+     "text": "DHCP Request"
+    },
+    {
+     "key": "B",
+     "text": "DHCP Offer"
+    },
+    {
+     "key": "C",
+     "text": "DHCP Discover"
+    },
+    {
+     "key": "D",
+     "text": "DHCP ACK"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-ck20221",
+     "pages": [
+      6
+     ],
+     "no": "9f05ad"
+    }
+   ],
+   "student_selected": [
+    "A"
+   ],
+   "explanation": "Trình tự DORA: Discover → Offer → Request → ACK; thông điệp đầu tiên của client là Discover."
+  },
+  {
+   "id": "cn-exam-ck20221:73a13a",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "TCP",
+   "type": "multiple",
+   "stem": "Trong hoạt động của giao thức TCP, bên gửi thực hiện hoạt động nào? (Chọn 3 đáp án)",
+   "options": [
+    {
+     "key": "A",
+     "text": "Yêu cầu thiết lập liên kết trước khi gửi"
+    },
+    {
+     "key": "B",
+     "text": "Chờ báo nhận"
+    },
+    {
+     "key": "C",
+     "text": "Phát lại dữ liệu khi có lỗi"
+    },
+    {
+     "key": "D",
+     "text": "Gửi dữ liệu với tốc độ nhanh nhất"
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-ck20221",
+     "pages": [
+      7
+     ],
+     "no": "73a13a"
+    },
+    {
+     "doc": "cn-exam-ck20241",
+     "pages": [
+      22
+     ],
+     "no": "122"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-ck20221:2d2bcf",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "Kiểm soát tắc nghẽn TCP",
+   "type": "short",
+   "stem": "Hai tiến trình thực hiện truyền tin theo giao thức TCP. Tiến trình gửi đang sử dụng cửa sổ kiểm soát tắc nghẽn (congestion window) là 14.000 byte và ngưỡng kiểm soát tắc nghẽn (ssthreshold) là 11.200 byte. Tiến trình gửi nhận được gói tin ACK báo thành công cho các gói tin đã gửi, trong đó giá trị Receive Window là 65.535. Giả sử các bên đã thỏa thuận 1 MSS = 1.400 byte. Trong lượt tiếp theo, tiến trình gửi có thể gửi tối đa bao nhiêu byte? (Chỉ ghi đáp án số, không kèm đơn vị)",
+   "options": [],
+   "answer": "15400",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-ck20221",
+     "pages": [
+      8
+     ],
+     "no": "2d2bcf"
+    },
+    {
+     "doc": "cn-exam-ck20222",
+     "pages": [
+      7
+     ],
+     "no": "17"
+    },
+    {
+     "doc": "cn-exam-ck20241",
+     "pages": [
+      22
+     ],
+     "no": "123"
+    }
+   ],
+   "explanation": "cwnd > ssthresh nên đang ở giai đoạn tránh tắc nghẽn: cwnd = 14000 + 1400 = 15400; min(15400, 65535) = 15400."
+  },
+  {
+   "id": "cn-exam-ck20221:d58713",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "Tổng quan tầng giao vận",
+   "type": "multiple",
+   "stem": "Giao thức nào sau đây nằm ở tầng giao vận? (Chọn 2 đáp án)",
+   "options": [
+    {
+     "key": "A",
+     "text": "IP"
+    },
+    {
+     "key": "B",
+     "text": "TCP"
+    },
+    {
+     "key": "C",
+     "text": "UDP"
+    },
+    {
+     "key": "D",
+     "text": "HTTP"
+    }
+   ],
+   "answer": [
+    "B",
+    "C"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-ck20221",
+     "pages": [
+      8
+     ],
+     "no": "d58713"
+    },
+    {
+     "doc": "cn-exam-ck20222",
+     "pages": [
+      13
+     ],
+     "no": "35"
+    },
+    {
+     "doc": "cn-exam-ck20241",
+     "pages": [
+      14
+     ],
+     "no": "77"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-ck20221:af0509",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Điều khiển truy nhập đường truyền",
+   "type": "single",
+   "stem": "Vấn đề mà kiểm soát đa truy nhập đường truyền (media access control) giải quyết là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Điều khiển truyền dữ liệu giữa các nút mạng nối với nhau bằng switch"
+    },
+    {
+     "key": "B",
+     "text": "Điều khiển việc sử dụng đường truyền chung khi có nhiều nút cùng muốn truyền tin."
+    },
+    {
+     "key": "C",
+     "text": "Điều khiển hai nút truyền theo thứ tự của giao thức mạng"
+    },
+    {
+     "key": "D",
+     "text": "Điều khiển nút gửi không truyền với tốc độ quá nhanh, làm quá tải nút nhận"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-ck20221",
+     "pages": [
+      8,
+      9
+     ],
+     "no": "af0509"
+    },
+    {
+     "doc": "cn-exam-ck20241",
+     "pages": [
+      16
+     ],
+     "no": "85"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-ck20221:4539ba",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Địa chỉ IP",
+   "type": "short",
+   "stem": "Mạng cần cung cấp địa chỉ cho 109 máy cần dùng mặt nạ mạng nào để hạn chế dư thừa địa chỉ IP? (Nhập mặt nạ mạng dạng thập phân, ví dụ: 255.255.255.0)",
+   "options": [],
+   "answer": "255.255.255.128",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-ck20221",
+     "pages": [
+      9
+     ],
+     "no": "4539ba"
+    },
+    {
+     "doc": "cn-exam-ck20241",
+     "pages": [
+      23
+     ],
+     "no": "126"
+    }
+   ],
+   "explanation": "2^7 = 128 ≥ 109 + 2 → 7 bit host → /25."
+  },
+  {
+   "id": "cn-exam-ck20221:fedc",
+   "subject": "computer-networks",
+   "chapter": 6,
+   "topic": "DNS",
+   "type": "short",
+   "stem": "Dịch vụ phân giải tên miền đăng ký sử dụng số hiệu cổng dịch vụ là bao nhiêu?",
+   "options": [],
+   "answer": "53",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-ck20221",
+     "pages": [
+      10
+     ],
+     "no": "fedc"
+    },
+    {
+     "doc": "cn-exam-ck20222",
+     "pages": [
+      11
+     ],
+     "no": "29"
+    },
+    {
+     "doc": "cn-exam-ck20241",
+     "pages": [
+      23
+     ],
+     "no": "128"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-ck20221:24",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "UDP",
+   "type": "multiple",
+   "stem": "Trong hoạt động của giao thức UDP, bên nhận thực hiện những hoạt động nào? (Chọn 2 đáp án)",
+   "options": [
+    {
+     "key": "A",
+     "text": "Kiểm tra lỗi trên gói tin"
+    },
+    {
+     "key": "B",
+     "text": "Chuyển dữ liệu tới đúng ứng dụng"
+    },
+    {
+     "key": "C",
+     "text": "Đưa các gói tin không đúng thứ tự vào bộ đệm"
+    },
+    {
+     "key": "D",
+     "text": "Gửi báo nhận"
+    }
+   ],
+   "answer": [
+    "A",
+    "B"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-ck20221",
+     "pages": [
+      10
+     ],
+     "no": "24"
+    },
+    {
+     "doc": "cn-exam-ck20222",
+     "pages": [
+      6
+     ],
+     "no": "14"
+    },
+    {
+     "doc": "cn-exam-ck20241",
+     "pages": [
+      23
+     ],
+     "no": "129"
+    },
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      12
+     ],
+     "no": "25"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-ck20221:99db3d",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Địa chỉ IP",
+   "type": "short",
+   "stem": "Cho mạng có địa chỉ 208.139.245.0/26, hỏi địa chỉ quảng bá của mạng đó là địa chỉ nào? (Nhập địa chỉ IP dạng thập phân, ví dụ: 192.168.1.0)",
+   "options": [],
+   "answer": "208.139.245.63",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-ck20221",
+     "pages": [
+      11
+     ],
+     "no": "99db3d"
+    },
+    {
+     "doc": "cn-exam-ck20241",
+     "pages": [
+      23
+     ],
+     "no": "131"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-ck20221:532dc5",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Chuyển mạch kênh và chuyển mạch gói",
+   "type": "multiple",
+   "stem": "Đâu là đặc điểm của mạng sử dụng kỹ thuật chuyển mạch kênh? (Chọn 3 đáp án)",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thiết lập kênh trước khi truyền"
+    },
+    {
+     "key": "B",
+     "text": "Gói tin được truyền đi ngay"
+    },
+    {
+     "key": "C",
+     "text": "Các gói tin có thể tới đích không đúng thứ tự"
+    },
+    {
+     "key": "D",
+     "text": "Các gói tin trong mỗi kênh truyền giữa 2 nút luôn đi theo tuyến đường giống nhau"
+    },
+    {
+     "key": "E",
+     "text": "Tài nguyên được cấp phát để dùng riêng trên mỗi kênh truyền giữa 2 nút"
+    }
+   ],
+   "answer": [
+    "A",
+    "D",
+    "E"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-ck20221",
+     "pages": [
+      11
+     ],
+     "no": "532dc5"
+    },
+    {
+     "doc": "cn-exam-ck20222",
+     "pages": [
+      12,
+      13
+     ],
+     "no": "33"
+    },
+    {
+     "doc": "cn-exam-ck20241",
+     "pages": [
+      24
+     ],
+     "no": "133"
+    }
+   ],
+   "student_selected": [
+    "A",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "id": "cn-exam-ck20221:ea80b1",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "ICMP",
+   "type": "single",
+   "stem": "Khi nhận được một gói tin có TTL = 0, nút mạng báo lỗi bằng thông điệp nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "ICMP Time exceeded"
+    },
+    {
+     "key": "B",
+     "text": "ICMP Destination Network Unknown"
+    },
+    {
+     "key": "C",
+     "text": "ICMP Echo Request"
+    },
+    {
+     "key": "D",
+     "text": "ICMP Echo Reply"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-ck20221",
+     "pages": [
+      12
+     ],
+     "no": "ea80b1"
+    },
+    {
+     "doc": "cn-exam-ck20222",
+     "pages": [
+      14
+     ],
+     "no": "37"
+    },
+    {
+     "doc": "cn-exam-ck20241",
+     "pages": [
+      24
+     ],
+     "no": "134"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-ck20221:f15f2e",
+   "subject": "computer-networks",
+   "chapter": 2,
+   "topic": "Tín hiệu và kênh truyền",
+   "type": "single",
+   "stem": "Tầng vật lý thực hiện các chức năng nào sau đây?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Đánh số các gói dữ liệu gửi đi"
+    },
+    {
+     "key": "B",
+     "text": "Biểu diễn các bit thành tín hiệu và ngược lại"
+    },
+    {
+     "key": "C",
+     "text": "Đóng gói dữ liệu thành các gói tin"
+    },
+    {
+     "key": "D",
+     "text": "Kiểm tra dữ liệu nhận được có bị lỗi không"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-ck20221",
+     "pages": [
+      12
+     ],
+     "no": "f15f2e"
+    },
+    {
+     "doc": "cn-exam-ck20222",
+     "pages": [
+      15
+     ],
+     "no": "40"
+    },
+    {
+     "doc": "cn-exam-ck20241",
+     "pages": [
+      24
+     ],
+     "no": "135"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-ck20221:af51fb",
+   "subject": "computer-networks",
+   "chapter": 6,
+   "topic": "HTTP và Web",
+   "type": "multiple",
+   "stem": "Những thay đổi của giao thức HTTP 1.1 so với HTTP 1.0 là gì? (Chọn 3 đáp án)",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chỉ thiết lập 1 liên kết TCP để truyền nhiều thông điệp khác nhau"
+    },
+    {
+     "key": "B",
+     "text": "Có cơ chế pipeline để tăng tốc độ truyền tin"
+    },
+    {
+     "key": "C",
+     "text": "Bổ sung thêm các phương thức yêu cầu mới cho thông điệp HTTP Request"
+    },
+    {
+     "key": "D",
+     "text": "Sử dụng các cơ chế truyền thông tin cậy để luôn đảm bảo truyền thành công"
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-ck20221",
+     "pages": [
+      12
+     ],
+     "no": "af51fb"
+    },
+    {
+     "doc": "cn-exam-ck20222",
+     "pages": [
+      16
+     ],
+     "no": "44"
+    },
+    {
+     "doc": "cn-exam-ck20241",
+     "pages": [
+      24
+     ],
+     "no": "136"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-ck20221:e582df",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Chia mạng con",
+   "type": "short",
+   "stem": "Mạng đang sử dụng địa chỉ 172.29.0.0/16 có thể có bao nhiêu mạng con nếu dùng mặt nạ mạng 255.255.255.192? (Nhập số mạng con, ví dụ: 2)",
+   "options": [],
+   "answer": "1024",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-ck20221",
+     "pages": [
+      12
+     ],
+     "no": "e582df"
+    },
+    {
+     "doc": "cn-exam-ck20241",
+     "pages": [
+      24
+     ],
+     "no": "137"
+    }
+   ],
+   "explanation": "/26 − /16 = 10 bit → 2^10 = 1024 (tính cả mạng con toàn 0 và toàn 1)."
+  },
+  {
+   "id": "cn-exam-ck20221:48b20c",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Tham số đường truyền",
+   "type": "single",
+   "stem": "Cho một đường truyền từ A đến B đi qua 3 đoạn kết nối khác nhau có băng thông lần lượt là 5 Mbps, 10 Mbps và 15 Mbps. Giả sử các đường kết nối này chỉ phục vụ cho việc truyền dữ liệu từ A đến B, trễ trên thiết bị không đáng kể, và tỷ lệ lỗi và mất gói tin bằng 0. Hỏi thông lượng trung bình từ A đến B là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "5 Mbps"
+    },
+    {
+     "key": "B",
+     "text": "10 Mbps"
+    },
+    {
+     "key": "C",
+     "text": "Không thể xác định được"
+    },
+    {
+     "key": "D",
+     "text": "15 Mbps"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-ck20221",
+     "pages": [
+      13
+     ],
+     "no": "48b20c"
+    },
+    {
+     "doc": "cn-exam-ck20222",
+     "pages": [
+      9,
+      10
+     ],
+     "no": "22"
+    },
+    {
+     "doc": "cn-exam-ck20241",
+     "pages": [
+      25
+     ],
+     "no": "139"
+    }
+   ],
+   "explanation": "Thông lượng bị giới hạn bởi liên kết thắt cổ chai: min(5, 10, 15)."
+  },
+  {
+   "id": "cn-exam-ck20221:59403f",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Phân mảnh IP",
+   "type": "short",
+   "stem": "Một gói tin IP với kích thước payload là 4723 byte đi vào mạng có MTU = 968 byte, biết tiêu đề IP có kích thước 20 byte, hỏi lượng dữ liệu ở mảnh IP cuối là bao nhiêu? (Nhập số nguyên, không nhập đơn vị, ví dụ: 52)",
+   "options": [],
+   "answer": "3",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-ck20221",
+     "pages": [
+      13
+     ],
+     "no": "59403f"
+    },
+    {
+     "doc": "cn-exam-ck20241",
+     "pages": [
+      25
+     ],
+     "no": "140"
+    }
+   ],
+   "explanation": "968 − 20 = 948 → bội của 8: 944 (offset tăng 118 mỗi mảnh). 4723 − 5×944 = 3 byte; offset: 0, 118, 236, 354, 472, 590."
+  }
+ ],
+ "shared_question_refs": [
+  "cn-bank-c:s23",
+  "cn-bank-c:s34",
+  "cn-bank-c:s22",
+  "cn-bank-c:s18",
+  "cn-bank-c:s09",
+  "cn-bank-c:s19",
+  "cn-bank-c:s31",
+  "cn-bank-c:s33",
+  "cn-bank-c:s21",
+  "cn-bank-c:s14",
+  "cn-bank-c:s29",
+  "cn-bank-c:s10",
+  "cn-bank-c:s07",
+  "cn-bank-c:s06",
+  "cn-bank-c:s13",
+  "cn-bank-c:s28",
+  "cn-bank-c:s36",
+  "cn-bank-c:s35"
+ ]
+}

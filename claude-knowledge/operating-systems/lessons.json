@@ -1,0 +1,44 @@
+[
+ {
+  "id": "lesson-os-ch01",
+  "chapter": 1,
+  "title": "Tổng quan về hệ điều hành",
+  "file": "theory/ch01.md",
+  "source": "os-lec-ch01"
+ },
+ {
+  "id": "lesson-os-ch02",
+  "chapter": 2,
+  "title": "Quản lý tiến trình",
+  "file": "theory/ch02.md",
+  "source": "os-lec-ch02"
+ },
+ {
+  "id": "lesson-os-ch03",
+  "chapter": 3,
+  "title": "Đồng bộ tiến trình và bế tắc",
+  "file": "theory/ch03.md",
+  "source": "os-lec-ch03"
+ },
+ {
+  "id": "lesson-os-ch04",
+  "chapter": 4,
+  "title": "Quản lý bộ nhớ",
+  "file": "theory/ch04.md",
+  "source": "os-lec-ch04"
+ },
+ {
+  "id": "lesson-os-ch05",
+  "chapter": 5,
+  "title": "Quản lý hệ thống file",
+  "file": "theory/ch05.md",
+  "source": "os-lec-ch05"
+ },
+ {
+  "id": "lesson-os-ch06",
+  "chapter": 6,
+  "title": "Quản lý vào ra",
+  "file": "theory/ch06.md",
+  "source": "os-lec19-ch05"
+ }
+]

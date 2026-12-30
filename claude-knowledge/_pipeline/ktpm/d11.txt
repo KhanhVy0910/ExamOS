@@ -1,0 +1,404 @@
+651 09 lms-0908-001 
+Các hình thức của bảo trì
+ A Bảo trì để cải tiến.
+ B Bảo trì để phòng ngừa.
+*C Bảo trì để thích hợp.
+*D Bảo trì để tu sửa.
+#652 09 lms-ch09-end-014 
+Các mục đích chính của quản lý kiểm thử trong đảm bảo chất lượng phần mềm
+*A Lên kế hoạch kiểm thử và xác định rủi ro
+*B Đánh giá chất lượng và viết báo cáo
+*C Xác định các chiến lược kiểm thử
+*D Phân công công việc và đào tạo
+#653 09 lms-0904-004 [HÌNH lms-0904-p004-01] 
+Các node nào trên đồ thị tương ứng với các giá trị kết quả có thể trả về
+*A Node 5
+*B Node 3
+ C Node 2
+*D Node 6
+#654 09 lms-0904-001 [HÌNH lms-0904-p001-01] 
+Các node nào trên đồ thị tương ứng với các điều kiện cần kiểm tra
+ A Node 1
+ B Node 3
+*C Node 2
+*D Node 4
+#655 09 lms-0905-004 
+Các phương pháp thiết kế ca kiểm thử đối với phương pháp kiểm thử hộp đen
+ A Phân tích giá trị của biến, sử dụng bảng quyết định, kiểm thử trạng thái hệ thống.
+ B Kiểm thử trạng thái, phân miền giá trị, sử dụng bảng quyết định, xác định giá trị biên.
+ C Xác định giá trị biên, kiểm thử hoạt động, phân chia miền tương đương, sử dụng bảng quyết định.
+*D Phân lớp tương đương, phân tích giá trị biên, sử dụng bảng quyết định, kiểm thử trạng thái.
+#656 09 lms-0903-004 
+Các tiêu chí nào không dùng để lựa chọn đường dẫn chương trình trong kiểm thử luồng điều khiển
+*A Đảm bảo mọi miền dữ liệu đầu vào của hệ thống đều được xem xét.
+ B Đảm bảo mọi câu lệnh trong chương trình đều được thực thi.
+ C Đảm bảo mọi giá trị điều kiện true/false ở câu lệnh điều kiện đều được kiểm tra.
+ D Bao phủ các đường dẫn.
+#657 09 q100-p2-050 
+Các yêu cầu phần mềm nhìn từ quan điểm của người phát triển?
+ A Tính khả chuyển
+ B Khả năng bảo trì
+ C Tính sẵn có
+*D Cả tính khả chuyển và khả năng bảo trì
+#658 09 q100-p2-021 
+Giai đoạn kiểm định và bảo trì chiếm khoảng bao nhiêu phần trăm (%) trong quá trình phát triển phần mềm?
+ A 25%
+ B 30%
+*C 35%
+ D 40%
+#659 09 q100-p1-073 
+Giả sử ta đã thực thi/chạy bộ kiểm tử T trên chương trình P và thu được kết quả kiểm thử. Chọn kết luận đúng trong các kết luận sau:
+*A Nếu tất cả các ca kiểm thử đều thành công (all passed) thì T không phát hiện được lỗi của chương trình P
+ B Nếu có 1 ca kiểm thử thất bại thì chương trình P chỉ có 1 lỗi
+ C Nếu tất cả các ca kiểm thử đều thành công (all passed) thì P không còn lỗi
+ D Nếu tất cả các ca kiểm thử đều thành công (all passed) thì T đã chứng minh rằng P không có lỗi
+#660 09 lms-ch09-end-006 
+Hiểu về phần mềm đã có để bảo trì phần mềm có nghĩa là
+*A Hiểu về mã nguồn của chương trình
+ B Hiểu về đối tượng người dùng
+*C Nắm bắt đặc tả và điều kiện kiểm thử
+*D Cần nắm vững các chức năng của hệ thống
+#661 09 lms-ch09-end-007 
+Hoạt động chính của chuẩn bị kiểm thử bao gồm
+*A Ghi nhật kí kiểm thử
+*B Thiết lập môi trường cần thiết
+*C Thiết kế các ca kiểm thử
+*D Phân tích yêu cầu chức năng
+#662 09 lms-0907-002 
+Hoạt động quản lý dự án trong quy trình đảm bảo chất lượng phần mềm cần xác định
+ A Các kết quả cần đạt được của phần mềm.
+*B Các thủ tục kiểm thử và đảm bảo chất lượng.
+*C Các nguồn lực cần thiết cho đảm bảo chất lượng.
+*D Các mục tiêu và tiêu chí chất lượng.
+#663 09 q100-p1-084 
+Hoạt động sau đây thuộc loại bảo trì nào “Làm cho hệ thống tốt hơn, nhanh hơn, nhỏ hơn, tài liệu đầy đủ hơn”
+ A Bảo trì thích nghi (Adaptive maintenance)
+ B Bảo trì phòng tránh (Preventive maintenance)
+ C Bảo trì sửa lỗi (Corrective maintenance)
+*D Bảo trì hoàn chỉnh (Perfective maintenance)
+#664 09 lms-pr11-003 
+Khi thực hiện một ca kiểm thử nhận được kết quả là đạt. Khẳng định nào là đúng nhất
+ A Không khẳng định được gì.
+*B Kiểm thử này không phát hiện được lỗi.
+ C Đối tượng kiểm thử không có lỗi.
+ D Kiểm thử đã thành công.
+#665 09 q100-p1-093 
+Kiểm thử chấp nhận thường được thực hiện bởi?
+ A Nhóm kiểm thử
+ B Kỹ sư hệ thống
+ C Người phát triển
+*D Những người dùng cuối
+#666 09 exam20211-006 [HÌNH exam20211-scan-p007] ?
+Kiểm thử chấp nhận được thực hiện ở phía khách hàng, tại môi trường làm việc của khách hàng được gọi là
+ A Kiểm thử hộp trắng
+ B Kiểm thử hồi quy
+ C Kiểm thử hộp xám
+ D Kiểm thử beta
+#667 09 exam20221m-022 [HÌNH exam20221-mock-p012] ≈666 ?
+   - A=Kiểm thử beta B=Kiểm thử hộp x C=Kiểm thử hồi q D=Kiểm thử hộp t
+#668 09 lms-0902-001 
+Kiểm thử hộp trắng
+ A Tập trung vào kết quả đầu ra dựa trên dữ liệu đầu vào.
+ B Được thực hiện bởi kiểm thử viên.
+ C Kiểm thử hoạt động của chương trình dựa vào mô tả chức năng.
+*D Chiến lược kiểm thử dựa trên cấu trúc của chương trình.
+#669 09 exam20221-024 ?
+Kiểm thử được thực hiện bằng cách xác thực mã nguồn được gọi là gì?.
+ A Kiểm thử hộp trắng
+ B Kiểm thử đơn vị
+ C Kiểm thử hộp đen
+ D Kiểm thử hồi quy
+#670 09 lms-0903-001 
+Kĩ thuật bao phủ lệnh không yêu cầu
+ A Mọi câu lệnh đều được thực thi ít nhất một lần.
+ B Tìm ra đường đi qua câu lệnh cần xem xét.
+ C Các đỉnh trên đồ thị luồng điều khiển phải xuất hiện ít nhất 1 lần trong đường thực thi của chương trình.
+*D Cần thực thi ít nhất một nhánh rẽ ở khối câu lệnh điều kiện.
+#671 09 lms-0905-002 
+Kĩ thuật phân lớp tương đương trong phương pháp kiểm thử hộp đen
+*A Dựa vào miền dữ liệu đầu vào và đầu ra.
+ B Hệ thống sẽ hoạt động theo cách khác nhau tùy thuộc vào dữ liệu thuộc lớp nào.
+ C Luôn có thể xác định lớp dựa theo miền dữ liệu hợp lệ hoặc không hợp lệ.
+ D Hành vi của hệ thống là đối với mọi điểm thuộc lớp tương đương có thể khác nhau.
+#672 09 lms-0905-005 
+Kĩ thuật phân lớp tương đương trong phương pháp kiểm thử hộp đen thực hiện những bước nào sau đây
+ A Lấy giá trị bất kì miền giá trị để xây dựng ca kiểm thử.
+ B Cần xác định tính hợp lệ của dữ liệu đầu vào.
+*C Xác định các lớp tương đương từ giá trị đầu vào và đầu ra.
+ D Xác định các giá trị nằm ở miền giao của mỗi lớp để đảm bảo tính chính xác của ca kiểm thử.
+#673 09 exam20221m-013 [HÌNH exam20221-mock-p005,exam20221-mock-p006] ?
+Kỹ thuật kiểm thử dựa trên bao phủ các câu lệnh mã nguồn cho phép kiểm chứng được tất cả mọi câu lệnh trong chương trình hay không?
+ A Đúng
+ B Sai
+#674 09 q100-p1-099 
+Kỹ thuật kiểm thử nào sử dụng các đặc tả yêu cầu để xây dựng các ca kiểm thử?
+ A Kiểm thử từ dưới lên
+*B Kiểm thử hộp đen
+ C Kiểm thử hộp trắng
+ D Kiểm thử từ trên xuống
+#675 09 q100-p1-043 
+Kỹ thuật kiểm thử nào thường dùng cho mức kiểm thử đơn vị?
+ A Kỹ thuật kiểm thử tích hợp
+ B Kỹ thuật kiểm thử hộp đen
+*C Kỹ thuật kiểm thử hộp trắng
+ D Kỹ thuật kiểm thử hồi quy
+#676 09 lms-pr11-001 
+Kỹ thuật này sử dụng các đặc tả yêu cầu để sinh các ca kiểm thử?
+ A Kiểm thử hồi quy.
+ B Kiểm thử chấp nhận.
+*C Kiểm thử hộp đen.
+ D Kiểm thử hộp trắng
+#677 09 q100-p2-053 
+Lý do khiến người phát triển phần mềm phải tạo nguyên mẫu:
+ A Tạo nguyên mẫu làm cơ sở cho việc viết đặc tả cho sản phẩm.
+ B Tạo nguyên mẫu dùng làm bản test cho phần mềm sau này
+ C Tạo nguyên mẫu giúp hạ thấp chi phí sửa lỗi.
+*D Tất cả đều đúng
+#678 09 lms-0901-003 
+Lỗi của một phần mềm
+ A Là không thõa mãn yêu cầu của khách hàng.
+ B Là không đáp ứng về mặt chức năng của sản phẩm.
+ C Được phát hiện trực tiếp bởi lập trình viên.
+*D Là sự khác biệt giữa sản phẩm với các yêu cầu đặt ra.
+#679 09 lms-ch09-end-016 
+Mô hình chữ V cho phép đánh giá chất lượng phần mềm qua
+ A Các hoạt động trong tiến trình xây dựng phần mềm
+ B Các hoạt động phân tích và kiểm thử
+ C Các hoạt động kiểm chứng và xác nhận
+*D Các pha phát triển bởi các hoạt động kiểm thử tương ứng
+#680 09 q100-p2-055 
+Mật độ lỗi (defect density) dùng để đo lường:
+*A Chất lượng sản phẩm cuối
+ B Dự án phần mềm
+ C Quá trình sản xuất
+ D Chất lượng bảo trì
+#681 09 exam20221-009 ?
+Một chu trình động (dynamic process) cho phép kiểm tra xem liệu chúng ta đã phát triển một sản phẩm theo các yêu cầu của khách hàng hay không.
+ A Đảm bảo chất lượng
+ B Quản lý chất lượng
+ C Verification - Xác minh
+ D Validation - Kiểm chứng
+#682 09 exam20221m-018 [HÌNH exam20221-mock-p007,exam20221-mock-p010] ?
+Một hoạt động cho phép kiểm tra xem liệu chúng ta đã phát triển một sản phẩm đúng hay không.
+ A Validation - Kiểm chứng
+ B Đảm bảo chất lượng
+ C Quản lý chất lượng
+ D Verification - Xác minh
+#683 09 lms-0908-002 
+Mục đích của bảo trì là
+*A Sửa đổi một phần mềm đã được phát triển .
+*B Cải thiện hiệu quả của sản phẩm.
+ C Thay đổi phần mềm theo yêu cầu mới của khách hàng .
+*D Hiệu chỉnh lỗi của phần mềm.
+#684 09 lms-0901-004 
+Phát biển nào sau đây không đúng đối với mô hình chữ V
+ A Validation là kiểm tra xem sản phẩn có thỏa mãn các yêu cầu người dùng hay không.
+*B Là mô hình đánh giá chất lượng sản phẩm dựa trên góc nhìn của người dùng cuối.
+ C Là mô hình cho hoạt động phát triển và đánh giá chất lượng phần mềm.
+ D Verification là xác minh xem hệ thống có được xây dựng đúng hay không.
+#685 09 lms-ch09-end-020 
+Phát biểu nào là sai cho hoạt động kiểm thử
+ A Có hai kĩ thuật kiểm thử cơ bản, đó là: kiểm thử hộp đen và kiểm thử hộp trắng
+ B Hoạt động kiểm thử cần được tiến hành trực tiếp trên chương trình
+ C Cần thiết kế các ca kiểm thử để phát hiện nhiều lỗi có thể nhất có thể
+*D Thực hiện thao tác kiểm thử có thể khẳng định được phần mềm không có lỗi
+#686 09 lms-ch09-end-019 
+Phát biểu nào là sai về kiểm thử
+ A Một ca kiểm thử được gọi là đạt nếu nó trả về đúng kết quả như trong thiết kế
+ B Một kiểm thử có kết quả đạt không mang lại nhiều ý nghĩa trong việc phát hiện lỗi
+ C Tập các ca kiểm thử cho một chức năng hoặc một nhóm chức năng của phần mềm được gọi là một test suite
+*D Ca kiểm thử là một cặp giá trị đầu vào và giá trị đầu ra khi thực hiện kiểm thử
+#687 09 lms-0902-005 
+Phát biểu nào là sai đối với các kĩ thuật thiết kế ca kiểm thử theo kiểm thử hộp trắng
+ A Bao phủ điểm sử dụng của biến.
+ B Bao phủ lệnh.
+ C Bao phủ điểm định nghĩa của biến.
+*D Phân vùng tương đương.
+#688 09 lms-0902-004 
+Phát biểu nào là sai đối với kiểm thử hộp trắng
+ A Có thể triển khai ở bước tích hợp các module.
+*B Người dùng hệ thống có thể tham gia thực hiện tùy từng giai đoạn cụ thể.
+ C Được thực hiện chủ yếu bởi lập trình viên hoặc kiểm thử viên
+ D Có thể áp dụng ở giai đoạn kiểm thử đơn vị.
+#689 09 lms-0903-003 
+Phát biểu nào là sai đối với kĩ thuật bao phủ nhánh
+ A Không đảm bảo tìm được giá trị của dữ liệu để tất cả các nhánh rẽ đều được xét.
+*B Luôn thiết kế được đường đi tương ứng với các nhánh rẽ.
+ C Các nhánh rẽ làm mọi câu lệnh đều được thực thi ít nhất một lần.
+ D Bao phủ nhánh đảm bảo bảo phủ lệnh.
+#690 09 lms-0905-001 
+Phát biểu nào là sai đối với phương pháp kiểm thử hộp đen
+ A Kiểm thử hộp đen dựa trên yêu cầu và chức năng của chương trình.
+*B Cấu trúc của đơn vị chương trình quyết định đến việc thiết kế các test case.
+ C Được thực hiện bởi kiểm thử viên.
+ D Không xác định được việc sẽ kiểm soát lỗi như thế nào.
+#691 09 lms-0907-003 
+Phát biểu nào sau đây là đúng với quy trình đảm bảo chất lượng phần mềm
+ A Phụ thuộc vào yêu cầu cụ thể của khách hàng.
+*B Xác định xem sản phẩm hoặc dịch vụ đang được phát triển có đạt được các yêu cầu theo đặc tả ban đầu hay không.
+ C Là việc phối hợp giữa đội ngũ phát triển và khách hàng.
+*D Quy trình đảm bảo chất lượng là một quy trình mang tính hệ thống.
+#692 09 lms-ch09-end-008 
+Phát biểu nào sau đây là đúng đối với bảo trì phòng ngừa
+*A Sửa dổi để thích hợp với các yêu cầu có thể có trong tương lai của người dùng
+ B Sửa lỗi của hệ thống
+*C Cần hiểu về thiết kế và lập trình lại
+*D Tính đến việc mở rộng hoặc thay đổi trong tương lai
+#693 09 q100-p1-091 
+Phát biểu sai về kiểm thử phần mềm?
+ A Bộ dữ liệu kiểm thử không nên dư thừa và quá phức tạp
+ B Bộ dữ liệu kiểm thử phải có tính chọn lọc
+*C Bộ dữ liệu kiểm thử nhằm xác định phần mềm không có lỗi
+ D Bộ dữ liệu kiểm thử phải có khả năng tìm ra lỗi cao
+#694 09 lms-pr11-005 
+Phương pháp kiểm thử nào phù hợp với việc kiểm thử các chức năng của chương trình
+ A Kiểm thử chấp nhận.
+ B Kiểm thử hệ thống.
+*C Kiểm thử hộp đen.
+ D Kiểm thử hộp trắng
+#695 09 lms-pr11-002 
+Phương pháp kiểm thử nào được sử dụng cho công tác kiểm tra với cấu trúc và giải thuật của chương trình
+ A Kiểm thử dưới lên.
+ B Kiểm thử hộp đen.
+ C Kiểm thử tích hợp.
+*D Kiểm thử hộp trắng.
+#696 09 lms-ch09-end-010 
+Quy trình bảo trì được tiến hành như thế nào
+ A Tập trung vào bước kiểm thử và sửa lỗi
+ B Chú ý đến thiết kế hệ thống và lập trình
+*C Tuân theo các pha như quá trình phát triển phần mềm
+ D Cần thiết kế lại trước khi lập trình
+#697 09 lms-0907-004 
+Quy trình kiểm thử trong đảm bảo chất lượng phần mềm gồm các hoạt động nào sau đây
+*A Thực thi kiểm thử.
+*B Chuẩn bị, lên kế hoạch kiểm thử.
+ C Đánh giá kết quả kiểm thử.
+*D Quản lý kiểm thử.
+#698 09 lms-ch09-end-018 
+Quá trình bảo trì phần mềm cần
+ A Sử dụng môi trường cũ để thực hiện việc kiểm thử
+*B Cập nhật các tài liệu mô tả tương ứng với công tác bảo trì
+*C Kiểm thử tính nhất quán của các thành phần bằng kiểm thử tích hợp
+*D Sử dụng các ca kiểm thử và dữ liệu kiểm thử trước để kiểm thử lại hệ thống
+#699 09 lms-ch09-end-005 
+Quản lý cấu hình trong đảm bảo chất lượng phần mềm nhằm mục đích
+*A Đảm bảo cho các nhóm phát triển có thể làm việc trên cùng mã nguồn
+*B Xác định lỗi xuất hiện ở mã nguồn nào
+*C Tạo điều kiện cho việc kiểm thử tự động
+*D Các phiên bản không bị ảnh hưởng bởi lỗi cấu trúc
+#700 09 lms-ch09-end-003 
+Quản lý mã nguồn làm tăng hiệu quả cho đảm bảo chất lượng phần mềm vì
+*A Mã nguồn thống nhất sẽ giúp cho việc bảo trì sản phẩm sẽ dễ dàng hơn
+*B Cải tiến được kĩ năng thành viên của đội dự án
+ C Các nhóm/thành viên có thể làm việc một cách độc lập
+*D Cho phép phát hiện lỗi sớm và giảm thiểu tác động của lỗi lên các thành phần phụ thuộc khác
+#701 09 lms-ch09-end-012 
+Quản lý yêu cầu trong quy trình đảm bảo chất lượng phần mềm cần thực hiện các hoạt động
+*A Nắm bắt các vấn đề của dự án
+*B Xác định các hạn chế và ngoại lệ từ yêu cầu
+*C Cung cấp cơ sở cho các ước tính dự án, phát triển mã nguồn và các quy trình kiểm chứng
+*D Xác định chức năng của hệ thống
+#702 09 lms-0903-002 
+Sử dụng kĩ thuật bao phủ nhánh trong kiểm thử luồng điều khiển nhằm mục đích
+ A Kiểm tra giá trị điều kiện của điểm quyết định phải là true.
+ B Câu lệnh điều kiện bất kì luôn được thực hiện ít nhất một lần.
+ C Xác định giá trị đầu ra khi chương trình thực hiện câu lệnh điều kiện tương ứng.
+*D Đảm bảo các nhánh tại điểm quyết định ở trên đồ thị luồng điều khiển phải được xem xét.
+#703 09 lms-0904-005 [HÌNH lms-0904-p005-01] 
+Test case tương ứng với câu lệnh trả về return true; của đoạn chương trình là
+ A <2, 8, false>
+ B không có đáp án nào đúng
+*C <4, 8, true>
+ D <1, 5, false>
+#704 09 lms-0904-003 [HÌNH lms-0904-p003-01] 
+Test case tương ứng với nhánh (qt * 0.3 + ck * 0.7) < 4 (đúng) trên đồ thị luồng điều khiển là
+ A không có đáp án nào đúng
+*B <1, 5, false>
+ C <4, 8, true>
+ D <2, 8, false>
+#705 09 lms-0904-002 [HÌNH lms-0904-p002-01] 
+Test case tương ứng với đường đi qua các node 1-2-4-5 được thể hiện trên đồ thị là
+*A <2, 8, false>
+ B không tồn tại
+ C <1, 5, false>
+ D <4, 8, true>
+#706 09 lms-ch09-end-015 
+Thao tác kiểm thử cần chú ý đến
+*A Cấu trúc của chương trình
+*B Thiết kế kết quả đầu ra
+ C Môi trường phát triển
+*D Yếu tố hồi quy
+#707 09 lms-0901-002 
+Theo định nghĩa của IEEE thì chất lượng của sản phẩm phần mềm không bao gồm
+*A Đáp ứng được các yêu cầu của người phát triển.
+ B Đạt được mong đợi của khách hàng.
+ C Đạt được các yêu cầu đặt ra.
+ D Đạt được mong đợi của người dùng.
+#708 09 q100-p1-077 
+Thiết kế dữ liệu kiểm thử (testcase) cần theo ràng buộc?
+ A Nỗ lực và thời gian là tối thiểu
+ B Theo một cách thức đầy đủ
+*C Tất cả các lựa chọn còn lại
+ D Mục tiêu nhằm khám phá lỗi
+#709 09 exam20211-011 [HÌNH exam20211-scan-p014] ?
+Thông báo cho kỹ sư phát triển loại bug nào cần được sửa chữa trước được gọi là ......
+ A thiết lập mức độ nghiêm trọng của bug
+ B thiết lập mức độ ưu tiên của bug
+ C khả năng có thể sửa chữa được của bug
+ D khả năng theo vết bug
+#710 09 exam20221-019 ≈709 ?
+   - A=thiết lập mức  B=thiết lập mức  C=khả năng có th D=khả năng theo 
+#711 09 q100-p2-001 
+Thẩm định là công việc chỉ được thực hiện sau:
+ A Giai đoạn đặc tả
+ B Giai đoạn thiết kế và lập trình
+ C Các giai đoạn phát triển phần mềm như: đặc tả, thiết kế, lập trình.
+*D Tất cả các giai đoạn phát triển phần mềm như: đặc tả, thiết kế, lập trình.
+#712 09 lms-ch09-end-011 
+Thứ tự các bước để giải quyết bài toán kiểm thử hộp trắng với luồng điều khiển là
+ A Vẽ đồ thị CFG tương ứng với đoạn chương trình đã cho. Xác định các đường đi (nhánh rẽ/câu lệnh) tương ứng theo yêu cầu. Xác định các giá trị đầu vào tương ứng theo các đường đi (nhánh rẽ/câu lệnh). Thực hiện các test case.
+*B Vẽ đồ thị CFG tương ứng với đoạn chương trình đã cho. Xác định các đường đi (nhánh rẽ/câu lệnh) tương ứng theo yêu cầu. Xác định các giá trị đầu vào tương ứng theo các đường đi (nhánh rẽ/câu lệnh). Xác định các test case.
+ C Thiết kế các test case. Vẽ đồ thị CFG tương ứng với đoạn chương trình đã cho. Xác định các đường đi (nhánh rẽ/câu lệnh) tương ứng theo yêu cầu. Xác định các giá trị đầu vào tương ứng theo các đường đi (nhánh rẽ/câu lệnh).
+ D Vẽ đồ thị CFG tương ứng với đoạn chương trình đã cho. Thiết kế các test case. Xác định các đường đi (nhánh rẽ/câu lệnh) tương ứng theo yêu cầu. Xác định các giá trị đầu vào tương ứng theo các đường đi (nhánh rẽ/câu lệnh).
+#713 09 lms-0906-005 
+Thứ tự các bước để giải quyết bài toán kiểm thử hộp đen với lớp tương đương là
+ A Xác định các dữ liệu đầu vào và miền giá trị tương ứng. Thiết kế các test case. Lấy giá trị thích hợp cho các dữ liệu đầu ra. Xác định các test case.
+*B Xác định các dữ liệu đầu vào và miền giá trị tương ứng. Phân các lớp cho miền giá trị của dữ liệu. Lấy giá trị thích hợp cho các dữ liệu đầu ra. Xác định các test case.
+ C Phân các lớp cho miền giá trị của dữ liệu. Xác định các dữ liệu đầu vào và miền giá trị tương ứng. Lấy giá trị thích hợp cho các dữ liệu đầu ra. Thiết kế các test case.
+ D Thiết kế các test case. Phân các lớp cho miền giá trị của dữ liệu. Lấy giá trị thích hợp cho các dữ liệu đầu ra. Xác định các test case.
+#714 09 lms-ch09-end-009 
+Thực hiện kiểm thử bao gồm
+*A Phân tích các kết quả thực thi
+*B Thực thi các ca kiểm thử
+ C Thiết kế ca kiểm thử theo yêu cầu
+*D Thu thập và ghi nhận lỗi
+#715 09 exam20221-026 ?
+Thực hiện kiểm thử lại toàn bộ hệ thống phần mềm sau khi một thay đổi được tạo ra được gọi là gì?
+ A Kiểm thử hệ thống
+ B Kiểm thử tích hợp
+ C Kiểm thử lại (retesting)
+ D Kiểm thử hồi quy
+#716 09 q100-p2-014 
+Trong các giai đoạn phát triển phần mềm, thứ tự kiểm thử nào sau đây phù hợp nhất?
+ A Kiểm thử hệ thống → Kiểm thử đơn vị → Kiểm thử tích hợp
+*B Kiểm thử đơn vị → Kiểm thử tích hợp → Kiểm thử hệ thống
+ C Kiểm thử hệ thống → Kiểm thử tích hợp → Kiểm thử đơn vị
+ D Kiểm thử đơn vị → Kiểm thử hệ thống → Kiểm thử tích hợp
+#717 09 lms-0903-005 
+Trong kiểm thử hộp trắng với luồng điều khiển
+ A Bao phủ lệnh luôn được đảm bảo trong mọi trường hợp.
+ B Có thể xét bao phủ nhánh và bao phủ lệnh thay thế cho bao phủ đường dẫn.
+*C Tiêu chí mạnh nhất là bao phủ mọi đường dẫn.
+ D Tiêu chí bao phủ nhánh còn được gọi là bao phủ điểm quyết định.
+#718 09 exam20221-018 ?
+Trong những vấn đề sau, vấn đề nào không thuộc phạm vi quản trị dự án?
+ A Lập kế hoạch dự án
+ B Tất cả các vấn đề liệt kê ở đây đều thuộc phạm vi quản trị dự án
+ C Đảm bảo chất lượng
+ D Kiểm tra phạm vi
+#719 09 q100-p2-007 
+Trong quá trình phát triển phần mềm, giai đoạn bảo trì phần mềm có nghĩa là
+*A Thay đổi và phát triển hệ thống đã được xây dựng.
+ B Xây dựng không gian giải pháp cho vấn đề.
+ C Xây dựng một hệ thống thực hiện được dựa vào thiết kế
+ D Thẩm định lại tính đúng đắn của giải pháp theo yêu cầu ban đầu đã đặt ra.

@@ -1,0 +1,383 @@
+583 07 maianh-p2-020 [HÌNH maianh-gf-p029-01,maianh-gf-p029-02] ?
+Tình huống sau đây được mô phỏng như thế nào đối bằng biểu đồ lớp? Trong một cuộc hẹn (Date), chỉ có duy nhất hai người tham gia, một người có thể tham gia nhiều cuộc hẹn khác nhau. Từ một thể hiện cụ thể lớp Person, không thể truy xuất ra toàn bộ cuộc hẹn của người đó. Ghi chú: Các dấu x ở một đầu của quan hệ association thể hiện không cho phép liên kết đối với đầu đó.
+ A Option 1
+ B Option 2
+ C Option 3
+ D Option 4
+#584 07 q100-p1-017 
+Tính gắn kết (cohension) là một chỉ số chất lượng để đánh giá thiết kế một module?
+*A Tập trung vào một nhiệm vụ đơn nhất
+ B Được kết nối với các module khác và thế giới bên ngoài
+ C Có thể được viết gọn hơn
+ D Hoàn thành chức năng của nó một cách kịp thời
+#585 07 lms-ch07-end-015 
+Tính gắn kết (cohension) là một chỉ số chất lượng để đánh giá thiết kế một mô-đun ...?
+*A Tập trung vào một nhiệm vụ đơn nhất
+ B Được kết nối với các mô-đun khác và thế giới bên ngoài
+ C Có thể được viết gọn hơn
+ D Hoàn thành chức năng của nó một cách kịp thời
+#586 07 lms-ch07-end-014 
+Việc đo “độ mạnh” của sự kết nối giữa hai thành phần hệ thống được biết như là?
+ A Cohesion (gắn kết)
+ B Inheritance (kế thừa)
+*C Coupling (liên kết)
+ D Aggregation (kết tập)
+#587 07 lms-0706-003 
+Yêu cầu sau đây thuộc loại nào: Nhân viên quản lý có thể xuất báo cáo thống kê theo tháng một cách nhanh chóng theo các tiêu chí sau: Về thời gian: Trung bình, thời gian cần thiết để xuất báo cáo không được vượt quá 1 phút. Về số hành động tương tác cần thực hiện: Quá trình xuất báo cáo sẽ được hoàn thành trong vòng 3 lần nhấp chuột.
+*A Yêu cầu và mục tiêu về tính dùng được
+ B Yêu cầu xuất phát từ nhu cầu của người dùng và bối cảnh sử dụng
+ C Yêu cầu phát sinh từ các tiêu chuẩn, hướng dẫn, kiến thức về công thái học và giao diện người dùng
+ D Yêu cầu của tổ chức / cộng đồng, có ảnh hưởng trực tiếp đến người dùng
+#588 07 q100-p2-047 
+Đáp án nào sau đây không đại diện cho thiết kế hướng đối tượng?
+*A Các thủ tục trong thiết kế cấu trúc được phân rã dưới dạng các lớp và đối tượng
+ B Chương trình được xem như là một tập hợp các đối tượng
+ C Biểu diễn bằng các biểu đồ lớp cho biết một chương trình tạo ra từ những lớp nào và quan hệ giữa chúng
+ D Phương pháp hướng đối tượng kết hợp cả phương pháp hướng cấu trúc
+#589 07 lms-0706-001 
+Đâu không phải là một thành phần của bản mô tả bối cảnh sử dụng ?
+ A Môi trường kỹ thuật (phần cứng, phần mềm và thiết bị)
+ B Mục tiêu và đặc điểm của nhiệm vụ
+*C Tiêu chuẩn, hướng dẫn, kiến thức về công thái học và giao diện người dùng
+ D Đặc điểm của người dùng
+#590 07 lms-0705-004 
+Đâu không phải là một thành phần của đặc tả giao diện người dùng ?
+ A Đặc tính, hành vi, mối quan hệ giữa các nhiệm vụ và hệ thống
+ B Phần tử giao diện biểu diễn nhiệm vụ và hệ thống
+*C Mục tiêu khả năng sử dụng chi tiết theo nhiệm vụ cụ thể
+ D Phương thức biểu diễn các phần tử giao diện
+#591 07 lms-0705-005 
+Đâu không phải là một thành phần của đặc tả tương tác người dùng ?
+ A Kiến trúc thông tin
+*B Phần tử giao diện biểu diễn nhiệm vụ và hệ thống
+ C Thiết kế quy trình làm việc của người dùng
+ D Mục tiêu khả năng sử dụng chi tiết theo nhiệm vụ cụ thể
+#592 07 lms-0705-003 
+Đâu không phải là một đặc tính mong muốn của giao diện ?
+ A Trải nghiệm người dùng
+ B Tính dùng được
+*C Tính bí mật
+ D Tính dễ truy cập
+#593 07 lms-0706-002 
+Đâu không phải là yêu cầu người dùng về giao diện?
+ A Yêu cầu và mục tiêu về tính dùng được
+ B Yêu cầu xuất phát từ nhu cầu của người dùng và bối cảnh sử dụng
+*C Yêu cầu về an toàn thông tin
+ D Yêu cầu của tổ chức / cộng đồng, có ảnh hưởng trực tiếp đến người dùng
+#594 07 lms-0708-002 
+Đâu là mô tả đúng nhất cho cơ chế hỗ trợ định vị khi người dùng tương tác?
+*A Có cơ chế giúp người dùng xác định được vị trí màn hình hiện tại và quan hệ với các màn hình khác
+ B Có cơ chế để có thể thay đổi, hủy bỏ thao tác điều hướng trước đó
+ C Có dịch vụ tìm kiếm nội dung
+ D Có cơ chế liên kết đến các màn hình có liên quan theo quy trình nghiệp vụ
+#595 07 lms-0708-001 
+Đâu là mô tả đúng nhất cho luồng người dùng (user flows)?
+*A Biểu diễn lộ trình của một cá nhân cụ thể thông qua thiết kế hiện có.
+ B Biểu diễn trình tự tương tác người dùng cần thực hiện để hoàn thành một nhiệm vụ hoặc mục tiêu cụ thể trong hệ thống
+ C Biểu diễn tất cả các điều hướng được phép thực hiện giữa các màn hình của ứng dụng
+ D Biểu diễn một nhóm các thông tin bị hiện thị trên vài màn hình khác nhau
+#596 07 lms-0708-005 
+Đâu là mô tả đúng nhất cho thứ tự duyệt tin bằng mắt của con người ?
+ A Trái - phải, trên - dưới, ngược chiều kim đồng hồ
+ B Trên - dưới, trái - phải, theo chiều kim đồng hồ
+ C Trên - dưới, trái - phải, ngược chiều kim đồng hồ
+*D Trái - phải, trên - dưới, theo chiều kim đồng hồ
+#597 07 lms-ch07-end-003 [HÌNH lms-ch07-end-p002-01] 
+Đây là một đoạn giả mã thiết kế thuật toán xử lý cấu hình hiển thị trên một trang web thương mại điện tử. Hãy lựa chọn phương án cải thiện thiết kế thuật toán mà không làm thay đổi hành vi của nó.
+ A Các giá trị hằng chuyển thành các giá trị tham số được truyền vào khi gọi phương thức
+ B Thay thế các chuỗi được mã hóa cứng ’compact’ và ’detailed’ bằng các hằng chuỗi hoặc dưới dạng enum
+*C Đóng gói 3 giá trị được truyền cho các thuộc tính maxDescriptionLength, numSimilarProductsToShow và numReviewsToShow thành lớp ProductDisplayType
+ D Sử dụng cấu trúc switch thay cho if else
+#598 07 lms-0704-003 
+Để biểu diễn các quan hệ vật lý giữa phần mềm và các thành phần phần cứng trong một hệ thống bạn sẽ dụng sơ đồ nào của UML?
+ A Sơ đồ trạng thái (State Diagram)
+ B Sơ đồ lớp (Class Diagram)
+ C Sơ đồ hoạt động (Activity Diagram)
+*D Sơ đồ triển khai (Deployment Diagram)
+#599 08 lms-0803-004 ?
+Check-list của tái cấu trúc mã nguồn KHÔNG bao gồm yêu cầu nào?
+ A Không có chức năng mới nào được thêm vào
+ B Tuân thủ các quy tắc viết mã nguồn
+ C Pass tất cả các kiểm thử
+ D Code đã dễ đọc, dễ hiểu hơn chưa?
+#600 08 lms-0802-003 
+Chú thích cho một hàm nên...
+ A Mô tả hàm làm như thế nào? (HOW)
+*B Mô tả hàm làm gì? (WHAT)
+ C Mô tả tại sao phải có hàm này? (WHY)
+ D Mô tả khi nào cần gọi hàm này? (WHEN)
+#601 08 lms-0804-005 
+Chúng ta sử dụng /// hoặc /** để bắt đầu chú thích trước các phương thức là để...
+ A các IDE tái cấu trúc mã nguồn cho phương thức
+ B vô hiệu hóa toàn bộ phương thức đó
+ C các IDE kiểm tra quy ước viết mã của phương thức
+*D các IDE tự động sinh ra các gợi ý để viết chú thích cho phương thức
+#602 08 lms-0803-005 
+Các khái niệm ”lớp lười”, ”mã trùng lặp”, ”phương thức dài”... là dấu hiệu của?
+*A Mã nguồn ”bốc mùi”
+ B Mã nguồn cần tái cấu trúc
+ C Mã nguồn cần rà soát
+ D Mã nguồn có lỗi
+#603 08 lms-pr09-001 
+Khi xây dựng phần mềm, cần phải lưu ý
+ A Tổng hợp các chức năng có liên quan của mô hình vào cùng một lớp model
+*B Không được viết mã nguồn xử lý trực tiếp trên giao diện
+ C Thiết kế biểu đồ lớp phải độc lập với thiết kế kiến trúc hệ thống
+ D Tất cả các lưu ý
+#604 08 lms-0804-004 
+Kỹ thuật tái cấu trúc mã nguồn sử dụng Null Object được sử dụng khi nào?
+ A Tất cả các trường hợp trên
+*B Trong mã nguồn có rất nhiều kiểm tra đối tượng có phải null hay không
+ C Trong mã nguồn có nhiều phương thức trả về null
+ D Trong mã nguồn có rất nhiều đối tượng mang giá trị null
+#605 08 lms-0803-001 
+Lợi ích của việc rà soát mã nguồn?
+ A Giảm thiểu công sức phải làm lại
+ B Phát hiện lỗi sớm
+ C Chia sẻ tri thức
+*D Tất cả các đáp án
+#606 08 exam20221-038 ?
+Lựa chọn nào là quá trình cải thiện mã nguồn mà không cần viết thêm các chức năng mới, làm cho mã nguồn sạch hơn và chuyển đổi thiết kế phức tạp khó hiểu thành đơn giản.
+ A Rà soát mã nguồn
+ B Gỡ lỗi mã nguồn
+ C Biên soạn tài liệu đi kèm mã nguồn
+ D Tái cấu trúc mã nguồn
+#607 08 exam20221m-005 [HÌNH exam20221-mock-p002,exam20221-mock-p013] ?
+Lựa chọn nào là quá trình mà mã nguồn (và cả thiết kế) được xem xét lại bởi một người (hoặc một nhóm người) khác thay vì chính tác giả?
+ A Kiểm thử đơn vị
+ B Tái cấu trúc mã nguồn
+ C Gỡ lỗi mã nguồn
+ D Rà soát mã nguồn
+#608 08 lms-0801-002 
+Lựa chọn nào sau đây KHÔNG PHẢI là một mục tiêu của việc xây dựng phần mềm?
+*A Biên soạn tài liệu đi kèm với mã nguồn
+ B Thực hiện các tác vụ theo chỉ định của thiết kế
+ C Giảm chi phí của các giai đoạn kiểm thử và bảo trì
+ D Làm cho mã nguồn dễ đọc, dễ hiểu hơn
+#609 08 exam20221m-016 [HÌNH exam20221-mock-p006,exam20221-mock-p007] ?
+Lựa chọn nào sau đây không phải là một quy tắc cơ bản của phong cách lập trình tốt?
+ A Chú thích cho từng dòng lệnh trong mã nguồn
+ B Mỗi function/method phải có một nhiệm vụ rõ ràng
+ C Tuân thủ quy tắc đặt tên nhất quán, gợi nhớ, có tính miêu tả
+ D Cấu trúc chương trình rõ ràng, dễ hiểu, khúc triết
+#610 08 lms-0802-005 ≈609 
+   C A=Tuân thủ quy t B=Cấu trúc chươn C=Chú thích cho  D=Mỗi function/m
+#611 08 lms-pr09-005 
+Mã bốc mùi ”Data Clump” là mã nguồn có dấu hiệu...
+*A Nhiều dữ liệu được truyền qua lại trong mã nguồn mà không được gói lại thành một đối tượng riêng biệt
+ B Có nhiều thay đổi được thực hiện trong một lớp
+ C Có nhiều đoạn mã bị trùng lặp do thiết kế dạng copy-pasta
+ D Khi có một thay đổi, phải thực hiện thay đổi ở nhiều lớp
+#612 08 lms-pr09-004 
+Mã bốc mùi ”Shotgun Surgery” là mã nguồn có dấu hiệu...
+ A Có nhiều đoạn mã bị trùng lặp do thiết kế dạng copy-pasta
+ B Nhiều dữ liệu được truyền qua lại trong mã nguồn mà không được gói lại thành một đối tượng riêng biệt
+ C Có nhiều thay đổi được thực hiện trong một lớp
+*D Khi có một thay đổi, phải thực hiện thay đổi ở nhiều lớp
+#613 08 exam20221-003 ?
+Mục tiêu của bước phân tích yêu cầu trong quy trình xây dựng phần mềm là:
+ A Chuyển các yêu cầu của hệ thống thành mã nguồn chương trình
+ B Trực quan hóa các module chương trình
+ C Kiểm tra độ chính xác của chương trình so với yêu cầu
+ D Xác định xem hệ thống hiện tại đã làm được những gì, làm như thế nào, còn tồn tại các vấn đề gì
+#614 08 exam20221m-021 [HÌNH exam20221-mock-p009] ≈613 ?
+   - A=Kiểm tra độ ch B=Chuyển các yêu C=Xác định xem h D=Trực quan hóa 
+#615 08 q100-p1-051 
+Những lựa chọn nào sau đây là các nhiệm vụ chung trong xây dựng phần mềm?
+ A Thiết kế một giao diện người dùng
+*B Lập trình một thành phần phần mềm
+*C Kiểm thử đơn vị cho một thành phẩn
+ D Đánh giá chất lượng của thành phần
+#616 08 lms-pr09-003 
+Quá trình tái cấu trúc mã nguồn nên được thực hiện
+ A Khi nhà phát triển có thời gian
+ B Liên tục trong suốt thời gian xây dựng phần mềm
+ C Sớm nhất có thể
+*D Sau khi đã xây dựng các test case
+#617 08 lms-0804-001 
+Theo nguyên tắc tái cấu trúc mã nguồn của Java, dấu ngoặc nhọn mở một block mới nên được viết ở...
+ A Dòng tiếp theo sau khai báo, cùng dòng với các khối lệnh của block
+ B Dòng tiếp theo sau khai báo, thẳng lề với khai báo
+*C Cùng dòng với khai báo
+ D Dòng tiếp theo sau khai báo, thẳng lề với các khối lệnh của block
+#618 08 lms-pr10-001 
+Theo quy ước viết mã Java (Java coding convention), tên biến nên là...
+ A Động từ, viết hoa chữ cái đầu tiên
+*B Danh từ, viết thường chữ cái đầu tiên
+ C Danh từ, viết hoa chữ cái đầu tiên
+ D Động từ, viết thường chữ cái đầu tiên
+#619 08 lms-pr10-002 
+Theo quy ước viết mã Java (Java coding convention), tên lớp và tên giao diện nên là...
+ A Danh từ, viết thường chữ cái đầu tiên
+ B Động từ, viết thường chữ cái đầu tiên
+ C Động từ, viết hoa chữ cái đầu tiên
+*D Danh từ, viết hoa chữ cái đầu tiên
+#620 08 lms-pr10-003 ≈618 
+   D A=Động từ, viết  B=Danh từ, viết  C=Danh từ, viết  D=Động từ, viết 
+#621 08 lms-0801-004 
+Trong các loại mô thức lập trình, Procedural paradigm, Structured paradigm, Object-oriented paradigm, và Database oriented paradigm: định nghĩa về Structured paradigm là...
+ A Các câu lệnh được đưa ra lần lượt
+ B Các thành phần của một chương trình được coi là các đối tượng, và có thể tương tác với nhau bằng cách ”truyền thông điệp”
+ C Sử dụng các câu truy vấn, query, để yêu cầu máy tính thực hiện một công việc.
+*D Các câu lệnh được tổ chức một cách có cấu trúc (vd. thành các hàm), tương tự như tư tưởng ”chia để trị”
+#622 08 q100-p1-083 
+Trong giai đoạn xây dựng phần mềm (software construction phase), mỗi lần lặp sẽ bao gồm?
+ A Analyse requirements, Design solution, Integration, Document solution, Implement design, Test solution
+ B Implement design, Validate design, Integration, Test solution, Document solution
+*C Analyse requirements, Design solution, Validate design, Implement design, Test solution, Document solution
+ D Design solution, Test solution, Validate design, Test solution, Integration, Document solution
+#623 08 lms-0801-003 
+Trong hai loại mô thức lập trình, Imperative Paradigm và Declarative Paradigm, định nghĩa về Declarative Paradigm là...
+*A Lập trình viên cung cấp cho máy tính từng bước để hướng dẫn máy tính làm một công việc
+ B Lập trình viên đưa ra các đặc điểm của kết quả muốn có
+#624 08 q100-p2-081 
+Trong quá trình phát triển phần mềm, giai đoạn lập trình phần mềm có nghĩa là
+ A Nhận biết vấn đề, bài toán thực tế, các yêu cầu mà người dùng đặt ra
+*B Xây dựng một hệ thống thực hiện được dựa vào thiết kế.
+ C Xây dựng không gian giải pháp cho vấn đề.
+ D Thẩm định lại tính đúng đắn của giải pháp theo yêu cầu ban đầu đã đặt ra
+#625 08 lms-0803-003 
+Tái cấu trúc mã nguồn có thể tạo ra các lỗi mới cho chương trình
+*A Đúng
+ B Sai
+#626 08 lms-0803-002 
+Tái cấu trúc mã nguồn được thực hiện khi mã nguồn chương trình có lỗi hoặc chưa hoàn thiện, cần phải bổ sung thêm các tính năng mới hoặc sửa lỗi cho chương trình?
+*A Sai
+ B Đúng
+#627 08 lms-0804-003 
+Tên phương thức theo nguyên tắc tái cấu trúc mã nguồn của Java là động từ, và...
+ A viết hoa các chữ cái đầu của từ, thay khoảng trắng bằng dấu gạch dưới
+ B được viết toàn bộ bằng chữ thường
+ C viết hoa các chữ cái đầu của từ
+*D viết hoa các chữ cái đầu của từ, riêng từ đầu tiên viết thường
+#628 08 lms-0801-005 
+Vai trò của bước xây dựng phần mềm trong quy trình thác nước (waterfall) là lớn hơn hay nhỏ hơn các quy trình khác như (Scrum hay Spiral)
+*A Nhỏ hơn
+ B Như nhau
+ C Lớn hơn
+#629 08 lms-pr10-004 
+Viết chú thích tài liệu theo Javadoc có ưu điểm là...
+*A Tất cả các ý trên
+ B Dễ dàng sinh tài liệu từ mã nguồn
+ C Hỗ trợ cho các IDE trong việc cung cấp các gợi ý khi viết mã
+ D Giúp mã nguồn có phong cách viết mã tốt và nhất quán
+#630 08 q100-p1-063 
+Việc biên soạn tài liệu đi kèm với mã nguồn nhằm mục tiêu?
+*A Dễ dàng xác minh sự phù hợp giữa mã nguồn với bản đặc tả của nó
+ B Các thủ tục xử lý chi tiết được thiết kế, mã hoá và hiệu chỉnh
+ C Ước lượng thời gian truy nhập và dung lượng
+ D Giúp phần mềm có hiệu quả kinh tế cao
+#631 08 q100-p1-057 
+Việc che dấu thông tin trong lập trình hướng đối tượng (OOP) được thực hiện theo khái niệm?
+ A Inheritance
+ B Abstraction
+ C Polymorphism
+*D Encapsulation
+#632 08 lms-0802-002 
+Việc mã nguồn có phong cách lập trình tốt có thể giúp cải thiện hiệu năng của chương trình
+*A Sai
+ B Đúng
+#633 08 lms-0802-001 
+Việc mã nguồn có phong cách lập trình tốt có thể giúp giảm chi phí phát triển phần mềm?
+ A Sai
+*B Đúng
+#634 08 lms-0801-001 
+Việc này sau đây là KHÔNG được khuyến khích khi xây dựng một hệ thống lớn?
+ A Nắm vững cấu trúc dữ liệu và giải thuật
+*B Coi mỗi module như một chương trình độc lập không liên kết đến các module khác
+ C Sử dụng các framework hay thư viện có sẵn
+ D Tuân thủ theo các thiết kế
+#635 08 lms-0802-004 
+Vì sao lại ví “phong cách lập trình” tương tự như “thời trang” trong lập trình
+ A Việc lập trình theo “phong cách” sẽ giúp phát triển các phần mềm hỗ trợ thời trang.
+*B Không bắt buộc phải theo phong cách lập trình hay ăn mặc hợp thời trang, tuy nhiên việc tuân theo các quy ước sẽ mang lại các hiệu quả nhất định.
+ C Vì các đoạn chú thích mã nguồn có thể được sử dụng để minh họa bằng các họa tiết, giúp mã nguồn đẹp mắt hơn.
+ D Chúng ta có thể áp dụng các khái niệm trong thiết kế thời trang vào trong phát triển phần mềm.
+#636 08 q100-p1-019 
+Điều nào sau đây là lý do để thực hiện xét duyệt mã (code review)?
+*A Mã có dễ hiểu không?
+ B Đánh giá lập trình viên để thăng chức
+*C Huấn luyện thành viên mới
+ D Sản xuất các trường hợp kiểm thử mới
+#637 08 lms-0804-002 
+Đầu mỗi tệp mã nguồn, chú thích nên mô tả...
+ A Tên lớp
+ B Tên người lập trình
+*C Tất cả những mô tả trên
+ D Mô tả ngắn gọn về những gì chương trình sẽ thực hiện
+#638 09 lms-pr12-002 
+Ai là người thích hợp nhất trong công việc kiểm thử chấp nhận
+ A Người thiết kế.
+*B Khách hàng.
+ C Kĩ sư phần mềm.
+ D Kiểm thử viên.
+#639 09 lms-pr12-001 
+Ai là người thích hợp nhất trong công việc kiểm thử hộp trắng
+ A Kĩ sư phần mềm.
+ B Lập trình viên.
+*C Khách hàng.
+ D Kiểm thử viên.
+#640 09 q100-p1-074 
+Ba giai đoạn tổng quát của công nghệ phần mềm?
+ A What, How, Where
+*B Definition, Development, Support
+ C Programming, Debugging, Maintenance
+ D Analysis, Design, Testing
+#641 09 lms-ch09-end-001 
+Bài toán kiểm thử hộp đen với kĩ thuật phân lớp tương đương có
+*A Yêu cầu kết quả đầu ra
+*B Miền dữ liệu đầu vào
+ C Sơ đồ luồng điều khiển
+ D Mã nguồn của chương trình
+#642 09 lms-0908-005 
+Bảo trì cải tiến nhằm mục đích thay đổi phần mềm ngày càng hoàn thiện, hợp lý và đầy đủ hơn theo các nguyên nhân
+ A Thay đổi môi trường
+*B Mở rộng chức năng
+*C Cải tiến nghiệp vụ
+*D Nâng cao hiệu suất
+#643 09 lms-0908-004 
+Bảo trì sửa lỗi là khắc phục các khiếm khuyết trong phần mềm đến từ các nguyên nhân
+*A Sơ ý của người lập trình hoặc kiểm thử viên
+ B Dự phòng các trường hợp có thể xảy ra
+*C Hiểu nhầm giữa khách hàng và kĩ sư phần mềm
+*D Thiết kế sai
+#644 09 lms-0908-003 
+Bảo trì để thích hợp nhằm mục đích tu chỉnh phần mềm theo các thay đổi đến từ các nguyên nhân
+ A Thay đổi yêu cầu của khách hàng
+*B Thay đổi phần mềm (môi trường, hệ thống)
+*C Thay đổi về cấu trúc hệ thống
+*D Thay đổi phần cứng
+#645 09 lms-ch09-end-013 
+Chất lượng của sản phẩm phần mềm cần
+ A Thõa mãn tất cả các yêu cầu của khách hàng
+ B Mang lại lợi ích cho người phát triển .
+ C Phù hợp với các mục đích đặt ra
+*D Đáp ứng được các yêu cầu kĩ thuật của nó
+#646 09 lms-pr12-005 
+Chỉ ra phát biểu sai khi nói về các kĩ thuật kiểm thử và phân tích
+ A Kiểm thử tích hợp cần đến mã nguồn của chương trình.
+ B Kiểm thử hộp đen có sử dụng đến chương trình.
+*C Các kĩ thuật đều được tiến hành với mã nguồn chương trình.
+ D Kiểm thử hộp trắng cần phân tích mã nguồn của chương trình.
+#647 09 lms-pr12-004 
+Chỉ ra phát biểu sai trong kiểm thử hộp trắng
+ A Được sử dụng trong quá trình kiểm thử tích hợp.
+*B Phù hợp với việc kiểm thử chấp nhận.
+ C Lập trình viên đóng vai trò quan trọng trong quá trình này.
+ D Sử dụng cho kiểm thử đơn vị.
+#648 09 lms-0902-003 
+Chọn phát biểu sai đối với kiểm thử luồng điều khiển
+ A Với mỗi dữ liệu đầu vào chương trình có thể thực hiện theo các đường dẫn khác nhau.
+ B Luồng điều khiển luôn có một điểm bắt đầu và một điểm kết thúc.
+*C Luôn kiểm thử được một đường đi (path) từ điểm bắt đầu đến điểm kết thúc của chương trình.
+ D Thiết kế các ca kiểm thử nhằm tìm ra các đường dẫn có lỗi.
+#649 09 q100-p1-072 
+Chọn phát biểu đúng nhất trong các phát biểu sau?
+ A Mục tiêu chính của kiểm thử chấp nhận là kiểm tra hệ thống tương thích với các hệ thống khác
+*B Mục tiêu chính của kiểm thử chấp nhận là đảm bảo rằng hệ thống có thể đáp ứng đúng nhu cầu, chấp nhận đối với người dùng
+ C Mục tiêu chính của kiểm thử chấp nhận là tìm lỗi trong hệ thống
+ D Mục tiêu chính của kiểm thử chấp nhận là kiểm tra việc đáp ứng yêu cầu phi chức năng
+#650 09 lms-pr03-001 
+Các hành động sau đây: - Kiểm tra kỹ các điều khoản về bàn giao sản phẩm trước khi ký hợp đồng - Thiết lập và thỏa thuận với khách hàng về các tiêu chí nghiệm thu sản phẩm một cách định lượng - Kiểm thử với dữ liệu, hệ thống thật nếu có thể là các hành động ngăn ngừa rủi ro ”Ước tính thời gian và chi phí quá lạc quan”
+ A Đúng
+*B Sai

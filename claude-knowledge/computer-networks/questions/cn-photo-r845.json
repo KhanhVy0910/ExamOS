@@ -1,0 +1,144 @@
+{
+ "doc": "cn-photo-r845",
+ "source": "computer-networks/past-exams/đề chụp/Hình rnh845.jpg",
+ "questions": [
+  {
+   "id": "cn-photo-r845:18",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Kiến trúc phân tầng",
+   "type": "single",
+   "stem": "Trong mô hình OSI, lớp nào chịu trách nhiệm cung cấp dịch vụ truyền tin cậy từ node đến node?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lớp liên kết dữ liệu"
+    },
+    {
+     "key": "B",
+     "text": "Lớp mạng"
+    },
+    {
+     "key": "C",
+     "text": "Lớp giao vận"
+    },
+    {
+     "key": "D",
+     "text": "(đáp án khác)"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-r845",
+     "pages": [
+      1
+     ],
+     "no": "18"
+    },
+    {
+     "doc": "cn-photo-mmt14",
+     "pages": [
+      1
+     ],
+     "no": "18–20"
+    }
+   ],
+   "student_selected": [
+    "C"
+   ],
+   "explanation": "\"Node đến node\" (hop-to-hop) là chức năng của lớp liên kết dữ liệu; lớp giao vận là đầu cuối đến đầu cuối."
+  },
+  {
+   "id": "cn-photo-r845:19",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Địa chỉ IP",
+   "type": "single",
+   "stem": "Đâu là số lượng mạng con và host có thể có cho địa chỉ IP 192.168.35.0 khi được chia mạng con với mặt nạ /28?",
+   "options": [
+    {
+     "key": "A",
+     "text": "6 networks / 64 hosts;"
+    },
+    {
+     "key": "B",
+     "text": "14 networks / 32 hosts;"
+    },
+    {
+     "key": "C",
+     "text": "14 networks / 14 hosts;"
+    },
+    {
+     "key": "D",
+     "text": "30 networks / 64 hosts."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-r845",
+     "pages": [
+      1
+     ],
+     "no": "19"
+    }
+   ],
+   "explanation": "4 bit mạng con, 4 bit host: 2^4−2 = 14 host. Theo quy ước cũ (bỏ mạng con toàn 0 và toàn 1) có 14 mạng; theo quy ước hiện nay là 16 mạng."
+  },
+  {
+   "id": "cn-photo-r845:20",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Chuyển mạch LAN",
+   "type": "multiple",
+   "stem": "Thiết bị nào tạo ra nhiều vùng xung đột (collision domains) trong mạng Ethernet? (chọn 2)",
+   "options": [
+    {
+     "key": "A",
+     "text": "NIC"
+    },
+    {
+     "key": "B",
+     "text": "Hub"
+    },
+    {
+     "key": "C",
+     "text": "Switch"
+    },
+    {
+     "key": "D",
+     "text": "Router"
+    },
+    {
+     "key": "E",
+     "text": "Repeater."
+    }
+   ],
+   "answer": [
+    "C",
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-r845",
+     "pages": [
+      1
+     ],
+     "no": "20"
+    }
+   ]
+  }
+ ],
+ "shared_question_refs": []
+}

@@ -1,0 +1,137 @@
+@doc ce-exam-ck20231
+Q|902042|1|10|Điều chế ASK
+Tín hiệu điều chế ASK có băng thông
+A) Một nửa băng tần cơ sở
+B) Bằng băng tần cơ sở
+C) Gấp đôi băng tần cơ sở
+D) Không có đáp án đúng
+ans=C|src=derived
+exp=Dời phổ lên $\pm f_0$ khiến cả hai dải biên đều chiếm băng thông: $B_{ASK}=2B_{PAM}$.
+Q|3d020f|1,2|4|Nhiễu AWGN
+Nhiễu Gauss được gọi là (chọn câu trả lời đúng nhất)
+A) Nhiễu xanh
+B) Nhiễu tuân theo phân bố chuẩn
+C) Nhiễu trắng
+D) Nhiễu đỏ
+ans=B|src=derived
+exp="Gauss" mô tả phân bố biên độ (phân bố chuẩn); "trắng" mô tả phổ phẳng — hai tính chất độc lập.
+Q|fe0658|2,3,4|2|Định lý lấy mẫu
+Với tín hiệu $s(t)=1+\sin(3000\pi t)+\cos(5000\pi t)$, chu kỳ lấy mẫu Nyquist là
+A) 0.2 ms
+B) 0.4 ms
+C) 0.3 ms
+D) 0.1 ms
+ans=A|src=derived
+exp=$f_{max}=2500$ Hz ⇒ $f_s=5000$ Hz ⇒ $T_s=0.2$ ms.
+Q|896ae3|3,4|3|Tốc độ bit
+Số bit dữ liệu được truyền trong một giây được gọi là
+A) Tốc độ báo hiệu dữ liệu
+B) Tốc độ điều chế
+C) Mã hóa
+D) Không có đáp án đúng
+ans=A|src=derived
+exp=Data signaling rate = số bit truyền mỗi giây; tốc độ điều chế là số ký hiệu mỗi giây (baud).
+Q|e66750|4,5,6|10|Mục đích điều chế
+Điều chế dùng để
+A) Truyền tải khác nhau riêng biệt
+B) Đảm bảo rằng thông tin có thể được truyền đi trên một khoảng cách dài
+C) Cho phép sử dụng ăng-ten khả thi
+D) Giảm băng thông
+ans=B|src=derived
+exp=A, B và C đều là mục đích của điều chế; điều chế không nhằm giảm băng thông.
+note=Độ tin cậy thấp: nhiều phương án cùng đúng, có thể đề gốc hỏi "KHÔNG dùng để" (khi đó là D).
+=|ce-exam-chua-de:x-noise|6,7|
+Q|a6a5bb|6,7,8|6|So sánh các bộ thu
+Cho một hệ thống sử dụng chòm sao điều chế gồm 512 tín hiệu điều chế được xây dựng từ cơ sở trực chuẩn gồm 2 véc tơ cơ sở. Nhận định nào sau đây là đúng.
+A) Hệ thống này không tồn tại trong thực tế vì từ 2 véc tơ cơ sở chỉ xây dựng được 2 tín hiệu điều chế
+B) Bộ thu với bộ lọc phối hợp (matched filter) cần sử dụng 512 bộ lọc thông thấp tương ứng với 512 tín hiệu
+C) Bộ thu tương quan phức tạp hơn bộ thu sử dụng bộ lọc phối hợp (matched filter)
+D) Bộ thu với bộ lọc phối hợp (matched filter) cần sử dụng 514 bộ lọc thông thấp (512 bộ lọc cho tín hiệu điều chế và 2 bộ lọc cho các véc tơ cơ sở) để khôi phục tín hiệu
+ans=C|src=derived
+exp=Bộ thu dùng bộ lọc phối hợp chỉ cần số bộ lọc bằng số chiều cơ sở (2), nên B và D sai; 2 véc-tơ cơ sở biểu diễn được vô số tín hiệu nên A sai.
+Q|bdb9f2|8,9|2|Định lý lấy mẫu
+Ta định nghĩa $f_s$ và $f_m$ lần lượt là tần số lấy mẫu và tần số thông tin. Phổ tín hiệu lấy mẫu có thể không bị chồng chéo khi và chỉ khi
+A) $f_s>f_m$
+B) $f_s>0.5f_m$
+C) $f_s\le f_m$
+D) $f_s\ge2f_m$
+ans=D|src=derived
+exp=Định lý Nyquist–Shannon.
+Q|d32601|9|4|Cơ sở trực chuẩn
+Phát biểu nào sau đây đúng về một cơ sở trong kỹ thuật truyền thông
+A) Không gian tín hiệu có thể được xác định đầy đủ bởi một tập hợp con của các tín hiệu cơ sở
+B) Nó có tính chất trực giao và không gian tín hiệu được xác định dựa trên tổ hợp tuyến tính của tất cả các tín hiệu cơ sở
+C) Các tín hiệu cơ sở có thể không trực giao nhưng phải có năng lượng đơn vị
+D) Không có đáp án đúng
+ans=B|src=derived
+exp=Cơ sở trực chuẩn gồm các tín hiệu trực giao, năng lượng đơn vị; $S$ là tập mọi tổ hợp tuyến tính của chúng.
+=|ce-exam-chua-de:3b6d0f|10|
+Q|x-p11|11|5|Quyết định tại bộ thu
+(Chỉ chụp được phương án cuối) … Tối đa hóa hiệu suất phát hiện cho quá trình $s(t)\to u_T$
+partial=1
+Q|e03ff3|11|10|Điều chế ASK
+ASK hiếm khi được sử dụng trong modem vì
+A) Nó rất nhạy cảm với nhiễu
+B) Nó chỉ quan tâm đến biên độ
+C) Nó chỉ chuyển giữa trạng thái ON và OFF
+D) Không có đáp án đúng
+ans=A|src=derived
+exp=Thông tin nằm ở biên độ, đại lượng bị nhiễu cộng tác động trực tiếp.
+Q|f3d4ce|12|4|Gram-Schmidt
+Phát biểu nào sau đây đúng với cơ sở trực chuẩn
+A) B: Cùng một tập độc lập tuyến tính, nếu viết theo một thứ tự khác thì sẽ tạo ra cùng một cơ sở trực chuẩn
+B) A: Cùng một tập độc lập tuyến tính, nếu viết theo một thứ tự khác thì sẽ tạo ra một cơ sở trực chuẩn khác
+C) C: Bất kỳ cơ sở nào trong không gian vectơ hữu hạn chiều cũng có thể xác định "inner product" mà với nó cơ sở trở thành trực chuẩn
+D) Cả A và C đều đúng
+ans=D|src=derived
+exp=Gram–Schmidt phụ thuộc thứ tự đầu vào; và với mọi cơ sở hữu hạn chiều có thể định nghĩa tích vô hướng $\langle e_i,e_j\rangle=\delta_{ij}$.
+=|ce-exam-chua-de:x-bpsk|12,13|
+Q|d22c72|13,14,15|11|Xác suất lỗi m-PSK
+Trong $m$-PSK, khi $m\to\infty$, xác suất lỗi sẽ tiến tới
+A) 1
+B) Giới hạn
+C) 0
+D) Không có đáp án đúng
+ans=A|src=derived
+exp=Khoảng cách giữa các điểm trên đường tròn tiến tới 0 nên vùng quyết định thu hẹp về 0.
+Q|f7ec09|14,15|2|Tín hiệu năng lượng
+Phát biểu nào sau đây đúng với tín hiệu năng lượng $g(t)$
+A) Tín hiệu năng lượng là một hàm không liên tục
+B) Tín hiệu năng lượng có biên độ tiệm cận 0 khi $t\to\infty$
+C) Tín hiệu năng lượng có biên độ không giới hạn khi $t\to\infty$
+D) Không có đáp án đúng
+ans=B|src=derived
+exp=Để $\int|g|^2dt$ hữu hạn, biên độ (theo nghĩa thông thường) phải tắt dần về 0.
+Q|e5fec0|16|3|Tốc độ bit
+Tốc độ dữ liệu được định nghĩa là
+A) Thông tin trên một đơn vị thời gian
+B) Tỷ lệ thông tin
+C) Số bit thông tin trung bình mỗi giây
+D) Tất cả đáp án trên
+ans=D|src=derived
+Q|c8062d|17|10|Biểu đồ mắt
+Thời gian rung chuyển (time jitter) là
+A) Thay đổi tần số
+B) Thay đổi biên độ
+C) Độ lệch vị trí của các xung
+D) Tất cả đáp án trên
+ans=C|src=derived
+exp=Jitter là sai lệch thời điểm của xung/cạnh tín hiệu so với vị trí lý tưởng.
+Q|45c9d2|17,19,20|11|Băng thông m-PSK
+Đối với một hệ thống truyền thông kỹ thuật số với tốc độ bit $M$ kbps, mức điều chế 16-PSK, và bộ lọc RRC với hệ số roll-off $\alpha$, băng thông hệ thống là
+A) $2M(1+\alpha)$ kHz
+B) $M(1+\alpha)$ kHz
+C) $2M(1+\alpha)/2$ kHz
+D) $M(1+\alpha)/4$ kHz
+ans=D|src=derived
+exp=$R_s=M/\log_216=M/4$; điều chế thông dải $B=R_s(1+\alpha)$.
+=|ce-exam-chua-de:x-conv|18|
+=|ce-exam-ck20241:8f7d5a|20|
+Q|1cc19|21|2|Biến đổi Fourier
+Biểu thức liên hệ giữa tín hiệu $x(t)$ với phổ của nó $X(f)$
+A) Không có mối quan hệ giữa $x(t)$ và $X(f)$
+B) $|x(t)|^2=|X(f)|^2,\forall t,f$
+C) $\int_{-\infty}^{\infty}|x(t)|^2dt=\int_{-\infty}^{\infty}|X(f)|^2df$
+D) $|x(t)|^2\le|X(f)|^2,\forall t,f$
+ans=C|src=derived
+exp=Định lý Parseval (bảo toàn năng lượng).

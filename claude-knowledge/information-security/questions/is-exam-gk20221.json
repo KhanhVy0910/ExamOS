@@ -1,0 +1,74 @@
+{
+ "doc": "is-exam-gk20221",
+ "source": "information-security/past-exams/An toàn thông tin - giữa kì 20221.pdf",
+ "questions": [
+  {
+   "id": "is-exam-gk20221:01",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa công khai",
+   "type": "short",
+   "stem": "(6 điểm) Gọi $abcd$ là 4 số cuối cùng trong mã số sinh viên. p là số nguyên tố lớn nhất mà nhỏ hơn $abcd$. q là số nguyên tố lớn nhất mà nhỏ hơn $dcba$ và khác p.\na) Xây dựng 1 mã RSA với 2 số nguyên tố p, q (2 điểm)\nb) Gọi T là chuỗi số biểu diễn tên (không có dấu) của sinh viên. Trình bày các bước sử dụng mã RSA trong câu a để mã hoá T (2 điểm) (gợi ý: cần chuyển T về chuỗi nhị phân rồi mới tiến hành mã hoá)\nc) Gọi C là đoạn mã sinh ra trong câu b. Hãy trình bày các bước giải mã C. (2 điểm)",
+   "options": [],
+   "answer": "a) n = p·q, φ(n) = (p−1)(q−1); chọn e với gcd(e, φ(n)) = 1; d = e⁻¹ mod φ(n) (Euclid mở rộng). Khoá công khai (n, e), khoá cá nhân (n, d). b) Đổi tên sang mã ASCII 8 bit, ghép thành chuỗi nhị phân; chia thành khối có số bit k = ⌊log₂ n⌋ (đệm khối cuối) để mỗi khối $m_i < n$; $c_i = m_i^e \\bmod n$, ghi mỗi $c_i$ bằng k+1 bit. c) Chia C thành khối k+1 bit; $m_i = c_i^d \\bmod n$; ghi lại thành khối k bit, ghép, bỏ phần đệm rồi đổi từng 8 bit về ký tự.",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20221",
+     "pages": [
+      1
+     ],
+     "no": "01"
+    }
+   ],
+   "explanation": "Kết quả số tuỳ theo mã số sinh viên. Khối phải nhỏ hơn n thì giải mã mới duy nhất; khối mã có thể dài hơn khối rõ 1 bit vì $c_i$ nằm trong [0, n). Nếu dcba quá nhỏ (abcd tận cùng bằng 0) thì cần chọn lại số để có q. Trong thực tế phải thêm đệm ngẫu nhiên như RSA-OAEP. Bài giảng: is-lec-b02 trang 55–56.",
+   "note": "Ký hiệu toán trong bản trích tự động bị hỏng, đã đọc lại từ ảnh trang gốc."
+  },
+  {
+   "id": "is-exam-gk20221:02",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Chữ ký số",
+   "type": "short",
+   "stem": "(3 điểm) Giả sử rằng A và B đều biết khóa công khai của đối phương.\na) Áp dụng các kiến thức về mật mã công khai và chữ ký số, hãy xây dựng một giao thức trao đổi giữa hai người A và B sao cho giao thức này đảm bảo tính mật, tính toàn vẹn và tính xác thực xác thực của gói tin. (1.5 điểm)\nb) Lập luận giải thích tính mật, tính toàn vẹn và tính xác thực xác thực của giao thức vừa đề xuất (1.5 điểm)",
+   "options": [],
+   "answer": "a) A tính sig = E(kRA, H(ID_A || ID_B || N || M)), sinh khoá phiên kS, gửi E(kUB, kS) || E(kS, ID_A || N || M || sig). B dùng kRB lấy kS, giải mã, kiểm tra ID_B của mình và N chưa dùng, rồi thẩm tra sig bằng kUA. Chiều ngược lại làm tương tự.",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20221",
+     "pages": [
+      1
+     ],
+     "no": "02"
+    }
+   ],
+   "explanation": "b) Tính mật: chỉ B có kRB nên chỉ B lấy được kS và đọc M. Tính toàn vẹn: M đổi thì H(M) đổi, chữ ký không khớp; không có kRA thì không tạo được chữ ký mới. Tính xác thực: chữ ký thẩm tra được bằng kUA nên do A tạo (kèm chống phủ nhận). Đưa ID_B vào phần được ký để B không thể lấy bản tin đã ký chuyển cho người khác; N (nonce hoặc nhãn thời gian) chống phát lại. Bài giảng: is-lec-b02 trang 58; is-lec-b03 trang 70–71, 74."
+  },
+  {
+   "id": "is-exam-gk20221:03",
+   "subject": "information-security",
+   "chapter": 1,
+   "topic": "Khác",
+   "type": "essay",
+   "stem": "(1 điểm) Nêu ý kiến của em về môn học này:\na) Những điều em thấy thú vị/tâm đắc (0.5 điểm)\nb) Những vấn đề mà theo em cần phải cải thiện để giờ học tốt hơn (0.5 điểm)",
+   "options": [],
+   "answer": null,
+   "answer_source": null,
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20221",
+     "pages": [
+      1
+     ],
+     "no": "03"
+    }
+   ],
+   "note": "Câu hỏi lấy ý kiến cá nhân, không có đáp án."
+  }
+ ],
+ "shared_question_refs": []
+}

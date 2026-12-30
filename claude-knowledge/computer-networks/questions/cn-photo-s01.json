@@ -1,0 +1,29 @@
+{
+ "doc": "cn-photo-s01",
+ "source": "computer-networks/past-exams/đề chụp/01.jpg",
+ "questions": [
+  {
+   "id": "cn-photo-s01:sw",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Chuyển mạch LAN",
+   "type": "short",
+   "stem": "(Báo cáo thực hành) Bảng chuyển mạch của switch (A ở cổng 1, C ở cổng 2, D ở cổng 3) thay đổi thế nào sau lần lượt: 1. D gửi cho C; 2. C gửi cho D; 3. A gửi cho C?",
+   "options": [],
+   "answer": "Sau 1: {D→3}; sau 2: {C→2, D→3}; sau 3: {A→1, C→2, D→3}",
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-s01",
+     "pages": [
+      1
+     ],
+     "no": "sw"
+    }
+   ],
+   "explanation": "Switch học địa chỉ nguồn của mỗi khung nhận được."
+  }
+ ],
+ "shared_question_refs": []
+}

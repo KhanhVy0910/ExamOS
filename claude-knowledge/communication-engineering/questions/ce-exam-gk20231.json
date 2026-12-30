@@ -1,0 +1,1467 @@
+{
+ "doc": "ce-exam-gk20231",
+ "source": "communication-engineering/past-exams/Bản sao của Kỹ thuật truyền thông - giữa kì 20231.pdf",
+ "questions": [
+  {
+   "id": "ce-exam-gk20231:d1-01",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Dữ liệu số",
+   "type": "single",
+   "stem": "(Đề 1 – trắc nghiệm) Trong các lựa chọn sau, lựa chọn nào không phải là bản tin số?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mã Morse"
+    },
+    {
+     "key": "B",
+     "text": "Biểu đồ thống kê nồng độ bụi mịn tại một điểm trong thành phố có vượt ngưỡng nguy hiểm hay không"
+    },
+    {
+     "key": "C",
+     "text": "Biểu đồ giá của các mã chứng khoán theo ngày"
+    },
+    {
+     "key": "D",
+     "text": "Dữ liệu nhiệt độ từ vi điều khiển gửi ra LED 7 thanh"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      1
+     ],
+     "no": "d1-01"
+    }
+   ],
+   "explanation": "A, B, D đều lấy giá trị từ một tập hữu hạn ký hiệu/mức; C là đồ thị giá trị biến thiên theo thời gian.",
+   "note": "Độ tin cậy thấp: đề không kèm đáp án."
+  },
+  {
+   "id": "ce-exam-gk20231:d1-02",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tín hiệu tương tự và tín hiệu số",
+   "type": "single",
+   "stem": "Phát biểu sau đây là đúng hay sai: \"Tín hiệu tương tự là tín hiệu không lặp lại theo chu kỳ\"?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Đúng"
+    },
+    {
+     "key": "B",
+     "text": "Sai"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      1
+     ],
+     "no": "d1-02"
+    }
+   ],
+   "explanation": "Tương tự/số và tuần hoàn/không tuần hoàn là hai cách phân loại độc lập; ví dụ $\\sin t$ là tín hiệu tương tự tuần hoàn."
+  },
+  {
+   "id": "ce-exam-gk20231:d1-03",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Ưu nhược điểm truyền thông số",
+   "type": "single",
+   "stem": "Khả năng kháng tạp âm của truyền thông số so với truyền thông tương tự như thế nào? Chọn đáp án phù hợp nhất.",
+   "options": [
+    {
+     "key": "A",
+     "text": "Truyền thông số tốt hơn"
+    },
+    {
+     "key": "B",
+     "text": "Truyền thông tương tự tốt hơn"
+    },
+    {
+     "key": "C",
+     "text": "Không kết luận được"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      1
+     ],
+     "no": "d1-03"
+    }
+   ],
+   "explanation": "Bộ thu số chỉ cần quyết định đúng ký hiệu trong tập hữu hạn nên loại bỏ được nhiễu nhỏ."
+  },
+  {
+   "id": "ce-exam-gk20231:d1-04",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tín hiệu năng lượng",
+   "type": "short",
+   "stem": "Hãy xác định năng lượng của tín hiệu: $g(t)=5\\sin(2\\pi ft+\\pi/2)$",
+   "options": [],
+   "answer": "∞",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      1
+     ],
+     "no": "d1-04"
+    }
+   ],
+   "explanation": "Tín hiệu tuần hoàn có năng lượng vô hạn; công suất $P=5^2/2=12.5$."
+  },
+  {
+   "id": "ce-exam-gk20231:d1-05",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tín hiệu năng lượng",
+   "type": "single",
+   "stem": "Tín hiệu sau đây có phải là tín hiệu năng lượng không? $x(t)=-\\frac13t+1$ với $0\\le t\\le3$; $x(t)=0$ với $t<0$, $t>3$",
+   "options": [
+    {
+     "key": "A",
+     "text": "Có"
+    },
+    {
+     "key": "B",
+     "text": "Không"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      1
+     ],
+     "no": "d1-05"
+    }
+   ],
+   "explanation": "$E=\\int_0^3(1-t/3)^2dt=1$, hữu hạn và khác 0."
+  },
+  {
+   "id": "ce-exam-gk20231:d1-06",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Phép toán với tín hiệu",
+   "type": "short",
+   "stem": "Tín hiệu $x(t)$ có dạng đồ thị như hình a) (giảm tuyến tính từ 1 tại $t=0$ về 0 tại $t=3$), xác định hàm $y(t)$ (với đồ thị như hình b): tăng tuyến tính từ 0 tại $t=-2/3$ đến 1 tại $t=1/3$ rồi về 0) theo $x(t)$?",
+   "options": [],
+   "answer": "y(t) = x(1 − 3t)",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      1
+     ],
+     "no": "d1-06"
+    }
+   ],
+   "explanation": "Nén 3 lần, lật và dịch: tại $t=1/3$: $x(0)=1$; tại $t=-2/3$: $x(3)=0$.",
+   "images": [
+    "assets/questions/ce-exam-gk20231_d1-06-1.webp"
+   ]
+  },
+  {
+   "id": "ce-exam-gk20231:d1-07",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tích chập",
+   "type": "short",
+   "stem": "Cho tín hiệu $x(t)=2$ với $1/2\\le t\\le3$, bằng 0 ngoài khoảng đó. Giá trị lớn nhất của $y(t)=x(t)*x(t)$ là bao nhiêu? Lưu ý: * là phép tích chập.",
+   "options": [],
+   "answer": "10",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      1
+     ],
+     "no": "d1-07"
+    }
+   ],
+   "explanation": "Tự chập của xung chữ nhật biên độ $A$, độ rộng $W$ là xung tam giác đỉnh $A^2W=4\\cdot2.5=10$ (tại $t=3.5$)."
+  },
+  {
+   "id": "ce-exam-gk20231:d1-08",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Không gian Hamming",
+   "type": "short",
+   "stem": "Khoảng cách Hamming của 2 chuỗi bit: A = 110101 và B = 110101 là bao nhiêu?",
+   "options": [],
+   "answer": "0",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      1
+     ],
+     "no": "d1-08"
+    }
+   ],
+   "explanation": "Hai chuỗi giống hệt nhau (theo chữ đọc được trong ảnh)."
+  },
+  {
+   "id": "ce-exam-gk20231:d1-09",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Gán nhãn nhị phân",
+   "type": "short",
+   "stem": "Chùm tín hiệu $M=\\{s_i,\\ 1\\le i\\le8,\\ i\\in N\\}$, với phép gán nhãn nhị phân (ánh xạ 1-1 giữa chùm tín hiệu M và không gian Hamming) thì mỗi dạng sóng truyền $s_i$ sẽ tương ứng với bao nhiêu bit?",
+   "options": [],
+   "answer": "3 bit",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      1
+     ],
+     "no": "d1-09"
+    }
+   ],
+   "explanation": "$k=\\log_2 8=3$."
+  },
+  {
+   "id": "ce-exam-gk20231:d1-10",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Kênh truyền",
+   "type": "single",
+   "stem": "Lựa chọn nào sau đây không phải là một kênh truyền trong truyền thông số?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cáp đồng trục"
+    },
+    {
+     "key": "B",
+     "text": "Cáp quang"
+    },
+    {
+     "key": "C",
+     "text": "Môi trường chân không"
+    },
+    {
+     "key": "D",
+     "text": "Đường dẫn nhiệt"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      1,
+      2
+     ],
+     "no": "d1-10"
+    }
+   ],
+   "explanation": "Cáp đồng trục, cáp quang và chân không đều truyền được sóng điện từ/ánh sáng."
+  },
+  {
+   "id": "ce-exam-gk20231:d1-tl",
+   "subject": "communication-engineering",
+   "chapter": 8,
+   "topic": "Mật độ phổ công suất",
+   "type": "essay",
+   "stem": "TỰ LUẬN. Cho chùm tín hiệu: $M=\\{s_1(t)=+3P_T(t),\\ s_2(t)=+P_T(t),\\ s_3(t)=-P_T(t),\\ s_4(t)=-3P_T(t)\\}$\na) Xác định dạng không gian tín hiệu dưới dạng vector\nb) Tính trung bình và phương sai của các hệ số a[n] của các tín hiệu truyền\nc) Tính mật độ phổ công suất G(f) của không gian tín hiệu\nd) Vẽ mật độ phổ công suất G(f)",
+   "options": [],
+   "answer": null,
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      1
+     ],
+     "no": "d1-tl"
+    }
+   ],
+   "explanation": "a) $b_1(t)=\\frac{1}{\\sqrt T}P_T(t)$; $s_1=(3\\sqrt T)$, $s_2=(\\sqrt T)$, $s_3=(-\\sqrt T)$, $s_4=(-3\\sqrt T)$. b) Với xung $p(t)=P_T(t)$, $a[n]\\in\\{\\pm1,\\pm3\\}$ đồng xác suất: $\\mu_a=0$, $\\sigma_a^2=\\frac{9+1+1+9}{4}=5$. c) $|P(f)|=T|\\mathrm{sinc}(fT)|$, $G(f)=\\frac{\\sigma_a^2|P(f)|^2}{T}=5T\\,\\mathrm{sinc}^2(fT)$. d) Đỉnh $5T$ tại $f=0$, triệt tiêu tại $f=k/T$, $k\\neq0$; búp chính rộng từ $-1/T$ đến $1/T$."
+  },
+  {
+   "id": "ce-exam-gk20231:d2-02",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tín hiệu tương tự và tín hiệu số",
+   "type": "single",
+   "stem": "(Đề 2 – trắc nghiệm) Phát biểu sau đây là đúng hay sai: \"Tín hiệu số là tín hiệu luôn lặp lại theo chu kỳ\"?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Đúng"
+    },
+    {
+     "key": "B",
+     "text": "Sai"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      2
+     ],
+     "no": "d2-02"
+    }
+   ],
+   "explanation": "Tín hiệu số không nhất thiết tuần hoàn, ví dụ chuỗi dữ liệu ngẫu nhiên."
+  },
+  {
+   "id": "ce-exam-gk20231:d2-03",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tín hiệu công suất",
+   "type": "short",
+   "stem": "Hãy xác định công suất của tín hiệu: $g(t)=3\\sin(2\\pi ft+\\pi/4)$",
+   "options": [],
+   "answer": "4.5",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      2
+     ],
+     "no": "d2-03"
+    }
+   ],
+   "explanation": "$P=A^2/2=9/2=4.5$ (W)."
+  },
+  {
+   "id": "ce-exam-gk20231:d2-04",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tín hiệu công suất",
+   "type": "single",
+   "stem": "Tín hiệu sau đây có phải là tín hiệu công suất không? $x(t)=-\\frac13t+1$ với $0\\le t\\le3$; $x(t)=0$ với $t<0$, $t>3$",
+   "options": [
+    {
+     "key": "A",
+     "text": "Có"
+    },
+    {
+     "key": "B",
+     "text": "Không"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      2
+     ],
+     "no": "d2-04"
+    }
+   ],
+   "explanation": "Năng lượng hữu hạn ($E=1$) nên công suất trung bình bằng 0: là tín hiệu năng lượng."
+  },
+  {
+   "id": "ce-exam-gk20231:d2-05",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Hệ thống truyền thông",
+   "type": "single",
+   "stem": "Trong hệ thống truyền thông số, vai trò của bộ chuyển đổi đầu vào để làm gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chuyển đổi tín hiệu từ dạng tương tự sang dạng số"
+    },
+    {
+     "key": "B",
+     "text": "Để lọc nhiễu"
+    },
+    {
+     "key": "C",
+     "text": "Chuyển đổi dữ liệu tương tự sang tín hiệu điện"
+    },
+    {
+     "key": "D",
+     "text": "Không có đáp án đúng"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      2
+     ],
+     "no": "d2-05"
+    }
+   ],
+   "explanation": "Bộ chuyển đổi đầu vào (input transducer) biến bản tin vật lý (âm thanh, ánh sáng…) thành tín hiệu điện."
+  },
+  {
+   "id": "ce-exam-gk20231:d2-06",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Phép toán với tín hiệu",
+   "type": "short",
+   "stem": "Tín hiệu $x(t)$ có dạng đồ thị như hình a) (giảm tuyến tính từ 1 tại $t=0$ về 0 tại $t=3$), xác định hàm $y(t)$ (với đồ thị như hình b): bằng 1 tại $t=-1$, giảm tuyến tính về 0 tại $t=1/2$) theo $x(t)$?",
+   "options": [],
+   "answer": "y(t) = x(2t + 2)",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      2
+     ],
+     "no": "d2-06"
+    }
+   ],
+   "explanation": "Tại $t=-1$: $x(0)=1$; tại $t=1/2$: $x(3)=0$.",
+   "images": [
+    "assets/questions/ce-exam-gk20231_d2-06-1.webp"
+   ]
+  },
+  {
+   "id": "ce-exam-gk20231:d2-07",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tích chập",
+   "type": "short",
+   "stem": "Cho tín hiệu $x(t)=3$ với $1\\le t\\le5$, bằng 0 ngoài khoảng đó. Giá trị lớn nhất của $y(t)=x(t)*x(t)$ là bao nhiêu? Lưu ý: * là phép tích chập.",
+   "options": [],
+   "answer": "36",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      2
+     ],
+     "no": "d2-07"
+    }
+   ],
+   "explanation": "$A^2W=9\\cdot4=36$ (tại $t=6$)."
+  },
+  {
+   "id": "ce-exam-gk20231:d2-08",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Không gian Hamming",
+   "type": "short",
+   "stem": "Khoảng cách Hamming của 2 chuỗi bit: A = 110101 và B = 111011 là bao nhiêu?",
+   "options": [],
+   "answer": "3",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      2
+     ],
+     "no": "d2-08"
+    }
+   ],
+   "explanation": "110101 ⊕ 111011 = 001110, có 3 bit 1."
+  },
+  {
+   "id": "ce-exam-gk20231:d2-09",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Gán nhãn nhị phân",
+   "type": "short",
+   "stem": "Chùm tín hiệu $M=\\{s_i,\\ 1\\le i\\le2,\\ i\\in N\\}$, với phép gán nhãn nhị phân (ánh xạ 1-1 giữa chùm tín hiệu M và không gian Hamming) thì mỗi dạng sóng truyền $s_i$ sẽ tương ứng với bao nhiêu bit?",
+   "options": [],
+   "answer": "1 bit",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      2
+     ],
+     "no": "d2-09"
+    }
+   ],
+   "explanation": "$\\log_2 2=1$."
+  },
+  {
+   "id": "ce-exam-gk20231:d2-10",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Định lý lấy mẫu",
+   "type": "single",
+   "stem": "Tần số lấy mẫu của một tín hiệu tương tự cần tối thiểu là bao nhiêu (lần tần số lớn nhất) để có thể khôi phục nguyên vẹn tín hiệu đó từ các mẫu của nó?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "2"
+    },
+    {
+     "key": "C",
+     "text": "4"
+    },
+    {
+     "key": "D",
+     "text": "8"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      2
+     ],
+     "no": "d2-10"
+    }
+   ],
+   "explanation": "Định lý Nyquist–Shannon: $f_s\\ge2f_{max}$."
+  },
+  {
+   "id": "ce-exam-gk20231:d2-tl",
+   "subject": "communication-engineering",
+   "chapter": 6,
+   "topic": "Bộ lọc phối hợp",
+   "type": "essay",
+   "stem": "TỰ LUẬN. Cho chùm tín hiệu: $M=\\{s_1(t)=+2P_T(t),\\ s_2(t)=-P_T(t)\\}$\na) Vẽ dạng sóng truyền cho chuỗi $u_T=10101001\\ldots$\nb) Xác định bộ lọc phối hợp (MF)\nc) Xác định và vẽ đầu ra của bộ lọc phối hợp (trong trường hợp không tạp âm)\nd) Kiểm chứng giá trị mẫu đầu ra của bộ lọc phối hợp (tại t = (n+1)T) với các ký tự đã truyền",
+   "options": [],
+   "answer": null,
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      2
+     ],
+     "no": "d2-tl"
+    }
+   ],
+   "explanation": "Giả sử gán nhãn $e(1)=s_1,\\ e(0)=s_2$. a) Dạng sóng lần lượt ở các mức $+2,-1,+2,-1,+2,-1,-1,+2$, mỗi mức kéo dài $T$. b) $b_1(t)=\\frac1{\\sqrt T}P_T(t)$, $q(t)=b_1(T-t)=\\frac1{\\sqrt T}P_T(t)$. c) $b_1*q$ là xung tam giác đỉnh 1 tại $t=T$, đáy $[0,2T]$; đầu ra $y(t)=\\sum_na[n]\\,\\triangle(t-nT)$ với $a[n]\\in\\{2\\sqrt T,-\\sqrt T\\}$, tức đường gấp khúc nối các giá trị mẫu. d) $y((n+1)T)=a[n]$: $2\\sqrt T,-\\sqrt T,2\\sqrt T,-\\sqrt T,2\\sqrt T,-\\sqrt T,-\\sqrt T,2\\sqrt T$ — trùng các ký hiệu đã truyền, không có ISI."
+  },
+  {
+   "id": "ce-exam-gk20231:k2-01",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Tiêu chuẩn Nyquist",
+   "type": "single",
+   "stem": "(Bài kiểm tra giữa kỳ số 2 – Đề 01) Bộ lọc thông thấp lý tưởng có thoả mãn tiêu chuẩn Nyquist trong miền thời gian không?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Có"
+    },
+    {
+     "key": "B",
+     "text": "Không"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      3
+     ],
+     "no": "k2-01"
+    }
+   ],
+   "explanation": "$\\mathrm{sinc}(t/T)$ bằng 1 tại $t=0$ và bằng 0 tại $t=kT$."
+  },
+  {
+   "id": "ce-exam-gk20231:k2-02",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Nhiễu liên ký hiệu",
+   "type": "single",
+   "stem": "Cho không gian tín hiệu M được sinh bởi vector trực chuẩn $p(t)$ trong miền thời gian $[0,T]$. Giả sử sử dụng bộ lọc phối hợp với đáp ứng xung $h(t)=p(T-t)$. Khi đó, $x(t)=p(t)*h(t)$ phải thoả mãn điều kiện gì để hệ thống truyền thông tránh được hiện tượng nhiễu ISI?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tần số lớn nhất trong phổ tín hiệu của x(t) phải bằng 1/4T"
+    },
+    {
+     "key": "B",
+     "text": "Tần số lớn nhất trong phổ tín hiệu của x(t) phải bằng 1/3T"
+    },
+    {
+     "key": "C",
+     "text": "Tần số lớn nhất trong phổ tín hiệu của x(t) phải nhỏ hơn 1/2T"
+    },
+    {
+     "key": "D",
+     "text": "Tần số lớn nhất trong phổ tín hiệu của x(t) phải bằng 1/2T"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      3
+     ],
+     "no": "k2-02"
+    }
+   ],
+   "explanation": "Điều kiện cần là $f_{max}\\ge1/2T$; trong các phương án chỉ D thoả."
+  },
+  {
+   "id": "ce-exam-gk20231:k2-03",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Bộ lọc cos nâng",
+   "type": "single",
+   "stem": "Một bộ lọc cosine nâng (raised cosine) với hệ số uốn là 0.99 có thoả mãn tiêu chuẩn Nyquist trong miền thời gian không?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Không kết luận được"
+    },
+    {
+     "key": "B",
+     "text": "Có"
+    },
+    {
+     "key": "C",
+     "text": "Không"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      3
+     ],
+     "no": "k2-03"
+    }
+   ],
+   "explanation": "Bộ lọc cos nâng thoả Nyquist với mọi $0\\le\\alpha\\le1$."
+  },
+  {
+   "id": "ce-exam-gk20231:k2-04",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Bộ lọc cos nâng",
+   "type": "single",
+   "stem": "Bộ lọc cos nâng (raised cosine) có hệ số uốn là 0.5 và bộ lọc thông thấp lý tưởng có hiệu suất phổ bằng nhau?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Đúng"
+    },
+    {
+     "key": "B",
+     "text": "Sai"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      3
+     ],
+     "no": "k2-04"
+    }
+   ],
+   "explanation": "Hiệu suất phổ giảm $(1+\\alpha)=1.5$ lần so với bộ lọc lý tưởng."
+  },
+  {
+   "id": "ce-exam-gk20231:k2-05",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Điều chế băng tần cơ sở",
+   "type": "single",
+   "stem": "Phương án nào sau đây chỉ gồm các kỹ thuật điều chế băng tần cơ sở?",
+   "options": [
+    {
+     "key": "A",
+     "text": "2-PSK, 2-QAM, 2-PAM"
+    },
+    {
+     "key": "B",
+     "text": "4-QAM, BPSK"
+    },
+    {
+     "key": "C",
+     "text": "4-PSK, 4-QAM, 4-FSK"
+    },
+    {
+     "key": "D",
+     "text": "Không có đáp án"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      3
+     ],
+     "no": "k2-05"
+    }
+   ],
+   "explanation": "PSK, QAM, FSK đều là điều chế thông dải; chỉ PAM là băng cơ sở."
+  },
+  {
+   "id": "ce-exam-gk20231:k2-06",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Điều chế băng tần cơ sở",
+   "type": "single",
+   "stem": "Phát biểu nào sau đây là đúng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Điều chế băng tần cơ sở có mật độ phổ công suất tập trung xung quanh tần số $nf_0$ (với $n\\in N, f_0\\neq0$)"
+    },
+    {
+     "key": "B",
+     "text": "Điều chế băng tần dải qua có mật độ phổ công suất tập trung xung quanh tần số $nf_0$ (với $n\\in N, f_0\\neq0$)"
+    },
+    {
+     "key": "C",
+     "text": "Điều chế băng tần cơ sở có mật độ phổ công suất tập trung xung quanh tần số $f_0=0$"
+    },
+    {
+     "key": "D",
+     "text": "Không có đáp án"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      3
+     ],
+     "no": "k2-06"
+    }
+   ],
+   "explanation": "Băng cơ sở: phổ quanh $f=0$; dải qua: phổ quanh $\\pm f_0\\neq0$."
+  },
+  {
+   "id": "ce-exam-gk20231:k2-07",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Điều chế 2-PAM",
+   "type": "single",
+   "stem": "Các tín hiệu trong không gian tín hiệu 2-PAM là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Trực giao"
+    },
+    {
+     "key": "B",
+     "text": "Đối cực"
+    },
+    {
+     "key": "C",
+     "text": "Cả trực giao và đối cực"
+    },
+    {
+     "key": "D",
+     "text": "Chưa kết luận được"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      3
+     ],
+     "no": "k2-07"
+    }
+   ],
+   "explanation": "$s_1=-s_2$."
+  },
+  {
+   "id": "ce-exam-gk20231:k2-08",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Biến đổi Fourier",
+   "type": "single",
+   "stem": "Có bao nhiêu thành phần tần số trong phổ (từ biến đổi Fourier) của một xung vuông [-T/2, T/2]?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "2"
+    },
+    {
+     "key": "C",
+     "text": "3"
+    },
+    {
+     "key": "D",
+     "text": "Không xác định được"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      3
+     ],
+     "no": "k2-08"
+    }
+   ],
+   "explanation": "Phổ là hàm sinc liên tục, trải trên vô số tần số."
+  },
+  {
+   "id": "ce-exam-gk20231:k2-09",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Băng thông PAM",
+   "type": "short",
+   "stem": "Phương pháp điều chế số 2-PAM có tốc độ truyền bit là 10 kbps, giả sử bộ lọc thông thấp lý tưởng được sử dụng, thì băng thông tổng trong trường hợp lý tưởng là bao nhiêu?",
+   "options": [],
+   "answer": "5 kHz",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      3
+     ],
+     "no": "k2-09"
+    }
+   ],
+   "explanation": "$B=R_s/2=10/2=5$ kHz."
+  },
+  {
+   "id": "ce-exam-gk20231:k2-10",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Băng thông PAM",
+   "type": "short",
+   "stem": "Cho một kênh với băng thông 2 kHz và tín hiệu truyền qua kênh này với sử dụng không gian 2-PAM và bộ lọc RRC có hệ số uốn 0.35. Tốc độ truyền bit lớn nhất có thể đạt được là bao nhiêu?",
+   "options": [],
+   "answer": "≈ 2963 bps",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      3
+     ],
+     "no": "k2-10"
+    }
+   ],
+   "explanation": "$R_b=\\frac{2B}{1+\\alpha}=\\frac{4000}{1.35}\\approx2963$ bps."
+  },
+  {
+   "id": "ce-exam-gk20231:k2-11",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Biểu đồ mắt",
+   "type": "single",
+   "stem": "Độ mở của biểu đồ mắt (eye diagram) với không gian 2-PAM càng lớn thì hiệu năng của hệ thống:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tăng"
+    },
+    {
+     "key": "B",
+     "text": "Giảm"
+    },
+    {
+     "key": "C",
+     "text": "Có thời điểm tăng và có thời điểm giảm"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      3
+     ],
+     "no": "k2-11"
+    }
+   ],
+   "explanation": "Mắt mở rộng nghĩa là dự trữ chống nhiễu và chống lệch thời điểm lấy mẫu lớn hơn."
+  },
+  {
+   "id": "ce-exam-gk20231:k2-12",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Xác suất lỗi PAM",
+   "type": "short",
+   "stem": "Hệ thống truyền thông số dùng không gian 2-PAM có thể cung cấp năng lượng truyền cho mỗi bit là $5\\cdot10^{-6}$ [Watt.s]. Biết rằng công suất tạp âm trắng Gauss là $10^{-6}$ [Watt/Hz], xác suất lỗi ký tự của hệ thống là bao nhiêu? (Tham khảo bảng tra cứu hàm erfc)",
+   "options": [],
+   "answer": "≈ 7.8·10⁻⁴",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      3
+     ],
+     "no": "k2-12"
+    }
+   ],
+   "explanation": "$P_s=\\frac12\\mathrm{erfc}(\\sqrt5)\\approx7.8\\cdot10^{-4}$ (hiểu $N_0=10^{-6}$)."
+  },
+  {
+   "id": "ce-exam-gk20231:k2-13",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Điều chế m-PAM",
+   "type": "single",
+   "stem": "Các tín hiệu trong không gian tín hiệu 8-PAM là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Đối cực từng cặp một"
+    },
+    {
+     "key": "B",
+     "text": "Trực giao từng cặp một"
+    },
+    {
+     "key": "C",
+     "text": "Cả trực giao và đối cực"
+    },
+    {
+     "key": "D",
+     "text": "Chưa kết luận được"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      3
+     ],
+     "no": "k2-13"
+    }
+   ],
+   "explanation": "Chòm sao đối xứng qua gốc: $\\pm\\alpha,\\pm3\\alpha,\\pm5\\alpha,\\pm7\\alpha$."
+  },
+  {
+   "id": "ce-exam-gk20231:k2-14",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Điều chế m-PAM",
+   "type": "short",
+   "stem": "Mỗi dạng sóng truyền trong không gian tín hiệu M-PAM tương ứng với bao nhiêu bit?",
+   "options": [],
+   "answer": "log₂M bit",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      3
+     ],
+     "no": "k2-14"
+    }
+   ]
+  },
+  {
+   "id": "ce-exam-gk20231:k2-15",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Gán nhãn Gray",
+   "type": "short",
+   "stem": "Trong chòm sao (constellation) của không gian tín hiệu 16-PAM, khoảng giữa 2 vector sóng truyền có mã Gray lần lượt là 1100 và 1010 là bao nhiêu? Giả sử các dạng sóng truyền có dạng $s(t)=\\sum_na[n]p(t-nT)$, với $a[n]=\\{+\\alpha,-\\alpha\\}$.",
+   "options": [],
+   "answer": "8α",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      3
+     ],
+     "no": "k2-15"
+    }
+   ],
+   "explanation": "Trong mã Gray phản xạ, 1100 ở vị trí 8, 1010 ở vị trí 12 → 4 bước × $2\\alpha=8\\alpha$."
+  },
+  {
+   "id": "ce-exam-gk20231:k2-16",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Điều chế PAM",
+   "type": "single",
+   "stem": "Trong điều chế PAM thì các bit thông tin được liên hệ với đại lượng nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tần số sóng mang"
+    },
+    {
+     "key": "B",
+     "text": "Pha của sóng mang"
+    },
+    {
+     "key": "C",
+     "text": "Biên độ sóng mang"
+    },
+    {
+     "key": "D",
+     "text": "Cả pha và biên độ sóng mang"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      3
+     ],
+     "no": "k2-16"
+    }
+   ]
+  },
+  {
+   "id": "ce-exam-gk20231:k2-17",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "Các loại điều chế",
+   "type": "single",
+   "stem": "Trong điều chế FSK thì các bit thông tin được liên hệ với đại lượng nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tần số sóng mang"
+    },
+    {
+     "key": "B",
+     "text": "Pha của sóng mang"
+    },
+    {
+     "key": "C",
+     "text": "Biên độ sóng mang"
+    },
+    {
+     "key": "D",
+     "text": "Cả pha và biên độ sóng mang"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      3
+     ],
+     "no": "k2-17"
+    }
+   ]
+  },
+  {
+   "id": "ce-exam-gk20231:k2-18",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Băng thông PAM",
+   "type": "short",
+   "stem": "Không gian tín hiệu 8-PAM có tốc độ truyền bit là 16 kbps. Trong trường hợp bộ lọc thông thấp lý tưởng, băng thông tổng trong trường hợp lý tưởng là bao nhiêu?",
+   "options": [],
+   "answer": "≈ 2.67 kHz",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      3
+     ],
+     "no": "k2-18"
+    }
+   ],
+   "explanation": "$R_s=16/3\\approx5.33$ kbaud; $B=R_s/2\\approx2.67$ kHz."
+  },
+  {
+   "id": "ce-exam-gk20231:k2-19",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Hiệu suất phổ PAM",
+   "type": "short",
+   "stem": "Không gian tín hiệu 8-PAM có tốc độ truyền bit là 8 kbps. Hiệu suất phổ trong trường hợp sử dụng bộ lọc thông thấp lý tưởng so với sử dụng bộ lọc RRC có hệ số uốn 0.5 như thế nào?",
+   "options": [],
+   "answer": "Lớn hơn 1.5 lần (6 so với 4 bps/Hz)",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      3
+     ],
+     "no": "k2-19"
+    }
+   ],
+   "explanation": "$\\eta=\\frac{2\\log_2M}{1+\\alpha}$: lý tưởng 6, RRC $6/1.5=4$ bps/Hz."
+  },
+  {
+   "id": "ce-exam-gk20231:k2-20",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Xác suất lỗi PAM",
+   "type": "short",
+   "stem": "Không gian tín hiệu 256-PAM có hiệu suất so với không gian tín hiệu 128-PAM như thế nào? (Viết đáp án xấp xỉ theo đơn vị dB.)",
+   "options": [],
+   "answer": "Kém hơn ≈ 5.4 dB",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      3
+     ],
+     "no": "k2-20"
+    }
+   ],
+   "explanation": "Để cùng tỉ lệ lỗi cần $E_b/N_0$ tỉ lệ với $\\frac{M^2-1}{3\\log_2M}$: tỉ số $\\frac{65535/24}{16383/21}\\approx3.5\\Rightarrow10\\lg3.5\\approx5.44$ dB."
+  },
+  {
+   "id": "ce-exam-gk20231:k2-21",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Điều chế m-PAM",
+   "type": "single",
+   "stem": "Trong phương pháp điều chế PAM, nếu tăng số lượng sóng mang thì năng lượng để truyền một bit sẽ thế nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tăng"
+    },
+    {
+     "key": "B",
+     "text": "Giảm"
+    },
+    {
+     "key": "C",
+     "text": "Không đổi"
+    },
+    {
+     "key": "D",
+     "text": "Chưa kết luận được"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      3
+     ],
+     "no": "k2-21"
+    }
+   ],
+   "explanation": "Hiểu \"số lượng sóng\" là số mức M: với cùng khoảng cách tối thiểu $2\\alpha$, $E_b=\\frac{(M^2-1)\\alpha^2}{3\\log_2M}$ tăng theo M.",
+   "note": "Cách diễn đạt của đề mơ hồ (\"số lượng sóng mang\"); độ tin cậy trung bình."
+  },
+  {
+   "id": "ce-exam-gk20231:k2-22",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "So sánh xác suất lỗi",
+   "type": "single",
+   "stem": "Xác suất lỗi bit của phương pháp điều chế 2-PAM so với 4-ASK như thế nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Giống nhau"
+    },
+    {
+     "key": "B",
+     "text": "Nhỏ hơn"
+    },
+    {
+     "key": "C",
+     "text": "Lớn hơn"
+    },
+    {
+     "key": "D",
+     "text": "Chưa kết luận được"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      3
+     ],
+     "no": "k2-22"
+    }
+   ],
+   "explanation": "4-ASK có cùng BER với 4-PAM, kém 2-PAM khoảng 4 dB."
+  },
+  {
+   "id": "ce-exam-gk20231:k2-23",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Điều chế ASK",
+   "type": "short",
+   "stem": "Hiệu suất phổ của phương pháp điều chế 128-ASK là bao nhiêu?",
+   "options": [],
+   "answer": "7 bps/Hz (bộ lọc lý tưởng)",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      3
+     ],
+     "no": "k2-23"
+    }
+   ],
+   "explanation": "$\\eta=\\log_2128=7$ bps/Hz vì tín hiệu thông dải cần $B=R_s$."
+  },
+  {
+   "id": "ce-exam-gk20231:k2-24",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Điều chế ASK",
+   "type": "single",
+   "stem": "Hiệu suất phổ của phương pháp điều chế 4-ASK so với 4-PAM như thế nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bằng nhau"
+    },
+    {
+     "key": "B",
+     "text": "Giảm một nửa"
+    },
+    {
+     "key": "C",
+     "text": "Tăng một nửa"
+    },
+    {
+     "key": "D",
+     "text": "Tăng gấp đôi"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      3
+     ],
+     "no": "k2-24"
+    }
+   ],
+   "explanation": "ASK thông dải chiếm băng thông gấp đôi PAM băng cơ sở: 2 so với 4 bps/Hz."
+  },
+  {
+   "id": "ce-exam-gk20231:k2-25",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "Điều chế 2-PSK",
+   "type": "short",
+   "stem": "Cho một kênh truyền với băng thông B, được tập trung xung quanh tần số 1 GHz. Nếu sử dụng phương pháp điều chế 2-PSK với bộ lọc RRC với hệ số uốn 0.5 thì kênh truyền có thể truyền tối đa bao nhiêu bit trên giây?",
+   "options": [],
+   "answer": "2B/3 bps",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      3
+     ],
+     "no": "k2-25"
+    }
+   ],
+   "explanation": "$R_b=\\frac{B}{1+\\alpha}=\\frac{B}{1.5}$."
+  },
+  {
+   "id": "ce-exam-gk20231:k2-26",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "Điều chế 2-PSK",
+   "type": "short",
+   "stem": "Đầu ra của bộ lọc thông thấp trong sơ đồ thiết kế của bộ giải điều chế 2-PSK dùng để làm gì?",
+   "options": [],
+   "answer": "Được lấy mẫu tại cuối mỗi chu kỳ T để thu thành phần tín hiệu nhận trên cơ sở trực chuẩn, đưa vào bộ quyết định",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      4
+     ],
+     "no": "k2-26"
+    }
+   ],
+   "explanation": "Sau khi nhân với sóng mang, bộ lọc thông thấp loại thành phần $2f_0$ và đóng vai trò bộ lọc phối hợp $p(T-t)$."
+  },
+  {
+   "id": "ce-exam-gk20231:k2-27",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "Điều chế 4-PSK",
+   "type": "short",
+   "stem": "Trong điều chế 4-PSK, giả sử pha ban đầu của tín hiệu sóng truyền $s_1$ là $\\pi/5$ thì pha của các tín hiệu còn lại là bao nhiêu?",
+   "options": [],
+   "answer": "7π/10, 6π/5, 17π/10",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      4
+     ],
+     "no": "k2-27"
+    }
+   ],
+   "explanation": "Các pha cách đều $\\pi/2$."
+  }
+ ],
+ "shared_question_refs": [
+  "ce-exam-chua-de:gk2-tl"
+ ]
+}

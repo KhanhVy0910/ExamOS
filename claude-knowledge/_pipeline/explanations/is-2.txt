@@ -1,0 +1,311 @@
+@q is-quiz-09:03
+ref=is-lec-b04:19-21
+why=Tính X từ Y là bài toán logarit rời rạc; có X thì tính được Ks = Y^X mod p; hai bên không xác thực Y nên bị tấn công man-in-the-middle.
+A=Sơ đồ dùng để thỏa thuận khóa đối xứng, không phân phối khóa công khai tin cậy.
+D=Mỗi phiên chọn X mới nên X hiện tại không cho biết khóa phiên cũ.
+E=Phiên sau cũng dùng X mới, dù khóa nhóm (p, g) chưa đổi.
+@q is-quiz-09:04
+ref=is-lec-b04:24-25
+why=Nonce cho biết bản tin thuộc phiên hiện tại; trao đổi N2 và f(N2) dưới khóa kS xác nhận hai bên có cùng khóa.
+C=Chống CPA là việc của IV trong hàm mã hóa.
+D=KDC tự sinh kS, không sinh từ nonce.
+@q is-quiz-09:05
+ref=is-lec-b04:24
+why=f(x) ≠ x nên bản tin trả lời khác bản tin hỏi; kẻ tấn công không thể gửi trả nguyên E(kS, N2).
+A=Chống phát lại là nhờ nonce mới, không phải nhờ hàm f.
+C=Hàm f không bảo vệ hàm mã hóa.
+D=Khóa phiên do KDC sinh.
+@q is-quiz-09:06
+ref=is-lec-b04:26
+why=B kiểm tra T trong bản tin (4): bản tin cũ có T quá hạn nên bị từ chối.
+B=Chống phản xạ là nhờ hàm f(N1).
+C=T không dùng làm IV.
+D=T không dùng để sinh khóa.
+@q is-quiz-09:07
+ref=is-lec-b04:26-27
+why=Kiểm tra T chỉ đúng khi đồng hồ các bên khớp nhau và biết độ trễ cho phép.
+A=Đúng nhưng chưa đủ, còn vấn đề trễ.
+B=Đúng nhưng chưa đủ, còn vấn đề đồng bộ.
+@q is-quiz-09:08
+ref=is-lec-b04:28
+why=Nhãn thời gian T_B do chính B tạo và chính B kiểm tra nên không cần đồng bộ đồng hồ với bên khác.
+B=B vẫn phải chọn khoảng thời gian chấp nhận, tức vẫn phải ước lượng độ trễ.
+C=Chỉ giải quyết được vấn đề đồng bộ.
+@q is-quiz-09:09
+ref=is-lec-b04:22-29
+why=Khóa phiên được gửi dưới khóa chính. Lộ khóa chính là giải mã được mọi khóa phiên cũ, tức không có PFS.
+B=Các sơ đồ dùng mã hóa có xác thực (ký hiệu E trong bài giảng).
+C=Khi có KDC, mỗi bên chỉ cần một khóa chính nên số khóa tăng tuyến tính.
+@q is-quiz-09:10
+ref=is-lec-b04:43
+why=CA phát hành và quản lý chứng thư số.
+B=RA chứng thực thông tin đăng ký.
+C=Repository lưu trữ chứng thư số.
+@q is-quiz-09:11
+ref=is-lec-b04:47-48
+why=Signature là chữ ký của CA trên chứng thư; sửa nội dung thì chữ ký không còn hợp lệ.
+A=Subject là thông tin người được cấp.
+C=Validity là thời gian hiệu lực.
+D=Issuer là thông tin cơ quan cấp, ai cũng ghi vào được.
+@q is-quiz-09:12
+ref=is-lec-b04:48
+why=Bài giảng liệt kê đủ năm bước: khớp tên, còn hạn, CA tin cậy, chưa bị thu hồi, chữ ký hợp lệ. Thiếu một điều kiện là không chấp nhận.
+@q is-quiz-10:03
+ref=is-lec-b04:36-39
+why=PKA nhận khóa công khai của các bên từ đầu; giao thức 4.2 thêm nhãn thời gian T1, T2 để chống phát lại.
+B=PKA dùng cặp khóa công khai/riêng của mình, không chia sẻ khóa bí mật với từng bên.
+D=Khóa có thể bị thay đổi hoặc thu hồi, nên các bên phải hỏi lại PKA.
+@q is-quiz-10:04
+ref=is-lec-b04:43
+why=CA phát hành và quản lý chứng thư số.
+B=RA chứng thực thông tin đăng ký.
+C=Repository lưu trữ chứng thư số.
+@q is-quiz-10:05
+ref=is-lec-b04:47-48
+why=Signature là chữ ký của CA; sửa nội dung thì chữ ký không còn hợp lệ.
+A=Subject là thông tin người được cấp.
+B=Validity là thời gian hiệu lực.
+D=Issuer là thông tin cơ quan cấp, ai cũng ghi vào được.
+@q is-quiz-10:06
+ref=is-lec-b04:48
+why=Bài giảng liệt kê đủ năm bước: khớp tên, còn hạn, CA tin cậy, chưa bị thu hồi, chữ ký hợp lệ. Thiếu một điều kiện là không chấp nhận.
+@q is-quiz-11:01
+ref=is-lec-b05:3-6
+why=Cả năm đều là điểm yếu: mật khẩu khó nhớ, truyền không mã hóa, dùng lại mật khẩu, không nhận ra máy chủ giả, cho thử không giới hạn.
+@q is-quiz-11:02
+ref=is-lec-b05:2
+why=Mật khẩu là thứ chủ thể biết.
+A=Tài sản là thứ chủ thể có, như thẻ hay điện thoại.
+C=Sinh trắc là đặc điểm của chính chủ thể, như vân tay.
+@q is-quiz-11:03
+ref=is-lec-b05:6-7
+why=Hàm băm là một chiều nên lộ cơ sở dữ liệu cũng không lộ ngay mật khẩu gốc.
+A=Giá trị băm thường dài hơn mật khẩu.
+B=Băm khi lưu trữ không chống được phát lại trên đường truyền.
+D=Lưu mã băm là để thay cho mã hóa, không phải chuẩn bị cho mã hóa.
+@q is-quiz-11:04
+ref=is-lec-b05:8-9
+why=Salt làm bảng băm tính sẵn mất tác dụng, phải băm lại cho từng tài khoản.
+A=Thêm salt không làm tính nhanh hơn.
+B=Vét cạn một tài khoản vẫn tốn như cũ, vì salt được lưu cùng mã băm.
+D=Làm chậm việc dò là tác dụng của băm nhiều lần.
+@q is-quiz-11:05
+ref=is-lec-b05:8-10
+why=SHA-256 còn an toàn, salt chống bảng tính sẵn, pepper bí mật ngăn tạo từ điển mới.
+A=MD5 đã bị phá và không có salt.
+B=Có salt nhưng MD5 yếu.
+C=Có salt nhưng SHA-1 đã yếu.
+D=Không có salt nên bị tấn công từ điển.
+E=Tốt nhưng thiếu pepper.
+@q is-quiz-11:06
+ref=is-lec-b05:6;is-lec-b05:12
+why=CAPTCHA và khóa tạm thời làm giảm số lần thử trong một đơn vị thời gian.
+A=Tăng số mật khẩu phải thử, không làm chậm mỗi lần thử.
+C=Tăng số mật khẩu phải thử, không làm chậm mỗi lần thử.
+E=Giới hạn thời gian dùng được của mật khẩu, không đổi tốc độ dò.
+@q is-quiz-11:07
+ref=is-lec-b05:11-12
+why=Cơ chế khôi phục không được dễ vượt qua hơn cơ chế xác thực, nên cần cả bốn biện pháp.
+A=Đúng nhưng chưa đủ.
+B=Đúng nhưng chưa đủ.
+C=Đúng nhưng chưa đủ.
+D=Đúng nhưng chưa đủ.
+@q is-quiz-11:08
+ref=is-lec-b05:13
+why=CHAP chỉ gửi giá trị băm có kèm Challenge, còn PAP gửi thẳng mật khẩu.
+A=Challenge được gửi ở mọi lần xác thực, không phải khi thất bại.
+B=CHAP trong bài giảng không yêu cầu salt.
+D=A và B sai.
+@q is-quiz-11:09
+ref=is-lec-b05:20
+why=Chỉ biết mật khẩu là không đủ, phải có thêm các yếu tố còn lại.
+A=Độ khó vét cạn mật khẩu không đổi.
+B=Cách lưu mật khẩu không đổi.
+C=Xác thực đa yếu tố không bảo vệ tài sản khỏi bị lấy cắp.
+D=Vân tay khó làm giả hay không là do thiết bị đọc.
+@q is-quiz-11:10
+ref=is-lec-b05:22-25
+why=TOTP thay bộ đếm bằng thời gian nên mã tự đổi, và không bị lệch khi người dùng lấy mã mà không dùng.
+B=HOTP cũng chọn được số chữ số k.
+D=TOTP dùng cùng thuật toán với HOTP, chỉ khác tham số C.
+@q is-quiz-12:01
+ref=is-lec-b06:5
+why=Ma trận gồm tập chủ thể S, tập tài nguyên O và các quyền trong từng ô.
+C=Số lần đăng nhập sai thuộc chính sách xác thực.
+E=Ma trận chỉ ghi quyền được phép; không ghi nghĩa là không được.
+@q is-quiz-12:02
+ref=is-lec-b06:5
+why=Số tài nguyên rất lớn nên ma trận quá lớn, tốn bộ nhớ và thời gian tìm.
+B=Liệt kê được, chỉ là rất nhiều.
+C=Hệ thống luôn biết danh sách người dùng.
+D=Tập quyền thường nhỏ và xác định được.
+@q is-quiz-12:03
+ref=is-lec-b06:5
+why=Mỗi người dùng chỉ có quyền trên một ít tài nguyên nên đa số ô rỗng, lãng phí bộ nhớ.
+B=Tra một ô theo hàng và cột là phép tìm đơn giản.
+C=Cập nhật một ô không tốn thời gian đáng kể.
+@q is-quiz-12:06
+ref=is-lec-b06:7
+why=Vé gắn với người giữ, ghi quyền vào phòng chiếu và không ghi tên; giống thẻ năng lực.
+A=Ma trận chứa quyền của mọi người.
+B=ACL gắn với tài nguyên: người soát vé phải tra tên Alice trong danh sách của phòng.
+D=Mật khẩu là thứ phải biết, dùng để xác thực danh tính.
+@q is-quiz-12:07
+ref=is-lec-b06:8
+why=DAC không kiểm soát được sự lan truyền quyền: Bob đọc được thì có thể chép nội dung cho Charlie.
+A=Alice không điều khiển được bản sao do Bob tạo.
+@q is-quiz-13:01
+ref=is-lec-b07:4
+why=Heap thay đổi khi cấp phát động, stack thay đổi khi gọi hàm.
+A=Vùng text được xác định lúc biên dịch.
+B=Vùng data được xác định lúc biên dịch.
+@q is-quiz-13:02
+ref=is-lec-b07:19-28
+why=Dữ liệu tràn ghi đè ô nhớ khác. Ghi đè địa chỉ trả về làm đổi luồng thực thi, chạy được shellcode; ghi giá trị bậy thì chương trình dừng do lỗi phân đoạn.
+@q is-quiz-13:03
+ref=is-lec-b07:6;is-lec-b07:19-21
+why=Dữ liệu được ghi từ địa chỉ thấp lên cao và không dừng ở biên của stack.
+A=Ghi tràn đủ dài có thể vượt cả vùng stack.
+B=Ghi liên tục không đi về phía địa chỉ thấp.
+D=Ghi liên tục không đi về phía địa chỉ thấp.
+E=Phần stack có địa chỉ thấp hơn bộ đệm không bị ghi đè.
+@q is-quiz-13:04
+ref=is-lec-b07:19-21;is-lec-b07:53
+why=Dòng 3 gets(buff2) không giới hạn độ dài nên tràn buff2 (128 byte). Dòng 4 strcpy(buff1, buff2) không kiểm tra độ dài, chuỗi trong buff2 đã tràn có thể dài hơn 1024 byte.
+A=Chỉ khai báo buff1, chưa ghi dữ liệu.
+B=Chỉ khai báo buff2, chưa ghi dữ liệu.
+@q is-quiz-13:05
+ref=is-lec-b07:6;is-lec-b07:19-21
+why=loc1 khai báo trước buff1 nên nằm ở địa chỉ cao hơn; tham số arg1, arg2 nằm cao hơn nữa, trên địa chỉ trả về.
+D=buff2 khai báo sau buff1 nên nằm ở địa chỉ thấp hơn, không bị ghi đè.
+@q is-quiz-13:06
+ref=is-lec-b07:19-21;is-lec-b07:49
+why=Lệnh strcpy chỉ chạy khi độ dài buff2 dưới 1024, và tràn khi buff1 nhỏ hơn buff2.
+A=Khi đó điều kiện n < 1024 sai nên không sao chép.
+B=buff2 có thể dài từ 1024 trở lên, lúc đó không sao chép.
+C=buff1 nhỏ nhưng buff2 còn nhỏ hơn thì không tràn.
+E=Hàm không so sánh với kích thước của buff1 nên có lỗ hổng.
+@q is-quiz-13:07
+ref=is-lec-b07:33-35
+why=Kỹ thuật này chỉ cấm chạy mã trong stack. Return-to-libc, ROP, ghi đè dữ liệu và chạy mã ở heap đều không cần chạy mã trong stack.
+A=Đây chính là điều kỹ thuật này ngăn được.
+@q is-quiz-13:08
+ref=is-lec-b07:32
+why=Biến canh giữ phải nằm giữa bộ đệm và vùng cần bảo vệ ở địa chỉ cao, tức khai báo trước mảng. Dòng 5 chặn tràn từ array1, dòng 7 chặn tràn từ array2.
+A=Nằm trên cả n và x: hai biến này bị ghi đè trước khi chạm tới biến canh giữ.
+B=Nằm trên x: x bị ghi đè trước khi chạm tới biến canh giữ.
+E=Nằm dưới cả hai mảng nên không bị ghi đè khi tràn, không phát hiện được gì.
+@q is-quiz-13:09
+ref=is-lec-b07:49-53
+why=Chỉ sao chép khi buff1 đủ chỗ cho buff2. Lưu ý strlen(buff1) là độ dài chuỗi hiện có, không phải kích thước mảng; viết chuẩn hơn là truyền kích thước của buff1 vào hàm.
+A=Dòng 3 tính n; xóa đi thì chương trình không biên dịch được.
+B=Dòng 2 là dấu mở ngoặc của hàm.
+D=Vẫn so với hằng số, không xét kích thước buff1.
+@q is-quiz-13:10
+ref=is-lec-b07:32
+why=4 byte có 2^32 giá trị, trung bình phải thử một nửa: 2^31 (nguồn gõ mất dấu mũ).
+B=4 là số byte.
+C=32 là số bit.
+D=2^32 là số lần thử trong trường hợp xấu nhất.
+E=256 là số giá trị của một byte.
+@q is-quiz-14:01
+ref=is-lec-b07:39
+why=ASLR đặt stack, heap, mã ở địa chỉ ngẫu nhiên mỗi lần chạy nên kẻ tấn công không biết nhảy tới đâu.
+A=ASLR nói về bộ nhớ, không phải ổ cứng.
+B=Vị trí tương đối trong stack frame không đổi (trang 40: RIP luôn nằm trên SFP).
+D=A và B sai.
+@q is-quiz-14:02
+ref=is-lec-b07:43
+why=Dùng "%s" thì dữ liệu nhập chỉ được in ra như chuỗi, không được hiểu là xâu định dạng.
+A=Bỏ việc nhập dữ liệu thì chương trình mất chức năng.
+B=Bỏ việc in ra thì chương trình mất chức năng.
+D=Chuỗi khác rỗng vẫn có thể chứa %x, %n.
+E=Vẫn còn printf(name); ngoài ra 1024 lớn hơn mảng 64 byte nên vẫn tràn.
+@q is-quiz-14:03
+ref=is-lec-b07:49
+why=An toàn không gian là chỉ truy cập trong đúng vùng nhớ đã xác định của biến.
+B=Truy cập đúng biến cục bộ của hàm là hợp lệ.
+C=Truy cập qua con trỏ tới biến của hàm gọi vẫn hợp lệ nếu còn trong vùng của biến đó.
+D=Truy cập heap trong vùng đã cấp là hợp lệ.
+@q is-quiz-14:04
+ref=is-lec-b07:50
+why=An toàn thời gian đòi hỏi vùng nhớ đã được cấp phát và đã khởi tạo.
+C=Hàm không trả kết quả vẫn hợp lệ.
+D=Hàm không có tham số vẫn hợp lệ.
+@q is-quiz-14:05
+ref=is-lec-b07:51;is-lec-b07:49
+why=Hàm truy cập src + i và dst + i với i < n, nên hai con trỏ phải khác null và n không vượt quá vùng nhớ của mỗi bên.
+C=n ≤ 0 thì vòng lặp không chạy, không có truy cập bộ nhớ nào.
+F=Chỉ sao chép n phần tử nên dst không cần dài bằng src.
+@q is-quiz-15a:01
+ref=is-lec-b09:19;is-lec-b09:22-23;is-lec-b09:36
+why=TCP không mã hóa và không xác thực nên bị nghe lén, giả mạo địa chỉ, chèn dữ liệu; SYN Flood gây từ chối dịch vụ.
+E=Đầu độc tên miền là tấn công vào DNS.
+@q is-quiz-15a:02
+ref=is-lec-b09:25-26
+why=TLS và IPSec đều cung cấp mã hóa và xác thực.
+A=DNS gốc truyền bản rõ và không kiểm tra độ tin cậy.
+B=SMTP gốc truyền bản rõ.
+@q is-quiz-15a:03
+ref=is-lec-b09:15
+why=Máy chủ nhận câu trả lời đến trước và có Query ID khớp với truy vấn đang chờ.
+C=Bộ đệm chỉ cần chưa có tên miền bị nhắm tới, không cần trống hoàn toàn.
+D=Nếu đã có trong bộ đệm thì máy chủ không gửi truy vấn, không có cơ hội giả mạo.
+@q is-quiz-15a:04
+ref=is-lec-b09:32
+why=Bài giảng ghi DoS có thể xảy ra với mọi thành phần của hệ thống: từ sự cố nguồn điện, đường truyền tới HTTP Flood.
+@q is-quiz-15a:05
+ref=is-lec-b09:36
+why=Gửi gói ICMP lớn hơn kích thước tối đa (khoảng 64 KB).
+A=Đây là tấn công định tuyến.
+B=Gửi nhiều gói UDP là UDP Flood.
+D=Đây là tấn công DNS.
+@q is-quiz-15a:06
+ref=is-lec-b09:36
+why=Gửi hàng loạt SYN và không gửi ACK ở bước 3, máy chủ giữ tài nguyên chờ tới khi cạn kiệt.
+C=Tấn công dùng gói SYN, không dùng yêu cầu hủy kết nối.
+D=Kết nối của SYN Flood không bao giờ được thiết lập xong.
+E=Giả mạo địa chỉ hay đi kèm nhưng bản thân nó chưa phải SYN Flood.
+@q is-quiz-15a:07
+ref=is-lec-b09:30-31
+why=ICMP Ping Scan tìm các máy đang hoạt động, TCP SYN Scan tìm các cổng dịch vụ đang mở.
+A=SYN Flood là tấn công từ chối dịch vụ.
+D=Ping of Death là tấn công từ chối dịch vụ.
+@q is-quiz-15a:08
+ref=is-lec-b09:40
+why=Tường lửa chỉ xử lý lưu lượng đi qua nó; virus lây bên trong và việc nghe lén không đi qua hoặc không để lại dấu hiệu.
+A=Chặn truy cập trái phép từ ngoài vào là chức năng của tường lửa.
+B=Tường lửa hạn chế được một phần, dù bài giảng lưu ý không chống được hoàn toàn phần mềm độc hại.
+@q is-quiz-15b:01
+ref=is-lec-b08:5;is-lec-b08:16
+why=Sâu là chương trình độc lập, tự lây qua lỗ hổng phần mềm mà không cần người dùng kích hoạt.
+C=Virus cũng có thể tự che giấu.
+D=Sâu tự gây hại được, không cần chờ lệnh.
+@q is-quiz-15b:02
+ref=is-lec-b08:8
+why=Virus đa hình đổi khóa và mã hóa lại thân của nó mỗi lần lây nhiễm.
+A=Rootkit là mã độc che giấu sự có mặt trong hệ thống.
+C=Macro virus nằm trong tài liệu văn phòng.
+D=Ransomware mã hóa dữ liệu của nạn nhân, không phải mã của chính nó.
+E=Boot sector virus lây vào vùng khởi động.
+@q is-quiz-15b:03
+ref=is-lec-b08:10
+why=Virus siêu đa hình tự viết lại mã thực thi mà giữ nguyên chức năng.
+A=Rootkit là mã độc che giấu sự có mặt trong hệ thống.
+B=Virus đa hình chỉ mã hóa lại, phần mã sau khi giải mã vẫn như cũ.
+D=Macro virus nằm trong tài liệu văn phòng.
+@q is-quiz-15b:04
+ref=is-lec-b08:12
+why=Mã thay đổi liên tục nên phải dựa vào hành vi, hoặc đánh dấu những đoạn mã lạ để xem xét.
+A=Không có đoạn mã cố định để làm dấu hiệu.
+B=Mỗi bản sao có checksum khác nhau nên không so được với mẫu đã biết.
+@q is-quiz-12:04
+ref=is-lec-b06:5-6
+why=ACL phân rã ma trận theo cột: mỗi tài nguyên có một danh sách người dùng kèm quyền, nên khi truy cập phải tìm người dùng trong danh sách đó.
+B=Phân rã theo hàng là danh sách năng lực.
+D=Tìm tài nguyên trong danh sách của người dùng là cách của danh sách năng lực.
+@q is-quiz-12:05
+ref=is-lec-b06:5;is-lec-b06:7
+why=C-List phân rã ma trận theo hàng: mỗi người dùng có một danh sách tài nguyên kèm quyền.
+A=Gắn với tài nguyên là ACL.
+D=Danh sách năng lực dạng thẻ có thể truyền từ chủ thể này sang chủ thể khác.

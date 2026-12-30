@@ -1,0 +1,1451 @@
+[
+  {
+    "id": "lesson-ktpm-00-tong-quan",
+    "subject_id": "ktpm",
+    "chapter_id": null,
+    "order": 1,
+    "slug": "00-tong-quan",
+    "title": "Tổng quan môn học: Kỹ thuật phần mềm (IT3180)",
+    "is_overview": true,
+    "summary": "flowchart LR C1[\"Ch.1: Tổng quan CNPM\"] --> C2[\"Ch.2: Vòng đời & Mô hình\"] C2 --> C3[\"Ch.3: Agile & Scrum\"] C2 --> C4[\"Ch.4: Quản lý dự án\"] C4 --> C5[\"Ch.5: Quản lý cấu hình & Git\"] C2 --> C6[\"Ch.6: Kỹ nghệ yêu cầu (UML UC/AD, DFD, ERD)\"] C6 --> C7[\"Ch.7: Thiết kế PM & UI/UX\"]",
+    "content_md": "# Tổng quan môn học: Kỹ thuật phần mềm (IT3180)\n\n- **Mã môn trong KB**: `ktpm` (Mã học phần HUST: **IT3180** / LMS: **BL-IT4082**)\n- **Ngày thi (theo lịch thi)**: **13/01/2027** (T4) — ưu tiên *Cần đánh giá* (tăng cường 09–12/01; tối 12/01 dành trọn).\n- **Quy mô tài liệu đã xử lý**: **71 file gốc** (69 PDF + 2 DOCX):\n  - **Giáo trình chính**: `03.-Tai-Lieu-Doc-IT3180.pdf` (308 trang, 9 chương, xuất bản 10/2023 — Khoa KHMT, Trường CNTT&TT, ĐHBK Hà Nội).\n  - **Bộ bài tập**: `08. Bo Bai Tap.pdf` (111 trang, Chương 2–9, xuất bản 6/2023).\n  - **Bài tập LMS theo chương**: `lms-ktpm(tuan-1-2).docx` (38 ảnh chụp màn hình) + **59 file PDF quiz LMS** (Chương 3–9 & Pr01–Pr12, gồm cả `quizktchuong4.pdf` dạng scan).\n  - **Đề thi & quiz ôn tập các năm**: 9 file (20191 cuối kỳ, 20211 cuối kỳ, 20221 cuối kỳ kíp 3.1, 20221 thi thử, 20231 giữa kỳ, 20231/20232 tự luận cuối kỳ + lời giải DOCX, quiz 100 câu, quiz cô Mai Anh).\n\n## 1. Sơ đồ chương & tài liệu học tập\n\n```mermaid\nflowchart LR\n    C1[\"Ch.1: Tổng quan CNPM\"] --> C2[\"Ch.2: Vòng đời & Mô hình\"]\n    C2 --> C3[\"Ch.3: Agile & Scrum\"]\n    C2 --> C4[\"Ch.4: Quản lý dự án\"]\n    C4 --> C5[\"Ch.5: Quản lý cấu hình & Git\"]\n    C2 --> C6[\"Ch.6: Kỹ nghệ yêu cầu (UML UC/AD, DFD, ERD)\"]\n    C6 --> C7[\"Ch.7: Thiết kế PM & UI/UX\"]\n    C7 --> C8[\"Ch.8: Xây dựng PM & Refactor\"]\n    C8 --> C9[\"Ch.9: Kiểm thử & Bảo trì\"]\n```\n\n*(Ghi chú: Sơ đồ tổng hợp có `origin: \"generated_supplement\"`.)*\n\n| Chương | Chủ đề chính | Trang giáo trình | Trang Bộ BT | Bài học |\n| --- | --- | --- | --- | --- |\n| Ch. 1 | Tổng quan về Công nghệ phần mềm | tr. 11–27 | — | [ch01-tong-quan-cnpm.md](ch01-tong-quan-cnpm.md) |\n| Ch. 2 | Vòng đời phần mềm & các mô hình phát triển | tr. 28–42 | tr. 9–14 | [ch02-vong-doi-phan-mem.md](ch02-vong-doi-phan-mem.md) |\n| Ch. 3 | Phương pháp Agile & Scrum | tr. 43–62 | tr. 15–19 | [ch03-agile-va-scrum.md](ch03-agile-va-scrum.md) |\n| Ch. 4 | Quản lý dự án phần mềm & rủi ro | tr. 63–104 | tr. 20–27 | [ch04-quan-ly-du-an.md](ch04-quan-ly-du-an.md) |\n| Ch. 5 | Quản lý cấu hình phần mềm & Git | tr. 105–141 | tr. 28–38 | [ch05-quan-ly-cau-hinh-git.md](ch05-quan-ly-cau-hinh-git.md) |\n| Ch. 6 | Kỹ nghệ yêu cầu (DFD, State, ERD, UML UC & AD) | tr. 142–186 | tr. 39–48 | [ch06-ky-nghe-yeu-cau.md](ch06-ky-nghe-yeu-cau.md) |\n| Ch. 7 | Thiết kế PM (Coupling/Cohesion, Kiến trúc, Class, UI) | tr. 187–250 | tr. 49–79 | [ch07-thiet-ke-phan-mem.md](ch07-thiet-ke-phan-mem.md) |\n| Ch. 8 | Xây dựng PM, Phong cách lập trình & Refactoring | tr. 251–279 | tr. 80–89 | [ch08-xay-dung-phan-mem.md](ch08-xay-dung-phan-mem.md) |\n| Ch. 9 | Đảm bảo chất lượng, Kiểm thử hộp trắng/đen & Bảo trì | tr. 280–306 | tr. 90–110 | [ch09-dam-bao-chat-luong-kiem-thu.md](ch09-dam-bao-chat-luong-kiem-thu.md) |\n\n## 2. Ngân hàng câu hỏi & bài tập\n\n- **LMS Quizzes (59 file PDF)**: [../questions/lms-quizzes.json](../questions/lms-quizzes.json)\n- **Quiz tổng hợp (100 câu + cô Mai Anh)**: [../questions/quiz-collections.json](../questions/quiz-collections.json)\n- **Đề thi các năm (20191–20232)**: [../questions/past-exams.json](../questions/past-exams.json)\n- **Bộ bài tập thực hành**: [../exercises/bo-bai-tap.md](../exercises/bo-bai-tap.md) & [../questions/exercise-bank.json](../questions/exercise-bank.json)\n- **Phân tích đề thi**: [../exams/past-exam-analysis.md](../exams/past-exam-analysis.md)\n- **Chỉ mục tổng hợp**: [../questions/question-bank-index.json](../questions/question-bank-index.json)\n",
+    "key_points": [
+      "**Mã môn trong KB**: `ktpm` (Mã học phần HUST: **IT3180** / LMS: **BL-IT4082**)",
+      "**Ngày thi (theo lịch thi)**: **13/01/2027** (T4) — ưu tiên *Cần đánh giá* (tăng cường 09–12/01; tối 12/01 dành trọn).",
+      "**Quy mô tài liệu đã xử lý**: **71 file gốc** (69 PDF + 2 DOCX):",
+      "**Giáo trình chính**: `03.-Tai-Lieu-Doc-IT3180.pdf` (308 trang, 9 chương, xuất bản 10/2023 — Khoa KHMT, Trường CNTT&TT, ĐHBK Hà Nội).",
+      "**Bộ bài tập**: `08. Bo Bai Tap.pdf` (111 trang, Chương 2–9, xuất bản 6/2023).",
+      "**Bài tập LMS theo chương**: `lms-ktpm(tuan-1-2).docx` (38 ảnh chụp màn hình) + **59 file PDF quiz LMS** (Chương 3–9 & Pr01–Pr12, gồm cả `quizktchuong4.pdf` dạng scan).",
+      "**Đề thi & quiz ôn tập các năm**: 9 file (20191 cuối kỳ, 20211 cuối kỳ, 20221 cuối kỳ kíp 3.1, 20221 thi thử, 20231 giữa kỳ, 20231/20232 tự luận cuối kỳ + lời giải DOCX, quiz 100 câu, quiz cô Mai Anh).",
+      "**LMS Quizzes (59 file PDF)**: [../questions/lms-quizzes.json](../questions/lms-quizzes.json)"
+    ],
+    "headings": [
+      {
+        "level": 2,
+        "text": "1. Sơ đồ chương & tài liệu học tập"
+      },
+      {
+        "level": 2,
+        "text": "2. Ngân hàng câu hỏi & bài tập"
+      }
+    ],
+    "mermaid_diagrams": [
+      "flowchart LR\n    C1[\"Ch.1: Tổng quan CNPM\"] --> C2[\"Ch.2: Vòng đời & Mô hình\"]\n    C2 --> C3[\"Ch.3: Agile & Scrum\"]\n    C2 --> C4[\"Ch.4: Quản lý dự án\"]\n    C4 --> C5[\"Ch.5: Quản lý cấu hình & Git\"]\n    C2 --> C6[\"Ch.6: Kỹ nghệ yêu cầu (UML UC/AD, DFD, ERD)\"]\n    C6 --> C7[\"Ch.7: Thiết kế PM & UI/UX\"]\n    C7 --> C8[\"Ch.8: Xây dựng PM & Refactor\"]\n    C8 --> C9[\"Ch.9: Kiểm thử & Bảo trì\"]"
+    ],
+    "diagrams": [],
+    "slide_errata": [],
+    "source_refs": [],
+    "estimated_read_minutes": 3,
+    "file_path": "antigravity-knowledge/ky-thuat-phan-mem/lessons/00-tong-quan.md"
+  },
+  {
+    "id": "lesson-ktpm-ch01-tong-quan-cnpm",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch01",
+    "order": 2,
+    "slug": "ch01-tong-quan-cnpm",
+    "title": "Chương 1: Tổng quan về Công nghệ phần mềm",
+    "is_overview": false,
+    "summary": "1. Các **lệnh** (chương trình máy tính) cung cấp chức năng và kết quả mong muốn. 2. Các **cấu trúc dữ liệu** giúp chương trình thao tác với thông tin. 3. Các **tài liệu** mô tả thao tác và cách sử dụng chương trình.",
+    "content_md": "# Chương 1: Tổng quan về Công nghệ phần mềm\n\n- **ID bài học**: `les-ktpm-ch01`\n- **Nguồn**: `input-materials/ky-thuat-phan-mem/lecture-note/03.-Tai-Lieu-Doc-IT3180.pdf` (tr. 11–27)\n- **Phương pháp trích xuất**: `direct_text`\n\n---\n\n## 1. Khái niệm và đặc trưng của phần mềm (tr. 11–14)\n\n- **3 thành phần của phần mềm**:\n  1. Các **lệnh** (chương trình máy tính) cung cấp chức năng và kết quả mong muốn.\n  2. Các **cấu trúc dữ liệu** giúp chương trình thao tác với thông tin.\n  3. Các **tài liệu** mô tả thao tác và cách sử dụng chương trình.\n- **4 đặc trưng cốt lõi**:\n  1. Là hàng hóa **vô hình**.\n  2. **Không bị hao mòn** vật lý như phần cứng; chất lượng có xu hướng tốt hơn theo thời gian khi lỗi được phát hiện và vá (lỗi mới sau nâng cấp thường do tính năng mới).\n  3. Luôn chứa **lỗi tiềm tàng** (quy mô càng lớn → khả năng chứa lỗi càng cao; người ngoài dễ phát hiện hơn nhà phát triển).\n  4. Chức năng có xu hướng **thay đổi** theo nhu cầu thị trường/khách hàng.\n- **Phân loại (góc nhìn nhà phát triển)**:\n  - **Phần mềm ứng dụng** (*Application Software*): xử lý nghiệp vụ, đóng gói, phần mềm người dùng.\n  - **Phần mềm hệ thống** (*System Software*): giao tiếp phần cứng, quản lý tài nguyên (HĐH, driver, trình dịch) — *phân biệt với \"hệ thống phần mềm\" (software system)*.\n\n---\n\n## 2. Công nghệ phần mềm (Software Engineering) — tr. 14–18\n\n- **Định nghĩa IEEE [1993]**: (1) Áp dụng phương pháp tiếp cận có hệ thống, bài bản và lượng hóa trong phát triển, vận hành và bảo trì phần mềm; (2) Nghiên cứu các phương pháp tiếp cận đó.\n- **Pressman [1995]**: Tích hợp các quy trình, phương pháp, công cụ để phát triển phần mềm máy tính.\n- **3 lớp thành phần** (tất cả hướng đến **tập trung vào chất lượng — quality focus**):\n  1. **Quy trình (*Process*)**: gắn kết các lớp, quản lý thời gian, cột mốc, kiểm soát chất lượng & thay đổi.\n  2. **Phương pháp (*Method*)**: kỹ thuật giao tiếp, phân tích, thiết kế, lập trình, kiểm thử, hỗ trợ.\n  3. **Công cụ (*Tool*)**: tự động / bán tự động hỗ trợ quy trình và phương pháp.\n- **3 pha chính trong CNPM**:\n  | Pha | Câu hỏi trọng tâm | Nội dung |\n  | --- | --- | --- |\n  | **Định nghĩa (*Definition*)** | *What?* (Cái gì?) | Thông tin xử lý, chức năng, hiệu quả, hành vi, giao diện, ràng buộc thiết kế, tiêu chí thẩm định |\n  | **Phát triển (*Development*)** | *How?* (Như thế nào?) | Cấu trúc dữ liệu, kiến trúc PM, chi tiết thủ tục, đặc điểm giao diện, cài đặt & kiểm thử |\n  | **Hỗ trợ (*Support*)** | Thay đổi sau triển khai | 4 loại: **Sửa chữa** (*Correction*), **Thích ứng** (*Adaptation*), **Cải tiến** (*Enhancement*), **Phòng ngừa** (*Prevention*) |\n\n---\n\n## 3. Đối tượng liên quan, cân bằng tam giác & giảm thiểu rủi ro (tr. 23–27)\n\n- **3 đối tượng của phần mềm** (dễ nhầm trong trắc nghiệm!):\n  - **Khách hàng (*Client*)**: đặt hàng, ký hợp đồng pháp lý, cung cấp tài nguyên (tiền/nhân lực/dữ liệu).\n  - **Người mua (*Customer*)**: bỏ tiền mua/lựa chọn phần mềm cho tổ chức hoặc cá nhân.\n  - **Người sử dụng (*User / End-user*)**: người trực tiếp vận hành phần mềm.\n- **Cân bằng 3 yếu tố**: **Tính năng** (*hoạt động như mong đợi*) — **Chi phí** (*dưới ngân sách*) — **Thời gian** (*đúng/trước hạn*). Mọi tính năng thêm vào đều làm tăng chi phí và/hoặc kéo dài thời gian.\n- **Kỹ thuật giảm thiểu rủi ro**: nghiên cứu tiền khả thi; tách biệt *yêu cầu* khỏi *thiết kế*; thiết lập mốc (*milestone*) và phát hành (*release*); kiểm thử người dùng & kiểm thử chấp nhận; bàn giao đầy đủ.\n- **Phân biệt cấp bậc nghề nghiệp (tr. 21)**: *Programmer* (cài đặt giải thuật) → *Developer* (tạo ứng dụng dùng được, mang lại lợi nhuận) → *Software Engineer* (thiết kế giải pháp, xây dựng hệ thống mở rộng, nắm vững quy trình CNPM).\n",
+    "key_points": [
+      "**ID bài học**: `les-ktpm-ch01`",
+      "**Nguồn**: `input-materials/ky-thuat-phan-mem/lecture-note/03.-Tai-Lieu-Doc-IT3180.pdf` (tr. 11–27)",
+      "**Phương pháp trích xuất**: `direct_text`",
+      "**3 thành phần của phần mềm**:",
+      "**4 đặc trưng cốt lõi**:",
+      "**Phân loại (góc nhìn nhà phát triển)**:",
+      "**Định nghĩa IEEE [1993]**: (1) Áp dụng phương pháp tiếp cận có hệ thống, bài bản và lượng hóa trong phát triển, vận hành và bảo trì phần mềm; (2) Nghiên cứu các phương pháp tiếp cận đó.",
+      "**Pressman [1995]**: Tích hợp các quy trình, phương pháp, công cụ để phát triển phần mềm máy tính."
+    ],
+    "headings": [
+      {
+        "level": 2,
+        "text": "1. Khái niệm và đặc trưng của phần mềm (tr. 11–14)"
+      },
+      {
+        "level": 2,
+        "text": "2. Công nghệ phần mềm (Software Engineering) — tr. 14–18"
+      },
+      {
+        "level": 2,
+        "text": "3. Đối tượng liên quan, cân bằng tam giác & giảm thiểu rủi ro (tr. 23–27)"
+      }
+    ],
+    "mermaid_diagrams": [],
+    "diagrams": [],
+    "slide_errata": [],
+    "source_refs": [
+      "input-materials/ky-thuat-phan-mem/lecture-note/03.-Tai-Lieu-Doc-IT3180.pdf"
+    ],
+    "estimated_read_minutes": 4,
+    "file_path": "antigravity-knowledge/ky-thuat-phan-mem/lessons/ch01-tong-quan-cnpm.md"
+  },
+  {
+    "id": "lesson-ktpm-ch02-vong-doi-phan-mem",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch02",
+    "order": 3,
+    "slug": "ch02-vong-doi-phan-mem",
+    "title": "Chương 2: Vòng đời phần mềm & Các mô hình phát triển",
+    "is_overview": false,
+    "summary": "",
+    "content_md": "# Chương 2: Vòng đời phần mềm & Các mô hình phát triển\n\n- **ID bài học**: `les-ktpm-ch02`\n- **Nguồn**: `input-materials/ky-thuat-phan-mem/lecture-note/03.-Tai-Lieu-Doc-IT3180.pdf` (tr. 28–42)\n- **Phương pháp trích xuất**: `direct_text`\n\n---\n\n## 1. Vòng đời phần mềm vs. SDLC (tr. 28–31)\n\n- **Vòng đời phần mềm (*Software Life Cycle*)**: từ lúc phần mềm được hình thành, vận hành, bảo dưỡng đến khi bị loại bỏ không còn sử dụng.\n- **Vòng đời phát triển phần mềm (*SDLC*)**: quy trình về chi phí và thời gian mà nhóm phát triển dùng để thiết kế và xây dựng phần mềm; mục tiêu giảm thiểu rủi ro thông qua lập kế hoạch trước.\n- **5 giai đoạn chính của SDLC**: Phân tích yêu cầu → Thiết kế → Phát triển / mã hóa → Kiểm thử → Bảo trì. *(Trong mô hình truyền thống hình 2-1 có thêm: Nghiên cứu tiền khả thi, Nghiệm thu & phát hành.)*\n- **Chuẩn chất lượng ISO/IEC 9126** (được nhắc tại Hình 2-2, tr. 33).\n\n---\n\n## 2. So sánh các mô hình phát triển phần mềm phổ biến (tr. 36–42)\n\n| Mô hình | Đặc trưng cốt lõi | Ưu điểm | Nhược điểm / Khi nào nên dùng |\n| --- | --- | --- | --- |\n| **Thác nước (*Waterfall*, Royce 1970)** | Tuần tự, tuyến tính từ trên xuống; đầu ra bước trước là đầu vào bước sau, **không quay lại** | Tách nhiệm vụ rõ, dễ theo dõi tiến độ/chi phí, kiểm soát chất lượng từng bước | Cứng nhắc, phụ thuộc yêu cầu cố định sớm; không hợp dự án thay đổi nhiều |\n| **Thác nước cải tiến (*Modified Waterfall*)** | Cho phép **phản hồi/quay lại** giai đoạn trước để sửa đổi/sửa lỗi | Linh hoạt hơn bản gốc | Tốt khi yêu cầu hiểu rõ, thiết kế đơn giản hoặc nâng cấp phiên bản gần giống bản cũ |\n| **Mẫu thử (*Prototyping*)** | Xây nhanh bản mẫu để khách hàng góp ý và lặp lại cho đến khi rõ yêu cầu | Làm rõ yêu cầu mơ hồ, phản hồi khách hàng sớm | Giải pháp kỹ thuật bản mẫu có thể chưa tối ưu |\n| **Tăng trưởng (*Incremental*)** | Kết hợp tuần tự + lặp; bản cơ bản làm trước, chức năng khác **bồi đắp dần** qua các lần phát hành | Khách hàng có phần mềm dùng sớm, chia nhỏ rủi ro | Cần kiến trúc đủ tốt để tích hợp dần |\n| **Phát triển nhanh (*RAD*)** | Bồi đắp từng bước với chu kỳ rất ngắn (**60–90 ngày**), hướng thành phần & tái sử dụng; 5 pha: *Business, Data, Process, App Generation, Test & Turnover* | Ra mắt sản phẩm nhanh, phản hồi sớm | Đòi hỏi nhiều nhóm làm song song & thư viện thành phần sẵn có |\n| **Mô hình chữ V (*V-Model*)** | Biến thể của Waterfall: mỗi bước phát triển gắn với 1 bước **kiểm thử tương ứng** | Phát hiện/kiểm tra công việc ở mỗi giai đoạn | Phù hợp dự án yêu cầu ổn định, quy trình kiểm thử định rõ |\n| **Xoắn ốc (*Spiral*)** *(bổ sung từ Ch.2/đề thi)* | Phát triển lặp theo vòng xoắn có **đánh giá rủi ro** trong mỗi vòng | Tốt khi rủi ro cao hoặc đội ít kinh nghiệm dự án tương tự | Phức tạp trong quản lý; bản **WINWIN Spiral** bổ sung bước đàm phán đầu mỗi vòng |\n| **Agile** | Triết lý linh hoạt kết hợp *Iterative & Incremental*, thích nghi thay đổi | Phản hồi nhanh, tương tác khách hàng liên tục | Chi tiết ở [Chương 3](ch03-agile-va-scrum.md) |\n\n> [!TIP]\n> **Câu hỏi trắc nghiệm hay gặp**:\n> - *Mô hình nào KHÔNG có khả năng quay lại pha trước?* → Waterfall cổ điển.\n> - *Đội phát triển ít kinh nghiệm dự án tương tự / rủi ro cao nên chọn gì?* → **Spiral**.\n> - *Chu trình 60–90 ngày, hướng thành phần (component-based)?* → **RAD**.\n> - *Ưu điểm chính của V-Model?* → Công việc được **kiểm tra ở mỗi giai đoạn**.\n",
+    "key_points": [
+      "**ID bài học**: `les-ktpm-ch02`",
+      "**Nguồn**: `input-materials/ky-thuat-phan-mem/lecture-note/03.-Tai-Lieu-Doc-IT3180.pdf` (tr. 28–42)",
+      "**Phương pháp trích xuất**: `direct_text`",
+      "**5 giai đoạn chính của SDLC**: Phân tích yêu cầu → Thiết kế → Phát triển / mã hóa → Kiểm thử → Bảo trì. *(Trong mô hình truyền thống hình 2-1 có thêm: Nghiên cứu tiền khả thi, Nghiệm thu & phát hành.)*"
+    ],
+    "headings": [
+      {
+        "level": 2,
+        "text": "1. Vòng đời phần mềm vs. SDLC (tr. 28–31)"
+      },
+      {
+        "level": 2,
+        "text": "2. So sánh các mô hình phát triển phần mềm phổ biến (tr. 36–42)"
+      }
+    ],
+    "mermaid_diagrams": [],
+    "diagrams": [
+      "svg-ktpm-v-model"
+    ],
+    "slide_errata": [],
+    "source_refs": [
+      "input-materials/ky-thuat-phan-mem/lecture-note/03.-Tai-Lieu-Doc-IT3180.pdf"
+    ],
+    "estimated_read_minutes": 4,
+    "file_path": "antigravity-knowledge/ky-thuat-phan-mem/lessons/ch02-vong-doi-phan-mem.md"
+  },
+  {
+    "id": "lesson-ktpm-ch03-agile-va-scrum",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch03",
+    "order": 4,
+    "slug": "ch03-agile-va-scrum",
+    "title": "Chương 3: Phương pháp Agile & Scrum",
+    "is_overview": false,
+    "summary": "1. **Các cá nhân và tương tác** *hơn là* các quy trình và công cụ. 2. **Phần mềm chạy tốt** *hơn là* tài liệu đầy đủ/toàn diện. 3. **Cộng tác với khách hàng** *hơn là* thương thảo hợp đồng. 4. **Đáp ứng với thay đổi** *hơn là* bám sát kế hoạch.",
+    "content_md": "# Chương 3: Phương pháp Agile & Scrum\n\n- **ID bài học**: `les-ktpm-ch03`\n- **Nguồn**: `input-materials/ky-thuat-phan-mem/lecture-note/03.-Tai-Lieu-Doc-IT3180.pdf` (tr. 43–62)\n- **Phương pháp trích xuất**: `direct_text`\n\n---\n\n## 1. Bản tuyên ngôn Agile (Agile Manifesto, 2001) — tr. 46–48\n\n- Agile **không phải** một công cụ hay phương pháp duy nhất mà là một **triết lý** dựa trên **Iterative (lặp)** và **Incremental (tăng trưởng)**. Các framework phổ biến: **Scrum, XP, Kanban, Crystal, FDD**.\n- **4 giá trị cốt lõi** *(bên trái được coi trọng HƠN bên phải)*:\n  1. **Các cá nhân và tương tác** *hơn là* các quy trình và công cụ.\n  2. **Phần mềm chạy tốt** *hơn là* tài liệu đầy đủ/toàn diện.\n  3. **Cộng tác với khách hàng** *hơn là* thương thảo hợp đồng.\n  4. **Đáp ứng với thay đổi** *hơn là* bám sát kế hoạch.\n\n---\n\n## 2. Đặc trưng & 12 nguyên tắc của Agile (tr. 50–53)\n\n- **7 đặc trưng chính**:\n  1. *Tính lặp*: chia thành Sprint ngắn (**1–4 tuần**).\n  2. *Tính tăng trưởng*: sau mỗi Sprint sản phẩm hoàn thiện dần (nhóm nhỏ **4–9 thành viên**).\n  3. *Tính thích ứng*: kế hoạch liên tục điều chỉnh.\n  4. *Nhóm tự tổ chức và liên chức năng* (*self-organizing, cross-functional*).\n  5. *Quản lý tiến trình thực nghiệm* (*Empirical Process Control*).\n  6. *Giao tiếp trực tiếp* (*Face-to-face communication* — hiệu quả nhất!).\n  7. *Phát triển dựa trên giá trị* (*Value-driven development*).\n- **12 nguyên tắc cốt lõi** (tóm lược từ tr. 52–53): hài lòng khách hàng hàng đầu; đón nhận thay đổi; thường xuyên ra mắt phần mềm hoạt động (thước đo tiến bộ quan trọng nhất); hợp tác liên tục; cá nhân có động lực; trao đổi trực tiếp; phát triển bền vững; linh hoạt kỹ thuật/thiết kế; đề cao tính đơn giản; nhóm tự tổ chức tạo kiến trúc/thiết kế tốt nhất; điều chỉnh hành vi phù hợp.\n\n---\n\n## 3. Điều kiện áp dụng, ưu & nhược điểm (tr. 55–57)\n\n- **Điều kiện thuận lợi**: dự án nhỏ/vừa, yêu cầu thay đổi thường xuyên, thành viên đa năng có kinh nghiệm & kỷ luật, làm việc chung địa điểm, văn hóa công ty hỗ trợ.\n- **Khi Agile có rủi ro cao (nhược điểm)**: quy mô lớn (**> 20 nhà phát triển**), làm việc phân tán, khách hàng/người liên hệ không đáng tin cậy, lập trình viên thiếu kinh nghiệm, bị ép quy trình nhanh.\n\n---\n\n## 4. Scrum Framework (tr. 57–62)\n\n- **Lịch sử**: Takeuchi (1986, HBR) → Schwaber & Sutherland hệ thống hóa (1995).\n- **3 trụ cột lý thuyết**: **Minh bạch (*Transparency*)** — **Giám sát, kiểm tra (*Inspection*)** — **Thích nghi (*Adaptation*)**.\n- **Scrum Team** (không phân cấp, đa năng):\n  - **1 Product Owner (PO)**: quản lý *Product Backlog*, đại diện tiếng nói khách hàng và giá trị sản phẩm.\n  - **1 Scrum Master (SM)**: hỗ trợ đội tuân thủ quy trình Scrum, gỡ bỏ trở ngại (*impediments*).\n  - **Developers**: thực thi công việc tạo ra Increment *(lưu ý câu hỏi thi kinh điển: **trong Scrum KHÔNG có vai trò Tester riêng biệt!**)*.\n- **Lợi ích**: đảm bảo tiến độ, tiết kiệm chi phí, minh bạch, tăng năng suất & chất lượng, thích ứng nhanh.\n",
+    "key_points": [
+      "**ID bài học**: `les-ktpm-ch03`",
+      "**Nguồn**: `input-materials/ky-thuat-phan-mem/lecture-note/03.-Tai-Lieu-Doc-IT3180.pdf` (tr. 43–62)",
+      "**Phương pháp trích xuất**: `direct_text`",
+      "**7 đặc trưng chính**:",
+      "**Điều kiện thuận lợi**: dự án nhỏ/vừa, yêu cầu thay đổi thường xuyên, thành viên đa năng có kinh nghiệm & kỷ luật, làm việc chung địa điểm, văn hóa công ty hỗ trợ.",
+      "**Khi Agile có rủi ro cao (nhược điểm)**: quy mô lớn (**> 20 nhà phát triển**), làm việc phân tán, khách hàng/người liên hệ không đáng tin cậy, lập trình viên thiếu kinh nghiệm, bị ép quy trình nhanh.",
+      "**Lịch sử**: Takeuchi (1986, HBR) → Schwaber & Sutherland hệ thống hóa (1995).",
+      "**3 trụ cột lý thuyết**: **Minh bạch (*Transparency*)** — **Giám sát, kiểm tra (*Inspection*)** — **Thích nghi (*Adaptation*)**."
+    ],
+    "headings": [
+      {
+        "level": 2,
+        "text": "1. Bản tuyên ngôn Agile (Agile Manifesto, 2001) — tr. 46–48"
+      },
+      {
+        "level": 2,
+        "text": "2. Đặc trưng & 12 nguyên tắc của Agile (tr. 50–53)"
+      },
+      {
+        "level": 2,
+        "text": "3. Điều kiện áp dụng, ưu & nhược điểm (tr. 55–57)"
+      },
+      {
+        "level": 2,
+        "text": "4. Scrum Framework (tr. 57–62)"
+      }
+    ],
+    "mermaid_diagrams": [],
+    "diagrams": [],
+    "slide_errata": [],
+    "source_refs": [
+      "input-materials/ky-thuat-phan-mem/lecture-note/03.-Tai-Lieu-Doc-IT3180.pdf"
+    ],
+    "estimated_read_minutes": 3,
+    "file_path": "antigravity-knowledge/ky-thuat-phan-mem/lessons/ch03-agile-va-scrum.md"
+  },
+  {
+    "id": "lesson-ktpm-ch04-quan-ly-du-an",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch04",
+    "order": 5,
+    "slug": "ch04-quan-ly-du-an",
+    "title": "Chương 4: Quản lý dự án phần mềm & Quản lý rủi ro",
+    "is_overview": false,
+    "summary": "1. *Quản lý dự án*: đúng chất lượng, chi phí, thời gian, phạm vi. 2. *Dự án*: sản phẩm bàn giao hữu ích, được khách hàng/người dùng chấp nhận & dùng lâu dài *(dù có thể trễ hạn/vượt chi phí — xem câu 3 `quizktchuong4.pdf`!)*. 3. *Tổ chức / Nghiệp vụ*: tạo giá trị ròng cho tổ chức đầu tư.",
+    "content_md": "# Chương 4: Quản lý dự án phần mềm & Quản lý rủi ro\n\n- **ID bài học**: `les-ktpm-ch04`\n- **Nguồn**: `input-materials/ky-thuat-phan-mem/lecture-note/03.-Tai-Lieu-Doc-IT3180.pdf` (tr. 63–104)\n- **Phương pháp trích xuất**: `direct_text`\n\n---\n\n## 1. Dự án & 4Ps trong quản lý dự án (tr. 63–75)\n\n- **Dự án (PMBOK)**: nỗ lực **có thời hạn** nhằm tạo ra sản phẩm/dịch vụ/kết quả **duy nhất**.\n- **4 mức độ thành công của dự án**:\n  1. *Quản lý dự án*: đúng chất lượng, chi phí, thời gian, phạm vi.\n  2. *Dự án*: sản phẩm bàn giao hữu ích, được khách hàng/người dùng chấp nhận & dùng lâu dài *(dù có thể trễ hạn/vượt chi phí — xem câu 3 `quizktchuong4.pdf`!)*.\n  3. *Tổ chức / Nghiệp vụ*: tạo giá trị ròng cho tổ chức đầu tư.\n  4. *Các bên liên quan*: tạo tiềm năng tương lai, lợi thế cạnh tranh.\n- **Ràng buộc chất lượng dự án**: Phạm vi — Thời gian — Chi phí — Nguồn lực — Rủi ro — Chất lượng.\n- **4Ps của quản lý dự án**: **People** (*Con người — quan trọng nhất!*) — **Product** (*Sản phẩm*) — **Process** (*Quy trình*) — **Project** (*Dự án*). *(Bẫy thi: **Portfolio / Hồ sơ** KHÔNG thuộc 4Ps!)*\n- **Phạm vi sản phẩm vs Phạm vi dự án**:\n  - *Phạm vi sản phẩm*: trả lời **\"cần tạo ra cái gì?\"**\n  - *Phạm vi dự án*: trả lời **\"cần làm những gì?\"**\n\n---\n\n## 2. Năm nhóm quy trình PMBOK & Lập kế hoạch (tr. 75–94)\n\n> Lưu ý: Nhóm quy trình **không phải** các pha của dự án; chúng lặp lại trong từng pha nếu cần.\n\n1. **Khởi tạo (*Initiating*)**: Điều lệ dự án (*Project Charter*), xác định bên liên quan.\n2. **Lập kế hoạch (*Planning*)**: phạm vi (**WBS** — phần tử thấp nhất là **Gói công việc / Work Package**), lịch trình (**Đường găng / Critical Path** — các hoạt động **không được phép trễ hạn**), ước lượng (*số ngày công, chi phí, thời gian* — không phải số lượng lỗi!).\n3. **Thực thi (*Executing*)**: chỉ đạo và quản lý công việc dự án, quản lý kiến thức.\n4. **Giám sát & kiểm soát (*Monitoring & Controlling*)**: đo lường, so sánh thực tế vs kế hoạch, kiểm soát thay đổi tích hợp.\n5. **Kết thúc (*Closing*)**.\n\n*(Bẫy thi: \"Nhóm quy trình tổ chức\" KHÔNG thuộc 5 nhóm quy trình PMBOK!)*\n\n---\n\n## 3. Quản lý rủi ro dự án phần mềm (tr. 94–104)\n\n- **3 đặc trưng của rủi ro**: Sự kiện rủi ro — **Xác suất** ($P$) — **Mức độ tác động** ($I$).\n- **Mức độ rủi ro tổng cộng (*Risk Exposure*)**: dựa trên **Xác suất × Mức độ tác động** ($RE = P \\times I$).\n- **7 nhóm rủi ro phổ biến**: Kích thước sản phẩm, Tác động kinh doanh, Đặc điểm khách hàng, Định nghĩa quá trình, Môi trường phát triển, Công nghệ sử dụng, Số lượng & kinh nghiệm nhân viên (+ hiệu năng, hỗ trợ).\n- **Quy trình quản lý rủi ro**:\n  1. Xác định rủi ro.\n  2. Phân tích rủi ro: **Định tính** (*ưu tiên rủi ro qua đánh giá xác suất & tác động*) và **Định lượng**.\n  3. Lên kế hoạch ứng phó: **Tránh (*Avoid*)** — **Chuyển (*Transfer*)** — **Giảm thiểu (*Mitigate*)**. *(Bẫy thi: **Bỏ qua / Skip** KHÔNG phải kiểu ứng phó rủi ro!)*\n  4. Theo dõi & giám sát rủi ro (ngăn ngừa, giám sát, kế hoạch dự phòng).\n",
+    "key_points": [
+      "**ID bài học**: `les-ktpm-ch04`",
+      "**Nguồn**: `input-materials/ky-thuat-phan-mem/lecture-note/03.-Tai-Lieu-Doc-IT3180.pdf` (tr. 63–104)",
+      "**Phương pháp trích xuất**: `direct_text`",
+      "**Dự án (PMBOK)**: nỗ lực **có thời hạn** nhằm tạo ra sản phẩm/dịch vụ/kết quả **duy nhất**.",
+      "**4 mức độ thành công của dự án**:",
+      "**Ràng buộc chất lượng dự án**: Phạm vi — Thời gian — Chi phí — Nguồn lực — Rủi ro — Chất lượng.",
+      "**4Ps của quản lý dự án**: **People** (*Con người — quan trọng nhất!*) — **Product** (*Sản phẩm*) — **Process** (*Quy trình*) — **Project** (*Dự án*). *(Bẫy thi: **Portfolio / Hồ sơ** KHÔNG thuộc 4Ps!)*",
+      "**Phạm vi sản phẩm vs Phạm vi dự án**:"
+    ],
+    "headings": [
+      {
+        "level": 2,
+        "text": "1. Dự án & 4Ps trong quản lý dự án (tr. 63–75)"
+      },
+      {
+        "level": 2,
+        "text": "2. Năm nhóm quy trình PMBOK & Lập kế hoạch (tr. 75–94)"
+      },
+      {
+        "level": 2,
+        "text": "3. Quản lý rủi ro dự án phần mềm (tr. 94–104)"
+      }
+    ],
+    "mermaid_diagrams": [],
+    "diagrams": [],
+    "slide_errata": [],
+    "source_refs": [
+      "input-materials/ky-thuat-phan-mem/lecture-note/03.-Tai-Lieu-Doc-IT3180.pdf"
+    ],
+    "estimated_read_minutes": 3,
+    "file_path": "antigravity-knowledge/ky-thuat-phan-mem/lessons/ch04-quan-ly-du-an.md"
+  },
+  {
+    "id": "lesson-ktpm-ch05-quan-ly-cau-hinh-git",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch05",
+    "order": 6,
+    "slug": "ch05-quan-ly-cau-hinh-git",
+    "title": "Chương 5: Quản lý cấu hình phần mềm & Git",
+    "is_overview": false,
+    "summary": "1. *Programmer's Directory* (`Dynamic Library`): không gian làm việc riêng của lập trình viên. 2. *Master Directory* (`Controlled Library`): quản lý các baseline và thay đổi được phê duyệt. 3. *Software Repository* (`Static Library`): lưu trữ các baseline đã phát hành chính thức.",
+    "content_md": "# Chương 5: Quản lý cấu hình phần mềm & Git\n\n- **ID bài học**: `les-ktpm-ch05`\n- **Nguồn**: `input-materials/ky-thuat-phan-mem/lecture-note/03.-Tai-Lieu-Doc-IT3180.pdf` (tr. 105–141)\n- **Phương pháp trích xuất**: `direct_text`\n\n---\n\n## 1. Khái niệm nền tảng SCM (tr. 105–116)\n\n- **Cấu hình phần mềm** gồm 3 nhóm: (1) chương trình (mã nguồn + thực thi), (2) tài liệu mô tả, (3) dữ liệu/nội dung.\n- **SCM (Software Configuration Management)** — *IEEE 828-2012*: nguyên tắc & kỹ thuật xác định, đánh giá, kiểm soát và báo cáo sự thay đổi xuyên suốt vòng đời phần mềm.\n- **Các khái niệm cốt lõi**:\n  - **SCI (Software Configuration Item — Mục cấu hình PM)**: thực thể được đặt dưới sự kiểm soát cấu hình (mã nguồn, kế hoạch, tài liệu phân tích/thiết kế, test driver, hướng dẫn vận hành...). Đặt tên chuẩn: `<ProjectId>_<ItemId>_<Version>`.\n  - **Baseline (Đường cơ sở / mốc giới)**: tập hợp các SCI đã được **xét duyệt và thống nhất chính thức** tại một cột mốc; sau khi lập baseline, **chỉ được thay đổi qua thủ tục kiểm soát thay đổi chính thức**.\n  - **3 loại thư mục SCM (IEEE 1042-2012)**:\n    1. *Programmer's Directory* (`Dynamic Library`): không gian làm việc riêng của lập trình viên.\n    2. *Master Directory* (`Controlled Library`): quản lý các baseline và thay đổi được phê duyệt.\n    3. *Software Repository* (`Static Library`): lưu trữ các baseline đã phát hành chính thức.\n  - **Phân biệt Version — Revision — Release**:\n    - *Version*: thực thể mới sau thay đổi, phản ánh chức năng khác nhau.\n    - *Revision*: bản sửa đổi chỉ sửa lỗi, không đổi chức năng, tương thích ngược.\n    - *Release*: bản build được phê duyệt phân phối chính thức cho khách hàng.\n\n---\n\n## 2. Quy trình 5 lớp SCM (tr. 116–122)\n\n1. **Nhận dạng (*Identification*)**: đối tượng cơ bản vs đối tượng tổng hợp, quan hệ `<part-of>`.\n2. **Kiểm soát thay đổi (*Change control*)**: (1) Nghiên cứu & phân tích tác động → (2) Phê chuẩn / từ chối → (3) Thực hiện lệnh thay đổi → (4) Kiểm tra → (5) Xác lập baseline mới.\n3. **Kiểm soát phiên bản (*Version control*)**: kho lưu trữ, quản lý khác biệt phiên bản, công cụ `make`/`build`, theo dõi lỗi/vấn đề.\n4. **Kiểm toán cấu hình (*Configuration audit*)**: bổ sung cho *technical review* — kiểm tra tuân thủ quy trình, tiêu chuẩn, dấu vết thay đổi (tác giả, ngày sửa).\n5. **Báo cáo trạng thái (*Status reporting*)**.\n\n---\n\n## 3. Quản lý phiên bản & Git (tr. 123–141)\n\n- **Tập trung (CVCS, vd. SVN)** vs **Phân tán (DVCS, vd. Git)**: ở DVCS mỗi lập trình viên có bản sao đầy đủ kho lưu trữ cục bộ (*clone*).\n- **Thao tác cơ bản**: *check-out*, *check-in / commit*, *branch* (phân nhánh), *merge* (hợp nhất), *clone*.\n- **Git**: lưu dữ liệu dưới dạng **ảnh chụp nhanh (*snapshot*)** theo thời gian; 3 vùng chính (*Working Directory* → *Staging Area* → *Repository*); lệnh hay thi: `git --version`, `git init`, `git clone`, `git add`, `git commit`, `git push`, `git pull`.\n",
+    "key_points": [
+      "**ID bài học**: `les-ktpm-ch05`",
+      "**Nguồn**: `input-materials/ky-thuat-phan-mem/lecture-note/03.-Tai-Lieu-Doc-IT3180.pdf` (tr. 105–141)",
+      "**Phương pháp trích xuất**: `direct_text`",
+      "**Các khái niệm cốt lõi**:",
+      "**SCI (Software Configuration Item — Mục cấu hình PM)**: thực thể được đặt dưới sự kiểm soát cấu hình (mã nguồn, kế hoạch, tài liệu phân tích/thiết kế, test driver, hướng dẫn vận hành...). Đặt tên chuẩn: `<ProjectId>_<ItemId>_<Version>`.",
+      "**Baseline (Đường cơ sở / mốc giới)**: tập hợp các SCI đã được **xét duyệt và thống nhất chính thức** tại một cột mốc; sau khi lập baseline, **chỉ được thay đổi qua thủ tục kiểm soát thay đổi chính thức**.",
+      "**3 loại thư mục SCM (IEEE 1042-2012)**:",
+      "**Phân biệt Version — Revision — Release**:"
+    ],
+    "headings": [
+      {
+        "level": 2,
+        "text": "1. Khái niệm nền tảng SCM (tr. 105–116)"
+      },
+      {
+        "level": 2,
+        "text": "2. Quy trình 5 lớp SCM (tr. 116–122)"
+      },
+      {
+        "level": 2,
+        "text": "3. Quản lý phiên bản & Git (tr. 123–141)"
+      }
+    ],
+    "mermaid_diagrams": [],
+    "diagrams": [],
+    "slide_errata": [],
+    "source_refs": [
+      "input-materials/ky-thuat-phan-mem/lecture-note/03.-Tai-Lieu-Doc-IT3180.pdf"
+    ],
+    "estimated_read_minutes": 3,
+    "file_path": "antigravity-knowledge/ky-thuat-phan-mem/lessons/ch05-quan-ly-cau-hinh-git.md"
+  },
+  {
+    "id": "lesson-ktpm-ch06-ky-nghe-yeu-cau",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch06",
+    "order": 7,
+    "slug": "ch06-ky-nghe-yeu-cau",
+    "title": "Chương 6: Kỹ nghệ yêu cầu phần mềm & Mô hình hóa UML",
+    "is_overview": false,
+    "summary": "",
+    "content_md": "# Chương 6: Kỹ nghệ yêu cầu phần mềm & Mô hình hóa UML\n\n- **ID bài học**: `les-ktpm-ch06`\n- **Nguồn**: `input-materials/ky-thuat-phan-mem/lecture-note/03.-Tai-Lieu-Doc-IT3180.pdf` (tr. 142–186)\n- **Phương pháp trích xuất**: `direct_text`\n\n---\n\n## 1. Khái niệm & phân loại yêu cầu (tr. 142–150)\n\n- **Nguyên nhân thất bại lớn nhất của dự án PM**: **Yêu cầu không đầy đủ (13.1%)** và thiếu sự tham gia của người dùng (12.4%).\n- **Tài liệu đầu ra**: **SRS** (*Software Requirement Specification*) — tiêu chí: rõ ràng, chính xác, phù hợp, đầy đủ, hoàn thiện; dùng làm cơ sở cho **kiểm thử chấp nhận** (*acceptance testing*).\n- **Phân loại theo đặc tả**:\n  - **Yêu cầu chức năng (*Functional Requirement*)**: mô tả hệ thống làm *gì* (giao dịch, dữ liệu, giao diện). Công cụ: DFD, FSM, Petri net, UML UC/AD.\n  - **Yêu cầu phi chức năng (*Non-functional Requirement*)**: hiệu năng, độ tin cậy, tính khả chuyển, khả năng bảo trì, quy chuẩn tổ chức, tương thích hệ thống ngoài (*legacy*), nền tảng/HĐH/CSDL.\n  - **Ràng buộc khác**: quy định tổ chức, luật pháp.\n- **Quy trình phân tích**: Phỏng vấn → Brainstorming / JAD (*Joint Application Development*) / User story mapping → Phân tích hệ thống cũ → Phân tích bên liên quan → Thỏa thuận tính khả thi → Viết đặc tả SRS.\n\n---\n\n## 2. Mô hình hóa & UML 4+1 View (tr. 151–154)\n\n- **UML (*Unified Modeling Language*)**: trực quan hóa, đặc tả, xây dựng và tài liệu hóa.\n- **Mô hình 4+1 View (Kruchten)**: *Use-case view* (+1) kết nối 4 góc nhìn: *Logical view*, *Process view*, *Implementation/Development view*, *Deployment view*.\n- **Cấu trúc tĩnh** (Class, Object, Package, Deployment) vs **Hành vi động** (Use-case, Activity, State machine, Interaction).\n\n---\n\n## 3. Các công cụ mô hình hóa trọng tâm (tr. 154–170)\n\n### 3.1 Biểu đồ luồng dữ liệu — DFD (tr. 154–156)\n- **4 thành phần**: *Thực thể ngoài (External Entity)*, *Tiến trình (Process — logic / vật lý)*, *Kho dữ liệu (Data Store — lưu trữ lâu dài)*, *Luồng dữ liệu (Data Flow — mũi tên)*.\n\n### 3.2 Biểu đồ máy trạng thái — State Machine Diagram (tr. 156–159)\n- Mô hình hóa sự chuyển trạng thái của **một đối tượng đơn** qua các sự kiện (vd. `Door`: *closed / opened / locked*; thang máy).\n- Thành phần: *State*, *Initial state*, *Final state*, *Transition (sự kiện / điều kiện ràng buộc)*, *Self-transition*.\n\n### 3.3 Biểu đồ thực thể – mối quan hệ — ERD (tr. 159–161)\n- Mô hình hóa các thực thể dữ liệu (danh từ), mối quan hệ (động từ) và thuộc tính (danh từ) cho CSDL quan hệ.\n\n### 3.4 Biểu đồ Ca sử dụng — UML Use Case Diagram (tr. 161–167) *(TRỌNG TÂM THI!)*\n- **Actor (Tác nhân)**: vai trò nằm **ngoài hệ thống** (con người, thiết bị, hệ thống ngoài); đặt tên **danh từ chung, số ít**.\n- **Use Case (UC)**: chuỗi hành động hoàn chỉnh trả về giá trị cho Actor (*phân biệt với Action đơn lẻ!*); đặt tên **Động từ + Danh từ** (ngoại lệ: *login, logout, sign-in, sign-out*).\n- **Các mối quan hệ (hay bẫy trong đề thi!)**:\n\n| Quan hệ | Ký hiệu & Chiều mũi tên | Ngữ nghĩa chính xác (UML 2) |\n| --- | --- | --- |\n| **Association** | Đường liền nối Actor ↔ UC (có thể có hướng) | Giao tiếp; nếu có hướng thì mũi tên xuất phát từ bên khởi tạo (*primary actor*) |\n| **Generalization (Actor)** | Mũi tên tam giác rỗng: Con `──▷` Cha | Actor con kế thừa mọi liên kết với UC của Actor cha, có thể thay thế cha |\n| **Generalization (UC)** | Mũi tên tam giác rỗng: UC con `──▷` UC cha | UC con kế thừa hành vi & tương tác của UC cha (là trường hợp chuyên biệt hơn) |\n| **`<<include>>`** | Nét đứt: **A `──>` B** (`<<include>>`) | **Bắt buộc**: hành vi của **B luôn được chèn** vào A; **A không thể thực thi thiếu B** |\n| **`<<extend>>`** | Nét đứt: **B `──>` A** (`<<extend>>`) *(ngược chiều include!)* | **Tùy chọn**: **B có thể mở rộng A** (hoặc không); A vẫn chạy độc lập được |\n\n### 3.5 Biểu đồ hoạt động — Activity Diagram (tr. 168–171)\n- Mô hình hóa luồng công việc/xử lý của UC (gồm *Action*, *Decision node*, *Fork/Join*, *Initial/Final node*). Lưu ý câu Đ/S hay thi: *một Activity Diagram có thể có **nhiều hơn 1** nút kết thúc!*\n",
+    "key_points": [
+      "**Actor (Tác nhân)**: vai trò nằm **ngoài hệ thống** (con người, thiết bị, hệ thống ngoài); đặt tên **danh từ chung, số ít**.",
+      "**Use Case (UC)**: chuỗi hành động hoàn chỉnh trả về giá trị cho Actor (*phân biệt với Action đơn lẻ!*); đặt tên **Động từ + Danh từ** (ngoại lệ: *login, logout, sign-in, sign-out*).",
+      "**Các mối quan hệ (hay bẫy trong đề thi!)**:"
+    ],
+    "headings": [
+      {
+        "level": 2,
+        "text": "1. Khái niệm & phân loại yêu cầu (tr. 142–150)"
+      },
+      {
+        "level": 2,
+        "text": "2. Mô hình hóa & UML 4+1 View (tr. 151–154)"
+      },
+      {
+        "level": 2,
+        "text": "3. Các công cụ mô hình hóa trọng tâm (tr. 154–170)"
+      },
+      {
+        "level": 3,
+        "text": "3.1 Biểu đồ luồng dữ liệu — DFD (tr. 154–156)"
+      },
+      {
+        "level": 3,
+        "text": "3.2 Biểu đồ máy trạng thái — State Machine Diagram (tr. 156–159)"
+      },
+      {
+        "level": 3,
+        "text": "3.3 Biểu đồ thực thể – mối quan hệ — ERD (tr. 159–161)"
+      },
+      {
+        "level": 3,
+        "text": "3.4 Biểu đồ Ca sử dụng — UML Use Case Diagram (tr. 161–167) *(TRỌNG TÂM THI!)*"
+      },
+      {
+        "level": 3,
+        "text": "3.5 Biểu đồ hoạt động — Activity Diagram (tr. 168–171)"
+      }
+    ],
+    "mermaid_diagrams": [],
+    "diagrams": [
+      "svg-ktpm-uml-relationships-cheatsheet",
+      "svg-ktpm-exam20232-q1-uc-inheritance",
+      "svg-ktpm-exam20232-q2a-uc"
+    ],
+    "slide_errata": [],
+    "source_refs": [
+      "input-materials/ky-thuat-phan-mem/lecture-note/03.-Tai-Lieu-Doc-IT3180.pdf"
+    ],
+    "estimated_read_minutes": 4,
+    "file_path": "antigravity-knowledge/ky-thuat-phan-mem/lessons/ch06-ky-nghe-yeu-cau.md"
+  },
+  {
+    "id": "lesson-ktpm-ch07-thiet-ke-phan-mem",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch07",
+    "order": 8,
+    "slug": "ch07-thiet-ke-phan-mem",
+    "title": "Chương 7: Thiết kế phần mềm & Thiết kế giao diện",
+    "is_overview": false,
+    "summary": "",
+    "content_md": "# Chương 7: Thiết kế phần mềm & Thiết kế giao diện\n\n- **ID bài học**: `les-ktpm-ch07`\n- **Nguồn**: `input-materials/ky-thuat-phan-mem/lecture-note/03.-Tai-Lieu-Doc-IT3180.pdf` (tr. 187–250)\n- **Phương pháp trích xuất**: `direct_text`\n\n---\n\n## 1. Tổng quan & Chất lượng thiết kế (tr. 187–204)\n\n- **2 giai đoạn (ISO/IEC/IEEE 12207)**:\n  - **Thiết kế kiến trúc (*Architectural / Top-level design*)**: cấu trúc tổng thể, giao diện giữa các thành phần, thiết kế CSDL mức cao.\n  - **Thiết kế chi tiết (*Detailed / Component-level design*)**: chi tiết lớp/mô-đun, thuật toán, cấu trúc dữ liệu, giao diện đủ để lập trình và kiểm thử.\n- **3 khía cạnh thiết kế tốt (Mitch Kapor)**: *Firmness* (ổn định), *Commodity* (tiện nghi), *Delight* (hài lòng).\n- **3 đặc điểm thiết kế xấu cần tránh**: *Rigidity* (cứng nhắc), *Fragility* (bất ổn định), *Immobility* (kém linh hoạt/khó tái sử dụng).\n- **Các khái niệm cốt lõi**: Trừu tượng hóa (*procedural / data*), Kiến trúc, Mẫu thiết kế (*Design patterns*), Phân tách mối quan tâm (*Separation of concerns*), Mô-đun hóa (*Modularity* — cân bằng số lượng mô-đun để tối ưu chi phí tích hợp), Che giấu thông tin (*Information hiding*), Tái cấu trúc (*Refactoring*), Độc lập chức năng (**High Cohesion & Low Coupling**!).\n- **3 lớp phân tích (ECB)**: **Entity** (→ Persistent class) — **Boundary** (→ Interface/UI) — **Control** (logic điều khiển).\n\n---\n\n## 2. Kiểu kiến trúc phần mềm (tr. 207–212)\n\n| Kiểu kiến trúc | Đặc trưng | Ưu / Nhược điểm |\n| --- | --- | --- |\n| **Data-Centered** | Mọi thành phần chỉ giao tiếp qua 1 kho dữ liệu trung tâm | Độc lập thành phần; *nhược*: kho trung tâm là điểm yếu duy nhất (single point of failure) |\n| **Data-Flow (Pipe & Filter)** | Chuỗi các *filter* độc lập biến đổi định dạng dữ liệu | Dễ thêm/thay/tái sử dụng filter; *nhược*: cần định dạng chung giữa các filter kề nhau |\n| **Call and Return** | Cây phân cấp hàm/mô-đun chính gọi mô-đun con | Dễ sửa đổi, mở rộng |\n| **Layered (Phân lớp)** | Các tầng chồng nhau; tầng dưới phục vụ tầng ngay trên | Dễ thay đổi nội bộ tầng khi giữ nguyên interface; *nhược*: khó gọi vượt tầng, giảm hiệu năng qua nhiều tầng |\n| **MVC** (bài tập tr. 216–223) | **Model** (dữ liệu) — **View** (hiển thị) — **Controller** (điều khiển tương tác) | Tách bạch giao diện và nghiệp vụ |\n\n---\n\n## 3. Nguyên lý thiết kế chi tiết — SOLID & Component Cohesion (tr. 213–215)\n\n### SOLID\n- **S — Single Responsibility (SRP)**: mỗi lớp chỉ có **một lý do duy nhất** để thay đổi.\n- **O — Open/Closed (OCP)**: mở cho **mở rộng**, đóng cho **sửa đổi**.\n- **L — Liskov Substitution (LSP)**: đối tượng lớp con có thể thay thế lớp cha mà không gây lỗi.\n- **I — Interface Segregation (ISP)**: tách giao diện lớn thành nhiều giao diện nhỏ chuyên biệt.\n- **D — Dependency Inversion (DIP)**: mô-đun cấp cao & thấp cùng phụ thuộc vào **abstraction** (trừu tượng), không phụ thuộc trực tiếp vào chi tiết.\n\n### 3 nguyên lý gắn kết Component\n- **REP** (*Reuse/Release Equivalence*): tái sử dụng đi cùng phát hành.\n- **CCP** (*Common Closure*): các lớp thay đổi cùng lý do/thời điểm nên đặt chung 1 component (SRP ở mức component).\n- **CRP** (*Common Reuse*): các lớp thường tái sử dụng cùng nhau nên đặt chung.\n\n## 4. Thiết kế giao diện người dùng (tr. 223–250)\n- Quy trình: nghiên cứu người dùng → phác thảo bố cục (*wireframe/sketch*) → bản đơn sắc → bản phối màu (*mockup*) → bản đồ trang (*sitemap*) & luồng người dùng (*user flow*).\n- **Quy tắc UI hay thi**: Đặt người dùng làm trung tâm; nhất quán giao diện; giảm tải bộ nhớ cho người dùng; thiết kế luồng duyệt tin bằng mắt và bằng tay (Hình 7-26).\n",
+    "key_points": [
+      "**ID bài học**: `les-ktpm-ch07`",
+      "**Nguồn**: `input-materials/ky-thuat-phan-mem/lecture-note/03.-Tai-Lieu-Doc-IT3180.pdf` (tr. 187–250)",
+      "**Phương pháp trích xuất**: `direct_text`",
+      "**2 giai đoạn (ISO/IEC/IEEE 12207)**:",
+      "**3 khía cạnh thiết kế tốt (Mitch Kapor)**: *Firmness* (ổn định), *Commodity* (tiện nghi), *Delight* (hài lòng).",
+      "**3 đặc điểm thiết kế xấu cần tránh**: *Rigidity* (cứng nhắc), *Fragility* (bất ổn định), *Immobility* (kém linh hoạt/khó tái sử dụng).",
+      "**Các khái niệm cốt lõi**: Trừu tượng hóa (*procedural / data*), Kiến trúc, Mẫu thiết kế (*Design patterns*), Phân tách mối quan tâm (*Separation of concerns*), Mô-đun hóa (*Modularity* — cân bằng số lượng mô-đun để tối ưu chi phí tích hợp), Che giấu thông tin (*Information hiding*), Tái cấu trúc (*Refactoring*), Độc lập chức năng (**High Cohesion & Low Coupling**!).",
+      "**3 lớp phân tích (ECB)**: **Entity** (→ Persistent class) — **Boundary** (→ Interface/UI) — **Control** (logic điều khiển)."
+    ],
+    "headings": [
+      {
+        "level": 2,
+        "text": "1. Tổng quan & Chất lượng thiết kế (tr. 187–204)"
+      },
+      {
+        "level": 2,
+        "text": "2. Kiểu kiến trúc phần mềm (tr. 207–212)"
+      },
+      {
+        "level": 2,
+        "text": "3. Nguyên lý thiết kế chi tiết — SOLID & Component Cohesion (tr. 213–215)"
+      },
+      {
+        "level": 3,
+        "text": "SOLID"
+      },
+      {
+        "level": 3,
+        "text": "3 nguyên lý gắn kết Component"
+      },
+      {
+        "level": 2,
+        "text": "4. Thiết kế giao diện người dùng (tr. 223–250)"
+      }
+    ],
+    "mermaid_diagrams": [],
+    "diagrams": [
+      "svg-ktpm-uml-relationships-cheatsheet",
+      "svg-ktpm-mvc-architecture",
+      "svg-ktpm-class-flat-leasing-tenant",
+      "svg-ktpm-exam20232-q2b-class-diagram"
+    ],
+    "slide_errata": [],
+    "source_refs": [
+      "input-materials/ky-thuat-phan-mem/lecture-note/03.-Tai-Lieu-Doc-IT3180.pdf"
+    ],
+    "estimated_read_minutes": 4,
+    "file_path": "antigravity-knowledge/ky-thuat-phan-mem/lessons/ch07-thiet-ke-phan-mem.md"
+  },
+  {
+    "id": "lesson-ktpm-ch08-xay-dung-phan-mem",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch08",
+    "order": 9,
+    "slug": "ch08-xay-dung-phan-mem",
+    "title": "Chương 8: Xây dựng phần mềm, Phong cách lập trình & Refactoring",
+    "is_overview": false,
+    "summary": "1. **Coding**: chuyển thiết kế chi tiết thành mã nguồn. 2. **Documenting**: *tài liệu ngoài* (wiki, web hướng dẫn) và *tài liệu trong* (comment theo chuẩn Javadoc/Doxygen). 3. **Unit Test**: kiểm thử từng đơn vị do chính đội phát triển thực hiện trong pha xây dựng.",
+    "content_md": "# Chương 8: Xây dựng phần mềm, Phong cách lập trình & Refactoring\n\n- **ID bài học**: `les-ktpm-ch08`\n- **Nguồn**: `input-materials/ky-thuat-phan-mem/lecture-note/03.-Tai-Lieu-Doc-IT3180.pdf` (tr. 251–279)\n- **Phương pháp trích xuất**: `direct_text`\n\n---\n\n## 1. Các công việc & mô thức lập trình (tr. 251–259)\n\n- **3 công việc chính**:\n  1. **Coding**: chuyển thiết kế chi tiết thành mã nguồn.\n  2. **Documenting**: *tài liệu ngoài* (wiki, web hướng dẫn) và *tài liệu trong* (comment theo chuẩn Javadoc/Doxygen).\n  3. **Unit Test**: kiểm thử từng đơn vị do chính đội phát triển thực hiện trong pha xây dựng.\n- **Mô thức lập trình**:\n  - *Imperative (hướng mệnh lệnh)*: Procedural, Structured, OOP.\n  - *Declarative (hướng khai báo)*: Database-oriented (SQL).\n- **6 bước quy trình xây dựng phần mềm**: (1) Phân tích yêu cầu (IPO, ROI) → (2) Thiết kế giải pháp (top-down / bottom-up) → (3) Chứng thực thiết kế (*desk check*) → (4) Cài đặt → (5) Kiểm thử / Debug & beta → (6) Viết tài liệu & loại bỏ *dead code*.\n\n---\n\n## 2. Phong cách lập trình — Coding Convention (tr. 260–268)\n\n- **4 quy tắc chung**: (1) **Nhất quán** (*consistency*), (2) **Khúc triết** (mỗi hàm 1 mục tiêu, ngắn, thường **< 6 tham số**), (3) **Rõ ràng** (comment đầu hàm/đoạn), (4) **Bao đóng** (không gây side effect ngoài giá trị trả về; không đổi biến đếm trong vòng lặp).\n- **Cấu trúc & biểu thức**: thụt lề đúng (tránh lỗi *dangling else*!), dùng ngoặc đơn rõ ràng khi trộn `=` và `!=` (vd. `while ((c = getchar()) != EOF)`).\n\n---\n\n## 3. Tái cấu trúc mã nguồn (Refactoring) & Rà soát mã (tr. 269–279)\n\n- **Định nghĩa**: Thay đổi cấu trúc bên trong mã nguồn để sạch hơn, dễ hiểu/bảo trì hơn **mà KHÔNG làm thay đổi hành vi bên ngoài** của chương trình.\n- **3 thời điểm cần refactor**: khi thêm tính năng mới, khi debug sửa lỗi, trong quá trình **rà soát mã nguồn** (*code review*).\n- **Checklist sau refactor** *(hay thi!)*:\n  1. Code đã dễ đọc, dễ hiểu hơn chưa; phương thức dài đã tách nhỏ chưa?\n  2. **Không thêm chức năng mới** trong quá trình refactor!\n  3. **Tất cả các kiểm thử (test) đều phải PASS** sau khi refactor.\n- **Code Smells tiêu biểu (Martin Fowler, tr. 272–273)**:\n  - *Duplicate Code* (mã trùng lặp — copy & paste)\n  - *Long Method* (phương thức quá dài)\n  - *Large Class* (lớp lớn, giảm cohesion)\n  - *Long Parameter List* (quá nhiều tham số)\n  - **Divergent Change** (*many-to-one*: nhiều thay đổi khác loại tác động lên **1 lớp**) vs **Shotgun Surgery** (*one-to-many*: 1 thay đổi tác động lên **nhiều lớp**!)\n  - *Lazy Class* (lớp lười), *Speculative Generality* (tổng quát hóa suy đoán thừa), *Temporary Field* (trường tạm thời).\n- **Kỹ thuật mẫu trong giáo trình**: *Replace Null with Null Object* (Bài 8.4), *Replace Conditional with Polymorphism* (Bài 8.5).\n- **2 kỹ thuật rà soát mã nguồn (Code Review, tr. 274)**:\n  - **Inspection / Formal Technical Review** (*chính thống*): có checklist chuẩn bị trước, họp do người **không phải tác giả** dẫn dắt, có báo cáo follow-up.\n  - **Walkthrough** (*không chính thống*): không cần chuẩn bị trước, do **tác giả** dẫn dắt, chi phí thấp, thiên về đào tạo.\n",
+    "key_points": [
+      "**ID bài học**: `les-ktpm-ch08`",
+      "**Nguồn**: `input-materials/ky-thuat-phan-mem/lecture-note/03.-Tai-Lieu-Doc-IT3180.pdf` (tr. 251–279)",
+      "**Phương pháp trích xuất**: `direct_text`",
+      "**3 công việc chính**:",
+      "**Mô thức lập trình**:",
+      "**6 bước quy trình xây dựng phần mềm**: (1) Phân tích yêu cầu (IPO, ROI) → (2) Thiết kế giải pháp (top-down / bottom-up) → (3) Chứng thực thiết kế (*desk check*) → (4) Cài đặt → (5) Kiểm thử / Debug & beta → (6) Viết tài liệu & loại bỏ *dead code*.",
+      "**4 quy tắc chung**: (1) **Nhất quán** (*consistency*), (2) **Khúc triết** (mỗi hàm 1 mục tiêu, ngắn, thường **< 6 tham số**), (3) **Rõ ràng** (comment đầu hàm/đoạn), (4) **Bao đóng** (không gây side effect ngoài giá trị trả về; không đổi biến đếm trong vòng lặp).",
+      "**Cấu trúc & biểu thức**: thụt lề đúng (tránh lỗi *dangling else*!), dùng ngoặc đơn rõ ràng khi trộn `=` và `!=` (vd. `while ((c = getchar()) != EOF)`)."
+    ],
+    "headings": [
+      {
+        "level": 2,
+        "text": "1. Các công việc & mô thức lập trình (tr. 251–259)"
+      },
+      {
+        "level": 2,
+        "text": "2. Phong cách lập trình — Coding Convention (tr. 260–268)"
+      },
+      {
+        "level": 2,
+        "text": "3. Tái cấu trúc mã nguồn (Refactoring) & Rà soát mã (tr. 269–279)"
+      }
+    ],
+    "mermaid_diagrams": [],
+    "diagrams": [],
+    "slide_errata": [],
+    "source_refs": [
+      "input-materials/ky-thuat-phan-mem/lecture-note/03.-Tai-Lieu-Doc-IT3180.pdf"
+    ],
+    "estimated_read_minutes": 3,
+    "file_path": "antigravity-knowledge/ky-thuat-phan-mem/lessons/ch08-xay-dung-phan-mem.md"
+  },
+  {
+    "id": "lesson-ktpm-ch09-dam-bao-chat-luong-kiem-thu",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch09",
+    "order": 10,
+    "slug": "ch09-dam-bao-chat-luong-kiem-thu",
+    "title": "Chương 9: Đảm bảo chất lượng, Kiểm thử & Bảo trì phần mềm",
+    "is_overview": false,
+    "summary": "**Unit Testing** (*đơn vị*) → **Integration Testing** (*tích hợp*) → **System Testing** (*hệ thống*) → **Acceptance / Validation Testing** (*chấp nhận*).",
+    "content_md": "# Chương 9: Đảm bảo chất lượng, Kiểm thử & Bảo trì phần mềm\n\n- **ID bài học**: `les-ktpm-ch09`\n- **Nguồn**: `input-materials/ky-thuat-phan-mem/lecture-note/03.-Tai-Lieu-Doc-IT3180.pdf` (tr. 280–306)\n- **Phương pháp trích xuất**: `direct_text`\n\n---\n\n## 1. Chất lượng phần mềm & Mô hình chữ V (tr. 280–283)\n\n- **Định nghĩa IEEE**: (1) mức độ đạt được các **yêu cầu kỹ thuật đặt ra** (*góc nhìn nhà phát triển*); (2) mức độ đáp ứng **mong đợi của khách hàng/người dùng** (*góc nhìn người dùng*).\n- **Verification vs Validation** *(câu thi kinh điển!)*:\n  - **Verification (Xác minh)**: *\"Are we building the product **right**?\"* — hệ thống có thỏa đặc tả từng pha không (góc nhìn nhà phát triển).\n  - **Validation (Kiểm chứng)**: *\"Are we building the **right** product?\"* — sản phẩm có đúng nhu cầu người dùng không (góc nhìn người dùng).\n- **4 mức kiểm thử theo thứ tự (từ nhỏ đến lớn)**:\n  **Unit Testing** (*đơn vị*) → **Integration Testing** (*tích hợp*) → **System Testing** (*hệ thống*) → **Acceptance / Validation Testing** (*chấp nhận*).\n- **Test case**: cặp `<input, expected outcome>`.\n\n---\n\n## 2. Kiểm thử hộp trắng — White-box Testing (tr. 283–293)\n\n- Dựa trên **cấu trúc bên trong & mã nguồn** (*structural testing*), chủ yếu dùng ở **Unit & Integration Test**.\n- **2 hướng**: Kiểm thử **luồng điều khiển (CFG)** và Kiểm thử **luồng dữ liệu** (def–use).\n- **3 tiêu chí bao phủ luồng điều khiển (từ yếu đến mạnh)**:\n  1. **Bao phủ lệnh (*Statement coverage*)** — *yếu nhất*: mọi câu lệnh (đỉnh CFG) chạy ít nhất 1 lần.\n  2. **Bao phủ nhánh (*Branch/Decision coverage*)**: mỗi điều kiện rẽ nhánh chạy cả **True** lẫn **False**.\n  3. **Bao phủ đường dẫn (*Path coverage*)** — *mạnh nhất*: mọi đường dẫn khả thi từ Start → End (chú ý loại bỏ đường dẫn mâu thuẫn không khả thi!).\n- **4 bước giải bài tập**: (1) Vẽ CFG đánh số đỉnh → (2) Liệt kê đường dẫn/nhánh/lệnh theo yêu cầu → (3) Giải bất phương trình tìm `<input>` → (4) Ghi `<input, expected output>`.\n- **Ví dụ trong giáo trình (tr. 290–292)** — Xét điểm học phần `qt, ck ∈ [0, 10]`, đạt nếu `qt*0.3 + ck*0.7 >= 4` và không điểm liệt (`>= 3`):\n  - Path `1-2-3`: `<1, 5, false>`\n  - Path `1-2-4-5`: `<2, 8, false>`\n  - Path `1-2-4-6`: `<4, 8, true>`\n\n---\n\n## 3. Kiểm thử hộp đen — Black-box Testing (tr. 293–297)\n\n- Dựa trên **đặc tả chức năng**, **không cần biết mã nguồn** (*functional testing*), chủ yếu dùng ở **System & Acceptance Test**.\n- **4 kỹ thuật chính**:\n  1. **Phân lớp tương đương (*Equivalence Partitioning*)**: chia miền input thành các lớp mà hệ thống hành xử như nhau, mỗi lớp chọn 1 giá trị đại diện (gồm cả lớp hợp lệ & không hợp lệ).\n  2. **Phân tích giá trị biên (*Boundary Value Analysis*)**: khắc phục nhược điểm của phân lớp tương đương (lỗi hay rơi ở biên!).\n  3. **Bảng quyết định (*Decision Table*)**: dùng khi nhiều điều kiện đầu vào phụ thuộc lẫn nhau.\n  4. **Kiểm thử trạng thái (*State-based Testing*)**.\n- **Ví dụ giáo trình (tr. 296–297)**: Toán & Lý $\\in [0, 100]$, đỗ nếu Toán $\\ge 70$, Lý $\\ge 70$ và TB $\\ge 80$ → chia bởi các đường Toán=70,100; Lý=70,100; TB=80 thành **7 vùng tương đương** → 7 test case.\n\n---\n\n## 4. Quy trình SQA & Bảo trì phần mềm (tr. 298–306)\n\n- **SQA** tích hợp với: Quản lý dự án, Quản lý yêu cầu (**RTM — Requirement Traceability Matrix**), Quản lý cấu hình, Quản lý mã nguồn, Kiểm thử (3 hoạt động: *Quản lý → Chuẩn bị → Thực thi*).\n- **4 hình thái bảo trì phần mềm**:\n  1. **Tu sửa / Sửa chữa (*Corrective*)**: khắc phục lỗi tiềm ẩn/sai sót sau bàn giao.\n  2. **Thích nghi (*Adaptive*)**: thích ứng với môi trường mới (HĐH, phần cứng, luật...).\n  3. **Cải tiến (*Perfective / Enhancement*)**: nâng cấp hiệu năng, thêm tính năng mới.\n  4. **Phòng ngừa (*Preventive*)**: tái cấu trúc/dọn dẹp để ngăn lỗi trong tương lai.\n",
+    "key_points": [
+      "**ID bài học**: `les-ktpm-ch09`",
+      "**Nguồn**: `input-materials/ky-thuat-phan-mem/lecture-note/03.-Tai-Lieu-Doc-IT3180.pdf` (tr. 280–306)",
+      "**Phương pháp trích xuất**: `direct_text`",
+      "**Định nghĩa IEEE**: (1) mức độ đạt được các **yêu cầu kỹ thuật đặt ra** (*góc nhìn nhà phát triển*); (2) mức độ đáp ứng **mong đợi của khách hàng/người dùng** (*góc nhìn người dùng*).",
+      "**Verification (Xác minh)**: *\"Are we building the product **right**?\"* — hệ thống có thỏa đặc tả từng pha không (góc nhìn nhà phát triển).",
+      "**Validation (Kiểm chứng)**: *\"Are we building the **right** product?\"* — sản phẩm có đúng nhu cầu người dùng không (góc nhìn người dùng).",
+      "**4 mức kiểm thử theo thứ tự (từ nhỏ đến lớn)**:",
+      "**Test case**: cặp `<input, expected outcome>`."
+    ],
+    "headings": [
+      {
+        "level": 2,
+        "text": "1. Chất lượng phần mềm & Mô hình chữ V (tr. 280–283)"
+      },
+      {
+        "level": 2,
+        "text": "2. Kiểm thử hộp trắng — White-box Testing (tr. 283–293)"
+      },
+      {
+        "level": 2,
+        "text": "3. Kiểm thử hộp đen — Black-box Testing (tr. 293–297)"
+      },
+      {
+        "level": 2,
+        "text": "4. Quy trình SQA & Bảo trì phần mềm (tr. 298–306)"
+      }
+    ],
+    "mermaid_diagrams": [],
+    "diagrams": [
+      "svg-ktpm-v-model"
+    ],
+    "slide_errata": [],
+    "source_refs": [
+      "input-materials/ky-thuat-phan-mem/lecture-note/03.-Tai-Lieu-Doc-IT3180.pdf"
+    ],
+    "estimated_read_minutes": 4,
+    "file_path": "antigravity-knowledge/ky-thuat-phan-mem/lessons/ch09-dam-bao-chat-luong-kiem-thu.md"
+  },
+  {
+    "id": "lesson-ttud-00-tong-quan",
+    "subject_id": "ttud",
+    "chapter_id": null,
+    "order": 1,
+    "slug": "00-tong-quan",
+    "title": "Tổng quan môn học: Thuật toán ứng dụng",
+    "is_overview": true,
+    "summary": "Trong quá trình đọc toàn bộ 479 slide, các lỗi nhỏ sau trong mã giả của slide gốc đã được **phát hiện và ghi chú rõ** ngay trong từng bài học (không sửa ngầm, vẫn giữ nguyên nội dung gốc để đối chiếu):",
+    "content_md": "# Tổng quan môn học: Thuật toán ứng dụng\n\n- **Mã môn trong KB**: `ttud`\n- **Ngày thi (theo lịch thi)**: **08/01/2027** (T6) — ưu tiên **Cực cao** (chuỗi thi 4 ngày liên tiếp: Nhật 5 → Truyền thông → Mạng → Thuật toán).\n- **Nguồn tài liệu**: 14 bộ slide PDF tại `input-materials/thuat-toan-ung-dung/slide/` (**479 slide**, tuần 1–15; tuần 8–9 gộp chung).\n- **Tài nguyên hình ảnh**: 42 slide công thức/sơ đồ gốc đã render và lưu tại `assets/`.\n\n## 1. Hệ thống chương & lộ trình học\n\n| Chương | Tuần | Chủ đề | Số slide | Bài học |\n| --- | --- | --- | ---: | --- |\n| Ch. 1 | W1 | Giới thiệu & Thư viện STL C++ | 29 | [ch01-gioi-thieu-va-stl.md](ch01-gioi-thieu-va-stl.md) |\n| Ch. 2 | W2–W3 | Mảng cộng dồn, 2 con trỏ, RMQ (Sparse Table), Segment Tree | 36 | [ch02-ctdl-nang-cao.md](ch02-ctdl-nang-cao.md) |\n| Ch. 3 | W4–W5 | Quay lui, Nhánh & Cận (CBUS, 2D Bin Packing, CVRP) | 51 | [ch03-quay-lui-nhanh-can.md](ch03-quay-lui-nhanh-can.md) |\n| Ch. 4a | W6 | Thuật toán Tham lam (Greedy) | 38 | [ch04a-tham-lam.md](ch04a-tham-lam.md) |\n| Ch. 4b | W7 | Chia để trị (Divide & Conquer) & Giảm để trị | 42 | [ch04b-chia-de-tri.md](ch04b-chia-de-tri.md) |\n| Ch. 4c | W8–W9 | Quy hoạch động (DP) & DP Bitmask (TSP) | 64 | [ch04c-quy-hoach-dong.md](ch04c-quy-hoach-dong.md) |\n| Ch. 5a | W10–W11 | DFS, Cầu, Đỉnh khớp, SCC (Tarjan), Đường đi dài nhất & Tổng đường đi trên cây | 64 | [ch05a-do-thi-dfs-cay.md](ch05a-do-thi-dfs-cay.md) |\n| Ch. 5b | W12 | Luồng cực đại (Ford–Fulkerson, Edmonds–Karp) & Cặp ghép (Hungarian) | 38 | [ch05b-luong-cuc-dai-cap-ghep.md](ch05b-luong-cuc-dai-cap-ghep.md) |\n| Ch. 6 | W13 | Thuật toán Hình học (Dot/Cross, Bao lồi Graham Scan, Point-in-Convex) | 33 | [ch06-hinh-hoc.md](ch06-hinh-hoc.md) |\n| Ch. 7 | W14 | Thuật toán Xử lý xâu (Boyer–Moore, Rabin–Karp, KMP) | 48 | [ch07-xu-ly-xau.md](ch07-xu-ly-xau.md) |\n| Ch. 8 | W15 | Lý thuyết NP-đầy đủ & NP-khó | 36 | [ch08-np-day-du.md](ch08-np-day-du.md) |\n\n## 2. Bảng tra cứu nhanh độ phức tạp (Cheat Sheet ôn thi)\n\n| Kỹ thuật / Thuật toán | Tiền xử lý / Xây dựng | Mỗi truy vấn / Chạy chính | Bộ nhớ | Ghi chú / Lưu ý thi |\n| --- | --- | --- | --- | --- |\n| Mảng cộng dồn 1D | $O(n)$ | $O(1)$ | $O(n)$ | Dùng `long long` tránh tràn số |\n| Mảng cộng dồn 2D | $O(nm)$ | $O(1)$ | $O(nm)$ | Cẩn thận biên $a-1, b-1$ |\n| 2 con trỏ | $O(n)$ (hoặc $O(n\\log n)$ nếu sort) | $O(n)$ | $O(1)$ | Cửa sổ trượt yêu cầu mảng không âm |\n| RMQ (Sparse Table) | $O(N \\log N)$ | $O(1)$ | $O(N \\log N)$ | Chỉ dùng cho mảng tĩnh (không update) |\n| Segment Tree | $O(N)$ | $O(\\log N)$ (get/update) | $O(4N)$ | Hỗ trợ cập nhật điểm + truy vấn đoạn |\n| Quay lui / Nhánh & Cận | — | Hàm mũ (giảm nhờ cận $g < f^*$) | $O(n)$ | Nhớ hoàn tác (undo) trạng thái sau đệ quy |\n| Greedy (Interval Scheduling) | $O(n \\log n)$ | $O(n)$ | $O(n)$ | Sort tăng dần theo thời gian kết thúc $f_j$ |\n| Merge Sort / Max Subarray (D&C) | — | $O(n \\log n)$ | $O(n)$ / $O(\\log n)$ | Định lý Thợ $T(n)=2T(n/2)+n$ |\n| Binary Search (int / real) | $O(n)$ (sorted) | $O(\\log n \\cdot f)$ / $O(\\log \\frac{hi-lo}{\\epsilon})$ | $O(1)$ | Hàm vị từ $P$ phải đơn điệu |\n| Binary Exponentiation | — | $O(\\log n \\cdot f)$ | $O(\\log n)$ | Xử lý $n$ lẻ: $(x^{(n-1)/2})^2 \\cdot x$ |\n| DP Max Subarray (Kadane) | — | $O(n)$ | $O(n)$ (truy vết) | Khởi tạo `ans = a[1]` nếu mảng toàn âm |\n| DP Đổi tiền (`MinCoin`) | — | $O(n \\cdot X)$ | $O(n \\cdot X)$ | Kiểm tra `mem[i][x] != -1` |\n| DP LIS (cơ bản / cải tiến) | — | $O(n^2)$ / $O(n \\log n)$ | $O(n)$ | Dùng Segment Tree hoặc Binary Search |\n| DP LCS | — | $O(nm)$ | $O(nm)$ | Truy vết $O(n + m)$ |\n| DP Bitmask TSP | — | $O(n^2 \\cdot 2^n)$ | $O(n \\cdot 2^n)$ | Chạy tốt với $n \\le 20$ |\n| DFS / Cầu / Khớp / Tarjan SCC | — | $O(|V| + |E|)$ | $O(|V| + |E|)$ | Phân biệt `Low[v] > Num[u]` (cầu) và `>=` (khớp) |\n| Longest Path / Sum Path on Tree | — | $O(|V| + |E|)$ | $O(|V|)$ | 2 lần DFS (rerooting) |\n| Ford–Fulkerson | — | $O(|E| \\cdot f^*)$ (không đa thức!) | $O(|V| + |E|)$ | Có thể không dừng với trọng số vô tỷ (Zwick) |\n| Edmonds–Karp | — | $O(|V| \\cdot |E|^2)$ | $O(|V| + |E|)$ | BFS tìm đường tăng ít cạnh nhất |\n| Graham Scan (Bao lồi) | $O(n \\log n)$ | $O(n \\log n)$ | $O(n)$ | Dùng `long long` cho tích có hướng |\n| Point in Convex Polygon | $O(n)$ (đã CCW) | $O(\\log n)$ | $O(n)$ | Binary search góc quanh $P[0]$ |\n| KMP | $O(M)$ | $O(N + M)$ | $O(M)$ | Hàm tiền tố $\\pi[q]$ |\n| Boyer–Moore (bad-char) | $O(M + |\\Sigma|)$ | TB nhanh, xấu nhất $O(NM)$ | $O(|\\Sigma|)$ | Khởi tạo `last[c] = -1` |\n| Rabin–Karp | $O(M)$ | TB $O(N + M)$, xấu nhất $O(NM)$ | $O(1)$ | Phải so khớp lại khi hash trùng |\n\n## 3. Các lỗi in ấn/giả mã trong slide gốc đã phát hiện\n\nTrong quá trình đọc toàn bộ 479 slide, các lỗi nhỏ sau trong mã giả của slide gốc đã được **phát hiện và ghi chú rõ** ngay trong từng bài học (không sửa ngầm, vẫn giữ nguyên nội dung gốc để đối chiếu):\n- **W2 s7**: vòng lặp `for j = 1 to n` (đúng phải là `m`).\n- **W3 s9**: `for (j = 0; 2^j <= N; j++)` (đúng phải bắt đầu từ `j = 1`).\n- **W4 s12**: CBUS `if k = n then updateBest()` (đúng phải là `k = 2*n`).\n- **W4 s20**: 2D Bin Packing dùng nhầm `h[k], w[k]` thay vì `wk, hk` sau khi xoay $90^\\circ$.\n- **W6 s5**: Kruskal ghi \"giảm dần\" (đúng phải là \"tăng dần\").\n- **W7 s18–19**: tên hàm `MaxLeft`/`MaxRight` vs `MaxLeftMid`/`MaxRightMid`.\n- **W8–9 s17, s32, s39**: điều kiện memoization `== -1` bị ngược (đúng phải là `!= -1`); s44 vòng `while` đặt trong `for`; s58, s61 `j <= n` (đúng phải là `j < n`), s61 thiếu `return`.\n- **W10 s38, s42, s45, s49**: đảo biến `u`/`v` khi cập nhật `Low`, s44 ghi `>` thay vì `>=` cho đỉnh khớp, s49 kiểm tra `u == p_v` không đúng cho đồ thị có hướng (SCC Tarjan).\n- **W11 s10–11**: text ghi `N(v)*d(v)` (slide 12 có công thức đúng `d(v) + N(v)*w(u,v)`).\n- **W12 s9–10**: `Cap(S,T)` ghi nhầm tổng `f(u,v)` thay vì `c(u,v)`; s17 `f(eR) <- f(e) - b`.\n- **W14 s15**: `last[c] = 0` thay vì `-1`; s18 `(codeT - t) % Q` cần cộng `Q` tránh số âm.\n- **W15 s32**: phép quy dẫn `HAM-CYCLE -> TSP` đảo ngược `c(u,v)` (0 và 1).\n",
+    "key_points": [
+      "**Mã môn trong KB**: `ttud`",
+      "**Ngày thi (theo lịch thi)**: **08/01/2027** (T6) — ưu tiên **Cực cao** (chuỗi thi 4 ngày liên tiếp: Nhật 5 → Truyền thông → Mạng → Thuật toán).",
+      "**Nguồn tài liệu**: 14 bộ slide PDF tại `input-materials/thuat-toan-ung-dung/slide/` (**479 slide**, tuần 1–15; tuần 8–9 gộp chung).",
+      "**Tài nguyên hình ảnh**: 42 slide công thức/sơ đồ gốc đã render và lưu tại `assets/`.",
+      "**W2 s7**: vòng lặp `for j = 1 to n` (đúng phải là `m`).",
+      "**W3 s9**: `for (j = 0; 2^j <= N; j++)` (đúng phải bắt đầu từ `j = 1`).",
+      "**W4 s12**: CBUS `if k = n then updateBest()` (đúng phải là `k = 2*n`).",
+      "**W4 s20**: 2D Bin Packing dùng nhầm `h[k], w[k]` thay vì `wk, hk` sau khi xoay $90^\\circ$."
+    ],
+    "headings": [
+      {
+        "level": 2,
+        "text": "1. Hệ thống chương & lộ trình học"
+      },
+      {
+        "level": 2,
+        "text": "2. Bảng tra cứu nhanh độ phức tạp (Cheat Sheet ôn thi)"
+      },
+      {
+        "level": 2,
+        "text": "3. Các lỗi in ấn/giả mã trong slide gốc đã phát hiện"
+      }
+    ],
+    "mermaid_diagrams": [],
+    "diagrams": [],
+    "slide_errata": [
+      "Trong quá trình đọc toàn bộ 479 slide, các lỗi nhỏ sau trong mã giả của slide gốc đã được **phát hiện và ghi chú rõ** ngay trong từng bài học (không sửa ngầm, vẫn giữ nguyên nội dung gốc để đối chiếu):"
+    ],
+    "source_refs": [
+      "input-materials/thuat-toan-ung-dung/slide/"
+    ],
+    "estimated_read_minutes": 7,
+    "file_path": "antigravity-knowledge/thuat-toan-ung-dung/lessons/00-tong-quan.md"
+  },
+  {
+    "id": "lesson-ttud-ch01-gioi-thieu-va-stl",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch01",
+    "order": 2,
+    "slug": "ch01-gioi-thieu-va-stl",
+    "title": "Chương 1: Giới thiệu chung & Thư viện STL C++",
+    "is_overview": false,
+    "summary": "unsigned long long a1 = a / 10, b1 = b / 10; unsigned long long a2 = a % 10, b2 = b % 10; unsigned long long c1 = a1 + b1 + (a2 + b2) / 10; unsigned long long c2 = (a2 + b2) % 10; if (c1 > 0) cout << c1 << c2; else cout << c2;",
+    "content_md": "# Chương 1: Giới thiệu chung & Thư viện STL C++\n\n- **ID bài học**: `les-ttud-ch01`\n- **Nguồn**: `input-materials/thuat-toan-ung-dung/slide/week 1 - chap1-introduction-library.pdf` (slide 1–29)\n- **Phương pháp trích xuất**: `direct_text`\n\n---\n\n## 1. Phạm vi môn học & Bài toán mở đầu (P.01.01.01)\n\n- **Chủ đề chính**: Quay lui/nhánh cận; CTDL (`stack`, `queue`, `set`, `disjoint set`, `priority_queue`, `segment tree`); mảng cộng dồn, 2 con trỏ, bitmask; tham lam, chia để trị, quy hoạch động; đồ thị (DFS, BFS, SCC, Shortest Path, MST, Max-Flow, Max-Matching); hình học; xử lý xâu; NP-đầy đủ.\n- **Ví dụ kinh điển — Cộng hai số nguyên lớn (P.01.01.01, slide 7–12)**:\n  - Đề bài: Cho $0 \\le a, b \\le 10^{19}$, tính $a + b$.\n  - **Lỗi thường gặp 1**: Dùng `int` → tràn số ngay với $a, b > 2 \\cdot 10^9$.\n  - **Lỗi thường gặp 2**: Dùng `unsigned long long` (tối đa $\\approx 1.844 \\cdot 10^{19}$) → với $a = b = 10^{19}$, kết quả tràn còn `1553255926290448384`!\n  - **Cách xử lý từ slide 12**: Tách chữ số cuối:\n    ```cpp\n    unsigned long long a1 = a / 10, b1 = b / 10;\n    unsigned long long a2 = a % 10, b2 = b % 10;\n    unsigned long long c1 = a1 + b1 + (a2 + b2) / 10;\n    unsigned long long c2 = (a2 + b2) % 10;\n    if (c1 > 0) cout << c1 << c2;\n    else cout << c2;\n    ```\n  - **Trường hợp đặc biệt**: Nếu $a + b = 0$ thì `c1 == 0`, chỉ in `c2` (tránh in `00`). Nếu $a, b$ lớn hơn $10^{19}$ nữa (tổng quát), cần cộng xâu (big integer).\n\n---\n\n## 2. Thư viện cấu trúc dữ liệu STL trong C++\n\n| CTDL | Bản chất | Thao tác chính trong slide | Độ phức tạp cơ bản *(bổ sung tham khảo)* | Slide |\n| --- | --- | --- | --- | --- |\n| `vector<T>` | Mảng động tuyến tính | `push_back`, `size`, `erase(l, r)`, `[]` | `push_back`: $O(1)$ khấu hao; `[]`: $O(1)$; `erase`: $O(n)$ | s14 |\n| `list<T>` | Danh sách liên kết đôi | `push_back`, `advance(it, k)`, `insert(it, cnt, val)`, `erase(it)` | `insert`/`erase` tại iterator: $O(1)$; truy cập vị trí $k$: $O(k)$ | s15–16 |\n| `string` | Chuỗi ký tự | `+`, `length()`, `substr(pos, len)`, `replace(pos, len, str)` | `substr`/`replace`: $O(n)$ | s17 |\n| `stack<T>` | LIFO (vào sau ra trước) | `push`, `top`, `pop`, `empty` | Tất cả $O(1)$ | s18 |\n| `queue<T>` | FIFO (vào trước ra trước) | `push`, `front`, `pop`, `empty` | Tất cả $O(1)$ | s19 |\n| `set<T>` | Tập hợp phần tử **không lặp**, có thứ tự | `insert`, `find`, `erase`, `upper_bound(k)`, `lower_bound(k)` | Tất cả $O(\\log n)$ | s20–24 |\n| `map<K, V>` | Cặp `(khóa, giá trị)` có thứ tự theo khóa | `M[k]`, duyệt `begin()..end()` (`p->first`, `p->second`) | Tất cả $O(\\log n)$ | s25 |\n| `priority_queue` | Hàng đợi ưu tiên (mặc định **max-heap**) | `push`, `top`, `pop`, `empty`; min-heap: `priority_queue<pii, vector<pii>, greater<pii>>` | `push`/`pop`: $O(\\log n)$; `top`: $O(1)$ | s26–28 |\n\n### Phân biệt dễ nhầm trong thi (Slide 23–25)\n- `S.upper_bound(k)`: trả về iterator đến phần tử **nhỏ nhất > `k`**. Nếu không có → `S.end()`.\n- `S.lower_bound(k)`: trả về iterator đến phần tử **nhỏ nhất ≥ `k`**. Nếu không có → `S.end()`.\n- `map`: truy cập `M[k]` khi `k` chưa tồn tại sẽ **tự chèn `(k, 0)`** vào `map` (thấy rõ ở slide 25 với `M[\"1234\"] = 0`)! Nếu chỉ muốn kiểm tra tồn tại, dùng `M.find(k) != M.end()` hoặc `M.count(k)`.\n- `priority_queue<pair<int,int>>`: mặc định lấy phần tử **lớn nhất** theo `first`, nếu bằng nhau thì theo `second`. Để lấy **nhỏ nhất**, truyền `vector<pii>, greater<pii>`.\n- `substr(pos, len)` trong C++: tham số thứ 2 là **độ dài** (không phải chỉ số kết thúc như Java/Python slice!). Slide 17: `\"hello world\".substr(2, 6)` = `\"llo wo\"`.\n",
+    "key_points": [
+      "**ID bài học**: `les-ttud-ch01`",
+      "**Nguồn**: `input-materials/thuat-toan-ung-dung/slide/week 1 - chap1-introduction-library.pdf` (slide 1–29)",
+      "**Phương pháp trích xuất**: `direct_text`",
+      "**Chủ đề chính**: Quay lui/nhánh cận; CTDL (`stack`, `queue`, `set`, `disjoint set`, `priority_queue`, `segment tree`); mảng cộng dồn, 2 con trỏ, bitmask; tham lam, chia để trị, quy hoạch động; đồ thị (DFS, BFS, SCC, Shortest Path, MST, Max-Flow, Max-Matching); hình học; xử lý xâu; NP-đầy đủ.",
+      "**Ví dụ kinh điển — Cộng hai số nguyên lớn (P.01.01.01, slide 7–12)**:",
+      "**Lỗi thường gặp 1**: Dùng `int` → tràn số ngay với $a, b > 2 \\cdot 10^9$.",
+      "**Lỗi thường gặp 2**: Dùng `unsigned long long` (tối đa $\\approx 1.844 \\cdot 10^{19}$) → với $a = b = 10^{19}$, kết quả tràn còn `1553255926290448384`!",
+      "**Cách xử lý từ slide 12**: Tách chữ số cuối:"
+    ],
+    "headings": [
+      {
+        "level": 2,
+        "text": "1. Phạm vi môn học & Bài toán mở đầu (P.01.01.01)"
+      },
+      {
+        "level": 2,
+        "text": "2. Thư viện cấu trúc dữ liệu STL trong C++"
+      },
+      {
+        "level": 3,
+        "text": "Phân biệt dễ nhầm trong thi (Slide 23–25)"
+      }
+    ],
+    "mermaid_diagrams": [],
+    "diagrams": [],
+    "slide_errata": [],
+    "source_refs": [
+      "input-materials/thuat-toan-ung-dung/slide/week 1 - chap1-introduction-library.pdf"
+    ],
+    "estimated_read_minutes": 4,
+    "file_path": "antigravity-knowledge/thuat-toan-ung-dung/lessons/ch01-gioi-thieu-va-stl.md"
+  },
+  {
+    "id": "lesson-ttud-ch02-ctdl-nang-cao",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch02",
+    "order": 3,
+    "slug": "ch02-ctdl-nang-cao",
+    "title": "Chương 2: Cấu trúc dữ liệu & kỹ thuật nâng cao",
+    "is_overview": false,
+    "summary": "$$\\text{sum}(i, j) = S_j - S_{i-1}$$",
+    "content_md": "# Chương 2: Cấu trúc dữ liệu & kỹ thuật nâng cao\n\n- **ID bài học**: `les-ttud-ch02`\n- **Nguồn**:\n  - `input-materials/thuat-toan-ung-dung/slide/week2-chap2-advanced-data-structures.pdf` (15 slide)\n  - `input-materials/thuat-toan-ung-dung/slide/week3-chap2-advanced-data-structures.pdf` (21 slide)\n- **Phương pháp trích xuất**: `direct_text`\n\n---\n\n## 1. Mảng cộng dồn (Prefix Sum) — Tuần 2 (s5–s9)\n\n### 1.1 Mảng cộng dồn 1D (P.02.02.01)\n- **Bài toán**: Cho dãy $a_1, \\dots, a_n$ và $Q$ truy vấn $(i, j)$ tính $\\sum_{k=i}^{j} a_k$.\n- **Cách trực tiếp**: $O(n)$ mỗi truy vấn → tổng $O(Qn)$.\n- **Ý tưởng cộng dồn**: $S_0 = 0$, $S_k = S_{k-1} + a_k$ với $k = 1 \\dots n$.\n  $$\\text{sum}(i, j) = S_j - S_{i-1}$$\n- **Độ phức tạp**: Tiền xử lý $O(n)$, mỗi truy vấn $O(1)$ → tổng **$O(n + Q)$**. Bộ nhớ $O(n)$.\n\n### 1.2 Mảng cộng dồn 2D (P.02.02.02)\n- **Định nghĩa**: $S[0, j] = S[i, 0] = 0$, và với $1 \\le i \\le n, 1 \\le j \\le m$:\n  $$S[i, j] = S[i-1, j] + S[i, j-1] - S[i-1, j-1] + a[i, j]$$\n- **Truy vấn hình chữ nhật $(a, b) \\to (c, d)$**:\n  $$\\text{query}(a, b, c, d) = S[c, d] - S[c, b-1] - S[a-1, d] + S[a-1, b-1]$$\n- **Độ phức tạp**: Tiền xử lý $O(nm)$, mỗi truy vấn $O(1)$.\n- **Lỗi in ấn trong slide gốc (W2 s7)**: Vòng trong ghi `for j = 1 to n` — **đúng phải là `for j = 1 to m`**.\n- **Lưu ý / Pitfall**: Dùng kiểu `long long` cho $S$ vì tổng dễ vượt `int`. Đánh chỉ số từ `1` để tránh truy cập chỉ số âm `i-1`, `b-1`.\n\n---\n\n## 2. Kỹ thuật 2 con trỏ (Two Pointers) — Tuần 2 (s10–s14)\n\n### 2.1 Hai con trỏ ngược chiều (P.02.02.03)\n- **Bài toán**: Cho dãy **đã sắp tăng dần** $a[1..n]$ (đôi một khác nhau) và giá trị $Q$. Đếm số cặp $(i, j)$ ($i < j$) sao cho $a[i] + a[j] = Q$.\n- **Mã giả (slide 12)**:\n  ```text\n  res = 0; i = 1; j = n;\n  while i < j do {\n      if a[i] + a[j] == Q then { res = res + 1; i = i + 1; j = j - 1; }\n      else if a[i] + a[j] < Q then i = i + 1;\n      else j = j - 1;\n  }\n  ```\n- **Độ phức tạp**: $O(n)$ (hoặc $O(n \\log n)$ nếu dãy chưa sắp xếp). Bộ nhớ $O(1)$.\n- **Lưu ý trường hợp đặc biệt**: Nếu dãy có phần tử **trùng lặp**, không thể tăng `i` và giảm `j` đồng thời đơn giản như trên mà phải đếm tần suất hai đầu!\n\n### 2.2 Hai con trỏ cùng chiều / Sliding Window (P.02.02.04)\n- **Bài toán**: Cho dãy **không âm** $a[1..n]$ và $Q$. Tìm độ dài dãy con liên tiếp dài nhất có tổng $\\le Q$.\n- **Mã giả (slide 14)**:\n  ```text\n  res = 0; S = 0; L = 1;\n  for R = 1 to n do {\n      S = S + a[R];\n      while S > Q do { S = S - a[L]; L = L + 1; }\n      res = max(res, R - L + 1);\n  }\n  ```\n- **Độ phức tạp**: $O(n)$ (mỗi con trỏ `L`, `R` chỉ tăng tối đa $n$ lần).\n- **Điều kiện áp dụng / Lỗi thường gặp**: **Bắt buộc $a[i] \\ge 0$** (để khi tăng `R` tổng không giảm, khi tăng `L` tổng không tăng). Nếu có số âm, kỹ thuật 2 con trỏ **sai**. Với $Q < 0$ hoặc phần tử $a[R] > Q$, vòng `while` có thể đưa `L = R + 1` → độ dài `R - L + 1 = 0` (vẫn an toàn).\n\n---\n\n## 3. Range Minimum Query — RMQ (Sparse Table) — Tuần 3 (s5–s10)\n\n- **Bài toán (P.02.03.01)**: Cho mảng tĩnh $a_0, \\dots, a_{N-1}$ và $K$ truy vấn $\\text{RMQ}(i, j)$ trả về **chỉ số** phần tử nhỏ nhất trong $a[i..j]$.\n- **Định nghĩa bảng thưa**: $M[i, j]$ là **chỉ số** phần tử nhỏ nhất trong đoạn bắt đầu tại $j$ có độ dài $2^i$.\n- **Cơ sở & truy hồi**:\n  - $M[0, j] = j$ với $j = 0, \\dots, N-1$.\n  - $M[i, j] = \\arg\\min(a[M[i-1, j]], \\; a[M[i-1, j + 2^{i-1}]])$.\n- **Truy vấn $O(1)$**: Đặt $k = \\lfloor \\log_2(j - i + 1) \\rfloor$:\n  $$\\text{RMQ}(i, j) = \\arg\\min\\big(a[M[k, i]], \\; a[M[k, j - 2^k + 1]]\\big)$$\n  Hai đoạn dài $2^k$ có thể chồng lấn, nhưng phép `min` mang tính lũy đẳng (*idempotent*) nên vẫn đúng tuyệt đối!\n- **Ví dụ trong slide (s7, s10)**: `a = [2,4,6,1,6,8,7,3,3,5,8,9,1,2,6,4]`. Truy vấn `RMQ(4, 14)`: $k = \\lfloor \\log_2(11) \\rfloor = 3$; $M[3, 4] = 7$ ($a[7]=3$), $M[3, 7] = 12$ ($a[12]=1$) → kết quả **12**.\n- **Độ phức tạp**: Tiền xử lý $O(N \\log N)$, mỗi truy vấn $O(1)$, bộ nhớ $O(N \\log N)$.\n- **Lỗi in ấn trong slide gốc (W3 s9)**: Vòng lặp ngoài ghi `for (j = 0; 2^j <= N; j++)` — **đúng phải bắt đầu từ `j = 1`** (tránh truy cập `M[-1, i]`).\n- **Hạn chế**: Chỉ dùng cho mảng **không thay đổi**; nếu có thao tác `update` phải dùng Segment Tree.\n\n---\n\n## 4. Cây phân đoạn (Segment Tree) — Tuần 3 (s11–s20)\n\n- **Bài toán (P.02.03.02)**: Trên dãy $a_1..a_n$, hỗ trợ: `update i v` ($a_i = v$) và `get-max i j` ($\\max_{i \\le k \\le j} a_k$).\n- **Cấu trúc**: Cây nhị phân đầy đủ; nút `id` quản lý đoạn `[L, R]`:\n  - Gốc: `id = 1`, đoạn `[1, N]`.\n  - Con trái: `2*id` quản lý `[L, m]`, con phải: `2*id + 1` quản lý `[m+1, R]` với $m = \\lfloor (L+R)/2 \\rfloor$.\n- **Số nút tối đa (s17)**: Với $k = \\lceil \\log_2 N \\rceil$, tổng số nút $\\le 2^{k+1} - 1 < 4N$ → khai báo mảng kích thước **`4 * N`**.\n- **Mã giả (s15–s16)**:\n  ```text\n  GetMaxFromNode(id, L, R, i, j):\n      if i > R or j < L then return -INF\n      if i <= L and j >= R then return maxVal[id]\n      m = (L + R) / 2\n      return max(GetMaxFromNode(2*id, L, m, i, j),\n                 GetMaxFromNode(2*id+1, m+1, R, i, j))\n\n  UpdateFromNode(id, L, R, index, value):\n      if index < L or index > R then return\n      if L == R then { maxVal[id] = value; return }\n      m = (L + R) / 2\n      UpdateFromNode(2*id, L, m, index, value)\n      UpdateFromNode(2*id+1, m+1, R, index, value)\n      maxVal[id] = max(maxVal[2*id], maxVal[2*id+1])\n  ```\n- **Chứng minh độ phức tạp (s18–s20)**:\n  - `GetMax(i, j)`: Tại mỗi mức của cây, có tối đa 2 đoạn `[L, R]` giao một phần (overlap) với `[i, j]` → mỗi mức thăm tối đa 4 nút con → $4 \\cdot O(\\log N) = O(\\log N)$.\n  - `Update(i, v)`: Mỗi mức chỉ đi vào đúng 1 nhánh chứa `index` → $O(\\log N)$.\n- **Lỗi thường gặp**: Quên cấp phát `4*N` gây tràn mảng; dùng `0` thay vì `-INF` khi mảng có số âm; quên hàm `build` ban đầu.\n",
+    "key_points": [
+      "**ID bài học**: `les-ttud-ch02`",
+      "**Nguồn**:",
+      "**Phương pháp trích xuất**: `direct_text`",
+      "**Bài toán**: Cho dãy $a_1, \\dots, a_n$ và $Q$ truy vấn $(i, j)$ tính $\\sum_{k=i}^{j} a_k$.",
+      "**Cách trực tiếp**: $O(n)$ mỗi truy vấn → tổng $O(Qn)$.",
+      "**Ý tưởng cộng dồn**: $S_0 = 0$, $S_k = S_{k-1} + a_k$ với $k = 1 \\dots n$.",
+      "**Độ phức tạp**: Tiền xử lý $O(n)$, mỗi truy vấn $O(1)$ → tổng **$O(n + Q)$**. Bộ nhớ $O(n)$.",
+      "**Định nghĩa**: $S[0, j] = S[i, 0] = 0$, và với $1 \\le i \\le n, 1 \\le j \\le m$:"
+    ],
+    "headings": [
+      {
+        "level": 2,
+        "text": "1. Mảng cộng dồn (Prefix Sum) — Tuần 2 (s5–s9)"
+      },
+      {
+        "level": 3,
+        "text": "1.1 Mảng cộng dồn 1D (P.02.02.01)"
+      },
+      {
+        "level": 3,
+        "text": "1.2 Mảng cộng dồn 2D (P.02.02.02)"
+      },
+      {
+        "level": 2,
+        "text": "2. Kỹ thuật 2 con trỏ (Two Pointers) — Tuần 2 (s10–s14)"
+      },
+      {
+        "level": 3,
+        "text": "2.1 Hai con trỏ ngược chiều (P.02.02.03)"
+      },
+      {
+        "level": 3,
+        "text": "2.2 Hai con trỏ cùng chiều / Sliding Window (P.02.02.04)"
+      },
+      {
+        "level": 2,
+        "text": "3. Range Minimum Query — RMQ (Sparse Table) — Tuần 3 (s5–s10)"
+      },
+      {
+        "level": 2,
+        "text": "4. Cây phân đoạn (Segment Tree) — Tuần 3 (s11–s20)"
+      }
+    ],
+    "mermaid_diagrams": [],
+    "diagrams": [
+      "svg-ttud-segment-tree"
+    ],
+    "slide_errata": [],
+    "source_refs": [
+      "input-materials/thuat-toan-ung-dung/slide/week2-chap2-advanced-data-structures.pdf",
+      "input-materials/thuat-toan-ung-dung/slide/week3-chap2-advanced-data-structures.pdf"
+    ],
+    "estimated_read_minutes": 6,
+    "file_path": "antigravity-knowledge/thuat-toan-ung-dung/lessons/ch02-ctdl-nang-cao.md"
+  },
+  {
+    "id": "lesson-ttud-ch03-quay-lui-nhanh-can",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch03",
+    "order": 4,
+    "slug": "ch03-quay-lui-nhanh-can",
+    "title": "Chương 3: Quay lui, Nhánh và Cận",
+    "is_overview": false,
+    "summary": "try(k): for v in Ak do if check(v, k): Xk = v [Update data structure D] if k == n then updateBest()   // hoặc solution() else if g(X1, ..., Xk) < f* then try(k + 1)   // cắt nhánh nếu g >= f* [Recover data structure D]",
+    "content_md": "# Chương 3: Quay lui, Nhánh và Cận\n\n- **ID bài học**: `les-ttud-ch03`\n- **Nguồn**:\n  - `input-materials/thuat-toan-ung-dung/slide/week4-chap3-recursion-branch-and-bound-cbus-binpacking-2D.pdf` (21 slide)\n  - `input-materials/thuat-toan-ung-dung/slide/week5-chap3-recursion-branch-and-bound-cvrp.pdf` (30 slide)\n- **Phương pháp trích xuất**: `direct_text`\n\n---\n\n## 1. Sơ đồ chung Quay lui & Nhánh cận (W4 s5–s8)\n\n- Mô hình hóa phương án bằng dãy biến quyết định $X_1, X_2, \\dots, X_n$ với $X_i \\in A_i$.\n- **Quay lui (liệt kê)** và **Nhánh cận (tối ưu min với kỷ lục $f^*$)**:\n  ```text\n  try(k):\n      for v in Ak do\n          if check(v, k):\n              Xk = v\n              [Update data structure D]\n              if k == n then updateBest()   // hoặc solution()\n              else if g(X1, ..., Xk) < f* then try(k + 1)   // cắt nhánh nếu g >= f*\n              [Recover data structure D]\n  ```\n- **Nguyên tắc cận dưới $g(X_1, \\dots, X_k)$**: Phải là **cận dưới hợp lệ** (nhỏ hơn hoặc bằng mọi lời giải đầy đủ phát triển từ tiền tố hiện tại). Với bài min, cắt nhánh khi $g \\ge f^*$.\n\n---\n\n## 2. Bài toán lộ trình xe buýt — CBUS (W4 s9–s12)\n\n- **Phát biểu**: Xuất phát từ điểm `0`, đón/trả $n$ khách rồi quay về `0`. Khách $i$ đón tại $i$, trả tại $i + n$ ($i = 1..n$). Sức chứa tối đa $K$. Ma trận khoảng cách $d(i, j)$ ($0..2n$). Tìm tổng quãng đường nhỏ nhất.\n- **Biến trạng thái**:\n  - $X_1, \\dots, X_{2n}$: hoán vị của $1..2n$ (khởi tạo $X_0 = 0$).\n  - `visited[v]`: đã thăm điểm `v` chưa.\n  - `load`: số khách hiện trên xe ($0 \\le \\text{load} \\le K$).\n  - `f`: độ dài lộ trình bộ phận; `f*`: kỷ lục hiện có; $C_{\\min} = \\min_{i \\ne j} d(i, j)$.\n- **Ràng buộc `check(v, k)`**:\n  - Chưa thăm `v` (`!visited[v]`).\n  - Nếu `v > n` (điểm trả): bắt buộc đã đón khách (`visited[v - n] == true`).\n  - Nếu `v <= n` (điểm đón): `load + 1 <= K`.\n- **Cận dưới (s11)**: Đã đi $k$ chặng với độ dài $f$, còn lại $2n + 1 - k$ chặng (kể cả chặng quay về `0`):\n  $$g = f + C_{\\min} \\cdot (2n + 1 - k)$$\n  Cắt nhánh nếu $g \\ge f^*$. Khi hoàn tất $2n$ điểm: cập nhật $f^* = \\min(f^*, f + d(X_{2n}, 0))$.\n- **Lỗi in ấn trong slide gốc (W4 s12)**: Ghi `if k = n then updateBest();` — **đúng phải là `if k == 2*n`**.\n- **Lưu ý / Pitfall**: Nếu `d(i, j)` có `d(i, i) = 0`, khi tính $C_{\\min}$ phải bỏ qua đường chéo chính ($i \\ne j$), nếu không $C_{\\min} = 0$ sẽ vô hiệu hóa cắt nhánh!\n\n---\n\n## 3. Bài toán cắt vật liệu 2D — Bin Packing 2D (W4 s13–s20)\n\n- **Phát biểu**: Cắt tấm phôi chữ nhật $H \\times W$ thành $n$ miếng chữ nhật kích thước $h[i] \\times w[i]$ (được phép xoay $90^\\circ$), không chồng lấn.\n- **Mô hình**: Mỗi miếng thứ $k$ đặc trưng bởi `(x[k], y[k], o[k])` — tọa độ góc trên trái và trạng thái xoay (`0`: không xoay, `1`: xoay $90^\\circ$).\n- **Mảng đánh dấu**: `mark[i][j] = true` nếu ô đơn vị `(i, j)` đã bị chiếm.\n- **Thuật toán `Try(k)`**: Thử `vo ∈ {0, 1}` → gán `(wk, hk) = (w[k], h[k])` (hoặc đổi chỗ nếu `vo == 1`) → duyệt `vx ∈ [0, W - wk]`, `vy ∈ [0, H - hk]` → nếu `check` hợp lệ thì `doMark(..., true)`, đệ quy `Try(k+1)`, rồi hoàn tác `doMark(..., false)`.\n- **Lỗi in ấn trong slide gốc (W4 s20)**:\n  - Trong `check()`: ghi `if (vx + h[k] > W)` và `if (vy + w[k] > H)` → **đúng phải dùng `wk` và `hk`** (sau khi đã xét xoay `vo`!).\n  - Trong `doMark()`: vòng lặp dùng `h[k]` và `w[k]` → **đúng phải dùng `wk` và `hk`**.\n- **Tối ưu thêm *(ngoài slide)***: Cắt sớm nếu tổng diện tích các miếng còn lại vượt quá diện tích còn trống, hoặc sắp xếp các miếng theo diện tích giảm dần.\n\n---\n\n## 4. Bài toán lộ trình xe tải giao hàng — CVRP (W5 s9–s29)\n\n- **Phát biểu**: $K$ xe giống nhau (tải trọng $Q$), kho tại `0`, $N$ điểm giao hàng có nhu cầu $d[i]$ ($i = 1..N$), khoảng cách $c(i, j)$. Mỗi điểm giao bởi đúng 1 xe; có thể không dùng hết $K$ xe. Tìm tổng độ dài nhỏ nhất.\n- **Cấu trúc biến tránh hoán vị trùng lặp giữa các xe giống nhau (s12)**:\n  - `y[k] ∈ {0..N}`: điểm giao **đầu tiên** của xe $k$ (`y[k] = 0` nghĩa là xe không dùng). Phá đối xứng: nếu `y[k-1] > 0` thì **`y[k] > y[k-1]`**.\n  - `x[i] ∈ {0..N}`: điểm tiếp theo sau điểm `i` trên lộ trình.\n  - `nbR`: số xe thực sự được sử dụng; `segments`: số chặng đã nối.\n  - **Điều kiện hoàn chỉnh**: `segments == N + nbR` (vì mỗi xe thực dùng có 1 chặng về kho `0`).\n- **Chiến lược duyệt 2 tầng (s13, s28–s29)**:\n  1. `TRY_Y(k)`: Chọn điểm bắt đầu `y[1], ..., y[K]` theo thứ tự tăng (khi `v > 0`).\n  2. Khi `k == K`: gán `nbR = segments`, gọi `TRY_X(y[1], 1)`.\n  3. `TRY_X(s, k)`: Nếu `s == 0` chuyển sang xe `k+1`; ngược lại thử điểm kế tiếp `v ∈ [0..n]`. Nếu `v == 0` (về kho): nếu `k == K` và `segments == n + nbR` thì `updateBest()`, nếu `k < K` thì chuyển sang `TRY_X(y[k+1], k+1)`.\n- **Cận dưới (s28)**:\n  $$g = f + (n + \\text{nbR} - \\text{segments}) \\cdot C_{\\min}$$\n  Cắt nhánh khi $g \\ge f^*$.\n- **Ví dụ minh họa (s10–s11)**: $N = 3, K = 2, d = [3, 2, 1]$. Với $Q = 10$ có 6 phương án (bỏ qua đối xứng xe); khi giảm $Q = 4$, loại các phương án chở $3+2=5 > 4$ còn 4 phương án hợp lệ.\n- **Lỗi thường gặp**: Quên `d[0] = 0`; không phá đối xứng `y[k] > y[k-1]` khiến không gian tìm kiếm phình $K!$ lần; quên hoàn tác `load[k]`, `visited[v]`, `f`, `segments` khi quay lui.\n",
+    "key_points": [
+      "**ID bài học**: `les-ttud-ch03`",
+      "**Nguồn**:",
+      "**Phương pháp trích xuất**: `direct_text`",
+      "**Nguyên tắc cận dưới $g(X_1, \\dots, X_k)$**: Phải là **cận dưới hợp lệ** (nhỏ hơn hoặc bằng mọi lời giải đầy đủ phát triển từ tiền tố hiện tại). Với bài min, cắt nhánh khi $g \\ge f^*$.",
+      "**Phát biểu**: Xuất phát từ điểm `0`, đón/trả $n$ khách rồi quay về `0`. Khách $i$ đón tại $i$, trả tại $i + n$ ($i = 1..n$). Sức chứa tối đa $K$. Ma trận khoảng cách $d(i, j)$ ($0..2n$). Tìm tổng quãng đường nhỏ nhất.",
+      "**Biến trạng thái**:",
+      "**Ràng buộc `check(v, k)`**:",
+      "**Cận dưới (s11)**: Đã đi $k$ chặng với độ dài $f$, còn lại $2n + 1 - k$ chặng (kể cả chặng quay về `0`):"
+    ],
+    "headings": [
+      {
+        "level": 2,
+        "text": "1. Sơ đồ chung Quay lui & Nhánh cận (W4 s5–s8)"
+      },
+      {
+        "level": 2,
+        "text": "2. Bài toán lộ trình xe buýt — CBUS (W4 s9–s12)"
+      },
+      {
+        "level": 2,
+        "text": "3. Bài toán cắt vật liệu 2D — Bin Packing 2D (W4 s13–s20)"
+      },
+      {
+        "level": 2,
+        "text": "4. Bài toán lộ trình xe tải giao hàng — CVRP (W5 s9–s29)"
+      }
+    ],
+    "mermaid_diagrams": [],
+    "diagrams": [],
+    "slide_errata": [],
+    "source_refs": [
+      "input-materials/thuat-toan-ung-dung/slide/week4-chap3-recursion-branch-and-bound-cbus-binpacking-2D.pdf",
+      "input-materials/thuat-toan-ung-dung/slide/week5-chap3-recursion-branch-and-bound-cvrp.pdf"
+    ],
+    "estimated_read_minutes": 6,
+    "file_path": "antigravity-knowledge/thuat-toan-ung-dung/lessons/ch03-quay-lui-nhanh-can.md"
+  },
+  {
+    "id": "lesson-ttud-ch04a-tham-lam",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch04a",
+    "order": 5,
+    "slug": "ch04a-tham-lam",
+    "title": "Chương 4a: Thuật toán Tham lam (Greedy)",
+    "is_overview": false,
+    "summary": "![Sơ đồ thuật toán Tham lam](../assets/img-ttud-w06-greedy-s08.png)",
+    "content_md": "# Chương 4a: Thuật toán Tham lam (Greedy)\n\n- **ID bài học**: `les-ttud-ch04a-greedy`\n- **Nguồn**: `input-materials/thuat-toan-ung-dung/slide/week6_chap4-greedy.pdf` (38 slide)\n- **Tài nguyên slide đính kèm**: `img-ttud-w06-greedy-s08.png`, `img-ttud-w06-greedy-s22.png`, `img-ttud-w06-greedy-s29.png` (và các slide chứng minh `s17`, `s18`, `s34`, `s36`, `s37`)\n- **Phương pháp trích xuất**: `mixed` (text + visual read công thức trên slide s08, s22, s29)\n\n---\n\n## 1. Sơ đồ chung & phương pháp chứng minh (s4–s12)\n\n- **Ý tưởng**: Tại mỗi bước chọn ngay ứng cử viên triển vọng nhất theo thông tin cục bộ, **không quay lui / không xét lại** quyết định đã chọn.\n- **Đặc điểm**: Dễ đề xuất, chạy nhanh, nhưng **thường KHÔNG đảm bảo tối ưu** trừ khi chứng minh được tính tối ưu.\n- **Sơ đồ tổng quát (slide 8)**:\n\n![Sơ đồ thuật toán Tham lam](../assets/img-ttud-w06-greedy-s08.png)\n\n```text\nS = ∅\nwhile (C ≠ ∅) && (Solution(S) == false) {\n    x = Select(C)\n    C = C \\ {x}\n    if (Feasible(S ∪ {x}) == true)\n        S = S ∪ {x}\n}\nif (Solution(S) == true) return S\n```\n\n- **Chứng minh sai**: Chỉ cần **1 phản ví dụ**.\n- **Chứng minh đúng — Lập luận biến đổi (Exchange Argument, s10–s12)**:\n  - *Phản chứng*: Giả sử $A(I)$ không tối ưu; chọn lời giải tối ưu $O$ giống $A(I)$ nhiều nhất; xây dựng phép biến đổi $\\varphi: O \\to O'$ sao cho $O'$ vẫn tối ưu nhưng giống $A(I)$ hơn $O$ → mâu thuẫn.\n  - *Trực tiếp*: Biến đổi liên tiếp $O \\to O' \\to O'' \\to \\dots \\to A(I)$ đều tối ưu.\n- **Lưu ý lỗi in ấn trong slide gốc (s5)**: Kruskal ghi \"sắp xếp cạnh theo trọng số *giảm dần*\" — **đúng phải là tăng dần** (không giảm) để tìm cây khung nhỏ nhất (MST).\n\n---\n\n## 2. Bài toán đổi tiền (Coin Change) — s14–s20\n\n- **Phát biểu**: Với mệnh giá `1, 5, 10, 25, 100` xu, đổi lượng tiền $x$ bằng ít đồng tiền nhất.\n- **Thuật toán Người Thu Ngân**: Mỗi bước chọn đồng tiền mệnh giá lớn nhất không vượt quá số tiền còn lại.\n- **Tính tối ưu (s17–s19)**: Đúng với bộ `{1, 5, 10, 25, 100}` (chứng minh quy nạp dựa trên 4 bổ đề: số đồng 1 xu $\\le 4$, 5 xu $\\le 1$, 25 xu $\\le 3$, số đồng 5 xu + 10 xu $\\le 2$).\n- **Phản ví dụ khi đổi bộ mệnh giá (s20)**:\n  - Tem Hoa Kỳ `{1, 10, 21, 34, 70, 100, 350, 1225, 1500}`, $x = 140$: Tham lam ra `100+34+6×1` (**8 đồng**), tối ưu là `70+70` (**2 đồng**).\n  - Bộ `{7, 8, 9}`, $x = 15$: Tham lam chọn `9` rồi bế tắc; tối ưu là `7+8`.\n  - → Với mệnh giá bất kỳ phải dùng **Quy hoạch động** (xem [ch04c-quy-hoach-dong.md](ch04c-quy-hoach-dong.md)).\n\n---\n\n## 3. Bài toán cái túi 0/1 (Knapsack) — s22–s30\n\n![Phát biểu bài toán cái túi](../assets/img-ttud-w06-greedy-s22.png)\n\nCho $n$ đồ vật $(W_i, C_i)$ và sức chứa $b$, tìm $I \\subset \\{1..n\\}$ thỏa:\n$$\\sum_{i \\in I} W_i \\le b, \\qquad \\sum_{i \\in I} C_i \\to \\max$$\n\n| Chiến lược | Quy tắc chọn | Phản ví dụ trong slide | Kết quả Greedy vs OPT |\n| --- | --- | --- | --- |\n| `Greedy1` (s23–24) | Giảm dần giá trị $C_i$ | $b=19$; `(14,20), (6,16), (10,8)` | `{1}` = 20 vs `{2,3}` = **24** |\n| `Greedy2` (s25–26) | Tăng dần trọng lượng $W_i$ | $b=11$; `(5,10), (6,16), (10,28)` | `{1,2}` = 26 vs `{3}` = **28** |\n| `Greedy3` (s27–28) | Giảm dần tỷ lệ $C_i / W_i$ | $b \\ge 2$; `(1,10), (b,10b-1)` | `{1}` = 10 vs `{2}` = **$10b-1$** |\n| `Greedy4` (s29–30) | Lấy $\\max(I_1, I_2, I_3)$ | $b=11$; `(4,9), (5,10), (6,18), (10,27)` | 27 vs `{2,3}` = **28** |\n\n**Định lý xấp xỉ cho `Greedy4` (slide 29)**:\n\n![Định lý xấp xỉ Greedy4](../assets/img-ttud-w06-greedy-s29.png)\n\n$$\\sum_{i \\in I_4} C_i \\ge \\frac{1}{2} \\cdot \\text{OPT}$$\n\n*(Tức `Greedy4` tuy không tối ưu tuyệt đối nhưng luôn đảm bảo ít nhất 50% giá trị tối ưu!)*\n\n---\n\n## 4. Tập đoạn thẳng không giao nhau (Interval Scheduling) — s32–s37\n\n- **Phát biểu**: $n$ công việc, mỗi việc $j$ có đoạn $[s_j, f_j]$. Tìm tập con nhiều nhất các công việc đôi một không chồng lấn.\n- **So sánh 4 chiến lược (s33–s34)**:\n  1. Bắt đầu sớm ($s_j$ tăng) → **SAI** (1 việc rất dài bắt đầu sớm chặn nhiều việc ngắn).\n  2. Ngắn hơn ($f_j - s_j$ tăng) → **SAI** (1 việc ngắn nằm vắt ngang 2 việc dài).\n  3. Ít mâu thuẫn ($c_j$ tăng / slide ghi \"nhiều mâu thuẫn\" cũng sai!) → **SAI**.\n  4. **Kết thúc sớm ($f_j$ tăng)** → **ĐÚNG / TỐI ƯU**!\n- **Thuật toán**: Sắp xếp các đoạn theo **$f_j$ tăng dần**, chọn lần lượt đoạn có $s_j \\ge$ `last_finish`.\n- **Độ phức tạp**: **$O(n \\log n)$** (chi phí sắp xếp). Bộ nhớ $O(n)$ (hoặc $O(1)$ ngoài input).\n- **Ý tưởng chứng minh tối ưu (Exchange Argument, s36–s37)**: Gọi lời giải tham lam là $\\{i_1, \\dots, i_k\\}$ và lời giải tối ưu trùng tiền tố dài nhất là $\\{j_1, \\dots, j_m\\}$ với $i_1=j_1, \\dots, i_r=j_r$. Vì chọn kết thúc sớm nên $f_{i_{r+1}} \\le f_{j_{r+1}}$, do đó thay $j_{r+1}$ bằng $i_{r+1}$ không xung đột với $j_{r+2}$ → thu được lời giải tối ưu mới giống tham lam hơn → mâu thuẫn!\n",
+    "key_points": [
+      "**ID bài học**: `les-ttud-ch04a-greedy`",
+      "**Nguồn**: `input-materials/thuat-toan-ung-dung/slide/week6_chap4-greedy.pdf` (38 slide)",
+      "**Tài nguyên slide đính kèm**: `img-ttud-w06-greedy-s08.png`, `img-ttud-w06-greedy-s22.png`, `img-ttud-w06-greedy-s29.png` (và các slide chứng minh `s17`, `s18`, `s34`, `s36`, `s37`)",
+      "**Phương pháp trích xuất**: `mixed` (text + visual read công thức trên slide s08, s22, s29)",
+      "**Ý tưởng**: Tại mỗi bước chọn ngay ứng cử viên triển vọng nhất theo thông tin cục bộ, **không quay lui / không xét lại** quyết định đã chọn.",
+      "**Đặc điểm**: Dễ đề xuất, chạy nhanh, nhưng **thường KHÔNG đảm bảo tối ưu** trừ khi chứng minh được tính tối ưu.",
+      "**Sơ đồ tổng quát (slide 8)**:",
+      "**Chứng minh sai**: Chỉ cần **1 phản ví dụ**."
+    ],
+    "headings": [
+      {
+        "level": 2,
+        "text": "1. Sơ đồ chung & phương pháp chứng minh (s4–s12)"
+      },
+      {
+        "level": 2,
+        "text": "2. Bài toán đổi tiền (Coin Change) — s14–s20"
+      },
+      {
+        "level": 2,
+        "text": "3. Bài toán cái túi 0/1 (Knapsack) — s22–s30"
+      },
+      {
+        "level": 2,
+        "text": "4. Tập đoạn thẳng không giao nhau (Interval Scheduling) — s32–s37"
+      }
+    ],
+    "mermaid_diagrams": [],
+    "diagrams": [],
+    "slide_errata": [
+      "Lưu ý lỗi in ấn trong slide gốc (s5)**: Kruskal ghi \"sắp xếp cạnh theo trọng số *giảm dần*\" — **đúng phải là tăng dần** (không giảm) để tìm cây khung nhỏ nhất (MST).",
+      "3. Ít mâu thuẫn ($c_j$ tăng / slide ghi \"nhiều mâu thuẫn\" cũng sai!) → **SAI**."
+    ],
+    "source_refs": [
+      "input-materials/thuat-toan-ung-dung/slide/week6_chap4-greedy.pdf"
+    ],
+    "estimated_read_minutes": 5,
+    "file_path": "antigravity-knowledge/thuat-toan-ung-dung/lessons/ch04a-tham-lam.md"
+  },
+  {
+    "id": "lesson-ttud-ch04b-chia-de-tri",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch04b",
+    "order": 6,
+    "slug": "ch04b-chia-de-tri",
+    "title": "Chương 4b: Chia để trị & Giảm để trị",
+    "is_overview": false,
+    "summary": "$$T(n) = \\begin{cases} O(n^{\\log_b a}) & \\text{nếu } a > b^k \\\\ O(n^k \\log n) & \\text{nếu } a = b^k \\\\ O(n^k) & \\text{nếu } a < b^k \\end{cases}$$",
+    "content_md": "# Chương 4b: Chia để trị & Giảm để trị\n\n- **ID bài học**: `les-ttud-ch04b-dnc`\n- **Nguồn**: `input-materials/thuat-toan-ung-dung/slide/week7_chap4-divide-and-conquer.pdf` (42 slide)\n- **Tài nguyên slide đính kèm**: `img-ttud-w07-dnc-s08.png`, `s15.png`, `s34.png`, `s35.png`, `s36.png`, `s38.png`, `s39.png`, `s40.png`\n- **Phương pháp trích xuất**: `direct_text` (kèm ảnh công thức gốc)\n\n---\n\n## 1. Sơ đồ chung & Định lý Thợ rút gọn (s4–s11)\n\n- **3 bước**: **CHIA** (thành $a$ bài toán con cỡ $n/b$) → **XỬ LÝ** (đệ quy đến $n \\le n_0$) → **KẾT HỢP** (tổng hợp lời giải).\n- **Phương trình truy hồi**: $T(n) = aT(n/b) + D(n) + C(n)$.\n- **Định lý Thợ rút gọn (Master Theorem, s11)**: Với $T(n) = aT(n/b) + n^k$ ($a \\ge 1, b \\ge 2$):\n  $$T(n) = \\begin{cases} O(n^{\\log_b a}) & \\text{nếu } a > b^k \\\\ O(n^k \\log n) & \\text{nếu } a = b^k \\\\ O(n^k) & \\text{nếu } a < b^k \\end{cases}$$\n- Ví dụ: $T(n) = 2T(n/2) + n$ có $a=2, b=2, k=1 \\implies a = b^k \\implies O(n \\log n)$.\n\n---\n\n## 2. Sắp xếp trộn (Merge Sort) — s12–s15\n\n- Chia mảng làm 2 nửa `[p..q]` và `[q+1..r]`, đệ quy sắp xếp từng nửa, trộn bằng `Merge(A, p, q, r)` mất $O(r - p + 1)$.\n- Truy hồi: $T(n) = 2T(n/2) + \\Theta(n) \\implies O(n \\log n)$. Bộ nhớ phụ $O(n)$.\n\n---\n\n## 3. Đoạn con có tổng lớn nhất (Max Subarray) — s16–s19\n\n- **Ý tưởng**: Đoạn tối ưu trong `[i..j]` nằm ở 1 trong 3 vị trí:\n  1. Hoàn toàn bên trái `m = (i+j)/2` → `wL = SubSeqMax(i, m)`\n  2. Hoàn toàn bên phải `m+1` → `wR = SubSeqMax(m+1, j)`\n  3. Đi qua điểm giữa → `wM = MaxLeftMid(i, m) + MaxRightMid(m+1, j)`\n- Kết quả: `max(wL, wR, wM)`.\n- **Độ phức tạp**: $T(n) = 2T(n/2) + O(n) = O(n \\log n)$ (so với vét cạn $O(n^3)$, tích lũy $O(n^2)$, và DP Kadane $O(n)$).\n- **Lỗi tên hàm trong slide gốc (s18 vs s19)**: Slide 18 gọi `MaxLeft(i, m)` / `MaxRight(m+1, j)` nhưng Slide 19 định nghĩa `MaxLeftMid` / `MaxRightMid`.\n\n---\n\n## 4. Giảm để trị — Tìm kiếm nhị phân (s20–s30)\n\nChỉ giảm về **1 bài toán con** cỡ $n/2$: $T(n) = T(n/2) + O(1) \\implies O(\\log n)$.\n\n1. **Tìm kiếm nhị phân trên mảng đã sắp xếp (s22–s23)**: Cơ sở `lo > hi` → `false`; so sánh `A[mid]` với `x`.\n2. **Tìm kiếm nhị phân trên số nguyên (s24–s26)**: Với vị từ đơn điệu $P: \\{0..n-1\\} \\to \\{\\text{T}, \\text{F}\\}$ ($P(i)=\\text{T} \\Rightarrow P(j)=\\text{T}\\ \\forall j>i$), tìm chỉ số $j$ nhỏ nhất sao cho $P(j)=\\text{T}$ trong $O(\\log n \\cdot f)$:\n   ```text\n   while (lo < hi) {\n       mid = (lo + hi) / 2;\n       if (P(mid)) hi = mid; else lo = mid + 1;\n   }\n   ```\n   *(Cẩn thận vòng lặp vô hạn nếu tìm `max` mà không dùng `mid = (lo + hi + 1) / 2`!)*\n3. **Tìm kiếm nhị phân trên số thực / Bisection (s27–s29)**: Dừng khi `hi - lo < EPS` (ví dụ `1e-10`). Độ phức tạp $O(\\log((hi-lo)/\\epsilon) \\cdot f)$.\n4. **Tìm kiếm nhị phân trên câu trả lời (s30)**: Khi khó tối ưu trực tiếp nhưng **dễ kiểm tra** tính khả thi của giá trị `x` bằng hàm `P(x)` đơn điệu.\n\n---\n\n## 5. Nhị phân hàm mũ (Binary Exponentiation) — s33–s37\n\n- **Sai lầm hay gặp (s35)**: Gọi `pow(x, n/2) * pow(x, n/2)` mà không lưu vào biến → vẫn là $O(n)$!\n- **Đúng (s36)**:\n  - `n == 0` → `1`\n  - `n` chẵn → `t = pow(x, n/2); return t * t;` ($T(n) = 1 + T(n/2)$)\n  - `n` lẻ → `return x * pow(x, n - 1);` ($T(n) = 1 + 1 + T((n-1)/2)$)\n- **Độ phức tạp**: **$O(\\log n \\cdot f)$** với $f$ là chi phí 1 phép nhân.\n- **Tổng quát hóa (s37)**: Áp dụng cho mọi toán tử kết hợp: lũy thừa số thực, **nhân ma trận $A^n$**, lũy thừa đồng dư $x^n \\bmod m$.\n\n## 6. Xâu Fibonacci (s38–s41)\n\n- Dãy xâu $G_n = G_{n-2} + G_{n-1}$ có độ dài $\\text{len}(G_n) = \\text{Fib}_n$ tăng rất nhanh (hàm mũ).\n- **Bài toán**: Tìm ký tự thứ $i$ trong $G_n$ không cần sinh xâu.\n- **Ý tưởng Chia để trị**: So sánh $i$ với $\\text{Fib}_{n-2}$: nếu $i \\le \\text{Fib}_{n-2}$ → tìm trong $G_{n-2}$; ngược lại → tìm ký tự thứ $i - \\text{Fib}_{n-2}$ trong $G_{n-1}$. Độ phức tạp **$O(n)$** thay vì $O(\\text{Fib}_n)$.\n",
+    "key_points": [
+      "**ID bài học**: `les-ttud-ch04b-dnc`",
+      "**Nguồn**: `input-materials/thuat-toan-ung-dung/slide/week7_chap4-divide-and-conquer.pdf` (42 slide)",
+      "**Tài nguyên slide đính kèm**: `img-ttud-w07-dnc-s08.png`, `s15.png`, `s34.png`, `s35.png`, `s36.png`, `s38.png`, `s39.png`, `s40.png`",
+      "**Phương pháp trích xuất**: `direct_text` (kèm ảnh công thức gốc)",
+      "**3 bước**: **CHIA** (thành $a$ bài toán con cỡ $n/b$) → **XỬ LÝ** (đệ quy đến $n \\le n_0$) → **KẾT HỢP** (tổng hợp lời giải).",
+      "**Phương trình truy hồi**: $T(n) = aT(n/b) + D(n) + C(n)$.",
+      "**Định lý Thợ rút gọn (Master Theorem, s11)**: Với $T(n) = aT(n/b) + n^k$ ($a \\ge 1, b \\ge 2$):",
+      "**Ý tưởng**: Đoạn tối ưu trong `[i..j]` nằm ở 1 trong 3 vị trí:"
+    ],
+    "headings": [
+      {
+        "level": 2,
+        "text": "1. Sơ đồ chung & Định lý Thợ rút gọn (s4–s11)"
+      },
+      {
+        "level": 2,
+        "text": "2. Sắp xếp trộn (Merge Sort) — s12–s15"
+      },
+      {
+        "level": 2,
+        "text": "3. Đoạn con có tổng lớn nhất (Max Subarray) — s16–s19"
+      },
+      {
+        "level": 2,
+        "text": "4. Giảm để trị — Tìm kiếm nhị phân (s20–s30)"
+      },
+      {
+        "level": 2,
+        "text": "5. Nhị phân hàm mũ (Binary Exponentiation) — s33–s37"
+      },
+      {
+        "level": 2,
+        "text": "6. Xâu Fibonacci (s38–s41)"
+      }
+    ],
+    "mermaid_diagrams": [],
+    "diagrams": [],
+    "slide_errata": [],
+    "source_refs": [
+      "input-materials/thuat-toan-ung-dung/slide/week7_chap4-divide-and-conquer.pdf"
+    ],
+    "estimated_read_minutes": 4,
+    "file_path": "antigravity-knowledge/thuat-toan-ung-dung/lessons/ch04b-chia-de-tri.md"
+  },
+  {
+    "id": "lesson-ttud-ch04c-quy-hoach-dong",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch04c",
+    "order": 7,
+    "slug": "ch04c-quy-hoach-dong",
+    "title": "Chương 4c: Quy hoạch động (DP) & DP Bitmask",
+    "is_overview": false,
+    "summary": "$$\\text{MaxSum}(1) = A[1], \\qquad \\text{MaxSum}(i) = \\max(A[i], \\; A[i] + \\text{MaxSum}(i-1))$$ Đáp án: $\\max_{1 \\le i \\le n} \\text{MaxSum}(i)$.",
+    "content_md": "# Chương 4c: Quy hoạch động (DP) & DP Bitmask\n\n- **ID bài học**: `les-ttud-ch04c-dp`\n- **Nguồn**: `input-materials/thuat-toan-ung-dung/slide/week8-9-chap4-dynamic-programming.pdf` (64 slide)\n- **Tài nguyên slide đính kèm**: `img-ttud-w08-09-dp-s12.png`, `s14.png`, `s30.png`, `s38.png`, `s46.png`, `s48.png`, `s57.png`\n- **Phương pháp trích xuất**: `mixed` (text + visual read công thức trên s30, s38, s46, s57)\n\n---\n\n## 1. Bản chất & sơ đồ cài đặt (s7–s10)\n\n- **Khác biệt với Chia để trị**: Chia để trị tách thành các bài toán con *độc lập*; Quy hoạch động (DP) giải các bài toán con **gối nhau**, lưu kết quả để **mỗi trạng thái chỉ tính tối đa 1 lần**.\n- **2 cách tiếp cận**: Top-Down (đệ quy có nhớ — memoization) và Bottom-Up (duyệt bảng từ cơ sở lên).\n- **Truy vết**: Lưu lại mảng `mem` (bộ nhớ) để lần ngược tìm ra các phần tử cấu thành lời giải tối ưu.\n\n---\n\n## 2. Fibonacci (s12–s18)\n\n- $F(1) = F(2) = 1$, $F(n) = F(n-1) + F(n-2)$.\n- Không nhớ: gần $O(2^n)$. Có nhớ (`mem[n]`): **$O(n)$**.\n- **Lỗi in ấn trong slide gốc (s17)**: Ghi `if (mem[n] == -1) return mem[n];` — **đúng phải là `!= -1`**.\n\n---\n\n## 3. Đoạn con có tổng lớn nhất — Kadane DP (s19–s27)\n\n- **Công thức SAI (s20)**: Đặt `MaxSum(i)` = tổng lớn nhất *trong* `[1..i]` → không nối được với `A[i+1]`.\n- **Công thức ĐÚNG (s21)**: Đặt `MaxSum(i)` = tổng lớn nhất của đoạn **kết thúc tại `A[i]`**:\n  $$\\text{MaxSum}(1) = A[1], \\qquad \\text{MaxSum}(i) = \\max(A[i], \\; A[i] + \\text{MaxSum}(i-1))$$\n  Đáp án: $\\max_{1 \\le i \\le n} \\text{MaxSum}(i)$.\n- **Độ phức tạp**: **$O(n)$** (nhanh hơn Chia để trị $O(n\\log n)$). Truy vết: $O(n)$.\n- **Pitfall (s24)**: Khởi tạo `ans = 0` sẽ sai nếu mảng toàn số âm (khi đề yêu cầu đoạn khác rỗng); nếu muốn cho phép rỗng thì giữ `0`, ngược lại khởi tạo `ans = mem[1]`. Nhớ xóa `mem`/`mark` giữa nhiều testcase!\n\n---\n\n## 4. Đổi tiền — Coin Change (s29–s34)\n\n![Công thức DP đổi tiền](../assets/img-ttud-w08-09-dp-s30.png)\n\n- **Trạng thái**: $\\text{MinCoin}(i, x)$ = số đồng tiền ít nhất để đổi lượng $x$ bằng các mệnh giá $D_1, \\dots, D_i$.\n- **Cơ sở & truy hồi**:\n  $$\\text{MinCoin}(i, x) = \\infty \\ (x < 0), \\quad \\text{MinCoin}(i, 0) = 0, \\quad \\text{MinCoin}(0, x) = \\infty \\ (x > 0)$$\n  $$\\text{MinCoin}(i, x) = \\min\\big(1 + \\text{MinCoin}(i, x - D_i), \\; \\text{MinCoin}(i - 1, x)\\big)$$\n- **Độ phức tạp**: **$O(n \\cdot x)$**. Truy vết: $O(\\max(n, x))$.\n- **Lỗi in ấn trong slide gốc (s32)**: `if (mem[i][x] == -1) return mem[i][x];` — **đúng phải là `!= -1`**.\n\n---\n\n## 5. Dãy con tăng dài nhất — LIS (s35–s44)\n\n![Công thức DP LIS](../assets/img-ttud-w08-09-dp-s38.png)\n\n- **Trạng thái**: $\\text{LIS}(i)$ = độ dài dãy con tăng chặt dài nhất **kết thúc tại $A[i]$**.\n  $$\\text{LIS}(i) = \\max\\Big(1, \\; \\max_{j < i,\\ A[j] < A[i]} \\{1 + \\text{LIS}(j)\\}\\Big)$$\n- **Độ phức tạp**: $O(n^2)$ (chạy tốt $n \\le 10^4$). Cải tiến lên **$O(n \\log n)$** bằng Segment Tree hoặc chặt nhị phân (s41).\n- **Truy vết (s42–s44)**: Duyệt ngược `j` từ `i-1` về `1` giảm độ phức tạp truy vết từ $O(n^2)$ xuống $O(n)$.\n- **Lỗi in ấn trong slide gốc**:\n  - s37 ghi nhầm `LIS(1) = A[1]` (đúng là `1`).\n  - s39 ghi `if (mem[i] == -1) return mem[i];` (**đúng phải là `!= -1`**).\n  - s44 (`IterTrace`): vòng `while (!stk.empty())` nằm **bên trong** `for (int k = 0; k < ans; k++)` → **đúng phải đưa ra ngoài** vòng `for`.\n\n---\n\n## 6. Dãy con chung dài nhất — LCS (s45–s52)\n\n![Công thức DP LCS](../assets/img-ttud-w08-09-dp-s46.png)\n\n- **Trạng thái**: $\\text{LCS}(i, j)$ = độ dài dãy con chung dài nhất của $X[1..i]$ và $Y[1..j]$.\n- **Cơ sở**: $L(0, j) = L(i, 0) = 0$.\n- **Truy hồi**:\n  $$\\text{LCS}(i, j) = \\max \\begin{cases} \\text{LCS}(i, j-1) \\\\ \\text{LCS}(i-1, j) \\\\ 1 + \\text{LCS}(i-1, j-1) & \\text{nếu } X[i] = Y[j] \\end{cases}$$\n- **Ví dụ (s45)**: $X = \\text{\"abcb\"}$, $Y = \\text{\"bdcab\"}$ → LCS = `\"bcb\"` (độ dài **3**).\n- **Độ phức tạp**: **$O(n \\cdot m)$**. Truy vết: **$O(n + m)$**.\n- **Lưu ý cài đặt**: Xâu C++ đánh chỉ số 0 nên so sánh `X[i-1] == Y[j-1]`!\n\n---\n\n## 7. Quy hoạch động Bitmask — TSP (s53–s63)\n\n- **Ý tưởng bitmask**: Biểu diễn tập con $S \\subseteq \\{0..n-1\\}$ bằng số nguyên $0 \\le S < 2^n$ (bit $j$ bật $\\iff j \\in S$).\n  - Kiểm tra $j \\in S$: `S & (1 << j)`\n  - Thêm $j$ vào $S$: `S | (1 << j)`\n\n![Công thức DP Bitmask TSP](../assets/img-ttud-w08-09-dp-s57.png)\n\n- **Trạng thái**: $\\text{TSP}(i, S)$ = chi phí nhỏ nhất để đi qua tất cả các đỉnh chưa thăm (ngoài $S$) từ đỉnh hiện tại $i$ rồi quay về đỉnh `0`.\n- **Cơ sở**: $\\text{TSP}(i, 2^n - 1) = C_{i, 0}$.\n- **Truy hồi**:\n  $$\\text{TSP}(i, S) = \\min_{j \\notin S} \\big\\{ C_{i, j} + \\text{TSP}(j, S \\cup \\{j\\}) \\big\\}$$\n  Gọi `TSP(0, 1)` (bắt đầu tại đỉnh `0`, $S = \\{0\\}$).\n- **Độ phức tạp**: Số trạng thái $n \\cdot 2^n$, mỗi trạng thái $O(n)$ → **$O(n^2 \\cdot 2^n)$** (so với vét cạn $O(n!)$ chỉ chạy $n \\le 11$, DP Bitmask chạy tốt **$n \\le 20$**). Truy vết: $O(n^2)$.\n- **Lỗi in ấn trong slide gốc (s58, s61)**:\n  - Vòng lặp `for (int j = 1; j <= n; j++)` — **đúng phải là `j < n`** (vì đỉnh đánh số `0..n-1`!).\n  - Hàm `Trace` ở s61 thiếu `return;` sau `cout << 0 << endl;` ở trường hợp cơ sở (sẽ chạy tiếp vào vòng `for`).\n",
+    "key_points": [
+      "**ID bài học**: `les-ttud-ch04c-dp`",
+      "**Nguồn**: `input-materials/thuat-toan-ung-dung/slide/week8-9-chap4-dynamic-programming.pdf` (64 slide)",
+      "**Tài nguyên slide đính kèm**: `img-ttud-w08-09-dp-s12.png`, `s14.png`, `s30.png`, `s38.png`, `s46.png`, `s48.png`, `s57.png`",
+      "**Phương pháp trích xuất**: `mixed` (text + visual read công thức trên s30, s38, s46, s57)",
+      "**Khác biệt với Chia để trị**: Chia để trị tách thành các bài toán con *độc lập*; Quy hoạch động (DP) giải các bài toán con **gối nhau**, lưu kết quả để **mỗi trạng thái chỉ tính tối đa 1 lần**.",
+      "**2 cách tiếp cận**: Top-Down (đệ quy có nhớ — memoization) và Bottom-Up (duyệt bảng từ cơ sở lên).",
+      "**Truy vết**: Lưu lại mảng `mem` (bộ nhớ) để lần ngược tìm ra các phần tử cấu thành lời giải tối ưu.",
+      "**Lỗi in ấn trong slide gốc (s17)**: Ghi `if (mem[n] == -1) return mem[n];` — **đúng phải là `!= -1`**."
+    ],
+    "headings": [
+      {
+        "level": 2,
+        "text": "1. Bản chất & sơ đồ cài đặt (s7–s10)"
+      },
+      {
+        "level": 2,
+        "text": "2. Fibonacci (s12–s18)"
+      },
+      {
+        "level": 2,
+        "text": "3. Đoạn con có tổng lớn nhất — Kadane DP (s19–s27)"
+      },
+      {
+        "level": 2,
+        "text": "4. Đổi tiền — Coin Change (s29–s34)"
+      },
+      {
+        "level": 2,
+        "text": "5. Dãy con tăng dài nhất — LIS (s35–s44)"
+      },
+      {
+        "level": 2,
+        "text": "6. Dãy con chung dài nhất — LCS (s45–s52)"
+      },
+      {
+        "level": 2,
+        "text": "7. Quy hoạch động Bitmask — TSP (s53–s63)"
+      }
+    ],
+    "mermaid_diagrams": [],
+    "diagrams": [],
+    "slide_errata": [],
+    "source_refs": [
+      "input-materials/thuat-toan-ung-dung/slide/week8-9-chap4-dynamic-programming.pdf"
+    ],
+    "estimated_read_minutes": 5,
+    "file_path": "antigravity-knowledge/thuat-toan-ung-dung/lessons/ch04c-quy-hoach-dong.md"
+  },
+  {
+    "id": "lesson-ttud-ch05a-do-thi-dfs-cay",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch05a",
+    "order": 8,
+    "slug": "ch05a-do-thi-dfs-cay",
+    "title": "Chương 5a: Đồ thị — DFS, Cầu, Khớp, SCC & Thuật toán trên cây",
+    "is_overview": false,
+    "summary": "![4 loại cạnh trên cây DFS](../assets/img-ttud-w10-dfs-s35.png)",
+    "content_md": "# Chương 5a: Đồ thị — DFS, Cầu, Khớp, SCC & Thuật toán trên cây\n\n- **ID bài học**: `les-ttud-ch05a-dfs`\n- **Nguồn**:\n  - `input-materials/thuat-toan-ung-dung/slide/week10-chap5-graph-algorithms_DFS.pdf` (50 slide)\n  - `input-materials/thuat-toan-ung-dung/slide/week11-chap5-graph-algorithms_sum_path_on_tree.pdf` (14 slide)\n- **Tài nguyên slide đính kèm**: `img-ttud-w10-dfs-s35.png`, `s37.png`, `s40.png`, `s41.png`, `s44.png`, `s48.png`\n- **Phương pháp trích xuất**: `mixed` (text + visual read sơ đồ cây DFS)\n\n---\n\n## 1. Tìm kiếm theo chiều sâu — DFS (W10 s5–s35)\n\n- **Nguyên lý**: Duyệt LIFO (đệ quy hoặc ngăn xếp `stack`). Trả lời được: tồn tại đường đi từ $u$ đến $v$? tập đỉnh đi tới được từ $u$?\n- **Độ phức tạp**: **$O(|V| + |E|)$** (với danh sách kề `Adj`).\n- **4 loại cạnh trên cây DFS (s35)**:\n\n![4 loại cạnh trên cây DFS](../assets/img-ttud-w10-dfs-s35.png)\n\n| Loại cạnh | Định nghĩa | Ghi chú |\n| --- | --- | --- |\n| Cạnh cây (*Tree Edge*) | Thăm đỉnh mới chưa thăm | Tạo thành cây khung DFS |\n| Cạnh ngược (*Back Edge*) | Từ con cháu về tổ tiên | Tồn tại $\\iff$ đồ thị có chu trình |\n| Cạnh xuôi (*Forward Edge*) | Từ tổ tiên xuống con cháu (không trực tiếp) | Chỉ có ở đồ thị có hướng |\n| Cạnh vòng (*Cross Edge*) | Nối 2 đỉnh không có quan hệ tổ tiên–con cháu | Chỉ có ở đồ thị có hướng |\n\n---\n\n## 2. Cấu trúc `Num` và `Low` (W10 s36–s38)\n\n- `Num[u]`: thứ tự thăm đỉnh `u` khi DFS lần đầu.\n- `Low[u]`: giá trị nhỏ nhất trong:\n  1. `Num[u]`\n  2. `Low[v]` với mọi `v` là **con** của `u` trên cây DFS (cạnh cây)\n  3. `Num[w]` với mọi `(u, w)` là **cạnh ngược** (không đi ngược về cha trực tiếp `p_u` trên đồ thị vô hướng).\n\n> [!WARNING]\n> **Lỗi đảo biến trong mã giả slide gốc (W10 s38, s42, s45, s49)**: Các slide đều trộn `u` và `v` (ghi `Low[u] = min(Low[u], Low[v])` thay vì cập nhật cho đỉnh cha đang xét `v` từ đỉnh con `u`, và dùng `Low[w]` thay vì `Num[w]` cho cạnh ngược). Dưới đây là bản **chuẩn hóa đúng** *(đánh dấu rõ để ôn thi)*.\n\n```cpp\n// Bản chuẩn hóa (corrected from W10 s38) — đồ thị vô hướng\nvoid dfs(int u, int p) {\n    Num[u] = Low[u] = ++cur_num;\n    for (int v : Adj[u]) {\n        if (v == p) continue;\n        if (Num[v] == -1) {\n            dfs(v, u);\n            Low[u] = min(Low[u], Low[v]);\n            // Cầu: if (Low[v] > Num[u]) bridge.push_back({u, v});\n            // Khớp (u không phải gốc): if (p != -1 && Low[v] >= Num[u]) joint[u] = true;\n        } else {\n            Low[u] = min(Low[u], Num[v]); // cạnh ngược!\n        }\n    }\n}\n```\n\n---\n\n## 3. Tìm cạnh cầu (Bridges) & đỉnh khớp (Articulation Points) — W10 s40–s45\n\n- **Cạnh cầu (s40–s42)**: Cạnh đồ thị vô hướng mà xóa đi làm tăng số TPLT.\n  - **Điều kiện**: Cạnh cây $(u, v)$ ($v$ là con của $u$) là cầu $\\iff$ **`Low[v] > Num[u]`** *(chặt!)*.\n  - *Lưu ý đa cạnh*: Nếu có nhiều cạnh song song giữa $(u, p)$, chỉ bỏ qua đúng cạnh cha (theo ID cạnh), không bỏ qua theo đỉnh `p`.\n- **Đỉnh khớp (s44–s45)**: Đỉnh đồ thị vô hướng mà xóa đi cùng các cạnh liên thuộc làm tăng số TPLT.\n  - **Điều kiện đúng**:\n    - Nếu $u$ **không là gốc** DFS: có ít nhất 1 con $v$ sao cho **`Low[v] >= Num[u]`** *(lưu ý slide s44 ghi nhầm `>`, slide s45 ghi đúng `>=`!)*.\n    - Nếu $u$ **là gốc** DFS: có ít nhất **2 con trực tiếp** trên cây DFS (`child >= 2`).\n- **Độ phức tạp**: **$O(|V| + |E|)$**.\n\n---\n\n## 4. Thành phần liên thông mạnh (SCC) — Thuật toán Tarjan (W10 s47–s49)\n\n- **Định nghĩa**: Tập con tối đa các đỉnh sao cho giữa 2 đỉnh bất kỳ $u, v$ đều có đường đi $u \\to v$ và $v \\to u$ (trên đồ thị có hướng).\n- **Ý tưởng Tarjan**: Dùng `stack S` lưu các đỉnh đang xét trên nhánh DFS (`inStack[v]` để phân biệt cạnh ngược thực sự với cạnh vòng sang SCC đã đóng). Khi duyệt xong đỉnh `u`, nếu **`Num[u] == Low[u]`** thì `u` là gốc của 1 SCC → pop liên tục từ `S` cho tới khi gặp `u`.\n- **Lỗi trong slide gốc (W10 s49)**: Ghi `if u == p_v continue` (không đúng cho đồ thị có hướng!) và không kiểm tra `inStack` — cần dùng mảng `inStack[]` để bỏ qua đỉnh đã thuộc SCC khác!\n- **Độ phức tạp**: **$O(|V| + |E|)$**.\n\n---\n\n## 5. Đường đi dài nhất trên cây — Tree Diameter (W11 s5–s7)\n\n- **Bài toán**: Tìm đường đi đơn có tổng trọng số lớn nhất trên cây $T=(V,E)$ (giả thiết trọng số không âm).\n- **Thuật toán 2 lần DFS**:\n  1. Chọn đỉnh `s` bất kỳ, chạy `DFS(s)` tìm đỉnh `x` xa `s` nhất.\n  2. Chạy `DFS(x)` tìm đỉnh `y` xa `x` nhất.\n  3. Đường đi duy nhất `x -> y` là đường kính (đường đi dài nhất) trên cây!\n- **Độ phức tạp**: **$O(|V| + |E|) = O(|V|)$**.\n- **Pitfall**: Khởi tạo `d[s] = 0` (trong slide s6 chỉ đặt `d[v] = -1` cho mọi đỉnh, cần gán `d[s] = 0` trước khi gọi `DFS(s)`!). Không áp dụng trực tiếp nếu cây có cạnh trọng số âm.\n\n---\n\n## 6. Tổng đường đi trên cây — Rerooting DP (W11 s8–s13)\n\n- **Bài toán**: Với mọi đỉnh $u \\in V$, tính $f(u) = \\sum_{v \\in V} c(v, u)$.\n- **Khai báo (chọn đỉnh 1 làm gốc)**:\n  - $N(u)$: số đỉnh trong cây con gốc $u$ (gồm cả $u$).\n  - $d(u)$: tổng khoảng cách từ các đỉnh trong cây con gốc $u$ đến $u$.\n- **Pha 1 (`DFS1`, dưới lên)**: Với mỗi con $v$ của $u$:\n  $$d(u) \\mathrel{+}= d(v) + N(v) \\cdot w(u, v), \\qquad N(u) \\mathrel{+}= N(v)$$\n  *(Lưu ý slide s10–s11 viết nhầm `N(v)*d(v)`, slide s12 viết đúng `d(v) + N(v)*w(u,v)`!)*\n- **Pha 2 (`DFS2`, trên xuống — Rerooting)**: Gốc `f(1) = d(1)`. Với mỗi con $v$ của $u$:\n  $$F = f(u) - \\big(d(v) + N(v) \\cdot w(u, v)\\big)$$\n  $$f(v) = F + d(v) + (n - N(v)) \\cdot w(u, v)$$\n  *(Tương đương: $f(v) = f(u) + (n - 2N(v)) \\cdot w(u, v)$!)*\n- **Độ phức tạp**: **$O(|V| + |E|) = O(|V|)$** (dùng `long long` vì $f(u)$ có thể đạt $O(n^2 \\cdot w)$!).\n",
+    "key_points": [
+      "**ID bài học**: `les-ttud-ch05a-dfs`",
+      "**Nguồn**:",
+      "**Tài nguyên slide đính kèm**: `img-ttud-w10-dfs-s35.png`, `s37.png`, `s40.png`, `s41.png`, `s44.png`, `s48.png`",
+      "**Phương pháp trích xuất**: `mixed` (text + visual read sơ đồ cây DFS)",
+      "**Nguyên lý**: Duyệt LIFO (đệ quy hoặc ngăn xếp `stack`). Trả lời được: tồn tại đường đi từ $u$ đến $v$? tập đỉnh đi tới được từ $u$?",
+      "**Độ phức tạp**: **$O(|V| + |E|)$** (với danh sách kề `Adj`).",
+      "**4 loại cạnh trên cây DFS (s35)**:",
+      "**Cạnh cầu (s40–s42)**: Cạnh đồ thị vô hướng mà xóa đi làm tăng số TPLT."
+    ],
+    "headings": [
+      {
+        "level": 2,
+        "text": "1. Tìm kiếm theo chiều sâu — DFS (W10 s5–s35)"
+      },
+      {
+        "level": 2,
+        "text": "2. Cấu trúc `Num` và `Low` (W10 s36–s38)"
+      },
+      {
+        "level": 2,
+        "text": "3. Tìm cạnh cầu (Bridges) & đỉnh khớp (Articulation Points) — W10 s40–s45"
+      },
+      {
+        "level": 2,
+        "text": "4. Thành phần liên thông mạnh (SCC) — Thuật toán Tarjan (W10 s47–s49)"
+      },
+      {
+        "level": 2,
+        "text": "5. Đường đi dài nhất trên cây — Tree Diameter (W11 s5–s7)"
+      },
+      {
+        "level": 2,
+        "text": "6. Tổng đường đi trên cây — Rerooting DP (W11 s8–s13)"
+      }
+    ],
+    "mermaid_diagrams": [],
+    "diagrams": [
+      "svg-ttud-dfs-edge-types"
+    ],
+    "slide_errata": [
+      "Nếu $u$ **không là gốc** DFS: có ít nhất 1 con $v$ sao cho **`Low[v] >= Num[u]`** *(lưu ý slide s44 ghi nhầm `>`, slide s45 ghi đúng `>=`!)*.",
+      "(Lưu ý slide s10–s11 viết nhầm `N(v)*d(v)`, slide s12 viết đúng `d(v) + N(v)*w(u,v)`!)*"
+    ],
+    "source_refs": [
+      "input-materials/thuat-toan-ung-dung/slide/week10-chap5-graph-algorithms_DFS.pdf",
+      "input-materials/thuat-toan-ung-dung/slide/week11-chap5-graph-algorithms_sum_path_on_tree.pdf"
+    ],
+    "estimated_read_minutes": 6,
+    "file_path": "antigravity-knowledge/thuat-toan-ung-dung/lessons/ch05a-do-thi-dfs-cay.md"
+  },
+  {
+    "id": "lesson-ttud-ch05b-luong-cuc-dai-cap-ghep",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch05b",
+    "order": 9,
+    "slug": "ch05b-luong-cuc-dai-cap-ghep",
+    "title": "Chương 5b: Luồng cực đại & Cặp ghép cực đại trên đồ thị hai phía",
+    "is_overview": false,
+    "summary": "1. *Hạn chế khả năng thông qua*: $0 \\le f(e) \\le c(e), \\ \\forall e \\in E$. 2. *Cân bằng luồng*: $\\sum_{e \\in E^-(v)} f(e) = \\sum_{e \\in E^+(v)} f(e), \\ \\forall v \\in V \\setminus \\{s, t\\}$.",
+    "content_md": "# Chương 5b: Luồng cực đại & Cặp ghép cực đại trên đồ thị hai phía\n\n- **ID bài học**: `les-ttud-ch05b-flow`\n- **Nguồn**: `input-materials/thuat-toan-ung-dung/slide/week12-chap5-MaxFlow-max-matching-Hungarian.pdf` (38 slide)\n- **Tài nguyên slide đính kèm**: `img-ttud-w12-flow-s19.png`, `s24.png`, `s26.png`, `s27.png`, `s28.png`, `s32.png`, `s36.png`\n- **Phương pháp trích xuất**: `mixed` (text + visual read công thức trên slide 27)\n\n---\n\n## 1. Luồng cực đại & Lát cắt cực tiểu (s6–s16)\n\n- **Mạng (Network)** $G = (V, E)$: đồ thị có hướng, 1 đỉnh phát $s$ (không có cung vào), 1 đỉnh thu $t$ (không có cung ra), mỗi cung $e$ có khả năng thông qua $c(e) \\ge 0$.\n- **Luồng (Flow)** $f$ thỏa mãn 2 điều kiện:\n  1. *Hạn chế khả năng thông qua*: $0 \\le f(e) \\le c(e), \\ \\forall e \\in E$.\n  2. *Cân bằng luồng*: $\\sum_{e \\in E^-(v)} f(e) = \\sum_{e \\in E^+(v)} f(e), \\ \\forall v \\in V \\setminus \\{s, t\\}$.\n  - Giá trị luồng: $\\text{val}(f) = \\sum_{e \\in E^+(s)} f(e) = \\sum_{e \\in E^-(t)} f(e)$.\n- **Lát cắt $(S, T)$**: phân hoạch $V = S \\sqcup T$ sao cho $s \\in S, t \\in T$.\n  $$\\text{Cap}(S, T) = \\sum_{(u,v) \\in E,\\ u \\in S,\\ v \\in T} c(u, v)$$\n  *(Lưu ý lỗi in ấn trong slide s9–s10: ghi nhầm $f(u,v)$ thay vì $c(u,v)$!)*\n- **Bổ đề yếu**: Với mọi luồng $f$ và mọi lát cắt $(S, T)$: $\\text{val}(f) \\le \\text{Cap}(S, T)$.\n- **Định lý Max-Flow Min-Cut (Ford–Fulkerson, 1956, s11, s16)**: Ba mệnh đề sau tương đương:\n  1. Tồn tại lát cắt $(S, T)$ sao cho $\\text{val}(f) = \\text{Cap}(S, T)$.\n  2. $f$ là luồng cực đại.\n  3. Không còn đường tăng luồng từ $s$ đến $t$ trên đồ thị tăng luồng $G_f$.\n\n---\n\n## 2. Đồ thị tăng luồng (Residual Graph), Ford–Fulkerson & Edmonds–Karp (s12–s20)\n\n- **Đồ thị tăng luồng** $G_f = (V, E_f)$:\n  - Cung thuận $e \\in E$ nếu $f(e) < c(e)$ với khả năng dư $c_f(e) = c(e) - f(e)$.\n  - Cung nghịch $e^R = (v, u)$ nếu $f(e) > 0$ với khả năng dư $c_f(e^R) = f(e)$.\n- **Đường tăng luồng** $P$: đường đi $s \\to t$ trong $G_f$, lượng tăng $c_f(P) = \\min_{e \\in P} c_f(e)$.\n  - Với cung thuận: $f(e) \\leftarrow f(e) + c_f(P)$.\n  - Với cung nghịch: $f(e) \\leftarrow f(e) - c_f(P)$ *(slide s17 ghi nhầm `f(eR) <- f(e) - b`)*.\n- **Ví dụ trong slide (s13–s15)**: Từ luồng ban đầu có cung `(s,4)=10`, `(s,2)=0`, `(4,3)=10`, `(2,3)=0`, `(2,5)=0`, `(3,t)=10`, `(5,t)=0` → tìm đường tăng `s -> 4 -> 3 -> 2 -> 5 -> t` dùng cung nghịch `(3,2)` với $c_f(P) = 4$ → tổng luồng tăng từ `10` lên **`14`**.\n- **Nhược điểm Ford–Fulkerson (s18–s19)**:\n  - **Không là thuật toán đa thức**: phụ thuộc $O(|E| \\cdot f^*)$ (hoặc $O(|E| \\cdot C)$).\n  - Nếu khả năng thông qua là **số vô tỷ**, có thể **không dừng** (ví dụ Zwick, s19 với $\\phi = (\\sqrt{5}-1)/2$).\n- **Thuật toán Edmonds–Karp (s20)**:\n  - Chọn đường tăng luồng có **số cạnh ít nhất** bằng **BFS** trên $G_f$.\n  - Các cách chọn tốt khác được nêu: *fat path* (khả năng dư lớn nhất), *capacity scaling* (thang độ hóa).\n  - *(Bổ sung tham khảo)* Độ phức tạp Edmonds–Karp: **$O(|V| \\cdot |E|^2)$**.\n\n---\n\n## 3. Cặp ghép cực đại có trọng số trên đồ thị hai phía — Thuật toán Hungary (s22–s36)\n\n- **Bài toán (s22)**: Cho đồ thị hai phía $G = (X \\cup Y, E)$ ($|X| = |Y| = n$), trọng số $w(u, v)$. Tìm cặp ghép hoàn hảo $n$ cạnh có tổng trọng số **lớn nhất**.\n- **Nhãn đỉnh (Labels)** $l(u)$ thỏa điều kiện khả thi: $l(x) + l(y) \\ge w(x, y)$.\n  - **Khởi tạo (s26)**: Với $x \\in X$: $l(x) = \\max_y w(x, y)$; với $y \\in Y$: $l(y) = 0$.\n- **Đồ thị bình đẳng / đồ thị bù (Equality Graph, s23–s24)**:\n  $$E_t = \\{ (x, y) \\in E \\mid l(x) + l(y) = w(x, y) \\}$$\n- **Đường xen kẽ & đường mở (s24)**:\n  - *Đường xen kẽ (Alternating path)*: đường đi đơn trong $G_t$ có các cạnh thuộc $M$ và ngoài $M$ xen kẽ.\n  - *Đường mở (Augmenting path)*: đường xen kẽ có 2 đầu mút đều chưa ghép ($∉ M$). Lật trạng thái cạnh dọc đường mở sẽ tăng $|M|$ lên 1.\n- **Cập nhật nhãn khi không tìm được đường mở (slide 27)**:\n\n![Công thức cập nhật nhãn thuật toán Hungary](../assets/img-ttud-w12-flow-s27.png)\n\nVới $S \\subseteq X$ và $T \\subseteq Y$ là tập đỉnh đã thăm trong quá trình tìm đường mở:\n$$\\Delta = \\min_{s \\in S,\\ y \\in Y \\setminus T} \\{ l(s) + l(y) - w(s, y) \\}$$\n$$l'(v) = \\begin{cases} l(v) - \\Delta & \\text{nếu } v \\in S \\\\ l(v) + \\Delta & \\text{nếu } v \\in T \\\\ l(v) & \\text{ngược lại} \\end{cases}$$\n- **Tính chất**: Mọi cạnh trong $M$ và cạnh nối $S \\to T$ giữ nguyên đẳng thức $l'(x) + l'(y) = w(x, y)$; đồng thời xuất hiện ít nhất 1 cạnh mới từ $S$ sang $Y \\setminus T$ được thêm vào $E_t$!\n- **Lưu ý quy đổi *(bổ sung tham khảo)***: Nếu bài yêu cầu tìm cặp ghép trọng số **nhỏ nhất**, đổi dấu trọng số $w' = -w$ (hoặc $M - w$). Độ phức tạp chuẩn: $O(n^3)$.\n",
+    "key_points": [
+      "**ID bài học**: `les-ttud-ch05b-flow`",
+      "**Nguồn**: `input-materials/thuat-toan-ung-dung/slide/week12-chap5-MaxFlow-max-matching-Hungarian.pdf` (38 slide)",
+      "**Tài nguyên slide đính kèm**: `img-ttud-w12-flow-s19.png`, `s24.png`, `s26.png`, `s27.png`, `s28.png`, `s32.png`, `s36.png`",
+      "**Phương pháp trích xuất**: `mixed` (text + visual read công thức trên slide 27)",
+      "**Lát cắt $(S, T)$**: phân hoạch $V = S \\sqcup T$ sao cho $s \\in S, t \\in T$.",
+      "**Bổ đề yếu**: Với mọi luồng $f$ và mọi lát cắt $(S, T)$: $\\text{val}(f) \\le \\text{Cap}(S, T)$.",
+      "**Định lý Max-Flow Min-Cut (Ford–Fulkerson, 1956, s11, s16)**: Ba mệnh đề sau tương đương:",
+      "**Ví dụ trong slide (s13–s15)**: Từ luồng ban đầu có cung `(s,4)=10`, `(s,2)=0`, `(4,3)=10`, `(2,3)=0`, `(2,5)=0`, `(3,t)=10`, `(5,t)=0` → tìm đường tăng `s -> 4 -> 3 -> 2 -> 5 -> t` dùng cung nghịch `(3,2)` với $c_f(P) = 4$ → tổng luồng tăng từ `10` lên **`14`**."
+    ],
+    "headings": [
+      {
+        "level": 2,
+        "text": "1. Luồng cực đại & Lát cắt cực tiểu (s6–s16)"
+      },
+      {
+        "level": 2,
+        "text": "2. Đồ thị tăng luồng (Residual Graph), Ford–Fulkerson & Edmonds–Karp (s12–s20)"
+      },
+      {
+        "level": 2,
+        "text": "3. Cặp ghép cực đại có trọng số trên đồ thị hai phía — Thuật toán Hungary (s22–s36)"
+      }
+    ],
+    "mermaid_diagrams": [],
+    "diagrams": [
+      "svg-ttud-maxflow-residual"
+    ],
+    "slide_errata": [
+      "(Lưu ý lỗi in ấn trong slide s9–s10: ghi nhầm $f(u,v)$ thay vì $c(u,v)$!)*",
+      "Với cung nghịch: $f(e) \\leftarrow f(e) - c_f(P)$ *(slide s17 ghi nhầm `f(eR) <- f(e) - b`)*."
+    ],
+    "source_refs": [
+      "input-materials/thuat-toan-ung-dung/slide/week12-chap5-MaxFlow-max-matching-Hungarian.pdf"
+    ],
+    "estimated_read_minutes": 5,
+    "file_path": "antigravity-knowledge/thuat-toan-ung-dung/lessons/ch05b-luong-cuc-dai-cap-ghep.md"
+  },
+  {
+    "id": "lesson-ttud-ch06-hinh-hoc",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch06",
+    "order": 10,
+    "slug": "ch06-hinh-hoc",
+    "title": "Chương 6: Thuật toán Hình học (Computational Geometry)",
+    "is_overview": false,
+    "summary": "$$(x_A - x_B)(y_A - y_C) = (x_A - x_C)(y_A - y_B)$$",
+    "content_md": "# Chương 6: Thuật toán Hình học (Computational Geometry)\n\n- **ID bài học**: `les-ttud-ch06-geo`\n- **Nguồn**: `input-materials/thuat-toan-ung-dung/slide/week13-chap6-geometry.pdf` (33 slide)\n- **Tài nguyên slide đính kèm**: `img-ttud-w13-geo-s16.png`, `img-ttud-w13-geo-s27.png`\n- **Phương pháp trích xuất**: `direct_text`\n\n---\n\n## 1. Các công thức hình học cơ bản (s5–s18)\n\n- **Vector**: $\\overrightarrow{AB} = (x_B - x_A,\\ y_B - y_A)$.\n- **3 điểm thẳng hàng** (tránh chia cho 0, s6):\n  $$(x_A - x_B)(y_A - y_C) = (x_A - x_C)(y_A - y_B)$$\n- **Tích vô hướng (Dot product, s7–s9)**:\n  $$\\overrightarrow{OA} \\cdot \\overrightarrow{OB} = x_a x_b + y_a y_b = |\\overrightarrow{OA}||\\overrightarrow{OB}|\\cos\\alpha$$\n  - $> 0$: góc nhọn ($A, B$ cùng phía so với đường vuông góc với $OA$).\n  - $= 0$: vuông góc.\n  - $< 0$: góc tù (khác phía).\n- **Tích có hướng (Cross product, s10–s12)**:\n  $$\\overrightarrow{OA} \\times \\overrightarrow{OB} = x_a y_b - y_a x_b = |\\overrightarrow{OA}||\\overrightarrow{OB}|\\sin\\alpha$$\n  - $> 0$: rẽ trái (**CCW** — ngược chiều kim đồng hồ).\n  - $= 0$: thẳng hàng.\n  - $< 0$: rẽ phải (**CW** — cùng chiều kim đồng hồ).\n  - $|\\overrightarrow{OA} \\times \\overrightarrow{OB}| = 2 \\cdot S_{\\triangle OAB}$.\n- **Phương trình đường thẳng qua $A, B$** ($ax + by + c = 0$, s13–s14):\n  $$a = y_A - y_B, \\qquad b = x_B - x_A, \\qquad c = x_A y_B - y_A x_B$$\n- **Khoảng cách từ điểm $P$ đến đường thẳng $l: ax+by+c=0$** (s15):\n  $$\\text{dist}(l, P) = \\frac{|ax_P + by_P + c|}{\\sqrt{a^2 + b^2}}$$\n- **Giao nhau của 2 đoạn thẳng $AB$ và $CD$** (s16):\n  $$(\\overrightarrow{AB} \\times \\overrightarrow{AC})(\\overrightarrow{AB} \\times \\overrightarrow{AD}) \\le 0 \\quad \\text{và} \\quad (\\overrightarrow{CD} \\times \\overrightarrow{CA})(\\overrightarrow{CD} \\times \\overrightarrow{CB}) \\le 0$$\n  *(Lưu ý trường hợp biên *(bổ sung)*: khi cả 4 điểm thẳng hàng, tích đều bằng 0 dù 2 đoạn có thể rời nhau → cần kiểm tra thêm bounding box giao nhau!)*\n- **Giao điểm 2 đường thẳng** $a_1x + b_1y + c_1 = 0$ và $a_2x + b_2y + c_2 = 0$ (s16–s17):\n  $$x_O = \\frac{c_2 b_1 - c_1 b_2}{a_1 b_2 - a_2 b_1}, \\qquad y_O = \\frac{c_1 a_2 - c_2 a_1}{a_1 b_2 - a_2 b_1}$$\n  *(Kiểm tra mẫu số $D = a_1 b_2 - a_2 b_1 \\ne 0$ để tránh chia cho 0 khi song song/trùng nhau!)*\n- **Diện tích đa giác đơn $P_0, P_1, \\dots, P_{n-1}$** (s18):\n  $$S = \\frac{1}{2} \\left| \\sum_{i=1}^{n-2} \\big(\\overrightarrow{P_0 P_i} \\times \\overrightarrow{P_0 P_{i+1}}\\big) \\right|$$\n\n---\n\n## 2. Tìm bao lồi — Graham Scan (P.08.13.05, s19–s25)\n\n- **Các bước**:\n  1. Tìm điểm thấp nhất (nếu bằng $y$ thì chọn $x$ nhỏ nhất), đặt làm `P[0]`.\n  2. Sắp xếp $P[1..n-1]$ theo góc cực tăng dần quanh `P[0]` bằng hàm `cmp`:\n     - So sánh `cp = cross_product(P[0], A, B)`. Nếu `cp == 0` (cùng tia) thì điểm gần `P[0]` hơn đứng trước.\n  3. Đưa `P[0]`, `P[1]` vào stack `C`.\n  4. Với mỗi `P[i]` ($i = 2..n-1$):\n     ```cpp\n     while (C.size() > 1 && ccw(C[C.size()-2], C[C.size()-1], P[i]) <= 0)\n         C.pop_back();\n     C.push_back(P[i]);\n     ```\n- **Độ phức tạp**: **$O(n \\log n)$** (chi phối bởi bước sắp xếp). Bộ nhớ $O(n)$.\n- **Lỗi thường gặp**: Tràn số khi nhân tọa độ — luôn ép `1LL * xa * yb` (`long long`)!\n- **Lưu ý nhỏ trong slide s20**: Câu cuối ghi *\"cùng chiều kim đồng hồ\"* — thực tế với `ccw <= 0` bị pop, thứ tự đỉnh `C[0], C[1], ...` trong `vector` đi **ngược chiều kim đồng hồ (CCW)** (khi pop ngược từ stack mới ra CW).\n\n---\n\n## 3. Kiểm tra điểm nằm trong đa giác lồi (P.08.13.06, s26–s32)\n\n- **Điều kiện**: Đa giác lồi $P[0], \\dots, P[n-1]$ sắp theo thứ tự CCW (hoặc CW).\n- **Ý tưởng chặt nhị phân $O(\\log n)$ mỗi truy vấn (s27–s29)**:\n  1. Kiểm tra $T$ có nằm trong góc $\\angle P[1] P[0] P[n-1]$ không:\n     - `same_side(P[0], P[1], P[n-1], T)` và `same_side(P[0], P[n-1], P[1], T)`.\n  2. Binary search tìm $l \\in [1, n-2]$ ($r = l+1$) sao cho $T$ nằm trong rẻ quạt tam giác $\\triangle P[0] P[l] P[r]$:\n     - `if (same_side(P[0], P[mid], P[last], T)) l = mid; else r = mid;`\n  3. Kiểm tra $T$ nằm cùng phía với $P[0]$ đối với cạnh $P[l] P[r]$: `same_side(P[l], P[r], P[0], T)`.\n- **Độ phức tạp**: Xây bao lồi $O(n \\log n)$, mỗi truy vấn điểm **$O(\\log n)$**.\n- **Lưu ý**: Đề bài P.08.13.06 hỏi thêm *\"tập $P_1..P_n$ có tạo thành đa giác lồi không\"* — cần kiểm tra `C.size() == n` (và không có 3 điểm thẳng hàng dư nếu yêu cầu lồi chặt).\n",
+    "key_points": [
+      "**ID bài học**: `les-ttud-ch06-geo`",
+      "**Nguồn**: `input-materials/thuat-toan-ung-dung/slide/week13-chap6-geometry.pdf` (33 slide)",
+      "**Tài nguyên slide đính kèm**: `img-ttud-w13-geo-s16.png`, `img-ttud-w13-geo-s27.png`",
+      "**Phương pháp trích xuất**: `direct_text`",
+      "**Vector**: $\\overrightarrow{AB} = (x_B - x_A,\\ y_B - y_A)$.",
+      "**Tích vô hướng (Dot product, s7–s9)**:",
+      "**Tích có hướng (Cross product, s10–s12)**:",
+      "**Các bước**:"
+    ],
+    "headings": [
+      {
+        "level": 2,
+        "text": "1. Các công thức hình học cơ bản (s5–s18)"
+      },
+      {
+        "level": 2,
+        "text": "2. Tìm bao lồi — Graham Scan (P.08.13.05, s19–s25)"
+      },
+      {
+        "level": 2,
+        "text": "3. Kiểm tra điểm nằm trong đa giác lồi (P.08.13.06, s26–s32)"
+      }
+    ],
+    "mermaid_diagrams": [],
+    "diagrams": [
+      "svg-ttud-convex-hull-ccw",
+      "svg-ttud-point-in-convex"
+    ],
+    "slide_errata": [],
+    "source_refs": [
+      "input-materials/thuat-toan-ung-dung/slide/week13-chap6-geometry.pdf"
+    ],
+    "estimated_read_minutes": 4,
+    "file_path": "antigravity-knowledge/thuat-toan-ung-dung/lessons/ch06-hinh-hoc.md"
+  },
+  {
+    "id": "lesson-ttud-ch07-xu-ly-xau",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch07",
+    "order": 11,
+    "slug": "ch07-xu-ly-xau",
+    "title": "Chương 7: Thuật toán Xử lý xâu (String Matching)",
+    "is_overview": false,
+    "summary": "$$s \\leftarrow s + \\max\\{j - \\text{last}[x],\\ 1\\}$$",
+    "content_md": "# Chương 7: Thuật toán Xử lý xâu (String Matching)\n\n- **ID bài học**: `les-ttud-ch07-string`\n- **Nguồn**: `input-materials/thuat-toan-ung-dung/slide/week14-chap7-string-algorithms.pdf` (48 slide)\n- **Phương pháp trích xuất**: `direct_text`\n\n---\n\n## 1. So sánh 3 thuật toán so khớp mẫu $P$ (độ dài $M$) trong văn bản $T$ (độ dài $N$)\n\n| Thuật toán | Hướng đối sánh | Tiền xử lý | Độ phức tạp tìm kiếm | Bộ nhớ |\n| --- | --- | --- | --- | --- |\n| **Boyer–Moore** (bad-char) | Phải → trái | `last[c]` — $O(M + |\\Sigma|)$ | Thực tế rất nhanh; xấu nhất $O(NM)$ | $O(|\\Sigma|)$ |\n| **Rabin–Karp** | Băm trượt (*rolling hash*) | Hash $P, T[0..M-1]$ — $O(M)$ | TB $O(N + M)$; xấu nhất $O(NM)$ | $O(1)$ |\n| **KMP** | Trái → phải | Mảng $\\pi[1..M]$ — $O(M)$ | **Luôn đảm bảo $O(N + M)$** | $O(M)$ |\n\n---\n\n## 2. Thuật toán Boyer–Moore (s5–s15)\n\n- **Ý tưởng**: Trượt mẫu $P$ từ trái sang phải, nhưng **đối sánh từ phải sang trái** (`j = M-1` về `0`).\n- **Tiền xử lý**: `last[x]` = vị trí **bên phải nhất** của ký tự `x` trong $P$ (hoặc **`-1`** nếu `x` không xuất hiện trong $P$).\n- **Quy tắc dịch khi không khớp tại vị trí `j`** với ký tự tồi `x = T[s + j]`:\n  $$s \\leftarrow s + \\max\\{j - \\text{last}[x],\\ 1\\}$$\n- **Ví dụ trong slide (s8)**: $P = \\text{\"acba\"}$ (chỉ số 1-based trong slide: `last[a]=4, last[b]=3, last[c]=2`).\n- **Lỗi in ấn trong slide gốc (s15)**:\n  - `computeLast` khởi tạo `last[c] = 0` và kiểm tra `if last[p[i]] == 0` → không phân biệt được ký tự nằm ở **chỉ số 0** với ký tự **không có trong $P$**! **Đúng phải khởi tạo `last[c] = -1`** và kiểm tra `if last[p[i]] == -1`.\n  - Vòng lặp `for i = k-1 downto i >= 0` (cú pháp đúng: `for i = k-1 downto 0`).\n\n---\n\n## 3. Thuật toán Rabin–Karp (s16–s18)\n\n- **Ý tưởng**: Chuyển xâu thành số nguyên hệ cơ số $d$ (ví dụ $d = 256$) lấy đồng dư modulo $Q$ (số nguyên tố lớn để giảm va chạm).\n  $$p = \\big(P[1] d^{M-1} + P[2] d^{M-2} + \\dots + P[M] d^0\\big) \\bmod Q$$\n- **Rolling hash (lược đồ Horner)**:\n  $$T_{s+1} = \\Big((T_s - T[s+1] \\cdot d^{M-1}) \\cdot d + T[s+M+1]\\Big) \\bmod Q$$\n- **Xử lý va chạm hash**:\n  - `codeP != codeT` $\\implies$ chắc chắn khác nhau (bỏ qua ngay trong $O(1)$).\n  - `codeP == codeT` $\\implies$ **bắt buộc đối sánh từng ký tự** để loại trừ *spurious hit* (va chạm giả).\n- **Lỗi thường gặp / lưu ý trong slide s18**:\n  - Tính `e = d^(M-1) % Q` (nếu không lấy `% Q` ngay trong vòng lặp sẽ tràn số!).\n  - Trong C++, phép `(codeT - t) % Q` có thể ra **số âm** → luôn viết **`((codeT - t) % Q + Q) % Q`**.\n  - Khi `s == N - M`, truy cập `T[s + M]` bị vượt biên chuỗi → chỉ cập nhật `codeT` khi `s < N - M`.\n\n---\n\n## 4. Thuật toán Knuth–Morris–Pratt — KMP (s19–s47)\n\n- **Định nghĩa hàm tiền tố $\\pi[q]$** (1-based, s21): độ dài của **tiền tố dài nhất cũng đồng thời là hậu tố ngặt** (*proper prefix = suffix*) của $P[1..q]$.\n- **Ví dụ trong slide (s21)**: `P = \"abababca\"`\n  | $q$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |\n  | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n  | $P[q]$ | `a` | `b` | `a` | `b` | `a` | `b` | `c` | `a` |\n  | $\\pi[q]$ | `0` | `0` | `1` | `2` | `3` | `4` | `0` | `1` |\n- **Mã giả (s22–s23)**:\n  ```text\n  computePI(P):\n      pi[1] = 0; k = 0;\n      for q = 2 to M do {\n          while k > 0 && P[k+1] != P[q] do k = pi[k];\n          if P[k+1] == P[q] then k = k + 1;\n          pi[q] = k;\n      }\n\n  kmp(P, T):\n      q = 0;\n      for i = 1 to N do {\n          while q > 0 && P[q+1] != T[i] do q = pi[q];\n          if P[q+1] == T[i] then q = q + 1;\n          if q == M then {\n              output(i - M + 1);\n              q = pi[q]; // tiếp tục tìm các lần xuất hiện chồng lấn!\n          }\n      }\n  ```\n- **Chứng minh độ phức tạp $O(N + M)$**: Biến `k` (trong `computePI`) và `q` (trong `kmp`) chỉ tăng tối đa 1 ở mỗi vòng `for`, và mỗi bước lặp `while` giảm chúng ít nhất 1 nhưng luôn $\\ge 0$ → tổng số bước `while` không vượt quá $M$ (tiền xử lý) và $N$ (tìm kiếm).\n- **Trường hợp đặc biệt**: Sau khi tìm thấy `q == M`, gán **`q = pi[q]`** (KHÔNG gán `q = 0`!) để không bỏ sót các mẫu chồng lấn (ví dụ tìm `\"aa\"` trong `\"aaa\"` phải ra 2 lần!).\n",
+    "key_points": [
+      "**ID bài học**: `les-ttud-ch07-string`",
+      "**Nguồn**: `input-materials/thuat-toan-ung-dung/slide/week14-chap7-string-algorithms.pdf` (48 slide)",
+      "**Phương pháp trích xuất**: `direct_text`",
+      "**Ý tưởng**: Trượt mẫu $P$ từ trái sang phải, nhưng **đối sánh từ phải sang trái** (`j = M-1` về `0`).",
+      "**Tiền xử lý**: `last[x]` = vị trí **bên phải nhất** của ký tự `x` trong $P$ (hoặc **`-1`** nếu `x` không xuất hiện trong $P$).",
+      "**Ví dụ trong slide (s8)**: $P = \\text{\"acba\"}$ (chỉ số 1-based trong slide: `last[a]=4, last[b]=3, last[c]=2`).",
+      "**Lỗi in ấn trong slide gốc (s15)**:",
+      "**Ý tưởng**: Chuyển xâu thành số nguyên hệ cơ số $d$ (ví dụ $d = 256$) lấy đồng dư modulo $Q$ (số nguyên tố lớn để giảm va chạm)."
+    ],
+    "headings": [
+      {
+        "level": 2,
+        "text": "1. So sánh 3 thuật toán so khớp mẫu $P$ (độ dài $M$) trong văn bản $T$ (độ dài $N$)"
+      },
+      {
+        "level": 2,
+        "text": "2. Thuật toán Boyer–Moore (s5–s15)"
+      },
+      {
+        "level": 2,
+        "text": "3. Thuật toán Rabin–Karp (s16–s18)"
+      },
+      {
+        "level": 2,
+        "text": "4. Thuật toán Knuth–Morris–Pratt — KMP (s19–s47)"
+      }
+    ],
+    "mermaid_diagrams": [],
+    "diagrams": [],
+    "slide_errata": [],
+    "source_refs": [
+      "input-materials/thuat-toan-ung-dung/slide/week14-chap7-string-algorithms.pdf"
+    ],
+    "estimated_read_minutes": 5,
+    "file_path": "antigravity-knowledge/thuat-toan-ung-dung/lessons/ch07-xu-ly-xau.md"
+  },
+  {
+    "id": "lesson-ttud-ch08-np-day-du",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch08",
+    "order": 12,
+    "slug": "ch08-np-day-du",
+    "title": "Chương 8: Lý thuyết NP-đầy đủ & NP-khó",
+    "is_overview": false,
+    "summary": "$$(PD):\\ \\text{\"Cho } k, \\text{ có tồn tại } u \\in D \\text{ sao cho } f(u) \\ge k?\\text{\"}$$",
+    "content_md": "# Chương 8: Lý thuyết NP-đầy đủ & NP-khó\n\n- **ID bài học**: `les-ttud-ch08-npc`\n- **Nguồn**: `input-materials/thuat-toan-ung-dung/slide/week15-chap8-np-complete_trungbq.pdf` (36 slide)\n- **Tài nguyên slide đính kèm**: `img-ttud-w15-npc-s11.png`, `s25.png`, `s27.png`, `s28.png`\n- **Phương pháp trích xuất**: `direct_text`\n\n---\n\n## 1. Các lớp bài toán P, NP, NP-Complete, NP-Hard (s5–s12, s24–s25)\n\n| Lớp | Định nghĩa | Ví dụ trong slide |\n| --- | --- | --- |\n| **P** | Giải được trong thời gian đa thức $O(n^c)$ | Kiểm tra liên thông đồ thị $O(n^2)$; nhân dãy ma trận $O(n^3)$ |\n| **NP** | **Kiểm chứng** được một lời giải ứng viên trong thời gian đa thức | Chu trình Hamilton (HAM-CYCLE), TSP quyết định, Partition |\n| **NP-Complete (NPC)** | (1) Thuộc **NP** VÀ (2) Mọi bài toán trong NP đều **quy dẫn đa thức** được về nó | CIRCUIT-SAT (Cook, 1971), TSP (dạng quyết định), HAM-CYCLE |\n| **NP-Hard (NP-khó)** | Chỉ cần thỏa điều kiện (2): mọi bài toán trong NP đều quy dẫn được về nó (không bắt buộc thuộc NP) | TSP (dạng tối ưu), các bài tối ưu tổ hợp tổng quát |\n\n- **Quan hệ chắc chắn (s10)**: $P \\subseteq NP$ và $NPC \\subseteq NP$.\n- **Bài toán mở lớn nhất KHMT**: $P = NP$ hay $P \\ne NP$? *(Đa số giới nghiên cứu tin $P \\ne NP$, tức $P \\cap NPC = \\emptyset$, nhưng chưa chứng minh được!)*\n- **Ý nghĩa thực tiễn (s12)**: Khi chứng minh được bài toán là NP-đầy đủ/NP-khó → không tốn công tìm thuật toán đa thức tổng quát; chuyển sang thuật toán chính xác cỡ nhỏ, xấp xỉ, heuristic/metaheuristic, hoặc giải các trường hợp đặc biệt.\n\n---\n\n## 2. Bài toán quyết định (PD) & Bài toán tối ưu (PO) (s14–s18)\n\n- Lớp NPC **chỉ chứa các bài toán quyết định** (trả lời `YES`/`NO`).\n- Với bài tối ưu $PO: \\max\\{f(x) : x \\in D\\}$, dạng quyết định tương ứng là:\n  $$(PD):\\ \\text{\"Cho } k, \\text{ có tồn tại } u \\in D \\text{ sao cho } f(u) \\ge k?\\text{\"}$$\n- **Mối liên hệ bằng tìm kiếm nhị phân (s17–s18)**: Nếu $f$ nguyên trên $[\\alpha_0, \\beta_0]$ và giải được $(PD)$ trong $O(n^c)$, thì giải được $(PO)$ trong:\n  $$O\\big(\\log(\\beta_0 - \\alpha_0) \\cdot n^c\\big)$$\n  *(Ví dụ: Tập độc lập cực đại có $\\alpha_0 = 1, \\beta_0 = n \\implies \\le 1 + \\log n$ lần gọi bài toán quyết định.)*\n\n---\n\n## 3. Phép quy dẫn đa thức ($A \\prec B$) & Sơ đồ chứng minh NPC (s20–s32)\n\n- **Định nghĩa**: $A \\prec B$ nếu tồn tại thuật toán đa thức $R$ biến đầu vào $x$ của $A$ thành $R(x)$ của $B$ sao cho:\n  $$x \\text{ là } \\text{YES}(A) \\iff R(x) \\text{ là } \\text{YES}(B)$$\n- **Ý nghĩa**: $A$ không khó hơn $B$ ($B$ khó ít nhất bằng $A$). **Tính bắc cầu**: $C \\prec A$ và $A \\prec B \\implies C \\prec B$.\n- **Lỗi sai kinh điển khi chứng minh NPC**: Quy dẫn **NGƯỢC CHIỀU**! Để chứng minh $L$ là NPC, phải quy dẫn **từ bài NPC đã biết $L'$ sang bài cần chứng minh $L$** ($L' \\prec L$), KHÔNG phải $L \\prec L'$!\n- **4 bước chuẩn chứng minh $L$ là NP-đầy đủ (s26)**:\n  1. Chứng minh $L \\in NP$ (viết bộ kiểm chứng đa thức).\n  2. Chọn bài toán $L' \\in NPC$ đã biết.\n  3. Xây dựng phép biến đổi $R$ chạy trong thời gian đa thức: $x \\mapsto R(x)$.\n  4. Chứng minh 2 chiều: $x \\in \\text{YES}(L') \\iff R(x) \\in \\text{YES}(L)$.\n\n### Ví dụ kinh điển trong slide: $\\text{HAM-CYCLE} \\prec \\text{TSP (quyết định)}$ (s31–s32)\n- Cho đồ thị vô hướng $G = (V, E)$ của `HAM-CYCLE`, xây đồ thị đầy đủ $G' = (V, E', c)$ và đặt $k = 0$:\n  - **$c(u, v) = 0$ nếu $(u, v) \\in E$**\n  - **$c(u, v) = 1$ nếu $(u, v) \\notin E$**\n- Khi đó $G$ có chu trình Hamilton $\\iff$ $G'$ có chu trình TSP đi qua mọi đỉnh với tổng chi phí $\\le 0$.\n\n> [!WARNING]\n> **Lỗi in ấn trong slide gốc (W15 s32)**: Slide ghi ngược `c(u,v) = 1` nếu `(u,v) ∈ E` và `0` nếu `(u,v) ∉ E` trong khi đặt `k = 0`! Đúng phải là `0` cho cạnh thuộc `E` và `1` cho cạnh không thuộc `E` (hoặc đặt `k = |V|` nếu cạnh thuộc `E` có chi phí 1 và cạnh không thuộc `E` có chi phí 2).\n\n---\n\n## 4. Các hướng tiếp cận giải bài toán NP-đầy đủ / NP-khó (s34–s35)\n\n- **Chính xác (Exact / Complete)**: Quay lui, Nhánh cận, Chia để trị, Quy hoạch động, Quy hoạch nguyên tuyến tính (ILP), Quy hoạch ràng buộc (CP), Sinh cột (Column Generation / Branch-and-Price).\n- **Gần đúng (Incomplete)**: Tham lam, Thuật toán xấp xỉ (Approximation), Heuristic / Metaheuristic (Local Search, Tabu Search, Genetic Algorithm, Simulated Annealing, PSO, ACO), Học tăng cường (RL), Học sâu (DL).\n",
+    "key_points": [
+      "**ID bài học**: `les-ttud-ch08-npc`",
+      "**Nguồn**: `input-materials/thuat-toan-ung-dung/slide/week15-chap8-np-complete_trungbq.pdf` (36 slide)",
+      "**Tài nguyên slide đính kèm**: `img-ttud-w15-npc-s11.png`, `s25.png`, `s27.png`, `s28.png`",
+      "**Phương pháp trích xuất**: `direct_text`",
+      "**Quan hệ chắc chắn (s10)**: $P \\subseteq NP$ và $NPC \\subseteq NP$.",
+      "**Bài toán mở lớn nhất KHMT**: $P = NP$ hay $P \\ne NP$? *(Đa số giới nghiên cứu tin $P \\ne NP$, tức $P \\cap NPC = \\emptyset$, nhưng chưa chứng minh được!)*",
+      "**Ý nghĩa thực tiễn (s12)**: Khi chứng minh được bài toán là NP-đầy đủ/NP-khó → không tốn công tìm thuật toán đa thức tổng quát; chuyển sang thuật toán chính xác cỡ nhỏ, xấp xỉ, heuristic/metaheuristic, hoặc giải các trường hợp đặc biệt.",
+      "**Mối liên hệ bằng tìm kiếm nhị phân (s17–s18)**: Nếu $f$ nguyên trên $[\\alpha_0, \\beta_0]$ và giải được $(PD)$ trong $O(n^c)$, thì giải được $(PO)$ trong:"
+    ],
+    "headings": [
+      {
+        "level": 2,
+        "text": "1. Các lớp bài toán P, NP, NP-Complete, NP-Hard (s5–s12, s24–s25)"
+      },
+      {
+        "level": 2,
+        "text": "2. Bài toán quyết định (PD) & Bài toán tối ưu (PO) (s14–s18)"
+      },
+      {
+        "level": 2,
+        "text": "3. Phép quy dẫn đa thức ($A \\prec B$) & Sơ đồ chứng minh NPC (s20–s32)"
+      },
+      {
+        "level": 3,
+        "text": "Ví dụ kinh điển trong slide: $\\text{HAM-CYCLE} \\prec \\text{TSP (quyết định)}$ (s31–s32)"
+      },
+      {
+        "level": 2,
+        "text": "4. Các hướng tiếp cận giải bài toán NP-đầy đủ / NP-khó (s34–s35)"
+      }
+    ],
+    "mermaid_diagrams": [],
+    "diagrams": [
+      "svg-ttud-p-np-npc"
+    ],
+    "slide_errata": [],
+    "source_refs": [
+      "input-materials/thuat-toan-ung-dung/slide/week15-chap8-np-complete_trungbq.pdf"
+    ],
+    "estimated_read_minutes": 5,
+    "file_path": "antigravity-knowledge/thuat-toan-ung-dung/lessons/ch08-np-day-du.md"
+  },
+  {
+    "id": "lesson-tthcm-00-tong-quan",
+    "subject_id": "tthcm",
+    "chapter_id": null,
+    "order": 1,
+    "slug": "00-tong-quan",
+    "title": "Tổng quan môn học: Tư tưởng Hồ Chí Minh",
+    "is_overview": true,
+    "summary": "flowchart TD C2[\"Chương 2: Cơ sở lý luận\\n(Câu 1)\"] --> C3[\"Chương 3: Cách mạng giải phóng dân tộc\\n(Câu 2, 3)\"] C2 --> C4[\"Chương 4: Nguyên tắc hoạt động của Đảng & Nhà nước pháp quyền\\n(Câu 4, 5, 6, 7)\"] C3 --> C5[\"Chương 5: Đại đoàn kết dân tộc\\n(Câu 8, 9)\"]",
+    "content_md": "# Tổng quan môn học: Tư tưởng Hồ Chí Minh\n\n- **Mã môn trong KB**: `tthcm`\n- **Ngày thi (theo lịch thi)**: **10/01/2027** (CN) — ưu tiên Thấp, ôn đề cương ngày 09/01 và tối 09/01.\n- **Hình thức thi dự kiến**: Tự luận toàn phần (theo tên thư mục nguồn `thi full tự luận`; *lưu ý: không được ghi xác nhận chính thức trong file lịch thi*).\n- **Tài liệu nguồn**: `input-materials/tu-tuong-ho-chi-minh/thi full tự luận/Tư_tưởng_Hồ_Chí_Minh.pdf` (14 trang, CLB Hỗ Trợ Học Tập — Hỗ trợ Sinh viên Bách Khoa).\n- **Phạm vi tài liệu**: 5 chương (**Chương 2 đến Chương 6**), **11 câu hỏi tự luận trọng tâm**. *(Lưu ý: Chương 1 không có trong tài liệu nguồn.)*\n\n## 1. Bản đồ kiến thức & liên kết giữa các chương\n\n```mermaid\nflowchart TD\n    C2[\"Chương 2: Cơ sở lý luận\\n(Câu 1)\"] --> C3[\"Chương 3: Cách mạng giải phóng dân tộc\\n(Câu 2, 3)\"]\n    C2 --> C4[\"Chương 4: Nguyên tắc hoạt động của Đảng & Nhà nước pháp quyền\\n(Câu 4, 5, 6, 7)\"]\n    C3 --> C5[\"Chương 5: Đại đoàn kết dân tộc\\n(Câu 8, 9)\"]\n    C2 --> C6[\"Chương 6: Đạo đức & Văn hóa\\n(Câu 10, 11)\"]\n    C4 --> C5\n    C5 --> C6\n```\n\n*(Ghi chú: Sơ đồ trên có nguồn gốc `origin: \"generated_supplement\"`, tổng hợp logic liên hệ từ nội dung tài liệu nguồn.)*\n\n| Chương | Câu | Chủ đề trọng tâm | Trang nguồn | Bài học |\n| --- | --- | --- | --- | --- |\n| Chương 2 | Câu 1 | Cơ sở lý luận hình thành tư tưởng Hồ Chí Minh | tr. 2–4 | [ch02-co-so-ly-luan.md](ch02-co-so-ly-luan.md) |\n| Chương 3 | Câu 2 | CMGPDT muốn thắng lợi phải đi theo con đường CM vô sản | tr. 5–6 | [ch03-cach-mang-giai-phong-dan-toc.md](ch03-cach-mang-giai-phong-dan-toc.md) |\n| Chương 3 | Câu 3 | CMGPDT phải dựa trên đại đoàn kết toàn dân tộc, lấy công – nông làm nền tảng | tr. 6 | [ch03-cach-mang-giai-phong-dan-toc.md](ch03-cach-mang-giai-phong-dan-toc.md) |\n| Chương 4 | Câu 4 | Nguyên tắc tập trung dân chủ | tr. 7 | [ch04-dang-va-nha-nuoc.md](ch04-dang-va-nha-nuoc.md) |\n| Chương 4 | Câu 5 | Nguyên tắc tự phê bình và phê bình | tr. 7–8 | [ch04-dang-va-nha-nuoc.md](ch04-dang-va-nha-nuoc.md) |\n| Chương 4 | Câu 6 | Đảng phải liên hệ mật thiết với nhân dân | tr. 8 | [ch04-dang-va-nha-nuoc.md](ch04-dang-va-nha-nuoc.md) |\n| Chương 4 | Câu 7 | Nhà nước pháp quyền (hợp hiến hợp pháp, thượng tôn pháp luật, nhân nghĩa) | tr. 8–9 | [ch04-dang-va-nha-nuoc.md](ch04-dang-va-nha-nuoc.md) |\n| Chương 5 | Câu 8 | Lực lượng của khối đại đoàn kết dân tộc | tr. 10 | [ch05-dai-doan-ket-dan-toc.md](ch05-dai-doan-ket-dan-toc.md) |\n| Chương 5 | Câu 9 | Phương thức xây dựng khối đại đoàn kết dân tộc | tr. 11 | [ch05-dai-doan-ket-dan-toc.md](ch05-dai-doan-ket-dan-toc.md) |\n| Chương 6 | Câu 10 | Các chuẩn mực đạo đức cách mạng | tr. 12–13 | [ch06-dao-duc-va-van-hoa.md](ch06-dao-duc-va-van-hoa.md) |\n| Chương 6 | Câu 11 | Nhận thức chung về văn hóa & quan hệ với chính trị, kinh tế, xã hội | tr. 13–14 | [ch06-dao-duc-va-van-hoa.md](ch06-dao-duc-va-van-hoa.md) |\n\n## 2. Mốc thời gian & trích dẫn \"ăn điểm\" cần ghi nhớ nhanh\n\n### Mốc lịch sử quan trọng trong tài liệu\n- **1905**: Tìm hiểu khẩu hiệu Đại Cách mạng Pháp (1789): *Tự do – Bình đẳng – Bác ái* tại trường tiểu học Pháp – bản xứ ở Vinh.\n- **1911–1920**: Khảo sát cách mạng tư sản Anh, Mỹ, Pháp; đọc Tuyên ngôn Độc lập Mỹ (1776), Tuyên ngôn Nhân quyền và Dân quyền Pháp (1791).\n- **1917**: Cách mạng Tháng Mười Nga — bước ngoặt mở ra thời đại cách mạng chống đế quốc, giải phóng dân tộc.\n- **1919**: Bản *Yêu sách của nhân dân An Nam* đòi cải cách pháp lý ở Đông Dương.\n- **7/1920**: Tiếp cận *Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa* của V.I. Lênin → tìm thấy con đường cứu nước đúng đắn.\n- **1924**: Xác định khởi nghĩa vũ trang Đông Dương phải mang tính chất khởi nghĩa quần chúng.\n- **8/1943**: Định nghĩa văn hóa theo nghĩa rộng (trong nhà tù Tưởng Giới Thạch).\n- **3/9/1945**: Phiên họp đầu tiên Chính phủ lâm thời — đề nghị sớm tổ chức Tổng tuyển cử phổ thông đầu phiếu.\n- **6/1/1946**: Tổng tuyển cử đầu tiên.\n- **2/3/1946**: Kỳ họp đầu tiên Quốc hội khóa I bầu Hồ Chí Minh làm Chủ tịch Chính phủ liên hiệp đầu tiên.\n- **1946 & 1959**: Hai bản Hiến pháp do Hồ Chí Minh lãnh đạo soạn thảo.\n\n### Trích dẫn cốt lõi nên dùng khi viết tự luận\n- *\"Trong bầu trời không có gì quý bằng nhân dân. Trong thế giới không có gì mạnh bằng lực lượng đoàn kết của nhân dân.\"* (Câu 1)\n- *\"Dễ trăm lần không dân cũng chịu, khó vạn lần dân liệu cũng xong.\"* (Câu 1)\n- *\"Bây giờ học thuyết nhiều, chủ nghĩa nhiều, nhưng chủ nghĩa chân chính nhất, chắc chắn nhất, cách mạng nhất là chủ nghĩa Lênin.\"* (Câu 1)\n- *\"Cách mạng là việc chung của cả dân chúng chứ không phải việc một hai người.\"* (Câu 3)\n- *\"Một đảng mà giấu giếm khuyết điểm của mình là một Đảng hỏng...\"* (Câu 5)\n- *\"Tiên trách kỷ, hậu trách nhân\"*; *\"Phê bình việc làm chứ không phê bình người\"* (Câu 5)\n- *\"Đảng Cộng sản Việt Nam không phải trên trời sa xuống. Nó ở trong xã hội mà ra.\"* (Câu 6)\n- *\"Phụng công, thủ pháp, chí công vô tư\"* (Câu 7)\n- *\"Đoàn kết, đoàn kết, đại đoàn kết – Thành công, thành công, đại thành công.\"* (Câu 9)\n- *\"Thiếu một đức, thì không thành người\"* (về Cần, Kiệm, Liêm, Chính — Câu 10)\n- *\"Có thực mới vực được đạo\"* (kinh tế – văn hóa); *\"Xã hội thế nào văn hóa thế ấy\"* (xã hội – văn hóa) (Câu 11)\n\n## 3. Lưu ý về tính toàn vẹn nội dung\n- Toàn bộ nội dung lý thuyết và luận điểm được trích xuất trực tiếp từ `Tư_tưởng_Hồ_Chí_Minh.pdf` (chỉ chuẩn hóa một số lỗi khoảng trắng font như `cơ sởlý luận` → `cơ sở lý luận`).\n- Câu hỏi tự luận gốc được lưu đầy đủ kèm dàn ý trong [question-bank.json](../questions/question-bank.json).\n",
+    "key_points": [
+      "Toàn bộ nội dung lý thuyết và luận điểm được trích xuất trực tiếp từ `Tư_tưởng_Hồ_Chí_Minh.pdf` (chỉ chuẩn hóa một số lỗi khoảng trắng font như `cơ sởlý luận` → `cơ sở lý luận`).",
+      "Câu hỏi tự luận gốc được lưu đầy đủ kèm dàn ý trong [question-bank.json](../questions/question-bank.json)."
+    ],
+    "headings": [
+      {
+        "level": 2,
+        "text": "1. Bản đồ kiến thức & liên kết giữa các chương"
+      },
+      {
+        "level": 2,
+        "text": "2. Mốc thời gian & trích dẫn \"ăn điểm\" cần ghi nhớ nhanh"
+      },
+      {
+        "level": 3,
+        "text": "Mốc lịch sử quan trọng trong tài liệu"
+      },
+      {
+        "level": 3,
+        "text": "Trích dẫn cốt lõi nên dùng khi viết tự luận"
+      },
+      {
+        "level": 2,
+        "text": "3. Lưu ý về tính toàn vẹn nội dung"
+      }
+    ],
+    "mermaid_diagrams": [
+      "flowchart TD\n    C2[\"Chương 2: Cơ sở lý luận\\n(Câu 1)\"] --> C3[\"Chương 3: Cách mạng giải phóng dân tộc\\n(Câu 2, 3)\"]\n    C2 --> C4[\"Chương 4: Nguyên tắc hoạt động của Đảng & Nhà nước pháp quyền\\n(Câu 4, 5, 6, 7)\"]\n    C3 --> C5[\"Chương 5: Đại đoàn kết dân tộc\\n(Câu 8, 9)\"]\n    C2 --> C6[\"Chương 6: Đạo đức & Văn hóa\\n(Câu 10, 11)\"]\n    C4 --> C5\n    C5 --> C6"
+    ],
+    "diagrams": [],
+    "slide_errata": [],
+    "source_refs": [
+      "input-materials/tu-tuong-ho-chi-minh/thi full tự luận/Tư_tưởng_Hồ_Chí_Minh.pdf"
+    ],
+    "estimated_read_minutes": 6,
+    "file_path": "antigravity-knowledge/tu-tuong-ho-chi-minh/lessons/00-tong-quan.md"
+  },
+  {
+    "id": "lesson-tthcm-ch02-co-so-ly-luan",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch02",
+    "order": 2,
+    "slug": "ch02-co-so-ly-luan",
+    "title": "Chương 2: Cơ sở lý luận hình thành tư tưởng Hồ Chí Minh",
+    "is_overview": false,
+    "summary": "Cơ sở lý luận hình thành tư tưởng Hồ Chí Minh gồm 3 nguồn chính: 1. Các truyền thống văn hóa tốt đẹp của dân tộc Việt Nam. 2. Tinh hoa văn hóa nhân loại (phương Đông và phương Tây). 3. **Chủ nghĩa Mác – Lênin** *(cơ sở lý luận quyết định bước phát triển mới về chất)*.",
+    "content_md": "# Chương 2: Cơ sở lý luận hình thành tư tưởng Hồ Chí Minh\n\n- **ID bài học**: `les-tthcm-ch02`\n- **Nguồn**: `input-materials/tu-tuong-ho-chi-minh/thi full tự luận/Tư_tưởng_Hồ_Chí_Minh.pdf`, trang **2–4**\n- **Phương pháp trích xuất**: `direct_text` (chuẩn hóa khoảng trắng tiếng Việt)\n- **Câu hỏi tự luận liên quan**: `q-tthcm-essay-001`\n\n---\n\n## Câu 1: Cơ sở lý luận hình thành tư tưởng Hồ Chí Minh\n\nCơ sở lý luận hình thành tư tưởng Hồ Chí Minh gồm 3 nguồn chính:\n1. Các truyền thống văn hóa tốt đẹp của dân tộc Việt Nam.\n2. Tinh hoa văn hóa nhân loại (phương Đông và phương Tây).\n3. **Chủ nghĩa Mác – Lênin** *(cơ sở lý luận quyết định bước phát triển mới về chất)*.\n\n### a) Các truyền thống văn hóa tốt đẹp của dân tộc\n\n- **Chủ nghĩa yêu nước và ý chí bất khuất đấu tranh dựng nước, giữ nước**:\n  - Giá trị đứng đầu, xuyên suốt, cốt lõi; động lực mạnh mẽ nhất giúp dân tộc vượt qua thiên tai, địch họa.\n  - Yêu nước gắn liền với yêu dân; ý thức trách nhiệm đối với vận mệnh quốc gia, dân tộc.\n  - Sự kế thừa của Hồ Chí Minh: hun đúc lòng yêu nước nồng nàn, chí lớn ra đi tìm đường cứu nước; khơi dậy sức mạnh chủ nghĩa yêu nước chân chính thành lực lượng vật chất to lớn.\n- **Truyền thống đoàn kết, nhân nghĩa, tương thân tương ái**:\n  - Hình thành cùng quá trình dựng nước, cố kết cộng đồng để chinh phục thiên nhiên và chống ngoại xâm.\n  - Sự kế thừa: nâng tầm thành chiến lược đại đoàn kết toàn dân tộc gắn với đoàn kết quốc tế; kết hợp nhân ái, khoan dung trong cộng đồng và hòa hiếu với các dân tộc lân bang.\n- **Truyền thống cần cù, dũng cảm, sáng tạo trong lao động và chiến đấu**:\n  - Hồ Chí Minh là tấm gương mẫu mực về lao động cần cù, tư duy độc lập, tự chủ, sáng tạo không ngừng.\n- **Tinh thần lạc quan yêu đời, niềm tin vào chính nghĩa**:\n  - Niềm tin sắt đá vào sức mạnh chính mình và sự tất thắng của chân lý (ngay cả khi bị giam cầm vẫn giữ phong thái ung dung, lạc quan cách mạng).\n- **Tư tưởng \"Dân là gốc\" (Trọng dân, lấy dân làm gốc)**:\n  - Kế thừa truyền thống *\"Chở thuyền cũng là dân, lật thuyền cũng là dân\"*.\n  - Khẳng định: *\"Trong bầu trời không có gì quý bằng nhân dân. Trong thế giới không có gì mạnh bằng lực lượng đoàn kết của nhân dân\"*; *\"Dễ trăm lần không dân cũng chịu, khó vạn lần dân liệu cũng xong\"*.\n- **Niềm tự hào lịch sử và ý thức giữ gìn cốt cách văn hóa dân tộc**:\n  - Trân trọng lịch sử, ngôn ngữ, phong tục tập quán tốt đẹp; coi văn hóa vừa là mục tiêu vừa là động lực của cách mạng, là cơ sở tiếp thu tinh hoa nhân loại mà không bị hòa tan.\n\n### b) Tinh hoa văn hóa nhân loại\n\nTích hợp trên tinh thần **gạn đục khơi trong, phê phán và chọn lọc**.\n\n#### 1. Tinh hoa văn hóa phương Đông\n\n| Học thuyết / Trào lưu | Nội dung kế thừa & phát triển | Hạn chế được khắc phục / loại bỏ |\n| --- | --- | --- |\n| **Nho giáo** | Nhân trị, đức trị; tu dưỡng đạo đức cá nhân (tận trung với nước, tận hiếu với dân; cần, kiệm, liêm, chính); khát vọng \"thế giới đại đồng\"; đề cao văn hóa, học hành, trọng dụng hiền tài; triết lý hành động, nhập thế giúp đời. | Tư tưởng phong kiến bảo thủ, phân biệt đẳng cấp, trọng nam khinh nữ, \"trung quân\" hẹp hòi. |\n| **Phật giáo** | Từ bi, vị tha, yêu thương con người, làm điều thiện chống điều ác; bình đẳng, dân chủ chất phác; hòa đồng, gắn bó quê hương đất nước; tinh thần \"cứu khổ cứu nạn\" (vận dụng vào giải phóng dân tộc). | Bi quan yếm thế (\"đời là bể khổ\"), thoát ly thực tại, yếu tố thần bí, duy tâm. |\n| **Lão giáo** | Sống gắn bó, hòa hợp với thiên nhiên, bảo vệ môi trường sinh thái (tiêu biểu: phát động \"Tết trồng cây\"); thoát khỏi ràng buộc danh lợi, ít ham muốn vật chất (cần kiệm liêm chính, chí công vô tư); hành động thuận theo quy luật khách quan. | Thái độ thụ động, \"vô vi\" theo nghĩa không hành động, không đấu tranh. |\n| **Các trào lưu tiến bộ khác** | Tư tưởng cổ đại (Mặc Tử, Hàn Phi Tử, Quản Tử...); đặc biệt **Chủ nghĩa Tam dân** của Tôn Trung Sơn (*Dân tộc độc lập, Dân quyền tự do, Dân sinh hạnh phúc*) → phát triển sáng tạo từ cách mạng dân chủ tư sản thành mục tiêu **Độc lập – Tự do – Hạnh phúc** theo con đường cách mạng vô sản. | Vượt qua khuôn khổ dân chủ tư sản của Chủ nghĩa Tam dân. |\n\n#### 2. Tinh hoa văn hóa phương Tây\n- **Trước khi ra đi tìm đường cứu nước**: Từ năm **1905** (trường tiểu học Pháp – bản xứ ở Vinh), sớm tìm hiểu khẩu hiệu Đại Cách mạng Pháp (1789): **Tự do – Bình đẳng – Bác ái**.\n- **Trong quá trình hoạt động ở phương Tây**:\n  - Kế thừa tư tưởng quyền con người và quyền dân tộc từ **Tuyên ngôn Độc lập của Mỹ (1776)** và **Tuyên ngôn Nhân quyền và Dân quyền của Pháp (1791)** → khái quát thành quyền thiêng liêng, bất khả xâm phạm của tất cả các dân tộc.\n  - Trực tiếp nghiên cứu các nhà khai sáng Pháp (**Voltaire, Rousseau, Montesquieu...**) bằng nguyên ngữ → tiếp thu nhân văn, tinh thần dân chủ và nguyên tắc nhà nước pháp quyền.\n  - Chắt lọc giá trị nhân văn tôn giáo (lòng nhân ái, đức hy sinh của Thiên Chúa giáo) và văn học tiến bộ phương Tây (Shakespeare, Victor Hugo, Émile Zola, Anatole France, Léon Tolstoi...).\n\n### c) Chủ nghĩa Mác – Lênin *(vai trò quyết định)*\n\nCách mạng Tháng Mười Nga (1917) và Chủ nghĩa Mác – Lênin là **cơ sở lý luận quyết định bước phát triển mới về chất**, quy định bản chất cách mạng và khoa học của tư tưởng Hồ Chí Minh:\n1. **Trang bị thế giới quan duy vật biện chứng và phương pháp luận duy vật lịch sử**.\n2. **Giải quyết cuộc khủng hoảng đường lối cứu nước**: Sau khi tiếp cận *Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa* của V.I. Lênin (**7/1920**), Hồ Chí Minh tìm thấy con đường cứu nước đúng đắn: gắn độc lập dân tộc với chủ nghĩa xã hội.\n   - Trích dẫn: *\"Bây giờ học thuyết nhiều, chủ nghĩa nhiều, nhưng chủ nghĩa chân chính nhất, chắc chắn nhất, cách mạng nhất là chủ nghĩa Lênin.\"*\n3. **Là nền tảng khoa học để kế thừa, gạn lọc, đổi mới và nâng tầm** các giá trị truyền thống dân tộc và tinh hoa văn hóa nhân loại.\n4. **Mối quan hệ vận dụng sáng tạo**: Không sao chép giáo điều mà vận dụng, phát triển sáng tạo vào điều kiện lịch sử – cụ thể của Việt Nam; đồng thời tổng kết thực tiễn Việt Nam và thế giới làm phong phú kho tàng lý luận Mác – Lênin.\n\n## Liên kết kiến thức\n- Tiền đề trực tiếp cho lựa chọn con đường cách mạng vô sản ở [Chương 3](ch03-cach-mang-giai-phong-dan-toc.md).\n- Quan niệm đạo đức (cần, kiệm, liêm, chính; trung – hiếu) phát triển sâu ở [Chương 6](ch06-dao-duc-va-van-hoa.md).\n- Quan điểm tiếp biến văn hóa Đông – Tây – kim – cổ liên hệ trực tiếp với Câu 11 ở [Chương 6](ch06-dao-duc-va-van-hoa.md).\n",
+    "key_points": [
+      "**ID bài học**: `les-tthcm-ch02`",
+      "**Nguồn**: `input-materials/tu-tuong-ho-chi-minh/thi full tự luận/Tư_tưởng_Hồ_Chí_Minh.pdf`, trang **2–4**",
+      "**Phương pháp trích xuất**: `direct_text` (chuẩn hóa khoảng trắng tiếng Việt)",
+      "**Câu hỏi tự luận liên quan**: `q-tthcm-essay-001`",
+      "**Chủ nghĩa yêu nước và ý chí bất khuất đấu tranh dựng nước, giữ nước**:",
+      "**Truyền thống đoàn kết, nhân nghĩa, tương thân tương ái**:",
+      "**Truyền thống cần cù, dũng cảm, sáng tạo trong lao động và chiến đấu**:",
+      "**Tinh thần lạc quan yêu đời, niềm tin vào chính nghĩa**:"
+    ],
+    "headings": [
+      {
+        "level": 2,
+        "text": "Câu 1: Cơ sở lý luận hình thành tư tưởng Hồ Chí Minh"
+      },
+      {
+        "level": 3,
+        "text": "a) Các truyền thống văn hóa tốt đẹp của dân tộc"
+      },
+      {
+        "level": 3,
+        "text": "b) Tinh hoa văn hóa nhân loại"
+      },
+      {
+        "level": 3,
+        "text": "c) Chủ nghĩa Mác – Lênin *(vai trò quyết định)*"
+      },
+      {
+        "level": 2,
+        "text": "Liên kết kiến thức"
+      }
+    ],
+    "mermaid_diagrams": [],
+    "diagrams": [],
+    "slide_errata": [],
+    "source_refs": [
+      "input-materials/tu-tuong-ho-chi-minh/thi full tự luận/Tư_tưởng_Hồ_Chí_Minh.pdf"
+    ],
+    "estimated_read_minutes": 7,
+    "file_path": "antigravity-knowledge/tu-tuong-ho-chi-minh/lessons/ch02-co-so-ly-luan.md"
+  },
+  {
+    "id": "lesson-tthcm-ch03-cach-mang-giai-phong-dan-toc",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch03",
+    "order": 3,
+    "slug": "ch03-cach-mang-giai-phong-dan-toc",
+    "title": "Chương 3: Tư tưởng Hồ Chí Minh về cách mạng giải phóng dân tộc",
+    "is_overview": false,
+    "summary": "1. Giải phóng dân tộc gắn với giải phóng giai cấp, trong đó **giải phóng dân tộc là trước hết, trên hết**. 2. **Độc lập dân tộc gắn liền với chủ nghĩa xã hội**.",
+    "content_md": "# Chương 3: Tư tưởng Hồ Chí Minh về cách mạng giải phóng dân tộc\n\n- **ID bài học**: `les-tthcm-ch03`\n- **Nguồn**: `input-materials/tu-tuong-ho-chi-minh/thi full tự luận/Tư_tưởng_Hồ_Chí_Minh.pdf`, trang **5–6**\n- **Phương pháp trích xuất**: `direct_text`\n- **Câu hỏi tự luận liên quan**: `q-tthcm-essay-002`, `q-tthcm-essay-003`\n\n---\n\n## Câu 2: Cách mạng giải phóng dân tộc muốn thắng lợi phải đi theo con đường cách mạng vô sản\n\n### 1. Bài học từ sự thất bại của các con đường cứu nước trước đó\n- Cuối thế kỷ XIX – đầu XX, thực dân Pháp xâm lược và áp bức bóc lột; các phong trào yêu nước bùng lên theo nhiều khuynh hướng nhưng đều thất bại:\n  - Khuynh hướng phong kiến: phong trào Cần Vương, khởi nghĩa Yên Thế...\n  - Khuynh hướng dân chủ tư sản: phong trào Đông Du của Phan Bội Châu, phong trào của Phan Châu Trinh...\n- **Nguyên nhân thất bại**: thiếu đường lối và phương pháp đấu tranh đúng đắn, khoa học trong điều kiện chủ nghĩa đế quốc đã thành một hệ thống trên thế giới → cách mạng Việt Nam khủng hoảng, bế tắc về đường lối.\n- **Đánh giá của Hồ Chí Minh**:\n  - Phan Bội Châu (cầu viện Nhật Bản): *\"đuổi hổ cửa trước, rước beo cửa sau\"*.\n  - Phan Châu Trinh (cải lương): *\"cầu xin giặc rủ lòng thương\"*.\n  - Hoàng Hoa Thám (có phần thực tế trực tiếp chống Pháp): vẫn *\"mang nặng cốt cách phong kiến\"*.\n- → Khâm phục tinh thần yêu nước của tiền bối nhưng không tán thành đường lối của họ, quyết định ra đi tìm con đường cứu nước mới.\n\n### 2. Nhận thức về tính không triệt để của cách mạng tư sản\n- Giai đoạn **1911–1920**, khảo sát 3 cuộc cách mạng tư sản lớn (Anh, Mỹ, Pháp) và đọc Tuyên ngôn Nhân quyền và Dân quyền Pháp (1791), Tuyên ngôn Độc lập Mỹ (1776).\n- **Kết luận**: Cách mạng tư sản là cách mạng **\"chưa đến nơi\"** — tuy lập nền cộng hòa, dân chủ nhưng bên trong vẫn bóc lột công nông, bên ngoài vẫn áp bức thuộc địa → không lựa chọn cho Việt Nam.\n\n### 3. Ảnh hưởng của Cách mạng Tháng Mười Nga (1917) & vận dụng sáng tạo\n- Cách mạng Tháng Mười Nga vừa là cách mạng vô sản vừa là cách mạng giải phóng dân tộc; nêu gương sáng và mở ra thời đại cách mạng chống đế quốc, giải phóng dân tộc.\n- Vượt qua hạn chế của các nhà yêu nước đương thời, Người khẳng định: *Muốn cứu nước và giải phóng dân tộc, không có con đường nào khác ngoài con đường cách mạng vô sản.*\n- **Hai điểm vận dụng sáng tạo chủ nghĩa Mác – Lênin vào Việt Nam**:\n  1. Giải phóng dân tộc gắn với giải phóng giai cấp, trong đó **giải phóng dân tộc là trước hết, trên hết**.\n  2. **Độc lập dân tộc gắn liền với chủ nghĩa xã hội**.\n\n---\n\n## Câu 3: Cách mạng giải phóng dân tộc phải dựa trên lực lượng đại đoàn kết toàn dân tộc, lấy liên minh công – nông làm nền tảng\n\n### 1. Tư tưởng khởi nghĩa quần chúng & sức mạnh nhân dân\n- Năm **1924**, Hồ Chí Minh xác định: khởi nghĩa vũ trang ở Đông Dương muốn thắng lợi phải có tính chất **khởi nghĩa quần chúng**, không phải nổi loạn, phải được chuẩn bị trong quần chúng.\n- Phê phán hành động ám sát cá nhân vì không có cơ sở trong quần chúng nhân dân.\n- Trích dẫn cốt lõi:\n  - *\"Cách mạng là việc chung của cả dân chúng chứ không phải việc một hai người.\"*\n  - *\"Dân khí mạnh thì quân lính nào, súng ống nào cũng không chống lại nổi.\"*\n  - *\"Phải dựa vào dân, dựa chắc vào dân thì kẻ địch không thể nào tiêu diệt được.\"*\n\n### 2. Phân tích cơ cấu xã hội Việt Nam thuộc địa\n- Thực dân Pháp biến Việt Nam từ xã hội phong kiến thuần túy thành **xã hội thuộc địa** có tàn tích phong kiến nặng nề.\n- Ngoài công nhân và nông dân, **tư sản dân tộc** và **một bộ phận địa chủ vừa và nhỏ** dù có hạn chế với quần chúng lao động nhưng trong quan hệ với thực dân Pháp cũng chịu nỗi nhục mất nước → là giai cấp bị trị, có khả năng tham gia giải phóng dân tộc.\n- Do đó lực lượng cách mạng gồm **toàn dân tộc** (sĩ, nông, công, thương nhất trí chống cường quyền), **trừ thực dân, tay sai phản động bán nước**.\n\n### 3. Quan điểm trong Cương lĩnh chính trị đầu tiên của Đảng\n- *\"Đảng phải tập hợp đại bộ phận giai cấp công nhân, nông dân và phải dựa chắc vào hạng dân cày nghèo; lôi kéo tiểu tư sản, trí thức, trung nông, v.v. đi vào phe vô sản giai cấp; đối với phú nông, trung tiểu địa chủ và tư bản An Nam mà chưa rõ mặt phản cách mạng thì phải lợi dụng, ít lâu mới làm cho họ đứng trung lập. Bộ phận nào đã ra mặt phản cách mạng (như Đảng Lập hiến, v.v.) thì phải đánh đổ.\"*\n\n### 4. Vai trò nền tảng của liên minh công – nông và các bạn đồng minh\n- **Công nhân và nông dân**: số lượng đông nhất, bị áp bức bóc lột nặng nề nhất → *\"lòng cách mạng càng bền, chí cách mạng càng quyết\"*; tay không rồi nên *\"gan góc\"* (thua chỉ mất kiếp khổ, được thì được cả thế giới).\n  - Là **\"động lực\"**, **\"nòng cốt\"**, **\"chủ\"**, **\"gốc\"** của cách mạng.\n- **Tiểu tư sản, tư sản dân tộc, một bộ phận địa chủ nhỏ**: là **bạn đồng minh** của cách mạng (*\"học trò, nhà buôn nhỏ, điền chủ nhỏ cũng bị tư bản áp bức, song không cực khổ bằng công – nông, ba hạng ấy chỉ là bầu bạn cách mạng của công nông mà thôi\"*).\n\n## Liên kết kiến thức\n- Phát triển trực tiếp thành nội dung về lực lượng và phương thức đại đoàn kết ở [Chương 5](ch05-dai-doan-ket-dan-toc.md).\n",
+    "key_points": [
+      "**ID bài học**: `les-tthcm-ch03`",
+      "**Nguồn**: `input-materials/tu-tuong-ho-chi-minh/thi full tự luận/Tư_tưởng_Hồ_Chí_Minh.pdf`, trang **5–6**",
+      "**Phương pháp trích xuất**: `direct_text`",
+      "**Câu hỏi tự luận liên quan**: `q-tthcm-essay-002`, `q-tthcm-essay-003`",
+      "**Nguyên nhân thất bại**: thiếu đường lối và phương pháp đấu tranh đúng đắn, khoa học trong điều kiện chủ nghĩa đế quốc đã thành một hệ thống trên thế giới → cách mạng Việt Nam khủng hoảng, bế tắc về đường lối.",
+      "**Đánh giá của Hồ Chí Minh**:",
+      "**Kết luận**: Cách mạng tư sản là cách mạng **\"chưa đến nơi\"** — tuy lập nền cộng hòa, dân chủ nhưng bên trong vẫn bóc lột công nông, bên ngoài vẫn áp bức thuộc địa → không lựa chọn cho Việt Nam.",
+      "**Hai điểm vận dụng sáng tạo chủ nghĩa Mác – Lênin vào Việt Nam**:"
+    ],
+    "headings": [
+      {
+        "level": 2,
+        "text": "Câu 2: Cách mạng giải phóng dân tộc muốn thắng lợi phải đi theo con đường cách mạng vô sản"
+      },
+      {
+        "level": 3,
+        "text": "1. Bài học từ sự thất bại của các con đường cứu nước trước đó"
+      },
+      {
+        "level": 3,
+        "text": "2. Nhận thức về tính không triệt để của cách mạng tư sản"
+      },
+      {
+        "level": 3,
+        "text": "3. Ảnh hưởng của Cách mạng Tháng Mười Nga (1917) & vận dụng sáng tạo"
+      },
+      {
+        "level": 2,
+        "text": "Câu 3: Cách mạng giải phóng dân tộc phải dựa trên lực lượng đại đoàn kết toàn dân tộc, lấy liên minh công – nông làm nền tảng"
+      },
+      {
+        "level": 3,
+        "text": "1. Tư tưởng khởi nghĩa quần chúng & sức mạnh nhân dân"
+      },
+      {
+        "level": 3,
+        "text": "2. Phân tích cơ cấu xã hội Việt Nam thuộc địa"
+      },
+      {
+        "level": 3,
+        "text": "3. Quan điểm trong Cương lĩnh chính trị đầu tiên của Đảng"
+      },
+      {
+        "level": 3,
+        "text": "4. Vai trò nền tảng của liên minh công – nông và các bạn đồng minh"
+      },
+      {
+        "level": 2,
+        "text": "Liên kết kiến thức"
+      }
+    ],
+    "mermaid_diagrams": [],
+    "diagrams": [],
+    "slide_errata": [],
+    "source_refs": [
+      "input-materials/tu-tuong-ho-chi-minh/thi full tự luận/Tư_tưởng_Hồ_Chí_Minh.pdf"
+    ],
+    "estimated_read_minutes": 6,
+    "file_path": "antigravity-knowledge/tu-tuong-ho-chi-minh/lessons/ch03-cach-mang-giai-phong-dan-toc.md"
+  },
+  {
+    "id": "lesson-tthcm-ch04-dang-va-nha-nuoc",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch04",
+    "order": 4,
+    "slug": "ch04-dang-va-nha-nuoc",
+    "title": "Chương 4: Những vấn đề nguyên tắc trong hoạt động của Đảng & Nhà nước pháp quyền",
+    "is_overview": false,
+    "summary": "1. **Tập trung trên nền tảng dân chủ**: mọi đảng viên được bày tỏ hết ý kiến trong Đảng → khơi dậy tinh thần trách nhiệm, tính tích cực, chủ động. 2. **Dân chủ phải đi đến tập trung**: sau khi thảo luận đầy đủ phải xác lập **ý chí thống nhất** và **hành động thống nhất** để tạo nên sức mạnh.",
+    "content_md": "# Chương 4: Những vấn đề nguyên tắc trong hoạt động của Đảng & Nhà nước pháp quyền\n\n- **ID bài học**: `les-tthcm-ch04`\n- **Nguồn**: `input-materials/tu-tuong-ho-chi-minh/thi full tự luận/Tư_tưởng_Hồ_Chí_Minh.pdf`, trang **7–9**\n- **Phương pháp trích xuất**: `direct_text`\n- **Câu hỏi tự luận liên quan**: `q-tthcm-essay-004`, `q-tthcm-essay-005`, `q-tthcm-essay-006`, `q-tthcm-essay-007`\n\n---\n\n## Câu 4: Nguyên tắc tập trung dân chủ\n\n- Thể hiện qua **hai luận đề gắn bó mật thiết**:\n  1. **Tập trung trên nền tảng dân chủ**: mọi đảng viên được bày tỏ hết ý kiến trong Đảng → khơi dậy tinh thần trách nhiệm, tính tích cực, chủ động.\n  2. **Dân chủ phải đi đến tập trung**: sau khi thảo luận đầy đủ phải xác lập **ý chí thống nhất** và **hành động thống nhất** để tạo nên sức mạnh.\n- Khi thống nhất đúng đắn, quyền tự do của mỗi đảng viên trở thành **quyền phục tùng chân lý** (mà chân lý là những điều có lợi cho dân, cho nước).\n- **Điều kiện tiên quyết**: bản thân tổ chức Đảng phải thật sự **trong sạch, vững mạnh**.\n- **Chế độ gắn liền**: **tập thể lãnh đạo, cá nhân phụ trách** (tập thể lãnh đạo là dân chủ, cá nhân phụ trách là tập trung) — luôn đi đôi với nhau.\n- **Hai căn bệnh cần tránh trong lãnh đạo**:\n  1. Độc đoán, chuyên quyền, coi thường tập thể.\n  2. Dựa dẫm tập thể, không dám quyết đoán.\n\n---\n\n## Câu 5: Tự phê bình và phê bình\n\n- **Khái niệm**:\n  - *Phê bình*: nêu ưu điểm và khuyết điểm của đồng chí mình.\n  - *Tự phê bình*: nêu ưu điểm và khuyết điểm của bản thân mình.\n- **Là nguyên tắc sinh hoạt và quy luật phát triển của Đảng**:\n  - *\"Một đảng mà giấu giếm khuyết điểm của mình là một Đảng hỏng. Một Đảng có gan thừa nhận khuyết điểm của mình, xem khuyết điểm đó từ đâu tới rồi tìm mọi cách sửa chữa. Như vậy mới là một Đảng mạnh dạn, chắc chắn chân chính.\"*\n  - *\"Người đời không phải thánh thần, không ai tránh khỏi khuyết điểm.\"*\n- **Mục đích**: Giúp nhau tiến bộ, sửa chữa khuyết điểm; làm cái ác mất dần, cái thiện nảy nở sinh sôi; toàn Đảng dần hết khuyết điểm, ưu điểm ngày càng nhiều, Đảng ngày càng vững mạnh.\n- **Yêu cầu về thái độ, phương pháp**:\n  1. Tự phê bình trước rồi mới phê bình người khác (*\"Tiên trách kỷ, hậu trách nhân\"*).\n  2. Triệt để, thật thà, khách quan, không thêm bớt; có tinh thần nhân ái.\n  3. Không soi mói chua cay, mỉa mai, đâm thọc; không đập cho tơi bời, không trù dập người phê bình mình.\n  4. Tiến hành **thường xuyên như hằng ngày rửa mặt**.\n  5. Phê bình với cái tâm trong sáng.\n  6. Công khai, có tổ chức; dân chủ, mềm dẻo, khéo léo; cụ thể, chính xác (*\"nói có sách, mách có chứng\"*).\n  7. *\"Phê bình việc làm chứ không phê bình người.\"*\n  8. Phê bình trong nội bộ Đảng đồng thời phải **tự phê bình trước quần chúng**.\n\n---\n\n## Câu 6: Đảng phải liên hệ mật thiết với nhân dân\n\n### 1. Lý do tất yếu\n- Nguyên lý Mác – Lênin: cách mạng là sự nghiệp của quần chúng nhân dân.\n- Đảng Cộng sản Việt Nam *\"không phải trên trời sa xuống. Nó ở trong xã hội mà ra\"*, là một bộ phận của dân tộc; ngoài lợi ích của nhân dân, Tổ quốc, Đảng không có lợi ích nào khác.\n- Nhân dân là lực lượng to lớn, cội nguồn sức mạnh, nền tảng của Đảng; thống nhất mục tiêu độc lập dân tộc gắn liền với chủ nghĩa xã hội.\n\n### 2. Tác hại của việc \"xa dân\"\n- Xa rời thực tiễn, dễ sinh bệnh quan liêu, mệnh lệnh, độc đoán, chuyên quyền, *\"vác mặt quan cách mạng\"* xâm phạm quyền làm chủ của nhân dân.\n- Xói mòn niềm tin của nhân dân (*\"mất lòng tin là mất tất cả\"*).\n- Đảng cách xa dân chúng như *\"lơ lửng giữa trời, nhất định sẽ thất bại\"*.\n\n### 3. Cách thức thực hiện\n- **Đối với Đảng**:\n  - Đề ra đường lối, chính sách đúng đắn, sát thực tiễn, xuất phát từ lợi ích nhân dân; tổ chức thực hiện hiệu quả, nói đi đôi với làm.\n  - Xác định đúng vị thế: vừa là **người lãnh đạo**, vừa là **\"đầy tớ\", \"công bộc\" thật trung thành của nhân dân**; cán bộ gương mẫu (*\"đảng viên đi trước, làng nước theo sau\"*), giữ chữ tín.\n  - Gần dân, lắng nghe dân, *\"học hỏi quần chúng nhưng không theo đuôi quần chúng\"*; nâng cao dân trí, tuyên truyền vận động để dân hiểu và tự giác làm.\n  - Khuyến khích nhân dân phê bình, góp ý, giám sát; xây dựng đội ngũ cán bộ, đảng viên trong sạch, vững mạnh.\n- **Đối với nhân dân**:\n  - Nhận thức đầy đủ và phát huy quyền làm chủ (dân chủ trực tiếp và đại diện), làm tròn nghĩa vụ công dân.\n  - Tích cực kiểm tra, giám sát, phê bình, góp ý xây dựng Đảng, chính quyền và cán bộ.\n  - Tin tưởng, ủng hộ, bảo vệ đường lối Đảng và pháp luật Nhà nước; thi đua lao động, sản xuất, học tập, xây dựng và bảo vệ Tổ quốc.\n\n---\n\n## Câu 7: Tư tưởng Hồ Chí Minh về Nhà nước: Nhà nước pháp quyền\n\nBa trụ cột chính trong tư tưởng Hồ Chí Minh về Nhà nước pháp quyền:\n\n| Trụ cột | Nội dung cốt lõi | Mốc / dẫn chứng tiêu biểu |\n| --- | --- | --- |\n| **1. Nhà nước hợp hiến, hợp pháp** | Nền tảng đầu tiên của Nhà nước pháp quyền; xác lập tư cách pháp lý đầy đủ bằng Hiến pháp và Tổng tuyển cử dân chủ. | *Yêu sách của nhân dân An Nam* (1919); phiên họp Chính phủ lâm thời (**3/9/1945**) đề nghị Tổng tuyển cử; Tổng tuyển cử **6/1/1946**; Quốc hội khóa I (**2/3/1946**) bầu Hồ Chí Minh làm Chủ tịch Chính phủ liên hiệp đầu tiên. |\n| **2. Nhà nước thượng tôn pháp luật** | Quản lý xã hội bằng Hiến pháp và pháp luật; làm tốt lập pháp; đưa pháp luật vào cuộc sống, nâng cao dân trí; thi hành nghiêm minh, công tâm. | Lãnh đạo soạn thảo **Hiến pháp 1946 và 1959**, công bố hàng trăm đạo luật, sắc lệnh; yêu cầu cán bộ (nhất là hành pháp, tư pháp) nêu gương **\"phụng công, thủ pháp, chí công vô tư\"**. |\n| **3. Pháp quyền nhân nghĩa** | Tôn trọng, bảo đảm đầy đủ quyền con người (quyền sống, dân sự, chính trị, kinh tế, văn hóa, xã hội; quyền phụ nữ, trẻ em, dân tộc thiểu số) ghi trong Hiến pháp. | Xóa bỏ luật lệ hà khắc của thực dân; xử lý nghiêm minh nhưng chống đối xử dã man; lấy giáo dục, cảm hóa và nền tảng đạo đức xã hội làm căn bản vì con người. |\n\n## Liên kết kiến thức\n- Tư tưởng dân là gốc (Chương 2) và đại đoàn kết (Chương 5) là nền tảng của nguyên tắc liên hệ mật thiết với nhân dân (Câu 6).\n- Chuẩn mực đạo đức cách mạng (Chương 6) bảo đảm tính trong sạch cho Đảng (Câu 4–6) và cán bộ thực thi pháp luật (Câu 7).\n",
+    "key_points": [
+      "**ID bài học**: `les-tthcm-ch04`",
+      "**Nguồn**: `input-materials/tu-tuong-ho-chi-minh/thi full tự luận/Tư_tưởng_Hồ_Chí_Minh.pdf`, trang **7–9**",
+      "**Phương pháp trích xuất**: `direct_text`",
+      "**Câu hỏi tự luận liên quan**: `q-tthcm-essay-004`, `q-tthcm-essay-005`, `q-tthcm-essay-006`, `q-tthcm-essay-007`",
+      "**Điều kiện tiên quyết**: bản thân tổ chức Đảng phải thật sự **trong sạch, vững mạnh**.",
+      "**Chế độ gắn liền**: **tập thể lãnh đạo, cá nhân phụ trách** (tập thể lãnh đạo là dân chủ, cá nhân phụ trách là tập trung) — luôn đi đôi với nhau.",
+      "**Hai căn bệnh cần tránh trong lãnh đạo**:",
+      "**Khái niệm**:"
+    ],
+    "headings": [
+      {
+        "level": 2,
+        "text": "Câu 4: Nguyên tắc tập trung dân chủ"
+      },
+      {
+        "level": 2,
+        "text": "Câu 5: Tự phê bình và phê bình"
+      },
+      {
+        "level": 2,
+        "text": "Câu 6: Đảng phải liên hệ mật thiết với nhân dân"
+      },
+      {
+        "level": 3,
+        "text": "1. Lý do tất yếu"
+      },
+      {
+        "level": 3,
+        "text": "2. Tác hại của việc \"xa dân\""
+      },
+      {
+        "level": 3,
+        "text": "3. Cách thức thực hiện"
+      },
+      {
+        "level": 2,
+        "text": "Câu 7: Tư tưởng Hồ Chí Minh về Nhà nước: Nhà nước pháp quyền"
+      },
+      {
+        "level": 2,
+        "text": "Liên kết kiến thức"
+      }
+    ],
+    "mermaid_diagrams": [],
+    "diagrams": [],
+    "slide_errata": [],
+    "source_refs": [
+      "input-materials/tu-tuong-ho-chi-minh/thi full tự luận/Tư_tưởng_Hồ_Chí_Minh.pdf"
+    ],
+    "estimated_read_minutes": 7,
+    "file_path": "antigravity-knowledge/tu-tuong-ho-chi-minh/lessons/ch04-dang-va-nha-nuoc.md"
+  },
+  {
+    "id": "lesson-tthcm-ch05-dai-doan-ket-dan-toc",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch05",
+    "order": 5,
+    "slug": "ch05-dai-doan-ket-dan-toc",
+    "title": "Chương 5: Tư tưởng Hồ Chí Minh về đại đoàn kết dân tộc",
+    "is_overview": false,
+    "summary": "Ba phương thức cốt lõi:",
+    "content_md": "# Chương 5: Tư tưởng Hồ Chí Minh về đại đoàn kết dân tộc\n\n- **ID bài học**: `les-tthcm-ch05`\n- **Nguồn**: `input-materials/tu-tuong-ho-chi-minh/thi full tự luận/Tư_tưởng_Hồ_Chí_Minh.pdf`, trang **10–11**\n- **Phương pháp trích xuất**: `direct_text`\n- **Câu hỏi tự luận liên quan**: `q-tthcm-essay-008`, `q-tthcm-essay-009`\n\n---\n\n## Câu 8: Lực lượng của khối đại đoàn kết dân tộc\n\n### a) Chủ thể của khối đại đoàn kết toàn dân tộc\n- **Phạm vi chủ thể**: toàn thể nhân dân — tất cả người Việt Nam yêu nước ở các giai cấp, tầng lớp, ngành, giới, lứa tuổi, dân tộc, tôn giáo, đảng phái... ở trong nước và kiều bào ở nước ngoài.\n- **Cách hiểu khái niệm \"Nhân dân\"**: vừa là **con người Việt Nam cụ thể**, vừa là **tập hợp đông đảo quần chúng nhân dân** — cả hai đều là chủ thể của khối đại đoàn kết toàn dân tộc.\n- **Tiêu chí tập hợp rộng rãi**: *\"ai có tài, có đức, có sức, có lòng phụng sự Tổ quốc và phục vụ nhân dân thì ta đoàn kết với họ\"* (từ *\"ta\"* vừa là Đảng Cộng sản Việt Nam nói riêng, vừa là mọi người dân Việt Nam nói chung).\n- **Lập trường nguyên tắc**: đứng vững trên lập trường giai cấp công nhân, giải quyết hài hòa quan hệ giai cấp và dân tộc; không bỏ sót lực lượng nào miễn là trung thành và sẵn sàng phục vụ Tổ quốc, không phản bội quyền lợi nhân dân.\n\n### b) Nền tảng của khối đại đoàn kết toàn dân tộc\n- **Lực lượng nền tảng**: **liên minh công nhân – nông dân – trí thức** (đại đa số nhân dân lao động).\n  - Trích dẫn: *\"Đại đoàn kết tức là trước hết phải đoàn kết đại đa số nhân dân, mà đại đa số nhân dân là công nhân, nông dân và các tầng lớp nhân dân lao động khác. Đó là nền, gốc của đại đoàn kết. Nó cũng như cái nền của nhà, gốc của cây. Nhưng đã có nền vững, gốc tốt, còn phải đoàn kết các tầng lớp nhân dân khác.\"*\n- **Ý nghĩa của nền tảng**: nền tảng càng vững chắc thì khối đại đoàn kết càng có thể mở rộng; không thế lực nào làm suy yếu được.\n- **Yếu tố \"hạt nhân\"**: đặc biệt chú trọng **sự đoàn kết và thống nhất trong Đảng**, vì đó là điều kiện cho sự đoàn kết ngoài xã hội.\n  - Bộ ba quyết định: *Đảng đoàn kết + Dân tộc đoàn kết + Gắn bó máu thịt giữa Đảng với nhân dân*.\n\n---\n\n## Câu 9: Phương thức xây dựng khối đại đoàn kết dân tộc\n\nBa phương thức cốt lõi:\n\n### 1. Làm tốt công tác vận động quần chúng (Dân vận)\n- **Vị trí & mục tiêu**: Đại đoàn kết là mục tiêu, nhiệm vụ hàng đầu của Đảng → vận động quần chúng để thu hút, đoàn kết mọi người, tạo động lực phát triển kinh tế – xã hội, văn hóa.\n- **Nội dung**: Giáo dục, tuyên truyền, hướng dẫn, giúp đỡ nhân dân thực hiện chủ trương Đảng, chính sách pháp luật Nhà nước; giúp dân hiểu quyền lợi, trách nhiệm, nghĩa vụ để tự giác cống hiến (*\"cần phải chịu khó tìm đủ cách giải thích cho họ hiểu rằng: những việc đó là vì ích lợi của họ mà phải làm\"*).\n- **Yêu cầu phương pháp**: Phù hợp tâm tư, nguyện vọng nhân dân; xuất phát từ thực tế trình độ dân trí, văn hóa (nghĩa rộng và hẹp), phong tục tập quán từng địa phương, đối tượng.\n\n### 2. Thành lập đoàn thể, tổ chức quần chúng phù hợp với từng đối tượng\n- **Hình thức**: Công đoàn, Hội Nông dân, Đoàn Thanh niên, Hội Phụ nữ... phù hợp từng giai cấp, dân tộc, tôn giáo, lứa tuổi, giới tính, vùng miền.\n- **Vai trò & nhiệm vụ**: Dưới sự lãnh đạo của Đảng, tuyên truyền, giáo dục, giác ngộ, động viên và tập hợp nhân dân tham gia cách mạng, bảo vệ quyền và lợi ích chính đáng → trở thành hạt nhân của khối đại đoàn kết toàn dân.\n\n### 3. Tập hợp và đoàn kết trong Mặt trận dân tộc thống nhất\n- **Sức mạnh**: Mặt trận càng rộng rãi, chặt chẽ, thống nhất thì khối đại đoàn kết càng mạnh mẽ, bền vững.\n- **Bản chất & vai trò cầu nối**: Sợi dây gắn kết Đảng với nhân dân (*\"Những đoàn thể ấy là tổ chức của dân, phấn đấu cho dân, bênh vực quyền của dân, liên lạc mật thiết nhân dân với Chính phủ\"*).\n- **Chiến lược & phạm vi**: *\"Đoàn kết, đoàn kết, đại đoàn kết – Thành công, thành công, đại thành công\"*; đoàn kết các đảng phái, đoàn thể, nhân sĩ, các dân tộc anh em, đồng bào lương và tôn giáo trong **Mặt trận Tổ quốc Việt Nam**, hợp tác lâu dài, giúp nhau cùng tiến bộ.\n\n## Liên kết kiến thức\n- Liên hệ ngược về nền tảng công – nông và liên minh toàn dân trong cách mạng giải phóng dân tộc ở [Chương 3](ch03-cach-mang-giai-phong-dan-toc.md).\n- Liên hệ chặt với nguyên tắc Đảng gắn bó mật thiết với nhân dân ở [Chương 4](ch04-dang-va-nha-nuoc.md).\n",
+    "key_points": [
+      "**ID bài học**: `les-tthcm-ch05`",
+      "**Nguồn**: `input-materials/tu-tuong-ho-chi-minh/thi full tự luận/Tư_tưởng_Hồ_Chí_Minh.pdf`, trang **10–11**",
+      "**Phương pháp trích xuất**: `direct_text`",
+      "**Câu hỏi tự luận liên quan**: `q-tthcm-essay-008`, `q-tthcm-essay-009`",
+      "**Phạm vi chủ thể**: toàn thể nhân dân — tất cả người Việt Nam yêu nước ở các giai cấp, tầng lớp, ngành, giới, lứa tuổi, dân tộc, tôn giáo, đảng phái... ở trong nước và kiều bào ở nước ngoài.",
+      "**Cách hiểu khái niệm \"Nhân dân\"**: vừa là **con người Việt Nam cụ thể**, vừa là **tập hợp đông đảo quần chúng nhân dân** — cả hai đều là chủ thể của khối đại đoàn kết toàn dân tộc.",
+      "**Tiêu chí tập hợp rộng rãi**: *\"ai có tài, có đức, có sức, có lòng phụng sự Tổ quốc và phục vụ nhân dân thì ta đoàn kết với họ\"* (từ *\"ta\"* vừa là Đảng Cộng sản Việt Nam nói riêng, vừa là mọi người dân Việt Nam nói chung).",
+      "**Lập trường nguyên tắc**: đứng vững trên lập trường giai cấp công nhân, giải quyết hài hòa quan hệ giai cấp và dân tộc; không bỏ sót lực lượng nào miễn là trung thành và sẵn sàng phục vụ Tổ quốc, không phản bội quyền lợi nhân dân."
+    ],
+    "headings": [
+      {
+        "level": 2,
+        "text": "Câu 8: Lực lượng của khối đại đoàn kết dân tộc"
+      },
+      {
+        "level": 3,
+        "text": "a) Chủ thể của khối đại đoàn kết toàn dân tộc"
+      },
+      {
+        "level": 3,
+        "text": "b) Nền tảng của khối đại đoàn kết toàn dân tộc"
+      },
+      {
+        "level": 2,
+        "text": "Câu 9: Phương thức xây dựng khối đại đoàn kết dân tộc"
+      },
+      {
+        "level": 3,
+        "text": "1. Làm tốt công tác vận động quần chúng (Dân vận)"
+      },
+      {
+        "level": 3,
+        "text": "2. Thành lập đoàn thể, tổ chức quần chúng phù hợp với từng đối tượng"
+      },
+      {
+        "level": 3,
+        "text": "3. Tập hợp và đoàn kết trong Mặt trận dân tộc thống nhất"
+      },
+      {
+        "level": 2,
+        "text": "Liên kết kiến thức"
+      }
+    ],
+    "mermaid_diagrams": [],
+    "diagrams": [],
+    "slide_errata": [],
+    "source_refs": [
+      "input-materials/tu-tuong-ho-chi-minh/thi full tự luận/Tư_tưởng_Hồ_Chí_Minh.pdf"
+    ],
+    "estimated_read_minutes": 5,
+    "file_path": "antigravity-knowledge/tu-tuong-ho-chi-minh/lessons/ch05-dai-doan-ket-dan-toc.md"
+  },
+  {
+    "id": "lesson-tthcm-ch06-dao-duc-va-van-hoa",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch06",
+    "order": 6,
+    "slug": "ch06-dao-duc-va-van-hoa",
+    "title": "Chương 6: Tư tưởng Hồ Chí Minh về đạo đức và văn hóa",
+    "is_overview": false,
+    "summary": "Có **4 chuẩn mực đạo đức cách mạng** cơ bản:",
+    "content_md": "# Chương 6: Tư tưởng Hồ Chí Minh về đạo đức và văn hóa\n\n- **ID bài học**: `les-tthcm-ch06`\n- **Nguồn**: `input-materials/tu-tuong-ho-chi-minh/thi full tự luận/Tư_tưởng_Hồ_Chí_Minh.pdf`, trang **12–14**\n- **Phương pháp trích xuất**: `direct_text`\n- **Câu hỏi tự luận liên quan**: `q-tthcm-essay-010`, `q-tthcm-essay-011`\n\n---\n\n## Câu 10: Quan điểm của Hồ Chí Minh về những chuẩn mực đạo đức cách mạng\n\nCó **4 chuẩn mực đạo đức cách mạng** cơ bản:\n\n### 1. Trung với nước, hiếu với dân *(bao trùm, quan trọng nhất)*\n- **Vị trí**: Phẩm chất đạo đức bao trùm, quan trọng nhất, chi phối các phẩm chất khác.\n- **Kế thừa & đổi mới**: Chuyển hóa đạo đức phong kiến *\"Trung với vua, hiếu với cha mẹ\"* → **\"Trung với nước, hiếu với dân\"**.\n- **Trung với nước**: yêu nước, trung thành tuyệt đối với sự nghiệp dựng nước và giữ nước, suốt đời phấn đấu cho Đảng, cách mạng, làm *\"dân giàu, nước mạnh\"*.\n- **Hiếu với dân**: thương dân, tin dân, thân dân, học hỏi dân, lấy trí tuệ ở dân, kính trọng dân, lấy dân làm gốc; hết lòng phục vụ nhân dân, tôn trọng quyền làm chủ, không lên mặt *\"quan cách mạng\"*.\n\n### 2. Cần, kiệm, liêm, chính, chí công vô tư *(nội dung cốt lõi)*\nBiểu hiện cụ thể hằng ngày của *\"trung với nước, hiếu với dân\"*:\n\n| Đức tính | Nội hàm cốt lõi |\n| --- | --- |\n| **Cần** | Siêng năng, chăm chỉ, cố gắng dẻo dai; lao động có kế hoạch, sáng tạo, năng suất cao, tự lực cánh sinh, không lười biếng. |\n| **Kiệm** | Tiết kiệm sức lao động, thì giờ, tiền của của dân, của nước, của bản thân; không xa xỉ, hoang phí, bừa bãi (*khác với bủn xỉn*). |\n| **Liêm** | Trong sạch, không tham lam; tôn trọng, giữ gìn của công và của dân; không tham địa vị, tiền tài, sung sướng hay tâng bốc; chỉ ham học, ham làm, ham tiến bộ. |\n| **Chính** | Không tà (thẳng thắn, đứng đắn), thể hiện trong 3 mối quan hệ: **với mình** (chớ tự kiêu, tự đại); **với người** (chớ nịnh trên, khinh dưới; chân thành, khiêm tốn, bác ái); **với việc** (việc nước lên trên việc tư; việc thiện nhỏ mấy cũng làm, việc ác nhỏ mấy cũng tránh). |\n| **Chí công vô tư** | Hoàn toàn vì lợi ích chung, không tư lợi; công bằng, không thiên tư thiên vị; đặt lợi ích của Đảng, nhân dân, dân tộc lên trên hết. Thực chất là sự nối tiếp của cần, kiệm, liêm, chính. |\n\n- **Mối quan hệ**: 4 đức Cần – Kiệm – Liêm – Chính gắn bó chặt chẽ như bốn mùa của trời, bốn phương của đất (*\"Thiếu một đức, thì không thành người\"*). Cán bộ, đảng viên phải thực hành trước để làm kiểu mẫu.\n\n### 3. Thương yêu con người, sống có tình có nghĩa\n- **Cơ sở**: truyền thống nhân nghĩa dân tộc + chủ nghĩa nhân đạo cộng sản + tinh thần nhân văn nhân loại.\n- **Nội hàm**: tình cảm nhân ái sâu sắc, trước hết dành cho người nghèo khổ, bị áp bức bóc lột, không phân biệt màu da, dân tộc; xây dựng trên lập trường giai cấp công nhân; thể hiện bằng hành động thiết thực hằng ngày.\n- **Thái độ**: nghiêm khắc với mình nhưng rộng rãi, độ lượng, vị tha với người khác; nâng đỡ cả người nhất thời lầm lạc (*không \"dĩ hòa vi quý\", không hạ thấp hay vùi dập con người*).\n\n### 4. Tinh thần quốc tế trong sáng\n- **Cơ sở**: bản chất giai cấp công nhân + kết hợp nhuần nhuyễn chủ nghĩa yêu nước chân chính với chủ nghĩa quốc tế vô sản.\n- **Nội hàm**: tôn trọng, hiểu biết, thương yêu, đoàn kết với giai cấp vô sản toàn thế giới, các dân tộc bị áp bức và nhân dân tiến bộ.\n- Chống chia rẽ, hằn thù, bất bình đẳng, phân biệt chủng tộc, chủ nghĩa dân tộc hẹp hòi, sôvanh, biệt lập, bành trướng bá quyền.\n- Đề cao độc lập, tự chủ, tự lực, tự cường đi đôi với hợp tác quốc tế (*\"Quan sơn muôn dặm một nhà / Bốn phương vô sản đều là anh em\"*).\n\n---\n\n## Câu 11: Nhận thức chung về văn hóa và quan hệ giữa văn hóa với các lĩnh vực khác\n\n### 1. Bốn cách tiếp cận của Hồ Chí Minh về văn hóa\n1. **Nghĩa rộng**: tổng hợp mọi phương thức sinh hoạt của con người.\n2. **Nghĩa hẹp**: đời sống tinh thần của xã hội, thuộc kiến trúc thượng tầng.\n3. **Nghĩa hẹp hơn**: trường học, số người đi học, xóa nạn mù chữ, biết đọc biết viết *(thường dùng khi nói với đồng bào miền núi)*.\n4. **Theo \"phương thức sử dụng công cụ sinh hoạt\"**.\n\n#### Định nghĩa văn hóa theo nghĩa rộng (Tháng 8/1943)\nTrong nhà tù Tưởng Giới Thạch, Hồ Chí Minh nêu rõ:\n> *\"Vì lẽ sinh tồn cũng như mục đích của cuộc sống, loài người mới sáng tạo và phát minh ra ngôn ngữ, chữ viết, đạo đức, pháp luật, khoa học, tôn giáo, văn học, nghệ thuật, những công cụ cho sinh hoạt hằng ngày về mặc, ăn, ở và các phương thức sử dụng. Toàn bộ những sáng tạo và phát minh đó tức là văn hóa. Văn hóa là sự tổng hợp của mọi phương thức sinh hoạt cùng với biểu hiện của nó mà loài người đã sản sinh ra nhằm thích ứng những nhu cầu đời sống và đòi hỏi của sự sinh tồn.\"*\n\n- **Ý nghĩa**: Quan niệm **duy nhất** của Người về văn hóa theo nghĩa rộng. Từ sau Cách mạng Tháng Tám 1945, Hồ Chí Minh bàn về văn hóa chủ yếu theo **nghĩa hẹp** (đời sống tinh thần xã hội, kiến trúc thượng tầng).\n\n### 2. Quan hệ giữa văn hóa với các lĩnh vực khác\n\n| Lĩnh vực | Mối quan hệ với văn hóa |\n| --- | --- |\n| **a) Chính trị** | 4 lĩnh vực (chính trị, kinh tế, văn hóa, xã hội) ngang nhau và tác động qua lại. Ở nước thuộc địa phải **giải phóng chính trị trước** (CMGPDT) để mở đường cho văn hóa phát triển. Ngược lại, **văn hóa phải ở trong chính trị** (phục vụ nhiệm vụ chính trị; mọi hoạt động chính trị phải có hàm lượng văn hóa). |\n| **b) Kinh tế** | Kinh tế là cơ sở hạ tầng, văn hóa là kiến trúc thượng tầng → kinh tế kiến thiết rồi văn hóa mới có đủ điều kiện phát triển (*\"Có thực mới vực được đạo\"*). Tuy nhiên văn hóa không thụ động mà **đứng trong kinh tế**, tác động tích cực trở lại thúc đẩy kinh tế. |\n| **c) Xã hội** | Giải phóng chính trị đồng nghĩa với giải phóng xã hội → văn hóa mới phát triển (*\"Xã hội thế nào văn hóa thế ấy\"*). Dưới chế độ nô lệ, văn học nghệ thuật cũng bị nô lệ, tồi tàn; phải giành chính quyền về tay nhân dân để giải phóng văn hóa. |\n\n### 3. Giữ gìn bản sắc văn hóa dân tộc & tiếp thu tinh hoa văn hóa nhân loại\n- **Bản sắc văn hóa dân tộc** (2 lớp):\n  - *Nội dung*: lòng yêu nước, thương nòi, tinh thần độc lập, tự cường, tự tôn dân tộc...\n  - *Hình thức*: ngôn ngữ, phong tục, tập quán, lễ hội, truyền thống, cách cảm và nghĩ...\n- **Yêu cầu giữ gìn bản sắc**: Trân trọng, phát huy cốt cách văn hóa dân tộc (*\"Dân ta phải biết sử ta...\"*, *\"Càng thấm nhuần chủ nghĩa Mác – Lênin càng phải coi trọng những truyền thống tốt đẹp của cha ông\"*); tẩy trừ di hại thuộc địa, văn hóa nô dịch đế quốc; tôn trọng văn hóa dân tộc ít người.\n- **Tiếp thu tinh hoa nhân loại**: Mục đích làm giàu cho văn hóa Việt Nam theo tinh thần dân chủ; tiếp thu Đông – Tây – kim – cổ những gì hay, tốt nhưng tránh bắt chước máy móc.\n- **Quan hệ biện chứng**: **Lấy văn hóa dân tộc làm gốc** — đó là điều kiện, cơ sở vững chắc để tiếp thu và biến đổi (*tiếp biến*) tinh hoa văn hóa nhân loại.\n",
+    "key_points": [
+      "**ID bài học**: `les-tthcm-ch06`",
+      "**Nguồn**: `input-materials/tu-tuong-ho-chi-minh/thi full tự luận/Tư_tưởng_Hồ_Chí_Minh.pdf`, trang **12–14**",
+      "**Phương pháp trích xuất**: `direct_text`",
+      "**Câu hỏi tự luận liên quan**: `q-tthcm-essay-010`, `q-tthcm-essay-011`",
+      "**Vị trí**: Phẩm chất đạo đức bao trùm, quan trọng nhất, chi phối các phẩm chất khác.",
+      "**Kế thừa & đổi mới**: Chuyển hóa đạo đức phong kiến *\"Trung với vua, hiếu với cha mẹ\"* → **\"Trung với nước, hiếu với dân\"**.",
+      "**Trung với nước**: yêu nước, trung thành tuyệt đối với sự nghiệp dựng nước và giữ nước, suốt đời phấn đấu cho Đảng, cách mạng, làm *\"dân giàu, nước mạnh\"*.",
+      "**Hiếu với dân**: thương dân, tin dân, thân dân, học hỏi dân, lấy trí tuệ ở dân, kính trọng dân, lấy dân làm gốc; hết lòng phục vụ nhân dân, tôn trọng quyền làm chủ, không lên mặt *\"quan cách mạng\"*."
+    ],
+    "headings": [
+      {
+        "level": 2,
+        "text": "Câu 10: Quan điểm của Hồ Chí Minh về những chuẩn mực đạo đức cách mạng"
+      },
+      {
+        "level": 3,
+        "text": "1. Trung với nước, hiếu với dân *(bao trùm, quan trọng nhất)*"
+      },
+      {
+        "level": 3,
+        "text": "2. Cần, kiệm, liêm, chính, chí công vô tư *(nội dung cốt lõi)*"
+      },
+      {
+        "level": 3,
+        "text": "3. Thương yêu con người, sống có tình có nghĩa"
+      },
+      {
+        "level": 3,
+        "text": "4. Tinh thần quốc tế trong sáng"
+      },
+      {
+        "level": 2,
+        "text": "Câu 11: Nhận thức chung về văn hóa và quan hệ giữa văn hóa với các lĩnh vực khác"
+      },
+      {
+        "level": 3,
+        "text": "1. Bốn cách tiếp cận của Hồ Chí Minh về văn hóa"
+      },
+      {
+        "level": 3,
+        "text": "2. Quan hệ giữa văn hóa với các lĩnh vực khác"
+      },
+      {
+        "level": 3,
+        "text": "3. Giữ gìn bản sắc văn hóa dân tộc & tiếp thu tinh hoa văn hóa nhân loại"
+      }
+    ],
+    "mermaid_diagrams": [],
+    "diagrams": [],
+    "slide_errata": [],
+    "source_refs": [
+      "input-materials/tu-tuong-ho-chi-minh/thi full tự luận/Tư_tưởng_Hồ_Chí_Minh.pdf"
+    ],
+    "estimated_read_minutes": 8,
+    "file_path": "antigravity-knowledge/tu-tuong-ho-chi-minh/lessons/ch06-dao-duc-va-van-hoa.md"
+  }
+]

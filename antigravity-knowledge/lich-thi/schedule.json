@@ -1,0 +1,972 @@
+{
+  "schema_version": "1.0.0",
+  "subject": "lichthi",
+  "source": {
+    "source_id": "src-lichthi-plan-2026-2027",
+    "file": "Ke_hoach_on_thi_2026_2027_NGHI_FULL_NGAY_TU_2_1.xlsx",
+    "source_path": "input-materials/lich-thi/Ke_hoach_on_thi_2026_2027_NGHI_FULL_NGAY_TU_2_1.xlsx",
+    "sheets": [
+      "Lịch ôn từng ngày",
+      "Tổng quan môn thi",
+      "Mục tiêu theo tuần",
+      "Quy tắc & hướng dẫn"
+    ],
+    "period": "2026-12-14 to 2027-01-22",
+    "note": "Chỉ có 1 phiên bản file lịch thi trong thư mục input-materials/lich-thi."
+  },
+  "removed_subjects_noted_in_source": [
+    "Kinh tế chính trị (đã loại theo Quy tắc 9)"
+  ],
+  "exams": [
+    {
+      "id": "exam-20261226-comm-midterm",
+      "subject_name": "Nhập môn kỹ thuật truyền thông",
+      "subject_slug": "communication-engineering",
+      "subject_code": "comm",
+      "exam_type": "giua_ky",
+      "exam_date": "26/12/2026",
+      "exam_date_iso": "2026-12-26",
+      "exam_time": null,
+      "location": null,
+      "exam_format": null,
+      "duration_minutes": null,
+      "priority": "Cực cao",
+      "preparation_plan": "Hoàn thiện đề cương, luyện dàn ý và câu tự luận 24–25/12; tối 25/12 dành trọn cho giữa kỳ Truyền thông.",
+      "status": "Chưa bắt đầu",
+      "notes": "Lần thi thứ nhất (giữa kỳ) đã được xác nhận ngày 26/12/2026 trong sheet Lịch ôn từng ngày (R14), Tổng quan môn thi (R03) và Quy tắc & hướng dẫn (R06). Lưu ý mâu thuẫn nhỏ trong file nguồn: R16 (28/12) vẫn ghi \"luyện giữa kỳ\" và Quy tắc 6 còn nhắc mốc cũ \"30/12\".",
+      "provenance": {
+        "source_id": "src-lichthi-plan-2026-2027",
+        "source_path": "input-materials/lich-thi/Ke_hoach_on_thi_2026_2027_NGHI_FULL_NGAY_TU_2_1.xlsx",
+        "sheet": "Lịch ôn từng ngày / Tổng quan môn thi / Quy tắc & hướng dẫn",
+        "row": 14,
+        "extraction_method": "direct_text",
+        "confidence": "high",
+        "notes": "Ngày thi xác nhận từ nhiều sheet. Không có thông tin giờ thi, địa điểm, hình thức, thời lượng."
+      }
+    },
+    {
+      "id": "exam-20270105-nhat-5-final",
+      "subject_name": "Nhật 5",
+      "subject_slug": "nhat-5",
+      "subject_code": "nhat-5",
+      "exam_type": "cuoi_ky",
+      "exam_date": "05/01/2027",
+      "exam_date_iso": "2027-01-05",
+      "exam_time": null,
+      "location": null,
+      "exam_format": null,
+      "duration_minutes": null,
+      "priority": "Vừa",
+      "preparation_plan": "Ôn nền cuối tháng 12; tăng cường 03–04/01; tối 04/01 dành trọn cho môn này",
+      "status": "Chưa bắt đầu",
+      "notes": null,
+      "provenance": {
+        "source_id": "src-lichthi-plan-2026-2027",
+        "source_path": "input-materials/lich-thi/Ke_hoach_on_thi_2026_2027_NGHI_FULL_NGAY_TU_2_1.xlsx",
+        "sheet": "Tổng quan môn thi",
+        "row": 2,
+        "extraction_method": "direct_text",
+        "confidence": "high",
+        "notes": "Không có thông tin giờ thi, phòng thi, hình thức thi và thời lượng thi trong file nguồn."
+      }
+    },
+    {
+      "id": "exam-20270106-comm-final",
+      "subject_name": "Nhập môn kỹ thuật truyền thông",
+      "subject_slug": "communication-engineering",
+      "subject_code": "comm",
+      "exam_type": "cuoi_ky",
+      "exam_date": "06/01/2027",
+      "exam_date_iso": "2027-01-06",
+      "exam_time": null,
+      "location": null,
+      "exam_format": null,
+      "duration_minutes": null,
+      "priority": "Cực cao",
+      "preparation_plan": "Học từ 14/12; thi giữa kỳ lần 1 ngày 26/12; tiếp tục ôn cuối kỳ đến 05/01",
+      "status": "Chưa bắt đầu",
+      "notes": "Hai lần thi: giữa kỳ 26/12 và cuối kỳ 06/01. Tối 25/12 dành trọn cho giữa kỳ.",
+      "provenance": {
+        "source_id": "src-lichthi-plan-2026-2027",
+        "source_path": "input-materials/lich-thi/Ke_hoach_on_thi_2026_2027_NGHI_FULL_NGAY_TU_2_1.xlsx",
+        "sheet": "Tổng quan môn thi",
+        "row": 3,
+        "extraction_method": "direct_text",
+        "confidence": "high",
+        "notes": "Không có thông tin giờ thi, phòng thi, hình thức thi và thời lượng thi trong file nguồn."
+      }
+    },
+    {
+      "id": "exam-20270107-cn-final",
+      "subject_name": "Mạng máy tính",
+      "subject_slug": "computer-networks",
+      "subject_code": "cn",
+      "exam_type": "cuoi_ky",
+      "exam_date": "07/01/2027",
+      "exam_date_iso": "2027-01-07",
+      "exam_time": null,
+      "location": null,
+      "exam_format": null,
+      "duration_minutes": null,
+      "priority": "Cao",
+      "preparation_plan": "Bắt đầu từ tuần 21/12; tăng cường 02–04/01; tối 06/01 dành trọn cho môn này",
+      "status": "Chưa bắt đầu",
+      "notes": null,
+      "provenance": {
+        "source_id": "src-lichthi-plan-2026-2027",
+        "source_path": "input-materials/lich-thi/Ke_hoach_on_thi_2026_2027_NGHI_FULL_NGAY_TU_2_1.xlsx",
+        "sheet": "Tổng quan môn thi",
+        "row": 4,
+        "extraction_method": "direct_text",
+        "confidence": "high",
+        "notes": "Không có thông tin giờ thi, phòng thi, hình thức thi và thời lượng thi trong file nguồn."
+      }
+    },
+    {
+      "id": "exam-20270108-ttud-final",
+      "subject_name": "Thuật toán ứng dụng",
+      "subject_slug": "thuat-toan-ung-dung",
+      "subject_code": "ttud",
+      "exam_type": "cuoi_ky",
+      "exam_date": "08/01/2027",
+      "exam_date_iso": "2027-01-08",
+      "exam_time": null,
+      "location": null,
+      "exam_format": null,
+      "duration_minutes": null,
+      "priority": "Cực cao",
+      "preparation_plan": "Luyện code từ 14/12; tăng tốc 01–07/01; tối 07/01 dành trọn cho môn này",
+      "status": "Chưa bắt đầu",
+      "notes": null,
+      "provenance": {
+        "source_id": "src-lichthi-plan-2026-2027",
+        "source_path": "input-materials/lich-thi/Ke_hoach_on_thi_2026_2027_NGHI_FULL_NGAY_TU_2_1.xlsx",
+        "sheet": "Tổng quan môn thi",
+        "row": 5,
+        "extraction_method": "direct_text",
+        "confidence": "high",
+        "notes": "Không có thông tin giờ thi, phòng thi, hình thức thi và thời lượng thi trong file nguồn."
+      }
+    },
+    {
+      "id": "exam-20270110-tthcm-final",
+      "subject_name": "Tư tưởng Hồ Chí Minh",
+      "subject_slug": "tu-tuong-ho-chi-minh",
+      "subject_code": "tthcm",
+      "exam_type": "cuoi_ky",
+      "exam_date": "10/01/2027",
+      "exam_date_iso": "2027-01-10",
+      "exam_time": null,
+      "location": null,
+      "exam_format": null,
+      "duration_minutes": null,
+      "priority": "Thấp",
+      "preparation_plan": "Ôn đề cương nhẹ 09/01; tối 09/01 dành trọn cho môn này",
+      "status": "Chưa bắt đầu",
+      "notes": "Giữ ngày thi theo yêu cầu",
+      "provenance": {
+        "source_id": "src-lichthi-plan-2026-2027",
+        "source_path": "input-materials/lich-thi/Ke_hoach_on_thi_2026_2027_NGHI_FULL_NGAY_TU_2_1.xlsx",
+        "sheet": "Tổng quan môn thi",
+        "row": 6,
+        "extraction_method": "direct_text",
+        "confidence": "high",
+        "notes": "Không có thông tin giờ thi, phòng thi, hình thức thi và thời lượng thi trong file nguồn."
+      }
+    },
+    {
+      "id": "exam-20270112-nhat-nganh-final",
+      "subject_name": "Nhật ngành",
+      "subject_slug": "nhat-nganh",
+      "subject_code": "nhat-nganh",
+      "exam_type": "cuoi_ky",
+      "exam_date": "12/01/2027",
+      "exam_date_iso": "2027-01-12",
+      "exam_time": null,
+      "location": null,
+      "exam_format": null,
+      "duration_minutes": null,
+      "priority": "Vừa",
+      "preparation_plan": "Ôn liên tục 10–11/01; tối 11/01 dành trọn cho môn này",
+      "status": "Chưa bắt đầu",
+      "notes": "Giữ ít nhất 2 ngày liên tục",
+      "provenance": {
+        "source_id": "src-lichthi-plan-2026-2027",
+        "source_path": "input-materials/lich-thi/Ke_hoach_on_thi_2026_2027_NGHI_FULL_NGAY_TU_2_1.xlsx",
+        "sheet": "Tổng quan môn thi",
+        "row": 7,
+        "extraction_method": "direct_text",
+        "confidence": "high",
+        "notes": "Không có thông tin giờ thi, phòng thi, hình thức thi và thời lượng thi trong file nguồn."
+      }
+    },
+    {
+      "id": "exam-20270113-ktpm-final",
+      "subject_name": "Kỹ thuật phần mềm",
+      "subject_slug": "ky-thuat-phan-mem",
+      "subject_code": "ktpm",
+      "exam_type": "cuoi_ky",
+      "exam_date": "13/01/2027",
+      "exam_date_iso": "2027-01-13",
+      "exam_time": null,
+      "location": null,
+      "exam_format": null,
+      "duration_minutes": null,
+      "priority": "Cần đánh giá",
+      "preparation_plan": "Xem đề cương từ cuối tháng 12; tăng cường 09–12/01; tối 12/01 dành trọn cho môn này",
+      "status": "Chưa bắt đầu",
+      "notes": "Môn mới trong lịch thi chính xác",
+      "provenance": {
+        "source_id": "src-lichthi-plan-2026-2027",
+        "source_path": "input-materials/lich-thi/Ke_hoach_on_thi_2026_2027_NGHI_FULL_NGAY_TU_2_1.xlsx",
+        "sheet": "Tổng quan môn thi",
+        "row": 8,
+        "extraction_method": "direct_text",
+        "confidence": "high",
+        "notes": "Không có thông tin giờ thi, phòng thi, hình thức thi và thời lượng thi trong file nguồn."
+      }
+    },
+    {
+      "id": "exam-20270115-os-final",
+      "subject_name": "Nguyên lý hệ điều hành",
+      "subject_slug": "operating-systems",
+      "subject_code": "os",
+      "exam_type": "cuoi_ky",
+      "exam_date": "15/01/2027",
+      "exam_date_iso": "2027-01-15",
+      "exam_time": null,
+      "location": null,
+      "exam_format": null,
+      "duration_minutes": null,
+      "priority": "Cao",
+      "preparation_plan": "Ôn trước nếu có tài liệu; tập trung 14/01; tối 14/01 dành trọn cho môn này",
+      "status": "Chưa bắt đầu",
+      "notes": null,
+      "provenance": {
+        "source_id": "src-lichthi-plan-2026-2027",
+        "source_path": "input-materials/lich-thi/Ke_hoach_on_thi_2026_2027_NGHI_FULL_NGAY_TU_2_1.xlsx",
+        "sheet": "Tổng quan môn thi",
+        "row": 9,
+        "extraction_method": "direct_text",
+        "confidence": "high",
+        "notes": "Không có thông tin giờ thi, phòng thi, hình thức thi và thời lượng thi trong file nguồn."
+      }
+    },
+    {
+      "id": "exam-20270117-qth-final",
+      "subject_name": "Quản trị học đại cương",
+      "subject_slug": "quan-tri-hoc",
+      "subject_code": "qth",
+      "exam_type": "cuoi_ky",
+      "exam_date": "17/01/2027",
+      "exam_date_iso": "2027-01-17",
+      "exam_time": null,
+      "location": null,
+      "exam_format": null,
+      "duration_minutes": null,
+      "priority": "Thấp",
+      "preparation_plan": "Ôn nhẹ 16/01; tối 16/01 dành trọn cho môn này",
+      "status": "Chưa bắt đầu",
+      "notes": "Giữ ngày thi theo yêu cầu",
+      "provenance": {
+        "source_id": "src-lichthi-plan-2026-2027",
+        "source_path": "input-materials/lich-thi/Ke_hoach_on_thi_2026_2027_NGHI_FULL_NGAY_TU_2_1.xlsx",
+        "sheet": "Tổng quan môn thi",
+        "row": 10,
+        "extraction_method": "direct_text",
+        "confidence": "high",
+        "notes": "Không có thông tin giờ thi, phòng thi, hình thức thi và thời lượng thi trong file nguồn."
+      }
+    },
+    {
+      "id": "exam-20270122-isec-final",
+      "subject_name": "Nhập môn an toàn thông tin",
+      "subject_slug": "information-security",
+      "subject_code": "isec",
+      "exam_type": "cuoi_ky",
+      "exam_date": "22/01/2027",
+      "exam_date_iso": "2027-01-22",
+      "exam_time": null,
+      "location": null,
+      "exam_format": null,
+      "duration_minutes": null,
+      "priority": "Cao",
+      "preparation_plan": "Học nền từ 14/01; tăng cường 18–21/01; tối 21/01 dành trọn cho môn này",
+      "status": "Chưa bắt đầu",
+      "notes": null,
+      "provenance": {
+        "source_id": "src-lichthi-plan-2026-2027",
+        "source_path": "input-materials/lich-thi/Ke_hoach_on_thi_2026_2027_NGHI_FULL_NGAY_TU_2_1.xlsx",
+        "sheet": "Tổng quan môn thi",
+        "row": 11,
+        "extraction_method": "direct_text",
+        "confidence": "high",
+        "notes": "Không có thông tin giờ thi, phòng thi, hình thức thi và thời lượng thi trong file nguồn."
+      }
+    }
+  ],
+  "daily_plan": [
+    {
+      "date": "14/12/2026",
+      "date_iso": "2026-12-14",
+      "weekday": "T2",
+      "focus": "Project",
+      "afternoon_or_main_task": "Rà soát yêu cầu, chia việc, xác định phần còn lại",
+      "evening_or_secondary_task": "Project 19:00–21:00",
+      "notes": "Khởi động tuần hoàn thành project.",
+      "status": "Chưa làm",
+      "personal_notes": null,
+      "is_exam_day": false,
+      "source_row": 2
+    },
+    {
+      "date": "15/12/2026",
+      "date_iso": "2026-12-15",
+      "weekday": "T3",
+      "focus": "Project",
+      "afternoon_or_main_task": "Project 14:00–17:00",
+      "evening_or_secondary_task": "project 8h-11h; AI Agent : 11h30-2h",
+      "notes": null,
+      "status": "Chưa làm",
+      "personal_notes": null,
+      "is_exam_day": false,
+      "source_row": 3
+    },
+    {
+      "date": "16/12/2026",
+      "date_iso": "2026-12-16",
+      "weekday": "T4",
+      "focus": "Project + Truyền thông",
+      "afternoon_or_main_task": "Project 14:00–17:00",
+      "evening_or_secondary_task": "Truyền thông 19:00–21:00: phân loại tài liệu",
+      "notes": null,
+      "status": "Chưa làm",
+      "personal_notes": null,
+      "is_exam_day": false,
+      "source_row": 4
+    },
+    {
+      "date": "17/12/2026",
+      "date_iso": "2026-12-17",
+      "weekday": "T5",
+      "focus": "Truyền thông",
+      "afternoon_or_main_task": "Không xếp ca chiều cố định",
+      "evening_or_secondary_task": "Project nhẹ sau 20:00 hoặc nghỉ",
+      "notes": "Nếu còn lịch lab 18:00–20:00, giữ lịch.",
+      "status": "Chưa làm",
+      "personal_notes": null,
+      "is_exam_day": false,
+      "source_row": 5
+    },
+    {
+      "date": "18/12/2026",
+      "date_iso": "2026-12-18",
+      "weekday": "T6",
+      "focus": "Project + Truyền thông",
+      "afternoon_or_main_task": "Project 14:00–17:00",
+      "evening_or_secondary_task": "Gia sư 19:30–21:30; không xếp học",
+      "notes": null,
+      "status": "Chưa làm",
+      "personal_notes": null,
+      "is_exam_day": false,
+      "source_row": 6
+    },
+    {
+      "date": "19/12/2026",
+      "date_iso": "2026-12-19",
+      "weekday": "T7",
+      "focus": "Project + Thuật toán",
+      "afternoon_or_main_task": "Project 08:30–11:30",
+      "evening_or_secondary_task": "Thuật toán 14:00–17:00: rà soát kiến thức giữa kỳ",
+      "notes": null,
+      "status": "Chưa làm",
+      "personal_notes": null,
+      "is_exam_day": false,
+      "source_row": 7
+    },
+    {
+      "date": "20/12/2026",
+      "date_iso": "2026-12-20",
+      "weekday": "CN",
+      "focus": "Project + Thuật toán",
+      "afternoon_or_main_task": "Chốt/bàn giao project 08:30–11:30",
+      "evening_or_secondary_task": "Thuật toán 14:00–17:00: xác định lỗ hổng, luyện code",
+      "notes": "Project hoàn thành hoặc sẵn sàng bàn giao.",
+      "status": "Chưa làm",
+      "personal_notes": null,
+      "is_exam_day": false,
+      "source_row": 8
+    },
+    {
+      "date": "21/12/2026",
+      "date_iso": "2026-12-21",
+      "weekday": "T2",
+      "focus": "Truyền thông",
+      "afternoon_or_main_task": "Không xếp ca chiều cố định",
+      "evening_or_secondary_task": "Truyền thông 19:00–21:00: học chủ đề đầu",
+      "notes": null,
+      "status": "Chưa làm",
+      "personal_notes": null,
+      "is_exam_day": false,
+      "source_row": 9
+    },
+    {
+      "date": "22/12/2026",
+      "date_iso": "2026-12-22",
+      "weekday": "T3",
+      "focus": "Truyền thông",
+      "afternoon_or_main_task": "Mạng 14:00–17:00: kiến thức nền",
+      "evening_or_secondary_task": "Gia sư 19:30–21:30; không xếp học",
+      "notes": null,
+      "status": "Chưa làm",
+      "personal_notes": null,
+      "is_exam_day": false,
+      "source_row": 10
+    },
+    {
+      "date": "23/12/2026",
+      "date_iso": "2026-12-23",
+      "weekday": "T4",
+      "focus": "Thuật toán + Truyền thông",
+      "afternoon_or_main_task": "Thuật toán 14:00–17:00: code bài nền",
+      "evening_or_secondary_task": "Truyền thông 19:00–21:00: dàn ý tự luận",
+      "notes": null,
+      "status": "Chưa làm",
+      "personal_notes": null,
+      "is_exam_day": false,
+      "source_row": 11
+    },
+    {
+      "date": "24/12/2026",
+      "date_iso": "2026-12-24",
+      "weekday": "T5",
+      "focus": "Truyền thông – chuẩn bị giữa kỳ",
+      "afternoon_or_main_task": "Truyền thông 14:00–17:00: hoàn thiện đề cương, luyện câu hỏi tự luận",
+      "evening_or_secondary_task": "Truyền thông 20:30–21:45: rà soát phần trọng tâm",
+      "notes": "Ngày cuối để củng cố trước buổi ôn tối hôm sau.",
+      "status": "Chưa làm",
+      "personal_notes": null,
+      "is_exam_day": false,
+      "source_row": 12
+    },
+    {
+      "date": "25/12/2026",
+      "date_iso": "2026-12-25",
+      "weekday": "T6",
+      "focus": "Truyền thông – ngày trước thi giữa kỳ",
+      "afternoon_or_main_task": "Truyền thông 14:00–17:00: tổng ôn, luyện dàn ý và các câu tự luận",
+      "evening_or_secondary_task": "TỐI DÀNH TOÀN BỘ CHO TRUYỀN THÔNG GIỮA KỲ",
+      "notes": "Ngày mai 26/12 thi giữa kỳ Truyền thông. Không xếp môn khác vào buổi tối.",
+      "status": "Chưa làm",
+      "personal_notes": null,
+      "is_exam_day": true,
+      "source_row": 13
+    },
+    {
+      "date": "26/12/2026",
+      "date_iso": "2026-12-26",
+      "weekday": "T7",
+      "focus": "THI GIỮA KỲ NHẬP MÔN KỸ THUẬT TRUYỀN THÔNG",
+      "afternoon_or_main_task": "THI GIỮA KỲ NHẬP MÔN KỸ THUẬT TRUYỀN THÔNG",
+      "evening_or_secondary_task": "Nghỉ sau thi; nếu còn sức chỉ xem nhẹ kế hoạch ôn cuối kỳ",
+      "notes": "Lần thi thứ nhất của môn Truyền thông. Lần thi thứ hai: cuối kỳ ngày 06/01/2027.",
+      "status": "Chưa làm",
+      "personal_notes": null,
+      "is_exam_day": true,
+      "source_row": 14
+    },
+    {
+      "date": "27/12/2026",
+      "date_iso": "2026-12-27",
+      "weekday": "CN",
+      "focus": "Thuật toán + Nhật 5",
+      "afternoon_or_main_task": "Thuật toán 08:30–11:30: luyện code",
+      "evening_or_secondary_task": "Nhật 5 14:00–16:00: xem phạm vi thi",
+      "notes": null,
+      "status": "Chưa làm",
+      "personal_notes": null,
+      "is_exam_day": false,
+      "source_row": 15
+    },
+    {
+      "date": "28/12/2026",
+      "date_iso": "2026-12-28",
+      "weekday": "T2",
+      "focus": "Truyền thông + Kỹ thuật phần mềm",
+      "afternoon_or_main_task": "Truyền thông 14:00–17:00: luyện giữa kỳ",
+      "evening_or_secondary_task": "Kỹ thuật phần mềm 19:00–21:00: xem đề cương",
+      "notes": null,
+      "status": "Chưa làm",
+      "personal_notes": null,
+      "is_exam_day": false,
+      "source_row": 16
+    },
+    {
+      "date": "29/12/2026",
+      "date_iso": "2026-12-29",
+      "weekday": "T3",
+      "focus": "Truyền thông cuối kỳ + Thuật toán",
+      "afternoon_or_main_task": "Truyền thông 14:00–17:00: học tiếp phần cuối kỳ",
+      "evening_or_secondary_task": "Gia sư 19:30–21:30; nếu còn thời gian, nghỉ hoặc ôn nhẹ",
+      "notes": "Duy trì kiến thức Truyền thông cho lần thi thứ hai ngày 06/01.",
+      "status": "Chưa làm",
+      "personal_notes": null,
+      "is_exam_day": false,
+      "source_row": 17
+    },
+    {
+      "date": "30/12/2026",
+      "date_iso": "2026-12-30",
+      "weekday": "T4",
+      "focus": "Truyền thông cuối kỳ + Nhật 5",
+      "afternoon_or_main_task": "Truyền thông 14:00–17:00: tiếp tục phần cuối kỳ, luyện câu hỏi",
+      "evening_or_secondary_task": "Nhật 5 19:00–20:30 hoặc nghỉ nhẹ",
+      "notes": "Giữa kỳ Truyền thông đã thi ngày 26/12.",
+      "status": "Chưa làm",
+      "personal_notes": null,
+      "is_exam_day": false,
+      "source_row": 18
+    },
+    {
+      "date": "31/12/2026",
+      "date_iso": "2026-12-31",
+      "weekday": "T5",
+      "focus": "Truyền thông + Nhật 5",
+      "afternoon_or_main_task": "Truyền thông 14:00–17:00: phần cuối kỳ",
+      "evening_or_secondary_task": "Nhật 5 19:00–20:30",
+      "notes": null,
+      "status": "Chưa làm",
+      "personal_notes": null,
+      "is_exam_day": false,
+      "source_row": 19
+    },
+    {
+      "date": "01/01/2027",
+      "date_iso": "2027-01-01",
+      "weekday": "T6",
+      "focus": "Truyền thông + Thuật toán",
+      "afternoon_or_main_task": "Truyền thông 08:30–11:30",
+      "evening_or_secondary_task": "Thuật toán 14:00–17:00: luyện code",
+      "notes": null,
+      "status": "Chưa làm",
+      "personal_notes": null,
+      "is_exam_day": false,
+      "source_row": 20
+    },
+    {
+      "date": "02/01/2027",
+      "date_iso": "2027-01-02",
+      "weekday": "T7",
+      "focus": "Mạng + Truyền thông + Thuật toán",
+      "afternoon_or_main_task": "08:30–11:30 Mạng: học các chương trọng tâm, vẽ sơ đồ hệ thống\n14:00–17:00 Truyền thông: học phần cuối kỳ, luyện câu hỏi tự luận",
+      "evening_or_secondary_task": "19:00–21:00 Thuật toán: luyện code 2–3 bài theo chủ đề",
+      "notes": "Từ hôm nay được nghỉ full ngày; bắt đầu tăng cường học 3 ca.",
+      "status": "Chưa làm",
+      "personal_notes": null,
+      "is_exam_day": false,
+      "source_row": 21
+    },
+    {
+      "date": "03/01/2027",
+      "date_iso": "2027-01-03",
+      "weekday": "CN",
+      "focus": "Nhật 5 + Mạng + Thuật toán",
+      "afternoon_or_main_task": "08:30–11:30 Nhật 5: từ vựng/ngữ pháp và dạng bài\n14:00–17:00 Mạng: học tiếp, tự kiểm tra",
+      "evening_or_secondary_task": "19:00–21:00 Thuật toán: luyện code và chữa lỗi",
+      "notes": "Học đủ 3 ca; chưa phải tối trước kỳ thi.",
+      "status": "Chưa làm",
+      "personal_notes": null,
+      "is_exam_day": false,
+      "source_row": 22
+    },
+    {
+      "date": "04/01/2027",
+      "date_iso": "2027-01-04",
+      "weekday": "T2",
+      "focus": "Nhật 5 – ngày trước kỳ thi",
+      "afternoon_or_main_task": "08:30–11:30 Nhật 5: ôn phần trọng tâm\n14:00–17:00 Nhật 5: làm đề, chữa lỗi và tổng kết",
+      "evening_or_secondary_task": "TỐI DÀNH TOÀN BỘ CHO NHẬT 5",
+      "notes": "Ngày mai thi Nhật 5. Không xếp môn khác vào buổi tối.",
+      "status": "Chưa làm",
+      "personal_notes": null,
+      "is_exam_day": false,
+      "source_row": 23
+    },
+    {
+      "date": "05/01/2027",
+      "date_iso": "2027-01-05",
+      "weekday": "T3",
+      "focus": "THI NHẬT 5 + Truyền thông",
+      "afternoon_or_main_task": "THI NHẬT 5\nSau khi thi và nghỉ: 14:00–17:00 Truyền thông: tổng ôn phần cuối kỳ",
+      "evening_or_secondary_task": "TỐI DÀNH TOÀN BỘ CHO TRUYỀN THÔNG",
+      "notes": "Ngày mai thi Truyền thông.",
+      "status": "Chưa làm",
+      "personal_notes": null,
+      "is_exam_day": true,
+      "source_row": 24
+    },
+    {
+      "date": "06/01/2027",
+      "date_iso": "2027-01-06",
+      "weekday": "T4",
+      "focus": "THI TRUYỀN THÔNG + Mạng",
+      "afternoon_or_main_task": "THI CUỐI KỲ NHẬP MÔN KỸ THUẬT TRUYỀN THÔNG\nSau khi thi và nghỉ: 14:00–17:00 Mạng: rà soát trọng tâm",
+      "evening_or_secondary_task": "TỐI DÀNH TOÀN BỘ CHO MẠNG MÁY TÍNH",
+      "notes": "Ngày mai thi Mạng máy tính.",
+      "status": "Chưa làm",
+      "personal_notes": null,
+      "is_exam_day": true,
+      "source_row": 25
+    },
+    {
+      "date": "07/01/2027",
+      "date_iso": "2027-01-07",
+      "weekday": "T5",
+      "focus": "THI MẠNG MÁY TÍNH + Thuật toán",
+      "afternoon_or_main_task": "THI MẠNG MÁY TÍNH\nSau khi thi và nghỉ: 14:00–17:00 Thuật toán: luyện các dạng dễ sai",
+      "evening_or_secondary_task": "TỐI DÀNH TOÀN BỘ CHO THUẬT TOÁN ỨNG DỤNG",
+      "notes": "Ngày mai thi Thuật toán. Tập trung code và rà soát lỗi thường gặp.",
+      "status": "Chưa làm",
+      "personal_notes": null,
+      "is_exam_day": true,
+      "source_row": 26
+    },
+    {
+      "date": "08/01/2027",
+      "date_iso": "2027-01-08",
+      "weekday": "T6",
+      "focus": "THI THUẬT TOÁN ỨNG DỤNG",
+      "afternoon_or_main_task": "THI THUẬT TOÁN ỨNG DỤNG",
+      "evening_or_secondary_task": "Nghỉ sau thi; nếu còn sức chỉ xem nhẹ đề cương Tư tưởng",
+      "notes": "Hoàn thành chuỗi 4 kỳ thi liên tiếp.",
+      "status": "Chưa làm",
+      "personal_notes": null,
+      "is_exam_day": true,
+      "source_row": 27
+    },
+    {
+      "date": "09/01/2027",
+      "date_iso": "2027-01-09",
+      "weekday": "T7",
+      "focus": "Tư tưởng HCM + Nhật ngành",
+      "afternoon_or_main_task": "08:30–11:30 Tư tưởng HCM: ôn đề cương\n14:00–17:00 Nhật ngành: từ vựng/thuật ngữ và đọc hiểu",
+      "evening_or_secondary_task": "TỐI DÀNH TOÀN BỘ CHO TƯ TƯỞNG HỒ CHÍ MINH",
+      "notes": "Ngày mai thi Tư tưởng HCM; Nhật ngành sẽ học liên tục 10–11/01.",
+      "status": "Chưa làm",
+      "personal_notes": null,
+      "is_exam_day": false,
+      "source_row": 28
+    },
+    {
+      "date": "10/01/2027",
+      "date_iso": "2027-01-10",
+      "weekday": "CN",
+      "focus": "THI TƯ TƯỞNG HCM + Nhật ngành",
+      "afternoon_or_main_task": "THI TƯ TƯỞNG HCM\nSau khi thi và nghỉ: Nhật ngành 14:00–17:00 ôn ngày 1",
+      "evening_or_secondary_task": "Nhật ngành 19:00–21:00: tiếp tục ôn ngày 1",
+      "notes": "Ngày 1/2 ngày ôn liên tục Nhật ngành; ngày mai tiếp tục ngày 2.",
+      "status": "Chưa làm",
+      "personal_notes": null,
+      "is_exam_day": true,
+      "source_row": 29
+    },
+    {
+      "date": "11/01/2027",
+      "date_iso": "2027-01-11",
+      "weekday": "T2",
+      "focus": "Nhật ngành + Kỹ thuật phần mềm",
+      "afternoon_or_main_task": "08:30–11:30 Nhật ngành: ôn ngày 2\n14:00–17:00 Nhật ngành: làm đề, rà soát lỗi",
+      "evening_or_secondary_task": "TỐI DÀNH TOÀN BỘ CHO NHẬT NGÀNH",
+      "notes": "Ngày mai thi Nhật ngành; đủ 2 ngày ôn liên tục 10–11/01.",
+      "status": "Chưa làm",
+      "personal_notes": null,
+      "is_exam_day": false,
+      "source_row": 30
+    },
+    {
+      "date": "12/01/2027",
+      "date_iso": "2027-01-12",
+      "weekday": "T3",
+      "focus": "THI NHẬT NGÀNH + Kỹ thuật phần mềm",
+      "afternoon_or_main_task": "THI NHẬT NGÀNH\nSau khi thi và nghỉ: 14:00–17:00 Kỹ thuật phần mềm: hệ thống kiến thức",
+      "evening_or_secondary_task": "TỐI DÀNH TOÀN BỘ CHO KỸ THUẬT PHẦN MỀM",
+      "notes": "Ngày mai thi Kỹ thuật phần mềm.",
+      "status": "Chưa làm",
+      "personal_notes": null,
+      "is_exam_day": true,
+      "source_row": 31
+    },
+    {
+      "date": "13/01/2027",
+      "date_iso": "2027-01-13",
+      "weekday": "T4",
+      "focus": "THI KỸ THUẬT PHẦN MỀM + Hệ điều hành",
+      "afternoon_or_main_task": "THI KỸ THUẬT PHẦN MỀM\nSau khi thi và nghỉ: 14:00–17:00 Hệ điều hành: học trọng tâm",
+      "evening_or_secondary_task": "Hệ điều hành 19:00–21:00: bài tập và tự kiểm tra",
+      "notes": "Ngày mai không thi Hệ điều hành; kỳ thi Hệ điều hành là 15/01.",
+      "status": "Chưa làm",
+      "personal_notes": null,
+      "is_exam_day": true,
+      "source_row": 32
+    },
+    {
+      "date": "14/01/2027",
+      "date_iso": "2027-01-14",
+      "weekday": "T5",
+      "focus": "Nguyên lý hệ điều hành + An toàn thông tin",
+      "afternoon_or_main_task": "08:30–11:30 Hệ điều hành: tổng ôn và bài tập\n14:00–17:00 Hệ điều hành: chữa lỗi, hệ thống hóa",
+      "evening_or_secondary_task": "TỐI DÀNH TOÀN BỘ CHO NGUYÊN LÝ HỆ ĐIỀU HÀNH",
+      "notes": "Ngày mai thi Hệ điều hành.",
+      "status": "Chưa làm",
+      "personal_notes": null,
+      "is_exam_day": false,
+      "source_row": 33
+    },
+    {
+      "date": "15/01/2027",
+      "date_iso": "2027-01-15",
+      "weekday": "T6",
+      "focus": "THI NGUYÊN LÝ HỆ ĐIỀU HÀNH + Quản trị",
+      "afternoon_or_main_task": "THI NGUYÊN LÝ HỆ ĐIỀU HÀNH\nSau khi thi và nghỉ: 14:00–17:00 Quản trị học: đọc đề cương, hệ thống ý",
+      "evening_or_secondary_task": "Quản trị học 19:00–21:00: ôn trọng tâm",
+      "notes": "Ngày mai chưa thi Quản trị; tiếp tục ôn ngày 16/01.",
+      "status": "Chưa làm",
+      "personal_notes": null,
+      "is_exam_day": true,
+      "source_row": 34
+    },
+    {
+      "date": "16/01/2027",
+      "date_iso": "2027-01-16",
+      "weekday": "T7",
+      "focus": "Quản trị học đại cương",
+      "afternoon_or_main_task": "08:30–11:30 Quản trị học: ôn đề cương\n14:00–17:00 Quản trị học: tự kiểm tra, học phần còn yếu",
+      "evening_or_secondary_task": "TỐI DÀNH TOÀN BỘ CHO QUẢN TRỊ HỌC ĐẠI CƯƠNG",
+      "notes": "Ngày mai thi Quản trị học.",
+      "status": "Chưa làm",
+      "personal_notes": null,
+      "is_exam_day": false,
+      "source_row": 35
+    },
+    {
+      "date": "17/01/2027",
+      "date_iso": "2027-01-17",
+      "weekday": "CN",
+      "focus": "THI QUẢN TRỊ HỌC + An toàn thông tin",
+      "afternoon_or_main_task": "THI QUẢN TRỊ HỌC ĐẠI CƯƠNG\nSau khi thi và nghỉ: 14:00–17:00 ATTT: học chủ đề nền tảng",
+      "evening_or_secondary_task": "An toàn thông tin 19:00–21:00: hệ thống khái niệm",
+      "notes": "Bắt đầu tăng cường ATTT sau khi hoàn thành môn Quản trị.",
+      "status": "Chưa làm",
+      "personal_notes": null,
+      "is_exam_day": true,
+      "source_row": 36
+    },
+    {
+      "date": "18/01/2027",
+      "date_iso": "2027-01-18",
+      "weekday": "T2",
+      "focus": "An toàn thông tin",
+      "afternoon_or_main_task": "08:30–11:30 ATTT: học chủ đề 1\n14:00–17:00 ATTT: học chủ đề 2, ghi chú",
+      "evening_or_secondary_task": "19:00–21:00 ATTT: câu hỏi/bài tập",
+      "notes": "Ba ca học trong ngày.",
+      "status": "Chưa làm",
+      "personal_notes": null,
+      "is_exam_day": false,
+      "source_row": 37
+    },
+    {
+      "date": "19/01/2027",
+      "date_iso": "2027-01-19",
+      "weekday": "T3",
+      "focus": "An toàn thông tin",
+      "afternoon_or_main_task": "08:30–11:30 ATTT: học chủ đề 3\n14:00–17:00 ATTT: hệ thống hóa và liên kết kiến thức",
+      "evening_or_secondary_task": "19:00–21:00 ATTT: tự kiểm tra",
+      "notes": "Ba ca học trong ngày.",
+      "status": "Chưa làm",
+      "personal_notes": null,
+      "is_exam_day": false,
+      "source_row": 38
+    },
+    {
+      "date": "20/01/2027",
+      "date_iso": "2027-01-20",
+      "weekday": "T4",
+      "focus": "An toàn thông tin",
+      "afternoon_or_main_task": "08:30–11:30 ATTT: luyện câu hỏi\n14:00–17:00 ATTT: làm đề và chữa lỗi",
+      "evening_or_secondary_task": "19:00–21:00 ATTT: ôn phần yếu",
+      "notes": "Ba ca học trong ngày.",
+      "status": "Chưa làm",
+      "personal_notes": null,
+      "is_exam_day": false,
+      "source_row": 39
+    },
+    {
+      "date": "21/01/2027",
+      "date_iso": "2027-01-21",
+      "weekday": "T5",
+      "focus": "An toàn thông tin – ngày trước kỳ thi",
+      "afternoon_or_main_task": "08:30–11:30 ATTT: tổng ôn\n14:00–17:00 ATTT: rà soát phần yếu, học thuộc trọng tâm",
+      "evening_or_secondary_task": "TỐI DÀNH TOÀN BỘ CHO AN TOÀN THÔNG TIN",
+      "notes": "Ngày mai thi ATTT; không xếp môn khác vào buổi tối.",
+      "status": "Chưa làm",
+      "personal_notes": null,
+      "is_exam_day": false,
+      "source_row": 40
+    },
+    {
+      "date": "22/01/2027",
+      "date_iso": "2027-01-22",
+      "weekday": "T6",
+      "focus": "THI NHẬP MÔN AN TOÀN THÔNG TIN",
+      "afternoon_or_main_task": "THI NHẬP MÔN AN TOÀN THÔNG TIN",
+      "evening_or_secondary_task": "Hoàn thành kỳ thi",
+      "notes": "Kết thúc kế hoạch thi.",
+      "status": "Chưa làm",
+      "personal_notes": null,
+      "is_exam_day": true,
+      "source_row": 41
+    }
+  ],
+  "weekly_goals": [
+    {
+      "period": "14–20/12",
+      "focus": "Project + khởi động Truyền thông và Thuật toán",
+      "deliverables": "Project hoàn thành/bàn giao; phân loại tài liệu Truyền thông; rà soát kiến thức Thuật toán đến giữa kỳ.",
+      "status": "Chưa làm",
+      "notes": null,
+      "source_row": 2
+    },
+    {
+      "period": "21–27/12",
+      "focus": "Thi giữa kỳ Truyền thông + tiếp tục ôn cuối kỳ + Thuật toán + Mạng",
+      "deliverables": "Thi giữa kỳ Truyền thông ngày 26/12; sau thi tiếp tục chuẩn bị lần thi cuối kỳ 06/01; luyện code đều; nắm chương đầu Mạng; xem trước Nhật 5.",
+      "status": "Chưa làm",
+      "notes": null,
+      "source_row": 3
+    },
+    {
+      "period": "28/12–04/01",
+      "focus": "Truyền thông + Nhật 5 + Mạng + Thuật toán",
+      "deliverables": "Từ 02/01 nghỉ full ngày: học 3 ca/ngày; tiếp tục ôn Truyền thông cuối kỳ, Nhật 5, Mạng và Thuật toán. Mỗi tối trước ngày thi dành trọn cho môn thi hôm sau.",
+      "status": "Chưa làm",
+      "notes": null,
+      "source_row": 4
+    },
+    {
+      "period": "05–08/01",
+      "focus": "Chuỗi thi Nhật 5, Truyền thông, Mạng, Thuật toán",
+      "deliverables": "Dùng các ca ban ngày sau khi thi để chuẩn bị môn kế tiếp; mỗi tối trước ngày thi dành trọn cho môn thi ngày hôm sau.",
+      "status": "Chưa làm",
+      "notes": null,
+      "source_row": 5
+    },
+    {
+      "period": "09–13/01",
+      "focus": "Tư tưởng HCM + Nhật ngành + Kỹ thuật phần mềm",
+      "deliverables": "Tận dụng ca sáng, chiều để ôn Tư tưởng, Nhật ngành và Kỹ thuật phần mềm; hai ngày ôn Nhật ngành liên tục 10–11/01.",
+      "status": "Chưa làm",
+      "notes": null,
+      "source_row": 6
+    },
+    {
+      "period": "14–17/01",
+      "focus": "Hệ điều hành + Quản trị học",
+      "deliverables": "Học full ngày từ 14/01; tối trước ngày thi dành trọn cho Hệ điều hành (14/01) và Quản trị học (16/01).",
+      "status": "Chưa làm",
+      "notes": null,
+      "source_row": 7
+    },
+    {
+      "period": "18–22/01",
+      "focus": "An toàn thông tin",
+      "deliverables": "Học 3 ca/ngày cho An toàn thông tin; tối 21/01 dành trọn cho môn thi ngày 22/01.",
+      "status": "Chưa làm",
+      "notes": null,
+      "source_row": 8
+    }
+  ],
+  "rules": [
+    {
+      "text": "1. Nếu ngày mai thi môn nào, toàn bộ buổi tối hôm nay ưu tiên cho đúng môn đó.",
+      "source_row": 2
+    },
+    {
+      "text": "2. Không xếp môn khác, project hoặc nhiệm vụ phụ vào buổi tối trước ngày thi.",
+      "source_row": 3
+    },
+    {
+      "text": "3. Từ 02/01/2027, bạn nghỉ full ngày: bố trí ca sáng 08:30–11:30, ca chiều 14:00–17:00 và ca tối linh hoạt; riêng tối trước ngày thi chỉ dành cho môn thi hôm sau.",
+      "source_row": 4
+    },
+    {
+      "text": "4. Nhật ngành cần tối thiểu 2 ngày ôn liên tục; lịch hiện bố trí 10–11/01.",
+      "source_row": 5
+    },
+    {
+      "text": "5. Truyền thông có hai lần thi: giữa kỳ ngày 26/12/2026 và cuối kỳ ngày 06/01/2027. Mốc giữa kỳ 26/12 đã được xác nhận, không còn là ngày dự kiến.",
+      "source_row": 6
+    },
+    {
+      "text": "6. Nếu lịch thi giữa kỳ được công bố khác 30/12, cập nhật ngày đó và chuyển nguyên tắc buổi tối trước thi sang đúng môn Truyền thông.",
+      "source_row": 7
+    },
+    {
+      "text": "7. Các buổi tối T3/T6 trước 02/01 có thể vướng lịch gia sư cũ; lịch sau 02/01 được thiết kế theo trạng thái nghỉ full ngày.",
+      "source_row": 8
+    },
+    {
+      "text": "8. Lịch lab T5 chỉ ảnh hưởng các ngày trước 02/01 nếu vẫn còn.",
+      "source_row": 9
+    },
+    {
+      "text": "9. Đã loại Kinh tế chính trị; giữ Tư tưởng Hồ Chí Minh 10/01 và Quản trị học đại cương 17/01.",
+      "source_row": 10
+    },
+    {
+      "text": "- Lịch chính: Nhật 5 05/01; Truyền thông giữa kỳ 26/12 và cuối kỳ 06/01; Mạng 07/01; Thuật toán 08/01; Tư tưởng HCM 10/01; Nhật ngành 12/01; Kỹ thuật phần mềm 13/01; Hệ điều hành 15/01; Quản trị 17/01; ATTT 22/01.",
+      "source_row": 11
+    },
+    {
+      "text": "- Từ ngày 02/01/2027 được nghỉ full ngày; kế hoạch đã tăng cường ca sáng, chiều và tối từ mốc này.",
+      "source_row": 12
+    }
+  ],
+  "data_inconsistencies_and_gaps": [
+    {
+      "id": "inc-001",
+      "location": "Lịch ôn từng ngày R16 (28/12/2026)",
+      "detail": "Ngày 28/12 vẫn ghi \"Truyền thông 14:00–17:00: luyện giữa kỳ\" dù ngày 26/12 đã ghi THI GIỮA KỲ và ngày 30/12 ghi \"Giữa kỳ Truyền thông đã thi ngày 26/12\"."
+    },
+    {
+      "id": "inc-002",
+      "location": "Quy tắc & hướng dẫn R07 (Quy tắc 6)",
+      "detail": "Vẫn còn ghi chú cũ nhắc \"nếu lịch thi giữa kỳ được công bố khác 30/12\", trong khi R06 (Quy tắc 5) khẳng định mốc giữa kỳ 26/12 đã được xác nhận."
+    },
+    {
+      "id": "inc-003",
+      "location": "Lịch ôn từng ngày R03 (15/12/2026)",
+      "detail": "Cột Ca tối ghi \"project 8h-11h; AI Agent : 11h30-2h\" (nhiều khả năng là khung sáng/trưa ghi nhầm vào cột tối)."
+    },
+    {
+      "id": "inc-004",
+      "location": "Lịch ôn từng ngày R21–R40 (từ 02/01/2027)",
+      "detail": "Nhiều ngày ghép cả ca sáng (08:30–11:30) và ca chiều (14:00–17:00) trong cùng cột \"Ca chiều / nhiệm vụ chính\"."
+    },
+    {
+      "id": "inc-005",
+      "location": "Toàn bộ file nguồn",
+      "detail": "Không có thông tin giờ thi cụ thể, phòng thi/địa điểm, hình thức thi hay thời lượng thi cho bất kỳ môn nào; tất cả các trường này được để null để tránh suy đoán."
+    }
+  ],
+  "summary": {
+    "total_exam_events": 11,
+    "total_distinct_subjects": 10,
+    "subjects_with_midterm_and_final": [
+      "Nhập môn kỹ thuật truyền thông"
+    ],
+    "full_day_study_start_date": "2027-01-02",
+    "total_daily_entries": 40,
+    "total_weekly_goals": 7,
+    "total_rules": 11
+  }
+}

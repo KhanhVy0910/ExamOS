@@ -1,0 +1,28 @@
+{
+ "doc": "cn-photo-s05",
+ "source": "computer-networks/past-exams/đề chụp/05.jpg",
+ "questions": [
+  {
+   "id": "cn-photo-s05:5.3",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "TCP",
+   "type": "short",
+   "stem": "(Báo cáo thực hành 5.3) Nêu cấu trúc gói tin TCP.",
+   "options": [],
+   "answer": "Gồm header và dữ liệu. Header có 11 trường, 10 trường bắt buộc: Source port; Destination port; Sequence Number (nếu có SYN là số thứ tự khởi đầu, byte dữ liệu đầu tiên có số này cộng 1; nếu không là số thứ tự byte đầu tiên của đoạn); Acknowledgement Number (khi bật ACK: số thứ tự byte tiếp theo bên nhận chờ); Data offset (4 bit, độ dài header theo từ 32 bit, từ 5 đến 15 từ, tức 160–480 bit); Reserved (bằng 0); Flags; Window (số byte sẵn sàng nhận); Checksum (16 bit, cả header và dữ liệu); Urgent pointer (khi bật URG); Options (tuỳ chọn)",
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-s05",
+     "pages": [
+      1
+     ],
+     "no": "5.3"
+    }
+   ]
+  }
+ ],
+ "shared_question_refs": []
+}

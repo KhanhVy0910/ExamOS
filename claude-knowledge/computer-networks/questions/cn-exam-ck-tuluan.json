@@ -1,0 +1,102 @@
+{
+ "doc": "cn-exam-ck-tuluan",
+ "source": "computer-networks/past-exams/mmt-cki-tluan.docx",
+ "questions": [
+  {
+   "id": "cn-exam-ck-tuluan:20241-1",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Định tuyến",
+   "type": "short",
+   "stem": "(20241 – Tự luận câu 1, 1 điểm) Một Router có bảng chuyển tiếp (Forwarding Table) như sau:\n| Mạng đích | Cổng chuyển tiếp |\n|---|---|\n| 150.28.204.0 /22 | E1 |\n| 124.85.16.0 /21 | E2 |\n| 124.85.22.0 /23 | E3 |\nRouter xử lý như thế nào khi nhận được các gói tin có thông số dưới đây. Hãy giải thích.\na. Gói tin 1: Source Address: 150.28.204.12, Destination Address: 124.85.20.16, TTL = 20\nb. Gói tin 2: Source Address: 124.85.22.26, Destination Address: 150.28.196.10, TTL = 30",
+   "options": [],
+   "answer": "a. Giảm TTL còn 19 và chuyển tiếp ra cổng E2. b. Hủy gói tin và gửi thông báo ICMP Destination Unreachable về nút nguồn 124.85.22.26.",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-ck-tuluan",
+     "pages": [
+      1
+     ],
+     "no": "20241-1"
+    }
+   ],
+   "explanation": "a. 124.85.20.16 thuộc 124.85.16.0/21 (16–23) nhưng không thuộc 124.85.22.0/23 (22–23) → chỉ khớp E2. b. 150.28.196.10 không thuộc 150.28.204.0/22 (204–207) và không khớp dòng nào, bảng cũng không có tuyến mặc định."
+  },
+  {
+   "id": "cn-exam-ck-tuluan:20241-2",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Kiểm soát luồng và lỗi ARQ",
+   "type": "short",
+   "stem": "(20241 – Tự luận câu 2, 1 điểm) Trong tầng liên kết dữ liệu có hai phương pháp điều khiển luồng là Dừng và chờ (stop-and-wait) và Cửa sổ trượt (sliding windows). Cho một liên kết có tốc độ R = 100 Mbps, cần truyền 1 dữ liệu có kích thước tổng tại tầng liên kết dữ liệu là L = 500 KB. Giả sử kích thước một khung dữ liệu là F = 2 KB. RTT giữa 2 nút của liên kết là 4 ms. Coi như kích thước khung báo nhận là vô cùng bé. Tính thời gian truyền hết dữ liệu nếu với phương pháp cửa sổ trượt với kích thước cửa sổ W = 10. Truyền hết dữ liệu được coi là khi đã nhận được báo nhận cuối cùng. Quy ước: 1 MB = 10^3 KB = 10^6 byte, 1 Mbps = 10^3 Kbps = 10^6 bps",
+   "options": [],
+   "answer": "105,44 ms",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-ck-tuluan",
+     "pages": [
+      1
+     ],
+     "no": "20241-2"
+    }
+   ],
+   "explanation": "Số khung = 500/2 = 250. Thời gian phát 1 khung $t_F$ = 2000·8/10^8 = 0,16 ms. Phát 10 khung mất 1,6 ms < $t_F$ + RTT = 4,16 ms nên phải chờ; mỗi chu kỳ 4,16 ms gửi 10 khung, tổng 25 chu kỳ. T = 24×4,16 + 10×0,16 + 4 = 105,44 ms."
+  },
+  {
+   "id": "cn-exam-ck-tuluan:20232-1",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Định tuyến",
+   "type": "short",
+   "stem": "(20232 – Tự luận câu 1, 1 điểm) Giả sử có một mạng gồm các router kết nối và giá thành từng kết nối như hình dưới. Hãy dùng thuật toán Dijkstra để tính toán cây đường đi ngắn nhất từ router A tới các nút còn lại. (Các cạnh: A–B 2, A–E 1, B–C 8, B–E 7, C–E 6, C–D 1, D–E 2)",
+   "options": [],
+   "answer": "A→E: 1 (trực tiếp); A→B: 2 (trực tiếp); A→D: 3 (A–E–D); A→C: 4 (A–E–D–C)",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-ck-tuluan",
+     "pages": [
+      1
+     ],
+     "no": "20232-1"
+    }
+   ],
+   "explanation": "Bước 0: N={A}: B=2, E=1. Bước 1: thêm E: D=1+2=3, C=1+6=7. Bước 2: thêm B: C=min(7,10)=7. Bước 3: thêm D: C=min(7,3+1)=4. Bước 4: thêm C.",
+   "images": [
+    "assets/questions/cn-exam-ck-tuluan_20232-1-1.webp"
+   ]
+  },
+  {
+   "id": "cn-exam-ck-tuluan:20232-2",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Kiểm soát luồng và lỗi ARQ",
+   "type": "short",
+   "stem": "(20232 – Tự luận câu 2, 1 điểm) Cho một đường kết nối mạng giữa A và B. Trễ lan truyền giữa A và B là 1 ms. Băng thông đường truyền giữa A và B là 100 Mbps và chỉ phục vụ cho kết nối giữa A và B. Chúng ta cần chuyển dữ liệu từ A đến B, sử dụng cơ chế truyền truyền-và-chờ (start-and-stop), MTU đường truyền là 1000 bytes. Trên đường truyền không xảy ra tình trạng lỗi gói tin khi nhận được nhưng tỷ lệ mất gói tin khi truyền được là 20%. Thời gian timeout được thiết lập là 3 ms. Tính thời gian truyền trung bình từ A đến B để truyền hết 10MB dữ liệu. (Lưu ý: Coi 1 MB = 1000000 bytes, kích thước gói tin ACK là không đáng kể, coi phần header mỗi gói tin bằng 0)",
+   "options": [],
+   "answer": "≈ 28,3 s",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-ck-tuluan",
+     "pages": [
+      1
+     ],
+     "no": "20232-2"
+    }
+   ],
+   "explanation": "Số gói = 10^7/1000 = 10^4. Phát 1 gói: 8000/10^8 = 0,08 ms; lần thành công: 0,08 + 2×1 = 2,08 ms. Số lần mất trung bình mỗi gói = 0,2/0,8 = 0,25, mỗi lần tốn 3 ms (time-out tính từ lúc bắt đầu gửi). T = 10^4 × (0,25×3 + 2,08) = 28300 ms.",
+   "note": "Nếu tính time-out từ khi phát xong gói (3,08 ms mỗi lần mất) thì T ≈ 28,5 s."
+  }
+ ],
+ "shared_question_refs": [
+  "cn-exam-ck20231:tl1",
+  "cn-exam-ck20231:tl2"
+ ]
+}

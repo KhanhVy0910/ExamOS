@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 725 378" width="725" height="378">
+  <rect x="0" y="0" width="725" height="378" fill="#ffffff"/>
+  
+  <defs>
+    <style>
+      .title { font-family: "Segoe UI", Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #1e293b; }
+      .sub { font-family: "Segoe UI", Arial, sans-serif; font-size: 11px; fill: #475569; }
+      .label { font-family: "Segoe UI", Arial, sans-serif; font-size: 11.5px; fill: #0f172a; }
+      .label-b { font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #0f172a; }
+      .label-sm { font-family: "Segoe UI", Arial, sans-serif; font-size: 10px; fill: #1e293b; }
+      .stereo { font-family: "Segoe UI", Arial, sans-serif; font-size: 9.5px; font-style: italic; fill: #334155; }
+      .mult { font-family: "Segoe UI", Arial, sans-serif; font-size: 11px; font-weight: 600; fill: #0f172a; }
+      .annot { font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #b91c1c; }
+      .cls-box { fill: #f8fafc; stroke: #1e293b; stroke-width: 1.5; }
+      .cls-blue { fill: #e0f2fe; stroke: #0369a1; stroke-width: 1.5; }
+      .uc { fill: #f1f5f9; stroke: #334155; stroke-width: 1.4; }
+      .boundary { fill: #ffffff; stroke: #475569; stroke-width: 1.3; }
+      .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.2; rx: 6; }
+      .line { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+      .dashed { stroke: #334155; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+      .annot-line { stroke: #b91c1c; stroke-width: 1.6; stroke-dasharray: 6,4; fill: none; }
+    </style>
+    <marker id="arrow-open" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M1,1 L9,5 L1,9" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+    </marker>
+    <marker id="arrow-solid" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arrow-red" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,1 L8,4.5 L0,8 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="gen" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#1e293b" stroke-width="1.4"/>
+    </marker>
+    <marker id="agg-start" markerWidth="16" markerHeight="12" refX="1" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M1,6 L8,1 L15,6 L8,11 z" fill="#ffffff" stroke="#1e293b" stroke-width="1.4"/>
+    </marker>
+    <marker id="comp-start" markerWidth="16" markerHeight="12" refX="1" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M1,6 L8,1 L15,6 L8,11 z" fill="#1e293b" stroke="#1e293b" stroke-width="1.2"/>
+    </marker>
+    <marker id="agg-end" markerWidth="16" markerHeight="12" refX="15" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M1,6 L8,1 L15,6 L8,11 z" fill="#ffffff" stroke="#1e293b" stroke-width="1.4"/>
+    </marker>
+    <marker id="comp-end" markerWidth="16" markerHeight="12" refX="15" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M1,6 L8,1 L15,6 L8,11 z" fill="#1e293b" stroke="#1e293b" stroke-width="1.2"/>
+    </marker>
+  </defs>
+
+  <text x="360" y="22" text-anchor="middle" class="title">UML Class Diagram (Hệ thống đặt hàng)</text>
+  <rect x="130" y="82" width="155" height="88" fill="#e0f2fe" stroke="#0c4a6e" stroke-width="1.4"/>
+  <rect x="130" y="82" width="155" height="24" fill="#bae6fd" stroke="#0c4a6e" stroke-width="1.4"/>
+  <text x="207.5" y="99" text-anchor="middle" class="label-b">Customer</text>
+  <text x="136" y="120" class="label-sm">-name : String</text>
+  <text x="136" y="134" class="label-sm">-deliveryAddress : String</text>
+  <text x="136" y="148" class="label-sm">-phone : String</text>
+  <text x="136" y="162" class="label-sm">-creditRating : char</text>
+  <rect x="400" y="82" width="145" height="124" fill="#e0f2fe" stroke="#0c4a6e" stroke-width="1.4"/>
+  <rect x="400" y="82" width="145" height="24" fill="#bae6fd" stroke="#0c4a6e" stroke-width="1.4"/>
+  <text x="472.5" y="99" text-anchor="middle" class="label-b">Order</text>
+  <text x="406" y="120" class="label-sm">-dateReceived : date</text>
+  <text x="406" y="134" class="label-sm">-isPrepaid : boolean</text>
+  <text x="406" y="148" class="label-sm">-num : String</text>
+  <text x="406" y="162" class="label-sm">-price : float</text>
+  <line x1="400" y1="170" x2="545" y2="170" stroke="#0c4a6e" stroke-width="1.2"/>
+  <text x="406" y="184" class="label-sm">+dispatch()</text>
+  <text x="406" y="198" class="label-sm">+close()</text>
+  <rect x="35" y="252" width="140" height="96" fill="#e0f2fe" stroke="#0c4a6e" stroke-width="1.4"/>
+  <rect x="35" y="252" width="140" height="24" fill="#bae6fd" stroke="#0c4a6e" stroke-width="1.4"/>
+  <text x="105.0" y="269" text-anchor="middle" class="label-b">CorporateCustomer</text>
+  <text x="41" y="290" class="label-sm">-contact : String</text>
+  <text x="41" y="304" class="label-sm">-creditRating : char</text>
+  <text x="41" y="318" class="label-sm">-creditLimit : int</text>
+  <line x1="35" y1="326" x2="175" y2="326" stroke="#0c4a6e" stroke-width="1.2"/>
+  <text x="41" y="340" class="label-sm">+remind()</text>
+  <rect x="205" y="252" width="140" height="46" fill="#e0f2fe" stroke="#0c4a6e" stroke-width="1.4"/>
+  <rect x="205" y="252" width="140" height="24" fill="#bae6fd" stroke="#0c4a6e" stroke-width="1.4"/>
+  <text x="275.0" y="269" text-anchor="middle" class="label-b">PersonalCustomer</text>
+  <text x="211" y="290" class="label-sm">-creditCard : String</text>
+  <rect x="400" y="270" width="120" height="46" fill="#e0f2fe" stroke="#0c4a6e" stroke-width="1.4"/>
+  <rect x="400" y="270" width="120" height="24" fill="#bae6fd" stroke="#0c4a6e" stroke-width="1.4"/>
+  <text x="460.0" y="287" text-anchor="middle" class="label-b">OrderLine</text>
+  <text x="406" y="308" class="label-sm">-qty : int</text>
+  <rect x="585" y="255" width="115" height="74" fill="#e0f2fe" stroke="#0c4a6e" stroke-width="1.4"/>
+  <rect x="585" y="255" width="115" height="24" fill="#bae6fd" stroke="#0c4a6e" stroke-width="1.4"/>
+  <text x="642.5" y="272" text-anchor="middle" class="label-b">Product</text>
+  <text x="591" y="293" class="label-sm">-name : String</text>
+  <text x="591" y="307" class="label-sm">-price : float</text>
+  <text x="591" y="321" class="label-sm">-remarks : String</text>
+  <line x1="285" y1="130" x2="400" y2="130" class="line"/>
+  <text x="300" y="122" text-anchor="middle" class="mult">1</text>
+  <text x="386" y="146" text-anchor="middle" class="mult">*</text>
+  <path d="M105,252 L105,220 L275,220 L275,252" class="line"/>
+  <line x1="205" y1="220" x2="205" y2="172" class="line" marker-end="url(#gen)"/>
+  <line x1="460" y1="206" x2="460" y2="270" class="line"/>
+  <text x="472" y="228" text-anchor="middle" class="mult">1</text>
+  <text x="444" y="263" text-anchor="middle" class="mult">0..*</text>
+  <line x1="520" y1="295" x2="585" y2="295" class="line"/>
+  <text x="536" y="287" text-anchor="middle" class="mult">0..*</text>
+  <text x="570" y="311" text-anchor="middle" class="mult">1</text>
+  <line x1="342" y1="54" x2="342" y2="124" class="annot-line" marker-end="url(#arrow-red)"/>
+  <text x="342" y="46" text-anchor="middle" class="annot">Association</text>
+  <line x1="600" y1="115" x2="550" y2="115" class="annot-line" marker-end="url(#arrow-red)"/>
+  <text x="606" y="119" text-anchor="start" class="annot">Attribute</text>
+  <line x1="600" y1="184" x2="482" y2="184" class="annot-line" marker-end="url(#arrow-red)"/>
+  <text x="606" y="188" text-anchor="start" class="annot">Operation</text>
+  <line x1="92" y1="200" x2="195" y2="200" class="annot-line" marker-end="url(#arrow-red)"/>
+  <text x="86" y="204" text-anchor="end" class="annot">Generalization</text>
+  <line x1="230" y1="346" x2="182" y2="346" class="annot-line" marker-end="url(#arrow-red)"/>
+  <text x="238" y="350" text-anchor="start" class="annot">Class</text>
+</svg>

@@ -1,0 +1,226 @@
+@q os-exam-ck20241:91b56e
+ref=os-lec-ch03:48-50
+why=P1 chờ S1, P2 chờ S2 và S3 nên P3 chạy trước: b = 3+2 = 5 rồi V(S1). Từ đây lệnh b = b*2 của P3 và lệnh a = a+b của P1 có thể xen kẽ. Nếu P1 cộng khi b = 5: a = (2+5)*2 = 14. Nếu P1 cộng khi b đã là 10: a = (2+10)*2 = 24. P2 chỉ nhân sau cả V(S3) và V(S2) nên b = 10*a, tức (14, 140) hoặc (24, 240).
+C=a = 10 đòi hỏi P1 cộng khi b = 3, nhưng P(S1) buộc P1 đợi P3 cập nhật b thành 5.
+D=b luôn bằng 10*a khi kết thúc, nên a = 24 cho b = 240 chứ không phải 480.
+E=b = 140 chỉ đi cùng a = 14; với a = 24 thì b = 240.
+@q os-exam-ck20241:33e5ef
+ref=os-lec-ch04:74
+why=Chương trình Overlay được chia mức cố định từ trước, phần được nạp không đổi giữa các lần chạy. Bài giảng ghi rõ: cung cấp thêm bộ nhớ tự do, hiệu quả vẫn không đổi.
+A=Thêm bộ nhớ thì có thêm khung trang, giữ được nhiều trang hơn và giảm lỗi trang.
+C=Cấu trúc tuyến tính nạp toàn bộ chương trình; bài giảng không gắn đặc điểm "thêm bộ nhớ hiệu quả không đổi" cho cấu trúc này mà nêu riêng cho Overlay.
+D=Thêm bộ nhớ thì giữ lại được nhiều modul đã nạp, bớt phải nạp lại.
+E=Thêm bộ nhớ thì giữ được nhiều đoạn cùng lúc, bớt hoán đổi đoạn.
+@q os-exam-ck20241:cpusched
+ref=os-lec-ch02:36-37
+why=Bộ điều phối CPU chạy rất thường xuyên (ví dụ 100 ms một lần) nên phải quyết định nhanh; tốn 10 ms cho mỗi lần đã phí khoảng 9% thời gian CPU.
+A=Chọn từ Job queue là việc của điều phối công việc (long-term); điều phối CPU chọn từ hàng đợi sẵn sàng.
+B=Phối hợp tiến trình thiên về vào ra và thiên về tính toán là vấn đề của điều phối công việc.
+C=Ngược lại: điều phối CPU được thực hiện thường xuyên, điều phối công việc mới không thường xuyên.
+D=Mức độ đa chương trình do điều phối công việc điều khiển.
+@q os-exam-ck20241:0bbcae
+ref=os-lec-ch05:147-148;os-lec-ch05:172
+why=EB 58 là lệnh nhảy qua bảng tham số dài của FAT32 (tới offset 5Ah). Hai byte ở offset 0Eh là 24 03 = 0324h = 804 sector để dành trước bảng FAT, đặc trưng của FAT32.
+A=FAT16 thường bắt đầu bằng EB 3C vì bảng tham số ngắn hơn, và số sector để dành thường là 1.
+B=Không khớp cấu trúc bảng tham số FAT32 thể hiện qua EB 58 và 804 sector để dành.
+D=Boot sector NTFS mang tên hệ thống "NTFS" ở offset 3, không phải "MSDOS5.0".
+E=FAT12 cũng dùng bảng tham số ngắn như FAT16 (EB 3C) và ít sector để dành.
+@q os-exam-ck20241:9e188
+ref=os-lec-ch05:27-33;os-lec-ch05:51
+why=File đã được mở từ trước, thông tin của nó nằm trong bảng file đang mở nên thao tác ghi trên file đã mở không phải duyệt lại thư mục.
+A=Ghi file phải dựa vào trường vị trí để tìm nơi chứa file trên thiết bị.
+B=Con trỏ ghi thay đổi sau mỗi thao tác ghi.
+C=Kích thước và thời gian sửa đổi thay đổi khi ghi, phải cập nhật vào bản ghi file.
+D=Đây chính là mục đích của thao tác ghi.
+@q os-exam-ck20241:6f54c4
+ref=os-lec-ch03:33-37;os-lec-ch03:45
+why=Khóa trong ở dạng cơ bản cho kết quả điều độ chưa hợp lý. Test And Set không đảm bảo chờ đợi hữu hạn: ai vào đoạn găng tiếp theo phụ thuộc thời điểm tài nguyên được giải phóng.
+A=Đèn báo đưa tiến trình chờ vào hàng đợi và đánh thức khi V(S), đáp ứng các điều kiện.
+C=Bản mở rộng tìm tiến trình đang đợi kế tiếp để trao quyền, nên khắc phục được chờ đợi vô hạn.
+E=Dekker thêm biến turn để phân xử khi cả hai cùng muốn vào, là điều độ hợp lý cho hai tiến trình.
+@q os-exam-ck20241:f249ad
+ref=os-lec-ch04:243-250
+why=OPT đuổi trang có lần sử dụng tiếp theo xa nhất, tức cần biết tương lai nên không cài đặt được trong thực tế; bốn thuật toán còn lại chỉ dựa vào quá khứ.
+A=FIFO dựa vào thời điểm nạp trang, là thông tin quá khứ.
+B=LFU dựa vào bộ đếm số lần đã truy nhập.
+C=MFU cũng dựa vào bộ đếm số lần đã truy nhập.
+D=LRU dựa vào lần sử dụng gần nhất trong quá khứ.
+@q os-exam-ck20241:d891a6
+ref=os-lec-ch03:45
+why=Bài giảng nêu hai nhược điểm: tiến trình phải chờ đợi tích cực (liên tục kiểm tra khóa, phí CPU) và không đảm bảo yêu cầu chờ đợi hữu hạn.
+A=Khi khóa mở, tiến trình đang kiểm tra sẽ vào được ngay nên tính tiến triển vẫn đạt.
+C=Lệnh TestAndSet không thể phân chia nên chỉ một tiến trình chiếm được khóa, loại trừ lẫn nhau vẫn đạt.
+@q os-exam-ck20241:68a804
+ref=os-lec-ch02:89-99
+why=Phát biểu sai vì mỗi luồng có ngăn xếp và tập thanh ghi riêng; các luồng chỉ chia sẻ mã, dữ liệu và tài nguyên khác.
+B=Đúng: các luồng cùng nằm trong không gian địa chỉ của tiến trình.
+C=Đúng: một luồng bị chặn thì luồng khác vẫn phản hồi được người dùng.
+D=Đúng: chỉ có một bộ xử lý nên các luồng thay nhau chạy.
+E=Đúng: bài giảng ghi một tiến trình có ít nhất một luồng.
+@q os-exam-ck20241:0a5d59
+ref=os-lec19-ch05:23
+why=Vùng đệm gắn với thiết bị/file được xây dựng khi mở thiết bị/file, phục vụ riêng cho thiết bị đó và bị xóa khi đóng.
+A=Tránh tạo xóa nhiều lần là ưu điểm của vùng đệm gắn với hệ thống.
+C=Trở thành tài nguyên găng, phải điều độ là đặc điểm của vùng đệm gắn với hệ thống vì nhiều tiến trình dùng chung.
+D=Tồn tại suốt thời gian hệ thống hoạt động là đặc điểm của vùng đệm gắn với hệ thống.
+@q os-exam-ck20241:981ee8
+ref=os-lec-ch04:225-233
+why=Đoạn 3 (đánh số từ 0) dài 5456B, có 6 trang, khớp với 6 phần tử đã cho. 4572 = trang 4, độ lệch 572. Phần tử số 4 của dãy 7, 4, 12, 8, 6, 9 là 6, nên địa chỉ là 6*1000 + 572 = 6572.
+A=8572 dùng phần tử thứ 4 đếm từ 1 (giá trị 8), trong khi số hiệu trang đếm từ 0.
+B=Kết quả 6572 có trong các phương án.
+D=10028 lấy 4572 + 5456, là cộng địa chỉ tương đối với kích thước đoạn chứ không tra bảng trang.
+E=12572 dùng khung 12 của trang 2, trong khi địa chỉ thuộc trang 4.
+@q os-exam-ck20241:f899bd
+ref=os-lec-ch04:225-233
+why=Các đoạn đánh số từ 0 nên đoạn 2 dài 24668B. Số trang = làm tròn lên 24668/1000 = 25, mỗi trang ứng với một phần tử.
+A=24 là làm tròn xuống, bỏ sót 668B cuối.
+B=Giá trị đúng 25 có trong các phương án.
+D=8 là số trang của đoạn 1 (7434B) hoặc đoạn 4 (7910B).
+E=7 là làm tròn xuống kích thước 7434B của đoạn 1, sai cả đoạn lẫn cách làm tròn.
+@q os-exam-ck20241:130c34
+ref=os-lec-ch04:225-233
+why=Trang chứa chương trình: 13 + 8 + 25 + 6 + 8 = 60. Phần quản lý: 5 bảng trang (mỗi đoạn một bảng) và 1 bảng đoạn, mỗi bảng một trang riêng. Tổng 60 + 5 + 1 = 66.
+A=61 mới tính thêm bảng quản lý đoạn, thiếu 5 bảng trang.
+B=Giá trị đúng 66 có trong các phương án.
+C=65 mới tính thêm 5 bảng trang, thiếu bảng quản lý đoạn.
+E=60 chỉ là số trang của chương trình, chưa kể phần quản lý.
+@q os-exam-ck20241:b6f9d4
+ref=os-lec-ch01:80
+why=Theo bài giảng, tính tổng quát đòi hỏi hệ thống có tính kế thừa và có khả năng thích nghi với những thay đổi có thể xảy ra (ví dụ Y2K, FAT 12/16/32).
+B=Nhiều mức với hiệu quả khác nhau thuộc tính Thuận tiện (trang 82).
+C=Hạn chế truy nhập bất hợp pháp thuộc tính An toàn (trang 76).
+D=Hoạt động chuẩn xác thuộc Độ tin cậy cao (trang 74).
+@q os-exam-ck20241:c72193
+ref=os-lec-ch02:22-24;os-lec-ch02:34
+why=Tiến trình đưa ra yêu cầu vào ra phải đợi trong hàng đợi thiết bị, nên chuyển từ thực hiện sang chờ đợi.
+B=Tiến trình chưa chạy xong, nó sẽ tiếp tục khi vào ra hoàn thành.
+C=Trong lúc chờ dữ liệu, tiến trình không dùng CPU nên không thể giữ trạng thái thực hiện.
+D=Trạng thái bắt đầu chỉ có khi tiến trình vừa được tạo.
+@q os-exam-ck20241:60a429
+ref=os-lec-ch02:89-99
+why=Các luồng trong một tiến trình chia sẻ đoạn mã lệnh, đoạn dữ liệu và tài nguyên như file đang mở.
+A=Mỗi luồng có ngăn xếp riêng.
+B=Các luồng dùng chung không gian địa chỉ của tiến trình; không gian riêng là đặc điểm của tiến trình.
+D=Trên hệ đơn bộ xử lý các luồng chỉ thay nhau chạy, không thực sự song song.
+E=Luồng không đứng riêng mà phải nằm trong một tiến trình.
+@q os-exam-ck20241:f34ca1
+ref=os-lec-ch05:144;os-lec-ch05:147;os-lec-ch05:171-172
+why=Offset 0Eh: 24 03 = 0324h = 804 sector để dành. Offset 10h: 2 bảng FAT. Offset 24h: 6E 3E 00 00 = 3E6Eh = 15982 sector mỗi bảng FAT. Vùng dữ liệu FAT32 đứng ngay sau các bảng FAT: 804 + 2*15982 = 32768.
+A=34817 bằng 34816 + 1, đã cộng nhầm 2048 sector ẩn đứng trước phân vùng và lệch thêm 1.
+C=Giá trị đúng 32768 có trong các phương án.
+D=32769 thừa 1; sector đánh số từ 0 nên sector đầu vùng dữ liệu đúng bằng tổng số sector đứng trước.
+E=32027 không bằng 804 + 2*15982.
+F=34816 = 32768 + 2048, tức tính từ đầu đĩa vì cộng cả sector ẩn, trong khi đề hỏi so với đầu phân vùng.
+@q os-exam-ck20241:fbfad0
+ref=os-lec-ch04:98
+why=First Fit dừng ngay ở vùng trống đầu tiên đủ lớn, không cần xét hết danh sách.
+A=Best Fit phải xét cả danh sách để tìm vùng vừa vặn nhất.
+B=Next Fit cũng dừng ở vùng đủ lớn kế tiếp nhưng không có trong bài giảng, và phải lưu thêm vị trí tìm lần trước; đáp án chuẩn cho câu "nhanh nhất" là First Fit.
+C=Worst Fit phải xét cả danh sách để tìm vùng lớn nhất.
+D=Second Fit bỏ qua vùng đủ lớn đầu tiên để tìm tiếp nên chậm hơn First Fit.
+@q os-exam-ck20241:a2df0d
+ref=os-lec-ch04:240;os-lec19-ch05:17
+why=Lỗi trang phát sinh từ chính lệnh truy nhập bộ nhớ của tiến trình đang chạy, tức nguồn gốc ở bên trong bộ xử lý, nên là ngắt trong.
+A=Ngắt cứng do tín hiệu của thiết bị phần cứng gây ra.
+B=Ngắt ngoài đến từ thiết bị bên ngoài, độc lập với lệnh đang chạy.
+D=Ngắt mềm do chương trình chủ động gọi bằng lệnh ngắt; ở đây tiến trình chỉ truy nhập bộ nhớ.
+E=Lỗi trang phải được xử lý ngay thì lệnh mới tiếp tục được, không thể che đi.
+@q os-exam-ck20241:555aed
+ref=os-lec-ch02:31;os-lec-ch02:131-134
+why=Tiến trình chờ vào ra không dùng CPU. Giao CPU cho tiến trình khác giúp tận dụng khoảng thời gian đó, tức giảm thời gian rảnh của processor.
+A=Chuyển CPU không liên quan tới việc chia sẻ vùng nhớ.
+B=Chuyển CPU khi vào ra không bảo đảm thời hạn kết thúc của tiến trình nào.
+C=Tính đáp ứng là mục tiêu của phân chia thời gian; lý do trực tiếp khi có vào ra là CPU đang rảnh.
+D=Tốc độ thiết bị vào ra do phần cứng quyết định, không đổi khi chuyển CPU.
+@q os-exam-ck20241:fa1a63
+ref=os-lec-ch03:23-25
+why=Phát biểu sai: tài nguyên găng là tài nguyên có khả năng phục vụ hạn chế mà nhiều tiến trình cùng cần, không thể dùng chung vô hạn.
+A=Đúng: biến dùng chung như counter trong bài toán sản xuất - tiêu thụ là tài nguyên găng.
+B=Đúng: máy in chỉ phục vụ được một tiến trình tại một thời điểm.
+C=Đúng: file đang được ghi không thể để nhiều tiến trình cùng sửa tùy ý.
+@q os-exam-ck20221:deadlock
+ref=os-lec-ch03:284-301
+why=Đã cấp tổng (2, 9, 10) nên còn (1, 0, 2). P2 cần (1,0,0) chạy được, trả lại còn (2,0,2). P5 cần (2,0,1) chạy được, còn (2,0,3). Lúc này P1 cần 5 C, P3 cần 3 B, P4 cần 3 A đều không đủ, nên P1, P3, P4 bế tắc.
+A=P2 và P5 đều được đáp ứng và kết thúc nên không bế tắc.
+B=Sau P2 và P5, không tiến trình nào còn lại được đáp ứng.
+D=P5 kết thúc được; còn P3 bị bỏ sót.
+E=P2 được đáp ứng ngay từ đầu; còn P1 bị bỏ sót.
+@q os-exam-ck20221:repl
+ref=os-lec-ch04:243-250
+why=OPT cần biết các truy nhập trong tương lai nên chỉ dùng làm chuẩn so sánh; các thuật toán còn lại dựa vào quá khứ và cài đặt được.
+B=MFU dựa vào bộ đếm số lần đã truy nhập.
+C=LRU dựa vào lần sử dụng gần nhất trong quá khứ.
+D=FIFO dựa vào thứ tự nạp trang.
+E=LFU dựa vào bộ đếm số lần đã truy nhập.
+@q os-exam-ck20221:buddy
+ref=os-lec-ch04:99-113
+why=Buddy cấp khối 2^k nhỏ nhất đủ chứa: 14→16K, 26→32K, 9→16K, 44→64K. Phần dư: 2 + 6 + 7 + 20 = 35K.
+B=160K không phải phần dư; tổng các khối đã cấp chỉ là 128K.
+C=120K không khớp: phần dư đúng là 128K - 93K = 35K.
+D=50K lớn hơn tổng phần dư thực tế 2 + 6 + 7 + 20.
+E=64K là kích thước khối cấp cho yêu cầu 44K, không phải phần lãng phí.
+@q os-exam-ck20221:shareddir
+ref=os-lec-ch05:62
+why=Phát biểu sai: file có thể được nhiều thư mục cùng liên kết, nên xóa ở một nơi có thể chỉ gỡ liên kết; nội dung chỉ xóa khi người tạo xóa hoặc mất liên kết cuối.
+A=Đúng: file có nhiều đường dẫn nên khi duyệt (ví dụ sao lưu) có thể gặp nhiều lần.
+B=Đúng: thư mục được lưu như một file chứa các bản ghi về file khác.
+C=Đúng: đây chính là ý nghĩa của thư mục dùng chung.
+E=Đã có phương án D là phát biểu không chính xác.
+@q os-exam-ck20221:readfile
+ref=os-lec-ch05:34-41;os-lec-ch05:51
+why=File đã được mở, thông tin nằm trong bảng file đang mở nên lần đọc không phải duyệt lại thư mục.
+A=Đọc file có thể phải cập nhật thuộc tính như thời điểm truy nhập gần nhất.
+B=Con trỏ file dịch đi sau mỗi lần đọc.
+D=Đây chính là mục đích của thao tác đọc.
+E=Phải xác định vị trí file trên thiết bị mới đọc được dữ liệu.
+@q os-exam-ck20221:convenient
+ref=os-lec-ch01:82
+why=Bài giảng định nghĩa tính Thuận tiện: dễ sử dụng, nhiều mức với hiệu quả khác nhau, có hệ thống trợ giúp phong phú.
+B=Hiệu quả nói về khai thác triệt để tài nguyên (trang 78).
+C=An toàn nói về bảo vệ dữ liệu và hạn chế truy nhập bất hợp pháp (trang 76).
+D=Tổng quát theo thời gian nói về tính kế thừa và thích nghi (trang 80).
+E=Tin cậy cao nói về thông báo và hoạt động chuẩn xác (trang 74).
+@q os-exam-ck20221:thread
+ref=os-lec-ch02:89-99
+why=Phát biểu sai vì mỗi luồng có ngăn xếp và tập thanh ghi riêng.
+B=Đúng: các luồng dùng chung đoạn mã và đoạn dữ liệu của tiến trình.
+C=Đúng: một luồng bị chặn thì luồng khác vẫn phản hồi được.
+D=Đúng: một tiến trình có ít nhất một luồng.
+E=Đúng: chỉ có một bộ xử lý nên các luồng thay nhau chạy.
+@q os-exam-ck20221:bootsig
+ref=os-lec-ch05:148
+why=Trường ở offset 26h của bảng tham số FAT12/FAT16 mang giá trị 29h, đánh dấu boot sector mở rộng.
+A=F7 không phải giá trị đánh dấu; gần giống là F8, mã khuôn dạng đĩa cứng.
+C=92 là 29 viết đảo chữ số.
+D=AA là một nửa của chữ ký hệ thống 55AA ở cuối sector, không phải dấu hiệu mở rộng.
+E=55 cũng thuộc chữ ký hệ thống 55AA ở cuối sector.
+@q os-exam-ck20221:sync
+ref=os-lec-ch03:33-37;os-lec-ch03:45
+why=Kiểm tra và xác lập không đảm bảo chờ đợi hữu hạn; khóa trong ở dạng cơ bản cho kết quả điều độ chưa hợp lý.
+C=Đèn báo có hàng đợi và cơ chế đánh thức, đáp ứng các điều kiện.
+D=Bản mở rộng trao quyền lần lượt cho tiến trình đang đợi, khắc phục chờ đợi vô hạn.
+E=Dekker dùng thêm biến turn nên điều độ hợp lý cho hai tiến trình.
+@q os-exam-ck20221:busywait
+ref=os-lec-ch03:51-53
+why=Khi đèn báo không dương, tiến trình gọi block() và vào hàng đợi, nhường CPU cho tiến trình khác thay vì lặp kiểm tra.
+A=Tiến trình lặp liên tục lệnh TestAndSet cho tới khi khóa mở.
+B=Bản mở rộng vẫn có vòng lặp While(Waiting[i] && TestAndSet(Lock)).
+C=Tiến trình lặp kiểm tra byte khóa của tiến trình kia.
+E=Dekker vẫn dùng vòng lặp chờ trên biến khóa và biến turn.
+@q os-exam-ck20221:semab
+ref=os-lec-ch03:48-50;os-lec-ch03:75-77
+why=P2 chỉ tăng b sau khi P1 đã tăng a và V(S1), nên b <= a. S2 = 5 cho P1 đi trước P2 tối đa 5 lần, nên a <= b+5. Từ b <= a suy ra b <= a+5 cũng luôn đúng.
+A=Sai ngay sau lần đầu P1 chạy: a = 1, b = 0.
+D=a và b tăng mãi nên tổng vượt 5, ví dụ a = b = 3.
+@q os-exam-ck20221:waitgraph
+ref=os-lec-ch03:276-283
+why=B sai vì đồ thị chờ đợi dùng để nhận biết bế tắc đã xảy ra, không phải để ngăn ngừa. D sai khi phát biểu tổng quát: chu trình chỉ chắc chắn là bế tắc nếu mỗi tài nguyên có đúng một đơn vị.
+A=Đúng: đồ thị chỉ có các đỉnh dạng tiến trình.
+C=Đúng: đây là phiên bản thu gọn của đồ thị cung cấp tài nguyên.
+E=Đúng: cung Pi → Pj nghĩa là Pi đang đợi Pj giải phóng tài nguyên.
+@q os-exam-ck20221:fifo3
+ref=os-lec-ch04:243-244
+why=Lỗi tại 1, 2, 3, 4, 1, 2, 5, 3, 4 = 9 lần; không lỗi tại 1, 2 (sau 5) và 5 cuối cùng.
+A=10 là số lỗi khi có 4 khung trang (nghịch lý Belady), không phải 3 khung.
+B=8 thiếu một lỗi so với mô phỏng từng bước.
+D=7 là số lỗi của thuật toán OPT với 3 khung trên dãy này.

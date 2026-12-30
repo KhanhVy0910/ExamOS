@@ -1,0 +1,58 @@
+{
+ "doc": "cn-photo-r838",
+ "source": "computer-networks/past-exams/đề chụp/Hình rnh838.jpg",
+ "questions": [
+  {
+   "id": "cn-photo-r838:b1b",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Địa chỉ IP",
+   "type": "short",
+   "stem": "(Bài 1b) Cho đồ hình như câu trước (192.168.9.0/24, /27). Gán địa chỉ IP cho mỗi giao diện và hoàn thành bảng sau (dòng 2 trong bảng là một ví dụ): Thiết bị, Giao diện, Địa chỉ IP, Địa chỉ Broadcast, Default Gateway.\nVí dụ lời giải (theo ảnh cn-photo-mmt2, mmt3):\n| Thiết bị | Giao diện | Địa chỉ IP | Broadcast | Default Gateway |\n|---|---|---|---|---|\n| R1 | Fa0/0 | 192.168.9.1 | 192.168.9.31 | – |\n| R1 | S0/0/0 | 192.168.9.33 | 192.168.9.63 | – |\n| R1 | S0/0/1 | 192.168.9.65 | 192.168.9.95 | – |\n| R2 | S0/0/0 | 192.168.9.34 | 192.168.9.63 | – |\n| R2 | Fa0/0 | 192.168.9.97 | 192.168.9.127 | – |\n| R2 | Fa0/1 | 192.168.9.129 | 192.168.9.159 | – |\n| R3 | Fa0/1 | 192.168.9.130 | 192.168.9.159 | – |\n| R3 | Fa0/0 | 192.168.9.161 | 192.168.9.191 | – |\n| PC1 | – | 192.168.9.2 | 192.168.9.31 | 192.168.9.1 |\n| PC2 | – | 192.168.9.98 | 192.168.9.127 | 192.168.9.97 |\n| PC3 | – | 192.168.9.162 | 192.168.9.191 | 192.168.9.161 |",
+   "options": [],
+   "answer": "Xem bảng ở trên; R3 S0/0/1 = 192.168.9.66 (broadcast .95)",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-r838",
+     "pages": [
+      1
+     ],
+     "no": "b1b"
+    },
+    {
+     "doc": "cn-photo-mmt7",
+     "pages": [
+      1
+     ],
+     "no": "Bài 1b"
+    },
+    {
+     "doc": "cn-photo-mmt2",
+     "pages": [
+      1
+     ],
+     "no": "Bài 1b"
+    },
+    {
+     "doc": "cn-photo-mmt3",
+     "pages": [
+      1
+     ],
+     "no": "Bài 1b"
+    },
+    {
+     "doc": "cn-photo-mmt5",
+     "pages": [
+      1
+     ],
+     "no": "Bài 1b"
+    }
+   ],
+   "explanation": "Mỗi giao diện nhận một địa chỉ khác nhau trong mạng con của nó; PC dùng địa chỉ giao diện router cùng mạng làm default gateway.",
+   "note": "Bài làm mmt3 ghi R3 S0/0/1 = 192.168.9.65, trùng với R1 S0/0/1 nên đã sửa thành .66. Bài làm trong ảnh này (r838) điền địa chỉ mạng (…/27) thay cho địa chỉ giao diện nên không dùng."
+  }
+ ],
+ "shared_question_refs": []
+}

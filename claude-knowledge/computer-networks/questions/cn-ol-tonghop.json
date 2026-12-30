@@ -1,0 +1,2529 @@
+[
+ {
+  "id": "cn-ol-tonghop:01",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "topic": "Khái niệm cơ bản",
+  "type": "essay",
+  "stem": "Hiểu rõ định nghĩa của mạng và nêu ví dụ?",
+  "options": [],
+  "answer": "-Mạng là tập hợp các phương tiện kỹ thuật cho phép truyền thông tin giữa hai điểm bất kỳ, ở một khoảng cách bất kỳ\n+ truyền thông tin bằng sóng ánh sáng trên đường dây cáp quan: kỹ thuật quang học\n+truyền tt bằng tín hiệu điện trên đường dây cáp đồng: kỹ thuật điện\n+trên phạm vi toàn thế giới\n-Một cách trong suốt: Vd mạng điện thoại, mạng internet,…\n-Với chi phí hợp lý\nVD:\n-Gửi sách từ người sử dụng A ( Việt Nam ) đến người sử dụng B ( Mỹ)\nThông tin: sách, được đóng gói thành bưu kiện\nGửi bưu kiện bằng máy bay: kỹ thuật hàng không và nhiều kỹ thuật khác\nGiữa hai điểm bất kỳ: từ VN -> Mỹ\n- một cách trong suốt : mất tgian 2 tuần\n- chi phí hợp lý:\n+ giá thành của dịch vụ hợp lý\n+người sử dụng lựa chọn dịch vụ hợp lý trong nhiều dịch vụ khác nhau (DHL, UPS…)",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     1
+    ],
+    "no": "1"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     1
+    ],
+    "no": "1"
+   }
+  ],
+  "alt_answers": [
+   {
+    "doc": "cn-ol-decuong",
+    "text": "Tập hợp các máy tính kết nối với nhau dựa trên một kiến trúc nào đó để có thể trao đổi dữ liệu\nMáy tính: máy trạm, máy chủ, bộ định tuyến\nKết nối bằng một phương tiện truyền\nTheo một kiến trúc mạng"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:02",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "topic": "Khái niệm cơ bản",
+  "type": "essay",
+  "stem": "Các thành phần của mạng? Ví dụ cho các mạng cụ thể (Internet, điện thoại cố định…)",
+  "options": [],
+  "answer": "Các thành phần cơ bản của mạng:\n- Thiết bị đầu cuối\nMạng điện thoại: máy điện thoại, máy Fax\nMạng internet: máy tính, laptop, bàn phím,máy in…\n-đường truyền ( kết nối)\nCáp đồng truyền tín hiệu\nCáp quang(nhựa, thuỷ tinh) truyền sóng ánh sáng\nMôi trường không khí truyền sóng điện từ\n-Nút mạng\nMạng điện thoại: bộ tập trung thuê bao, tổng đài thuê bao, tổng đài chuyển tiếp\nMạng Internet: router, gateway…",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     1
+    ],
+    "no": "2"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     1
+    ],
+    "no": "2"
+   }
+  ],
+  "alt_answers": [
+   {
+    "doc": "cn-ol-decuong",
+    "text": "Các thành phần của mạng:\nThiết bị đầu cuối: điện thoại cố định\nMôi trường truyền dẫn: dây cáp đồng …\nCác thiết bị kết nối mạng: hub , router, …\nCác giao thức truyền thông:"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:03",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "topic": "Khái niệm cơ bản",
+  "type": "essay",
+  "stem": "Phân loại đường truyền khác nhau. Tài nguyên của đường truyền đặc trưng bởi tham số gì?",
+  "options": [],
+  "answer": "- Đơn công(simplex): 1 kết nối chỉ truyền 1 chiều, không được truyền theo chiều ngược lại\n+ ví dụ: đài phát thanh\n- Bán song công (half-duplex): 1 kết nối có thể truyền hai chiều nhưng không đồng thời. Nếu truyền 2 chiều đồng thời trên 1 kết nối -> xung đột\n+VD: bộ đàm\n-song công(duplex): 2 kết nối truyền 2 chiều đồng thời,không xảy ra xung đột\n+VD: điện thoại\n- Có hướng: cáp đồng, cáp quang\n+ có hướng, cáp đồng xoắn\n+ có hướng, cáp đồng trục\n+ có hướng, cáp quang\n- Không hướng: môi trường không dây\nWireless LAN, WAN(4G), Bluetooth, vệ tinh…\nTài nguyên của đường truyền đặc trưng cho khả năng truyền dẫn",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     1
+    ],
+    "no": "3"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     1
+    ],
+    "no": "3"
+   }
+  ],
+  "alt_answers": [
+   {
+    "doc": "cn-ol-decuong",
+    "text": "Phân loại:\nHữu tuyến: cáp xoắn, cáp đồng trục, cáp quang,…\nVô tuyến: sóng radio, viba, sóng hồng ngoại,…\nMột số thông số đặc trưng:\nBăng tần\nTỉ lệ lỗi bit khi truyền(BER – Bit Error Rate/Ratio)\nĐộ suy hao: mức suy giảm tín hiệu khi truyền"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:04",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "topic": "Khái niệm cơ bản",
+  "type": "essay",
+  "stem": "Các phương pháp phân loại mạng? Phân tích ưu nhược điểm của các loại mạng, phạm vi ứng dụng và so sánh?",
+  "options": [],
+  "answer": "-Phân loại mạng theo khoảng cách\nPAN (personal area network) : mạng cá nhân, kết nối các thiết bị đầu cuối cá nhân, phạm vi 5-10 m ( tai nghe, chuột , lap,..)\nLAN (local area network): mạng cục bộ,kết nối các thiết bị đầu cuối trong phạm vi cơ quan, đơn vị, <1km\nMAN (Metropolitan area network): mạng nội thị, kết nối trong phạm vi thành phố, vài chục Km\nWAN (wide area network) : Mạng diện rộng, kết nối ở phạm vi toàn thế giới, vài trăm đến vài ngàn km\n-Phân loại mạng theo cấu hình : tuyến tính, vòng, lưới , sao\n+ tuyến tính(bus) :\no Nhiều thiết bị đầu cuối kết nối\nvới nhau bởi một đường truyền\nduynhất, tại một thời điểm,\nthiết bị chỉ gửi hoặc nhận\no Bán song công ➔ Xẩy ra hiện tượng xung đột (collision) o Broadcast: tín hiệu do 1 thiết bị phát ra lan truyền theo hai chiều\n➔ Cần có các phương pháp đa truy cập (multiple access) o Độ tin cậy của mạng thấp do phụ thuộc vào độ tin cậy của đườngtruyền, giá thành thấp\n➔ Áp dụng cho các mạng cục bộ, diện rộng\n+ Vòng (ring):\no Một đường truyền duy nhất, điểm đầu hợp với điểm cuối o Truyền tín hiệu theo một chiều duy nhất o Độ tin cậy của mạng thấp, giá thành thấp o Không phải broadcast o Bán song công: tại một thời điểm, thiết bị chỉ gửi hoặc nhận\n➔ Xẩy ra hiện tượng xung đột (collision)\n➔ Cần có các phương pháp đa truy cập (multiple access) o Độ tin cậy của mạng thấp do phụ thuộc vào độ tin cậy của đườngtruyền, giá thành thấp\n➔ Áp dụng cho các mạng nội thị, cục bộ\n+Mạng lưới (grid, mesh)\no Hai nút mạng kết nối với nhau từng đôi một o Số kết nối tăng nhanh khi N tăng: N*(N-1)/2 o Độ tin cậy cao, giá thành cao\n➔ Áp dụng cho các mạng nội thị có số nút nhỏ\n➔ Không xẩy ra hiện tượng xung đột\n+Mạng sao( star)\no Một trung tâm (hub, switch) ở giữa, kết nối các thiết bị đầu cuối với nhau o Kết nối bởi 1 đường truyền (bán song công) hoặc bởi 2 đường truyền (songcông)\n➔ Xung đột xẩy ra khi kết nối bán song công o Số kết nối = số thiết bị o Độ tin cậy, giá thành, khả năng mở rộng phụ thuộc vào trung tâm kết nối\n➔ Áp dụng cho các mạng nội thị, cục bộ",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     1,
+     2
+    ],
+    "no": "4"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     1
+    ],
+    "no": "4"
+   }
+  ],
+  "alt_answers": [
+   {
+    "doc": "cn-ol-decuong",
+    "text": "Theo khoảng cách:\nPan: mạng cá nhân, phạm vi cá nhân 5 10m\nLan: mạng cục bộ phạm vi <1km( cơ quan,đơn vị)\nMan: mạng nội thị, phạm vi vài chục km(thành phố)\nWan: mạng diện rộng, phạm vi toàn thế giới\nTheo cấu hình:\nMạng tuyến tính(bus): nhiều thiết bị nối với nhau bởi 1 đường truyền duy nhất,\nƯu: giá thành thấp, xây dựng đơn giản\nNhược: dễ xảy ra xung đột, độ tin cậy thấp\nMạng vòng(ring): một đường truyền duy nhất, điểm đầu hợp với điểm cuối\nƯu, nhược: như mạng tuyến tính\nMạng lưới: kết nối 2 nút mạng từng đôi một\nƯu: độ tin cậy cao,\nNhược: giá thành cao do có nhiều kết nối\nMạng sao: mạng trung tâm kết nối các thiết bị đầu cuối"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:05",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "topic": "Điều khiển truy nhập đường truyền",
+  "type": "essay",
+  "stem": "Tại sao cần có các phương pháp đa truy cập để giải quyết xung đột?",
+  "options": [],
+  "answer": "Do đối với mạng lưới, việc kết nối các nút mạng với nhau từng đôi một sẽ khiến số kết nối tăng nhanh, giá thành rất cao như vậy các mạng cục bộ thường sử dụng cấu hình tuyến tính, vòng, sao.\no Vòng, tuyến tính, sao: một đường truyền duy nhất kết nối nhiều thiết bị đầu cuối với nhau (bán songcông) ➔ Xẩy ra hiện tượng xung đột (collision) ➔ Cần có các phương pháp đa truy cập o Bán song công ➔ Tài nguyên đường truyền hạn chế chia sẻ giữa nhiều người sử dụng với nhau nên cầncó các phương pháp đa truy cập để thực hiện việc chia sẻ tài nguyên đường truyền theo các cách khác nhau và tránh xung đột",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     2,
+     3
+    ],
+    "no": "5"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     1,
+     2
+    ],
+    "no": "5"
+   }
+  ],
+  "alt_answers": [
+   {
+    "doc": "cn-ol-decuong",
+    "text": "Do hầu như các mạng cục bộ thường sử dụng cấu hình mạng bus, ring, star mà những cấu hình này chỉ có 1 tuyến truyền dẫn duy nhất giữa các thiết bị đầu cuối hay các thiết bị trung gian nên thường sảy ra xung đột. vì vậy cần có các phương pháp đa truy cập để chia sẻ tài nguyên theo các cách khác nhau và tránh xung đột."
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:06",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "topic": "Điều khiển truy nhập đường truyền",
+  "type": "essay",
+  "stem": "Mô tả quá trình xẩy ra xung đột trong mạng đường dây cáp đồng?",
+  "options": [],
+  "answer": "** đây là quá trình xảy ra xung đột nói chung!!\n+ A và C cùng lắng nghe đường truyền, đường truyền rỗi, A gửi trước\n+ C không hay biết và cũng gửi Xung đột xẩy ra tại một điểm gần C khi hai tín hiệu ngược chiều nhau gặp nhau\n+ A và C sẽ lần lượt nhận được tín hiệu phản hồi, so sánh với tín hiệu gửi đi và phát hiện xung đột\n+ Cả hai trạm sẽ cùng phải hủy bản tin đã gửi đi bằng cách không phát tiếp\n+ Các trạm muốn nhận sẽ không nhận được cờ hiệu kết thúc bản tin và sẽ coi như bản tin không hợp lệ\n+ A và C cũng có thể gửi đi tín hiệu jam signal (bản tin PURGE) đặc biệt với điện áp tăng gấp đôi, dài 32 bits để báo cho các trạm khác biết đang có xung đột\n+ A và C thực hiện truyền lại",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     3
+    ],
+    "no": "6"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     2
+    ],
+    "no": "6"
+   }
+  ],
+  "alt_answers": [
+   {
+    "doc": "cn-ol-decuong",
+    "text": "Khi 2 thiết bị đầu cuối nhận biết đường truyền rảnh tại cùng 1 thời điểm nên cùng truyền tín hiệu tại thời điểm đó lại ngược chiều nhau do đó trên đường truyền sảy ra hiện tượng giao thoa làm ảnh hưởng đến tín hiệu truyền của các thiết bị. xung đột sảy ra."
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:07",
+  "subject": "computer-networks",
+  "chapter": 2,
+  "topic": "Tín hiệu và kênh truyền",
+  "type": "essay",
+  "stem": "Tín hệu có thể biểu diễn theo sự thay đổi của các tham số nào? Để chuyển đổi giữa các phương pháp biểu diễn này, người ta sử dụng phép biến đổi nào?",
+  "options": [],
+  "answer": "Theo sự thay đổi về thời gian hoặc tần số, hai phuuơng pháp biểu diễn này tương đương nhau.\n□ Trên miền thời gian - Tín hiệu tương tự (analog) vàsố (digital) o Cường độ tín hiệu biến thiên một cách liên tục theo thờigian ➔ tín hiệu tương tự (analog) o Cường độ tín hiệu biến thiên một cách rời rạc theo thờigian ➔ tín hiệu số (digital)\n□ Trên miền tần số - Phổ và dải tần\no Phổ (spectrum) của tín hiệu\no Dải tần (bandwidth) của tín hiệu: Fmin - Fmax\nĐể chuyển đổi giữa các pp biểu diễn này, ta sử dụng phép biến đổi Fourier.",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     3
+    ],
+    "no": "7"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     2
+    ],
+    "no": "7"
+   }
+  ],
+  "alt_answers": [
+   {
+    "doc": "cn-ol-decuong",
+    "text": "Thay đổi thời gian hoặc tần số\nPhép biến đổi fourier"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:08",
+  "subject": "computer-networks",
+  "chapter": 2,
+  "topic": "Tín hiệu và kênh truyền",
+  "type": "essay",
+  "stem": "Giải thích thế nào là tín hiệu tương tự và tín hiệu số?",
+  "options": [],
+  "answer": "Tín hiệu liên tục(analog) : Cường độ tín hiệu biến thiên một cách liên tục theo thời gian\nTín hiệu số ( digital) : cường độ tín hiệu biến thiên một cách rời rạc theo thời gian ( chỉ gồm 2 mức cao và thấp ( ứng với 1 và 0 trong máy tính )).",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     3,
+     4
+    ],
+    "no": "8"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     2
+    ],
+    "no": "8"
+   }
+  ],
+  "alt_answers": [
+   {
+    "doc": "cn-ol-decuong",
+    "text": "Tìn hiệu tương tự: cường độ tín hiệu biến thiên một cách liên tục theo thời gian\nTín hiệu số: cường độ tín hiệu biến thiên một cách rời rạc theo thời gian"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:09",
+  "subject": "computer-networks",
+  "chapter": 2,
+  "topic": "Tín hiệu và kênh truyền",
+  "type": "essay",
+  "stem": "Định nghĩa phổ và dải tần của tín hiệu?",
+  "options": [],
+  "answer": "+ Phổ của tín hiệu: Là biểu diễn của tín hiệu trên miền tần số. Biến đổi qua lại tín hiệu giữa miền thời gian và miền tần số được thực hiện bởi cặp biến đổi Fourier.\n+ Dải tần của tín hiệu: là phạm vi mà tín hiệu cung cấp hiệu suất tốt nhất, chẳng hạn như mức tín hiệu hữu ích với độ méo chấp nhận được. Ngoài phạm vi này là dải tàn số không hữu dụng.",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     4
+    ],
+    "no": "9"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     2
+    ],
+    "no": "9"
+   }
+  ],
+  "alt_answers": [
+   {
+    "doc": "cn-ol-decuong",
+    "text": "Phổ của tín hiệu là biểu diễn của tín hiệu trên miền tần số\nDải tần của tín hiệu là khoảng từ Fmin đến Fmax"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:10",
+  "subject": "computer-networks",
+  "chapter": 2,
+  "topic": "Tín hiệu và kênh truyền",
+  "type": "essay",
+  "stem": "Các bước để chuyển đổi tín hiệu từ dạng tương tự sang dạng số? Hiểu rõ bản chất của từng bước này?",
+  "options": [],
+  "answer": "ADC Analog digital converter",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     4,
+     5
+    ],
+    "no": "10"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     2
+    ],
+    "no": "10"
+   }
+  ],
+  "alt_answers": [
+   {
+    "doc": "cn-ol-decuong",
+    "text": "Giai đoạn 1: lấy mẫu- rời rạc hóa về mặt thời gian\nThay thế tín hiệu ban đầu bằng tập hợp các xung lấy mẫu rời rạc với tần số lấy mẫu cho trước\nGiai đoạn 2: lượng tử hóa – rời rạc hóa về mặt biên độ\nChia dải tần thành các mực biên độ rời rạc, do đó có thể gây ra sai số\n2 giai đoạn trên giống như đánh số trên tọa độ 0xy vậy."
+   }
+  ],
+  "images": [
+   "assets/cn-ol-tonghop/p0004.webp",
+   "assets/cn-ol-tonghop/p0005.webp"
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:11",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "topic": "Chuyển mạch kênh và chuyển mạch gói",
+  "type": "essay",
+  "stem": "Hiểu rõ bản chất của chuyển mạch kênh và phân tích được tính chất của chuyển mạch kênh.",
+  "options": [],
+  "answer": "Được thực hiện bằng 3 bước:\n- Thiết lập kênh truyền bằng cách xác định các chặng xuyên suốt cố định\n- Sử dụng kênh truyền đó để truyền thông tin 2 chiều giữa 2 thiết bị đầu cuối mà không dùng cho bất kì mục đích nào khác\n- Hủy bỏ kênh truyền bằng cách hủy bỏ các chặng kết nối khi truyền xong\nTính chất:\n- Trễ thông tin và biến thiên trễ là cố định và nhỏ\n- Tốc độ cố định và phù hợp cho các dịch vụ realtime\n- Do sự chiếm dụng kênh truyền nên hiệu suất sử dụng thấp\n- giá thành tính theo khoảng cách hoặc số chặng\n- cơ chế end to end",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     6
+    ],
+    "no": "11"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     2
+    ],
+    "no": "11"
+   }
+  ],
+  "images": [
+   "assets/cn-ol-tonghop/p0006.webp"
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:12",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "topic": "Chuyển mạch kênh và chuyển mạch gói",
+  "type": "essay",
+  "stem": "Hiểu rõ bản chất của chuyển mạch gói và phân tích được tính chất của chuyển mạch gói.",
+  "options": [],
+  "answer": "Các giai đoạn:\n- Bên gửi chia nhỏ gói tin\n- Không thiết lập kênh truyền xuyên suốt\n- Tại nút mạng:\no Lưu trữ gói vào bộ đệm của nút mạng\no Căn cứ và địa chỉ đích, tra bảng định tuyến o Chuyển gói ra đường truyền o Lặp lại cho đến khi tới đích\n- Bên nhận sắp xếp gói tin thu lại bản tin ban đầu\nTính chất:\n- Trễ và biến thiên trễ lớn và không cố định\n- Phù hợp với các dịch vụ norealtime\n- Hiệu suất truyền cao do không chiếm dụng kênh truyền\n- Giá thành tính theo kích thước bản tin hoặc theo tháng\n- Cơ chế best effort và store and forward",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     7
+    ],
+    "no": "12"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     2,
+     3
+    ],
+    "no": "12"
+   }
+  ],
+  "images": [
+   "assets/cn-ol-tonghop/p0007.webp"
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:13",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "topic": "Tổng quan tầng mạng",
+  "type": "essay",
+  "stem": "Cấu trúc của một router trên Internet có những loại nào? Trong các loại đó, loại nào thường được sử dụng để mô hình hoá và tính toán đánh giá hiệu năng mạng?",
+  "options": [],
+  "answer": "Có n đầu vào và n đầu ra\n3 loại:\n- Bộ đệm chỉ ở đầu vào – input buffer router\n- Bộ đệm chỉ ở đầu ra – output buffer router\n- Bộ đệm ở cả đầu vào và đầu ra – input output buffer router\nMô hình output buffer router được sử dụng để mô hình hóa",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     8
+    ],
+    "no": "13"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     3
+    ],
+    "no": "13"
+   }
+  ],
+  "images": [
+   "assets/cn-ol-tonghop/p0008.webp"
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:14",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "topic": "Tham số đường truyền",
+  "type": "essay",
+  "stem": "Viết công thức tính toán trễ cho Ví dụ 1, 2, 3 trong slides?",
+  "options": [],
+  "answer": "Ví dụ 1: T = n·m·(Tprop + Ttransp)\nVí dụ 2: T = m·(Tprop + Ttransp)\nVí dụ 3: T = (n + m − 1)·(Tprop + Ttransp)\nTrong đó Tprop = L/C (L: chiều dài đường truyền, C: tốc độ lan truyền), Ttransp = P/R (P: chiều dài gói, R: tốc độ truyền), n: số gói tin, m: số chặng.",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     8,
+     9
+    ],
+    "no": "14"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     3
+    ],
+    "no": "14"
+   }
+  ],
+  "images": [
+   "assets/cn-ol-tonghop/p0008.webp",
+   "assets/cn-ol-tonghop/p0009.webp"
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:15",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "topic": "Khái niệm cơ bản",
+  "type": "essay",
+  "stem": "Nêu rõ các dịch vụ cơ bản của mạng là những dịch vụ nào?",
+  "options": [],
+  "answer": "- Dịch vụ truyền thoại (voice)\n+ Truyền thoại dưới dạng tương tự: 0-4KHz\n+Truyền thoại dưới dạng số: 13Kbps - 64Kbps\n- Dịch vụ truyền âm thanh (sound)\n+Truyền âm thanh dưới dạng tương tự: 0-20MHz\n+Truyền âm thanh dưới dạng số: 300Kbps\n- Dịch vụ truyền hình ảnh tĩnh/động (image)\n+Truyền hình ảnh dưới dạng tương tự: 0-6MHz\n+Truyền hình ảnh dưới dạng số: vài trăm Kbps đến 6Mbps\n- Dịch vụ truyền số liệu (data)\n+Truyền số liệu (tập hợp các ký tự) dưới dạng số: vài chục bps đến vài Gbps\n+Biến đổi ký tự thành bít nhị phân (0 và 1): Sử dụng các phương pháp mã hoá khác nhau (Moorse, ASCII, Unicode)",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     10
+    ],
+    "no": "15"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     3
+    ],
+    "no": "15"
+   }
+  ],
+  "alt_answers": [
+   {
+    "doc": "cn-ol-decuong",
+    "text": "- Dịch vụ truyền thoại\n- Dịch vụ truyền âm thanh\n- Dịch vụ truyền hình ảnh động tĩnh\n- Dịch vụ truyền số liệu"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:16",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "topic": "Lịch sử Internet",
+  "type": "essay",
+  "stem": "Nêu rõ các mốc quan trọng trong sự ra đời và quá trình phát triển của Internet trên thế giới?",
+  "options": [],
+  "answer": "- 1961\noKleinrock áp dụng lý thuyết hàng đợi để chứng minh tính hiệu quả của kỹ thuật chuyển mạch gói, nền tảng của\nInternet\n- 1964, 1967, 1969, 1972\n+1964: Dự án ARPANET (Advance Research Project Agency) ra đời\n+1969: Triển khai nút đầu tiên của mạng ARPANET\n+ 1972: 15 nút\n-Đến năm 1979\n+ARPANET có 200 nút\n- 1980-1990\n+NSFNET được thành lập.\n+National Science Foundation: Phục vụ cho nghiên cứu khoa học, do sự quá tải của ARPANET\n+Phát triển nhiều giao thức khác nhau như TCP/IP, SMTP, FTP, DNS\n+ 10.000 nút\n- 1990-2000\n+Công nghệ Web (hypertext, HTML, HTTP…) phát triển mạnh mẽ\n+Xuất hiện nhiều ứng dụng mới: chat, chia sẻ file ngang hàng\n+50 triệu nút, 100 triệu người dùng, tốc độ Gbps\n-2008 – đến nay\n+Triển khai các mạng truy cập tốc độ cao (10-100’s Mbps)\n+Triển khai công nghệ Software Defined Networking từ năm 2008\n+Triển khai rộng rãi các công nghệ 4G/5G, WiFi\n+Triển khai các dịch vụ trên “cloud” (e.g., Amazon Web Services, Microsoft Azure)\n+Từ năm 2017, số lượng các smartphone kết nối với Internet tăng mạnh\n+18 tỷ thiết bị kết nối với Internet năm 2017",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     10,
+     11
+    ],
+    "no": "16"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     3,
+     4
+    ],
+    "no": "16"
+   }
+  ],
+  "alt_answers": [
+   {
+    "doc": "cn-ol-decuong",
+    "text": "1961: kleinrock áp dụng lý thuyết hàng đợi chứng minh tính hiệu quả của chuyển mạch gói, nền tảng của internet\n1964: dự án arpanet ra đời\n1969: triển khai nút đàu tiên của arpanet\n1972: 15 nút\n1979: 200 nút\n1980-1990:\nnsfnet thành lập\nnational science foundation: phục vụ nghien cứu khoa học do quá tải của arpanet phát triển các giai thức khác nhau tcp/ip, smtp, ftp, dns\n10000 nút\n1990-2000:\nCông nghệ web phát triển\nXuát hiện nhiều ứng dụng mới\n50 triệu nút, 100 triệu người dùng, tốc độ Gbps\n2008 đến nay:\nTriển khai các mạng truy cập tốc độ cao\nTriển khai công nghệ software defined networking từ năm 2008\nTriển khai rộng rãi công nghệ 4g 5g wifi\nTriển khai các dịch vụ cloud\nTừ năm 2017 số lượng csac smartphong kết nốt với internet tăng mạnh\n18 tỷ thiết bị kết nối với internet năm 2017"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:17",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "topic": "Lịch sử Internet",
+  "type": "essay",
+  "stem": "Nêu rõ các mốc quan trọng trong sự phát triển của Internet tại Việt nam?",
+  "options": [],
+  "answer": "19/11/1997 việt nam hòa mạng internet toàn cầu\n11/1997 vnpt netnam và 3 công ty khác trở thành những nhà cung cấp dịch vụ(ISP) đầu tiên việt nam\n14/7/2005 ký kết thông tư liên tịch 02/2005/TTLT về quản lý đại lý internet do bộ bưu chính viễn thông , bộ văn hóa thông tin, bộ kế hoạch và đầu tư và bộ công an ban hành\nSố ngời dùng tại việt nam tính đến cuối tháng 7 năm 2011 vượt 31 triệu người, với 4 triệu người sử dụng băng thông rộng\n2020:\nHiện có 68,17 triệu người sử dụng inernet\nTình hình sử dụng / tỏng số dân đạt 70%\nSố thiết bị kết nối internet tương đương 150% tổng số dân",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     11
+    ],
+    "no": "17"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     4
+    ],
+    "no": "17"
+   }
+  ],
+  "images": [
+   "assets/cn-ol-tonghop/p0011.webp"
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:18",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "topic": "Kiến trúc phân tầng",
+  "type": "essay",
+  "stem": "Khi xây dựng các hệ thống phức tạp, tại sao cần phải phân lớp?",
+  "options": [],
+  "answer": "+ Đối với các hệ thống phức tạp, phân tầng giúp đơn giản hoá hệ thống bằng việc phân chia chứcnăng\n+ Cho phép xác định rõ nhiệm vụ của mỗi bộ phận và quan hệ giữa chúng\n+ Cho phép dễ bảo trì và nâng cấp hệ thống\n+ Thay đổi bên trong một bộ phận không ảnh hưởng đến các bộ phận khác",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     11
+    ],
+    "no": "18"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     4
+    ],
+    "no": "18"
+   }
+  ],
+  "alt_answers": [
+   {
+    "doc": "cn-ol-decuong",
+    "text": "- Đối với các hệ thống phức tạp, phân lớp giúp đơn giản hóa hệ thống bằng việc phân chia chức năng\n- Cho phép xác định rõ nhiệm vụ của mỗi bộ phận và quan hệ giữa chúng\n- Cho phép dễ bảo trì và nâng cấp hệ thống\n- Thay đổi bên trong 1 bộ phân không làm ảnh hưởng đén các bộ phận khác"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:19",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "topic": "Kiến trúc phân tầng",
+  "type": "essay",
+  "stem": "Tại sao cần phải có mô hình OSI? Đặc điểm của mô hình OSI?",
+  "options": [],
+  "answer": "Cần có mô hình tham chiếu chung Osi vì:\n- Trên thế giới có nhiều công nghệ mạng khác nhau\n- Ra đời ở các thời điểm khác nhau\n- Do các tổ chức khác nhau chuẩn hóa\n- Sử dụng các công nghệ kĩ thuật khác nhau\n- Cung cấp những dịch vụ hoàn toàn khác nhau\nĐặc điểm của mô hình OSI:\n- Có cấu trúc phân tầng\n- Sử dụng điểm truy cập dịch vụ SAP\n- Định nghĩa dịch vụ và các hàm dịch vụ\n- Định nghĩa các tham số của chất lượng dịch vụ\n- Định nghĩa đơn vị dữ liệu và quá trình chuyển đổi các đơn vị dữ liệu\n- Định nghĩa thủ tục và giao thức\n- Truyền dữ liệu có hướng và vô hướng\n- Triển khai trên các cấu hình mạng khác nhau",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     11
+    ],
+    "no": "19"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     4,
+     5
+    ],
+    "no": "19"
+   }
+  ],
+  "images": [
+   "assets/cn-ol-tonghop/p0011.webp"
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:20",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "topic": "Kiến trúc phân tầng",
+  "type": "essay",
+  "stem": "Nguyên tắc phân lớp của mô hình OSI là gì?",
+  "options": [],
+  "answer": "+Không thiết kế quá nhiều tầng\n+Ranh giới giữa các tầng được thiết kế đơn giản nhất có thể\n+Các tầng khác nhau thực hiện các chức năng khác nhau\n+Các chức năng tương tự nhau được thực hiện trong cùng tầng\n+Tại mỗi tầng, có thể thay đổi các chức năng của một tầng nhưng không làm thay đổi ranh giới và các tầng bên trên hoặc bên dưới nó\n+Một tầng chỉ có thể giao tiếp với tầng ngay bên trên hoặc bên dưới nó\n+Trong trường hợp cần thiết, có thể chia tầng thành các tầng nhỏ hơn\n+Trong trường hợp cần thiết, cho phép bỏ qua các lớp con",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     12
+    ],
+    "no": "20"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     5
+    ],
+    "no": "20"
+   }
+  ],
+  "alt_answers": [
+   {
+    "doc": "cn-ol-decuong",
+    "text": "- Không thiết kế quá nhiều tầng\n- Ranh giới giữa các tầng được thiết kế đơn giản nhát có thể\n- Các tầng khac nhau thực hiện các chức năng khác nhau\n- Các chức năng tương tự nhau được thực hiện trong cùng 1 tầng\n- Tại mỗi tầng, có thể thay đổi các chức năng của 1taangf nhưng k làm thay đổi ranh giới và các tầng bên trên hoặc bên dưới\n- Mỗi tầng chỉ có thể giao tiếp với tầng ngay bên dưới nó\n- Trong trường hợp cần thiết, có thể chia tầng thành các tầng nhỏ hơn\n- Trông trường hợp cần thiết, cho phép bỏ qua các lớp con"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:21",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "topic": "Kiến trúc phân tầng",
+  "type": "essay",
+  "stem": "Định nghĩa lớp, giao thức, dịch vụ, hệ thống con của mô hình OSI?",
+  "options": [],
+  "answer": "Lớp: tập hợp các hệ thống con cùng mức của hệ thống mở\nGiao thức: là tập hợp các nguyên tắc và khuôn dạng của dữ liệu của lớp N để 2 thực thể cùng lớp N có thể trao đổi thông tin với nhau\nDịch vụ: là khả năng của lớp thứ N có thể cung cấp cho lipws N+1\nHệ thống con: là 1 thành phần của hệ thống mở",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     12
+    ],
+    "no": "21"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     5
+    ],
+    "no": "21"
+   }
+  ],
+  "images": [
+   "assets/cn-ol-tonghop/p0012.webp"
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:22",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "topic": "Kiến trúc phân tầng",
+  "type": "essay",
+  "stem": "Các tham số đặc trưng cho chất lượng dịch vụ của mô hình OSI là gì?",
+  "options": [],
+  "answer": "- Tốc độ trung bình, tốc độ cực đại\n- Trễ trung bình, trễ cực đại, biến thiên trễ\n- Tỉ lệ lỗi bít\n- Tỷ lệ lỗi của đơn vị dữ liệu\n- Tỷ lệ đơn vị dữ liệu tăng gấp đôi\nTỷ lệ đơn vị dữ liệu sắp xếp không đúng thứ tự",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     13
+    ],
+    "no": "22"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     5
+    ],
+    "no": "22"
+   }
+  ],
+  "alt_answers": [
+   {
+    "doc": "cn-ol-decuong",
+    "text": "- Tốc độ trung bình, tốc độ cực đại\n- Trễ trung bình, trễ cực đạ, biến thiên trễ\n- Tỉ lệ lỗi bit\n- Tỷ lệ lỗi của đơn vị dữ liệu\n- Tỷ lệ đơn vị dữ liệu tăng gấp đôi\n- Tỷ lệ đơn vị dữ liệu sắp xếp không đúng thứ tự"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:23",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "topic": "Kiến trúc phân tầng",
+  "type": "essay",
+  "stem": "Trao đổi thông tin giữa hai lớp trong mô hình OSI là gì?",
+  "options": [],
+  "answer": "-(N)-Service Data Unit – SDU:\n+SDU của lớp N là đơn vị dữ liệu để hai thực thể của hai lớp cùng mức (N+1) có thể trao đổi dữ liệu với nhau.\n-(N)-Protocol Data Unit-PDU:\n+Là đơn vị dữ liệu của lớp N bao gồm đơn vị dữ liệu của lớp N và thông tin điều khiển của lớp N, được định nghĩa bởi giao thức của lớp N.\n-(N)-Protocol-Control-Information:\n+Là thông tin trao đổi giữa các thực thể của lớp N sử dụng kết nối của lớp (N-1)",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     13
+    ],
+    "no": "23"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     5
+    ],
+    "no": "23"
+   }
+  ],
+  "alt_answers": [
+   {
+    "doc": "cn-ol-decuong",
+    "text": "PDU của lớp N sẽ được gửi xuống lớp N-1 thông qua SAP và trở thành dịch vụ của lớp N-\n1 (SDU), sau đó lớp N-1 dựa vào giao thức của nó sinh ra PCI và ghép thêm vào SDU để trở thành PDU của lớp N-1 và được tiếp tục laiwpj lại quá trình như v đối với lớp bên dưới"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:24",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "topic": "Kiến trúc phân tầng",
+  "type": "essay",
+  "stem": "Chức năng của các lớp trong mô hình OSI?",
+  "options": [],
+  "answer": "- Vật lý: định nghĩa các chức năng cơ, điện để thực hiện kết nối vật lý truyền dòng điệnbit giữa các hệ thống mở. các phương thức truyền có thể đồng bộ hoặc không đồng bộ, song công, bán song công hoặc đơn công\n- Liên kết dữ liệu: thực hiện các chức năng đồng bộ, phát hiện lỗi và điều khiển lỗi, đánh địa chỉ và điều khiển truy cập. lớp liên kết dữ liệu có thể chia thành\n2 lớp con là medium access control và logical link control\n- Mạng: thực hiện đánh địa chỉ của lớp mạng, kết nối liên mạng\n- Truyền tải: đảm bảo chát lượng dịch vụ khi kết nối liên mạng\n- Phiên: đồng bộ và quản lý các phiên truyền dẫn mà không làm thay đổi chất lượng dịch vụ của lớp truyền tải\n- Trình diễn: thực hiện chức năng biểu diễn dữ liệu\n- ứng dụng: cung cấp giao diện ứng dụng cho người sử dụng",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     13
+    ],
+    "no": "24"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     5
+    ],
+    "no": "24"
+   }
+  ],
+  "images": [
+   "assets/cn-ol-tonghop/p0013.webp"
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:25",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "topic": "Kiến trúc phân tầng",
+  "type": "essay",
+  "stem": "Tại sao cần phải có mô hình TCP/IP? Chức năng của các lớp trong mô hình TCP/IP?",
+  "options": [],
+  "answer": "Chức năng các lớp TCP/IP:\n- ứng dụng: hỗ trợ các dịch vụ. (HTTP, IMAP, SMTP, DNS)\n- truyền tải: xử lý dữ liệu truyền (TCP, UDP)\n- mạng: định tuyến IP packet từ nguồn tới đích(IP, routing protocols)\n- liên kết: truyền dữ liệu giữa các nút cạnh nhau (ethernet, wifi,ppp)\n- vật lý: truyền bit trên các đường truyền khác nhau",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     14
+    ],
+    "no": "25"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     5,
+     6
+    ],
+    "no": "25"
+   }
+  ],
+  "images": [
+   "assets/cn-ol-tonghop/p0014.webp"
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:26",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "topic": "Kiến trúc phân tầng",
+  "type": "essay",
+  "stem": "So sánh hai mô hình TCP/IP và OSI?",
+  "options": [],
+  "answer": "Giống :\n- OSI và TCP/IP đều có kiến trúc phân lớp.\n- OSI và TCP/IP đều có lớp Network và lớp Transport.\n- OSI và TCP/IP cùng sử dụng kỹ thuật chuyển Packet.\nKhác:\nGg search",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     14
+    ],
+    "no": "26"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     6
+    ],
+    "no": "26"
+   }
+  ],
+  "alt_answers": [
+   {
+    "doc": "cn-ol-decuong",
+    "text": "Giống :\n- OSI và TCP/IP đều có kiến trúc phân lớp.\n- OSI và TCP/IP đều có lớp Network và lớp Transport.\n- OSI và TCP/IP cùng sử dụng kỹ thuật chuyển Packet.\nKhác: OSI TCP/IP"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:27",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "topic": "Chuyển mạch LAN",
+  "type": "essay",
+  "stem": "Cấu trúc của Hub trong mạng cục bộ?",
+  "options": [],
+  "answer": "Hub: nhận tín hiêụ từ một cổng, khuếch đại và gửi ra các đầu ra còn lại.\no Không có ma trận chuyển mạch, không có bộ đệm.\no Đảm nhiệm chức năng tầng 1",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     14,
+     15
+    ],
+    "no": "27"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     6,
+     7
+    ],
+    "no": "27"
+   }
+  ],
+  "alt_answers": [
+   {
+    "doc": "cn-ol-decuong",
+    "text": "Hub nhận tín hiệu từ một cổng, khếch đại và gửi ra tất cả các đầu ra còn lại\nK có ma trận chuyển mạch"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:28",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "topic": "Chuyển mạch LAN",
+  "type": "essay",
+  "stem": "Cấu trúc của Switch trong mạng cục bộ?",
+  "options": [],
+  "answer": "Switch là thiết bị chuyển mạch, lưu trữ khung trong bộ đệm, sử dụng ma trận chuyển mạch để kết nối một đầu vào với một đầu ra.\no Đảm nhiệm chức năng tầng 1 và 2\no Chuyển mạch cho khung tin dựa trên địa chỉ MAC với cơ chế tự học",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     15
+    ],
+    "no": "28"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     7
+    ],
+    "no": "28"
+   }
+  ],
+  "alt_answers": [
+   {
+    "doc": "cn-ol-decuong",
+    "text": "Switch lưu trữ khung trong bộ đệm, sử dụng ma trận chuyển mạch để kết nối một đầu vào với một đầu ra\nKhi bộ đệm đầy xuất hiện hiện tượng mất khung dữ liệu"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:29",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "topic": "Điều khiển truy nhập đường truyền",
+  "type": "essay",
+  "stem": "Các tham số nào cho phép đánh giá hiệu năng của các phương pháp đa truy cập để giải quyết xung đột trong mạng LAN?",
+  "options": [],
+  "answer": "o Xác suất xảy ra xung đột\no Hiệu suất truyền thành công (Lượng thông tin truyền thành công/tài nguyên kết nối) o Công bằng (fairness) giữa các thiết bị đầu cuối",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     15
+    ],
+    "no": "29"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     7
+    ],
+    "no": "29"
+   }
+  ],
+  "alt_answers": [
+   {
+    "doc": "cn-ol-decuong",
+    "text": "Hiệu suất truyền thành công"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:30",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "topic": "Điều khiển truy nhập đường truyền",
+  "type": "essay",
+  "stem": "Phân loại các phương pháp đa truy cập để giải quyết xung đột?",
+  "options": [],
+  "answer": "o Đa truy cập tĩnh (channel partitioning)\nChia tài nguyên của đường truyền thành nhiều phần cố định bằng nhau. 3 phương pháp.\n- Chia thành nhiều dải tần nhỏ bằng nhau. (FDMA)\n- Chia thành nhiều khe thời gian của các khung thời gian.(TDMA)\n- CDMA : chia theo mã.\no Đa truy cập động (random access)\n- Không chia tài nguyên của đường truyền mà cấp tài nguyên cho các thiết bị tuỳ theo yêu cầu thực tế tại từng thời điểm như thế nào\n- Xẩy ra xung đột: giải quyết xung đột\no Sử dụng thẻ bài (taking turns by tokens)\n- Chỉ được phép truyền khi đến lượt (nhận được thẻ bài)",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     15
+    ],
+    "no": "30"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     7
+    ],
+    "no": "30"
+   }
+  ],
+  "alt_answers": [
+   {
+    "doc": "cn-ol-decuong",
+    "text": "Đa truy cập tĩnh: chia tài nguyên đường truyền thành các thành phần cố định\nBăng tần\nTốc độ\nĐa truy cập động: không chia tài nguyên mà cấp tài nguyên nguyên cho thiest bị tùy theo yêu cầu thực tế tài từng thời điểm nếu xảy ra xung đột thì giải quyết xung đột\nSử dụng thẻ bài: chỉ được phép truyền khi đến lượt"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:31",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "topic": "Điều khiển truy nhập đường truyền",
+  "type": "essay",
+  "stem": "Phân tích và so sánh hai phương pháp đa truy cập FDMA và TDMA?",
+  "options": [],
+  "answer": "o TDMA (Time Division Multiple Access)\n- Tài nguyên của đường truyền trên miền thời gian:được chia thành nhiều phần\n- Mỗi trạm được phép sử dụng một phần à Mỗi trạm được phép truy cập vào đường truyền tại một khe thời gian cố định của các khung thời gian liên tiếp nhau.\no FDMA (Frequency Division Multiple Access)\n- Băng thông của đường truyền được chia thành các dải nhỏ (tần số).\n- Mỗi trạm được sử dụng một dải nhỏ để truyền.",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     15
+    ],
+    "no": "31"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     7
+    ],
+    "no": "31"
+   }
+  ],
+  "alt_answers": [
+   {
+    "doc": "cn-ol-decuong",
+    "text": "TDMA:\nTài nguyên của đường truyền trên miền thời gian: tốc độ, được chia thành nhiều phần\nMỗi trạm được phép sử dụng một phần\nYêu cầu đồng bộ: quan trọng trong TDMA\nFDMA:\nBăng thông của đường truyền được chia thành các dải nhỏ\nMỗi trạm được phép sử dụng một dải nho để truyền\nKhông có dữ liệu để truyền sẽ bỏ trống"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:32",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "topic": "Điều khiển truy nhập đường truyền",
+  "type": "essay",
+  "stem": "Nẳm vững phương pháp đa truy cập ALOHA và Slotted ALOHA cùng cách tính hiệu suất truyền thành công?",
+  "options": [],
+  "answer": "o Aloha : Khi một thiết bị đầu cuối có dữ liệu để truyền à Sẽ truyền ngay lập tứ\n- Frame-time: thời gian để truyền hết một frame có kích thước lớn nhất\n- Khi một nút mạng cần truyền dữ liệu:\no Frame đầu tiên: truyền ngay. Nếu có đụng độ thì truyền lại với xác suất p o Các frame sau: truyền với xác suất là p o Trong 1 frame-time chỉ được truyền 1 frame\n- Xác suất xẩy ra xung đột: cao\no Slotted Aloha: Tất các khung có cùng chiều dài và thời gian được chia thành các khe slotted, bội số của t\n- Trạm chỉ được phép truyền tại thời điểm bắt đầu của các khe thời gian\n- Nếu hai trạm cùng truyền tại một khe thời gian à xung đột xẩy ra tại trạm nhận\n- Nếu không có xung đột: trạm có thể truyền khung ở khe tiếp theo\n- Nếu có xung đột: trạm truyền lại khung với xác suất p cho đến khi truyền thành công o Cách tính hiệu suất truyền thành công:\n*(công thức chép lại từ ảnh trang)*\n- Xác suất để 1 trạm truyền khung thành công trong 1 khe thời gian = $p(1-p)^{N-1}$\n- Xác suất để any node truyền thành công là = $Np(1-p)^{N-1}$\n- Hiệu suất truyền cao nhất: là giá trị p* để maximize giá trị $Np(1-p)^{N-1}$",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     15
+    ],
+    "no": "32"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     7
+    ],
+    "no": "32"
+   }
+  ],
+  "alt_answers": [
+   {
+    "doc": "cn-ol-decuong",
+    "text": "ALOHA:\nKhi một thiết bị đầu cuối có dữ liệu để truyền thì sẽ truyền ngày lập tức\nDo đó xác suất sảy ra xung đột cao\nSlotted ALOHA:\nTất cả các khung có cùng chiều dài và thời gian được chia thành các khe slotted, bỗi số của ts\nTrạm chỉ được phép truyền tại thời điểm bắt đầu của các khe thời gian\nNếu 2 trạm cùng truyền tại một khe thời gian thì xung đột xảy r tại trmaj nhận\nNếu k có xung đột trạm có thể truyền khung ở khe tiếp theo\nNếu có xung đột trạm sẽ truyền lại khung với xác suất p cho đến khi truyền thành công"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:33",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "topic": "Điều khiển truy nhập đường truyền",
+  "type": "essay",
+  "stem": "Thế nào là CSMA và phạm vi áp dụng của nó? So sánh ba phiên bản của CSMA (1- persistent, non-persistent, p-persistent?",
+  "options": [],
+  "answer": "o CSMA: Khi có dữ liệu để truyền, lắng nghe đường truyền đang rỗi hoặc bận\n- Nếu đường truyền rỗi à mới truyền\n- Nếu đường truyền bận à trễ truyền\no Áp dụng trong mạng đường dây cáp đồng\nBa phiên bản CSMA:",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     15,
+     16
+    ],
+    "no": "33"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     7,
+     8
+    ],
+    "no": "33"
+   }
+  ],
+  "alt_answers": [
+   {
+    "doc": "cn-ol-decuong",
+    "text": "CSMA:\nKhi có dữ liệu để truyền, lắng nghe xem đường truyền đang rỗi hay bận\nNếu rỗi thì truyền\nNếu bận thì sẽ trễ truyền\nÁp dụng trong mạng đường dây cáp đồng"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:34",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "topic": "Điều khiển truy nhập đường truyền",
+  "type": "essay",
+  "stem": "Phân tích hoạt động của từng phiên bản trên?",
+  "options": [],
+  "answer": "o CSMA 1-persistent\n- Khi có dữ liệu để truyền -> Lắng nghe đường truyền đang rỗi hay bận\n- Nếu đường truyền rỗi ->Truyền\n- Nếu đường truyền bận -> Kiên trì chờ đến khi đường truyền rỗi -> Truyền\nXảy ra xung đột nếu 2 khung tin cùng đợi.\no CSMA p-persistent\n- Khi có dữ liệu để truyền -> Lắng nghe đường truyền đang rỗi hay bận\n- Nếu đường truyền bận -> Kiên trì chờ đến khi đường truyền rỗi -> Truyền\n- Nếu đường truyền rỗi -> Truyền với xác suất p và trễ truyền với xác suất 1-p o CSMA non-persistent\n- Khi có dữ liệu để truyền -> Lắng nghe đường truyền đang rỗi hay bận\n- Nếu đường truyền rỗi ->Truyền\n- Nếu đường truyền bận -> Chờ một khoảng thời gian ngẫu nhiên và truy cập lại",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     16
+    ],
+    "no": "34"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     8
+    ],
+    "no": "34"
+   }
+  ],
+  "alt_answers": [
+   {
+    "doc": "cn-ol-decuong",
+    "text": "1 persistent:\nKhi có dữ liệu để truyền lắng nghe đường truyền\nRỗi: truyền\nBận: kiên trì đợi đến khi đường truyền rỗi để truyền\nP persistent:\nKhi có dữ liệu để truyền lắng nghe đường truyền\nRỗi: truyền với xác suất p và trễ truyền với xác suất 1-p\nBận: kiên trì đến khi đường truyền rỗi để truyền\nNon persistent:\nKhi có dữ liệu để truyền lắng nghe đường truyền\nRỗi: truyền\nBận: chờ khoảng thời gian ngẫu nhiên và truy cập lại"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:35",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "topic": "Điều khiển truy nhập đường truyền",
+  "type": "essay",
+  "stem": "Các tham số ảnh hưởng đến xung đột trong mạng đường dây cáp đồng hoạt động theo phương pháp đa truy cập CSMA?",
+  "options": [],
+  "answer": "- Chiều dài đường truyền càng lớn thì tp càng lớn làm xác suất sảy ra xung đột càng lớn\n- Kích thước gói càng lớn thì tc càng lớn thì xác suất truyền thành công càng nhỏ",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     16
+    ],
+    "no": "35"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     8
+    ],
+    "no": "35"
+   }
+  ],
+  "alt_answers": [
+   {
+    "doc": "cn-ol-decuong",
+    "text": "- Chiều dài đường truyền càng lớn thì tp càng lớn làm xác suất sảy ra xung đột càng lớn\n- Kích thước gói càng lớn thì tc càng lớn thì xác suất truyền thành công càng nhỏ"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:36",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "topic": "Điều khiển truy nhập đường truyền",
+  "type": "essay",
+  "stem": "Trình bầy cơ chế Backoff để giải quyết xung đột trong phương pháp đa truy cập CSMA?",
+  "options": [],
+  "answer": "o Truyền lại được thực hiện sau khi trễ truyền một số lần khe thời gian (slot time) o Số khe thời gian của lần truyền lại thứ n được lựa chọn theo phân bố đều 0 ≤ r < 2k với k=min(n,10) o 1 slot time = K*512 bits. Ví dụ với bản 10Mbps, 1 slot time = K*512/10/106\nVí dụ:\n- Lần truyền lại thứ nhất K=1: số khe thời gian phân bố đều 0, 1 với xác suất đều là 0.5\n- Lần truyền lại thứ hai K=2: số khe thời gian được lựa chọn theo phân bố đều 0, 1, 2, 3 với xác suất đều là 0.25\n- Lần truyền lại thứ K=3, số khe thời gian được lựa chọn theo phân bố đều là 0, 1, 2, 3, 4, 5, 6, 7 với xác suất đều là\n0.125",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     16
+    ],
+    "no": "36"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     8
+    ],
+    "no": "36"
+   }
+  ],
+  "alt_answers": [
+   {
+    "doc": "cn-ol-decuong",
+    "text": "Truyền lại được thực hiện sau khi trễ truyền một số lần khe thời gian\nSố khe thời gian của lần truyền thứ n được lựa chọn phân bố đều 0<=r<=2^k\n(k=min(n,10))"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:37",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "topic": "Điều khiển truy nhập đường truyền",
+  "type": "essay",
+  "stem": "Phân tích hoạt động của phương pháp đa truy cập CSMA/CA? Tại sao cần có cơ chế",
+  "options": [],
+  "answer": "CSMA/CA dùng trên đường truyền mạng không dây, truyền trên 1 dải tần.\nCần cơ chế RTS/CTS để tránh những xung đột do cộng hưởng với những trạm khác trong quá trình truyền tin.",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     16,
+     17
+    ],
+    "no": "37"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     8
+    ],
+    "no": "37"
+   }
+  ],
+  "alt_answers": [
+   {
+    "doc": "cn-ol-decuong",
+    "text": "RTS/CTS trong mạng không dây sử dụng phương pháp đa truy cập CSMA/CA?\nTrong phạm vi phủ sóng R\nMỗi trạm đều có bán kính phủ sóng R\nTrạm I truy cập đường truyền tại t0, rỗi\nI trễ truyền DIFS, truy cập đường truyền, rỗi\nI tạo số ngẫu nhiên tboi đếm lùi, truy cập đường truyền , rỗi\nTruyền với xác xuất p, trễ truyền với xác suất 1-p\nDo tính chất đường truyền không dây nên mỗi khung sẽ có báo nhận bởi bản tin\nACK\nĐể giảm thiểu nguy xung đột do các thiết bị cùng truyền trong cùng thời điểm, người ta sử dụng cơ chế RTS/CTS – Request To Send/ Clear To Send. Ví dụ nếu AP muốn truyền dữ liệu đến STA, nó sẽ gửi 1 khung RTS đến STA, STA nhận được tin và gửi lại khung CTS, để thông báo sẵn sàng nhận dữ liệu từ AP, đồng thời không thực hiện truyền dữ liệu với các thiết bị khác cho đến khi AP truyền xong cho STA. Lúc đó các thiết bị khác nhận được thông báo cũng sẽ tạm ngừng việc truyền thông tin đến STA. Cơ chế RTS/CTS đảm bảo tính sẵn sàng giữa 2 điểm truyền dữ liệu và ngăn chặn nguy cơ xung đột khi truyền dữ liệu"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:38",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "topic": "Điều khiển truy nhập đường truyền",
+  "type": "essay",
+  "stem": "Trình bầy phương pháp đa truy cập sử dụng thẻ bài?",
+  "options": [],
+  "answer": "Token passing\n- Bit trạng thái : rỗi hay bận\n- Nút mạng nhận được thẻ bài rỗi, không mang dữ liệu : được phép truyền dữ liệu oThiết lập trạng thái thẻ bài về trạng thái bận oTổ chức dữ liệu để truyền, thẻ bài trở thành tiêu đề của frame oSau khi truyền xong dữ liệu : thiết lập trạng thái thẻ bài là rỗi\n- Nút đích : sao chép dữ liệu trên frame và trả lại frame cho nút nguồn\n- Token Ring : vòng luân chuyển thẻ bài là vòng vật lý\n- Token Bus : vòng luân chuyển thẻ bài là vòng logic\n- Hiệu suất thấp, trễ lớn, độ tin cậy phụ thuộc vào trạm master",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     17
+    ],
+    "no": "38"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     9
+    ],
+    "no": "38"
+   }
+  ],
+  "alt_answers": [
+   {
+    "doc": "cn-ol-decuong",
+    "text": "- Token Ring: Mạng vòng dùng thẻ bài\n+ 1 thẻ bài luân chuyển lần lượt qua từng nút mạng\n+ Nút nào giữ thẻ bài sẽ được gửi dữ liệu\n+ Gửi xong phải chuyển thẻ bài đi\n- Bit trạng thái: rỗi hay bận\n- Nút mạng nhận được thẻ bài rỗi, không mang dữ liệu: được phép truyền dữ liệu\n+ Thiết lập trạng thái thẻ bài về trạng thái bận\n+ Tổ chức dữ liệu để truyền, thẻ bài trở thành tiêu đề của frame\n+ Sau khi truyền xong dữ liệu, thiết lập trạng thái thẻ bài là rỗi\nNút đích: sao chép dữ liệu trên frame và trả lại frame cho nút nguồn\n- Hạn chế:\n+ Tốn thời gian chuyển thẻ bài\n+ Trễ\nMất thẻ bài"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:39",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "topic": "Điều khiển truy nhập đường truyền",
+  "type": "essay",
+  "stem": "Phạm vi ứng dụng của các phương pháp đa truy cập ?",
+  "options": [],
+  "answer": "- Đa truy cập tĩnh (channel partitioning): Time Division, Frequency Division\n- Đa truy cập động (random access): ALOHA, S-ALOHA, CSMA, CSMA/CD. Carrier sensing dễ thực hiện với mạng có dây và khó thực hiện với mạng không dây. CSMA/CD dùng cho Ethernet, CSMA/CA dùng cho 802.11\n- Xếp hàng sử dụng thẻ bài: polling from central site, token passing; Bluetooth, FDDI, token ring",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     17
+    ],
+    "no": "39"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     9
+    ],
+    "no": "39"
+   }
+  ],
+  "images": [
+   "assets/cn-ol-tonghop/p0017.webp"
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:40",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "topic": "Điều khiển truy nhập đường truyền",
+  "type": "essay",
+  "stem": "Các phương pháp đa truy cập được cài đặt tại các thiết bị đầu cuối trong mạng LAN như thế nào?",
+  "options": [],
+  "answer": "- Được cài đặt tại network interface card (NIC) hoặc trên một chip; có thể là Ethernet, WiFi card hoặc chip\n- Nếu đường truyền có hướng thì gắn với đường truyền có hướng\n- Bên gửi: đóng gói dữ liệu thành khung, thêm thông tin điều khiển, truy cập và giải quyết xung đột, điều khiển luồng\n- Bên nhận: kiểm tra lỗi, gửi ACK để báo nhận, bóc tách dữ liệu, chuyển lên lớp bên trên",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     17,
+     18
+    ],
+    "no": "40"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     9
+    ],
+    "no": "40"
+   }
+  ],
+  "images": [
+   "assets/cn-ol-tonghop/p0018.webp"
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:41",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "topic": "Mạng LAN: Ethernet, không dây, WAN",
+  "type": "essay",
+  "stem": "Sự phát triển của Ethernet và các phiên bản của Ethernet?",
+  "options": [],
+  "answer": "- 1970: mạng ALOHA không dây được triển khai lần đầu tiên ở Hawaii\n- 1973: Metcalfe thiết kế cấu hình Ethernet đầu tiên với phương pháp truy cập ngẫu nhiên sử dụng mạng có dây\n- 1979: chuẩn DIX Ethernet II (Intel, Xerox và DEC)\n- 1985: chuẩn IEEE 802.3 LAN 10 Mbps\n- 1995: chuẩn Fast Ethernet 100 Mbps\n- 1998: chuẩn Gigabit Ethernet, sau đó 10 Gigabit Ethernet, 100 Gigabit Ethernet",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     18
+    ],
+    "no": "41"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     9
+    ],
+    "no": "41"
+   }
+  ],
+  "images": [
+   "assets/cn-ol-tonghop/p0018.webp"
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:42",
+  "subject": "computer-networks",
+  "chapter": 2,
+  "topic": "Mã hóa đường truyền và điều chế",
+  "type": "essay",
+  "stem": "Mục đích của các phương pháp mã hoá đường dây tại lớp vật lý của mạng Ethernet?",
+  "options": [],
+  "answer": "Giảm thành phần một chiều, giúp bên thu đồng bộ với bên phát và phát hiện mức tín hiệu chính xác hơn.",
+  "answer_source": "derived",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     18
+    ],
+    "no": "42"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     9
+    ],
+    "no": "42"
+   }
+  ],
+  "images": [
+   "assets/cn-ol-tonghop/p0018.webp"
+  ],
+  "note": "Nguồn không có câu trả lời; trả lời theo bài giảng cn-lec-ch02 (mã hóa đường truyền) và cn-ol-mmt trang 8."
+ },
+ {
+  "id": "cn-ol-tonghop:43",
+  "subject": "computer-networks",
+  "chapter": 2,
+  "topic": "Mã hóa đường truyền và điều chế",
+  "type": "essay",
+  "stem": "Trình bầy phương pháp mã hoá đường dây của các mạng 10BaseT Ethernet, cáp đồng",
+  "options": [],
+  "answer": "- 10BaseT Ethernet, cáp đồng: mã Manchester. Chuyển bit 0, 1 thành các mức điện áp +V và −V. Bit 0: sườn âm (từ +V sang −V). Bit 1: sườn dương (từ −V sang +V)\n- 10BaseT, cáp đồng: DPSK. Tín hiệu là sóng mang tuần hoàn, góc pha thay đổi: 0→0 không đổi pha, 0→1 đổi pha, 1→0 không đổi pha, 1→1 đổi pha",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     18
+    ],
+    "no": "43"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     9
+    ],
+    "no": "43"
+   }
+  ],
+  "images": [
+   "assets/cn-ol-tonghop/p0018.webp"
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:44",
+  "subject": "computer-networks",
+  "chapter": 2,
+  "topic": "Mã hóa đường truyền và điều chế",
+  "type": "essay",
+  "stem": "Phương pháp mã hoá đường dây của mạng Gigabit Ethernet 40Gbps",
+  "options": [],
+  "answer": "Gigabit Ethernet, 40 Gbps, cáp đồng Twisted Pair, cáp quang: 8b/10b và 64b/66b",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     19
+    ],
+    "no": "44"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     9
+    ],
+    "no": "44"
+   }
+  ],
+  "images": [
+   "assets/cn-ol-tonghop/p0019.webp"
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:45",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "topic": "Điều khiển truy nhập đường truyền",
+  "type": "essay",
+  "stem": "Trình bầy 6 bước của phương pháp đa truy cập Ethernet 10Mbps CSMA/CD 1-persistent",
+  "options": [],
+  "answer": "CSMA/CD\n- Bước 1: Một thiết bị có frame cần truyền sẽ lắng nghe đường truyền cho đến khi nào đường truyền Ethernet không còn bị chiếm.\n- Bước 2: Khi đường truyền Ethernet không còn bị chiếm, máy gửi bắt đầu gửi frame.\n- Bước 3: Máy gửi cũng bắt đầu lắng nghe để đảm bảo rằng không có xung đột xảy ra.\n- Bước 4: Nếu có xung đột, tất cả các máy trạm đã từng gửi ra frame sẽ gửi ra một tín hiệu nghẽn để đảm bảo tất cả các máy trạm đều nhận ra xung đột.\n- Bước 5: Sau khi tín hiệu nghẽn là hoàn tất, mỗi máy gửi của những frame bị xung đột sẽ khởi động một bộ định thời\n(timer) và chờ hết khoản thời gian này sẽ cố gắng truyền lại.\nNhững máy không tạo ra xung đột sẽ không phải chờ.\n- Bước 6: Sau khi các thời gian định thời là hết, máy gửi có thể bắt đầu một lần nữa với bước 1.",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     19
+    ],
+    "no": "45"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     9
+    ],
+    "no": "45"
+   }
+  ],
+  "images": [
+   "assets/cn-ol-tonghop/p0019.webp"
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:46",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "topic": "Chuyển mạch LAN",
+  "type": "essay",
+  "stem": "Tại sao phải kết nối mạng ở lớp MAC? Vấn đề gì sẽ xảy ra nếu xây dựng một mạng LAN với số nút lớn và bảo phủ một vùng địa lý rộng?",
+  "options": [],
+  "answer": "Vấn đề:\n- Do chiều dài kênh truyền lớn nên chất lượng tín hiệu không đảm bảo do suy hao\n- Chiều dài kênh truyền càng lớn , hiệu suất kênh truyền càng giảm do xác suất va đập tăng\n- Trong một miền quảng bá, số nút lớn dẫn đến băng thông chia sẻ cho 1 nút giảm\nMục đích kết nối mạng ở lớp MAC:\n- Kết nối nhiều mạng LAN, mở rộng vùng hoạt động của mạng LAN\n- Tăng hiệu suất hoạt động, tăng băng thông chia sẻ cho 1 nút bằng cách chia nhỏ 1 mạng lớn thành nhiều vùng quảng bá nhỏ",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     19
+    ],
+    "no": "46"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     10
+    ],
+    "no": "46"
+   }
+  ],
+  "images": [
+   "assets/cn-ol-tonghop/p0019.webp"
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:47",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "topic": "Chuyển mạch LAN",
+  "type": "essay",
+  "stem": "Phân loại các thiết bị kết nối mạng LAN: lớp vật lý và lớp MAC?",
+  "options": [],
+  "answer": "- Các thiết bị kết nối mạng LAN tại lớp vật lý: Hub (bộ chia), repeater (bộ lặp)\n+ Đảm nhiệm chức năng tầng vật lý\n+ Tăng cường tín hiệu -> Mở rộng phạm vi kết nối\n- Các thiết bị kết nối mạng LAN tại lớp MAC: Bridge (cầu), switch (bộ chuyển mạch)\n+ Cho phép kết nối các loại đường truyền vật lý khác nhau\n+ Chia nhỏ miền đụng độ\n+ Chuyển mạch cho khung tên dựa trên địa chỉ MAC",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     19
+    ],
+    "no": "47"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     10
+    ],
+    "no": "47"
+   }
+  ],
+  "images": [
+   "assets/cn-ol-tonghop/p0019.webp"
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:48",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "topic": "Chuyển mạch LAN",
+  "type": "essay",
+  "stem": "Khái niệm Hub?",
+  "options": [],
+  "answer": "- Hub là một thiết bị mạng cơ bản được sử dụng để kết nối nhiều máy tính hay thiết bị điện tử khác nhau trong cùng mạng LAN. Khi một gói dữ liệu đến một cổng, nó được sao chép và gửi tới tất cả các cổng khác.\n- Hub còn được xem như một Repeater (bộ mở rộng vùng phủ sóng) với nhiều cổng. Thông thường, một Hub sẽ có từ 4 đến 24 cổng, tuy nhiên cũng có Hub có số cổng nhiều hơn.",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     19
+    ],
+    "no": "48"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     10
+    ],
+    "no": "48"
+   }
+  ],
+  "alt_answers": [
+   {
+    "doc": "cn-ol-decuong",
+    "text": "- Hub là 1 bộ khuếch đại tín hiệu, cho phép mở rộng chiều dài kênh truyền. Bản chất của hub là repeater, thao tác trên bit, vì thế nó là thiết bị ở tầng vật lý. Khi bit đi vào 1 cổng, hub sẽ truyền bit này qua tất cả các cổng khác.\n- Hub không có cơ chế kiểm tra trạng thái kênh, không có các dịch vụ của tầng liên kết dữ liệu, không có ma trận chuyển mạch, không có bộ nhớ đệm.\n- Ưu điểm: Tăng chiều dài kênh\n- Nhược điểm: Không tăng được hiệu suất kênh truyền, không tăng băng thông"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:49",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "topic": "Chuyển mạch LAN",
+  "type": "essay",
+  "stem": "Khái niệm Bridge?",
+  "options": [],
+  "answer": "- Bridge trong mạng máy tính, còn được gọi là switch Layer 2, là một loại thiết bị mạng, được sử dụng để tách mạng thành các phần. Trong mô hình OSI, một bridge hoạt động ở layer-2, tức là lớp liên kết dữ liệu. Chức năng chính của thiết bị này là kiểm tra lưu lượng đến và kiểm tra xem nên lọc hay chuyển tiếp lưu lượng đó.\n- Bridge tương tự như repeater và hub ở chỗ chúng truyền dữ liệu đến mọi node. Tuy nhiên, các bridge duy trì bảng địa chỉ Media Access Control (MAC) ngay sau khi chúng phát hiện ra các segment mới, vì vậy các lần truyền tiếp theo sẽ chỉ được gửi đến người nhận mong muốn.",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     20
+    ],
+    "no": "49"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     10,
+     11
+    ],
+    "no": "49"
+   }
+  ],
+  "alt_answers": [
+   {
+    "doc": "cn-ol-decuong",
+    "text": "- Bridge là thiết bị chuyển mạch gói thực hiện việc chuyển và lọc frame căn cứ trên địa chỉ vật lý và chuyển frame đến cổng duy nhất dẫn về đích.\n- Bridge cho phép kết nối nhiều mạng LAN có công nghệ khác nhau\n- Bridge cho phép phân mảnh 1 mạng LAN lớn thhanfh nhiều segment hay nhiều vùng quảng bá nhỏ\n=> Tăng phạm vi hoạt động về mặt vật lý. Tăng hiệu suất sử dụng kênh truyền. Tăng thông lượng của từng trạm."
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:50",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "topic": "Chuyển mạch LAN",
+  "type": "essay",
+  "stem": "Bridge theo chuẩn IEEE802.1d?",
+  "options": [],
+  "answer": "Nguyên tắc:\n- “Store-and-Forward”: kiểm tra trạng thái kênh trước khi gửi gói sang một segment khác (no-frill bridge) o no-frill bridge: là chức năng đơn giản nhất theo chuẩn IEEE802.1d o khi nhận khung dữ liệu, kiểm tra trạng thái các kênh h nằm trên các giao diện còn lại, nếu kênh truyền rỗi -> gửi dữ liệu\n- Tự “học” (learning bridge)\no learning bridge sử dụng cơ chế lọc gói để tăng hiệu suất o khung dữ liệu tới một trạm trong cùng 1 segment sẽ k được gửi tới các segment khác\n- Cho phép tạo cây bắc cầu tối thiểu (MPT – minimum spanning tree) o Cây bắc cầu tránh vòng lặp o Được xây dựng dựa trên bản tin STP",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     20
+    ],
+    "no": "50"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     11
+    ],
+    "no": "50"
+   }
+  ],
+  "images": [
+   "assets/cn-ol-tonghop/p0020.webp"
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:51",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "topic": "Chuyển mạch LAN",
+  "type": "essay",
+  "stem": "Nguyên lý lọc gói, tự học và giao thức cây bắc cầu (STP) của bridge IEEE 802.1d?",
+  "options": [],
+  "answer": "- Lọc gói: để tăng hiệu suất kênh truyền, learning bridge không gửi frame tới một trạm trong cùng segment sang các segment khác\n- Tự học: khi nhận một khung, bridge ghi nhớ vị trí máy gửi vào bảng chuyển tiếp {địa chỉ MAC của trạm, số cổng tương ứng, thời gian sống}\n- Cây bắc cầu (spanning tree): tạo một đồ hình cây logic trên đồ hình vật lý để tránh vòng lặp\n- STP: các bridge trao đổi bản tin cấu hình; chọn bridge gốc, tính khoảng cách ngắn nhất tới bridge gốc, với mỗi LAN chọn một bridge ủy quyền (designated bridge), chọn cổng gốc (root port) và các cổng nằm trong cây; mỗi bridge có số hiệu nhận dạng (bridge ID)",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     20,
+     21
+    ],
+    "no": "51"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     11
+    ],
+    "no": "51"
+   }
+  ],
+  "images": [
+   "assets/cn-ol-tonghop/p0020.webp",
+   "assets/cn-ol-tonghop/p0021.webp"
+  ],
+  "note": "Nguồn để trống đề câu 51; đề được đặt lại theo nội dung các slide đi kèm.",
+  "original_ref": ""
+ },
+ {
+  "id": "cn-ol-tonghop:52",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "topic": "Chuyển mạch LAN",
+  "type": "essay",
+  "stem": "Kết nối nhiều mạng LAN ở lớp MAC có khả thi? Các khó khăn gặp phải là gì?",
+  "options": [],
+  "answer": "Các khó khăn:\n- Do địa chỉ MAC không có cấu trúc nên không thể sử dụng để định tuyến nên phải tạo ra một spanning tree o Việc tạo ra spanning tree kết nối hàng chục ngàn nút không khả thi:\n- – Chọn nút gốc? –\n- Kích thước bảng chuyển tiếp (forwarding table) quá lớn –\n- Các bản tin cấu hình quảng bá với số nút lớn do đó làm mạng bị lụt với các bản tin điều khiển\n- Việc kết nối các mạng vật lý: cấu trúc vật lý khác nhau và cách đánh địa chỉ khác nhau cực kỳ phức tạp (Ethernet, WiFi, ATM, .v.v.)\nDo đó cần phải có một phân lớp chung độc lập với các mạng vật lý -> kết nối mạng lớp\nInternetworking -> mạng Internet",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     21
+    ],
+    "no": "52"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     11
+    ],
+    "no": "52"
+   }
+  ],
+  "images": [
+   "assets/cn-ol-tonghop/p0021.webp"
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:53",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "topic": "Tổng quan tầng mạng",
+  "type": "essay",
+  "stem": "Các yêu cầu khi thiết kế mạng Internet là gì?",
+  "options": [],
+  "answer": "- Địa chỉ mạng có cấu trúc: phụ thuộc vào vị trí mạng Æ thích hợp cho định tuyến\n- Phân lớp chung không phụ thuộc vào cơ sở hạ tầng và công nghệ mạng phần cứng\n- “Giấu” cơ sở hạ tầng mạng phía dưới với các dịch vụ mạng lớp trên",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     21
+    ],
+    "no": "53"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     11
+    ],
+    "no": "53"
+   }
+  ],
+  "images": [
+   "assets/cn-ol-tonghop/p0021.webp"
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:54",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "topic": "Tổng quan tầng mạng",
+  "type": "essay",
+  "stem": "Phân tích kỹ thuật chuyển mạch gói?",
+  "options": [],
+  "answer": "- Dữ liệu được chia thành các gói nhỏ (thông thường là 1000B) để truyền đi o Mỗi gói bao gồm: phần điều khiển (header), phần dữ liệu (payload) o Phần điều khiển bao gồm: địa chỉ đích, địa chỉ nguồn\n- K thiết lập các chặng kết nối xuyên suốt với tốc độ cố định từ A -> B\n- Tại mỗi nút (node) thực hiện Store and Forward:\no Lưu trữ tại bộ nhớ đệm\no Căn cứ địa chỉ đích tra bảng định tuyến o Chuyển gói ra đường truyền đến nút tiếp theo o Lặp lại cho đến khi dữ liệu được chuyển đến đích\n- Đặc điểm:\n- Các gói k đi theo chặng kết nối duy nhất mà đi theo nhiều hướng với tốc độ khác nhau để đến đích o Trễ lớn và k cố định, biến thiên trễ lớn và k cố định o Phù hợp với các dịch vụ k phải trong thời gian thực – no real time service\n- Đường truyền giữa hai nút mạng được sử dụng để truyền thông tin của nhiều cặp thiết bị đầu cuối o Hiệu suất truyền cao\n- Giá thành thấp\no K tính cước theo thời gian và khoảng cách o Tính cước theo kích thước bản tin hoặc thuê bao hang tháng\n- Dịch vụ không phải trong thời gian thực (no-real time service): gửi thư điện tử, truyền file, world wide web…\n- Không kết nối (connectionless) và từng chặng một (point to point)\n- Cơ chế best-effort: tìm node tiếp theo tất nhất có thể",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     22
+    ],
+    "no": "54"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     11,
+     12
+    ],
+    "no": "54"
+   }
+  ],
+  "alt_answers": [
+   {
+    "doc": "cn-ol-decuong",
+    "text": "- Môi gói được định tuyến (tìm đường) một cách độc lập Æ router không lưu giữ trạng thái của các luồng dữ liệu\n- Cho phép truyền gói qua nhiều mạng vật lý khác nhau\n- Không có cơ chế đảm bảo trễ, thứ tự gói, gói sẽ bị được truyền đến nơi nhận do có thể bị mất ở nút trung gian\n- Các chức năng “thông minh” (truyền lại gói, sắp xếp thứ tự gói, điều khiển luồng, chống tắc nghẽn) được thực hiện bởi thiết bị đầu cuối"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:55",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "topic": "Tổng quan tầng mạng",
+  "type": "essay",
+  "stem": "Nêu các chức năng chính của lớp Internetworking? Định tuyến, chuyển tiếp, đánh địa chỉ?",
+  "options": [],
+  "answer": "- Các chức năng chính:\no Định tuyến (Routing): Tìm tuyến đường (qua các nút trung gian) để gửi dữ liệu từ nguồn tới đích o Chuyển tiếp (Forwarding): Chuyển gói tin trên cổng vào tới cổng ra theo tuyến đường o Đánh địa chỉ (Addressing): Định danh cho các nút mạng o Đóng gói dữ liệu (Encapsulating): Nhận dữ liệu từ giao thức ở trên, thêm tiêu đề mang thông tin điều khiển quá trình truyền dữ liệu từ nguồn tới đích o Đảm bảo chất lượng dịch vụ (QoS): đảm bảo các thông số phù hợp của đường truyền theo từng dịch vụ",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     22
+    ],
+    "no": "55"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     12
+    ],
+    "no": "55"
+   }
+  ],
+  "alt_answers": [
+   {
+    "doc": "cn-ol-decuong",
+    "text": "Định tuyến: tìm đường đi cho một gói tin từ nguồn đến đích -> thuật toán vào giao thức định tuyến\nChuyển tiếp: chuyển một gói tin từ một đầu vào router ra đầu ra thích hợp -> bảng chuyển tiếp (forwarding/routing table)\nĐánh địa chỉ: yêu cầu phải có cấu trúc cho phép định tuyến, mỗi giao diện mạng có một địa chỉ IP – địa chỉ IP có tính duy nhất"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:56",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "topic": "Địa chỉ IP",
+  "type": "essay",
+  "stem": "Nguyên tắc đánh địa chỉ là gì?",
+  "options": [],
+  "answer": "Khi đánh địa chỉ mạng cho 1 hệ thống, điều quan trọng cần xem xét là hệ thống đó có được kết nối Internet hay k.\n- Nếu hệ thống không kết nối Internet, có thể sử dụng bất kì 1 lớp địa chỉ IP nào để đánh cho hệ thống.\n- Nếu hệ thống có kết nối Internet, có 2 cách:\no Trường hợp kết nối thông qua Router hoặc Firewall, địa chỉ IP phải được cấp bởi tổ chức Internet hoặc cấp bởi ISP địa phương o Trường hợp kết nối gián tiếp thông qua Proxy server hoặc NAT server, phải sử dụng các lớp địa chỉ không trùng với địa chỉ có thể gây đụng độ trên mạng Internet",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     22
+    ],
+    "no": "56"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     12
+    ],
+    "no": "56"
+   }
+  ],
+  "alt_answers": [
+   {
+    "doc": "cn-ol-decuong",
+    "text": "- Mỗi mạng LAN có địa chỉ mạng riêng biệt và được ngăn cách bởi router\n- Các máy trạm (kể cả router) nằm trong một LAN có chung địa chỉ mạng, còn địa chỉ máy trạm khác nhau"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:57",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "topic": "Địa chỉ IP",
+  "type": "essay",
+  "stem": "Địa chỉ IP có phân lớp A, B, C, D, E là gì? Phân tích ưu nhược điểm của việc đánh địa chỉ",
+  "options": [],
+  "answer": "IP có phân lớp này?\n- Nhược điểm:\n+ Gây lãng phí không gian địa chỉ\n+ Cứng nhắc, lớp C quá nhỏ, lớp B quá lớn -> Không tận dụng hiệu quả miền địa chỉ\n+ Các router trong mạng nội bộ cần phải có địa chỉ mạng riêng biệt cho từng giao diện",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     22
+    ],
+    "no": "57"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     12
+    ],
+    "no": "57"
+   }
+  ],
+  "images": [
+   "assets/cn-ol-tonghop/p0022.webp"
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:58",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "topic": "Chia mạng con",
+  "type": "essay",
+  "stem": "Giải thích quá trình subnetting?",
+  "options": [],
+  "answer": "- Quá trình phân chia mạng thành nhiều nhánh con được gọi là quá trình subnetting.\n- Nguyên tắc:\no Lấy bớt 1 số bit của phần địa chỉ máy chủ để tạo địa chỉ mạng con o Lấy đi bao nhiêu bit phụ thuộc vào số mạng con cần thiết mà nhà khai thác mạng quyết định tạo ra",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     23
+    ],
+    "no": "58"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     12
+    ],
+    "no": "58"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:59",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "topic": "Chia mạng con",
+  "type": "essay",
+  "stem": "Giải thích quá trình supernetting?",
+  "options": [],
+  "answer": "- Quá trình kết hợp nhiều mạng IP hay mạng con (subnet) thành 1 mạng với tiền tố CIDR được gọi là quá trình supernetting. Supernetting cho phép các tổ chức thay đổi kích thước mạng của họ và hạn chế tối đa các yêu cầu của thiết bị định tuyến.\n- Trong khi supernetting, các bit dữ liệu được mượn từ các ID mạng và phân bổ cho các ID chủ. Supernetting đòi hỏi việc sử dụng các giao thức định tuyến có thể hỗ trợ CIDR.\n- Nhược điểm: Sự phức tạp của CIDR so với phân lớp thông thường, nhu cầu về giao thức định tuyến hỗ trợ CIDR",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     23
+    ],
+    "no": "59"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     12
+    ],
+    "no": "59"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:60",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "topic": "Định tuyến",
+  "type": "essay",
+  "stem": "Nêu rõ mối liên hệ giữa giao thức định tuyến và phương thức đánh địa chỉ?",
+  "options": [],
+  "answer": "Giao thức định tuyến quyết định đường đi của dữ liệu từ nguồn tới đích. Các router dựa vào bảng định tuyến xác định router tiếp theo để chuyển gói vào dựa vào địa chỉ IP đích của gói. Theo nguyên tắc đánh địa chỉ, các địa chỉ IP k được trùng nhau và được đánh địa chỉ theo từng vùng. Do đó các giao thức định tuyến có thể dựa vào địa chỉ IP để tìm đường đi ngắn nhất để truyền dữ liệu.",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     23
+    ],
+    "no": "60"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     12
+    ],
+    "no": "60"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:61",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "topic": "ARP",
+  "type": "essay",
+  "stem": "Liên hệ giữa địa chỉ MAC và địa chỉ IP? Giao thức ARP và RARP?",
+  "options": [],
+  "answer": "- Địa chỉ IP là định danh của mạng, được sử dụng để truyền thông tin dữ liệu giữa các mạng khác nhau bằng giao thức TCP/IP. Địa chỉ MAC là định danh của 1 thiết bị trong mạng, được sử dụng để phân phối dữ liệu đến đúng thiết bị trong mạng. Khi thực hiện truyền thông tin dữ liệu, thiết bị nguồn dựa vào IP mạng đích để truyền dữ liệu đến router/modem mạng đó, sau đó router/modem dựa vào địa chỉ MAC để chuyển tiếp dữ liệu đến thiết bị phù hợp.\n- Giao thức ARP là giao thức phân giải địa chỉ, lấy địa chỉ vật lý của người nhận để xác định rằng gói tin đó thuộc về người nhận. ARP ánh xạ địa chỉ logic (IPv4) 32-bit thành địa chỉ vật lý 48-bit của máy thu.\n- Giao thức RARP là giao thức phân giải địa chỉ ngược, lấy địa chỉ logic của người nhận dựa vào máy chủ để xác định rằng gói tin đó thuộc về người nhận. RARP ánh xạ địa chỉ vật lý 48-bit thành địa chỉ logic 32-bit của máy thu.",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     23
+    ],
+    "no": "61"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     12
+    ],
+    "no": "61"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:62",
+  "subject": "computer-networks",
+  "chapter": 6,
+  "topic": "DNS",
+  "type": "essay",
+  "stem": "Khái niệm Domain Name Systems?",
+  "options": [],
+  "answer": "- Là hệ thống tên miền gồm các máy chủ quản lý thông tin tên miền và cung cấp dịch vụ DNS giúp chuyển đổi tên miền dạng kí tự sang địa chỉ IP vật lí dạng số.",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     23
+    ],
+    "no": "62"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     12
+    ],
+    "no": "62"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:63",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "topic": "NAT",
+  "type": "essay",
+  "stem": "Khái niệm Network Address Translation? Phân loại NAT?",
+  "options": [],
+  "answer": "- NAT (Network Address Translation) là 1 kỹ thuật cho phép chuyển đổi địa chỉ IP. Thông thường, NAT được sử dụng khi cần chuyển tiếp dữ liệu từ mạng LAN(sử dụng địa chỉ cục bộ) sang mạng Internet(sử dụng địa chỉ công cộng) hoặc ngược lại.\n- Phân loại\no NAT tĩnh\no NAT động\no NAT nạp chồng",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     23
+    ],
+    "no": "63"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     12
+    ],
+    "no": "63"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:64",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "topic": "Phân mảnh IP",
+  "type": "essay",
+  "stem": "Phân tích quá trình phân mảnh gói tin?",
+  "options": [],
+  "answer": "- Đường truyền có 1 giá trị MTU (maximum transmission unit). Một gói tin có kích thước lớn hơn MTU sẽ bị phân mảnh:\no Chia làm nhiều gói tin nhỏ hơn phù hợp với MTU o Được tập hợp lại tại trạm đích\n- Một gói tin được phân mảnh gồm các trường o Identification ID: được sử dụng để tìm các phần của gói tin o Flags (3bits):\n- Bit thứ 1: dự phòng\n- Bit thứ 2: Không được phép phân mảnh\n- Bit thứ 3: Còn phân mảnh\no Độ lệch – Offset: Vị trí của gói tin phân mảnh trong gói tin ban đầu (Theo đơn vị 8 bytes)",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     23,
+     24
+    ],
+    "no": "64"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     12
+    ],
+    "no": "64"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:65",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "topic": "Tổng quan tầng mạng",
+  "type": "essay",
+  "stem": "Ý nghĩa các trường trong IP header của IP protocol?",
+  "options": [],
+  "answer": "- Ver (4 bits): phiên bản giao thức\n- Header length (4 bits): Độ dài phần header\n- DS (Differentiated Service: 8 bits): hỗ trợ quản lí QoS\n- Length (16 bits): Độ dài toàn bộ tính cả phần đầu (theo bytes)\n- Identifier (16 bits): Số hiệu gói tin, dùng để xác định chuỗi các gói tin của 1 gói tin bị phân mảnh\n- Flag (3bits): Cờ báo phân mảnh\n- Fragmentation offset (13bits): Vị trí gói tin phân mảnh trong gói tin ban đầu\n- TTL (8bits) – Thời gian sống: Độ dài đường đi gói tin có thể đi qua (MAX: 255), Router giảm TTL đi 1 đơn vị khi xử lý,\nTTL = 0 tức là gói tin bị huỷ.\n- Upper protocol – giao thức tầng trên: Sử dụng để dồn kênh/phân kênh\n- Checksum (16bits): Mã kiểm soát lỗi\n- Địa chỉ IP nguồn (32bits)\n- Địa chỉ IP đích (32bits)\n- Option (32bits): Dùng để them các chức năng mới",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     24
+    ],
+    "no": "65"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     12
+    ],
+    "no": "65"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:66",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "topic": "ICMP",
+  "type": "essay",
+  "stem": "Giao thức ICMP?",
+  "options": [],
+  "answer": "- Giao thức ICMP là giao thức của gói IP hay còn gọi là giao thức điều khiển truyền tin qua mạng Internet. ICMP được sử dụng ở tầng mạng để thông báo các lỗi có thể xảy ra trong quá trình truyền tin.",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     24
+    ],
+    "no": "66"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     12
+    ],
+    "no": "66"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:67",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "topic": "ICMP",
+  "type": "essay",
+  "stem": "Quá trình Traceroute trong ICMP được thực hiện thế nào?",
+  "options": [],
+  "answer": "- Bên gửi truyền gói tin cho bên nhận:\no Lượt thứ nhất TTL = 1, lượt thứ hai TTL = 2, ….\n- Khi gói tin thứ n đến router n:\no Router huỷ gói tin\no Gửi 1 gói tin ICMP (type 11, code 0) có chứa tên và địa chỉ IP Router\n- Khi nhận được gói tin trả lời, bên gửi sẽ tính ra RTT",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     24
+    ],
+    "no": "67"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     12
+    ],
+    "no": "67"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:68",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "topic": "Định tuyến",
+  "type": "essay",
+  "stem": "Bảng định tuyến trong các router có cấu trúc như thế nào?",
+  "options": [],
+  "answer": "- Destination: địa chỉ mạng đích\n- Outgoing Port : cổng ra cho gói tin để tới mạng đích\n- Next hop: địa chỉ cổng nhận gói tin của nút kế tiếp\n- Cost: chi phí gửi gói tin từ nút đang xét tới đích",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     24
+    ],
+    "no": "68"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     13
+    ],
+    "no": "68"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:69",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "topic": "Định tuyến",
+  "type": "essay",
+  "stem": "Thuật toán xây dựng cây theo đường ngắn nhất:",
+  "options": [],
+  "answer": "a. Bellman-Ford\nCho dx(y): Chi phí ngắn nhất từ x tới y c(x,v): chi phí từ x tới hang xóm v\nThuật toán Bellman-Ford thực hiện giải phương trình:\ndx(y) = minv { c(x,v) + dv\n(y) }\ncho tất cả các v là hang xóm của x.\n- Đối với định tuyến, thuật toán gôm các bước:\no Mỗi nút tính khoảng cách giữa nó và tất cả các nút khác trong hệ thống tự chủ và lưu trữ thông tin này trong 1 bảng o Mỗi nút gửi bảng thông tin của mình cho các nút lân cận o Khi một nút nhận được bảng thông tin của nút lân cận, nó tính các tuyến đường ngắn nhất tới các nút khác và cập nhật bảng thông tin của chính mình\n- Nhược điểm:\no Không nhân rộng tốt\no Các thay đổi topo mạng k được ghi nhận nhanh do các cập nhật được lan truyền theo từng nút o Đếm dần đến vô cùng (nếu liên kết hỏng hoặc nút mạng hỏng làm cho một nút bị tách khỏi một tập các nút khác, các nút này vẫn sẽ tiếp tục ước tính khoảng cách tới nút đó và tăng dần giá trị tính được, trong khi đó còn có thể xảy ra việc định tuyến thành vòng tròn)\nb. Dijikstra",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     24
+    ],
+    "no": "69"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     13
+    ],
+    "no": "69"
+   }
+  ],
+  "alt_answers": [
+   {
+    "doc": "cn-ol-decuong",
+    "text": "a. Bellman-Ford\nb. Dijikstra"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:70",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "topic": "Định tuyến",
+  "type": "essay",
+  "stem": "Các giao thức định tuyến nội miền?",
+  "options": [],
+  "answer": "- RIP (Routing Information Protocol)\n- OSPF (Open Shortest Path First)\n- IS-IS, IGRP, EIGRP (Cisco) …",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     25
+    ],
+    "no": "70"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     13
+    ],
+    "no": "70"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:71",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "topic": "Định tuyến",
+  "type": "essay",
+  "stem": "Các giao thức định tuyến liên miền?",
+  "options": [],
+  "answer": "- BGP (v4): Border Gateway Protocol",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     25
+    ],
+    "no": "71"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     13
+    ],
+    "no": "71"
+   }
+  ],
+  "images": [
+   "assets/cn-ol-tonghop/p0025.webp"
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:72",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "topic": "Định tuyến",
+  "type": "essay",
+  "stem": "Làm thế nào để truyền nhiều ứng dụng với các yêu cầu khác nhau trên giao thức IP không tin cậy, độc lập với ứng dụng?",
+  "options": [],
+  "answer": "- Sử dụng 1 lớp ở trên lớp IP – Lớp Host-to-Host (Transport Layer)",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     25
+    ],
+    "no": "72"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     13
+    ],
+    "no": "72"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:73",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "topic": "Tổng quan tầng giao vận",
+  "type": "essay",
+  "stem": "Chức năng của lớp Host-to-Host là gì?",
+  "options": [],
+  "answer": "- Lớp host-to-host thực hiện các chức năng bổ sung giữa “application” và “internetwork” o Ghép nhiều luồng dữ liệu trên 1 thiết bị đầu cuối để truyền trên mạng IP o Tăng độ tin cậy của luồng thông tin",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     25
+    ],
+    "no": "73"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     13
+    ],
+    "no": "73"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:74",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "topic": "Tổng quan tầng giao vận",
+  "type": "essay",
+  "stem": "Thế nào là cơ chế ghép kênh của lớp truyền tải?",
+  "options": [],
+  "answer": "- Chức năng ghép kênh:\no Chia nhỏ dữ liệu của người dùng thành các segment lớp Host-to-Host o Ghép nhiều luồng dữ liệu lớp ứng dụng vào để truyền tải trên mạng IP\n- Phương pháp ghép kênh:\no Mỗi ứng dụng/tiến trình có 1 địa chỉ cổng (port-number) khác nhau o Địa chỉ cổng 16bits o Các ứng dụng trao đổi dữ liệu qua socket. Mỗi socket được phân biệt qua 2 tham số:\n- Địa chỉ port\n- Địa chỉ IP",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     25
+    ],
+    "no": "74"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     13
+    ],
+    "no": "74"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:75",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "topic": "Kiểm soát luồng và lỗi ARQ",
+  "type": "essay",
+  "stem": "Cơ chế ARQ và phân loại các phương pháp ARQ khác nhau? Tính toán hiệu suất của các phương pháp này?",
+  "options": [],
+  "answer": "ARQ:\n- Là cơ chế tự động kiểm tra và chống lỗi\n- Trao đổi dữ liệu thông qua cơ chế: gửi – phúc đáp\n- Phân loại:\no Stop and Wait\no Go-back-N\no Selective repeat\n- Chức năng:\no Phát hiện lỗi gói\no Phát hiện mất gói\no Sắp xếp thứ tự gói\no Điều khiển luồng: điều khiển kích thước cửa sổ trượt\nHiệu suất:\n- Stop and Wait:\n- Go-back-N:",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     25,
+     26
+    ],
+    "no": "75"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     13
+    ],
+    "no": "75"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:76",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "topic": "UDP",
+  "type": "essay",
+  "stem": "Trình bầy giao thức UDP?",
+  "options": [],
+  "answer": "- Là giao thức truyền tải hướng k kết nối. Nó sẽ không thực hiện thao tác xây dựng kết nối trước khi truyền dữ liệu mà thực hiện truyền ngay lập tức khi có dữ liệu cần truyền (kiểu truyền best effort) => truyền tải rất nhanh cho dữ liệu của lớp ứng dụng\n- Không đảm bảo tính tin cậy khi truyền dữ liệu và không có cơ chế phục hồi dữ liệu ( nó không quan tâm gói tin có đến đích hay không, không biết gói tin có bị mất mát trên đường đi hay không) => dễ bị lỗi\n- K thực hiện các biện pháp đánh số thứ tự cho các đơn vị dữ liệu được truyền\n- Nhanh và hiệu quả hơn đối với các dữ liệu có kích thước nhỏ\n- Bản chất k trạng thái nên UDP hữu dụng đối với việc trả lời các truy vấn nhỏ với số lượng lớn người yêu cầu",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     26
+    ],
+    "no": "76"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     13
+    ],
+    "no": "76"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:77",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "topic": "TCP",
+  "type": "essay",
+  "stem": "Giao thức TCP và các cơ chế thiết lập kết nối, huỷ bỏ kết nối, báo nhận, đánh số thứ tự, timeout, cơ chế điều khiển luồng và điều khiển tắc nghẽn?",
+  "options": [],
+  "answer": "- Khái niệm: Là giao thức truyền tải hướng kết nối, nghĩa là phải thực hiện thiết lập kết nối trước khi truyền dữ liệu.\n- Đặc điểm TCP:\no Giao thức truyền theo dòng bytes, tin cậy.\n- Cơ chế phúc đáp ACK khi nhận dữu liệu\n- Mã chống lỗi để bảo vệ dữ liệu\n- Số thứ tự (sequence number) để phát hiện gói mất và gói k đúng thứ tự\n- Cơ chế timeout (sau 1 thời gian bên phát k nhận được Ack) để gửi lại dữ liệu o Truyền theo kiểu pipeline, sử dụng cửa sổ trượt => Tăng hiệu quả o Kiểm soát luồng: Bên gửi k làm qua tải bên nhận (thực tế: quá tải) o Kiểm soát tắc nghẽn: Việc truyền dữ liệu không nên làm tắc nghẽn mạng (thực tế: luôn có tẵc nghẽn)\n- Cơ chế thiết lập kết nối: quá trình bắt tay 3 bước o Bước 1: Thiết bị nguồn gửi SYN cho thiết bị đích\n- chỉ ra giá trị khởi tạo seq.# của thiết bị nguồn\n- K có dữ liệu\no Bước 2: Thiết bị đích nhận SYN, trả lời bằng SYN/ACK\n- Thiết bị đích khởi tạo vùng đệm\n- Chỉ ra giá trị khởi tạo seq.# của thiết bị đích o Bước 3: A nhận SYNACK, trả lời ACK, có thể kèm theo dữ liệu\n- Cơ chế huỷ bỏ kết nối: quá trình chia tay 2 bước o Bước 1: Gửi FIN cho B o Bước 2: B nhận được FIN, trả lời ACK, đồng thời đóng liên kết và gửi FIN.\no Bước 3: A nhận FIN, trả lời ACK, vào trạng thái “chờ”.\no Bước 4: B nhận ACK. đóng liên kết.\nLưu ý: Cả 2 bên đều có thể đóng liên kết",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     26
+    ],
+    "no": "77"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     13
+    ],
+    "no": "77"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:78",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "topic": "TCP",
+  "type": "essay",
+  "stem": "Cơ chế cửa sổ trượt trong TCP?",
+  "options": [],
+  "answer": "- Nguyên tắc:\no Gửi nhiều khung dữ liệu để giảm thời gian chờ.\no Các khung đã gửi đi chưa báo nhận được lưu trữ tạm thời trong bộ nhớ đệm.\no Số khung được truyền đi phụ thuộc vào bộ nhớ đệm.\no Khi nhận được báo nhận :\n- giải phóng khung dữ liệu đã truyền thành công khỏi bộ nhớ đệm\n- Truyền tiếp các khung bằng với số khung đã truyền thành công o Xét hai trạm A, B kết nối bằng một đường truyền song công\n- B có bộ nhớ đệm n khung dữ liệu\n- Như vậy B có thể nhận cùng một lúc n khung dữ liệu mà không cần báo nhận o Báo nhận\n- Để ‘nhớ’ các khung dữ liệu đã báo nhận, cần đánh số các khung dữ liệu\n- B báo nhận một khung bằng cách báo số khung dữ liệu mà B đang chờ nhận, ngầm định đã nhận tất cả các khung trước đó\n- Một báo nhận có thể dùng cho nhiều khung dữ liệu\n- Các khung dữ liệu đang được gửi đi được đánh số. Số thứ tự phải lớn hơn hoặc bằng kích thước cửa sổ\n- Các khung dữ liệu được báo nhận bằng thông báo có đánh số\n- Được báo gộp. Nếu 1,2,3,4 được nhận thành công, chỉ gửi báo nhận 4\n- Khi đã nhận được thông báo nhận được khung k, có nghĩa là tất cả các khung k-1, k-2, ... đã nhận được\n- Chú ý: Lựa chọn kích thước cửa sổ:\no RTT > kích thước cửa sổ: hiệu suất kênh truyền thấp o RTT = kích thước cửa sổ: Hiệu suất = 100%",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     26,
+     27
+    ],
+    "no": "78"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     13
+    ],
+    "no": "78"
+   }
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop:79",
+  "subject": "computer-networks",
+  "chapter": 6,
+  "topic": "Khái niệm tầng ứng dụng",
+  "type": "essay",
+  "stem": "Các câu hỏi trong Lớp Ứng dụng (nguồn chỉ có ghi chú công thức)",
+  "options": [],
+  "answer": "- Notes:\nPrivate IP: (IP cục bộ)\n10.0.0.0/8;\n178.16.0.0/12;\n192.168.0.0/16;\nCác switch chỉ giao tiếp với Local network\nThời gian phát với cơ chế dừng và chờ:\n- T tổng = Số frame * (T_transmit + RTT)\n- T_transmit (F) = L(Frame)/ R\n- Số frame = L/L(frame)",
+  "answer_source": "solution",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-ol-tonghop",
+    "pages": [
+     27
+    ],
+    "no": "79"
+   },
+   {
+    "doc": "cn-ol-decuong",
+    "pages": [
+     13
+    ],
+    "no": "79"
+   }
+  ],
+  "original_ref": "Các câu hỏi trong Lớp Ứng dụng"
+ }
+]

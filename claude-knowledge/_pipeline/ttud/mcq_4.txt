@@ -1,0 +1,361 @@
+# ch05b | Luồng và lát cắt | w12:5-11
+Q[d] Luồng hợp lệ trên mạng phải thỏa mãn những điều kiện nào?
++ Không vượt quá khả năng thông qua, và tại đỉnh trung gian luồng vào bằng luồng ra | Đây là ràng buộc dung lượng và ràng buộc cân bằng luồng.
+- Luồng trên mọi cung bằng khả năng thông qua | Cung không bắt buộc bão hòa.
+- Tại mọi đỉnh, kể cả `s` và `t`, luồng vào bằng luồng ra | s phát ra và t thu vào nên không cân bằng (trừ luồng 0).
+- Luồng trên mọi cung phải lớn hơn 0 | Luồng có thể bằng 0.
+%%
+Q[d] Khả năng thông qua của lát cắt `(S, T)` được tính thế nào?
++ Tổng khả năng thông qua các cung đi từ `S` sang `T` | Các cung chiều T sang S không được tính.
+- Tổng khả năng thông qua cung `S→T` trừ cung `T→S` | Đó là cách tính giá trị luồng qua lát cắt, không phải khả năng thông qua.
+- Tổng khả năng thông qua mọi cung giữa hai tập | Tính thừa các cung chiều ngược.
+- Số cung đi từ `S` sang `T` | Cần cộng khả năng thông qua, không phải đếm cung.
+%%
+Q[t] Nếu có luồng giá trị 12 và một lát cắt có khả năng thông qua 12 thì kết luận được gì?
++ Luồng cực đại và lát cắt cực tiểu đều bằng 12 | Mọi luồng ≤ mọi lát cắt, nên khi bằng nhau thì cả hai đều tối ưu.
+- Luồng cực đại lớn hơn 12 | Lát cắt 12 chặn trên mọi luồng.
+- Chưa kết luận được gì | Dấu bằng chính là chứng nhận tối ưu.
+- Mọi lát cắt đều có khả năng thông qua 12 | Các lát cắt khác có thể lớn hơn.
+%%
+# ch05b | Đồ thị tăng luồng, Ford–Fulkerson | w12:12-19
+Q[d] Cung `(u, v)` có khả năng thông qua 10 và đang có luồng 4. Trên đồ thị tăng luồng có những cung nào?
++ `u→v` dung lượng 6 và `v→u` dung lượng 4 | Còn đẩy thêm được 6, và có thể rút lại tối đa 4.
+- `u→v` dung lượng 10 và `v→u` dung lượng 4 | Phần đã dùng phải trừ khỏi 10.
+- Chỉ `u→v` dung lượng 6 | Thiếu cung ngược để hủy luồng đã đẩy.
+- `u→v` dung lượng 4 và `v→u` dung lượng 6 | Đảo hai giá trị.
+%%
+Q[t] Đường tăng luồng `s→a→b→t` có dung lượng dư 7, 3, 5. Sau khi tăng luồng, dung lượng dư của ba cung là gì?
++ 4, 0, 2 | Tăng thêm min(7, 3, 5) = 3 trên cả đường.
+- 0, 0, 0 | Không thể đẩy quá cung hẹp nhất.
+- 7, 0, 5 | Phải trừ trên mọi cung của đường.
+- 10, 6, 8 | Dung lượng chiều thuận giảm, chiều ngược mới tăng.
+%%
+Q[t] Vì sao Ford–Fulkerson có thể rất chậm hoặc không dừng?
++ Vì số lần tăng luồng phụ thuộc độ lớn của khả năng thông qua | Với số nguyên có thể cần tới cỡ C lần; với số vô tỉ có thể không dừng (s18, s19).
+- Vì mỗi lần tăng luồng tốn thời gian hàm mũ | Tìm một đường tăng chỉ tốn O(|E|).
+- Vì đồ thị tăng luồng luôn lớn dần | Nó có tối đa 2|E| cung.
+- Vì phải thử mọi lát cắt | Thuật toán không duyệt các lát cắt.
+%%
+# ch05b | Edmonds–Karp | w12:20
+Q[d] Edmonds–Karp khác Ford–Fulkerson tổng quát ở điểm nào?
++ Luôn chọn đường tăng luồng ít cung nhất bằng BFS | Nhờ đó số lần tăng luồng là O(|V|·|E|), không phụ thuộc khả năng thông qua.
+- Luôn chọn đường có dung lượng lớn nhất | Đó là một biến thể khác (chọn đường "rộng" nhất).
+- Không dùng đồ thị tăng luồng | Vẫn dùng đồ thị tăng luồng.
+- Chỉ dùng cho đồ thị hai phía | Dùng cho mọi mạng.
+%%
+Q[t] Mạng: `s→a (10), s→b (5), a→b (4), a→t (6), b→t (8)`. Luồng cực đại bằng bao nhiêu?
++ 14 | Chặn bởi các cung vào t: 6 + 8 = 14, đạt được bằng s→a = 9 (6 tới t, 3 qua b) và s→b = 5.
+- 15 | Tổng khả năng ra khỏi s là 15 nhưng vào t chỉ được 14.
+- 11 | Bỏ qua phần luồng đi a→b→t.
+- 18 | Cung a→b không làm tăng lượng vào t quá 14.
+V mincut(4,[(0,1,10),(0,2,5),(1,2,4),(1,3,6),(2,3,8)])
+%%
+Q[t] Khi có nhiều cung song song cùng chiều `u→v`, lưu bằng ma trận `cap` phải làm gì?
++ `cap[u][v] += c` | Tổng khả năng của các cung song song được cộng dồn.
+- `cap[u][v] = c` | Cung sau ghi đè cung trước, luồng cực đại bị thiếu.
+- `cap[u][v] = max(cap[u][v], c)` | Chỉ giữ một cung lớn nhất.
+- `cap[v][u] += c` | Sai chiều cung.
+%%
+# ch05b | Cặp ghép hai phía, đường mở | w12:22-24
+Q[d] Đường mở (augmenting path) đối với cặp ghép `M` là đường như thế nào?
++ Bắt đầu và kết thúc ở đỉnh chưa ghép, các cạnh luân phiên không thuộc và thuộc `M` | Đổi trạng thái các cạnh trên đường làm |M| tăng đúng 1.
+- Chỉ gồm các cạnh thuộc `M` | Các cạnh của M không kề nhau nên không tạo đường dài.
+- Bắt đầu ở đỉnh đã ghép và kết thúc ở đỉnh chưa ghép | Đổi trạng thái không làm tăng số cạnh ghép.
+- Đi qua mọi đỉnh của đồ thị | Đó là đường Hamilton.
+%%
+Q[t] Đỉnh trái 1, 2, 3; cạnh `1-a, 1-b, 2-a, 3-b, 3-c`. Kích thước cặp ghép cực đại là bao nhiêu?
++ 3 | 1-b, 2-a, 3-c.
+- 2 | Ghép 1-a trước thì phải dùng đường mở 2-a-1-b để sửa.
+- 1 | Có nhiều cạnh rời nhau.
+- 5 | Là số cạnh, nhiều cạnh chung đỉnh.
+%%
+Q[t] Có thể tìm cặp ghép cực đại không trọng số bằng luồng cực đại. Khả năng thông qua của các cung nên đặt thế nào?
++ Mọi cung bằng 1: `s→trái`, `trái→phải`, `phải→t` | Mỗi đỉnh được ghép tối đa một lần.
+- Cung `s→trái` bằng bậc của đỉnh, còn lại bằng 1 | Một đỉnh trái sẽ được ghép nhiều lần.
+- Mọi cung bằng vô cùng | Không còn ràng buộc mỗi đỉnh một cạnh.
+- Cung `trái→phải` bằng 0 | Không có luồng nào đi qua được.
+%%
+# ch05b | Thuật toán Hungary | w12:25-36
+Q[d] Trong thuật toán Hungary tìm cặp ghép trọng số lớn nhất, nhãn đỉnh ban đầu được đặt thế nào?
++ `l(x)` bằng trọng số lớn nhất của cạnh kề `x`, `l(y) = 0` | Bảo đảm l(x) + l(y) ≥ w(x, y) với mọi cạnh (s26).
+- Mọi nhãn bằng 0 | Vi phạm điều kiện khi có trọng số dương.
+- `l(x)` bằng trọng số nhỏ nhất của cạnh kề `x`, `l(y) = 0` | Tổng nhãn có thể nhỏ hơn trọng số cạnh.
+- `l(x) = l(y) = 1` | Không bảo đảm điều kiện với trọng số lớn.
+%%
+Q[t] Đồ thị bình đẳng gồm những cạnh nào?
++ Các cạnh có `l(x) + l(y) = w(x, y)` | Cặp ghép hoàn hảo chỉ gồm các cạnh này là cặp ghép có tổng trọng số lớn nhất.
+- Các cạnh có `l(x) + l(y) > w(x, y)` | Những cạnh này còn "dư", chưa được dùng.
+- Các cạnh có trọng số bằng nhau | Bình đẳng nói về quan hệ giữa nhãn và trọng số.
+- Các cạnh có `l(x) = l(y)` | Không yêu cầu hai nhãn bằng nhau.
+%%
+Q[t] Khi không tìm được đường mở, với `S` là các đỉnh X và `T` là các đỉnh Y trên cây, nhãn được sửa thế nào?
++ Giảm `Δ` cho đỉnh thuộc `S`, tăng `Δ` cho đỉnh thuộc `T` | Cạnh trong cây giữ nguyên tổng nhãn, đồng thời ít nhất một cạnh mới xuất hiện (s27).
+- Tăng `Δ` cho đỉnh thuộc `S`, giảm `Δ` cho đỉnh thuộc `T` | Ngược dấu, không tạo thêm cạnh bình đẳng cần tìm.
+- Giảm `Δ` cho mọi đỉnh | Vi phạm điều kiện tổng nhãn ≥ trọng số.
+- Đặt lại mọi nhãn về 0 | Mất toàn bộ tiến độ và vi phạm điều kiện nhãn.
+%%
+Q[t] Ma trận trọng số `[[7, 5], [6, 1]]`. Cặp ghép hoàn hảo có tổng trọng số lớn nhất là bao nhiêu?
++ 11 | Chọn 5 + 6 = 11; chọn cạnh lớn nhất trước chỉ được 7 + 1 = 8.
+- 8 | Là kết quả khi tham lam lấy 7 trước.
+- 13 | 7 và 6 cùng cột nên không chọn được cả hai.
+- 12 | 7 và 5 cùng hàng nên không chọn được cả hai.
+V max(7+1,5+6)
+%%
+# ch06 | Khoảng cách và tích vô hướng | w13:5-9
+Q[d] Tích vô hướng của hai vectơ khác 0 bằng 0. Hai vectơ đó thế nào?
++ Vuông góc | Tích vô hướng bằng |a||b|cos α, bằng 0 khi α = 90°.
+- Cùng phương | Khi đó tích có hướng mới bằng 0.
+- Cùng độ dài | Không suy ra được từ tích vô hướng.
+- Ngược hướng | Khi đó tích vô hướng âm.
+%%
+Q[t] Để so sánh khoảng cách giữa các điểm nguyên, vì sao nên so sánh **bình phương** khoảng cách?
++ Tránh sai số số thực của phép căn mà vẫn giữ nguyên thứ tự | Hàm căn đồng biến nên so sánh bình phương cho cùng kết quả.
+- Vì bình phương luôn nhỏ hơn khoảng cách | Với khoảng cách lớn hơn 1 thì bình phương lớn hơn.
+- Vì `sqrt` không nhận số nguyên | Có thể truyền số nguyên, kết quả là số thực.
+- Vì bình phương không bao giờ tràn số | Vẫn có thể tràn, cần `long long`.
+%%
+# ch06 | Tích có hướng, hướng quay | w13:10-12
+Q[d] `cross(O, A, B) > 0` cho biết gì?
++ Đi từ `O` tới `A` rồi tới `B` là rẽ trái (ngược chiều kim đồng hồ) | Dấu của tích có hướng cho biết phía của B so với tia OA.
+- Rẽ phải | Ứng với giá trị âm.
+- Ba điểm thẳng hàng | Ứng với giá trị 0.
+- Góc AOB nhọn | Góc nhọn hay tù do tích vô hướng quyết định.
+%%
+Q[t] `O(0, 0)`, `A(4, 1)`, `B(2, 3)`. Diện tích tam giác `OAB` bằng bao nhiêu?
++ 5 | Tích có hướng 4·3 − 1·2 = 10, diện tích bằng một nửa.
+- 10 | Quên chia 2.
+- 11 | Là tích vô hướng 4·2 + 1·3.
+- 7 | Là nửa của 14 = 4·3 + 1·2, sai dấu.
+V (4*3-1*2)/2
+%%
+Q[t] Tọa độ có trị tuyệt đối tới 10^9. Tính tích có hướng bằng `int` gây lỗi gì?
++ Tràn số, dấu có thể sai | Hiệu tọa độ tới 2·10⁹ và tích tới 4·10¹⁸, phải dùng `long long`.
+- Sai số làm tròn | Số nguyên không làm tròn; vấn đề là tràn.
+- Lỗi chia cho 0 | Không có phép chia.
+- Không lỗi | `int` chỉ chứa tới khoảng 2.1·10⁹.
+%%
+# ch06 | Đường thẳng, giao đoạn thẳng | w13:13-17
+Q[d] Đoạn `AB` và `CD` cắt nhau tại điểm trong của cả hai khi nào?
++ `C`, `D` khác phía so với `AB`, và `A`, `B` khác phía so với `CD` | Cần cả hai điều kiện.
+- Chỉ cần `C`, `D` khác phía so với `AB` | Đường thẳng AB bị cắt nhưng có thể ở ngoài đoạn AB.
+- Hai đường thẳng `AB`, `CD` không song song | Hai đường cắt nhau nhưng đoạn có thể không chạm nhau.
+- Hai đoạn có độ dài bằng nhau | Không liên quan.
+%%
+Q[t] Đoạn `(0,0)-(4,4)` và `(5,0)-(3,2)`. Hai đoạn có cắt nhau không?
++ Không, dù hai đường thẳng chứa chúng cắt nhau | Giao điểm của hai đường là (2.5, 2.5), nằm ngoài đoạn thứ hai (x từ 3 đến 5).
+- Có, tại (2.5, 2.5) | Điểm này không thuộc đoạn thứ hai.
+- Có, tại (3, 2) | (3, 2) không nằm trên đường y = x.
+- Không, vì hai đường thẳng song song | Hệ số góc là 1 và −1 nên không song song.
+%%
+Q[t] Khi bốn tích có hướng đều bằng 0 (hai đoạn thẳng hàng), cần kiểm tra thêm gì?
++ Hình chiếu của hai đoạn trên các trục có giao nhau không | Hai đoạn thẳng hàng có thể rời nhau, ví dụ [0,1] và [2,3] trên trục x.
+- Không cần, chắc chắn cắt nhau | Có thể rời nhau.
+- Không cần, chắc chắn không cắt nhau | Có thể chồng lên nhau.
+- Độ dài hai đoạn có bằng nhau không | Độ dài không quyết định việc giao nhau.
+%%
+# ch06 | Diện tích đa giác | w13:18
+Q[d] Diện tích đa giác tính bằng tổng các tích có hướng rồi chia 2. Vì sao phải lấy giá trị tuyệt đối?
++ Vì tổng âm khi các đỉnh được liệt kê theo chiều kim đồng hồ | Dấu chỉ phản ánh chiều liệt kê.
+- Vì tọa độ có thể âm | Tọa độ âm không làm sai công thức.
+- Vì đa giác có thể lõm | Với đa giác lõm, các phần âm tự bù trừ đúng.
+- Vì phép chia cho 2 làm mất dấu | Phép chia không đổi dấu.
+%%
+Q[t] Đa giác có các đỉnh `(0,0), (6,0), (6,4), (3,1), (0,4)`. Diện tích bằng bao nhiêu?
++ 15 | Hình chữ nhật 6 × 4 = 24 trừ tam giác lõm đáy 6, cao 3 (diện tích 9).
+- 24 | Là diện tích hình chữ nhật, bỏ qua đỉnh lõm (3, 1).
+- 30 | Quên chia 2.
+- 18 | Tính sai chiều cao của phần lõm.
+V shoelace([(0,0),(6,0),(6,4),(3,1),(0,4)])
+%%
+# ch06 | Bao lồi | w13:19-25
+Q[d] Graham Scan chọn điểm gốc nào trước khi sắp xếp?
++ Điểm có tung độ nhỏ nhất (nếu bằng nhau thì hoành độ nhỏ nhất) | Điểm này chắc chắn thuộc bao lồi.
+- Điểm gần gốc tọa độ nhất | Có thể nằm trong bao lồi.
+- Điểm đầu tiên trong dữ liệu | Có thể nằm trong bao lồi.
+- Trọng tâm của các điểm | Trọng tâm nằm trong bao và thường không phải điểm đã cho.
+%%
+Q[t] Trong Graham Scan, khi nào lấy đỉnh trên cùng của ngăn xếp ra?
++ Khi hai điểm trên cùng và điểm mới không tạo thành rẽ trái | Điểm giữa nằm trong hoặc trên cạnh bao, bị loại khi `ccw ≤ 0`.
+- Khi điểm mới xa gốc hơn đỉnh trên cùng | Khoảng cách không quyết định tính lồi.
+- Khi ngăn xếp có hơn ba điểm | Bao lồi có thể có nhiều đỉnh.
+- Khi hai điểm trên cùng và điểm mới tạo thành rẽ trái | Rẽ trái là đúng chiều, giữ lại.
+%%
+Q[t] Các điểm `(0,0), (4,0), (4,4), (0,4), (2,2), (2,0)`. Bao lồi (không giữ điểm nằm trên cạnh) có bao nhiêu đỉnh?
++ 4 | (2, 2) nằm bên trong, (2, 0) nằm trên cạnh dưới.
+- 5 | Đã tính cả (2, 0) dù điểm này nằm trên cạnh.
+- 6 | Tính tất cả các điểm.
+- 3 | Hình vuông cần đủ bốn đỉnh.
+%%
+Q[t] Độ phức tạp của Graham Scan với n điểm và phần nào chiếm nhiều thời gian nhất?
++ O(n log n), do bước sắp xếp theo góc | Bước quét là O(n) vì mỗi điểm vào và ra ngăn xếp tối đa một lần.
+- O(n log n), do bước quét ngăn xếp | Bước quét chỉ O(n).
+- O(n²), do bước quét ngăn xếp | Tổng số lần lấy ra không vượt quá n.
+- O(n), do bước tìm điểm thấp nhất | Bước sắp xếp chi phối tổng thời gian.
+%%
+# ch06 | Điểm trong đa giác lồi | w13:26-32
+Q[d] Kiểm tra một điểm nằm trong đa giác lồi n đỉnh (đã sắp ngược chiều kim đồng hồ) nhanh nhất theo slide là bao nhiêu?
++ O(log n) | Chặt nhị phân tìm "rẻ quạt" từ P₀ chứa điểm, rồi kiểm tra một cạnh.
+- O(n) | Là cách kiểm tra mọi cạnh, đúng nhưng chậm hơn.
+- O(1) | Phải xác định cạnh cần so sánh.
+- O(n log n) | Là chi phí tìm bao lồi.
+%%
+Q[t] Sau khi tìm được rẻ quạt `(P₀, P_l, P_r)` với `r = l + 1`, bước cuối cần kiểm tra gì?
++ Điểm `T` và `P₀` cùng phía so với cạnh `P_l P_r` | Nếu khác phía thì T vượt ra ngoài cạnh.
+- `T` gần `P₀` hơn `P_l` | Khoảng cách không quyết định được.
+- `T` nằm bên trái tia `P₀P_l` | Đã bảo đảm từ bước chặt nhị phân.
+- Diện tích tam giác `P₀P_lP_r` khác 0 | Đa giác lồi chặt nên luôn khác 0.
+%%
+# ch07 | Boyer–Moore | w14:5-15
+Q[d] Boyer–Moore so khớp các ký tự của mẫu theo chiều nào?
++ Mẫu trượt từ trái sang phải, so ký tự từ phải sang trái | Nhờ so từ cuối nên khi lệch có thể nhảy xa.
+- Mẫu trượt và so ký tự đều từ trái sang phải | Đó là cách của thuật toán thô và KMP.
+- Mẫu trượt từ phải sang trái | Mẫu vẫn trượt từ trái sang phải.
+- So ngẫu nhiên các vị trí | Thứ tự so là cố định.
+%%
+Q[t] Mẫu `P = abcab` (chỉ số từ 0). Giá trị `Last[a], Last[b], Last[c], Last[d]` là gì?
++ 3, 4, 2, −1 | Lấy vị trí phải nhất; ký tự không có trong mẫu nhận −1.
+- 0, 1, 2, −1 | Đây là vị trí trái nhất.
+- 3, 4, 2, 0 | Dùng 0 sẽ lẫn với ký tự ở vị trí 0 của mẫu.
+- 4, 5, 3, 0 | Là giá trị khi đánh chỉ số từ 1 (như s8), không phải từ 0.
+V last('abcab','abcd')
+%%
+Q[t] Mẫu dài 5 lệch ở `j = 4`, ký tự của văn bản tại đó không có trong mẫu (`Last = −1`). Mẫu dịch bao nhiêu?
++ 5 | j − Last = 4 − (−1) = 5: nhảy qua hẳn ký tự đó.
+- 4 | Là kết quả sai khi dùng Last = 0 cho ký tự không xuất hiện.
+- 1 | Chỉ dịch 1 khi j − Last ≤ 1.
+- 6 | Dịch quá xa, có thể bỏ sót vị trí khớp.
+%%
+Q[t] Vì sao công thức dịch là `max(j − Last[x], 1)` chứ không chỉ `j − Last[x]`?
++ Vì `Last[x]` có thể lớn hơn `j`, làm độ dịch âm hoặc bằng 0 | Lấy tối thiểu 1 để mẫu luôn tiến lên.
+- Vì `Last[x]` có thể bằng −1 | Khi đó độ dịch là j + 1, vẫn dương.
+- Để tránh vượt quá cuối văn bản | Điều kiện `s ≤ N − M` lo việc này.
+- Để tăng tốc độ | Lấy max với 1 là để đúng, không phải để nhanh.
+%%
+# ch07 | Rabin–Karp | w14:16-18
+Q[d] Khi mã băm của cửa sổ bằng mã băm của mẫu thì phải làm gì?
++ So sánh từng ký tự để xác nhận | Hai xâu khác nhau có thể trùng mã (va chạm).
+- Kết luận ngay là khớp | Có thể sai do va chạm.
+- Bỏ qua cửa sổ | Sẽ bỏ sót vị trí khớp thật.
+- Đổi modulo rồi băm lại toàn bộ | Không cần thiết và rất chậm.
+%%
+Q[t] Cơ số `d = 10`, `Q = 13`, mẫu dài 3. Cửa sổ `314` có mã 2. Trượt sang `141` (thêm ký tự `1`), mã mới là bao nhiêu?
++ 11 | 141 mod 13 = 11. Theo công thức: e = 100 mod 13 = 9; (2 − 3·9)·10 + 1 = −249, lấy dư theo 13 được 11.
+- 2 | Mã phải thay đổi theo nội dung cửa sổ.
+- 1 | Chỉ là ký tự mới thêm.
+- 8 | Tính sai khi quên bỏ ký tự đầu: (2·10 + 1) mod 13 = 8.
+V 141%13
+%%
+Q[t] Trong C++, `(codeT - x) % Q` có thể cho giá trị âm. Cách sửa thông dụng là gì?
++ `((codeT - x) % Q + Q) % Q` | Cộng thêm Q rồi lấy dư để đưa về đoạn [0, Q − 1].
+- `abs((codeT - x) % Q)` | Đổi dấu cho ra số dư khác, ví dụ −3 theo mod 13 là 10 chứ không phải 3.
+- `(codeT - x) / Q` | Phép chia không cho số dư.
+- Không cần sửa | Mã âm sẽ không bằng mã của mẫu dù nội dung khớp.
+%%
+Q[t] Trường hợp xấu nhất của Rabin–Karp tốn bao nhiêu thời gian?
++ O(N·M) | Khi mọi cửa sổ đều trùng mã, ví dụ T = aaaa…a, P = aa…a, phải so từng ký tự.
+- O(N + M) | Là thời gian trung bình khi ít va chạm.
+- O(N log M) | Thuật toán không có bước tìm kiếm nhị phân.
+- O(M²) | Phải trượt qua toàn bộ văn bản dài N.
+%%
+# ch07 | KMP | w14:21-47
+Q[d] `π[q]` trong KMP có nghĩa là gì?
++ Độ dài tiền tố dài nhất của `P` đồng thời là hậu tố **ngặt** của `P[1..q]` | Khi lệch, chỉ cần tiếp tục từ độ dài này mà không đọc lại văn bản.
+- Vị trí xuất hiện đầu tiên của `P[q]` | Không liên quan đến vị trí một ký tự.
+- Số lần `P[1..q]` xuất hiện trong văn bản | π chỉ phụ thuộc vào mẫu.
+- Độ dài xâu đối xứng dài nhất kết thúc tại `q` | Tiền tố bằng hậu tố khác với đối xứng.
+%%
+Q[t] Mẫu `P = ababaca`. Mảng `π` là gì?
++ 0 0 1 2 3 0 1 | Ví dụ q = 5 (ababa): tiền tố "aba" là hậu tố ngặt dài nhất.
+- 1 2 3 4 5 0 1 | Hậu tố phải ngặt nên không lấy cả xâu.
+- 0 0 1 2 3 4 5 | Ký tự c làm π trở về 0.
+- 0 1 0 1 0 0 1 | Không khớp định nghĩa: π[2] = 0 vì a ≠ b.
+V pi('ababaca')
+%%
+Q[t] Đang khớp `q = 5` ký tự của `P = ababaca` thì gặp ký tự `b` (cần `c`). KMP làm gì tiếp?
++ Đặt `q = π[5] = 3`, so tiếp `P[4] = b` với ký tự đó và khớp, `q = 4` | Phần "aba" đã khớp được tái sử dụng, không lùi con trỏ văn bản.
+- Đặt `q = 0` rồi đọc lại văn bản từ đầu cửa sổ + 1 | Đây là cách của thuật toán thô.
+- Đặt `q = 0` và bỏ qua ký tự `b` | Bỏ sót khả năng khớp nối tiếp.
+- Đặt `q = 4` không cần so sánh | Phải so ký tự trước khi tăng q.
+%%
+Q[t] Sau khi tìm thấy một lần khớp hoàn toàn (`q = M`), phải gán `q` bằng gì để không bỏ sót các lần xuất hiện chồng lấn?
++ `π[M]` | Phần hậu tố trùng tiền tố có thể là khởi đầu của lần khớp kế tiếp, ví dụ P = aa trong aaa.
+- `0` | Bỏ sót lần khớp chồng lấn.
+- `M − 1` | Không bảo đảm M − 1 ký tự cuối khớp với tiền tố.
+- `1` | Chỉ đúng trong vài trường hợp riêng.
+%%
+Q[t] Tổng thời gian của KMP với văn bản dài N và mẫu dài M là bao nhiêu?
++ O(N + M) | Tính π mất O(M); khi quét, tổng số lần giảm q không vượt quá số lần tăng q ≤ N.
+- O(N·M) | Là trường hợp xấu nhất của thuật toán thô.
+- O(N log M) | Không có bước nào mang hệ số log.
+- O(N/M) | Là trường hợp tốt của Boyer–Moore; KMP luôn đọc mọi ký tự văn bản.
+%%
+# ch08 | Lớp P, NP, NPC | w15:8-11
+Q[d] Một bài toán quyết định thuộc lớp NP khi nào?
++ Khi có thể kiểm chứng một lời giải ứng viên trong thời gian đa thức | Đây là định nghĩa qua bộ kiểm chứng.
+- Khi không thể giải trong thời gian đa thức | NP không có nghĩa là "không đa thức".
+- Khi giải được trong thời gian đa thức | Đó là lớp P, một phần của NP.
+- Khi mọi thuật toán đều chạy thời gian hàm mũ | Chưa ai chứng minh được điều này cho NP.
+%%
+Q[t] Nếu tìm được thuật toán đa thức cho **một** bài toán NP-đầy đủ thì suy ra điều gì?
++ P = NP | Mọi bài toán NP quy dẫn được về bài toán đó trong thời gian đa thức.
+- Chỉ bài toán đó thuộc P | Tính đầy đủ kéo theo mọi bài toán NP.
+- P ≠ NP | Ngược lại.
+- Mọi bài toán đều giải được trong đa thức | Có bài toán nằm ngoài NP, thậm chí không giải được bằng máy tính.
+%%
+Q[t] Khẳng định nào hiện **chưa** được chứng minh?
++ P ≠ NP | Đây là câu hỏi mở; đa số chỉ tin là đúng.
+- P ⊆ NP | Giải được trong đa thức thì kiểm chứng được trong đa thức.
+- NPC ⊆ NP | Có ngay từ định nghĩa NP-đầy đủ.
+- CIRCUIT-SAT là NP-đầy đủ | Đã được chứng minh (Cook–Levin).
+%%
+# ch08 | Bài toán quyết định và tối ưu | w15:14-18
+Q[d] Dạng quyết định của bài toán tập độc lập cực đại là gì?
++ Cho đồ thị `G` và số `k`: có tập độc lập gồm ít nhất `k` đỉnh không? | Thêm ngưỡng k để câu trả lời là có hoặc không.
+- Tìm tập độc lập lớn nhất của `G` | Đây là bài toán tối ưu.
+- Đếm số tập độc lập của `G` | Đây là bài toán đếm.
+- Liệt kê mọi tập độc lập có `k` đỉnh | Đây là bài toán liệt kê.
+%%
+Q[t] Có thuật toán giải bài toán quyết định "có chu trình TSP dài ≤ k?" (độ dài nguyên không âm). Tìm **độ dài** tối ưu bằng cách nào?
++ Tìm kiếm nhị phân theo `k` | Câu trả lời đơn điệu theo k, chỉ cần O(log tổng độ dài) lần gọi.
+- Gọi một lần với `k = 0` | Chỉ biết có chu trình dài 0 hay không.
+- Không thể suy ra từ bài toán quyết định | Hai dạng liên hệ chặt với nhau.
+- Thử mọi hoán vị | Không tận dụng thuật toán quyết định.
+%%
+# ch08 | Phép quy dẫn, chứng minh NP-đầy đủ | w15:20-32
+Q[d] `A ≺ B` (A quy dẫn đa thức về B) cho biết gì về độ khó?
++ B khó ít nhất bằng A | Giải được B trong đa thức thì cũng giải được A.
+- A khó ít nhất bằng B | Ngược chiều.
+- A và B khó như nhau | Cần quy dẫn theo cả hai chiều.
+- B thuộc lớp P | Quy dẫn không nói B dễ.
+%%
+Q[t] Để chứng minh bài toán mới `L` là NP-đầy đủ, cần làm những gì?
++ Chỉ ra `L ∈ NP` và quy dẫn một bài toán NP-đầy đủ đã biết **về** `L` | Theo sơ đồ chứng minh ở s26.
+- Chỉ ra `L ∈ NP` và quy dẫn `L` về một bài toán NP-đầy đủ | Sai chiều: điều này đúng với mọi bài toán NP.
+- Chỉ ra mọi thuật toán giải `L` đều chậm | Không cần và chưa ai làm được.
+- Chỉ quy dẫn một bài toán NP-đầy đủ về `L` | Mới suy ra L là NP-khó, còn thiếu L ∈ NP.
+%%
+Q[t] Trong phép quy dẫn HAM-CYCLE ≺ TSP với ngưỡng `k = 0`, chi phí được đặt thế nào?
++ 0 cho cạnh có trong `G`, 1 cho cạnh không có trong `G` | Chu trình TSP có tổng 0 khi và chỉ khi chỉ dùng các cạnh của G.
+- 1 cho cạnh có trong `G`, 0 cho cạnh không có trong `G` | Khi đó tổng 0 ứng với chu trình của đồ thị bù.
+- 0 cho mọi cạnh | Mọi chu trình đều có tổng 0, không phân biệt được.
+- Chi phí ngẫu nhiên | Phép quy dẫn phải bảo toàn câu trả lời.
+%%
+Q[t] Dạng tối ưu của TSP được xếp vào lớp nào là chính xác nhất?
++ NP-khó | Khó ít nhất bằng bài toán quyết định TSP (NP-đầy đủ), nhưng bản thân nó không phải bài toán quyết định.
+- NP-đầy đủ | Định nghĩa NP-đầy đủ chỉ dành cho bài toán quyết định thuộc NP.
+- P | Chưa biết thuật toán đa thức.
+- Không giải được bằng máy tính | Giải được bằng vét cạn hoặc quy hoạch động, chỉ là chậm.
+%%
+# ch08 | Tiếp cận bài toán NP-khó | w15:34-35
+Q[d] Gặp bài toán NP-khó với `n ≤ 18`, cách nào thường khả thi để có lời giải **chính xác**?
++ Quy hoạch động bitmask hoặc nhánh cận | 2¹⁸ · 18² ≈ 8.5 × 10⁷ phép tính, chạy được trong khoảng một giây.
+- Duyệt mọi hoán vị | 18! ≈ 6.4 × 10¹⁵, quá lớn.
+- Tham lam | Nhanh nhưng không bảo đảm chính xác.
+- Không có cách nào | Kích thước nhỏ vẫn giải chính xác được.
+%%
+Q[t] Thuật toán xấp xỉ khác heuristic ở điểm nào?
++ Có chứng minh về mức sai lệch so với tối ưu | Ví dụ Greedy4 cho cái túi luôn đạt ít nhất ½ OPT.
+- Luôn cho lời giải tối ưu | Đó là thuật toán chính xác.
+- Luôn chạy chậm hơn | Thuật toán xấp xỉ thường chạy đa thức và nhanh.
+- Chỉ dùng cho bài toán thuộc P | Chủ yếu dùng cho bài toán NP-khó.
+%%

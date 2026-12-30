@@ -1,0 +1,105 @@
+{
+ "doc": "cn-exam-de1-final",
+ "source": "computer-networks/past-exams/De1_DapAn_Final.pdf",
+ "questions": [
+  {
+   "id": "cn-exam-de1-final:c08",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Định tuyến",
+   "type": "short",
+   "stem": "(Đề số 1, câu 8) So sánh giao thức định tuyến dạng link-state và distance-vector (nêu 2 điểm khác nhau).",
+   "options": [],
+   "answer": "Nêu 2 trong số: (1) Link-state tính toán đường đi tập trung tại mỗi router; distance-vector tính toán phân tán tại nhiều router. (2) Link-state phải thu thập toàn bộ topo mạng trước khi tính đường đi; distance-vector mỗi nút chỉ biết kết nối với hàng xóm. (3) Link-state dùng giải thuật Dijkstra; distance-vector dùng Bellman-Ford.",
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-de1-final",
+     "pages": [
+      1,
+      2
+     ],
+     "no": "c08"
+    }
+   ],
+   "note": "Tài liệu nguồn chỉ có đáp án; đề bài được dựng lại từ nội dung đáp án."
+  },
+  {
+   "id": "cn-exam-de1-final:c10",
+   "subject": "computer-networks",
+   "chapter": 6,
+   "topic": "DNS",
+   "type": "short",
+   "stem": "(Đề số 1, câu 10) a. Tên miền là gì? Phân giải tên miền là gì? b. Hoàn thành sơ đồ phân giải tên miền test.example.com, trong đó Server1 phân giải tương tác, Server2 phân giải đệ quy.",
+   "options": [],
+   "answer": "a. Tên miền là một chuỗi ký tự được sử dụng làm định danh tại tầng ứng dụng cho các nút mạng. Phân giải tên miền là hoạt động tìm kiếm các thông tin của một tên miền, điển hình là địa chỉ IP được ánh xạ từ tên miền đó. b. Client hỏi Server1 → Server1 trả về máy chủ ns1.example.com; Client hỏi Server2 → Server2 hỏi Server3, nhận địa chỉ 1.2.3.4 rồi trả lời Client.",
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-de1-final",
+     "pages": [
+      2
+     ],
+     "no": "c10"
+    }
+   ],
+   "note": "Tài liệu nguồn chỉ có đáp án; đề bài được dựng lại từ nội dung đáp án.",
+   "images": [
+    "assets/questions/cn-exam-de1-final_c10-1.webp"
+   ]
+  },
+  {
+   "id": "cn-exam-de1-final:c11",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "NAT",
+   "type": "short",
+   "stem": "(Đề số 1, câu 11) a. NAT là gì? b. PAT là gì? PC (10.0.1.2) trong LAN 10.0.1.0/24 truy cập Web Server (1.2.3.4) qua router có e1 = 10.0.1.1, e2 = 2.2.2.2 dùng PAT; điền địa chỉ và số hiệu cổng trên các gói tin.",
+   "options": [],
+   "answer": "a. NAT là cơ chế chuyển đổi địa chỉ IP trên gói tin được gửi từ mạng cục bộ sang mạng công cộng và ngược lại. b. PAT chuyển đổi cả địa chỉ IP và số hiệu cổng ứng dụng. Đi, trong LAN: 10.0.1.2:10012 → 1.2.3.4:80 (hoặc 443); sau router: 2.2.2.2:(cổng bất kỳ > 1023) → 1.2.3.4:80 (443). Về, trước router: 1.2.3.4:80 (443) → 2.2.2.2:(cổng đó); trong LAN: 1.2.3.4:80 (443) → 10.0.1.2:10012.",
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-de1-final",
+     "pages": [
+      2
+     ],
+     "no": "c11"
+    }
+   ],
+   "note": "Tài liệu nguồn chỉ có đáp án; đề bài được dựng lại từ nội dung đáp án.",
+   "images": [
+    "assets/questions/cn-exam-de1-final_c11-1.webp"
+   ]
+  },
+  {
+   "id": "cn-exam-de1-final:c12",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "Tổng quan tầng giao vận",
+   "type": "short",
+   "stem": "(Đề số 1, câu 12) Trình bày nhiệm vụ cơ bản của tầng giao vận và cách tầng giao vận thực hiện dồn kênh/phân kênh.",
+   "options": [],
+   "answer": "Tầng giao vận vận chuyển dữ liệu giữa các tiến trình ứng dụng chạy trên các máy: dồn kênh dữ liệu từ các ứng dụng khác nhau và nhờ tầng mạng truyền đi, phân kênh dữ liệu nhận được từ tầng mạng đến các ứng dụng khác nhau. Để làm việc này, tầng giao vận đánh địa chỉ cho các ứng dụng trên cùng một máy bằng số hiệu cổng; mọi dữ liệu gửi đi đều gắn số hiệu cổng nguồn và cổng đích. Gói tin UDP và TCP đều có trường source port và destination port.",
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-de1-final",
+     "pages": [
+      2,
+      3
+     ],
+     "no": "c12"
+    }
+   ],
+   "note": "Tài liệu nguồn chỉ có đáp án; đề bài được dựng lại từ nội dung đáp án."
+  }
+ ],
+ "shared_question_refs": [
+  "cn-exam-20212:c06"
+ ]
+}

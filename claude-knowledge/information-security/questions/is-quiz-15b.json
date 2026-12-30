@@ -1,0 +1,176 @@
+{
+ "doc": "is-quiz-15b",
+ "source": "information-security/exercises/Quiz 15 - Phần mềm độc hại _ Quiz 15 - Phần mềm độc hại _ Chương trình học của IT4015 _ MOOC daotao.ai_removed.pdf",
+ "questions": [
+  {
+   "id": "is-quiz-15b:01",
+   "subject": "information-security",
+   "chapter": 8,
+   "topic": "Phần mềm độc hại",
+   "type": "multiple",
+   "stem": "Sâu máy tính khác với virus máy tính ở điểm nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sâu máy tính không cần ký sinh vào một chương trình"
+    },
+    {
+     "key": "B",
+     "text": "Sâu máy tính có thể tự động thực thi mà không cần hành động kích hoạt của người dùng"
+    },
+    {
+     "key": "C",
+     "text": "Sâu máy tính có thể tự che giấu hoạt động của chính nó"
+    },
+    {
+     "key": "D",
+     "text": "Sâu máy tính không có khả năng tự gây hại mà phải chờ lệnh tấn công của tin tặc"
+    }
+   ],
+   "answer": [
+    "A",
+    "B"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-15b",
+     "pages": [
+      1
+     ],
+     "no": 1,
+     "platform_id": "#b7d78e"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-15b:02",
+   "subject": "information-security",
+   "chapter": 8,
+   "topic": "Phần mềm độc hại",
+   "type": "single",
+   "stem": "Loại virus nào có khả năng tự mã hóa lại mã nguồn của nó khi lây nhiễm?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Rootkit"
+    },
+    {
+     "key": "B",
+     "text": "Polymorphic virus"
+    },
+    {
+     "key": "C",
+     "text": "Macro virus"
+    },
+    {
+     "key": "D",
+     "text": "Ransomware"
+    },
+    {
+     "key": "E",
+     "text": "Boot sector virus"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-15b",
+     "pages": [
+      1
+     ],
+     "no": 2,
+     "platform_id": "#6e915e"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-15b:03",
+   "subject": "information-security",
+   "chapter": 8,
+   "topic": "Phần mềm độc hại",
+   "type": "single",
+   "stem": "Loại virus nào có khả năng tự thay đổi mã thực thi mỗi khi lây nhiễm?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Rootkit"
+    },
+    {
+     "key": "B",
+     "text": "Polymorphic virus"
+    },
+    {
+     "key": "C",
+     "text": "Metamorphic virus"
+    },
+    {
+     "key": "D",
+     "text": "Macro virus"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-15b",
+     "pages": [
+      1
+     ],
+     "no": 3,
+     "platform_id": "#c446e8"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-15b:04",
+   "subject": "information-security",
+   "chapter": 8,
+   "topic": "Phần mềm độc hại",
+   "type": "multiple",
+   "stem": "Phương pháp phát hiện mã độc nào có hiệu quả để phát hiện metamorphic virus?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Phăt hiện dựa trên dấu hiệu"
+    },
+    {
+     "key": "B",
+     "text": "Phát hiện dựa trên kiểm tra checksum"
+    },
+    {
+     "key": "C",
+     "text": "Phát hiện dựa trên phân tích hoạt động"
+    },
+    {
+     "key": "D",
+     "text": "Gắn cờ cho các đoạn mã không quen thuộc"
+    }
+   ],
+   "answer": [
+    "C",
+    "D"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-15b",
+     "pages": [
+      1
+     ],
+     "no": 4,
+     "platform_id": "#b059fb"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1278 @@
+[
+ {
+  "id": "concept-os-ch01-01",
+  "subject": "operating-systems",
+  "chapter": 1,
+  "term": "Hệ điều hành",
+  "definition": "Hệ chương trình nằm giữa phần cứng và người dùng/ứng dụng, giả lập máy tính mở rộng và quản lý tài nguyên",
+  "refs": [
+   {
+    "doc": "os-lec-ch01",
+    "pages": [
+     16
+    ]
+   },
+   {
+    "doc": "os-lec-ch01",
+    "pages": [
+     62,
+     63
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch01-02",
+  "subject": "operating-systems",
+  "chapter": 1,
+  "term": "Tài nguyên hệ thống",
+  "definition": "Tất cả những gì cần thiết để một tiến trình có thể thực hiện được",
+  "refs": [
+   {
+    "doc": "os-lec-ch01",
+    "pages": [
+     48
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch01-03",
+  "subject": "operating-systems",
+  "chapter": 1,
+  "term": "Tài nguyên ảo",
+  "definition": "Tài nguyên cung cấp cho tiến trình dưới dạng đã biến đổi, không phải tài nguyên vật lý trực tiếp, ví dụ máy in ảo",
+  "refs": [
+   {
+    "doc": "os-lec-ch01",
+    "pages": [
+     53
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch01-04",
+  "subject": "operating-systems",
+  "chapter": 1,
+  "term": "Shell (bộ xử lý lệnh)",
+  "definition": "Chương trình nhận lệnh của người dùng và yêu cầu hệ điều hành thực hiện",
+  "refs": [
+   {
+    "doc": "os-lec-ch01",
+    "pages": [
+     55
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch01-05",
+  "subject": "operating-systems",
+  "chapter": 1,
+  "term": "Lời gọi hệ thống (system call)",
+  "definition": "Giao diện để tiến trình yêu cầu dịch vụ của hệ điều hành",
+  "refs": [
+   {
+    "doc": "os-lec-ch01",
+    "pages": [
+     57
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch01-06",
+  "subject": "operating-systems",
+  "chapter": 1,
+  "term": "Xử lý theo lô (batch)",
+  "definition": "Các công việc được gom lại và thực hiện lần lượt, người dùng không tương tác",
+  "refs": [
+   {
+    "doc": "os-lec-ch01",
+    "pages": [
+     66
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch01-07",
+  "subject": "operating-systems",
+  "chapter": 1,
+  "term": "Đa chương trình",
+  "definition": "Giữ nhiều chương trình trong bộ nhớ, khi một chương trình chờ vào ra thì CPU chuyển sang chương trình khác",
+  "refs": [
+   {
+    "doc": "os-lec-ch01",
+    "pages": [
+     67
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch01-08",
+  "subject": "operating-systems",
+  "chapter": 1,
+  "term": "Phân chia thời gian",
+  "definition": "CPU luân chuyển thường xuyên giữa các tiến trình theo khoảng thời gian ngắn, cho phép tương tác",
+  "refs": [
+   {
+    "doc": "os-lec-ch01",
+    "pages": [
+     68
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch01-09",
+  "subject": "operating-systems",
+  "chapter": 1,
+  "term": "Hệ song song (SMP)",
+  "definition": "Nhiều processor cùng dùng chung bộ nhớ và thiết bị",
+  "refs": [
+   {
+    "doc": "os-lec-ch01",
+    "pages": [
+     69
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch01-10",
+  "subject": "operating-systems",
+  "chapter": 1,
+  "term": "Hệ phân tán",
+  "definition": "Các máy có bộ nhớ riêng, phối hợp qua mạng truyền thông",
+  "refs": [
+   {
+    "doc": "os-lec-ch01",
+    "pages": [
+     70
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch01-11",
+  "subject": "operating-systems",
+  "chapter": 1,
+  "term": "Hệ thời gian thực",
+  "definition": "Hệ thống phải đưa ra kết quả trong khoảng thời gian xác định trước",
+  "refs": [
+   {
+    "doc": "os-lec-ch01",
+    "pages": [
+     71
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch02-01",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "term": "Tiến trình (process)",
+  "definition": "Chương trình đang được thực hiện, có trạng thái và ngữ cảnh riêng",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     7
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch02-02",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "term": "PCB",
+  "definition": "Khối điều khiển tiến trình, cấu trúc dữ liệu hệ điều hành dùng để lưu mọi thông tin về một tiến trình",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     25
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch02-03",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "term": "Mức đa chương trình",
+  "definition": "Số tiến trình cùng nằm trong bộ nhớ, do bộ điều phối dài hạn kiểm soát",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     36
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch02-04",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "term": "Chuyển ngữ cảnh",
+  "definition": "Cất ngữ cảnh tiến trình đang chạy và nạp ngữ cảnh tiến trình được chọn",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     39
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch02-05",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "term": "Swapping",
+  "definition": "Đưa tiến trình ra bộ nhớ ngoài rồi nạp lại sau để giảm mức đa chương trình",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     38
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch02-06",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "term": "Tiến trình hợp tác",
+  "definition": "Tiến trình có thể ảnh hưởng hoặc bị ảnh hưởng bởi tiến trình khác, thường do dùng chung dữ liệu",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     51
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch02-07",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "term": "IPC",
+  "definition": "Cơ chế để tiến trình trao đổi thông điệp và đồng bộ mà không cần dùng chung biến",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     57,
+     59
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch02-08",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "term": "Socket",
+  "definition": "Đầu mút truyền thông, xác định bởi địa chỉ IP và số hiệu cổng",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     68,
+     70
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch02-09",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "term": "Luồng (thread)",
+  "definition": "Đơn vị sử dụng CPU cơ bản, có ID, bộ đếm lệnh, thanh ghi và ngăn xếp riêng, dùng chung phần còn lại của tiến trình",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     89
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch02-10",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "term": "Luồng mức người dùng",
+  "definition": "Luồng do thư viện quản lý, nhân không biết; nhanh nhưng một luồng chờ thì cả tiến trình chờ",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     108
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch02-11",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "term": "Luồng mức nhân",
+  "definition": "Luồng do nhân hệ điều hành quản lý và điều phối",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     109
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch02-12",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "term": "Điều phối trưng dụng",
+  "definition": "CPU có thể bị thu hồi khi tiến trình chưa tự nhường",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     137
+    ]
+   },
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     140
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch02-13",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "term": "Lượng tử thời gian",
+  "definition": "Khoảng thời gian CPU tối đa cấp cho tiến trình mỗi lượt trong Round Robin, thường 10–100 ms",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     149
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch02-14",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "term": "Đói CPU (starvation)",
+  "definition": "Tiến trình ưu tiên thấp chờ rất lâu, có thể không bao giờ được thực hiện",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     148
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch03-01",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "term": "Race condition",
+  "definition": "Tình huống kết quả phụ thuộc vào trật tự truy nhập dữ liệu dùng chung của các tiến trình",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     26
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch03-02",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "term": "Tài nguyên găng",
+  "definition": "Tài nguyên hạn chế về khả năng sử dụng chung, cần cho nhiều tiến trình cùng lúc",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     23
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch03-03",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "term": "Đoạn găng (critical section)",
+  "definition": "Đoạn chương trình sử dụng tài nguyên găng",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     27
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch03-04",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "term": "Loại trừ lẫn nhau",
+  "definition": "Không để số tiến trình trong đoạn găng vượt quá khả năng phục vụ của tài nguyên",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     28
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch03-05",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "term": "Chờ đợi tích cực (busy waiting)",
+  "definition": "Tiến trình liên tục kiểm tra điều kiện trong vòng lặp nên vẫn tốn CPU khi đang chờ",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     39
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch03-06",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "term": "Test-and-Set",
+  "definition": "Lệnh phần cứng nguyên tử vừa đọc giá trị cũ vừa đặt khóa bằng true",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     42
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch03-07",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "term": "Đèn báo (semaphore)",
+  "definition": "Biến nguyên chỉ truy nhập được qua hai thao tác nguyên tử P và V",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     48
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch03-08",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "term": "block và wakeup",
+  "definition": "Thao tác tạm dừng tiến trình đang chạy và đánh thức tiến trình đang chờ",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     51
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch03-09",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "term": "Monitor",
+  "definition": "Kiểu dữ liệu trừu tượng bảo đảm mỗi thời điểm chỉ một tiến trình thực hiện bên trong",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     130,
+     131
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch03-10",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "term": "Bế tắc (deadlock)",
+  "definition": "Tình trạng các tiến trình chờ đợi lẫn nhau một sự kiện không bao giờ xảy ra",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     156
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch03-11",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "term": "Trạng thái an toàn",
+  "definition": "Trạng thái có thể cấp tài nguyên cho từng tiến trình theo một thứ tự nào đó mà không bế tắc",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     205
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch03-12",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "term": "Chuỗi an toàn",
+  "definition": "Thứ tự tiến trình mà nhu cầu còn lại của mỗi tiến trình được đáp ứng bởi tài nguyên rỗi và tài nguyên các tiến trình trước nó trả lại",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     206
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch03-13",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "term": "Đồ thị cung cấp tài nguyên",
+  "definition": "Đồ thị có hướng gồm đỉnh tiến trình, đỉnh tài nguyên, cung yêu cầu và cung sử dụng",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     161,
+     165
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch03-14",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "term": "Đồ thị chờ đợi",
+  "definition": "Đồ thị chỉ gồm tiến trình; cung Pi → Pj nghĩa là Pi chờ tài nguyên Pj đang giữ",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     274,
+     276
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch04-01",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "term": "Địa chỉ logic",
+  "definition": "Địa chỉ do CPU sinh ra khi thực hiện chương trình",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     46
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch04-02",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "term": "Địa chỉ vật lý",
+  "definition": "Địa chỉ của ô nhớ thật, đưa tới bộ điều khiển bộ nhớ",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     46
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch04-03",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "term": "MMU",
+  "definition": "Phần cứng chuyển địa chỉ logic thành địa chỉ vật lý khi thực hiện",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     46
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch04-04",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "term": "Stub",
+  "definition": "Đoạn mã nhỏ trong chương trình dùng để tìm và gọi modul thư viện liên kết động",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     58
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch04-05",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "term": "Overlay",
+  "definition": "Cấu trúc cho các modul không dùng đồng thời thay nhau chiếm cùng một vùng nhớ",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     61
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch04-06",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "term": "Phân đoạn trong (internal fragmentation)",
+  "definition": "Phần nhớ thừa nằm trong vùng đã cấp cho tiến trình, ví dụ ở trang cuối khi phân trang",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     209
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch04-07",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "term": "Phân đoạn ngoài (external fragmentation)",
+  "definition": "Tổng vùng trống đủ nhưng bị chia nhỏ, không liên tục nên không cấp được",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     127
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch04-08",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "term": "Buddy allocation",
+  "definition": "Cấp phát theo khối kích thước lũy thừa của 2, chia đôi khi cấp và hợp lại khi thu hồi",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     99
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch04-09",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "term": "SCB",
+  "definition": "Bảng quản lý đoạn, mỗi phần tử gồm dấu hiệu M, địa chỉ đầu A và độ dài L",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     137
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch04-10",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "term": "Frame (trang vật lý)",
+  "definition": "Khối kích thước cố định của bộ nhớ vật lý, bằng kích thước trang",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     175
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch04-11",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "term": "Lỗi trang (page fault)",
+  "definition": "Sự kiện truy nhập trang chưa có trong bộ nhớ vật lý (M = 0)",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     190
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch04-12",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "term": "TLB",
+  "definition": "Tập thanh ghi liên kết lưu ánh xạ trang → frame của các trang mới truy nhập",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     218
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch04-13",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "term": "Trang nhiều mức",
+  "definition": "Kỹ thuật phân trang chính bảng quản lý trang",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     212
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch04-14",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "term": "Bộ nhớ ảo",
+  "definition": "Kỹ thuật cho phép thực hiện chương trình khi chỉ một phần nằm trong bộ nhớ thật",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     238
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch04-15",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "term": "Nghịch lý Belady",
+  "definition": "Tăng số frame mà số lỗi trang lại tăng, xảy ra với FIFO",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     244
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch05-01",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "term": "File",
+  "definition": "Tập hợp thông tin có liên quan, có tên, lưu trên bộ nhớ ngoài",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     11
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch05-02",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "term": "Bảng file mở",
+  "definition": "Bảng chứa thông tin các file đang mở để không phải tìm lại trong thư mục mỗi lần truy nhập",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     51
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch05-03",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "term": "Phân phối liên tục",
+  "definition": "File chiếm dãy khối liên tiếp trên thiết bị",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     72,
+     75
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch05-04",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "term": "Phân phối liên kết",
+  "definition": "Mỗi khối chứa con trỏ tới khối tiếp theo",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     83
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch05-05",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "term": "Phân phối chỉ mục",
+  "definition": "Các con trỏ tới khối dữ liệu tập trung trong khối chỉ mục",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     90
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch05-06",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "term": "Cylinder",
+  "definition": "Tập các rãnh cùng bán kính trên mọi mặt đĩa",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     124
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch05-07",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "term": "Sector",
+  "definition": "Đơn vị thông tin nhỏ nhất hệ thống dùng làm việc với đĩa",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     121
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch05-08",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "term": "MBR",
+  "definition": "Sector đầu tiên của đĩa, chứa chương trình nhận biết, bảng phân chương và chữ ký 55AA",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     133
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch05-09",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "term": "GPT",
+  "definition": "Bảng phân vùng dùng địa chỉ LBA 8 byte, 128 phần tử, khắc phục giới hạn của MBR",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     141
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch05-10",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "term": "Boot sector",
+  "definition": "Sector đầu tiên của phân vùng, gồm bảng tham số đĩa, chương trình mồi và chữ ký 55AA",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     146
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch05-11",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "term": "Cluster",
+  "definition": "Nhóm sector liên tiếp, đơn vị cấp phát cho file",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     143
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch05-12",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "term": "Bảng FAT",
+  "definition": "Bảng mà mỗi phần tử cho biết trạng thái và cluster kế tiếp của cluster tương ứng",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     197,
+     199
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch05-13",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "term": "Long File Name",
+  "definition": "Tên dài lưu trong các phần tử thư mục có thuộc tính 0Fh, mỗi phần tử 13 ký tự",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     221,
+     222
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch06-01",
+  "subject": "operating-systems",
+  "chapter": 6,
+  "term": "Thiết bị điều khiển (controller)",
+  "definition": "Vi mạch điều khiển hoạt động và trao đổi dữ liệu với thiết bị ngoại vi",
+  "refs": [
+   {
+    "doc": "os-lec19-ch05",
+    "pages": [
+     7,
+     10
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch06-02",
+  "subject": "operating-systems",
+  "chapter": 6,
+  "term": "Driver",
+  "definition": "Phần mềm trong nhân làm việc trực tiếp với một loại thiết bị",
+  "refs": [
+   {
+    "doc": "os-lec19-ch05",
+    "pages": [
+     12
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch06-03",
+  "subject": "operating-systems",
+  "chapter": 6,
+  "term": "Ngắt (interrupt)",
+  "definition": "Hiện tượng dừng đột xuất chương trình để chuyển sang chương trình khác ứng với một sự kiện",
+  "refs": [
+   {
+    "doc": "os-lec19-ch05",
+    "pages": [
+     16
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch06-04",
+  "subject": "operating-systems",
+  "chapter": 6,
+  "term": "Thăm dò (polling)",
+  "definition": "Hệ điều hành định kỳ kiểm tra thanh ghi trạng thái của thiết bị",
+  "refs": [
+   {
+    "doc": "os-lec19-ch05",
+    "pages": [
+     14
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch06-05",
+  "subject": "operating-systems",
+  "chapter": 6,
+  "term": "Vector ngắt",
+  "definition": "Địa chỉ dùng để tìm chương trình xử lý tương ứng với tín hiệu ngắt",
+  "refs": [
+   {
+    "doc": "os-lec19-ch05",
+    "pages": [
+     14
+    ]
+   },
+   {
+    "doc": "os-lec19-ch05",
+    "pages": [
+     18
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch06-06",
+  "subject": "operating-systems",
+  "chapter": 6,
+  "term": "Vùng đệm (buffer)",
+  "definition": "Vùng nhớ trung gian lưu thông tin trong các thao tác vào ra",
+  "refs": [
+   {
+    "doc": "os-lec19-ch05",
+    "pages": [
+     21
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch06-07",
+  "subject": "operating-systems",
+  "chapter": 6,
+  "term": "SPOOL",
+  "definition": "Kỹ thuật mô phỏng thiết bị ngoại vi bằng phần mềm để dùng song song thiết bị tuần tự",
+  "refs": [
+   {
+    "doc": "os-lec19-ch05",
+    "pages": [
+     29
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch06-08",
+  "subject": "operating-systems",
+  "chapter": 6,
+  "term": "Seek time",
+  "definition": "Thời gian dịch chuyển đầu từ tới cylinder chứa sector cần truy nhập",
+  "refs": [
+   {
+    "doc": "os-lec19-ch05",
+    "pages": [
+     35
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch06-09",
+  "subject": "operating-systems",
+  "chapter": 6,
+  "term": "Trễ quay (rotational latency)",
+  "definition": "Thời gian chờ đĩa quay tới sector cần truy nhập",
+  "refs": [
+   {
+    "doc": "os-lec19-ch05",
+    "pages": [
+     35
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch06-10",
+  "subject": "operating-systems",
+  "chapter": 6,
+  "term": "SSTF",
+  "definition": "Phục vụ yêu cầu có thời gian định vị từ vị trí hiện tại nhỏ nhất",
+  "refs": [
+   {
+    "doc": "os-lec19-ch05",
+    "pages": [
+     40
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-os-ch06-11",
+  "subject": "operating-systems",
+  "chapter": 6,
+  "term": "C-SCAN",
+  "definition": "Quét một chiều, coi các cylinder như danh sách vòng",
+  "refs": [
+   {
+    "doc": "os-lec19-ch05",
+    "pages": [
+     42
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ }
+]

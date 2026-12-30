@@ -1,0 +1,44 @@
+[
+ {
+  "id": "lesson-cn-ch01",
+  "chapter": 1,
+  "title": "Tổng quan về mạng máy tính",
+  "file": "theory/ch01.md",
+  "source": "cn-lec-ch01"
+ },
+ {
+  "id": "lesson-cn-ch02",
+  "chapter": 2,
+  "title": "Tầng vật lý",
+  "file": "theory/ch02.md",
+  "source": "cn-lec-ch02"
+ },
+ {
+  "id": "lesson-cn-ch03",
+  "chapter": 3,
+  "title": "Tầng liên kết dữ liệu",
+  "file": "theory/ch03.md",
+  "source": "cn-lec-ch03"
+ },
+ {
+  "id": "lesson-cn-ch04",
+  "chapter": 4,
+  "title": "Tầng mạng",
+  "file": "theory/ch04.md",
+  "source": "cn-lec-ch04"
+ },
+ {
+  "id": "lesson-cn-ch05",
+  "chapter": 5,
+  "title": "Tầng giao vận",
+  "file": "theory/ch05.md",
+  "source": "cn-lec-ch05"
+ },
+ {
+  "id": "lesson-cn-ch06",
+  "chapter": 6,
+  "title": "Tầng ứng dụng",
+  "file": "theory/ch06.md",
+  "source": "cn-lec-ch06"
+ }
+]

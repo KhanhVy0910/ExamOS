@@ -1,0 +1,94 @@
+{
+ "doc": "os-exam-gk20242",
+ "source": "operating-systems/past-exams/OS - giữa kì 20242.pdf",
+ "questions": [
+  {
+   "id": "os-exam-gk20242:C30",
+   "subject": "operating-systems",
+   "chapter": 3,
+   "topic": "Đồ thị phân phối tài nguyên",
+   "type": "single",
+   "stem": "Hệ thống có 4 tiến trình P1, P2, P3, P4 và các tài nguyên R1 (2 đơn vị), R2 (2 đơn vị), R3 (2 đơn vị). Trạng thái hiện tại:\n- P1 giữ R1 (1), yêu cầu R2 (1)\n- P2 giữ R2 (1), yêu cầu R3 (1)\n- P3 giữ R3 (1), chờ R1 (1)\n- P4 giữ R1 (1), R2 (1)\nHệ thống có deadlock không?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Có"
+    },
+    {
+     "key": "B",
+     "text": "Cần thêm thông tin"
+    },
+    {
+     "key": "C",
+     "text": "Không"
+    },
+    {
+     "key": "D",
+     "text": "Không thể xác định"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "marked",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk20242",
+     "pages": [
+      2
+     ],
+     "no": "C30"
+    }
+   ]
+  },
+  {
+   "id": "os-exam-gk20242:TL1",
+   "subject": "operating-systems",
+   "chapter": 3,
+   "topic": "Đèn báo (semaphore)",
+   "type": "short",
+   "stem": "(10 điểm) Cho 3 tiến trình (hoặc luồng) P1, P2, P3 thực hiện song song như bên dưới. Giả thiết rằng S1, S2 là các biến Semaphore được khởi tạo giá trị bằng 0. Các biến a, b, c, X kiểu nguyên.\n| P1 | P2 | P3 |\n|---|---|---|\n| a = 2 | b = 3 | c = 4 |\n| P(S1) | V(S1) | V(S1) |\n| P(S1) | b = b * 2 | P(S2) |\n| a = b + c | V(S2) | P(S2) |\n| V(S2) |  | X = b * a |\n(Các) giá trị có thể của biến X khi cả 3 tiến trình/luồng cùng kết thúc là? Hãy giải thích ngắn gọn.",
+   "options": [],
+   "answer": "X = 42 hoặc X = 60",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk20242",
+     "pages": [
+      3
+     ],
+     "no": "TL1"
+    }
+   ],
+   "explanation": "P1 chỉ qua được hai lệnh P(S1) sau khi cả P2 và P3 đã V(S1), lúc đó b = 3 và c = 4. Lệnh a = b + c của P1 chạy song song với b = b * 2 của P2: nếu a tính trước thì a = 3 + 4 = 7, nếu tính sau thì a = 6 + 4 = 10. P3 phải chờ hai lần V(S2), tức cả P1 và P2 đã xong, nên b = 6. Vậy X = 6·7 = 42 hoặc 6·10 = 60. Đã kiểm tra bằng cách duyệt mọi thứ tự thực hiện."
+  },
+  {
+   "id": "os-exam-gk20242:TL2",
+   "subject": "operating-systems",
+   "chapter": 3,
+   "topic": "Đồ thị phân phối tài nguyên",
+   "type": "short",
+   "stem": "(15 điểm) Cho hệ thống gồm 4 tiến trình P1, P2, P3, P4 và 5 tài nguyên R1, R2, R3, R4, R5 như hình vẽ (R3 có 3 đơn vị, các tài nguyên khác có 1 đơn vị).\n1. Vẽ vào hình bên đồ thị phân phối tài nguyên cho hệ thống trên khi:\n- Tiến trình P1 đang sử dụng các tài nguyên R1, R2, R3;\n- P2 đang sử dụng R3 và yêu cầu R2, R5;\n- P3 đang sử dụng R5 và yêu cầu R3 và R4;\n- P4 đang sử dụng R3, R4 và yêu cầu R1.\n2. Hệ thống đang bế tắc (Đúng/sai)? Giải thích ngắn gọn.\n3. Khi P1 giải phóng R3, hệ thống cung cấp tài nguyên này cho P3 ngay lập tức thì hệ thống có an toàn không (Đúng/sai)? Giải thích.",
+   "options": [],
+   "answer": "2) Sai (không bế tắc); 3) Đúng (an toàn), ví dụ dãy P1, P4, P3, P2",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk20242",
+     "pages": [
+      3
+     ],
+     "no": "TL2"
+    }
+   ],
+   "images": [
+    "assets/questions/os-exam-gk20242_TL2-1.webp"
+   ],
+   "explanation": "1) Cung cấp phát: R1→P1, R2→P1, R3→P1, R3→P2, R5→P3, R3→P4, R4→P4. Cung yêu cầu: P2→R2, P2→R5, P3→R3, P3→R4, P4→R1. 2) P1 không yêu cầu gì nên kết thúc, trả R1, R2, R3; P4 nhận R1, kết thúc, trả R3, R4; P3 nhận R3, R4, kết thúc, trả R5; P2 nhận R2, R5. Mọi tiến trình đều kết thúc nên không bế tắc. 3) Sau khi R3 chuyển từ P1 sang P3, P1 vẫn giữ R1, R2 và không yêu cầu gì nên kết thúc; tiếp theo P4 nhận R1, rồi P3 nhận R4, rồi P2 nhận R2, R5. Tồn tại dãy an toàn P1, P4, P3, P2 (giả thiết các yêu cầu nêu trong đề là toàn bộ nhu cầu còn lại)."
+  }
+ ],
+ "shared_question_refs": []
+}

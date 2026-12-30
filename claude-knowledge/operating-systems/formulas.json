@@ -1,0 +1,636 @@
+[
+ {
+  "id": "formula-os-ch02-01",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "name": "Thời gian lưu lại trong hệ thống",
+  "latex": "t_{ht}=t_{kết\\,thúc}-t_{đến}",
+  "conditions": "Mọi thuật toán",
+  "variables": [
+   "t_ht: thời gian hoàn thành (turnaround)"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     143
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-os-ch02-02",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "name": "Thời gian chờ đợi",
+  "latex": "t_{chờ}=t_{ht}-t_{CPU}",
+  "conditions": "Tiến trình chỉ có một chu kỳ CPU, không vào ra (giả thiết của slide)",
+  "variables": [
+   "t_CPU: tổng thời gian dùng CPU"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     144
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-os-ch02-03",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "name": "Thời gian chờ trung bình",
+  "latex": "\\bar t_{chờ}=\\frac1n\\sum_{i=1}^{n}t_{chờ,i}",
+  "conditions": "Dùng để so sánh các thuật toán",
+  "variables": [
+   "n: số tiến trình"
+  ],
+  "example": "FCFS với 24, 3, 3 cho 17",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     144
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-os-ch02-04",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "name": "Chờ tối đa giữa hai lượt trong RR",
+  "latex": "t_{max}=(n-1)\\tau",
+  "conditions": "Có n tiến trình trong hàng đợi sẵn sàng, bỏ qua thời gian chuyển ngữ cảnh",
+  "variables": [
+   "n: số tiến trình",
+   "τ: lượng tử"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     149
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-os-ch02-05",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "name": "Tỉ lệ CPU lãng phí do điều phối",
+  "latex": "\\frac{t_s}{t_s+t_p}",
+  "conditions": "Mỗi lần điều phối mất t_s, sau đó tiến trình chạy t_p",
+  "variables": [
+   "t_s: thời gian điều phối",
+   "t_p: thời gian tiến trình chạy"
+  ],
+  "example": "10/(100+10) ≈ 9%",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     37
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-os-ch03-01",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "name": "Nhu cầu còn lại",
+  "latex": "Need_{i,j}=Max_{i,j}-Allocation_{i,j}",
+  "conditions": "Biết trước nhu cầu tối đa của mọi tiến trình",
+  "variables": [
+   "i: tiến trình",
+   "j: kiểu tài nguyên"
+  ],
+  "example": "P0: (7,5,3) − (0,1,0) = (7,4,3)",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     233,
+     234
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-os-ch03-02",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "name": "Tài nguyên còn rỗi",
+  "latex": "Available_j=Total_j-\\sum_i Allocation_{i,j}",
+  "conditions": "Tính tại thời điểm xét",
+  "variables": [
+   "Total: tổng số đơn vị của tài nguyên j"
+  ],
+  "example": "(10,5,7) − (7,2,5) = (3,3,2)",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     237
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-os-ch03-03",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "name": "Điều kiện chọn tiến trình trong Banker",
+  "latex": "Need_i\\le Work",
+  "conditions": "So sánh theo từng thành phần, mọi loại tài nguyên đều phải thỏa",
+  "variables": [
+   "Work: tài nguyên rỗi giả định"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     235,
+     236
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-os-ch03-04",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "name": "Cập nhật Work",
+  "latex": "Work\\leftarrow Work+Allocation_i",
+  "conditions": "Sau khi giả định Pi hoàn thành và trả tài nguyên",
+  "variables": [
+   "Allocation_i: tài nguyên Pi đang giữ"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     236
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-os-ch03-05",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "name": "Số tiến trình đang chờ ở đèn báo",
+  "latex": "n_{chờ}=\\max(0,-S.value)",
+  "conditions": "Cài đặt có block/wakeup, giá trị được phép âm",
+  "variables": [
+   "S.value: giá trị hiện tại của đèn báo"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     55,
+     60
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-os-ch04-01",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "name": "Địa chỉ vật lý khi phân đoạn",
+  "latex": "ĐCVL=SCB[s].A+d",
+  "conditions": "s hợp lệ, M = 1 và d < SCB[s].L",
+  "variables": [
+   "s: số hiệu đoạn",
+   "d: độ lệch",
+   "A: địa chỉ đầu",
+   "L: độ dài"
+  ],
+  "example": "<3,345> với A = 3200 cho 3545",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     163
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-os-ch04-02",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "name": "Tách địa chỉ khi phân trang",
+  "latex": "p=\\left\\lfloor\\frac{ĐC}{2^k}\\right\\rfloor,\\quad d=ĐC\\bmod 2^k",
+  "conditions": "Kích thước trang bằng 2^k byte",
+  "variables": [
+   "ĐC: địa chỉ logic",
+   "p: số hiệu trang",
+   "d: độ lệch"
+  ],
+  "example": "Địa chỉ 6, trang 4 byte: p = 1, d = 2",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     182,
+     186
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-os-ch04-03",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "name": "Địa chỉ vật lý khi phân trang",
+  "latex": "ĐCVL=f\\times2^k+d",
+  "conditions": "Trang p đã nạp (M = 1) vào frame f",
+  "variables": [
+   "f: số hiệu frame"
+  ],
+  "example": "f = 6, d = 2, trang 4 byte cho 26",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     182,
+     190
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-os-ch04-04",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "name": "Số phần tử của bảng trang",
+  "latex": "\\frac{2^n}{2^k}=2^{n-k}",
+  "conditions": "Bảng trang một mức phủ hết không gian địa chỉ n bit",
+  "variables": [
+   "n: số bit địa chỉ",
+   "k: số bit độ lệch"
+  ],
+  "example": "2^32 / 2^12 = 2^20",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     209
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-os-ch04-05",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "name": "Phân đoạn trong khi phân trang",
+  "latex": "\\left\\lceil\\frac{S}{2^k}\\right\\rceil2^k-S",
+  "conditions": "Chỉ phát sinh ở trang cuối cùng",
+  "variables": [
+   "S: kích thước chương trình"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     209
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-os-ch04-06",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "name": "Bộ nhớ cần cho overlay",
+  "latex": "\\sum_{i}\\max_j(S_{i,j})",
+  "conditions": "Mỗi mức chỉ có một modul trong bộ nhớ tại một thời điểm",
+  "variables": [
+   "S_ij: kích thước modul j ở mức i"
+  ],
+  "example": "80 + 80 + 120 = 280K",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     61,
+     74
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-os-ch04-07",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "name": "Kích thước khối Buddy",
+  "latex": "2^{\\lceil\\log_2 S\\rceil}",
+  "conditions": "Khối nhỏ nhất là lũy thừa của 2 không nhỏ hơn S",
+  "variables": [
+   "S: kích thước yêu cầu"
+  ],
+  "example": "735 byte được 1024; 1205 byte được 2048",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     99,
+     123
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-os-ch04-08",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "name": "Địa chỉ chế độ thực Intel",
+  "latex": "ĐCVL=Seg\\times16+Ofs",
+  "conditions": "Chế độ thực, thanh ghi 16 bit, địa chỉ tối đa 20 bit",
+  "variables": [
+   "Seg: đoạn",
+   "Ofs: độ lệch"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     252
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-os-ch05-01",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "name": "Số hiệu sector từ tọa độ",
+  "latex": "\\#=(S-1)+N_S\\,(H+N_H\\,C)",
+  "conditions": "S đánh số từ 1; H, C từ 0; thứ tự Sector → Header → Cylinder",
+  "variables": [
+   "N_S: số sector một rãnh",
+   "N_H: số mặt đĩa"
+  ],
+  "example": "8 sector/rãnh: <1,0,1> cho #8",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     121
+    ]
+   },
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     124
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-os-ch05-02",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "name": "Truy nhập khối i khi phân phối liên tục",
+  "latex": "khối=b+i-1",
+  "conditions": "i tính từ 1, 1 ≤ i ≤ số khối của file",
+  "variables": [
+   "b: khối bắt đầu"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     75
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-os-ch05-03",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "name": "Sector đầu vùng dữ liệu FAT12/16",
+  "latex": "D=R+n_F\\,S_F+\\frac{32\\,E}{B}",
+  "conditions": "Tính từ đầu phân vùng",
+  "variables": [
+   "R: số sector để dành",
+   "n_F: số bảng FAT",
+   "S_F: số sector một FAT",
+   "E: số phần tử ROOT",
+   "B: byte một sector"
+  ],
+  "example": "1 + 2·2513 + 32 = 5059",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     144
+    ]
+   },
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     147
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-os-ch05-04",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "name": "Sector đầu của cluster N",
+  "latex": "s=D+(N-2)\\,S_C",
+  "conditions": "N ≥ 2",
+  "variables": [
+   "D: sector đầu vùng dữ liệu",
+   "S_C: số sector một cluster"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     144,
+     147
+    ]
+   },
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     205
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-os-ch05-05",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "name": "Trường thời gian",
+  "latex": "T=h\\cdot2^{11}+m\\cdot2^5+\\left\\lfloor\\frac{s}{2}\\right\\rfloor",
+  "conditions": "Số 16 bit: 5 bit giờ, 6 bit phút, 5 bit giây/2",
+  "variables": [
+   "h: giờ",
+   "m: phút",
+   "s: giây"
+  ],
+  "example": "15:34:45 cho 7C56h",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     219
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-os-ch05-06",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "name": "Trường ngày tháng",
+  "latex": "D=(Y-1980)\\cdot2^9+M\\cdot2^5+d",
+  "conditions": "Số 16 bit: 7 bit năm, 4 bit tháng, 5 bit ngày",
+  "variables": [
+   "Y: năm",
+   "M: tháng",
+   "d: ngày"
+  ],
+  "example": "17/5/2011 cho 3EB1h",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     220
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-os-ch05-07",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "name": "Số khối tối đa của file UNIX",
+  "latex": "12+k+k^2+k^3",
+  "conditions": "Có đủ gián tiếp đơn, đôi, ba",
+  "variables": [
+   "k: số địa chỉ trong một khối, bằng kích thước khối chia kích thước địa chỉ"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     92
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-os-ch05-08",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "name": "Số cluster của file",
+  "latex": "\\left\\lceil\\frac{kích\\ thước\\ file}{kích\\ thước\\ cluster}\\right\\rceil",
+  "conditions": "Cluster cuối có thể dùng không hết",
+  "variables": [],
+  "example": null,
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     143
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-os-ch06-01",
+  "subject": "operating-systems",
+  "chapter": 6,
+  "name": "Thời gian truy nhập đĩa",
+  "latex": "t=t_{seek}+t_{quay}",
+  "conditions": "Chưa kể thời gian truyền dữ liệu",
+  "variables": [
+   "t_seek: thời gian định vị",
+   "t_quay: trễ quay"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "os-lec19-ch05",
+    "pages": [
+     35
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-os-ch06-02",
+  "subject": "operating-systems",
+  "chapter": 6,
+  "name": "Tổng dịch chuyển đầu từ",
+  "latex": "\\sum_{i=1}^{n}|c_i-c_{i-1}|",
+  "conditions": "c_0 là vị trí đầu từ ban đầu; SCAN và C-SCAN phải tính cả điểm biên",
+  "variables": [
+   "c_i: cylinder phục vụ thứ i"
+  ],
+  "example": "SSTF với ví dụ trang 38 cho 236",
+  "refs": [
+   {
+    "doc": "os-lec19-ch05",
+    "pages": [
+     36,
+     41
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ }
+]

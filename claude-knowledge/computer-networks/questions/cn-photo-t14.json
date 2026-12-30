@@ -1,0 +1,28 @@
+{
+ "doc": "cn-photo-t14",
+ "source": "computer-networks/past-exams/đề chụp/14.jpg",
+ "questions": [
+  {
+   "id": "cn-photo-t14:5.2",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Tổng quan tầng mạng",
+   "type": "short",
+   "stem": "(Báo cáo thực hành 5.2) Nêu cấu trúc gói tin IP.",
+   "options": [],
+   "answer": "VERS (4 bit): phiên bản IP; HLEN (4 bit): độ dài tiêu đề theo đơn vị 32 bit; Type of service (8 bit); Total length (16 bit): độ dài toàn gói; Identification (16 bit): định danh các mảnh của cùng một datagram; Flags (3 bit): liên quan phân mảnh; Fragment offset (13 bit): vị trí mảnh theo đơn vị 64 bit; Time to live (8 bit): thời gian tồn tại; Protocol (8 bit): giao thức tầng trên; Header checksum (16 bit); Source address (32 bit); Destination address (32 bit); Options + Padding (đệm cho đủ bội 32 bit); Data (gói tối đa 65535 byte)",
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t14",
+     "pages": [
+      1
+     ],
+     "no": "5.2"
+    }
+   ]
+  }
+ ],
+ "shared_question_refs": []
+}

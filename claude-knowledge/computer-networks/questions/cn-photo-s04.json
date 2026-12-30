@@ -1,0 +1,28 @@
+{
+ "doc": "cn-photo-s04",
+ "source": "computer-networks/past-exams/đề chụp/04.jpg",
+ "questions": [
+  {
+   "id": "cn-photo-s04:5.1",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Mạng LAN: Ethernet, không dây, WAN",
+   "type": "short",
+   "stem": "(Báo cáo thực hành 5.1) Hãy phân tích header của frame Ethernet.",
+   "options": [],
+   "answer": "Preamble 8 byte (đồng bộ, đánh dấu bắt đầu khung); Destination 6 byte (địa chỉ MAC đích); Source 6 byte (địa chỉ MAC nguồn); Type 2 byte (giao thức lớp trên nhận dữ liệu); Data 46–1500 byte (PDU lớp trên, thường là gói IPv4); Frame Check Sequence 4 byte (kiểm tra lỗi khung)",
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-s04",
+     "pages": [
+      1
+     ],
+     "no": "5.1"
+    }
+   ]
+  }
+ ],
+ "shared_question_refs": []
+}

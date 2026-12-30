@@ -1,0 +1,2316 @@
+[
+  {
+    "id": "concept-ktpm-001",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch01",
+    "lesson_id": "lesson-ktpm-ch01-tong-quan-cnpm",
+    "term": "ID bài học",
+    "definition": "`les-ktpm-ch01`",
+    "tags": [
+      "ktpm",
+      "ktpm-ch01"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-002",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch01",
+    "lesson_id": "lesson-ktpm-ch01-tong-quan-cnpm",
+    "term": "Định nghĩa IEEE [1993]",
+    "definition": "(1) Áp dụng phương pháp tiếp cận có hệ thống, bài bản và lượng hóa trong phát triển, vận hành và bảo trì phần mềm; (2) Nghiên cứu các phương pháp tiếp cận đó.",
+    "tags": [
+      "ktpm",
+      "ktpm-ch01"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-003",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch01",
+    "lesson_id": "lesson-ktpm-ch01-tong-quan-cnpm",
+    "term": "Pressman [1995]",
+    "definition": "Tích hợp các quy trình, phương pháp, công cụ để phát triển phần mềm máy tính.",
+    "tags": [
+      "ktpm",
+      "ktpm-ch01"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-004",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch01",
+    "lesson_id": "lesson-ktpm-ch01-tong-quan-cnpm",
+    "term": "Cân bằng 3 yếu tố",
+    "definition": "**Tính năng** (*hoạt động như mong đợi*) — **Chi phí** (*dưới ngân sách*) — **Thời gian** (*đúng/trước hạn*). Mọi tính năng thêm vào đều làm tăng chi phí và/hoặc kéo dài thời gian.",
+    "tags": [
+      "ktpm",
+      "ktpm-ch01"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-005",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch01",
+    "lesson_id": "lesson-ktpm-ch01-tong-quan-cnpm",
+    "term": "Kỹ thuật giảm thiểu rủi ro",
+    "definition": "nghiên cứu tiền khả thi; tách biệt *yêu cầu* khỏi *thiết kế*; thiết lập mốc (*milestone*) và phát hành (*release*); kiểm thử người dùng & kiểm thử chấp nhận; bàn giao đầy đủ.",
+    "tags": [
+      "ktpm",
+      "ktpm-ch01"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-006",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch01",
+    "lesson_id": "lesson-ktpm-ch01-tong-quan-cnpm",
+    "term": "Phân biệt cấp bậc nghề nghiệp (tr. 21)",
+    "definition": "*Programmer* (cài đặt giải thuật) → *Developer* (tạo ứng dụng dùng được, mang lại lợi nhuận) → *Software Engineer* (thiết kế giải pháp, xây dựng hệ thống mở rộng, nắm vững quy trình CNPM).",
+    "tags": [
+      "ktpm",
+      "ktpm-ch01"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-007",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch02",
+    "lesson_id": "lesson-ktpm-ch02-vong-doi-phan-mem",
+    "term": "5 giai đoạn chính của SDLC",
+    "definition": "Phân tích yêu cầu → Thiết kế → Phát triển / mã hóa → Kiểm thử → Bảo trì. *(Trong mô hình truyền thống hình 2-1 có thêm: Nghiên cứu tiền khả thi, Nghiệm thu & phát hành.)*",
+    "tags": [
+      "ktpm",
+      "ktpm-ch02"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-008",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch02",
+    "lesson_id": "lesson-ktpm-ch02-vong-doi-phan-mem",
+    "term": "Thác nước (*Waterfall*, Royce 1970)",
+    "definition": "Tuần tự, tuyến tính từ trên xuống; đầu ra bước trước là đầu vào bước sau, không quay lại — Tách nhiệm vụ rõ, dễ theo dõi tiến độ/chi phí, kiểm soát chất lượng từng bước",
+    "tags": [
+      "ktpm",
+      "ktpm-ch02"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-009",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch02",
+    "lesson_id": "lesson-ktpm-ch02-vong-doi-phan-mem",
+    "term": "Thác nước cải tiến (*Modified Waterfall*)",
+    "definition": "Cho phép phản hồi/quay lại giai đoạn trước để sửa đổi/sửa lỗi — Linh hoạt hơn bản gốc",
+    "tags": [
+      "ktpm",
+      "ktpm-ch02"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-010",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch02",
+    "lesson_id": "lesson-ktpm-ch02-vong-doi-phan-mem",
+    "term": "Mẫu thử (*Prototyping*)",
+    "definition": "Xây nhanh bản mẫu để khách hàng góp ý và lặp lại cho đến khi rõ yêu cầu — Làm rõ yêu cầu mơ hồ, phản hồi khách hàng sớm",
+    "tags": [
+      "ktpm",
+      "ktpm-ch02"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-011",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch02",
+    "lesson_id": "lesson-ktpm-ch02-vong-doi-phan-mem",
+    "term": "Tăng trưởng (*Incremental*)",
+    "definition": "Kết hợp tuần tự + lặp; bản cơ bản làm trước, chức năng khác bồi đắp dần qua các lần phát hành — Khách hàng có phần mềm dùng sớm, chia nhỏ rủi ro",
+    "tags": [
+      "ktpm",
+      "ktpm-ch02"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-012",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch02",
+    "lesson_id": "lesson-ktpm-ch02-vong-doi-phan-mem",
+    "term": "Phát triển nhanh (*RAD*)",
+    "definition": "Bồi đắp từng bước với chu kỳ rất ngắn (60–90 ngày), hướng thành phần & tái sử dụng; 5 pha: *Business, Data, Process, App Generation, Test & Turnover* — Ra mắt sản phẩm nhanh, phản hồi sớm",
+    "tags": [
+      "ktpm",
+      "ktpm-ch02"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-013",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch02",
+    "lesson_id": "lesson-ktpm-ch02-vong-doi-phan-mem",
+    "term": "Mô hình chữ V (*V-Model*)",
+    "definition": "Biến thể của Waterfall: mỗi bước phát triển gắn với 1 bước kiểm thử tương ứng — Phát hiện/kiểm tra công việc ở mỗi giai đoạn",
+    "tags": [
+      "ktpm",
+      "ktpm-ch02"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-014",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch02",
+    "lesson_id": "lesson-ktpm-ch02-vong-doi-phan-mem",
+    "term": "Xoắn ốc (*Spiral*) *(bổ sung từ Ch.2/đề thi)*",
+    "definition": "Phát triển lặp theo vòng xoắn có đánh giá rủi ro trong mỗi vòng — Tốt khi rủi ro cao hoặc đội ít kinh nghiệm dự án tương tự",
+    "tags": [
+      "ktpm",
+      "ktpm-ch02"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-015",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch02",
+    "lesson_id": "lesson-ktpm-ch02-vong-doi-phan-mem",
+    "term": "Agile",
+    "definition": "Triết lý linh hoạt kết hợp *Iterative & Incremental*, thích nghi thay đổi — Phản hồi nhanh, tương tác khách hàng liên tục",
+    "tags": [
+      "ktpm",
+      "ktpm-ch02"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-016",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch03",
+    "lesson_id": "lesson-ktpm-ch03-agile-va-scrum",
+    "term": "Điều kiện thuận lợi",
+    "definition": "dự án nhỏ/vừa, yêu cầu thay đổi thường xuyên, thành viên đa năng có kinh nghiệm & kỷ luật, làm việc chung địa điểm, văn hóa công ty hỗ trợ.",
+    "tags": [
+      "ktpm",
+      "ktpm-ch03"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-017",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch03",
+    "lesson_id": "lesson-ktpm-ch03-agile-va-scrum",
+    "term": "Khi Agile có rủi ro cao (nhược điểm)",
+    "definition": "quy mô lớn (**> 20 nhà phát triển**), làm việc phân tán, khách hàng/người liên hệ không đáng tin cậy, lập trình viên thiếu kinh nghiệm, bị ép quy trình nhanh.",
+    "tags": [
+      "ktpm",
+      "ktpm-ch03"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-018",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch03",
+    "lesson_id": "lesson-ktpm-ch03-agile-va-scrum",
+    "term": "Lịch sử",
+    "definition": "Takeuchi (1986, HBR) → Schwaber & Sutherland hệ thống hóa (1995).",
+    "tags": [
+      "ktpm",
+      "ktpm-ch03"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-019",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch03",
+    "lesson_id": "lesson-ktpm-ch03-agile-va-scrum",
+    "term": "3 trụ cột lý thuyết",
+    "definition": "**Minh bạch (*Transparency*)** — **Giám sát, kiểm tra (*Inspection*)** — **Thích nghi (*Adaptation*)**.",
+    "tags": [
+      "ktpm",
+      "ktpm-ch03"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-020",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch03",
+    "lesson_id": "lesson-ktpm-ch03-agile-va-scrum",
+    "term": "1 Product Owner (PO)",
+    "definition": "quản lý *Product Backlog*, đại diện tiếng nói khách hàng và giá trị sản phẩm.",
+    "tags": [
+      "ktpm",
+      "ktpm-ch03"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-021",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch03",
+    "lesson_id": "lesson-ktpm-ch03-agile-va-scrum",
+    "term": "1 Scrum Master (SM)",
+    "definition": "hỗ trợ đội tuân thủ quy trình Scrum, gỡ bỏ trở ngại (*impediments*).",
+    "tags": [
+      "ktpm",
+      "ktpm-ch03"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-022",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch03",
+    "lesson_id": "lesson-ktpm-ch03-agile-va-scrum",
+    "term": "Developers",
+    "definition": "thực thi công việc tạo ra Increment *(lưu ý câu hỏi thi kinh điển: **trong Scrum KHÔNG có vai trò Tester riêng biệt!**)*.",
+    "tags": [
+      "ktpm",
+      "ktpm-ch03"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-023",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch03",
+    "lesson_id": "lesson-ktpm-ch03-agile-va-scrum",
+    "term": "Lợi ích",
+    "definition": "đảm bảo tiến độ, tiết kiệm chi phí, minh bạch, tăng năng suất & chất lượng, thích ứng nhanh.",
+    "tags": [
+      "ktpm",
+      "ktpm-ch03"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-024",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch04",
+    "lesson_id": "lesson-ktpm-ch04-quan-ly-du-an",
+    "term": "Dự án (PMBOK)",
+    "definition": "nỗ lực **có thời hạn** nhằm tạo ra sản phẩm/dịch vụ/kết quả **duy nhất**.",
+    "tags": [
+      "ktpm",
+      "ktpm-ch04"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-025",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch04",
+    "lesson_id": "lesson-ktpm-ch04-quan-ly-du-an",
+    "term": "Ràng buộc chất lượng dự án",
+    "definition": "Phạm vi — Thời gian — Chi phí — Nguồn lực — Rủi ro — Chất lượng.",
+    "tags": [
+      "ktpm",
+      "ktpm-ch04"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-026",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch04",
+    "lesson_id": "lesson-ktpm-ch04-quan-ly-du-an",
+    "term": "4Ps của quản lý dự án",
+    "definition": "**People** (*Con người — quan trọng nhất!*) — **Product** (*Sản phẩm*) — **Process** (*Quy trình*) — **Project** (*Dự án*). *(Bẫy thi: **Portfolio / Hồ sơ** KHÔNG thuộc 4Ps!)*",
+    "tags": [
+      "ktpm",
+      "ktpm-ch04"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-027",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch04",
+    "lesson_id": "lesson-ktpm-ch04-quan-ly-du-an",
+    "term": "3 đặc trưng của rủi ro",
+    "definition": "Sự kiện rủi ro — **Xác suất** ($P$) — **Mức độ tác động** ($I$).",
+    "tags": [
+      "ktpm",
+      "ktpm-ch04"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-028",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch04",
+    "lesson_id": "lesson-ktpm-ch04-quan-ly-du-an",
+    "term": "7 nhóm rủi ro phổ biến",
+    "definition": "Kích thước sản phẩm, Tác động kinh doanh, Đặc điểm khách hàng, Định nghĩa quá trình, Môi trường phát triển, Công nghệ sử dụng, Số lượng & kinh nghiệm nhân viên (+ hiệu năng, hỗ trợ).",
+    "tags": [
+      "ktpm",
+      "ktpm-ch04"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-029",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch05",
+    "lesson_id": "lesson-ktpm-ch05-quan-ly-cau-hinh-git",
+    "term": "SCM (Software Configuration Management)",
+    "definition": "*IEEE 828-2012*: nguyên tắc & kỹ thuật xác định, đánh giá, kiểm soát và báo cáo sự thay đổi xuyên suốt vòng đời phần mềm.",
+    "tags": [
+      "ktpm",
+      "ktpm-ch05"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-030",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch05",
+    "lesson_id": "lesson-ktpm-ch05-quan-ly-cau-hinh-git",
+    "term": "SCI (Software Configuration Item — Mục cấu hình PM)",
+    "definition": "thực thể được đặt dưới sự kiểm soát cấu hình (mã nguồn, kế hoạch, tài liệu phân tích/thiết kế, test driver, hướng dẫn vận hành...). Đặt tên chuẩn: `<ProjectId>_<ItemId>_<Version>`.",
+    "tags": [
+      "ktpm",
+      "ktpm-ch05"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-031",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch05",
+    "lesson_id": "lesson-ktpm-ch05-quan-ly-cau-hinh-git",
+    "term": "Baseline (Đường cơ sở / mốc giới)",
+    "definition": "tập hợp các SCI đã được **xét duyệt và thống nhất chính thức** tại một cột mốc; sau khi lập baseline, **chỉ được thay đổi qua thủ tục kiểm soát thay đổi chính thức**.",
+    "tags": [
+      "ktpm",
+      "ktpm-ch05"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-032",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch05",
+    "lesson_id": "lesson-ktpm-ch05-quan-ly-cau-hinh-git",
+    "term": "Thao tác cơ bản",
+    "definition": "*check-out*, *check-in / commit*, *branch* (phân nhánh), *merge* (hợp nhất), *clone*.",
+    "tags": [
+      "ktpm",
+      "ktpm-ch05"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-033",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch05",
+    "lesson_id": "lesson-ktpm-ch05-quan-ly-cau-hinh-git",
+    "term": "Git",
+    "definition": "lưu dữ liệu dưới dạng **ảnh chụp nhanh (*snapshot*)** theo thời gian; 3 vùng chính (*Working Directory* → *Staging Area* → *Repository*); lệnh hay thi: `git --version`, `git init`, `git clone`, `git add`, `git commit`, `git push`, `git pull`.",
+    "tags": [
+      "ktpm",
+      "ktpm-ch05"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-034",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch06",
+    "lesson_id": "lesson-ktpm-ch06-ky-nghe-yeu-cau",
+    "term": "Nguyên nhân thất bại lớn nhất của dự án PM",
+    "definition": "**Yêu cầu không đầy đủ (13.1%)** và thiếu sự tham gia của người dùng (12.4%).",
+    "tags": [
+      "ktpm",
+      "ktpm-ch06"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-035",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch06",
+    "lesson_id": "lesson-ktpm-ch06-ky-nghe-yeu-cau",
+    "term": "Tài liệu đầu ra",
+    "definition": "**SRS** (*Software Requirement Specification*) — tiêu chí: rõ ràng, chính xác, phù hợp, đầy đủ, hoàn thiện; dùng làm cơ sở cho **kiểm thử chấp nhận** (*acceptance testing*).",
+    "tags": [
+      "ktpm",
+      "ktpm-ch06"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-036",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch06",
+    "lesson_id": "lesson-ktpm-ch06-ky-nghe-yeu-cau",
+    "term": "Ràng buộc khác",
+    "definition": "quy định tổ chức, luật pháp.",
+    "tags": [
+      "ktpm",
+      "ktpm-ch06"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-037",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch06",
+    "lesson_id": "lesson-ktpm-ch06-ky-nghe-yeu-cau",
+    "term": "Quy trình phân tích",
+    "definition": "Phỏng vấn → Brainstorming / JAD (*Joint Application Development*) / User story mapping → Phân tích hệ thống cũ → Phân tích bên liên quan → Thỏa thuận tính khả thi → Viết đặc tả SRS.",
+    "tags": [
+      "ktpm",
+      "ktpm-ch06"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-038",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch06",
+    "lesson_id": "lesson-ktpm-ch06-ky-nghe-yeu-cau",
+    "term": "Mô hình 4+1 View (Kruchten)",
+    "definition": "*Use-case view* (+1) kết nối 4 góc nhìn: *Logical view*, *Process view*, *Implementation/Development view*, *Deployment view*.",
+    "tags": [
+      "ktpm",
+      "ktpm-ch06"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-039",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch06",
+    "lesson_id": "lesson-ktpm-ch06-ky-nghe-yeu-cau",
+    "term": "4 thành phần",
+    "definition": "*Thực thể ngoài (External Entity)*, *Tiến trình (Process — logic / vật lý)*, *Kho dữ liệu (Data Store — lưu trữ lâu dài)*, *Luồng dữ liệu (Data Flow — mũi tên)*.",
+    "tags": [
+      "ktpm",
+      "ktpm-ch06"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-040",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch06",
+    "lesson_id": "lesson-ktpm-ch06-ky-nghe-yeu-cau",
+    "term": "Actor (Tác nhân)",
+    "definition": "vai trò nằm **ngoài hệ thống** (con người, thiết bị, hệ thống ngoài); đặt tên **danh từ chung, số ít**.",
+    "tags": [
+      "ktpm",
+      "ktpm-ch06"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-041",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch06",
+    "lesson_id": "lesson-ktpm-ch06-ky-nghe-yeu-cau",
+    "term": "Use Case (UC)",
+    "definition": "chuỗi hành động hoàn chỉnh trả về giá trị cho Actor (*phân biệt với Action đơn lẻ!*); đặt tên **Động từ + Danh từ** (ngoại lệ: *login, logout, sign-in, sign-out*).",
+    "tags": [
+      "ktpm",
+      "ktpm-ch06"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-042",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch06",
+    "lesson_id": "lesson-ktpm-ch06-ky-nghe-yeu-cau",
+    "term": "Association",
+    "definition": "Đường liền nối Actor ↔ UC (có thể có hướng) — Giao tiếp; nếu có hướng thì mũi tên xuất phát từ bên khởi tạo (*primary actor*)",
+    "tags": [
+      "ktpm",
+      "ktpm-ch06"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-043",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch06",
+    "lesson_id": "lesson-ktpm-ch06-ky-nghe-yeu-cau",
+    "term": "Generalization (Actor)",
+    "definition": "Mũi tên tam giác rỗng: Con `──▷` Cha — Actor con kế thừa mọi liên kết với UC của Actor cha, có thể thay thế cha",
+    "tags": [
+      "ktpm",
+      "ktpm-ch06"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-044",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch06",
+    "lesson_id": "lesson-ktpm-ch06-ky-nghe-yeu-cau",
+    "term": "Generalization (UC)",
+    "definition": "Mũi tên tam giác rỗng: UC con `──▷` UC cha — UC con kế thừa hành vi & tương tác của UC cha (là trường hợp chuyên biệt hơn)",
+    "tags": [
+      "ktpm",
+      "ktpm-ch06"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-045",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch06",
+    "lesson_id": "lesson-ktpm-ch06-ky-nghe-yeu-cau",
+    "term": "`<<include>>`",
+    "definition": "Nét đứt: A `──>` B (`<<include>>`) — Bắt buộc: hành vi của B luôn được chèn vào A; A không thể thực thi thiếu B",
+    "tags": [
+      "ktpm",
+      "ktpm-ch06"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-046",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch06",
+    "lesson_id": "lesson-ktpm-ch06-ky-nghe-yeu-cau",
+    "term": "`<<extend>>`",
+    "definition": "Nét đứt: B `──>` A (`<<extend>>`) *(ngược chiều include!)* — Tùy chọn: B có thể mở rộng A (hoặc không); A vẫn chạy độc lập được",
+    "tags": [
+      "ktpm",
+      "ktpm-ch06"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-047",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch07",
+    "lesson_id": "lesson-ktpm-ch07-thiet-ke-phan-mem",
+    "term": "3 khía cạnh thiết kế tốt (Mitch Kapor)",
+    "definition": "*Firmness* (ổn định), *Commodity* (tiện nghi), *Delight* (hài lòng).",
+    "tags": [
+      "ktpm",
+      "ktpm-ch07"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-048",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch07",
+    "lesson_id": "lesson-ktpm-ch07-thiet-ke-phan-mem",
+    "term": "3 đặc điểm thiết kế xấu cần tránh",
+    "definition": "*Rigidity* (cứng nhắc), *Fragility* (bất ổn định), *Immobility* (kém linh hoạt/khó tái sử dụng).",
+    "tags": [
+      "ktpm",
+      "ktpm-ch07"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-049",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch07",
+    "lesson_id": "lesson-ktpm-ch07-thiet-ke-phan-mem",
+    "term": "Các khái niệm cốt lõi",
+    "definition": "Trừu tượng hóa (*procedural / data*), Kiến trúc, Mẫu thiết kế (*Design patterns*), Phân tách mối quan tâm (*Separation of concerns*), Mô-đun hóa (*Modularity* — cân bằng số lượng mô-đun để tối ưu chi phí tích hợp), Che giấu thông tin (*Information hiding*), Tái cấu trúc (*Refactoring*), Độc lập chức năng (**High Cohesion & Low Coupling**!).",
+    "tags": [
+      "ktpm",
+      "ktpm-ch07"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-050",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch07",
+    "lesson_id": "lesson-ktpm-ch07-thiet-ke-phan-mem",
+    "term": "3 lớp phân tích (ECB)",
+    "definition": "**Entity** (→ Persistent class) — **Boundary** (→ Interface/UI) — **Control** (logic điều khiển).",
+    "tags": [
+      "ktpm",
+      "ktpm-ch07"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-051",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch07",
+    "lesson_id": "lesson-ktpm-ch07-thiet-ke-phan-mem",
+    "term": "S — Single Responsibility (SRP)",
+    "definition": "mỗi lớp chỉ có **một lý do duy nhất** để thay đổi.",
+    "tags": [
+      "ktpm",
+      "ktpm-ch07"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-052",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch07",
+    "lesson_id": "lesson-ktpm-ch07-thiet-ke-phan-mem",
+    "term": "O — Open/Closed (OCP)",
+    "definition": "mở cho **mở rộng**, đóng cho **sửa đổi**.",
+    "tags": [
+      "ktpm",
+      "ktpm-ch07"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-053",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch07",
+    "lesson_id": "lesson-ktpm-ch07-thiet-ke-phan-mem",
+    "term": "L — Liskov Substitution (LSP)",
+    "definition": "đối tượng lớp con có thể thay thế lớp cha mà không gây lỗi.",
+    "tags": [
+      "ktpm",
+      "ktpm-ch07"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-054",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch07",
+    "lesson_id": "lesson-ktpm-ch07-thiet-ke-phan-mem",
+    "term": "I — Interface Segregation (ISP)",
+    "definition": "tách giao diện lớn thành nhiều giao diện nhỏ chuyên biệt.",
+    "tags": [
+      "ktpm",
+      "ktpm-ch07"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-055",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch07",
+    "lesson_id": "lesson-ktpm-ch07-thiet-ke-phan-mem",
+    "term": "D — Dependency Inversion (DIP)",
+    "definition": "mô-đun cấp cao & thấp cùng phụ thuộc vào **abstraction** (trừu tượng), không phụ thuộc trực tiếp vào chi tiết.",
+    "tags": [
+      "ktpm",
+      "ktpm-ch07"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-056",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch07",
+    "lesson_id": "lesson-ktpm-ch07-thiet-ke-phan-mem",
+    "term": "Quy tắc UI hay thi",
+    "definition": "Đặt người dùng làm trung tâm; nhất quán giao diện; giảm tải bộ nhớ cho người dùng; thiết kế luồng duyệt tin bằng mắt và bằng tay (Hình 7-26).",
+    "tags": [
+      "ktpm",
+      "ktpm-ch07"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-057",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch08",
+    "lesson_id": "lesson-ktpm-ch08-xay-dung-phan-mem",
+    "term": "6 bước quy trình xây dựng phần mềm",
+    "definition": "(1) Phân tích yêu cầu (IPO, ROI) → (2) Thiết kế giải pháp (top-down / bottom-up) → (3) Chứng thực thiết kế (*desk check*) → (4) Cài đặt → (5) Kiểm thử / Debug & beta → (6) Viết tài liệu & loại bỏ *dead code*.",
+    "tags": [
+      "ktpm",
+      "ktpm-ch08"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-058",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch08",
+    "lesson_id": "lesson-ktpm-ch08-xay-dung-phan-mem",
+    "term": "4 quy tắc chung",
+    "definition": "(1) **Nhất quán** (*consistency*), (2) **Khúc triết** (mỗi hàm 1 mục tiêu, ngắn, thường **< 6 tham số**), (3) **Rõ ràng** (comment đầu hàm/đoạn), (4) **Bao đóng** (không gây side effect ngoài giá trị trả về; không đổi biến đếm trong vòng lặp).",
+    "tags": [
+      "ktpm",
+      "ktpm-ch08"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-059",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch08",
+    "lesson_id": "lesson-ktpm-ch08-xay-dung-phan-mem",
+    "term": "Cấu trúc & biểu thức",
+    "definition": "thụt lề đúng (tránh lỗi *dangling else*!), dùng ngoặc đơn rõ ràng khi trộn `=` và `!=` (vd. `while ((c = getchar()) != EOF)`).",
+    "tags": [
+      "ktpm",
+      "ktpm-ch08"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-060",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch08",
+    "lesson_id": "lesson-ktpm-ch08-xay-dung-phan-mem",
+    "term": "Định nghĩa",
+    "definition": "Thay đổi cấu trúc bên trong mã nguồn để sạch hơn, dễ hiểu/bảo trì hơn **mà KHÔNG làm thay đổi hành vi bên ngoài** của chương trình.",
+    "tags": [
+      "ktpm",
+      "ktpm-ch08"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-061",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch08",
+    "lesson_id": "lesson-ktpm-ch08-xay-dung-phan-mem",
+    "term": "3 thời điểm cần refactor",
+    "definition": "khi thêm tính năng mới, khi debug sửa lỗi, trong quá trình **rà soát mã nguồn** (*code review*).",
+    "tags": [
+      "ktpm",
+      "ktpm-ch08"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-062",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch08",
+    "lesson_id": "lesson-ktpm-ch08-xay-dung-phan-mem",
+    "term": "Kỹ thuật mẫu trong giáo trình",
+    "definition": "*Replace Null with Null Object* (Bài 8.4), *Replace Conditional with Polymorphism* (Bài 8.5).",
+    "tags": [
+      "ktpm",
+      "ktpm-ch08"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-063",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch09",
+    "lesson_id": "lesson-ktpm-ch09-dam-bao-chat-luong-kiem-thu",
+    "term": "Định nghĩa IEEE",
+    "definition": "(1) mức độ đạt được các **yêu cầu kỹ thuật đặt ra** (*góc nhìn nhà phát triển*); (2) mức độ đáp ứng **mong đợi của khách hàng/người dùng** (*góc nhìn người dùng*).",
+    "tags": [
+      "ktpm",
+      "ktpm-ch09"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-064",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch09",
+    "lesson_id": "lesson-ktpm-ch09-dam-bao-chat-luong-kiem-thu",
+    "term": "Verification (Xác minh)",
+    "definition": "*\"Are we building the product **right**?\"* — hệ thống có thỏa đặc tả từng pha không (góc nhìn nhà phát triển).",
+    "tags": [
+      "ktpm",
+      "ktpm-ch09"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-065",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch09",
+    "lesson_id": "lesson-ktpm-ch09-dam-bao-chat-luong-kiem-thu",
+    "term": "Validation (Kiểm chứng)",
+    "definition": "*\"Are we building the **right** product?\"* — sản phẩm có đúng nhu cầu người dùng không (góc nhìn người dùng).",
+    "tags": [
+      "ktpm",
+      "ktpm-ch09"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-066",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch09",
+    "lesson_id": "lesson-ktpm-ch09-dam-bao-chat-luong-kiem-thu",
+    "term": "Test case",
+    "definition": "cặp `<input, expected outcome>`.",
+    "tags": [
+      "ktpm",
+      "ktpm-ch09"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-067",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch09",
+    "lesson_id": "lesson-ktpm-ch09-dam-bao-chat-luong-kiem-thu",
+    "term": "2 hướng",
+    "definition": "Kiểm thử **luồng điều khiển (CFG)** và Kiểm thử **luồng dữ liệu** (def–use).",
+    "tags": [
+      "ktpm",
+      "ktpm-ch09"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ktpm-068",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch09",
+    "lesson_id": "lesson-ktpm-ch09-dam-bao-chat-luong-kiem-thu",
+    "term": "4 bước giải bài tập",
+    "definition": "(1) Vẽ CFG đánh số đỉnh → (2) Liệt kê đường dẫn/nhánh/lệnh theo yêu cầu → (3) Giải bất phương trình tìm `<input>` → (4) Ghi `<input, expected output>`.",
+    "tags": [
+      "ktpm",
+      "ktpm-ch09"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-001",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch01",
+    "lesson_id": "lesson-ttud-ch01-gioi-thieu-va-stl",
+    "term": "ID bài học",
+    "definition": "`les-ttud-ch01`",
+    "tags": [
+      "ttud",
+      "ttud-ch01"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-002",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch01",
+    "lesson_id": "lesson-ttud-ch01-gioi-thieu-va-stl",
+    "term": "Chủ đề chính",
+    "definition": "Quay lui/nhánh cận; CTDL (`stack`, `queue`, `set`, `disjoint set`, `priority_queue`, `segment tree`); mảng cộng dồn, 2 con trỏ, bitmask; tham lam, chia để trị, quy hoạch động; đồ thị (DFS, BFS, SCC, Shortest Path, MST, Max-Flow, Max-Matching); hình học; xử lý xâu; NP-đầy đủ.",
+    "tags": [
+      "ttud",
+      "ttud-ch01"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-003",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch01",
+    "lesson_id": "lesson-ttud-ch01-gioi-thieu-va-stl",
+    "term": "Cách xử lý từ slide 12",
+    "definition": "Tách chữ số cuối:",
+    "tags": [
+      "ttud",
+      "ttud-ch01"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-004",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch01",
+    "lesson_id": "lesson-ttud-ch01-gioi-thieu-va-stl",
+    "term": "Trường hợp đặc biệt",
+    "definition": "Nếu $a + b = 0$ thì `c1 == 0`, chỉ in `c2` (tránh in `00`). Nếu $a, b$ lớn hơn $10^{19}$ nữa (tổng quát), cần cộng xâu (big integer).",
+    "tags": [
+      "ttud",
+      "ttud-ch01"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-005",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch02",
+    "lesson_id": "lesson-ttud-ch02-ctdl-nang-cao",
+    "term": "Cách trực tiếp",
+    "definition": "$O(n)$ mỗi truy vấn → tổng $O(Qn)$.",
+    "tags": [
+      "ttud",
+      "ttud-ch02"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-006",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch02",
+    "lesson_id": "lesson-ttud-ch02-ctdl-nang-cao",
+    "term": "Ý tưởng cộng dồn",
+    "definition": "$S_0 = 0$, $S_k = S_{k-1} + a_k$ với $k = 1 \\dots n$.",
+    "tags": [
+      "ttud",
+      "ttud-ch02"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-007",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch02",
+    "lesson_id": "lesson-ttud-ch02-ctdl-nang-cao",
+    "term": "Độ phức tạp",
+    "definition": "Tiền xử lý $O(n)$, mỗi truy vấn $O(1)$ → tổng **$O(n + Q)$**. Bộ nhớ $O(n)$.",
+    "tags": [
+      "ttud",
+      "ttud-ch02"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-008",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch02",
+    "lesson_id": "lesson-ttud-ch02-ctdl-nang-cao",
+    "term": "Định nghĩa",
+    "definition": "$S[0, j] = S[i, 0] = 0$, và với $1 \\le i \\le n, 1 \\le j \\le m$:",
+    "tags": [
+      "ttud",
+      "ttud-ch02"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-009",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch02",
+    "lesson_id": "lesson-ttud-ch02-ctdl-nang-cao",
+    "term": "Điều kiện áp dụng / Lỗi thường gặp",
+    "definition": "**Bắt buộc $a[i] \\ge 0$** (để khi tăng `R` tổng không giảm, khi tăng `L` tổng không tăng). Nếu có số âm, kỹ thuật 2 con trỏ **sai**. Với $Q < 0$ hoặc phần tử $a[R] > Q$, vòng `while` có thể đưa `L = R + 1` → độ dài `R - L + 1 = 0` (vẫn an toàn).",
+    "tags": [
+      "ttud",
+      "ttud-ch02"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-010",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch02",
+    "lesson_id": "lesson-ttud-ch02-ctdl-nang-cao",
+    "term": "Định nghĩa bảng thưa",
+    "definition": "$M[i, j]$ là **chỉ số** phần tử nhỏ nhất trong đoạn bắt đầu tại $j$ có độ dài $2^i$.",
+    "tags": [
+      "ttud",
+      "ttud-ch02"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-011",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch02",
+    "lesson_id": "lesson-ttud-ch02-ctdl-nang-cao",
+    "term": "Truy vấn $O(1)$",
+    "definition": "Đặt $k = \\lfloor \\log_2(j - i + 1) \\rfloor$:",
+    "tags": [
+      "ttud",
+      "ttud-ch02"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-012",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch02",
+    "lesson_id": "lesson-ttud-ch02-ctdl-nang-cao",
+    "term": "Hạn chế",
+    "definition": "Chỉ dùng cho mảng **không thay đổi**; nếu có thao tác `update` phải dùng Segment Tree.",
+    "tags": [
+      "ttud",
+      "ttud-ch02"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-013",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch02",
+    "lesson_id": "lesson-ttud-ch02-ctdl-nang-cao",
+    "term": "Cấu trúc",
+    "definition": "Cây nhị phân đầy đủ; nút `id` quản lý đoạn `[L, R]`:",
+    "tags": [
+      "ttud",
+      "ttud-ch02"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-014",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch02",
+    "lesson_id": "lesson-ttud-ch02-ctdl-nang-cao",
+    "term": "Số nút tối đa (s17)",
+    "definition": "Với $k = \\lceil \\log_2 N \\rceil$, tổng số nút $\\le 2^{k+1} - 1 < 4N$ → khai báo mảng kích thước **`4 * N`**.",
+    "tags": [
+      "ttud",
+      "ttud-ch02"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-015",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch03",
+    "lesson_id": "lesson-ttud-ch03-quay-lui-nhanh-can",
+    "term": "Nguyên tắc cận dưới $g(X_1, \\dots, X_k)$",
+    "definition": "Phải là **cận dưới hợp lệ** (nhỏ hơn hoặc bằng mọi lời giải đầy đủ phát triển từ tiền tố hiện tại). Với bài min, cắt nhánh khi $g \\ge f^*$.",
+    "tags": [
+      "ttud",
+      "ttud-ch03"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-016",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch03",
+    "lesson_id": "lesson-ttud-ch03-quay-lui-nhanh-can",
+    "term": "Phát biểu",
+    "definition": "Xuất phát từ điểm `0`, đón/trả $n$ khách rồi quay về `0`. Khách $i$ đón tại $i$, trả tại $i + n$ ($i = 1..n$). Sức chứa tối đa $K$. Ma trận khoảng cách $d(i, j)$ ($0..2n$). Tìm tổng quãng đường nhỏ nhất.",
+    "tags": [
+      "ttud",
+      "ttud-ch03"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-017",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch03",
+    "lesson_id": "lesson-ttud-ch03-quay-lui-nhanh-can",
+    "term": "Cận dưới (s11)",
+    "definition": "Đã đi $k$ chặng với độ dài $f$, còn lại $2n + 1 - k$ chặng (kể cả chặng quay về `0`):",
+    "tags": [
+      "ttud",
+      "ttud-ch03"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-018",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch03",
+    "lesson_id": "lesson-ttud-ch03-quay-lui-nhanh-can",
+    "term": "Mô hình",
+    "definition": "Mỗi miếng thứ $k$ đặc trưng bởi `(x[k], y[k], o[k])` — tọa độ góc trên trái và trạng thái xoay (`0`: không xoay, `1`: xoay $90^\\circ$).",
+    "tags": [
+      "ttud",
+      "ttud-ch03"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-019",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch03",
+    "lesson_id": "lesson-ttud-ch03-quay-lui-nhanh-can",
+    "term": "Mảng đánh dấu",
+    "definition": "`mark[i][j] = true` nếu ô đơn vị `(i, j)` đã bị chiếm.",
+    "tags": [
+      "ttud",
+      "ttud-ch03"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-020",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch03",
+    "lesson_id": "lesson-ttud-ch03-quay-lui-nhanh-can",
+    "term": "Thuật toán `Try(k)`",
+    "definition": "Thử `vo ∈ {0, 1}` → gán `(wk, hk) = (w[k], h[k])` (hoặc đổi chỗ nếu `vo == 1`) → duyệt `vx ∈ [0, W - wk]`, `vy ∈ [0, H - hk]` → nếu `check` hợp lệ thì `doMark(..., true)`, đệ quy `Try(k+1)`, rồi hoàn tác `doMark(..., false)`.",
+    "tags": [
+      "ttud",
+      "ttud-ch03"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-021",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch03",
+    "lesson_id": "lesson-ttud-ch03-quay-lui-nhanh-can",
+    "term": "Điều kiện hoàn chỉnh",
+    "definition": "`segments == N + nbR` (vì mỗi xe thực dùng có 1 chặng về kho `0`).",
+    "tags": [
+      "ttud",
+      "ttud-ch03"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-022",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch04a",
+    "lesson_id": "lesson-ttud-ch04a-tham-lam",
+    "term": "Tài nguyên slide đính kèm",
+    "definition": "`img-ttud-w06-greedy-s08.png`, `img-ttud-w06-greedy-s22.png`, `img-ttud-w06-greedy-s29.png` (và các slide chứng minh `s17`, `s18`, `s34`, `s36`, `s37`)",
+    "tags": [
+      "ttud",
+      "ttud-ch04a"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-023",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch04a",
+    "lesson_id": "lesson-ttud-ch04a-tham-lam",
+    "term": "Phương pháp trích xuất",
+    "definition": "`mixed` (text + visual read công thức trên slide s08, s22, s29)",
+    "tags": [
+      "ttud",
+      "ttud-ch04a"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-024",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch04a",
+    "lesson_id": "lesson-ttud-ch04a-tham-lam",
+    "term": "Ý tưởng",
+    "definition": "Tại mỗi bước chọn ngay ứng cử viên triển vọng nhất theo thông tin cục bộ, **không quay lui / không xét lại** quyết định đã chọn.",
+    "tags": [
+      "ttud",
+      "ttud-ch04a"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-025",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch04a",
+    "lesson_id": "lesson-ttud-ch04a-tham-lam",
+    "term": "Đặc điểm",
+    "definition": "Dễ đề xuất, chạy nhanh, nhưng **thường KHÔNG đảm bảo tối ưu** trừ khi chứng minh được tính tối ưu.",
+    "tags": [
+      "ttud",
+      "ttud-ch04a"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-026",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch04a",
+    "lesson_id": "lesson-ttud-ch04a-tham-lam",
+    "term": "Chứng minh sai",
+    "definition": "Chỉ cần **1 phản ví dụ**.",
+    "tags": [
+      "ttud",
+      "ttud-ch04a"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-027",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch04a",
+    "lesson_id": "lesson-ttud-ch04a-tham-lam",
+    "term": "Thuật toán Người Thu Ngân",
+    "definition": "Mỗi bước chọn đồng tiền mệnh giá lớn nhất không vượt quá số tiền còn lại.",
+    "tags": [
+      "ttud",
+      "ttud-ch04a"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-028",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch04a",
+    "lesson_id": "lesson-ttud-ch04a-tham-lam",
+    "term": "Tính tối ưu (s17–s19)",
+    "definition": "Đúng với bộ `{1, 5, 10, 25, 100}` (chứng minh quy nạp dựa trên 4 bổ đề: số đồng 1 xu $\\le 4$, 5 xu $\\le 1$, 25 xu $\\le 3$, số đồng 5 xu + 10 xu $\\le 2$).",
+    "tags": [
+      "ttud",
+      "ttud-ch04a"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-029",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch04a",
+    "lesson_id": "lesson-ttud-ch04a-tham-lam",
+    "term": "Thuật toán",
+    "definition": "Sắp xếp các đoạn theo **$f_j$ tăng dần**, chọn lần lượt đoạn có $s_j \\ge$ `last_finish`.",
+    "tags": [
+      "ttud",
+      "ttud-ch04a"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-030",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch04a",
+    "lesson_id": "lesson-ttud-ch04a-tham-lam",
+    "term": "Ý tưởng chứng minh tối ưu (Exchange Argument, s36–s37)",
+    "definition": "Gọi lời giải tham lam là $\\{i_1, \\dots, i_k\\}$ và lời giải tối ưu trùng tiền tố dài nhất là $\\{j_1, \\dots, j_m\\}$ với $i_1=j_1, \\dots, i_r=j_r$. Vì chọn kết thúc sớm nên $f_{i_{r+1}} \\le f_{j_{r+1}}$, do đó thay $j_{r+1}$ bằng $i_{r+1}$ không xung đột với $j_{r+2}$ → thu được lời giải tối ưu mới giống tham lam hơn → mâu thuẫn!",
+    "tags": [
+      "ttud",
+      "ttud-ch04a"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-031",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch04b",
+    "lesson_id": "lesson-ttud-ch04b-chia-de-tri",
+    "term": "3 bước",
+    "definition": "**CHIA** (thành $a$ bài toán con cỡ $n/b$) → **XỬ LÝ** (đệ quy đến $n \\le n_0$) → **KẾT HỢP** (tổng hợp lời giải).",
+    "tags": [
+      "ttud",
+      "ttud-ch04b"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-032",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch04b",
+    "lesson_id": "lesson-ttud-ch04b-chia-de-tri",
+    "term": "Phương trình truy hồi",
+    "definition": "$T(n) = aT(n/b) + D(n) + C(n)$.",
+    "tags": [
+      "ttud",
+      "ttud-ch04b"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-033",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch04b",
+    "lesson_id": "lesson-ttud-ch04b-chia-de-tri",
+    "term": "Định lý Thợ rút gọn (Master Theorem, s11)",
+    "definition": "Với $T(n) = aT(n/b) + n^k$ ($a \\ge 1, b \\ge 2$):",
+    "tags": [
+      "ttud",
+      "ttud-ch04b"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-034",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch04b",
+    "lesson_id": "lesson-ttud-ch04b-chia-de-tri",
+    "term": "Sai lầm hay gặp (s35)",
+    "definition": "Gọi `pow(x, n/2) * pow(x, n/2)` mà không lưu vào biến → vẫn là $O(n)$!",
+    "tags": [
+      "ttud",
+      "ttud-ch04b"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-035",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch04b",
+    "lesson_id": "lesson-ttud-ch04b-chia-de-tri",
+    "term": "Tổng quát hóa (s37)",
+    "definition": "Áp dụng cho mọi toán tử kết hợp: lũy thừa số thực, **nhân ma trận $A^n$**, lũy thừa đồng dư $x^n \\bmod m$.",
+    "tags": [
+      "ttud",
+      "ttud-ch04b"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-036",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch04b",
+    "lesson_id": "lesson-ttud-ch04b-chia-de-tri",
+    "term": "Ý tưởng Chia để trị",
+    "definition": "So sánh $i$ với $\\text{Fib}_{n-2}$: nếu $i \\le \\text{Fib}_{n-2}$ → tìm trong $G_{n-2}$; ngược lại → tìm ký tự thứ $i - \\text{Fib}_{n-2}$ trong $G_{n-1}$. Độ phức tạp **$O(n)$** thay vì $O(\\text{Fib}_n)$.",
+    "tags": [
+      "ttud",
+      "ttud-ch04b"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-037",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch04c",
+    "lesson_id": "lesson-ttud-ch04c-quy-hoach-dong",
+    "term": "Khác biệt với Chia để trị",
+    "definition": "Chia để trị tách thành các bài toán con *độc lập*; Quy hoạch động (DP) giải các bài toán con **gối nhau**, lưu kết quả để **mỗi trạng thái chỉ tính tối đa 1 lần**.",
+    "tags": [
+      "ttud",
+      "ttud-ch04c"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-038",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch04c",
+    "lesson_id": "lesson-ttud-ch04c-quy-hoach-dong",
+    "term": "2 cách tiếp cận",
+    "definition": "Top-Down (đệ quy có nhớ — memoization) và Bottom-Up (duyệt bảng từ cơ sở lên).",
+    "tags": [
+      "ttud",
+      "ttud-ch04c"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-039",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch04c",
+    "lesson_id": "lesson-ttud-ch04c-quy-hoach-dong",
+    "term": "Truy vết",
+    "definition": "Lưu lại mảng `mem` (bộ nhớ) để lần ngược tìm ra các phần tử cấu thành lời giải tối ưu.",
+    "tags": [
+      "ttud",
+      "ttud-ch04c"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-040",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch04c",
+    "lesson_id": "lesson-ttud-ch04c-quy-hoach-dong",
+    "term": "Công thức SAI (s20)",
+    "definition": "Đặt `MaxSum(i)` = tổng lớn nhất *trong* `[1..i]` → không nối được với `A[i+1]`.",
+    "tags": [
+      "ttud",
+      "ttud-ch04c"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-041",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch04c",
+    "lesson_id": "lesson-ttud-ch04c-quy-hoach-dong",
+    "term": "Công thức ĐÚNG (s21)",
+    "definition": "Đặt `MaxSum(i)` = tổng lớn nhất của đoạn **kết thúc tại `A[i]`**:",
+    "tags": [
+      "ttud",
+      "ttud-ch04c"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-042",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch04c",
+    "lesson_id": "lesson-ttud-ch04c-quy-hoach-dong",
+    "term": "Pitfall (s24)",
+    "definition": "Khởi tạo `ans = 0` sẽ sai nếu mảng toàn số âm (khi đề yêu cầu đoạn khác rỗng); nếu muốn cho phép rỗng thì giữ `0`, ngược lại khởi tạo `ans = mem[1]`. Nhớ xóa `mem`/`mark` giữa nhiều testcase!",
+    "tags": [
+      "ttud",
+      "ttud-ch04c"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-043",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch04c",
+    "lesson_id": "lesson-ttud-ch04c-quy-hoach-dong",
+    "term": "Trạng thái",
+    "definition": "$\\text{MinCoin}(i, x)$ = số đồng tiền ít nhất để đổi lượng $x$ bằng các mệnh giá $D_1, \\dots, D_i$.",
+    "tags": [
+      "ttud",
+      "ttud-ch04c"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-044",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch04c",
+    "lesson_id": "lesson-ttud-ch04c-quy-hoach-dong",
+    "term": "Truy vết (s42–s44)",
+    "definition": "Duyệt ngược `j` từ `i-1` về `1` giảm độ phức tạp truy vết từ $O(n^2)$ xuống $O(n)$.",
+    "tags": [
+      "ttud",
+      "ttud-ch04c"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-045",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch04c",
+    "lesson_id": "lesson-ttud-ch04c-quy-hoach-dong",
+    "term": "Cơ sở",
+    "definition": "$L(0, j) = L(i, 0) = 0$.",
+    "tags": [
+      "ttud",
+      "ttud-ch04c"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-046",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch04c",
+    "lesson_id": "lesson-ttud-ch04c-quy-hoach-dong",
+    "term": "Ý tưởng bitmask",
+    "definition": "Biểu diễn tập con $S \\subseteq \\{0..n-1\\}$ bằng số nguyên $0 \\le S < 2^n$ (bit $j$ bật $\\iff j \\in S$).",
+    "tags": [
+      "ttud",
+      "ttud-ch04c"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-047",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch05a",
+    "lesson_id": "lesson-ttud-ch05a-do-thi-dfs-cay",
+    "term": "Nguyên lý",
+    "definition": "Duyệt LIFO (đệ quy hoặc ngăn xếp `stack`). Trả lời được: tồn tại đường đi từ $u$ đến $v$? tập đỉnh đi tới được từ $u$?",
+    "tags": [
+      "ttud",
+      "ttud-ch05a"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-048",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch05a",
+    "lesson_id": "lesson-ttud-ch05a-do-thi-dfs-cay",
+    "term": "Cạnh cầu (s40–s42)",
+    "definition": "Cạnh đồ thị vô hướng mà xóa đi làm tăng số TPLT.",
+    "tags": [
+      "ttud",
+      "ttud-ch05a"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-049",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch05a",
+    "lesson_id": "lesson-ttud-ch05a-do-thi-dfs-cay",
+    "term": "Điều kiện",
+    "definition": "Cạnh cây $(u, v)$ ($v$ là con của $u$) là cầu $\\iff$ **`Low[v] > Num[u]`** *(chặt!)*.",
+    "tags": [
+      "ttud",
+      "ttud-ch05a"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-050",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch05a",
+    "lesson_id": "lesson-ttud-ch05a-do-thi-dfs-cay",
+    "term": "Đỉnh khớp (s44–s45)",
+    "definition": "Đỉnh đồ thị vô hướng mà xóa đi cùng các cạnh liên thuộc làm tăng số TPLT.",
+    "tags": [
+      "ttud",
+      "ttud-ch05a"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-051",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch05a",
+    "lesson_id": "lesson-ttud-ch05a-do-thi-dfs-cay",
+    "term": "Ý tưởng Tarjan",
+    "definition": "Dùng `stack S` lưu các đỉnh đang xét trên nhánh DFS (`inStack[v]` để phân biệt cạnh ngược thực sự với cạnh vòng sang SCC đã đóng). Khi duyệt xong đỉnh `u`, nếu **`Num[u] == Low[u]`** thì `u` là gốc của 1 SCC → pop liên tục từ `S` cho tới khi gặp `u`.",
+    "tags": [
+      "ttud",
+      "ttud-ch05a"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-052",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch05a",
+    "lesson_id": "lesson-ttud-ch05a-do-thi-dfs-cay",
+    "term": "Pitfall",
+    "definition": "Khởi tạo `d[s] = 0` (trong slide s6 chỉ đặt `d[v] = -1` cho mọi đỉnh, cần gán `d[s] = 0` trước khi gọi `DFS(s)`!). Không áp dụng trực tiếp nếu cây có cạnh trọng số âm.",
+    "tags": [
+      "ttud",
+      "ttud-ch05a"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-053",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch05a",
+    "lesson_id": "lesson-ttud-ch05a-do-thi-dfs-cay",
+    "term": "Pha 1 (`DFS1`, dưới lên)",
+    "definition": "Với mỗi con $v$ của $u$:",
+    "tags": [
+      "ttud",
+      "ttud-ch05a"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-054",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch05a",
+    "lesson_id": "lesson-ttud-ch05a-do-thi-dfs-cay",
+    "term": "Pha 2 (`DFS2`, trên xuống — Rerooting)",
+    "definition": "Gốc `f(1) = d(1)`. Với mỗi con $v$ của $u$:",
+    "tags": [
+      "ttud",
+      "ttud-ch05a"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-055",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch05a",
+    "lesson_id": "lesson-ttud-ch05a-do-thi-dfs-cay",
+    "term": "Cạnh cây (*Tree Edge*)",
+    "definition": "Thăm đỉnh mới chưa thăm — Tạo thành cây khung DFS",
+    "tags": [
+      "ttud",
+      "ttud-ch05a"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-056",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch05a",
+    "lesson_id": "lesson-ttud-ch05a-do-thi-dfs-cay",
+    "term": "Cạnh ngược (*Back Edge*)",
+    "definition": "Từ con cháu về tổ tiên — Tồn tại $\\iff$ đồ thị có chu trình",
+    "tags": [
+      "ttud",
+      "ttud-ch05a"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-057",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch05a",
+    "lesson_id": "lesson-ttud-ch05a-do-thi-dfs-cay",
+    "term": "Cạnh xuôi (*Forward Edge*)",
+    "definition": "Từ tổ tiên xuống con cháu (không trực tiếp) — Chỉ có ở đồ thị có hướng",
+    "tags": [
+      "ttud",
+      "ttud-ch05a"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-058",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch05a",
+    "lesson_id": "lesson-ttud-ch05a-do-thi-dfs-cay",
+    "term": "Cạnh vòng (*Cross Edge*)",
+    "definition": "Nối 2 đỉnh không có quan hệ tổ tiên–con cháu — Chỉ có ở đồ thị có hướng",
+    "tags": [
+      "ttud",
+      "ttud-ch05a"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-059",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch05b",
+    "lesson_id": "lesson-ttud-ch05b-luong-cuc-dai-cap-ghep",
+    "term": "Lát cắt $(S, T)$",
+    "definition": "phân hoạch $V = S \\sqcup T$ sao cho $s \\in S, t \\in T$.",
+    "tags": [
+      "ttud",
+      "ttud-ch05b"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-060",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch05b",
+    "lesson_id": "lesson-ttud-ch05b-luong-cuc-dai-cap-ghep",
+    "term": "Bổ đề yếu",
+    "definition": "Với mọi luồng $f$ và mọi lát cắt $(S, T)$: $\\text{val}(f) \\le \\text{Cap}(S, T)$.",
+    "tags": [
+      "ttud",
+      "ttud-ch05b"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-061",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch05b",
+    "lesson_id": "lesson-ttud-ch05b-luong-cuc-dai-cap-ghep",
+    "term": "Định lý Max-Flow Min-Cut (Ford–Fulkerson, 1956, s11, s16)",
+    "definition": "Ba mệnh đề sau tương đương:",
+    "tags": [
+      "ttud",
+      "ttud-ch05b"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-062",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch05b",
+    "lesson_id": "lesson-ttud-ch05b-luong-cuc-dai-cap-ghep",
+    "term": "Không là thuật toán đa thức",
+    "definition": "phụ thuộc $O(|E| \\cdot f^*)$ (hoặc $O(|E| \\cdot C)$).",
+    "tags": [
+      "ttud",
+      "ttud-ch05b"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-063",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch05b",
+    "lesson_id": "lesson-ttud-ch05b-luong-cuc-dai-cap-ghep",
+    "term": "Khởi tạo (s26)",
+    "definition": "Với $x \\in X$: $l(x) = \\max_y w(x, y)$; với $y \\in Y$: $l(y) = 0$.",
+    "tags": [
+      "ttud",
+      "ttud-ch05b"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-064",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch05b",
+    "lesson_id": "lesson-ttud-ch05b-luong-cuc-dai-cap-ghep",
+    "term": "Tính chất",
+    "definition": "Mọi cạnh trong $M$ và cạnh nối $S \\to T$ giữ nguyên đẳng thức $l'(x) + l'(y) = w(x, y)$; đồng thời xuất hiện ít nhất 1 cạnh mới từ $S$ sang $Y \\setminus T$ được thêm vào $E_t$!",
+    "tags": [
+      "ttud",
+      "ttud-ch05b"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-065",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch06",
+    "lesson_id": "lesson-ttud-ch06-hinh-hoc",
+    "term": "Vector",
+    "definition": "$\\overrightarrow{AB} = (x_B - x_A,\\ y_B - y_A)$.",
+    "tags": [
+      "ttud",
+      "ttud-ch06"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-066",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch07",
+    "lesson_id": "lesson-ttud-ch07-xu-ly-xau",
+    "term": "Tiền xử lý",
+    "definition": "`last[x]` = vị trí **bên phải nhất** của ký tự `x` trong $P$ (hoặc **`-1`** nếu `x` không xuất hiện trong $P$).",
+    "tags": [
+      "ttud",
+      "ttud-ch07"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-067",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch07",
+    "lesson_id": "lesson-ttud-ch07-xu-ly-xau",
+    "term": "Chứng minh độ phức tạp $O(N + M)$",
+    "definition": "Biến `k` (trong `computePI`) và `q` (trong `kmp`) chỉ tăng tối đa 1 ở mỗi vòng `for`, và mỗi bước lặp `while` giảm chúng ít nhất 1 nhưng luôn $\\ge 0$ → tổng số bước `while` không vượt quá $M$ (tiền xử lý) và $N$ (tìm kiếm).",
+    "tags": [
+      "ttud",
+      "ttud-ch07"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-068",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch08",
+    "lesson_id": "lesson-ttud-ch08-np-day-du",
+    "term": "Quan hệ chắc chắn (s10)",
+    "definition": "$P \\subseteq NP$ và $NPC \\subseteq NP$.",
+    "tags": [
+      "ttud",
+      "ttud-ch08"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-069",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch08",
+    "lesson_id": "lesson-ttud-ch08-np-day-du",
+    "term": "Ý nghĩa thực tiễn (s12)",
+    "definition": "Khi chứng minh được bài toán là NP-đầy đủ/NP-khó → không tốn công tìm thuật toán đa thức tổng quát; chuyển sang thuật toán chính xác cỡ nhỏ, xấp xỉ, heuristic/metaheuristic, hoặc giải các trường hợp đặc biệt.",
+    "tags": [
+      "ttud",
+      "ttud-ch08"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-070",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch08",
+    "lesson_id": "lesson-ttud-ch08-np-day-du",
+    "term": "Mối liên hệ bằng tìm kiếm nhị phân (s17–s18)",
+    "definition": "Nếu $f$ nguyên trên $[\\alpha_0, \\beta_0]$ và giải được $(PD)$ trong $O(n^c)$, thì giải được $(PO)$ trong:",
+    "tags": [
+      "ttud",
+      "ttud-ch08"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-071",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch08",
+    "lesson_id": "lesson-ttud-ch08-np-day-du",
+    "term": "Ý nghĩa",
+    "definition": "$A$ không khó hơn $B$ ($B$ khó ít nhất bằng $A$). **Tính bắc cầu**: $C \\prec A$ và $A \\prec B \\implies C \\prec B$.",
+    "tags": [
+      "ttud",
+      "ttud-ch08"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-072",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch08",
+    "lesson_id": "lesson-ttud-ch08-np-day-du",
+    "term": "Chính xác (Exact / Complete)",
+    "definition": "Quay lui, Nhánh cận, Chia để trị, Quy hoạch động, Quy hoạch nguyên tuyến tính (ILP), Quy hoạch ràng buộc (CP), Sinh cột (Column Generation / Branch-and-Price).",
+    "tags": [
+      "ttud",
+      "ttud-ch08"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-ttud-073",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch08",
+    "lesson_id": "lesson-ttud-ch08-np-day-du",
+    "term": "Gần đúng (Incomplete)",
+    "definition": "Tham lam, Thuật toán xấp xỉ (Approximation), Heuristic / Metaheuristic (Local Search, Tabu Search, Genetic Algorithm, Simulated Annealing, PSO, ACO), Học tăng cường (RL), Học sâu (DL).",
+    "tags": [
+      "ttud",
+      "ttud-ch08"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-tthcm-001",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch02",
+    "lesson_id": "lesson-tthcm-ch02-co-so-ly-luan",
+    "term": "ID bài học",
+    "definition": "`les-tthcm-ch02`",
+    "tags": [
+      "tthcm",
+      "tthcm-ch02"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-tthcm-002",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch02",
+    "lesson_id": "lesson-tthcm-ch02-co-so-ly-luan",
+    "term": "Phương pháp trích xuất",
+    "definition": "`direct_text` (chuẩn hóa khoảng trắng tiếng Việt)",
+    "tags": [
+      "tthcm",
+      "tthcm-ch02"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-tthcm-003",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch02",
+    "lesson_id": "lesson-tthcm-ch02-co-so-ly-luan",
+    "term": "Trước khi ra đi tìm đường cứu nước",
+    "definition": "Từ năm **1905** (trường tiểu học Pháp – bản xứ ở Vinh), sớm tìm hiểu khẩu hiệu Đại Cách mạng Pháp (1789): **Tự do – Bình đẳng – Bác ái**.",
+    "tags": [
+      "tthcm",
+      "tthcm-ch02"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-tthcm-004",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch03",
+    "lesson_id": "lesson-tthcm-ch03-cach-mang-giai-phong-dan-toc",
+    "term": "Nguyên nhân thất bại",
+    "definition": "thiếu đường lối và phương pháp đấu tranh đúng đắn, khoa học trong điều kiện chủ nghĩa đế quốc đã thành một hệ thống trên thế giới → cách mạng Việt Nam khủng hoảng, bế tắc về đường lối.",
+    "tags": [
+      "tthcm",
+      "tthcm-ch03"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-tthcm-005",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch03",
+    "lesson_id": "lesson-tthcm-ch03-cach-mang-giai-phong-dan-toc",
+    "term": "Kết luận",
+    "definition": "Cách mạng tư sản là cách mạng **\"chưa đến nơi\"** — tuy lập nền cộng hòa, dân chủ nhưng bên trong vẫn bóc lột công nông, bên ngoài vẫn áp bức thuộc địa → không lựa chọn cho Việt Nam.",
+    "tags": [
+      "tthcm",
+      "tthcm-ch03"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-tthcm-006",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch03",
+    "lesson_id": "lesson-tthcm-ch03-cach-mang-giai-phong-dan-toc",
+    "term": "Công nhân và nông dân",
+    "definition": "số lượng đông nhất, bị áp bức bóc lột nặng nề nhất → *\"lòng cách mạng càng bền, chí cách mạng càng quyết\"*; tay không rồi nên *\"gan góc\"* (thua chỉ mất kiếp khổ, được thì được cả thế giới).",
+    "tags": [
+      "tthcm",
+      "tthcm-ch03"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-tthcm-007",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch03",
+    "lesson_id": "lesson-tthcm-ch03-cach-mang-giai-phong-dan-toc",
+    "term": "Tiểu tư sản, tư sản dân tộc, một bộ phận địa chủ nhỏ",
+    "definition": "là **bạn đồng minh** của cách mạng (*\"học trò, nhà buôn nhỏ, điền chủ nhỏ cũng bị tư bản áp bức, song không cực khổ bằng công – nông, ba hạng ấy chỉ là bầu bạn cách mạng của công nông mà thôi\"*).",
+    "tags": [
+      "tthcm",
+      "tthcm-ch03"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-tthcm-008",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch04",
+    "lesson_id": "lesson-tthcm-ch04-dang-va-nha-nuoc",
+    "term": "Điều kiện tiên quyết",
+    "definition": "bản thân tổ chức Đảng phải thật sự **trong sạch, vững mạnh**.",
+    "tags": [
+      "tthcm",
+      "tthcm-ch04"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-tthcm-009",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch04",
+    "lesson_id": "lesson-tthcm-ch04-dang-va-nha-nuoc",
+    "term": "Chế độ gắn liền",
+    "definition": "**tập thể lãnh đạo, cá nhân phụ trách** (tập thể lãnh đạo là dân chủ, cá nhân phụ trách là tập trung) — luôn đi đôi với nhau.",
+    "tags": [
+      "tthcm",
+      "tthcm-ch04"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-tthcm-010",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch04",
+    "lesson_id": "lesson-tthcm-ch04-dang-va-nha-nuoc",
+    "term": "Mục đích",
+    "definition": "Giúp nhau tiến bộ, sửa chữa khuyết điểm; làm cái ác mất dần, cái thiện nảy nở sinh sôi; toàn Đảng dần hết khuyết điểm, ưu điểm ngày càng nhiều, Đảng ngày càng vững mạnh.",
+    "tags": [
+      "tthcm",
+      "tthcm-ch04"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-tthcm-011",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch05",
+    "lesson_id": "lesson-tthcm-ch05-dai-doan-ket-dan-toc",
+    "term": "Phạm vi chủ thể",
+    "definition": "toàn thể nhân dân — tất cả người Việt Nam yêu nước ở các giai cấp, tầng lớp, ngành, giới, lứa tuổi, dân tộc, tôn giáo, đảng phái... ở trong nước và kiều bào ở nước ngoài.",
+    "tags": [
+      "tthcm",
+      "tthcm-ch05"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-tthcm-012",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch05",
+    "lesson_id": "lesson-tthcm-ch05-dai-doan-ket-dan-toc",
+    "term": "Cách hiểu khái niệm \"Nhân dân\"",
+    "definition": "vừa là **con người Việt Nam cụ thể**, vừa là **tập hợp đông đảo quần chúng nhân dân** — cả hai đều là chủ thể của khối đại đoàn kết toàn dân tộc.",
+    "tags": [
+      "tthcm",
+      "tthcm-ch05"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-tthcm-013",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch05",
+    "lesson_id": "lesson-tthcm-ch05-dai-doan-ket-dan-toc",
+    "term": "Tiêu chí tập hợp rộng rãi",
+    "definition": "*\"ai có tài, có đức, có sức, có lòng phụng sự Tổ quốc và phục vụ nhân dân thì ta đoàn kết với họ\"* (từ *\"ta\"* vừa là Đảng Cộng sản Việt Nam nói riêng, vừa là mọi người dân Việt Nam nói chung).",
+    "tags": [
+      "tthcm",
+      "tthcm-ch05"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-tthcm-014",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch05",
+    "lesson_id": "lesson-tthcm-ch05-dai-doan-ket-dan-toc",
+    "term": "Lập trường nguyên tắc",
+    "definition": "đứng vững trên lập trường giai cấp công nhân, giải quyết hài hòa quan hệ giai cấp và dân tộc; không bỏ sót lực lượng nào miễn là trung thành và sẵn sàng phục vụ Tổ quốc, không phản bội quyền lợi nhân dân.",
+    "tags": [
+      "tthcm",
+      "tthcm-ch05"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-tthcm-015",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch05",
+    "lesson_id": "lesson-tthcm-ch05-dai-doan-ket-dan-toc",
+    "term": "Lực lượng nền tảng",
+    "definition": "**liên minh công nhân – nông dân – trí thức** (đại đa số nhân dân lao động).",
+    "tags": [
+      "tthcm",
+      "tthcm-ch05"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-tthcm-016",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch05",
+    "lesson_id": "lesson-tthcm-ch05-dai-doan-ket-dan-toc",
+    "term": "Ý nghĩa của nền tảng",
+    "definition": "nền tảng càng vững chắc thì khối đại đoàn kết càng có thể mở rộng; không thế lực nào làm suy yếu được.",
+    "tags": [
+      "tthcm",
+      "tthcm-ch05"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-tthcm-017",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch05",
+    "lesson_id": "lesson-tthcm-ch05-dai-doan-ket-dan-toc",
+    "term": "Yếu tố \"hạt nhân\"",
+    "definition": "đặc biệt chú trọng **sự đoàn kết và thống nhất trong Đảng**, vì đó là điều kiện cho sự đoàn kết ngoài xã hội.",
+    "tags": [
+      "tthcm",
+      "tthcm-ch05"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-tthcm-018",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch05",
+    "lesson_id": "lesson-tthcm-ch05-dai-doan-ket-dan-toc",
+    "term": "Vị trí & mục tiêu",
+    "definition": "Đại đoàn kết là mục tiêu, nhiệm vụ hàng đầu của Đảng → vận động quần chúng để thu hút, đoàn kết mọi người, tạo động lực phát triển kinh tế – xã hội, văn hóa.",
+    "tags": [
+      "tthcm",
+      "tthcm-ch05"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-tthcm-019",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch05",
+    "lesson_id": "lesson-tthcm-ch05-dai-doan-ket-dan-toc",
+    "term": "Nội dung",
+    "definition": "Giáo dục, tuyên truyền, hướng dẫn, giúp đỡ nhân dân thực hiện chủ trương Đảng, chính sách pháp luật Nhà nước; giúp dân hiểu quyền lợi, trách nhiệm, nghĩa vụ để tự giác cống hiến (*\"cần phải chịu khó tìm đủ cách giải thích cho họ hiểu rằng: những việc đó là vì ích lợi của họ mà phải làm\"*).",
+    "tags": [
+      "tthcm",
+      "tthcm-ch05"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-tthcm-020",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch05",
+    "lesson_id": "lesson-tthcm-ch05-dai-doan-ket-dan-toc",
+    "term": "Yêu cầu phương pháp",
+    "definition": "Phù hợp tâm tư, nguyện vọng nhân dân; xuất phát từ thực tế trình độ dân trí, văn hóa (nghĩa rộng và hẹp), phong tục tập quán từng địa phương, đối tượng.",
+    "tags": [
+      "tthcm",
+      "tthcm-ch05"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-tthcm-021",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch05",
+    "lesson_id": "lesson-tthcm-ch05-dai-doan-ket-dan-toc",
+    "term": "Hình thức",
+    "definition": "Công đoàn, Hội Nông dân, Đoàn Thanh niên, Hội Phụ nữ... phù hợp từng giai cấp, dân tộc, tôn giáo, lứa tuổi, giới tính, vùng miền.",
+    "tags": [
+      "tthcm",
+      "tthcm-ch05"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-tthcm-022",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch05",
+    "lesson_id": "lesson-tthcm-ch05-dai-doan-ket-dan-toc",
+    "term": "Vai trò & nhiệm vụ",
+    "definition": "Dưới sự lãnh đạo của Đảng, tuyên truyền, giáo dục, giác ngộ, động viên và tập hợp nhân dân tham gia cách mạng, bảo vệ quyền và lợi ích chính đáng → trở thành hạt nhân của khối đại đoàn kết toàn dân.",
+    "tags": [
+      "tthcm",
+      "tthcm-ch05"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-tthcm-023",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch05",
+    "lesson_id": "lesson-tthcm-ch05-dai-doan-ket-dan-toc",
+    "term": "Sức mạnh",
+    "definition": "Mặt trận càng rộng rãi, chặt chẽ, thống nhất thì khối đại đoàn kết càng mạnh mẽ, bền vững.",
+    "tags": [
+      "tthcm",
+      "tthcm-ch05"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-tthcm-024",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch05",
+    "lesson_id": "lesson-tthcm-ch05-dai-doan-ket-dan-toc",
+    "term": "Bản chất & vai trò cầu nối",
+    "definition": "Sợi dây gắn kết Đảng với nhân dân (*\"Những đoàn thể ấy là tổ chức của dân, phấn đấu cho dân, bênh vực quyền của dân, liên lạc mật thiết nhân dân với Chính phủ\"*).",
+    "tags": [
+      "tthcm",
+      "tthcm-ch05"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-tthcm-025",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch05",
+    "lesson_id": "lesson-tthcm-ch05-dai-doan-ket-dan-toc",
+    "term": "Chiến lược & phạm vi",
+    "definition": "*\"Đoàn kết, đoàn kết, đại đoàn kết – Thành công, thành công, đại thành công\"*; đoàn kết các đảng phái, đoàn thể, nhân sĩ, các dân tộc anh em, đồng bào lương và tôn giáo trong **Mặt trận Tổ quốc Việt Nam**, hợp tác lâu dài, giúp nhau cùng tiến bộ.",
+    "tags": [
+      "tthcm",
+      "tthcm-ch05"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-tthcm-026",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch06",
+    "lesson_id": "lesson-tthcm-ch06-dao-duc-va-van-hoa",
+    "term": "Vị trí",
+    "definition": "Phẩm chất đạo đức bao trùm, quan trọng nhất, chi phối các phẩm chất khác.",
+    "tags": [
+      "tthcm",
+      "tthcm-ch06"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-tthcm-027",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch06",
+    "lesson_id": "lesson-tthcm-ch06-dao-duc-va-van-hoa",
+    "term": "Kế thừa & đổi mới",
+    "definition": "Chuyển hóa đạo đức phong kiến *\"Trung với vua, hiếu với cha mẹ\"* → **\"Trung với nước, hiếu với dân\"**.",
+    "tags": [
+      "tthcm",
+      "tthcm-ch06"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-tthcm-028",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch06",
+    "lesson_id": "lesson-tthcm-ch06-dao-duc-va-van-hoa",
+    "term": "Trung với nước",
+    "definition": "yêu nước, trung thành tuyệt đối với sự nghiệp dựng nước và giữ nước, suốt đời phấn đấu cho Đảng, cách mạng, làm *\"dân giàu, nước mạnh\"*.",
+    "tags": [
+      "tthcm",
+      "tthcm-ch06"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-tthcm-029",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch06",
+    "lesson_id": "lesson-tthcm-ch06-dao-duc-va-van-hoa",
+    "term": "Hiếu với dân",
+    "definition": "thương dân, tin dân, thân dân, học hỏi dân, lấy trí tuệ ở dân, kính trọng dân, lấy dân làm gốc; hết lòng phục vụ nhân dân, tôn trọng quyền làm chủ, không lên mặt *\"quan cách mạng\"*.",
+    "tags": [
+      "tthcm",
+      "tthcm-ch06"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-tthcm-030",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch06",
+    "lesson_id": "lesson-tthcm-ch06-dao-duc-va-van-hoa",
+    "term": "Mối quan hệ",
+    "definition": "4 đức Cần – Kiệm – Liêm – Chính gắn bó chặt chẽ như bốn mùa của trời, bốn phương của đất (*\"Thiếu một đức, thì không thành người\"*). Cán bộ, đảng viên phải thực hành trước để làm kiểu mẫu.",
+    "tags": [
+      "tthcm",
+      "tthcm-ch06"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-tthcm-031",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch06",
+    "lesson_id": "lesson-tthcm-ch06-dao-duc-va-van-hoa",
+    "term": "Cơ sở",
+    "definition": "truyền thống nhân nghĩa dân tộc + chủ nghĩa nhân đạo cộng sản + tinh thần nhân văn nhân loại.",
+    "tags": [
+      "tthcm",
+      "tthcm-ch06"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-tthcm-032",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch06",
+    "lesson_id": "lesson-tthcm-ch06-dao-duc-va-van-hoa",
+    "term": "Nội hàm",
+    "definition": "tình cảm nhân ái sâu sắc, trước hết dành cho người nghèo khổ, bị áp bức bóc lột, không phân biệt màu da, dân tộc; xây dựng trên lập trường giai cấp công nhân; thể hiện bằng hành động thiết thực hằng ngày.",
+    "tags": [
+      "tthcm",
+      "tthcm-ch06"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-tthcm-033",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch06",
+    "lesson_id": "lesson-tthcm-ch06-dao-duc-va-van-hoa",
+    "term": "Thái độ",
+    "definition": "nghiêm khắc với mình nhưng rộng rãi, độ lượng, vị tha với người khác; nâng đỡ cả người nhất thời lầm lạc (*không \"dĩ hòa vi quý\", không hạ thấp hay vùi dập con người*).",
+    "tags": [
+      "tthcm",
+      "tthcm-ch06"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-tthcm-034",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch06",
+    "lesson_id": "lesson-tthcm-ch06-dao-duc-va-van-hoa",
+    "term": "Ý nghĩa",
+    "definition": "Quan niệm **duy nhất** của Người về văn hóa theo nghĩa rộng. Từ sau Cách mạng Tháng Tám 1945, Hồ Chí Minh bàn về văn hóa chủ yếu theo **nghĩa hẹp** (đời sống tinh thần xã hội, kiến trúc thượng tầng).",
+    "tags": [
+      "tthcm",
+      "tthcm-ch06"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-tthcm-035",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch06",
+    "lesson_id": "lesson-tthcm-ch06-dao-duc-va-van-hoa",
+    "term": "Yêu cầu giữ gìn bản sắc",
+    "definition": "Trân trọng, phát huy cốt cách văn hóa dân tộc (*\"Dân ta phải biết sử ta...\"*, *\"Càng thấm nhuần chủ nghĩa Mác – Lênin càng phải coi trọng những truyền thống tốt đẹp của cha ông\"*); tẩy trừ di hại thuộc địa, văn hóa nô dịch đế quốc; tôn trọng văn hóa dân tộc ít người.",
+    "tags": [
+      "tthcm",
+      "tthcm-ch06"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-tthcm-036",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch06",
+    "lesson_id": "lesson-tthcm-ch06-dao-duc-va-van-hoa",
+    "term": "Tiếp thu tinh hoa nhân loại",
+    "definition": "Mục đích làm giàu cho văn hóa Việt Nam theo tinh thần dân chủ; tiếp thu Đông – Tây – kim – cổ những gì hay, tốt nhưng tránh bắt chước máy móc.",
+    "tags": [
+      "tthcm",
+      "tthcm-ch06"
+    ],
+    "origin": "extracted_from_source"
+  },
+  {
+    "id": "concept-tthcm-037",
+    "subject_id": "tthcm",
+    "chapter_id": "tthcm-ch06",
+    "lesson_id": "lesson-tthcm-ch06-dao-duc-va-van-hoa",
+    "term": "Quan hệ biện chứng",
+    "definition": "**Lấy văn hóa dân tộc làm gốc** — đó là điều kiện, cơ sở vững chắc để tiếp thu và biến đổi (*tiếp biến*) tinh hoa văn hóa nhân loại.",
+    "tags": [
+      "tthcm",
+      "tthcm-ch06"
+    ],
+    "origin": "extracted_from_source"
+  }
+]

@@ -1,0 +1,33 @@
+{
+ "doc": "cn-photo-t05",
+ "source": "computer-networks/past-exams/đề chụp/5.jpg",
+ "questions": [
+  {
+   "id": "cn-photo-t05:b2",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "Kiểm soát tắc nghẽn TCP",
+   "type": "short",
+   "stem": "(Đề 2, 03/06/2015 – Bài 2, 3 điểm) Xem đồ thị thể hiện hoạt động của thuật toán điều khiển tắc nghẽn của giao thức TCP. Hãy trả lời các câu hỏi sau đây có kèm giải thích ngắn gọn.\na) Xác định khoảng thời gian SS (Slow Start) của kết nối TCP 1?\nb) Xác định khoảng thời gian SS (Slow Start) của kết nối TCP 2?\nc) Xác định khoảng thời gian CA (Congestion Avoidance) của kết nối TCP 1?\nd) Hãy xác định việc mất gói ở kết nối TCP 2 được phát hiện bởi Triple Duplicate ACK hay Time out?\ne) Giá trị ngưỡng ssthresh khởi tạo là bao nhiêu?\nf) Cho biết phiên bản TCP trong kết nối TCP 1 là Tahoe hay Reno?",
+   "options": [],
+   "answer": "a) khoảng 0–250 ms; b) khoảng 0–500 ms và từ khoảng 1000 ms trở đi; c) khoảng 250–650 ms và từ 700 ms trở đi; d) Time out; e) 32 segment; f) Reno",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t05",
+     "pages": [
+      1
+     ],
+     "no": "b2"
+    }
+   ],
+   "explanation": "SS: cửa sổ tăng theo hàm mũ; CA: tăng tuyến tính. Cả hai đường chuyển sang tuyến tính ở 32 → ssthresh = 32. TCP 2 rơi về 1 → time-out. TCP 1 giảm từ 40 xuống 20 (một nửa) rồi tăng tuyến tính → fast recovery của Reno.",
+   "note": "Ảnh đen trắng khó phân biệt hai nét; quy ước TCP 1 là đường tăng nhanh và giảm một nửa (phù hợp với câu f), TCP 2 là đường rơi về 1.",
+   "images": [
+    "assets/questions/cn-photo-t05_b2-1.webp"
+   ]
+  }
+ ],
+ "shared_question_refs": []
+}

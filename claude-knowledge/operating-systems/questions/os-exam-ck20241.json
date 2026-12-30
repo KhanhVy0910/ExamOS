@@ -1,0 +1,1106 @@
+{
+ "doc": "os-exam-ck20241",
+ "source": "operating-systems/past-exams/drive-download-20261229T133743Z-1-001.zip!/OS - cuối kì 20241.pdf",
+ "questions": [
+  {
+   "id": "os-exam-ck20241:tl1",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "FAT32 – giải mã bảng FAT và bản ghi file",
+   "type": "short",
+   "stem": "(1,5 điểm) Xét một phân vùng sử dụng hệ thống file FAT32. Giả sử 32 phần tử đầu của bảng FAT (viết theo hệ Hexa, chỉ viết 2 chữ số cuối cùng, các chữ còn lại đều là 0) cho ở bảng sau\n| | 00 | 01 | 02 | 03 | 04 | 05 | 06 | 07 | 08 | 09 | 0A | 0B | 0C | 0D | 0E | 0F |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| 0 | – | – | 03 | -1 | 00 | 07 | 0D | 0B | 09 | -1 | 00 | 0F | -1 | -1 | 13 | 18 |\n| 1 | 12 | 1E | 1D | 19 | 00 | 00 | 10 | 06 | 0C | -1 | 0E | 1F | 00 | 1A | 1B | -1 |\nMột bản ghi file trong ROOT có giá trị như sau.\n52 45 41 44 4D 42 52 20 43 20 20 21 00 02 A2 49\nBF 48 BF 48 00 00 F0 05 A9 46 16 00 2E 15 00 00\nHãy cho biết các thông tin sau\n- File ứng với bản ghi file nói trên có thuộc tính ẩn (Đúng/sai)?\n- Ngày tạo file (Ngày/tháng/năm)?\n- Trong số 30 Cluster đầu tiên của phân vùng, những cluster nào còn tự do?\n- Danh sách các cluster mà file sử dụng.",
+   "options": [],
+   "answer": "Thuộc tính ẩn: Sai. Ngày tạo: 31/05/2016. Cluster tự do: 04, 0A, 14, 15, 1C (hexa). File dùng các cluster 16 → 10 → 12 → 1D → 1A → 0E → 13 → 19 (hexa).",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-ck20241",
+     "pages": [
+      3
+     ],
+     "no": "tl1"
+    }
+   ],
+   "explanation": "Byte thuộc tính (offset 0Bh) = 21h = 0010 0001: chỉ đọc + lưu trữ, bit ẩn (02h) bằng 0. Ngày tạo ở offset 10h = BF 48 → 48BFh = 0100100 0101 11111: năm 1980+36 = 2016, tháng 5, ngày 31. Phần tử FAT bằng 00 là cluster tự do. Cluster đầu: phần cao (14h) = 0000, phần thấp (1Ah) = 0016h; lần theo bảng FAT đến phần tử -1."
+  },
+  {
+   "id": "os-exam-ck20241:tl2",
+   "subject": "operating-systems",
+   "chapter": 3,
+   "topic": "Đèn báo – điều độ thứ tự thực hiện",
+   "type": "short",
+   "stem": "(1,0 điểm) Cho 3 tiến trình (hoặc luồng) P1, P2, P3 thực hiện song song như bên dưới. P1 thực hiện các công việc A1 và A2; P2 thực hiện các công việc B1 và B2; P3 thực hiện các công việc C1 và C2. Hãy sử dụng 2 đèn báo S1, S2 và đặt các thủ tục P() và V() trên các đèn báo S1 và S2, tại các vị trí phù hợp sao cho thỏa mãn đồng thời các điều kiện sau:\n- A2 luôn thực hiện sau B1 và C1\n- C2 luôn thực hiện sau A2 và B2\nKhởi tạo các đèn báo, đặt các câu lệnh P(S), V(S) vào đúng vị trí và giải thích ngắn gọn.",
+   "options": [],
+   "answer": "S1 = 0, S2 = 0. P1: A1; P(S1); P(S1); A2; V(S2). P2: B1; V(S1); B2; V(S2). P3: C1; V(S1); P(S2); P(S2); C2.",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-ck20241",
+     "pages": [
+      1
+     ],
+     "no": "tl2"
+    }
+   ],
+   "explanation": "P1 phải qua hai lần P(S1) nên chỉ chạy A2 khi cả B1 và C1 đã V(S1). P3 phải qua hai lần P(S2) nên chỉ chạy C2 khi cả A2 và B2 đã V(S2)."
+  },
+  {
+   "id": "os-exam-ck20241:buddy",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Phân chương động – Buddy",
+   "type": "short",
+   "stem": "Giả thiết hệ thống có bộ nhớ kích thước 256K và được quản lý theo phương pháp phân chương động với thuật toán cung cấp nhớ Buddy allocation. Hãy cho biết tổng phí tổn bộ nhớ gây ra do hiện tượng phân đoạn trong là bao nhiêu sau khi chuỗi yêu cầu bộ nhớ 14, 26K, 9K và 44K được đáp ứng\nLưu ý: Chỉ ghi giá trị, không ghi đơn vị. Ví dụ ghi 100, không ghi 100K",
+   "options": [],
+   "answer": "35",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-ck20241",
+     "pages": [
+      2,
+      19
+     ],
+     "no": "buddy"
+    }
+   ],
+   "explanation": "Mỗi yêu cầu được cấp khối 2^k nhỏ nhất đủ chứa: 14→16 (dư 2), 26→32 (dư 6), 9→16 (dư 7), 44→64 (dư 20). Tổng 2+6+7+20 = 35."
+  },
+  {
+   "id": "os-exam-ck20241:91b56e",
+   "subject": "operating-systems",
+   "chapter": 3,
+   "topic": "Đèn báo – giá trị biến",
+   "type": "multiple",
+   "stem": "Cho 3 tiến trình (hoặc luồng) P1, P2, P3 thực hiện song song như bên dưới. Giả thiết rằng S1, S2, S3 là các biến Semaphores được khởi tạo giá trị bằng 0. Các biến a, b kiểu nguyên và có giá trị ban đầu là: a = 2, b = 3\nP1: P(S1); a = a + b; a = a * 2; V(S3)\nP2: P(S2); P(S3); b = b * a\nP3: b = b + a; V(S1); b = b * 2; V(S2)\n(Các) giá trị có thể của các biến a, b khi cả 3 tiến trình/luồng cùng kết thúc là",
+   "options": [
+    {
+     "key": "A",
+     "text": "a = 14 và b = 140"
+    },
+    {
+     "key": "B",
+     "text": "a = 24 và b = 240"
+    },
+    {
+     "key": "C",
+     "text": "a = 10 và b = 80"
+    },
+    {
+     "key": "D",
+     "text": "a = 24 và b = 480"
+    },
+    {
+     "key": "E",
+     "text": "a = 24 và b = 140"
+    }
+   ],
+   "answer": [
+    "A",
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-ck20241",
+     "pages": [
+      4
+     ],
+     "no": "91b56e"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      16,
+      18
+     ],
+     "no": "D3-TL2"
+    }
+   ]
+  },
+  {
+   "id": "os-exam-ck20241:33e5ef",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Cấu trúc chương trình",
+   "type": "single",
+   "stem": "Hiệu quả sử dụng chương trình không tăng khi tăng kích thước của bộ nhớ là đặc điểm của cấu trúc chương trình nào dưới đây?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cấu trúc phân trang"
+    },
+    {
+     "key": "B",
+     "text": "Cấu trúc Overlay"
+    },
+    {
+     "key": "C",
+     "text": "Cấu trúc tuyến tính"
+    },
+    {
+     "key": "D",
+     "text": "Cấu trúc nạp động"
+    },
+    {
+     "key": "E",
+     "text": "Cấu trúc phân đoạn"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-ck20241",
+     "pages": [
+      4,
+      11,
+      16
+     ],
+     "no": "33e5ef"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      1,
+      7
+     ],
+     "no": "D1-09"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      6
+     ],
+     "no": "D2-21"
+    }
+   ],
+   "note": "Xuất hiện với hai mã #33e5ef và #cf833e."
+  },
+  {
+   "id": "os-exam-ck20241:cpusched",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Bộ điều phối",
+   "type": "single",
+   "stem": "Phát biểu nào dưới đây là đúng về bộ điều phối CPU (CPU-Scheduler)",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lựa chọn tiến trình trong Job queue"
+    },
+    {
+     "key": "B",
+     "text": "Cần đảm bảo tỷ lệ hợp lý giữa các I/O-bound Process và CPU-Bound Process"
+    },
+    {
+     "key": "C",
+     "text": "Được thực hiện không thường xuyên"
+    },
+    {
+     "key": "D",
+     "text": "Quyết định số tiến trình tồn tại đồng thời trong bộ nhớ"
+    },
+    {
+     "key": "E",
+     "text": "Yêu cầu tốc độ thực hiện nhanh"
+    }
+   ],
+   "answer": [
+    "E"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-ck20241",
+     "pages": [
+      6
+     ],
+     "no": "cpusched"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      1,
+      7
+     ],
+     "no": "D1-08"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      6
+     ],
+     "no": "D2-22"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      11
+     ],
+     "no": "D3-05"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      17
+     ],
+     "no": "D4-08"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      27
+     ],
+     "no": "T-23"
+    }
+   ]
+  },
+  {
+   "id": "os-exam-ck20241:0bbcae",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "FAT – Boot sector",
+   "type": "single",
+   "stem": "16 Byte đầu tiên trong Bootsector của một đĩa có giá trị như sau\nEB 58 90 4D 53 44 4F 53 35 2E 30 00 02 10 24 03\nHãy cho biết hệ thống file trên đĩa là",
+   "options": [
+    {
+     "key": "A",
+     "text": "FAT16"
+    },
+    {
+     "key": "B",
+     "text": "FAT64"
+    },
+    {
+     "key": "C",
+     "text": "FAT32"
+    },
+    {
+     "key": "D",
+     "text": "NTFS"
+    },
+    {
+     "key": "E",
+     "text": "FAT12"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-ck20241",
+     "pages": [
+      6
+     ],
+     "no": "0bbcae"
+    }
+   ],
+   "note": "Phương án B bị con trỏ chuột che trong ảnh gốc, chỉ đọc được \"F…4\"; \"FAT64\" là phỏng đoán."
+  },
+  {
+   "id": "os-exam-ck20241:9e188",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Thao tác file",
+   "type": "single",
+   "stem": "Thao tác cơ bản Ghi file (WriteFile) KHÔNG thực hiện công việc nào dưới đây",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tìm vị trí của File trên thiết bị lưu trữ"
+    },
+    {
+     "key": "B",
+     "text": "Cập nhật vị trí con trỏ file sau khi ghi dữ liệu"
+    },
+    {
+     "key": "C",
+     "text": "Ghi thuộc tính của file vào Bản ghi file"
+    },
+    {
+     "key": "D",
+     "text": "Ghi dữ liệu vào vùng không gian lưu trữ của file"
+    },
+    {
+     "key": "E",
+     "text": "Duyệt thư mục file"
+    }
+   ],
+   "answer": [
+    "E"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-ck20241",
+     "pages": [
+      6
+     ],
+     "no": "9e188"
+    }
+   ]
+  },
+  {
+   "id": "os-exam-ck20241:6f54c4",
+   "subject": "operating-systems",
+   "chapter": 3,
+   "topic": "Điều kiện của giải thuật điều độ",
+   "type": "multiple",
+   "stem": "Giải thuật điều độ nào dưới đây KHÔNG đảm bảo tất cả các điều kiện của một thuật toán điều độ tiến trình qua chỗ hẹp",
+   "options": [
+    {
+     "key": "A",
+     "text": "Kỹ thuật đèn báo"
+    },
+    {
+     "key": "B",
+     "text": "Phương pháp khóa trong"
+    },
+    {
+     "key": "C",
+     "text": "Thuật toán Kiểm tra và xác lập mở rộng"
+    },
+    {
+     "key": "D",
+     "text": "Thuật toán Test And Set"
+    },
+    {
+     "key": "E",
+     "text": "Thuật toán Dekker"
+    }
+   ],
+   "answer": [
+    "B",
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-ck20241",
+     "pages": [
+      7,
+      8
+     ],
+     "no": "6f54c4"
+    },
+    {
+     "doc": "os-note-hai",
+     "pages": [
+      19
+     ],
+     "no": "44"
+    }
+   ],
+   "note": "Xuất hiện với hai mã #6f54c4 và #b39049."
+  },
+  {
+   "id": "os-exam-ck20241:f249ad",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Thuật toán đổi trang",
+   "type": "single",
+   "stem": "Hãy chỉ ra thuật ngữ không nằm cùng nhóm với các thuật ngữ còn lại",
+   "options": [
+    {
+     "key": "A",
+     "text": "FIFO"
+    },
+    {
+     "key": "B",
+     "text": "LFU"
+    },
+    {
+     "key": "C",
+     "text": "MFU"
+    },
+    {
+     "key": "D",
+     "text": "LRU"
+    },
+    {
+     "key": "E",
+     "text": "OPT"
+    }
+   ],
+   "answer": [
+    "E"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-ck20241",
+     "pages": [
+      7
+     ],
+     "no": "f249ad"
+    }
+   ]
+  },
+  {
+   "id": "os-exam-ck20241:d891a6",
+   "subject": "operating-systems",
+   "chapter": 3,
+   "topic": "Kiểm tra và xác lập",
+   "type": "multiple",
+   "stem": "Phương pháp \"kiểm tra và xác lập\" còn tồn tại vấn đề nào sau đây chưa giải quyết được?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tính tiến triển"
+    },
+    {
+     "key": "B",
+     "text": "Chờ đợi tích cực"
+    },
+    {
+     "key": "C",
+     "text": "Tính loại trừ lẫn nhau"
+    },
+    {
+     "key": "D",
+     "text": "Chờ đợi hữu hạn"
+    }
+   ],
+   "answer": [
+    "B",
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-ck20241",
+     "pages": [
+      9
+     ],
+     "no": "d891a6"
+    }
+   ]
+  },
+  {
+   "id": "os-exam-ck20241:68a804",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Luồng",
+   "type": "single",
+   "stem": "Hãy chỉ ra phát biểu KHÔNG chính xác về luồng (thread) trong hệ điều hành",
+   "options": [
+    {
+     "key": "A",
+     "text": "Các luồng trong một tiến trình chia sẻ nhau không gian ngăn xếp của tiến trình"
+    },
+    {
+     "key": "B",
+     "text": "Các luồng trong một tiến trình dùng chung không gian địa chỉ."
+    },
+    {
+     "key": "C",
+     "text": "Mô hình lập trình đa luồng cho phép tăng tính đáp ứng của hệ thống."
+    },
+    {
+     "key": "D",
+     "text": "Trên hệ thống đơn vi xử lý, thực chất các luồng trong một tiến trình thực hiện tuần tự"
+    },
+    {
+     "key": "E",
+     "text": "Mỗi một tiến trình luôn phải tồn tại ít nhất một luồng thực thi."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-ck20241",
+     "pages": [
+      10
+     ],
+     "no": "68a804"
+    }
+   ]
+  },
+  {
+   "id": "os-exam-ck20241:0a5d59",
+   "subject": "operating-systems",
+   "chapter": 6,
+   "topic": "Vùng đệm",
+   "type": "multiple",
+   "stem": "Đặc trưng nào dưới đây thuộc về vùng đệm (Buffer) gắn với file",
+   "options": [
+    {
+     "key": "A",
+     "text": "Không phải tạo/ xóa vùng đệm nhiều lần"
+    },
+    {
+     "key": "B",
+     "text": "Được xây dựng riêng cho từng thiết bị"
+    },
+    {
+     "key": "C",
+     "text": "Là tài nguyên găng của hệ thống"
+    },
+    {
+     "key": "D",
+     "text": "Tồn tại trong quá trình hoạt động của hệ thống"
+    },
+    {
+     "key": "E",
+     "text": "Vùng đệm bị xóa đi khi xóa file/thiết bị"
+    }
+   ],
+   "answer": [
+    "B",
+    "E"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-ck20241",
+     "pages": [
+      10
+     ],
+     "no": "0a5d59"
+    }
+   ],
+   "note": "Bài giảng viết \"bị xóa khi đóng thiết bị\"; phương án E của đề ghi \"khi xóa file/thiết bị\". Đây là câu chọn nhiều đáp án."
+  },
+  {
+   "id": "os-exam-ck20241:981ee8",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Kết hợp phân trang – phân đoạn",
+   "type": "single",
+   "stem": "Một hệ thống được quản lý theo chiến lược kết hợp phân trang – phân đoạn với kích thước trang vật lý là 1000B (để đơn giản trong tính toán). Một chương trình gồm 5 đoạn, lần lượt có kích thước là 12234B, 7434B, 24668B, 5456B và 7910B. Biết rằng khi thực hiện chương trình, bảng quản lý đoạn và bảng quản lý trang luôn được nạp vào các trang độc lập. Hãy cho biết. Địa chỉ vật lý tương ứng với địa chỉ tương đối 4572 của đoạn số 3 là bao nhiêu nếu các phần tử bảng quản lý trang của đoạn 3 có giá trị lần lượt là 7, 4, 12, 8, 6, 9",
+   "options": [
+    {
+     "key": "A",
+     "text": "8572"
+    },
+    {
+     "key": "B",
+     "text": "Giá trị khác"
+    },
+    {
+     "key": "C",
+     "text": "6572"
+    },
+    {
+     "key": "D",
+     "text": "10028"
+    },
+    {
+     "key": "E",
+     "text": "12572"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-ck20241",
+     "pages": [
+      11
+     ],
+     "no": "981ee8"
+    }
+   ]
+  },
+  {
+   "id": "os-exam-ck20241:f899bd",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Kết hợp phân trang – phân đoạn",
+   "type": "single",
+   "stem": "Một hệ thống được quản lý theo chiến lược kết hợp phân trang – phân đoạn với kích thước trang vật lý là 1000B (để đơn giản trong tính toán). Một chương trình gồm 5 đoạn, lần lượt có kích thước là 12234B, 7434B, 24668B, 5456B và 7910B. Biết rằng khi thực hiện chương trình, bảng quản lý đoạn và bảng quản lý trang luôn được nạp vào các trang độc lập. Hãy cho biết bảng quản lý trang của đoạn 2 có bao nhiêu phần tử",
+   "options": [
+    {
+     "key": "A",
+     "text": "24"
+    },
+    {
+     "key": "B",
+     "text": "Giá trị khác"
+    },
+    {
+     "key": "C",
+     "text": "25"
+    },
+    {
+     "key": "D",
+     "text": "8"
+    },
+    {
+     "key": "E",
+     "text": "7"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-ck20241",
+     "pages": [
+      12
+     ],
+     "no": "f899bd"
+    }
+   ]
+  },
+  {
+   "id": "os-exam-ck20241:130c34",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Kết hợp phân trang – phân đoạn",
+   "type": "single",
+   "stem": "Một hệ thống được quản lý theo chiến lược kết hợp phân trang – phân đoạn với kích thước trang vật lý là 1000B (để đơn giản trong tính toán). Một chương trình gồm 5 đoạn, lần lượt có kích thước là 12234B, 7434B, 24668B, 5456B và 7910B. Biết rằng khi thực hiện chương trình, bảng quản lý đoạn và bảng quản lý trang luôn được nạp vào các trang độc lập. Nếu nạp toàn bộ chương trình khi thực hiện, cần bao nhiêu trang vật lý (kể cả các trang dành cho phần quản lý)",
+   "options": [
+    {
+     "key": "A",
+     "text": "61"
+    },
+    {
+     "key": "B",
+     "text": "Giá trị khác"
+    },
+    {
+     "key": "C",
+     "text": "65"
+    },
+    {
+     "key": "D",
+     "text": "66"
+    },
+    {
+     "key": "E",
+     "text": "60"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-ck20241",
+     "pages": [
+      17
+     ],
+     "no": "130c34"
+    }
+   ]
+  },
+  {
+   "id": "os-exam-ck20241:b6f9d4",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Tính chất của hệ điều hành",
+   "type": "multiple",
+   "stem": "Tính Tổng quát theo thời gian của hệ điều hành đòi hỏi các yêu cầu nào sau đây",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thích nghi với thay đổi trong tương lai"
+    },
+    {
+     "key": "B",
+     "text": "Nhiều mức khai thác với hiệu quả khác nhau"
+    },
+    {
+     "key": "C",
+     "text": "Không bị truy nhập bất hợp lệ"
+    },
+    {
+     "key": "D",
+     "text": "Hoạt động phải chính xác tuyệt đối"
+    },
+    {
+     "key": "E",
+     "text": "Phải được kế thừa khi nâng cấp phiên bản"
+    }
+   ],
+   "answer": [
+    "A",
+    "E"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-ck20241",
+     "pages": [
+      12
+     ],
+     "no": "b6f9d4"
+    }
+   ]
+  },
+  {
+   "id": "os-exam-ck20241:c72193",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Trạng thái tiến trình",
+   "type": "single",
+   "stem": "Một tiến trình đang thực hiện thì đưa ra một yêu cầu đọc dữ liệu từ một file bên ngoài. Khi đó tiến trình chuyển sang trạng thái:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chờ đợi"
+    },
+    {
+     "key": "B",
+     "text": "Kết thúc"
+    },
+    {
+     "key": "C",
+     "text": "Không thay đổi trạng thái"
+    },
+    {
+     "key": "D",
+     "text": "Bắt đầu"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-ck20241",
+     "pages": [
+      13
+     ],
+     "no": "c72193"
+    }
+   ],
+   "note": "Ảnh bị cắt ngay dưới phương án D, có thể còn phương án khác."
+  },
+  {
+   "id": "os-exam-ck20241:60a429",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Luồng",
+   "type": "single",
+   "stem": "Hãy chỉ ra phát biểu chính xác về luồng (thread) trong hệ điều hành",
+   "options": [
+    {
+     "key": "A",
+     "text": "Các luồng trong một tiến trình chia sẻ nhau không gian ngăn xếp của tiến trình"
+    },
+    {
+     "key": "B",
+     "text": "Các luồng trong một tiến trình có không gian địa chỉ riêng biệt"
+    },
+    {
+     "key": "C",
+     "text": "Các luồng trong một tiến trình chia sẻ mã lệnh của tiến trình"
+    },
+    {
+     "key": "D",
+     "text": "Các luồng trong một tiến trình luôn được thực hiện song song trên mọi hệ thống"
+    },
+    {
+     "key": "E",
+     "text": "Luồng có thể tồn tại độc lập bên ngoài tiến trình"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-ck20241",
+     "pages": [
+      15,
+      20
+     ],
+     "no": "60a429"
+    }
+   ]
+  },
+  {
+   "id": "os-exam-ck20241:f34ca1",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "FAT – Boot sector",
+   "type": "single",
+   "stem": "40 Byte đầu tiên trong Bootsector của một đĩa sử dụng FAT 32 có giá trị như sau\nEB 58 90 4D 53 44 4F 53 35 2E 30 00 02 10 24 03 02 00 00 00\n00 F8 00 00 3F 00 FF 00 00 08 00 00 00 E8 F3 01 6E 3E 00 00\nHãy cho biết số hiệu sector đầu tiên của vùng dữ liệu so với sector đầu tiên của phân vùng",
+   "options": [
+    {
+     "key": "A",
+     "text": "34817"
+    },
+    {
+     "key": "B",
+     "text": "32768"
+    },
+    {
+     "key": "C",
+     "text": "Giá trị khác"
+    },
+    {
+     "key": "D",
+     "text": "32769"
+    },
+    {
+     "key": "E",
+     "text": "32027"
+    },
+    {
+     "key": "F",
+     "text": "34816"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-ck20241",
+     "pages": [
+      15,
+      20
+     ],
+     "no": "f34ca1"
+    },
+    {
+     "doc": "os-quiz-hai",
+     "pages": [
+      3
+     ],
+     "no": "05"
+    },
+    {
+     "doc": "os-note-hai",
+     "pages": [
+      28
+     ],
+     "no": "75"
+    }
+   ]
+  },
+  {
+   "id": "os-exam-ck20241:fbfad0",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Phân chương động – chọn vùng trống",
+   "type": "single",
+   "stem": "Trong các chiến lược lựa chọn vùng nhớ trống, chiến lược nào lựa chọn vùng nhớ nhanh nhất khi có một yêu cầu bộ nhớ",
+   "options": [
+    {
+     "key": "A",
+     "text": "Best Fit"
+    },
+    {
+     "key": "B",
+     "text": "Next Fit"
+    },
+    {
+     "key": "C",
+     "text": "Worst Fit"
+    },
+    {
+     "key": "D",
+     "text": "Second Fit"
+    },
+    {
+     "key": "E",
+     "text": "First Fit"
+    }
+   ],
+   "answer": [
+    "E"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-ck20241",
+     "pages": [
+      16
+     ],
+     "no": "fbfad0"
+    }
+   ]
+  },
+  {
+   "id": "os-exam-ck20241:a2df0d",
+   "subject": "operating-systems",
+   "chapter": 6,
+   "topic": "Ngắt",
+   "type": "single",
+   "stem": "Khi một tiến trình thực hiện truy nhập vào một trang chưa được đưa vào trong bộ nhớ. Yêu cầu này sẽ phát sinh ra một ngắt để tiến hành nạp trang cần thiết vào bộ nhớ. Vậy đây là loại ngắt gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ngắt cứng"
+    },
+    {
+     "key": "B",
+     "text": "Ngắt ngoài"
+    },
+    {
+     "key": "C",
+     "text": "Ngắt trong"
+    },
+    {
+     "key": "D",
+     "text": "Ngắt mềm"
+    },
+    {
+     "key": "E",
+     "text": "Ngắt che được"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-ck20241",
+     "pages": [
+      16
+     ],
+     "no": "a2df0d"
+    }
+   ]
+  },
+  {
+   "id": "os-exam-ck20241:555aed",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Đa chương trình",
+   "type": "single",
+   "stem": "Chọn câu trả lời chính xác nhất: Hệ thống chuyển processor cho tiến trình khác khi một tiến trình đang ở trạng thái thực hiện yêu cầu vào ra để nhằm mục đích:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chia sẻ bộ nhớ giữa các tiến trình"
+    },
+    {
+     "key": "B",
+     "text": "Cho phép tiến trình kết thúc đúng hạn"
+    },
+    {
+     "key": "C",
+     "text": "Tăng tính đáp ứng của hệ thống"
+    },
+    {
+     "key": "D",
+     "text": "Tăng tốc độ hoạt động của thiết bị vào ra"
+    },
+    {
+     "key": "E",
+     "text": "Giảm thời gian rảnh của Processor"
+    }
+   ],
+   "answer": [
+    "E"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-ck20241",
+     "pages": [
+      18
+     ],
+     "no": "555aed"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      15
+     ],
+     "no": "D3-20"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      27
+     ],
+     "no": "T-24"
+    },
+    {
+     "doc": "os-note-hai",
+     "pages": [
+      34
+     ],
+     "no": "94"
+    }
+   ]
+  },
+  {
+   "id": "os-exam-ck20241:fa1a63",
+   "subject": "operating-systems",
+   "chapter": 3,
+   "topic": "Tài nguyên găng",
+   "type": "single",
+   "stem": "Phát biểu nào sau đây KHÔNG chính xác",
+   "options": [
+    {
+     "key": "A",
+     "text": "Biến dữ liệu có thể là tài nguyên găng"
+    },
+    {
+     "key": "B",
+     "text": "Máy in có thể là tài nguyên găng"
+    },
+    {
+     "key": "C",
+     "text": "Tập tin có thể là tài nguyên găng"
+    },
+    {
+     "key": "D",
+     "text": "Tài nguyên găng là tài nguyên có khả năng sử dụng chung vô hạn"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-ck20241",
+     "pages": [
+      18
+     ],
+     "no": "fa1a63"
+    }
+   ]
+  }
+ ],
+ "shared_question_refs": []
+}

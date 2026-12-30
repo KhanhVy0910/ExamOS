@@ -1,0 +1,76 @@
+{
+ "doc": "cn-photo-t01",
+ "source": "computer-networks/past-exams/đề chụp/1.jpg",
+ "questions": [
+  {
+   "id": "cn-photo-t01:b1a",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Kiến trúc phân tầng",
+   "type": "short",
+   "stem": "(Đề 1, 03/06/2015 – Bài 1a, 1 điểm) Giải thích khái niệm phân lớp trong mô hình OSI? Đồng thời giải thích vì sao đó là ý tưởng tốt?",
+   "options": [],
+   "answer": "Các chức năng trong mạng được phân loại và nhóm lại thành một số tầng theo chiều dọc, gọi là phân lớp. Lợi ích: đơn giản hoá hệ thống phức tạp bằng cách chia chức năng; cho phép xác định rõ nhiệm vụ của mỗi bộ phận và quan hệ giữa chúng; dễ dàng bảo trì và nâng cấp hệ thống.",
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t01",
+     "pages": [
+      1
+     ],
+     "no": "b1a"
+    }
+   ]
+  },
+  {
+   "id": "cn-photo-t01:b1b",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Kiểm soát luồng và lỗi ARQ",
+   "type": "short",
+   "stem": "(Đề 1, 03/06/2015 – Bài 1b, 2 điểm) Một tuyến truyền dẫn STM-1 (155 Mbps) kết nối Hà Nội và TP HCM (có khoảng cách tương ứng với thời gian truyền là 10 ms ở tốc độ ánh sáng). Giả thiết giao thức truyền dữ liệu ở lớp 2 trên liên kết này sử dụng kỹ thuật cửa sổ trượt với kích thước cửa sổ là 10 khung. Hỏi giao thức này cần sử dụng kích thước khung là bao nhiêu byte để liên kết có hệ số sử dụng băng thông ~100%?",
+   "options": [],
+   "answer": "38750 byte (≈ 310000 bit)",
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t01",
+     "pages": [
+      1
+     ],
+     "no": "b1b"
+    }
+   ],
+   "explanation": "RTT = 2×10 ms = 20 ms. Để dùng ~100% băng thông: (10·L)/RTT = 155 Mbps → L = 155·10⁶·0,02/10 = 310000 bit = 38750 byte. (Bổ sung: nếu tính cả thời gian phát một khung, 10·L/R ≥ RTT + L/R → L ≈ 43056 byte.)"
+  },
+  {
+   "id": "cn-photo-t01:b2a",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "TCP",
+   "type": "short",
+   "stem": "(Đề 1, 03/06/2015 – Bài 2a, 1 điểm) Hình bên là lưu đồ thiết lập kết nối TCP: bản tin 1 (máy trạm → máy chủ) có ACK=0, SYN=1, FIN=0, Seq=500. Hãy hoàn thiện các thông tin còn thiếu (ACK, SYN, FIN, Payload Length, Sequence No., Ack No.) cho các bản tin 2 và 3; biết bản tin 2 có Sequence No. = 1000.",
+   "options": [],
+   "answer": "Bản tin 2: ACK=1, SYN=1, FIN=0, Payload=0, Seq=1000, Ack=501. Bản tin 3: ACK=1, SYN=0, FIN=0, Payload=0, Seq=501, Ack=1001.",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t01",
+     "pages": [
+      1
+     ],
+     "no": "b2a"
+    }
+   ],
+   "explanation": "Bắt tay 3 bước; cờ SYN tiêu thụ một số thứ tự nên Ack = Seq nhận được + 1.",
+   "note": "Bài làm viết tay trong ảnh cn-photo-t02 điền khác và không đúng quy tắc.",
+   "images": [
+    "assets/questions/cn-photo-t01_b2a-1.webp"
+   ]
+  }
+ ],
+ "shared_question_refs": []
+}

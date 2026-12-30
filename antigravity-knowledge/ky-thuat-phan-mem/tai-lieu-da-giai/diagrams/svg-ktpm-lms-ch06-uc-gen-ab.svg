@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 125" width="340" height="125">
+  <rect width="340" height="125" fill="#ffffff" rx="6"/>
+  <defs>
+    <marker id="arrow-solid" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arrow-open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+    </marker>
+    <marker id="arrow-gen" viewBox="0 0 14 12" refX="13" refY="6" markerWidth="11" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#65a30d"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrow-navy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f296b"/>
+    </marker>
+  </defs>
+  <rect x="10" y="10" width="320" height="105" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+  <ellipse cx="85" cy="62" rx="58" ry="34" fill="#f1f5f9" stroke="#334155" stroke-width="1.8"/>
+  <text x="85" y="67" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#0f172a">A</text>
+  <ellipse cx="255" cy="62" rx="58" ry="34" fill="#f1f5f9" stroke="#334155" stroke-width="1.8"/>
+  <text x="255" y="67" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#0f172a">B</text>
+  <line x1="197" y1="62" x2="146" y2="62" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arrow-gen)"/>
+</svg>

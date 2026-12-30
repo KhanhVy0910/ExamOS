@@ -1,0 +1,336 @@
+{
+ "doc": "os-note-hai",
+ "source": "operating-systems/past-exams/drive-download-20261229T133743Z-1-001.zip!/OS - note thầy Hải.pdf",
+ "questions": [
+  {
+   "id": "os-note-hai:TL-dachuongtrinh",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Phân loại hệ điều hành",
+   "type": "short",
+   "stem": "(Tự luận) Hãy cho biết sự khác nhau cơ bản giữa hệ thống đa chương trình và hệ thống phân chia thời gian.",
+   "options": [],
+   "answer": "Đa chương trình chỉ chuyển processor khi tiến trình yêu cầu vào ra; phân chia thời gian còn chuyển sau mỗi khoảng thời gian xác định.",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-note-hai",
+     "pages": [
+      3
+     ],
+     "no": "TL-dachuongtrinh"
+    }
+   ],
+   "explanation": "Giống nhau: cho phép thực hiện nhiều chương trình đồng thời, nạp một phần mã và dữ liệu vào bộ nhớ để tiết kiệm bộ nhớ. Khác nhau: hệ đa chương trình nhằm hạn chế thời gian rảnh của processor; hệ phân chia thời gian có thời gian hoán đổi nhỏ, tạo cảm giác các chương trình chạy song song và tăng tính đáp ứng với người dùng. Bài giảng: os-lec-ch01 trang 67–68."
+  },
+  {
+   "id": "os-note-hai:TL-phandoanngoai",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Phân mảnh bộ nhớ",
+   "type": "short",
+   "stem": "(Tự luận) Thế nào là hiện tượng phân đoạn ngoài?",
+   "options": [],
+   "answer": "Vùng nhớ tự do được quản lý đầy đủ nhưng nằm rải rác nên không thể sử dụng được.",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-note-hai",
+     "pages": [
+      5
+     ],
+     "no": "TL-phandoanngoai"
+    }
+   ],
+   "explanation": "Tổng dung lượng trống có thể đủ cho một yêu cầu nhưng không có vùng liên tục nào đủ lớn. Phân biệt với phân đoạn trong: vùng nhớ đã dành cho chương trình nhưng chương trình không dùng tới. Bài giảng: os-lec-ch04 trang 127."
+  },
+  {
+   "id": "os-note-hai:20",
+   "subject": "operating-systems",
+   "chapter": 6,
+   "topic": "Vùng đệm",
+   "type": "multiple",
+   "stem": "Đặc trưng nào dưới đây KHÔNG thuộc về vùng đệm (Buffer) gắn với file.",
+   "options": [
+    {
+     "key": "A",
+     "text": "Là tài nguyên găng của hệ thống"
+    },
+    {
+     "key": "B",
+     "text": "Không phải tạo/ xóa vùng đệm nhiều lần"
+    },
+    {
+     "key": "C",
+     "text": "Được xây dựng riêng cho từng thiết bị"
+    },
+    {
+     "key": "D",
+     "text": "Vùng đệm bị xóa đi khi xóa file/thiết bị"
+    },
+    {
+     "key": "E",
+     "text": "Tồn tại trong quá trình hoạt động của hệ thống"
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "E"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-note-hai",
+     "pages": [
+      9
+     ],
+     "no": "20"
+    }
+   ],
+   "student_selected": [
+    "A",
+    "B",
+    "E"
+   ]
+  },
+  {
+   "id": "os-note-hai:TL-vungdem",
+   "subject": "operating-systems",
+   "chapter": 6,
+   "topic": "Vùng đệm",
+   "type": "short",
+   "stem": "(Tự luận) Vùng đệm là gì? Trong hệ thống có những loại vùng đệm nào? Tại sao phải đóng file đã mở trước khi kết thúc một chương trình?",
+   "options": [],
+   "answer": "Vùng đệm là vùng nhớ trung gian lưu thông tin trong các thao tác vào ra; phải đóng file để đẩy nốt dữ liệu trong vùng đệm ra thiết bị và giải phóng vùng đệm.",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-note-hai",
+     "pages": [
+      14,
+      15
+     ],
+     "no": "TL-vungdem"
+    }
+   ],
+   "explanation": "Phân loại: (1) vùng đệm vào và vùng đệm ra; (2) gắn với thiết bị và gắn với hệ thống; (3) trung chuyển, xử lý và vòng tròn. Dữ liệu ghi chỉ được đưa ra thiết bị khi vùng đệm đầy, nên nếu kết thúc mà không đóng file thì phần còn trong vùng đệm có thể mất. Đóng file cũng trả vùng đệm cho tiến trình khác. Bài giảng: os-lec19-ch05 trang 21–24."
+  },
+  {
+   "id": "os-note-hai:TL-openclose",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Thao tác với file",
+   "type": "short",
+   "stem": "(Tự luận) Hãy trình bày các thao tác cơ bản liên quan tới hệ thống file. Các thao tác Open và Close File đóng vai trò gì trong cài đặt một hệ thống file?",
+   "options": [],
+   "answer": "Các thao tác: tạo, ghi, đọc, xóa, đóng/mở, thay đổi vị trí trong file, thu gọn file. Open đưa thông tin file vào bảng file mở để không phải duyệt thư mục nhiều lần; Close loại phần tử đó khỏi bảng.",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-note-hai",
+     "pages": [
+      17
+     ],
+     "no": "TL-openclose"
+    }
+   ],
+   "explanation": "Các thao tác với file đều phải duyệt thư mục file để tìm phần tử tương ứng, gây lãng phí thời gian. Khi mở file, hệ điều hành tìm một lần rồi chép phần tử vào bảng file mở, các thao tác sau chỉ tra bảng này. Khi không dùng nữa phải đóng file để giải phóng phần tử. Bài giảng: os-lec-ch05 trang 27–51."
+  },
+  {
+   "id": "os-note-hai:46",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Thay thế trang",
+   "type": "single",
+   "stem": "Một chương trình theo chiến lược phân trang có các yêu cầu truy cập trang như sau: 1, 2, 3, 4, 2, 5, 4, 1, 3, 5, 3, 2, 3, 2. Hãy cho biết hệ thống có bao nhiêu lần gặp lỗi trang khi sử dụng Thuật toán FIFO với 3 trang vật lý",
+   "options": [
+    {
+     "key": "A",
+     "text": "Không có câu trả lời đúng"
+    },
+    {
+     "key": "B",
+     "text": "7"
+    },
+    {
+     "key": "C",
+     "text": "5"
+    },
+    {
+     "key": "D",
+     "text": "6"
+    },
+    {
+     "key": "E",
+     "text": "8"
+    }
+   ],
+   "answer": [
+    "E"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-note-hai",
+     "pages": [
+      20
+     ],
+     "no": "46"
+    }
+   ],
+   "student_selected": [
+    "E"
+   ]
+  },
+  {
+   "id": "os-note-hai:TL-context",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Chuyển ngữ cảnh",
+   "type": "short",
+   "stem": "(Tự luận) Giả sử có 3 tiến trình sử dụng nhiều CPU, với các yêu cầu lần lượt là 10, 20 và 30 đơn vị thời gian. Thời gian xuất hiện của các tiến trình lần lượt là 0, 2 và 6. Cần bao nhiêu lần chuyển ngữ cảnh (không đếm ở điểm 0 và cuối)?",
+   "options": [],
+   "answer": "2 lần",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-note-hai",
+     "pages": [
+      25
+     ],
+     "no": "TL-context"
+    }
+   ],
+   "explanation": "Với SRTF: P1 còn 8 lúc t = 2 (< 20) và còn 4 lúc t = 6 (< 30) nên chạy hết 0–10, rồi P2 10–30, P3 30–60. Có 2 lần chuyển: P1 → P2 và P2 → P3.",
+   "note": "Nguồn chép thiếu tên thuật toán; giả thiết là SRTF như câu tương tự os-bank-ontap:182. Với FCFS hoặc SJF kết quả cũng là 2."
+  },
+  {
+   "id": "os-note-hai:68",
+   "subject": "operating-systems",
+   "chapter": 3,
+   "topic": "Thuật toán Banker",
+   "type": "short",
+   "stem": "(Tự luận) Xét hệ thống gồm 5 tiến trình P1, P2, P3, P4, P5 và 3 tài nguyên R0, R1, R2. R0 có 10 đơn vị, R1 có 5 đơn vị, R2 có 7 đơn vị. Lượng tài nguyên yêu cầu lớn nhất (MAX) và đã cấp (ALLOCATION):\n| | MAX R0 R1 R2 | ALLOCATION R0 R1 R2 |\n|---|---|---|\n| P1 | 7 5 3 | 0 1 0 |\n| P2 | 3 2 2 | 2 0 0 |\n| P3 | 9 0 2 | 3 0 2 |\n| P4 | 2 2 2 | 2 1 1 |\n| P5 | 4 3 3 | 0 0 1 |\nTiến trình P2 yêu cầu thêm 1 đơn vị R0 và 2 đơn vị R2. Hệ thống có an toàn không? Đưa ra chuỗi an toàn.",
+   "options": [],
+   "answer": "An toàn, chuỗi P2, P4, P5, P1, P3",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-note-hai",
+     "pages": [
+      26,
+      27
+     ],
+     "no": "68"
+    }
+   ],
+   "explanation": "Đã cấp (7,2,4) nên còn (3,3,3). Sau khi cấp cho P2 thêm (1,0,2): còn (2,3,1), Need(P2) = (0,2,0). Need khác: P1 (7,4,3), P3 (6,0,0), P4 (0,1,1), P5 (4,3,2). P2 chạy → (5,3,3); P4 → (7,4,4); P5 → (7,4,5); P1 → (7,5,5); P3 → (10,5,7). Mọi tiến trình hoàn thành nên an toàn.",
+   "note": "Nguồn ghi \"tiến trình P1 yêu cầu\" (đánh số P0–P4), trong bảng P1–P5 đó là P2 vì yêu cầu chỉ vừa với Need của P2; đã chỉnh theo bảng."
+  },
+  {
+   "id": "os-note-hai:99",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Trường ngày tháng trong FAT",
+   "type": "short",
+   "stem": "Trường ngày tạo file trong phần tử ROOT có hai byte 47 4A (đọc theo thứ tự lưu, giá trị 4A47h). Hãy cho biết ngày tạo file.",
+   "options": [],
+   "answer": "07/02/2017",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-note-hai",
+     "pages": [
+      36
+     ],
+     "no": "99"
+    }
+   ],
+   "explanation": "4A47h = 0100101 0010 00111. Năm = 1980 + 37 = 2017; tháng = 2; ngày = 7. Bài giảng: os-lec-ch05 trang 210, 220.",
+   "note": "Nguồn ghi \"474A → 4A47\"."
+  },
+  {
+   "id": "os-note-hai:TL-bkos",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Tính chất cơ bản của hệ điều hành",
+   "type": "short",
+   "stem": "Giả thiết anh/chị nằm trong nhóm xây dựng hệ điều hành BKOS, hệ điều hành đã được đưa vào sử dụng tới phiên bản 2.0. Để nâng cấp lên phiên bản 3.0, một thành viên của nhóm đề nghị thêm vào mọi lời gọi hệ thống một tham số để chứa mã trả về của dịch vụ. (Hiện tại, hệ thống đang sử dụng mã trả về với giá trị -1 khi gặp lỗi, 0 khi thành công.) Với phương pháp thêm tham số này, sử dụng lời gọi hệ thống sẽ linh hoạt hơn. Tuy nhiên nhiều thành viên trong nhóm đã phản đối ý kiến này.\na. Dựa trên các tính chất của hệ điều hành, hãy cho biết tại sao ý kiến này bị phản đối?\nb. Nếu vẫn muốn áp dụng sáng kiến trên, cần thực hiện như thế nào? Hệ quả (nếu có)?",
+   "options": [],
+   "answer": "a) Vi phạm tính kế thừa (tổng quát theo thời gian). b) Giữ lời gọi cũ, thêm lời gọi mới và hướng dẫn chuyển đổi; hệ quả là hệ điều hành cồng kềnh hơn.",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-note-hai",
+     "pages": [
+      36,
+      37
+     ],
+     "no": "TL-bkos"
+    }
+   ],
+   "explanation": "a) Ứng dụng đang dùng lời gọi hệ thống của bản 2.0 sẽ không chạy được trên bản 3.0 và buộc phải nâng cấp theo. b) Thông báo và hướng dẫn người dùng cách để chương trình trên bản 2.0 vẫn chạy được trên bản 3.0; giữ cái cũ, thêm cái mới. Bài giảng: os-lec-ch01 trang 80."
+  },
+  {
+   "id": "os-note-hai:TL-dothi",
+   "subject": "operating-systems",
+   "chapter": 3,
+   "topic": "Đồ thị cung cấp tài nguyên",
+   "type": "short",
+   "stem": "Cho một đồ thị cung cấp tài nguyên như hình vẽ.\na. Hãy mô tả trạng thái hiện tại của hệ thống (bao nhiêu tiến trình, tài nguyên, tiến trình nào đang sử dụng tài nguyên nào).\nb. Hãy cho biết hệ thống có đang ở trong tình trạng bế tắc hay không?\nc. Nếu tiến trình P1 giải phóng tài nguyên R3 và hệ thống cung cấp tài nguyên R3 cho P4. Hệ thống có an toàn không? Giải thích.",
+   "options": [],
+   "answer": "b) Không bế tắc; c) An toàn, ví dụ dãy P1, P3, P4, P2",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-note-hai",
+     "pages": [
+      37
+     ],
+     "no": "TL-dothi"
+    }
+   ],
+   "images": [
+    "assets/questions/os-note-hai_TL-dothi-1.webp"
+   ],
+   "explanation": "a) 4 tiến trình P1–P4, 5 kiểu tài nguyên: R1, R2, R4, R5 có 1 đơn vị, R3 có 3 đơn vị. P1 giữ R1, R2, R3; P2 giữ R3; P3 giữ R3, R4; P4 giữ R5. Yêu cầu: P2 cần R2, R5; P3 cần R1; P4 cần R3, R4. b) P1 không yêu cầu gì nên kết thúc và trả R1, R2, R3; P3 nhận R1 rồi kết thúc, trả R4; P4 nhận R3, R4 rồi kết thúc, trả R5; P2 nhận R2, R5. Không bế tắc. c) Sau khi R3 chuyển từ P1 sang P4, P1 vẫn kết thúc được, tiếp theo P3 nhận R1, P4 nhận R4, P2 nhận R2, R5 nên hệ thống an toàn."
+  }
+ ],
+ "shared_question_refs": [
+  "os-exam-ck20241:6f54c4",
+  "os-exam-gk-hai:D1-16",
+  "os-exam-gk-hai:T-29",
+  "os-exam-ck20221:busywait",
+  "os-quiz-hai:07",
+  "os-quiz-hai:03",
+  "os-exam-ck20241:f34ca1",
+  "os-quiz-hai:06",
+  "os-exam-gk-hai:T-11",
+  "os-exam-gk-hai:D1-13",
+  "os-exam-gk-hai:T-21",
+  "os-exam-gk-hai:T-45",
+  "os-exam-gk-hai:D1-06",
+  "os-exam-gk-hai:D1-05",
+  "os-exam-gk-hai:T-17",
+  "os-exam-gk-hai:T-26",
+  "os-exam-ck20221:deadlock",
+  "os-exam-gk-hai:T-42",
+  "os-exam-ck20221:thread",
+  "os-exam-gk-hai:D1-07",
+  "os-exam-gk-hai:D1-14",
+  "os-exam-ck20241:555aed",
+  "os-exam-thu20202:21"
+ ]
+}

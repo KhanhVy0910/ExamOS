@@ -1,0 +1,1370 @@
+[
+ {
+  "id": "concept-cn-ch01-01",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "term": "Mạng máy tính",
+  "definition": "Tập hợp máy tính kết nối với nhau bằng đường truyền theo một kiến trúc mạng",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     11
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch01-02",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "term": "Topology (hình trạng mạng)",
+  "definition": "Cách các nút mạng được nối với nhau, gồm hình trạng vật lý và logic",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     14
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch01-03",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "term": "Giao thức (protocol)",
+  "definition": "Quy tắc trao đổi dữ liệu giữa các thực thể đồng cấp",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     14
+    ]
+   },
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     96
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch01-04",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "term": "Chuyển mạch kênh (circuit switching)",
+  "definition": "Cấp tài nguyên đường truyền dành riêng cho từng kết nối trước khi truyền",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     54
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch01-05",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "term": "Chuyển mạch gói (packet switching)",
+  "definition": "Chia dữ liệu thành gói, chuyển tiếp độc lập dựa trên header, dùng chung tài nguyên",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     63,
+     65
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch01-06",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "term": "Store-and-forward",
+  "definition": "Nút trung gian phải nhận đủ gói tin rồi mới chuyển tiếp",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     66
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch01-07",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "term": "Thông lượng (throughput)",
+  "definition": "Tốc độ truyền tin thực tế qua một điểm trong mạng",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     76
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch01-08",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "term": "Nút thắt cổ chai (bottleneck)",
+  "definition": "Điểm trên đường truyền làm giới hạn thông lượng toàn tuyến",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     77
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch01-09",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "term": "Trễ truyền tin (transmission delay)",
+  "definition": "Thời gian đẩy hết gói tin lên đường truyền, L/R",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     79
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch01-10",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "term": "Trễ lan truyền (propagation delay)",
+  "definition": "Thời gian tín hiệu đi hết độ dài đường truyền, d/s",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     79
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch01-11",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "term": "RTT",
+  "definition": "Thời gian trễ khứ hồi giữa hai nút",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     83
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch01-12",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "term": "MTU",
+  "definition": "Kích thước tối đa của gói tin truyền được trên một đường truyền",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     84
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch01-13",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "term": "SAP (điểm truy cập dịch vụ)",
+  "definition": "Nơi tầng trên sử dụng dịch vụ tầng dưới cung cấp, không cần biết cách thực hiện",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     90
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch01-14",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "term": "PDU",
+  "definition": "Đơn vị dữ liệu của một tầng, gồm header và payload",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     92
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch01-15",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "term": "Đóng gói (encapsulation)",
+  "definition": "Bên gửi thêm header của tầng hiện tại vào dữ liệu nhận từ tầng trên",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     93
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch02-01",
+  "subject": "computer-networks",
+  "chapter": 2,
+  "term": "Song công (full duplex)",
+  "definition": "Truyền hai chiều tại cùng một thời điểm",
+  "refs": [
+   {
+    "doc": "cn-lec-ch02",
+    "pages": [
+     14
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch02-02",
+  "subject": "computer-networks",
+  "chapter": 2,
+  "term": "Bán song công (half duplex)",
+  "definition": "Truyền được hai chiều nhưng mỗi thời điểm chỉ một chiều",
+  "refs": [
+   {
+    "doc": "cn-lec-ch02",
+    "pages": [
+     14
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch02-03",
+  "subject": "computer-networks",
+  "chapter": 2,
+  "term": "DTE / DCE",
+  "definition": "Thiết bị đầu cuối dữ liệu / thiết bị cuối kênh dữ liệu trực tiếp truyền bit lên đường truyền",
+  "refs": [
+   {
+    "doc": "cn-lec-ch02",
+    "pages": [
+     16
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch02-04",
+  "subject": "computer-networks",
+  "chapter": 2,
+  "term": "Mã đường truyền (line coding)",
+  "definition": "Biến đổi bit thành dạng tín hiệu phù hợp để truyền trên đường truyền vật lý",
+  "refs": [
+   {
+    "doc": "cn-lec-ch02",
+    "pages": [
+     21
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch02-05",
+  "subject": "computer-networks",
+  "chapter": 2,
+  "term": "Mã Manchester",
+  "definition": "Mã luôn chuyển mức điện áp giữa chu kỳ bit nên tự đồng bộ và không có thành phần một chiều",
+  "refs": [
+   {
+    "doc": "cn-lec-ch02",
+    "pages": [
+     25,
+     27
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch02-06",
+  "subject": "computer-networks",
+  "chapter": 2,
+  "term": "Bipolar AMI",
+  "definition": "Mã dùng ba mức, bit 0 là mức 0, bit 1 luân phiên +V và −V",
+  "refs": [
+   {
+    "doc": "cn-lec-ch02",
+    "pages": [
+     28
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch02-07",
+  "subject": "computer-networks",
+  "chapter": 2,
+  "term": "MLT-3",
+  "definition": "Mã ba mức tuần hoàn 0, +V, 0, −V; bit 1 chuyển mức, bit 0 giữ mức",
+  "refs": [
+   {
+    "doc": "cn-lec-ch02",
+    "pages": [
+     31
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch02-08",
+  "subject": "computer-networks",
+  "chapter": 2,
+  "term": "Mã nB/mB",
+  "definition": "Thay khối n bit dữ liệu bằng khối m bit mã, m > n",
+  "refs": [
+   {
+    "doc": "cn-lec-ch02",
+    "pages": [
+     33
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch02-09",
+  "subject": "computer-networks",
+  "chapter": 2,
+  "term": "Baud",
+  "definition": "Đơn vị tốc độ tín hiệu, số đơn vị tín hiệu truyền trong một giây",
+  "refs": [
+   {
+    "doc": "cn-lec-ch02",
+    "pages": [
+     34
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch03-01",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "term": "Frame (khung tin)",
+  "definition": "Đơn vị dữ liệu của tầng liên kết dữ liệu",
+  "refs": [
+   {
+    "doc": "cn-lec-ch03",
+    "pages": [
+     5
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch03-02",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "term": "Địa chỉ MAC",
+  "definition": "Địa chỉ vật lý 48 bit gắn với cổng mạng, không phân cấp",
+  "refs": [
+   {
+    "doc": "cn-lec-ch03",
+    "pages": [
+     8
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch03-03",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "term": "CRC",
+  "definition": "Mã phát hiện lỗi lấy từ phần dư phép chia modulo 2 cho đa thức sinh",
+  "refs": [
+   {
+    "doc": "cn-lec-ch03",
+    "pages": [
+     15
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch03-04",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "term": "Checksum",
+  "definition": "Mã phát hiện lỗi bằng tổng các khối n bit rồi đảo bit",
+  "refs": [
+   {
+    "doc": "cn-lec-ch03",
+    "pages": [
+     11
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch03-05",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "term": "ALOHA phân khe (Slotted ALOHA)",
+  "definition": "ALOHA chỉ cho truyền ở đầu khe thời gian, hiệu suất tối đa 36,8%",
+  "refs": [
+   {
+    "doc": "cn-lec-ch03",
+    "pages": [
+     30
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch03-06",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "term": "CSMA/CD",
+  "definition": "Nghe trước và trong khi truyền; phát hiện đụng độ thì dừng, gửi JAM và backoff",
+  "refs": [
+   {
+    "doc": "cn-lec-ch03",
+    "pages": [
+     31,
+     33
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch03-07",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "term": "CSMA/CA",
+  "definition": "Tránh đụng độ bằng thời gian chờ ngẫu nhiên và RTS/CTS, dùng trong WiFi",
+  "refs": [
+   {
+    "doc": "cn-lec-ch03",
+    "pages": [
+     34,
+     35
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch03-08",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "term": "Trạm ẩn (hidden station)",
+  "definition": "Trạm không nghe được nhau nhưng cùng truyền tới một đích gây đụng độ",
+  "refs": [
+   {
+    "doc": "cn-lec-ch03",
+    "pages": [
+     34
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch03-09",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "term": "Token (thẻ bài)",
+  "definition": "Khung đặc biệt luân chuyển; nút giữ thẻ rỗi mới được truyền",
+  "refs": [
+   {
+    "doc": "cn-lec-ch03",
+    "pages": [
+     39
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch03-10",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "term": "Tự học (self-learning)",
+  "definition": "Switch ghi địa chỉ MAC nguồn và cổng nhận để xây dựng bảng MAC",
+  "refs": [
+   {
+    "doc": "cn-lec-ch03",
+    "pages": [
+     43
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch03-11",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "term": "VLAN",
+  "definition": "Mạng LAN ảo, nhóm các trạm vào cùng miền quảng bá logic không phụ thuộc vị trí",
+  "refs": [
+   {
+    "doc": "cn-lec-ch03",
+    "pages": [
+     59
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch03-12",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "term": "Trunk link",
+  "definition": "Liên kết mang dữ liệu của nhiều VLAN, thường nối switch với switch hoặc router",
+  "refs": [
+   {
+    "doc": "cn-lec-ch03",
+    "pages": [
+     63
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch03-13",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "term": "PON",
+  "definition": "Mạng quang thụ động, nút phân phối chỉ chia tín hiệu, không tiêu thụ điện",
+  "refs": [
+   {
+    "doc": "cn-lec-ch03",
+    "pages": [
+     72
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch04-01",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "term": "Datagram",
+  "definition": "Đơn vị dữ liệu của tầng mạng",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     4
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch04-02",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "term": "Best effort",
+  "definition": "Cố gắng chuyển tốt nhất có thể nhưng không bảo đảm tới đích",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     9
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch04-03",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "term": "CIDR",
+  "definition": "Đánh địa chỉ không phân lớp, độ dài phần mạng bất kỳ, viết dạng /n",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     17
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch04-04",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "term": "Mặt nạ mạng (netmask)",
+  "definition": "Dãy bit cho biết bao nhiêu bit đầu của địa chỉ là phần mạng",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     18
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch04-05",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "term": "Địa chỉ quảng bá",
+  "definition": "Địa chỉ có mọi bit HostID bằng 1, gửi tới tất cả máy trong mạng",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     15
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch04-06",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "term": "Địa chỉ riêng (private address)",
+  "definition": "Dải địa chỉ chỉ dùng trong mạng nội bộ, không định tuyến trên Internet",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     28
+    ]
+   },
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     52
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch04-07",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "term": "TTL",
+  "definition": "Số chặng tối đa gói tin còn được đi qua, giảm ở mỗi router",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     34
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch04-08",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "term": "Phân mảnh (fragmentation)",
+  "definition": "Chia gói IP lớn hơn MTU thành nhiều mảnh, hợp lại ở trạm đích",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     37
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch04-09",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "term": "Longest matching",
+  "definition": "Quy tắc chọn mục khớp có mặt nạ dài nhất khi tra bảng chuyển tiếp",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     46
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch04-10",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "term": "NAT",
+  "definition": "Cơ chế đổi địa chỉ IP trong gói tin khi đi qua thiết bị, thường giữa địa chỉ riêng và công cộng",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     51,
+     53
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch04-11",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "term": "PAT",
+  "definition": "Dạng NAT ánh xạ N:1, phân biệt các máy trong bằng số hiệu cổng",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     58
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch04-12",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "term": "Anycast",
+  "definition": "Địa chỉ gán cho nhóm cổng, gói tin tới nút gần nhất",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     67
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch04-13",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "term": "Hệ tự trị (AS)",
+  "definition": "Tập hợp nút mạng có cùng chính sách định tuyến, có số hiệu riêng",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     87
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch04-14",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "term": "Distance vector",
+  "definition": "Giải thuật định tuyến trao đổi vector khoảng cách với hàng xóm, dựa trên Bellman–Ford",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     92,
+     93
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch04-15",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "term": "Link state",
+  "definition": "Giải thuật mà mỗi nút biết topo toàn mạng rồi chạy Dijkstra",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     103
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch04-16",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "term": "Count-to-infinity",
+  "definition": "Hiện tượng khoảng cách tăng dần vô hạn khi một liên kết hỏng trong distance vector",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     97
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch04-17",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "term": "Path vector",
+  "definition": "Cách định tuyến của BGP, quảng bá danh sách AS trên đường đi",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     122
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch04-18",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "term": "DHCP",
+  "definition": "Giao thức tự động cấp cấu hình IP cho máy trạm",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     133
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch04-19",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "term": "ICMP",
+  "definition": "Giao thức báo lỗi và truy vấn trạng thái ở tầng mạng",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     142
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch04-20",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "term": "ARP",
+  "definition": "Giao thức tìm địa chỉ MAC khi biết địa chỉ IP trong cùng mạng",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     152
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch05-01",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "term": "Socket",
+  "definition": "Đối tượng dịch vụ mà tầng giao vận cung cấp cho tiến trình ứng dụng",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     8
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch05-02",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "term": "Dồn kênh / phân kênh (mux/demux)",
+  "definition": "Gom dữ liệu nhiều tiến trình để gửi / giao dữ liệu tới đúng socket ở bên nhận",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     9,
+     10
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch05-03",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "term": "UDP",
+  "definition": "Giao thức giao vận không liên kết, không tin cậy, header nhỏ",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     12
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch05-04",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "term": "TCP",
+  "definition": "Giao thức giao vận hướng liên kết, tin cậy, truyền theo dòng byte",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     37
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch05-05",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "term": "Stop-and-wait",
+  "definition": "Gửi một gói rồi chờ ACK mới gửi gói tiếp",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     19
+    ]
+   },
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     27
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch05-06",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "term": "Go-back-N",
+  "definition": "Cơ chế pipeline gửi lại mọi gói trong cửa sổ khi timeout",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     34
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch05-07",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "term": "Selective Repeat",
+  "definition": "Cơ chế pipeline chỉ gửi lại gói bị mất, bên nhận đệm gói sai thứ tự",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     30,
+     31
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch05-08",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "term": "ACK tích lũy",
+  "definition": "Ack# = i xác nhận đã nhận mọi byte trước i",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     54
+    ]
+   },
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     60
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch05-09",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "term": "Kiểm soát luồng (flow control)",
+  "definition": "Giới hạn lượng gửi theo Rwnd để không làm tràn bộ đệm bên nhận",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     63,
+     65
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch05-10",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "term": "Kiểm soát tắc nghẽn (congestion control)",
+  "definition": "Điều chỉnh Cwnd để không làm quá tải mạng",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     66,
+     69
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch05-11",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "term": "Slow start",
+  "definition": "Giai đoạn Cwnd bắt đầu từ 1 MSS và tăng gấp đôi sau mỗi RTT",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     68
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch05-12",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "term": "ssthresh",
+  "definition": "Ngưỡng chuyển từ slow start sang tránh tắc nghẽn",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     68
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch05-13",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "term": "Phục hồi nhanh (fast recovery)",
+  "definition": "Phát lại ngay khi nhận thêm 3 ACK trùng lặp, không đợi timeout",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     45
+    ]
+   },
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     69
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch06-01",
+  "subject": "computer-networks",
+  "chapter": 6,
+  "term": "Client/server",
+  "definition": "Mô hình client gửi yêu cầu, server luôn sẵn sàng đáp ứng",
+  "refs": [
+   {
+    "doc": "cn-lec-ch06",
+    "pages": [
+     8
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch06-02",
+  "subject": "computer-networks",
+  "chapter": 6,
+  "term": "P2P (ngang hàng)",
+  "definition": "Mô hình các máy vai trò ngang nhau, liên lạc trực tiếp",
+  "refs": [
+   {
+    "doc": "cn-lec-ch06",
+    "pages": [
+     11
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch06-03",
+  "subject": "computer-networks",
+  "chapter": 6,
+  "term": "Super-peer",
+  "definition": "Nút giữ chỉ mục tài nguyên trong mạng ngang hàng lai",
+  "refs": [
+   {
+    "doc": "cn-lec-ch06",
+    "pages": [
+     18
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch06-04",
+  "subject": "computer-networks",
+  "chapter": 6,
+  "term": "DNS",
+  "definition": "Hệ thống máy chủ quản lý tên miền và phân giải sang địa chỉ IP",
+  "refs": [
+   {
+    "doc": "cn-lec-ch06",
+    "pages": [
+     21
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch06-05",
+  "subject": "computer-networks",
+  "chapter": 6,
+  "term": "DNS Resolver",
+  "definition": "Máy chủ chỉ làm nhiệm vụ phân giải, chuyển tiếp truy vấn tới máy chủ khác",
+  "refs": [
+   {
+    "doc": "cn-lec-ch06",
+    "pages": [
+     26
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch06-06",
+  "subject": "computer-networks",
+  "chapter": 6,
+  "term": "Phân giải đệ quy",
+  "definition": "Máy được hỏi tự hỏi tiếp thay client và trả kết quả cuối cùng",
+  "refs": [
+   {
+    "doc": "cn-lec-ch06",
+    "pages": [
+     32
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch06-07",
+  "subject": "computer-networks",
+  "chapter": 6,
+  "term": "Phân giải tương tác (lặp)",
+  "definition": "Máy được hỏi trả về địa chỉ của máy cần hỏi tiếp",
+  "refs": [
+   {
+    "doc": "cn-lec-ch06",
+    "pages": [
+     33
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch06-08",
+  "subject": "computer-networks",
+  "chapter": 6,
+  "term": "URL",
+  "definition": "Địa chỉ định vị tài nguyên và cách truy cập tài nguyên trên mạng",
+  "refs": [
+   {
+    "doc": "cn-lec-ch06",
+    "pages": [
+     36
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch06-09",
+  "subject": "computer-networks",
+  "chapter": 6,
+  "term": "Stateless",
+  "definition": "Server không ghi nhớ trạng thái giữa các yêu cầu HTTP",
+  "refs": [
+   {
+    "doc": "cn-lec-ch06",
+    "pages": [
+     49
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch06-10",
+  "subject": "computer-networks",
+  "chapter": 6,
+  "term": "Cookie",
+  "definition": "Dữ liệu trạng thái do ứng dụng Web tạo, trình duyệt lưu và gửi kèm yêu cầu sau",
+  "refs": [
+   {
+    "doc": "cn-lec-ch06",
+    "pages": [
+     51
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch06-11",
+  "subject": "computer-networks",
+  "chapter": 6,
+  "term": "Proxy server",
+  "definition": "Máy trung gian chuyển tiếp yêu cầu HTTP và lưu đệm nội dung",
+  "refs": [
+   {
+    "doc": "cn-lec-ch06",
+    "pages": [
+     60
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch06-12",
+  "subject": "computer-networks",
+  "chapter": 6,
+  "term": "CDN",
+  "definition": "Mạng phân phối bản sao nội dung tới máy chủ biên gần người dùng",
+  "refs": [
+   {
+    "doc": "cn-lec-ch06",
+    "pages": [
+     61
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-cn-ch06-13",
+  "subject": "computer-networks",
+  "chapter": 6,
+  "term": "MIME",
+  "definition": "Chuẩn biểu diễn dữ liệu đa phương tiện trong thư điện tử",
+  "refs": [
+   {
+    "doc": "cn-lec-ch06",
+    "pages": [
+     72
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ }
+]

@@ -1,0 +1,27 @@
+{
+  "subject": "tthcm",
+  "name_vi": "Tư tưởng Hồ Chí Minh",
+  "name_en": "Ho Chi Minh Thought",
+  "exam_date": "10/01/2027",
+  "exam_date_iso": "2027-01-10",
+  "exam_format_hint": "Tự luận (từ tên thư mục nguồn: 'thi full tự luận')",
+  "sources": [
+    {
+      "source_id": "src-tthcm-de-cuong",
+      "file": "Tư_tưởng_Hồ_Chí_Minh.pdf",
+      "source_path": "input-materials/tu-tuong-ho-chi-minh/thi full tự luận/Tư_tưởng_Hồ_Chí_Minh.pdf",
+      "author_or_origin": "CLB Hỗ Trợ Học Tập — Hỗ trợ Sinh viên Bách Khoa",
+      "pages": 14,
+      "type": "essay_study_guide",
+      "note": "Tài liệu tham khảo ôn tập thi tự luận, gồm 11 câu hỏi trọng tâm thuộc 5 chương (Chương 2–6). Không bao gồm Chương 1."
+    }
+  ],
+  "chapters": [
+    { "code": "ch02", "title": "Chương 2: Cơ sở lý luận hình thành tư tưởng Hồ Chí Minh", "source_pages": [2, 3, 4], "questions": ["q-tthcm-essay-001"], "lesson_file": "lessons/ch02-co-so-ly-luan.md" },
+    { "code": "ch03", "title": "Chương 3: Tư tưởng Hồ Chí Minh về cách mạng giải phóng dân tộc", "source_pages": [5, 6], "questions": ["q-tthcm-essay-002", "q-tthcm-essay-003"], "lesson_file": "lessons/ch03-cach-mang-giai-phong-dan-toc.md" },
+    { "code": "ch04", "title": "Chương 4: Những vấn đề nguyên tắc trong hoạt động của Đảng và Nhà nước pháp quyền", "source_pages": [7, 8, 9], "questions": ["q-tthcm-essay-004", "q-tthcm-essay-005", "q-tthcm-essay-006", "q-tthcm-essay-007"], "lesson_file": "lessons/ch04-dang-va-nha-nuoc.md" },
+    { "code": "ch05", "title": "Chương 5: Tư tưởng Hồ Chí Minh về đại đoàn kết dân tộc", "source_pages": [10, 11], "questions": ["q-tthcm-essay-008", "q-tthcm-essay-009"], "lesson_file": "lessons/ch05-dai-doan-ket-dan-toc.md" },
+    { "code": "ch06", "title": "Chương 6: Tư tưởng Hồ Chí Minh về đạo đức và văn hóa", "source_pages": [12, 13, 14], "questions": ["q-tthcm-essay-010", "q-tthcm-essay-011"], "lesson_file": "lessons/ch06-dao-duc-va-van-hoa.md" }
+  ],
+  "total_questions": 11
+}

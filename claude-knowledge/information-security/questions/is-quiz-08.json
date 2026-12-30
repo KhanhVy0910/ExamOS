@@ -1,0 +1,419 @@
+{
+ "doc": "is-quiz-08",
+ "source": "information-security/exercises/Quiz 8 - Hàm băm và ứng dụng _ Quiz 8 - Hàm băm và ứng dụng _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+ "questions": [
+  {
+   "id": "is-quiz-08:01",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Hàm băm",
+   "type": "multiple",
+   "stem": "Giả sử H(m) là một hàm băm mật mã an toàn. Người ta muốn tạo ra một hàm băm mới H'(x). Cách thiết kế hàm băm nào sau đây thỏa mãn là hàm 1 chiều?",
+   "options": [
+    {
+     "key": "A",
+     "text": "H'(m) = m*m;"
+    },
+    {
+     "key": "B",
+     "text": "H'(m) = H(H(m))"
+    },
+    {
+     "key": "C",
+     "text": "H'(m) = 1/2 số bit đầu tiên của m"
+    },
+    {
+     "key": "D",
+     "text": "H'(m) = H(m) mod 100"
+    },
+    {
+     "key": "E",
+     "text": "H'(m) = pow(g, m) mod p, trong đó pow() là hàm lũy thừa, p là số nguyên tố và g là giá trị ngẫu nhiên"
+    },
+    {
+     "key": "F",
+     "text": "H'(m) = H(m) || \"end\""
+    }
+   ],
+   "answer": [
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-08",
+     "pages": [
+      1
+     ],
+     "no": 1,
+     "platform_id": "#b3695e"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-08:02",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Hàm băm",
+   "type": "multiple",
+   "stem": "Giả sử H(m) là một hàm băm mật mã an toàn. Người ta muốn tạo ra một hàm băm mới H'(x). Cách thiết kế hàm băm nào sau đây có khả năng chống đụng độ?(Chọn tất cả đáp án đúng)",
+   "options": [
+    {
+     "key": "A",
+     "text": "H'(m) = m*m;"
+    },
+    {
+     "key": "B",
+     "text": "H'(m) = H(H(m))"
+    },
+    {
+     "key": "C",
+     "text": "H'(m) = 1/2 số bit đầu tiên của m"
+    },
+    {
+     "key": "D",
+     "text": "H'(m) = H(m) mod 100"
+    },
+    {
+     "key": "E",
+     "text": "H'(m) = pow(g, m) mod p, trong đó pow() là hàm lũy thừa, p là số nguyên tố và g là giá trị ngẫu nhiên"
+    },
+    {
+     "key": "F",
+     "text": "H'(m) = H(m) || \"end\""
+    }
+   ],
+   "answer": [
+    "B",
+    "F"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-08",
+     "pages": [
+      1
+     ],
+     "no": 2,
+     "platform_id": "#bb6e0b"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-08:03",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Hàm băm",
+   "type": "single",
+   "stem": "Giả sử Alice và Bob đã chia sẻ một khóa bí mật k. Alice gửi cho Bob bản tin E(k, m) || H(E(k, m)), trong đó E là mã hóa AES- CBC còn H là hàm băm mật mã an toàn. Sơ đồ này thỏa mãn (những)yêu cầu nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tính bí mật (Confidentiality)"
+    },
+    {
+     "key": "B",
+     "text": "Tính xác thực toàn vẹn (Integrity)"
+    },
+    {
+     "key": "C",
+     "text": "Tính xác thực danh tính (Authenticity)"
+    },
+    {
+     "key": "D",
+     "text": "Không thỏa mãn yêu cầu nào"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-08",
+     "pages": [
+      1
+     ],
+     "no": 3,
+     "platform_id": "#7675de"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-08:04",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Hàm băm",
+   "type": "single",
+   "stem": "Giả sử Alice và Bob đã chia sẻ một khóa bí mật k. Alice gửi cho Bob bản tin E(k, m) || H(k || E(k, m)), trong đó E là mã hóa AES-CBC còn H là hàm băm SHA-1. Sơ đồ này thỏa mãn yêu cầu nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tính bí mật (Confidentiality)"
+    },
+    {
+     "key": "B",
+     "text": "Tính xác thực toàn vẹn (Integrity)"
+    },
+    {
+     "key": "C",
+     "text": "Tính xác thực danh tính (Authenticity)"
+    },
+    {
+     "key": "D",
+     "text": "Tất cả các yêu cầu"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-08",
+     "pages": [
+      1,
+      2
+     ],
+     "no": 4,
+     "platform_id": "#6983e3"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-08:05",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Hàm băm",
+   "type": "single",
+   "stem": "Một hàm băm mật mã an toàn có kích thước đầu ra là 50 bit. Chọn trước 1 giá trị băm là x thì xác suất xuất hiện của bản tin m có H(m) = x là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.02"
+    },
+    {
+     "key": "B",
+     "text": "$2^{-50}$"
+    },
+    {
+     "key": "C",
+     "text": "$2^{-25}$"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-08",
+     "pages": [
+      2
+     ],
+     "no": 5,
+     "platform_id": "#eeab7d"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-08:06",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Hàm băm",
+   "type": "short",
+   "stem": "Một hàm băm mật mã an toàn có kích thước đầu ra là 60 bit. Nếu chúng ta có hệ thống máy tính có khả năng thực hiện hàm băm trong 1 ns (nanosecond) thì mất bao nhiêu năm để tìm ra được bản tin m sao cho H(m) = x với x chọn trước?(Ghi đáp án là phần nguyên)",
+   "options": [],
+   "answer": "36",
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-08",
+     "pages": [
+      2
+     ],
+     "no": 6,
+     "platform_id": "#842060"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-08:07",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Hàm băm",
+   "type": "single",
+   "stem": "Khi tấn công dựa trên nghịch lý ngày sinh vào hàm băm SHA-1 để tìm ra các bản tin đụng độ, theo kỳ vọng thì số lượng bản tin phải kiểm tra sẽ giảm đi bao nhiêu lần?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$2^{79}$"
+    },
+    {
+     "key": "B",
+     "text": "2"
+    },
+    {
+     "key": "C",
+     "text": "80"
+    },
+    {
+     "key": "D",
+     "text": "$2^{80}$"
+    },
+    {
+     "key": "E",
+     "text": "$2^{40}$"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-08",
+     "pages": [
+      2
+     ],
+     "no": 7,
+     "platform_id": "#4b3add"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-08:08",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Hàm băm",
+   "type": "single",
+   "stem": "Một sơ đồ mật mã sử dụng chếđộ CBC với khóa k = (k1, k2). Trong đó, k1 được sử dụng để tạo giá trị IV = HMAC(k1, m) còn k2 được sử dụng để mã hóa bản tin E(k2, m). Nếu khóa k được dùng nhiều lần, phát biểu nào sau đây là đúng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sơ đồ này không chống được tấn công CPA"
+    },
+    {
+     "key": "B",
+     "text": "Sơ đồ này không chống được tấn công KPA"
+    },
+    {
+     "key": "C",
+     "text": "Sơ đồ này chống được tấn công CCA"
+    },
+    {
+     "key": "D",
+     "text": "Sơ đồ này không chống được tấn công CCA nhưng chống được tấn công CPA"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-08",
+     "pages": [
+      2
+     ],
+     "no": 8,
+     "platform_id": "#0317fe"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-08:09",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Hàm băm",
+   "type": "single",
+   "stem": "Khóa nào trong cặp khóa được sử dụng để tạo chữ ký số dùng mật mã khóa công khai?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Khóa công khai của người gửi"
+    },
+    {
+     "key": "B",
+     "text": "Khóa công khai của người nhận"
+    },
+    {
+     "key": "C",
+     "text": "Khóa riêng của người gửi"
+    },
+    {
+     "key": "D",
+     "text": "Khóa riêng của người nhận"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-08",
+     "pages": [
+      3
+     ],
+     "no": 9,
+     "platform_id": "#a1ef57"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-08:10",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Hàm băm",
+   "type": "single",
+   "stem": "Chữ ký số cung cấp được (những) dịch vụ gì mà các hàm MAC không có?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chống từ chối (Nonrepudiation)"
+    },
+    {
+     "key": "B",
+     "text": "Chống tấn công phát lại"
+    },
+    {
+     "key": "C",
+     "text": "Toàn vẹn (Integrity)"
+    },
+    {
+     "key": "D",
+     "text": "Xác thực (Authenticity)"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-08",
+     "pages": [
+      3
+     ],
+     "no": 10,
+     "platform_id": "#c91f31"
+    }
+   ]
+  }
+ ]
+}

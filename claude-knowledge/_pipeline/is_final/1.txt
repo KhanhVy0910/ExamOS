@@ -1,0 +1,548 @@
+@doc is-exam-ck20211
+@q 01|1|2|single|Mật mã khóa đối xứng|graded
+Hệ mật mã khoá đối xứng có
+A) khoá mã hoá và khoá giải mã giống nhau.
+B) khoá công khai để mã hoá và khoá bí mật để giải mã.
+C) hai khoá khác nhau.
+D) khoá bí mật để mã hoá và khoá công khai để giải mã.
+ans=A
+ref=is-lec-b02:21-22
+why=Mật mã khóa đối xứng dùng chung một khóa bí mật cho cả mã hóa và giải mã.
+B=Đây là cách mã hóa của mật mã khóa công khai.
+C=Hai khóa khác nhau là đặc điểm của mật mã khóa bất đối xứng.
+D=Hệ đối xứng không có khóa công khai.
+@q 02|1|2|multiple|Cơ bản về mật mã|graded
+Những thành phần mật mã nào dưới đây nhằm giữ bí mật cho thông điệp?
+A) Hệ mật mã khoá công khai
+B) Hàm băm
+C) Sơ đồ chữ ký số
+D) Hệ mật mã khoá đối xứng
+E) Mã xác thực thông điệp
+ans=A,D
+ref=is-lec-b02:22;is-lec-b02:53
+why=Chỉ hai loại hệ mật mã có phép mã hóa và giải mã, nên chỉ chúng che được nội dung thông điệp.
+B=Hàm băm tạo giá trị tóm lược, dùng để kiểm tra toàn vẹn.
+C=Chữ ký số cho tính xác thực, toàn vẹn và chống từ chối; thông điệp vẫn đọc được.
+E=MAC cho tính xác thực và toàn vẹn, không che nội dung.
+@q 03|1|2|multiple|Cơ bản về mật mã|graded
+Những tiêu chí nào sau đây là cần thiết cho hệ mật mã đối xứng an toàn
+A) Đường truyền phải ổn định.
+B) Hàm mã hoá và giải mã phải giữ bí mật.
+C) Giữ bí mật khoá.
+D) Phải giữ bí mật thông điệp cần mã hoá.
+ans=C,D
+ref=is-lec-b02:15;is-lec-b02:23
+why=Theo nguyên lý Kerckhoffs, độ an toàn phải dựa vào khóa bí mật; mục tiêu của hệ là giữ kín thông điệp rõ.
+A=Độ ổn định của đường truyền không liên quan đến độ an toàn của hệ mật.
+B=Trái nguyên lý Kerckhoffs: hệ phải an toàn ngay cả khi thuật toán bị biết.
+@q 04|2|2|single|Mật mã one-time-pad|graded
+Xét $k$ là một khoá được sinh ngẫu nhiên. Người dùng mã hoá bản rõ $x$ thành bản mã $y$ theo thuật toán $y = x \oplus k$. Những tính chất nào dưới đây là đúng:
+A) Nếu $x$ nhìn không giống ngẫu nhiên, ví dụ $x$ toàn bit 0, thì $y$ cũng nhìn không giống ngẫu nhiên.
+B) Bản mã $y$ nhìn như dãy bit ngẫu nhiên.
+C) Bản mã $y$ không thể nhìn như dãy bit ngẫu nhiên dù $x$ có thế nào đi nữa.
+D) Nếu $x$ nhìn như dãy bit ngẫu nhiên, thì $y$ nhìn không giống ngẫu nhiên.
+ans=B
+ref=is-lec-b02:35
+why=Khóa k ngẫu nhiên đều và độc lập với x nên x ⊕ k cũng phân bố đều, với mọi x.
+A=Nếu x toàn bit 0 thì y = k, vẫn là dãy ngẫu nhiên.
+C=Ngược lại: y luôn phân bố đều.
+D=XOR với khóa ngẫu nhiên không làm mất tính ngẫu nhiên.
+@q 05|2|3|single|Chữ ký số|graded
+Trong các sơ đồ chữ ký số, người ta ký thông điệp bằng
+A) mật khẩu của người dùng.
+B) khoá bí mật của người dùng
+C) khoá phiên
+D) khoá công khai của người dùng
+ans=B
+ref=is-lec-b03:70-71
+why=Chỉ người ký có khóa bí mật (khóa riêng), nên chỉ họ tạo được chữ ký; ai cũng kiểm tra được bằng khóa công khai.
+A=Mật khẩu dùng để xác thực danh tính, không dùng để ký.
+C=Khóa phiên do hai bên cùng giữ nên không chứng minh được ai đã ký.
+D=Khóa công khai ai cũng có; nó dùng để kiểm tra chữ ký.
+@q 06|2|2|short|Mật mã khóa công khai|graded
+Xét sơ đồ mã hoá RSA được cài đặt các tham số $p = 11$ và $q = 13$. Khoá công khai là $e = 7$. Ta cần giải mã bản mã $y = 2$. Ta giải mã được bản rõ $x$ bằng bao nhiêu?
+ans=63
+exp=n = 143, φ(n) = 10·12 = 120, d = 7⁻¹ mod 120 = 103 (7·103 = 721 = 6·120 + 1). x = 2^103 mod 143 = 63. Bài giảng: is-lec-b02 trang 55.
+@q 07|2|2|short|Mật mã khóa công khai|graded
+Xét sơ đồ mã hoá RSA được cài đặt các tham số $p = 13$ và $q = 11$. Khoá công khai là $e = 7$. Ta cần giải mã bản mã $y = 6$. Ta giải mã được bản rõ $x$ bằng bao nhiêu?
+ans=7
+exp=n = 143, φ(n) = 120, d = 103. x = 6^103 mod 143 = 7. Kiểm tra: 7^7 mod 143 = 6. Bài giảng: is-lec-b02 trang 55.
+@q 08|3|2|short|Mật mã khóa công khai|derived
+Xét sơ đồ mã hoá RSA được cài đặt các tham số $p = 13$ và $q = 11$. Khoá công khai là $e = 7$. Ta cần giải mã bản mã $y = 7$. Ta giải mã được bản rõ $x$ bằng bao nhiêu?
+ans=123
+src=7
+exp=n = 143, φ(n) = 120, d = 103. x = 7^103 mod 143 = 123. Kiểm tra: 123^7 mod 143 = 7, đúng bằng bản mã. Bài giảng: is-lec-b02 trang 55.
+note=Hệ thống chấm ghi đáp án là 7 và chấm sai câu trả lời 123. Đáp án 7 không đúng: 7^7 mod 143 = 6, là bản mã của câu 7.
+@dup 09|3|is-exam-gk20192:06|D: lấy ngẫu nhiên y, tìm x (hệ thống chấm)
+@q 10|3|2|short|Mật mã khóa công khai|graded
+Xét sơ đồ mã hoá RSA được cài đặt các tham số $p = 13$ và $q = 11$. Khoá công khai là $e = 7$. Ta cần giải mã bản mã $y = 3$. Ta giải mã được bản rõ $x$ bằng bao nhiêu?
+ans=16
+exp=n = 143, φ(n) = 120, d = 103. x = 3^103 mod 143 = 16. Kiểm tra: 16^7 mod 143 = 3. Bài giảng: is-lec-b02 trang 55.
+@q 11|3|4|short|Diffie-Hellman|graded
+Xét $\mathbb{Z}_{19}^*$ là một nhóm cyclic với 3 là một phần tử sinh. Hãy tính giá trị $\mathrm{DH}_3(11, 14)$ trong nhóm này.
+ans=11
+exp=3^12 = 11 và 3^13 = 14 (mod 19). DH = 3^(12·13) = 3^156; 156 mod 18 = 12 nên kết quả là 3^12 = 11. Bài giảng: is-lec-b04 trang 19–20.
+@q 12|4|4|short|Diffie-Hellman|graded
+Xét $\mathbb{Z}_{19}^*$ là một nhóm cyclic với 3 là một phần tử sinh. Hãy tính giá trị $\mathrm{DH}_3(8, 11)$ trong nhóm này.
+ans=1
+exp=3^3 = 8 và 3^12 = 11 (mod 19). DH = 3^(3·12) = 3^36 = (3^18)^2 = 1. Bài giảng: is-lec-b04 trang 19–20.
+@q 13|4|4|single|Diffie-Hellman|graded
+Giả sử có $n+1$ bên, gọi là $B, A_1, \ldots, A_n$, muốn có một khóa chung cho cả nhóm. Họ muốn có một giao thức sao cho mọi người đều có chung một khóa bí mật, nhưng kẻ nghe lén dù thấy được toàn bộ quá trình trao đổi vẫn không xác định được $k$.
+Các bên thống nhất một nhóm $G$ có cấp nguyên tố $q$ với phần tử sinh $g$ và dùng giao thức sau đây:
+- Mỗi bên $A_i$ chọn một số ngẫu nhiên $a_i$ thuộc $\{1,\ldots,q\}$ và gửi cho Bên $B$ giá trị $X_i \leftarrow g^{a_i}$.
+- Bên $B$ sinh một số ngẫu nhiên $b$ thuộc $\{1,\ldots,q\}$ và trả lại bên $A_i$ thông điệp $Y_i \leftarrow X_i^b$.
+Khóa cuối cùng của nhóm là $g^b$. Rõ ràng Bên $B$ có thể tính được khóa này. Các bên $A_i$ tính khóa này như thế nào?
+A) Bên $A_i$ tính $g^b$ bằng $Y_i^{a_i}$
+B) Bên $A_i$ tính $g^b$ bằng $Y_i^{1/a_i}$
+C) Bên $A_i$ tính $g^b$ bằng $Y_i^{-1/a_i}$
+D) Bên $A_i$ tính $g^b$ bằng $Y_i^{-a_i}$
+ans=B
+ref=is-lec-b04:19
+why=Y_i = X_i^b = g^(a_i·b). Lũy thừa với 1/a_i (nghịch đảo của a_i mod q) khử a_i, còn lại g^b.
+A=Cho g^(a_i²·b), không phải g^b.
+C=Cho g^(−b), là nghịch đảo của khóa.
+D=Cho g^(−a_i²·b).
+@q 14|4|4|short|Diffie-Hellman|graded
+Xét $\mathbb{Z}_{19}^*$ là một nhóm cyclic với 3 là một phần tử sinh. Hãy tính giá trị $\mathrm{DH}_3(9, 12)$ trong nhóm này.
+ans=11
+exp=9 = 3^2 nên DH = 12^2 = 144 mod 19 = 11. Bài giảng: is-lec-b04 trang 19–20.
+@q 15|4|4|short|Diffie-Hellman|graded
+Xét $\mathbb{Z}_{19}^*$ là một nhóm cyclic với 3 là một phần tử sinh. Hãy tính giá trị $\mathrm{DH}_3(10, 13)$ trong nhóm này.
+ans=2
+exp=3^11 = 10 và 3^17 = 13 (mod 19). DH = 3^(11·17) = 3^187; 187 mod 18 = 7 nên kết quả là 3^7 = 2. Bài giảng: is-lec-b04 trang 19–20.
+@q 16|5|4|short|Diffie-Hellman trên đường cong elliptic|graded
+{EC}
+Xét điểm $P = (13,10)$. {ALICE} $aP = (16,3)$ cho Bob;
+{BOB}
+ans=(9,16)
+exp=Tra bảng: P = 11G, bP = (16,13) = 6G. Đáp án (9,16) = 5G ứng với 6a ≡ 5 (mod 19), tức a = 4 và aP = 44G = 6G = (16,13). Bài giảng: is-lec-b04 trang 19 (Diffie-Hellman).
+note=Đề in aP = (16,3), nhưng điểm này không nằm trên đường cong. Đáp án của hệ thống chỉ khớp khi aP = (16,13); nếu aP = (16,4) thì khóa là (9,1) như câu 20.
+@q 17|5|2|short|Đường cong elliptic|graded
+{EC}
+Xét điểm $P = (13,10)$. Hãy tính điểm $Q = 91 \cdot P$.
+{PQ}
+ans=(16,4)
+exp=P = 11G và nhóm có cấp 19. 91·11 = 1001 ≡ 13 (mod 19) nên Q = 13G = (16,4).
+@q 18|6|2|short|Đường cong elliptic|graded
+{EC}
+Xét điểm $P = (13,10)$. Hãy tính điểm $Q = 70 \cdot P$.
+{PQ}
+ans=(7,11)
+exp=P = 11G. 70·11 = 770 ≡ 10 (mod 19) nên Q = 10G = (7,11).
+@q 19|6|4|short|Diffie-Hellman trên đường cong elliptic|graded
+{EC}
+Xét điểm $P = (13,10)$. {ALICE} $aP = (0,11)$ cho Bob;
+{BOB}
+ans=(7,11)
+exp=P = 11G, 11⁻¹ mod 19 = 7. aP = (0,11) = 12G nên a = 12·7 = 84 ≡ 8. bP = 6G, abP = 8·6 = 48 ≡ 10 → 10G = (7,11).
+@q 20|7|4|short|Diffie-Hellman trên đường cong elliptic|graded
+{EC}
+Xét điểm $P = (13,10)$. {ALICE} $aP = (16,4)$ cho Bob;
+{BOB}
+ans=(9,1)
+exp=aP = (16,4) = 13G nên a = 13·7 = 91 ≡ 15 (mod 19). bP = 6G, abP = 15·6 = 90 ≡ 14 → 14G = (9,1).
+@q 21|7|3|short|Chữ ký số|graded
+{EG:18:35}
+ans=(40,94)
+exp=r = 23^35 mod 97 = 40. s = (m − d·r)·k_E⁻¹ mod 96 với 35⁻¹ mod 96 = 11: (18 − 67·40)·11 mod 96 = 94.
+@q 22|7|3|short|Chữ ký số|graded
+{EG:27:35}
+ans=(40,1)
+exp=r = 23^35 mod 97 = 40; s = (27 − 67·40)·11 mod 96 = 1.
+@q 23|8|3|single|Chữ ký số|graded
+{SIG:7}
+A) (m = 4706, σ = 1683)
+B) (m = 2015, σ = 7102)
+C) (m = 2600, σ = 7912)
+D) (m = 1894, σ = 1629)
+ans=C
+key=A,B,C,D
+ref=is-lec-b03:71
+why=Chữ ký hợp lệ khi σ^e mod n = m. Tính với e = 7, n = 9797 chỉ có 7912^7 mod 9797 = 2600 khớp.
+A=1683^7 mod 9797 = 5581 ≠ 4706.
+B=7102^7 mod 9797 = 1756 ≠ 2015.
+D=1629^7 mod 9797 = 651 ≠ 1894.
+note=Hệ thống chấm coi cả bốn chữ ký là hợp lệ, nhưng tính lại chỉ có C đúng. Khả năng cao đáp án được đặt cho e = 3 (với e = 3 thì D đúng).
+@q 24|8|3|single|Chữ ký số|graded
+{SIG:7}
+A) (m = 2600, σ = 8502)
+B) (m = 2015, σ = 7103)
+C) (m = 1894, σ = 1629)
+D) (m = 4706, σ = 1683)
+ans=B
+key=A,B,C,D
+ref=is-lec-b03:71
+why=Chữ ký hợp lệ khi σ^e mod n = m. Chỉ có 7103^7 mod 9797 = 2015 khớp.
+A=8502^7 mod 9797 = 7320 ≠ 2600.
+C=1629^7 mod 9797 = 651 ≠ 1894.
+D=1683^7 mod 9797 = 5581 ≠ 4706.
+note=Hệ thống chấm coi cả bốn chữ ký là hợp lệ, nhưng tính lại chỉ có B đúng. A và C chỉ hợp lệ khi e = 3.
+@q 25|8|3|short|Chữ ký số|graded
+{EG:20:35}
+ans=(40,20)
+exp=r = 23^35 mod 97 = 40; s = (20 − 67·40)·11 mod 96 = 20.
+@q 26|9|2|short|Mật mã one-time-pad|graded
+{OTP:221d}
+ans=6c73d5240a948c869b19c394
+exp=c₂ = c₁ ⊕ m₁ ⊕ m₂. Chỉ ba ký tự cuối trước "d" khác nhau: 1→2 (⊕03), 0→2 (⊕02), 0→1 (⊕01) nên 98 1b c2 thành 9b 19 c3. Bài giảng: is-lec-b02 trang 35.
+@dup 27|9|is-exam-gk20222:12|6c73d5240a948c869a19c394 (hệ thống chấm)
+@q 28|9|2|short|Mật mã one-time-pad|graded
+{OTP:323d}
+ans=6c73d5240a948c869a19c194
+exp=c₂ = c₁ ⊕ m₁ ⊕ m₂: 1→3 (⊕02), 0→2 (⊕02), 0→3 (⊕03) nên 98 1b c2 thành 9a 19 c1. Bài giảng: is-lec-b02 trang 35.
+@q 29|9|2|short|Mật mã one-time-pad|graded
+{OTP:211d}
+ans=6c73d5240a948c869b1ac394
+exp=c₂ = c₁ ⊕ m₁ ⊕ m₂: 1→2 (⊕03), 0→1 (⊕01), 0→1 (⊕01) nên 98 1b c2 thành 9b 1a c3. Bài giảng: is-lec-b02 trang 35.
+@q 30|10|2|short|Mật mã one-time-pad|graded
+{OTP:333d}
+ans=6c73d5240a948c869a18c194
+exp=c₂ = c₁ ⊕ m₁ ⊕ m₂: 1→3 (⊕02), 0→3 (⊕03), 0→3 (⊕03) nên 98 1b c2 thành 9a 18 c1. Bài giảng: is-lec-b02 trang 35.
+@q 31|10|2|short|Chế độ mật mã khối|graded
+{BK}
+{XOR}
+Bản mã của thông điệp "XE" dùng CBC mode với IV = S là gì? Chú ý: Bạn phải viết cả IV vào bản mã.
+ans=SAY
+exp=X + S = 23 + 18 ≡ 15 = P, E(P) = A. E + A = 4 = E, E(E) = Y. Bản mã: S A Y. Bài giảng: is-lec-b02 trang 42.
+@q 32|10|2|short|Chế độ mật mã khối|graded
+{BK}
+Bản rõ tương ứng với bản mã "VZE" dùng ECB mode là gì?
+ans=TOI
+exp=Tra ngược bảng: V ← T, Z ← O, E ← I. Bài giảng: is-lec-b02 trang 41.
+@q 33|11|2|short|Chế độ mật mã khối|graded
+{BK}
+{XOR}
+Bản rõ tương ứng với bản mã "SAI" dùng CBC mode là gì? Chú ý: Ký tự đầu tiên của bản mã (ký tự S) là IV.
+ans=XX
+exp=D(A) = P, P − S = 15 − 18 ≡ 23 = X. D(I) = X, X − A = X. Bản rõ: XX. Bài giảng: is-lec-b02 trang 42.
+@q 34|11|2|short|Chế độ mật mã khối|graded
+{BK}
+Bản mã của thông điệp "DVKDQVXQNX" dùng ECB mode là gì?
+ans=CHUCTHITOI
+exp=Tra bảng từng chữ: D→C, V→H, K→U, D→C, Q→T, V→H, X→I, Q→T, N→O, X→I. Bài giảng: is-lec-b02 trang 41.
+@dup 35|11|is-exam-gk20222:06|9 (hệ thống chấm)
+@q 36|11|2|short|Số học đồng dư|graded
+Hãy dùng thuật toán tính luỹ thừa nhanh để tính $770^{190401} \bmod 11413$ biết rằng $11413 = (101 \times 113)$.
+ans=770
+exp=φ(11413) = 100·112 = 11200. 190401 = 17·11200 + 1 nên theo định lý Euler kết quả là 770^1 = 770.
+@q 37|12|2|short|Số học đồng dư|graded
+Hãy dùng thuật toán tính luỹ thừa nhanh để tính $779^{168001} \bmod 11413$ biết rằng $11413 = (101 \times 113)$.
+ans=779
+exp=φ(11413) = 11200 và 168001 = 15·11200 + 1 nên kết quả là 779.
+@q 38|12|2|short|Số học đồng dư|graded
+Hãy dùng thuật toán tính luỹ thừa nhanh để tính $779^{179201} \bmod 11413$ biết rằng $11413 = (101 \times 113)$.
+ans=779
+exp=φ(11413) = 11200 và 179201 = 16·11200 + 1 nên kết quả là 779.
+@dup 39|12|is-exam-gk20222:07|lấy ngẫu nhiên y, tìm x sao cho g^x = y (hệ thống chấm)
+@q 40|12|2|short|Logarit rời rạc|graded
+Hãy tính logarit rời rạc của 7 với cơ sở 2 trong $\mathbb{Z}_{13}^*$.
+ans=11
+exp=Lũy thừa của 2 mod 13: 2, 4, 8, 3, 6, 12, 11, 9, 5, 10, 7 nên 2^11 = 7.
+@q 41|13|2|short|Số học đồng dư|graded
+Hãy dùng thuật toán Euclid mở rộng để tính $22^{-1} \bmod 113$.
+ans=36
+exp=113 = 5·22 + 3; 22 = 7·3 + 1. Suy ra 1 = 22 − 7·(113 − 5·22) = 36·22 − 7·113, vậy 22⁻¹ = 36.
+@doc is-exam-ck20212
+@q 01|1|2|single|Chế độ mật mã khối|key
+Hai chế độ mật mã nào có khả năng đáp ứng tính toán song song:
+A) CBC và CTR
+B) ECB và OFG
+C) CBC và CTR
+D) ECB và CTR
+ans=D
+ref=is-lec-b02:41-46;is-textbook:67-69
+why=ECB mã hóa từng khối độc lập; CTR mã hóa các giá trị đếm độc lập. Cả hai đều tính được nhiều khối cùng lúc.
+A=CBC mã hóa tuần tự: mỗi khối cần bản mã của khối trước.
+B=OFB (đề in "OFG") sinh dòng khóa tuần tự nên không song song được.
+C=Trùng nội dung phương án A: CBC mã hóa tuần tự.
+note=Phương án a và c trong đề in giống nhau; "OFG" có thể là lỗi in của OFB.
+@q 02|1|2|single|Mật mã cổ điển|key
+Từ cùng một bản rõ, hệ số trùng khớp (IC) tính theo khóa nào sẽ là lớn nhất:
+A) "HelloBill"
+B) "Lovely"
+C) "abcdef"
+D) "Mississippii"
+E) "aaaaaaaaabbbbbbccccc"
+ans=E
+ref=is-textbook:42
+why=IC càng lớn khi số bảng thế khác nhau càng ít. Khóa này chỉ có 3 chữ cái khác nhau (a, b, c) nên chỉ dùng 3 bảng thế.
+A=Có 6 chữ cái khác nhau (h, e, l, o, b, i).
+B=Có 5 chữ cái khác nhau (l, o, v, e, y).
+C=Có 6 chữ cái khác nhau.
+D=Có 4 chữ cái khác nhau (m, i, s, p), vẫn nhiều hơn 3.
+@q 03|1|2|single|Mật mã cổ điển|key
+Cho hệ mật mã dạng affine xác định thông qua công thức: y = x * k + l mod 26; trong đó x, y là vị trí ký tự trong bảng chữ cái tiếng Anh (A ở vị trí 0, B vị trí 1…, Z vị trí 25); khóa là cặp số (k, l). Số lượng giá trị khóa (k, l) thực sự phân biệt là:
+A) 260
+B) 300
+C) 312
+D) 360
+E) 338
+F) Khác
+ans=C
+ref=none|Bài giảng không trình bày mật mã affine.
+why=k phải nguyên tố cùng nhau với 26 để giải mã được: có φ(26) = 12 giá trị. l tùy ý: 26 giá trị. Tổng 12·26 = 312.
+A=260 = 10·26, thiếu hai giá trị k.
+B=300 = 12·25, bỏ sót một giá trị của l.
+D=360 không phải bội của 26 nên không thể là số cặp khóa.
+E=338 = 13·26, tính cả k = 13, nhưng 13 không nguyên tố cùng nhau với 26.
+F=Đáp án đúng đã có trong danh sách.
+@q 04|1|4|single|PKI và chứng thư số|key
+Giả sử hệ thống phân cấp các cơ quan CA ở một nước X được tổ chức dạng như một đồ thị cây (có CA trung ương ở gốc của cây này) có chiều cao tối đa là 5, và cây này có 100 nút lá. Cho biết khi 2 bên A và B đăng ký vào 2 CA khác nhau trong cây này thì số lượng tối đa (X) các phép kiểm tra xác thực certificate phải làm để A có thể xác thực khóa công khai của B là bao nhiêu?
+A) 5
+B) 100
+C) 101
+D) 10
+E) 9
+F) Khác
+ans=D,E
+any=1
+ref=is-lec-b04:54-57
+why=Số phép kiểm tra bằng độ dài đường đi giữa CA của A và CA của B. Đường dài nhất đi từ lá lên gốc rồi xuống lá khác: khoảng 2·5 = 10 bước, hoặc 9 tùy cách tính bước cuối. Đáp án của giảng viên chấp nhận cả hai.
+A=5 chỉ là quãng đường từ lá lên gốc, chưa tính chiều đi xuống.
+B=Số nút lá không quyết định độ dài chuỗi chứng thực.
+C=Không cần kiểm tra mọi CA trong cây.
+F=Đáp án đã có trong danh sách.
+note=Đáp án của giảng viên: "e hoặc d đều chấp nhận được".
+@q 05|1|9|multiple|An toàn an ninh mạng|key
+Tại sao nói thủ tục bắt tay ba bước trong giao thức TCP là điểm yếu dễ tấn công? Nêu các nguyên nhân đúng (đa lựa chọn)
+A) Thiết kế "ngây thơ" về ATTT
+B) Thiết kế lúc Internet chưa tồn tại
+C) Pha bắt tay thiếu xác thực
+D) Pha bắt tay không làm chữ ký số
+E) Các gói SYN quá to
+F) Thiếu chứng chỉ số
+ans=A,B,C
+ref=is-lec-b09:23
+why=TCP ra đời khi mạng còn nhỏ và các bên tin nhau, nên không tính đến kẻ tấn công. Bắt tay không kiểm tra danh tính bên gửi SYN, vì vậy có thể giả mạo địa chỉ và gây ngập SYN.
+D=Chữ ký số chỉ là một cách xác thực; thiếu nó không phải nguyên nhân, và ký mỗi gói SYN còn làm máy chủ tốn tài nguyên hơn.
+E=Gói SYN rất nhỏ.
+F=Như D: chứng chỉ số là một công cụ cụ thể, vấn đề gốc là thiếu xác thực.
+@q 06|1|6|short|Phân quyền|solution
+Phân tích điểm yếu của việc xây dựng hệ điều khiển truy nhập dựa trên khái niệm ma trận điều khiển ACM bằng đúng 3 câu.
+ans=ACM là lớn nên tốn kém tài nguyên nhớ, chưa kể rất nhiều trường rỗng; việc lưu toàn bộ là không cần thiết mà có thể phân rã để tiết kiệm bộ nhớ và xử lý hiệu quả hơn; phân theo dòng hay theo cột là phổ biến nhất.
+exp=Phân theo cột cho danh sách điều khiển truy cập (ACL), phân theo hàng cho danh sách năng lực (C-List). Bài giảng: is-lec-b06 trang 5–7.
+@q 07|1|2|short|Mật mã khóa công khai|solution
+Alice xây dựng hệ RSA cho mình dựa trên 2 số nguyên tố (p & q) có kích thước là 50 và 100 chữ số còn Cathy xây dựng với 2 số có độ dài 60 và 70 chữ số. Hãy so sánh có phân tích về tính an toàn giữa 2 trường hợp này. Bên nào tốt hơn, cho 1-2 câu phân tích.
+ans=Dường như với giải pháp của Alice thì tốt hơn vì n lớn hơn, tuy nhiên khi kẻ địch tiến hành thử phân tích thừa số nguyên tố thì sẽ sớm tìm ra p (số nhỏ) trước ➔ giải pháp của Cathy tốt hơn.
+exp=Có thuật toán phân tích mà thời gian phụ thuộc vào thừa số nhỏ nhất (ví dụ phương pháp đường cong elliptic), nên hai thừa số cần lớn và có kích thước gần nhau. Bài giảng: is-lec-b02 trang 55, 57.
+@q 08|1|3|multiple|Mã xác thực thông điệp (MAC)|key
+Những nhận định nào về mã xác thực thông điệp MAC và mã CRC-32 là đúng (đa lựa chọn)
+A) MAC an toàn hơn
+B) CRC-32 an toàn hơn
+C) MAC cho phép quản lý tài nguyên
+D) Mục đích khác nhau
+E) Mục đích có nhiều điểm chung
+ans=A,D,E
+ref=is-lec-b03:10-17
+why=MAC dùng khóa bí mật nên kẻ tấn công không tạo lại được. CRC-32 chỉ phát hiện lỗi ngẫu nhiên. Mục đích vì thế khác nhau, nhưng cả hai đều dùng để phát hiện dữ liệu bị thay đổi.
+B=CRC-32 không có khóa và là phép tuyến tính, ai cũng tính lại được sau khi sửa dữ liệu.
+C=MAC không liên quan đến quản lý tài nguyên.
+note=D và E có vẻ trái nhau nhưng đáp án của giảng viên chọn cả hai.
+@q 09|1-2|9|single|Tường lửa|key
+Khi nào cần đặt tường lửa bảo vệ liên mạng:
+A) Khi liên kết tài nguyên của cơ quan trong mạng nội bộ
+B) Khi cần hệ thống phòng chống virus
+C) Khi thường xuyên kết nối từ mạng nội bộ ra mạng Internet
+D) Khi hệ điều hành theo DAC thay vì MAC
+ans=C
+ref=is-lec-b09:40-42
+why=Tường lửa đặt ở ranh giới giữa mạng nội bộ và mạng ngoài để kiểm soát lưu lượng qua lại.
+A=Liên kết trong nội bộ không đi qua ranh giới với mạng ngoài.
+B=Chống virus là việc của phần mềm chống mã độc.
+D=Mô hình điều khiển truy cập của hệ điều hành không quyết định việc đặt tường lửa.
+@q 10|2|9|single|Tường lửa|key
+Bộ lọc gói trong bảo vệ có chức năng:
+A) Lọc các luồng dữ liệu với những thuộc tính lựa chọn để cho đi qua hệ thống bảo vệ.
+B) Lọc những thông tin có trong dữ liệu được mã hóa cho đi qua tường lửa.
+ans=A
+ref=is-lec-b09:40-42
+why=Bộ lọc gói xét các thuộc tính ở phần tiêu đề (địa chỉ, cổng, giao thức) để cho qua hoặc chặn.
+B=Tường lửa lọc gói không đọc được nội dung đã mã hóa.
+@q 11|2|2|single|Mật mã khóa công khai|key
+Phương pháp mã hóa nào được sử dụng để mã hóa khóa bí mật khi thiết kế "phong bì điện tử"?
+A) thuật toán mã hoá đối xứng
+B) thuật toán mã hóa không đối xứng
+ans=B
+ref=is-lec-b02:58
+why=Phong bì số mã hóa dữ liệu bằng khóa đối xứng, rồi mã hóa chính khóa đó bằng khóa công khai của người nhận.
+A=Thuật toán đối xứng dùng để mã hóa phần dữ liệu; nếu dùng cho khóa thì hai bên lại phải có sẵn một khóa chung.
+@q 12|2|9|single|An toàn an ninh mạng|key
+Mạng riêng ảo (VPN) dùng để:
+A) Bảo vệ việc kết nối của mạng nội bộ và các máy tính cá nhân tới mạng Internet khỏi các tác động trái phép từ bên ngoài.
+B) Bảo vệ dữ liệu trong quá trình truyền qua mạng mở.
+ans=B
+ref=is-textbook:175-176
+why=VPN tạo đường hầm được mã hóa và xác thực giữa các điểm trên nền mạng công cộng.
+A=Đây là chức năng của tường lửa.
+@q 13|2|9|single|An toàn an ninh mạng|key
+Giao thức nào được xây dựng để hỗ trợ cho hệ thống giao dịch điện tử của ngân hàng dùng thẻ?
+A) S/MIME
+B) SET
+C) IPSEC
+D) TLS 1.0
+ans=B
+ref=none|Bài giảng không trình bày giao thức SET.
+why=SET (Secure Electronic Transaction) được thiết kế riêng cho thanh toán bằng thẻ qua mạng.
+A=S/MIME bảo vệ thư điện tử.
+C=IPsec bảo vệ gói tin ở tầng mạng.
+D=TLS bảo vệ kênh truyền nói chung, không riêng cho giao dịch thẻ.
+@q 14|2|4|single|PKI và chứng thư số|key
+Để xác định tính hiệu lực của chứng thư số, ta phải sử dụng những cơ chế nào dưới đây?
+A) Chính sách an ninh tích hợp
+B) Chính sách chứng thư số
+C) Danh sách chứng thư bị thu hồi
+D) Các tên miền hết hiệu lực
+ans=C
+ref=is-lec-b04:49-50
+why=CRL cho biết chứng thư đã bị thu hồi trước hạn hay chưa.
+A=Không cho biết trạng thái của một chứng thư cụ thể.
+B=Chính sách chứng thư quy định cách cấp và dùng, không cho biết chứng thư còn hiệu lực hay không.
+D=Tên miền hết hạn không phải cơ chế kiểm tra chứng thư.
+note=Đề ghi câu này là đa lựa chọn nhưng đáp án chỉ có c.
+@q 15|2|4|single|PKI và chứng thư số|key
+Mô hình tin cậy PKI nào có thể được sử dụng giữa CA và các CA cấp dưới:
+A) Mô hình chứng thực chéo
+B) Mô hình phân cấp
+C) Mô hình bắc cầu
+D) Mô hình liên kết
+ans=B
+ref=is-lec-b04:54-55
+why=Trong mô hình phân cấp, mỗi CA chứng thực cho các CA cấp dưới của nó.
+A=Chứng thực chéo là giữa các CA ngang hàng.
+C=CA bắc cầu nối các hệ thống PKI độc lập.
+D=Mô hình liên kết là giữa các tổ chức khác nhau, không phải quan hệ cấp trên và cấp dưới.
+@q 16|2|2|single|Mật mã khóa công khai|key
+Phương pháp mã hóa nào không phải là mã hóa đối xứng?
+A) DES
+B) El-Gamal
+C) RC5
+D) IDEA
+ans=B
+ref=is-lec-b02:52-54
+why=ElGamal là hệ mật mã khóa công khai, dựa trên bài toán logarit rời rạc.
+A=DES là mã khối đối xứng.
+C=RC5 là mã khối đối xứng.
+D=IDEA là mã khối đối xứng.
+@q 17|2|6|single|Phân quyền|key
+Mô hình Bell-LaPadulla có 2 luật viết tắt là?
+A) "No Read Up" & "No Write Down"
+B) "No Read Down" & "No Write Up"
+C) "Read Up" & "Write Down"
+ans=A
+ref=is-lec-b06:10
+why=Không đọc lên và không ghi xuống để thông tin mật không chảy xuống mức thấp hơn.
+B=Đây là hai luật của mô hình Biba, bảo vệ tính toàn vẹn.
+C=Đây chính là hai hành vi mà mô hình cấm.
+@q 18|2|2|single|Mật mã khóa đối xứng|key
+Thuật toán DES dựa trên cấu trúc nào?
+A) cấu trúc Feistel
+B) mã hóa dòng
+C) kiến trúc SQUARE
+ans=A
+ref=is-textbook:65;is-lec-b02:39
+why=DES gồm 16 vòng Feistel: mỗi vòng biến đổi một nửa khối rồi đổi chỗ hai nửa.
+B=DES là mã khối 64 bit.
+C=SQUARE là tiền thân của AES (Rijndael).
+@q 19|3|6|single|Phân quyền|key
+Nhận định nào về RBAC là đúng:
+A) Mô hình có tính trực giác cao, tính đại biểu, hỗ trợ cái gọi là "đặc quyền tối thiểu"
+B) Là thừa kế có chọn lọc từ mô hình DAC và MAC, trong đó khái niệm vai trò khái quát hóa khái niệm nhóm
+C) Thể hiện quan hệ thừa kế giữa các phiên bản mô hình theo thời gian: RBAC0→ RBAC1→ RBAC2→ RBAC3
+ans=A
+ref=is-lec-b06:14;is-textbook:148
+why=Vai trò phản ánh trực tiếp công việc trong tổ chức; mỗi vai trò chỉ được gán các quyền cần thiết.
+B=RBAC là mô hình riêng, không phải bản thừa kế từ DAC và MAC.
+C=RBAC1 và RBAC2 cùng mở rộng trực tiếp từ RBAC0, còn RBAC3 kết hợp cả hai; đây không phải chuỗi nối tiếp theo thời gian.
+@q 20|3|2|single|Mật mã khóa công khai|key
+Thuật toán RSA thuộc dạng nào của thuật mã hóa (xét trên phương diện an toàn)?
+A) An toàn vô điều kiện
+B) An toàn chứng minh được
+C) An toàn thực tiễn
+ans=B,C
+any=1
+ref=is-lec-b02:17-18;is-textbook:31-32
+why=RSA dựa trên một bài toán được tin là khó (phân tích thừa số, căn bậc e) nên có thể xếp vào an toàn chứng minh được theo nghĩa quy về bài toán khó, hoặc an toàn thực tiễn vì chưa ai phá được với khóa đủ dài. Đáp án của giảng viên chấp nhận cả hai.
+A=Kẻ tấn công có đủ năng lực tính toán sẽ phân tích được n, nên RSA không an toàn vô điều kiện.
+note=Đáp án của giảng viên: "b hoặc c".
+@q 21|3-4|5|essay|Giao thức xác thực|solution
+(Tự luận, câu 1) Sinh viên xác định X = MSSV mod 2 và Y = <hàng chục của MSSV> mod 2.
+Thầy Lâm giới thiệu giao thức PRT_AU và bốn sinh viên An, Bình, Chi, Dũng đưa ra các phiên bản mới:
+{PROT}
+Phân tích rõ mục đích của PRT_AU và từ đó so sánh với PROT_0X để thấy rõ ưu nhược điểm.
+ans=Mục đích của giao thức PRT_AU là xác thực danh tính (trong đăng nhập) bằng mật khẩu. Hệ thống (S) chỉ cần lưu giá trị băm của mật khẩu.
+So với giải pháp của An hay Chi, PRT_AU yếu hơn: có vẻ dùng timestamp để chống tấn công phát lại nhưng không thành công, vì kẻ địch hoàn toàn có thể tạo T giả kết hợp với H(PW_A) đã nghe trộm. Giải pháp của An và Chi đều chống được replay attack: An dùng cơ chế thách thức-đáp ứng với số ngẫu nhiên R, còn Chi đưa T vào trong băm nên không thể can thiệp. Ở cả 2 giải pháp này S phải lưu chính mật khẩu của A (chứ không phải chỉ giá trị băm).
+exp=Bài giảng: is-lec-b05 trang 13–16 (PAP, CHAP, xác thực bằng khóa chung).
+@q 22|3-4|5|essay|Giao thức xác thực|solution
+(Tự luận, câu 2) Cho các giao thức:
+{PROT}
+Phân tích chỉ rõ sự khác biệt và tính năng mới của PROT_1Y so với hai giao thức ở câu trên (PRT_AU và PROT_0X).
+ans=Điểm mới chung so với PRT_AU là xác thực với cơ chế thách thức-đáp ứng dùng giá trị ngẫu nhiên R, luôn thay đổi qua các phiên, vì thế kẻ địch không thể phát lại bản ghi cũ một cách tầm thường. Giải pháp của Bình vẫn cần S lưu mật khẩu gốc của người sử dụng, còn giải pháp của Dũng thì S chỉ cần lưu giá trị băm của mật khẩu.
+Tính năng mới (và cũng là điểm khác biệt chính với PROT_0X) là PROT_1Y tạo ra khóa phiên mới cho người dùng A, có thể dùng luôn để kết nối bằng mật mã với hệ thống trong phần trao đổi dữ liệu tiếp theo.
+exp=Bài giảng: is-lec-b05 trang 13–16; is-lec-b04 trang 16–18.
+@q 23|4|4|essay|Giao thức phân phối khóa|solution
+(Tự luận, câu 3) Thầy Lâm sau đó trình bày một phiên bản nâng cao khác và thách thức lớp phân tích và tìm ra vấn đề còn tồn tại.
+1) A→S: ID_A || ID_B || r1
+2) S→A: {ID_A || ID_B || r1 || ks || {ID_A || ks || r1} p_B } p_A
+3) A→B: {ID_A || ks || r1} p_B
+4) B→A: {r2} ks
+5) A→B: {r1 + r2} ks
+Sinh viên Đạt đã phân tích đúng vấn đề tồn tại và tìm ra giải pháp khắc phục thành công, chỉ cần thực hiện 1 sửa đổi ở bước 5. Em hãy phân tích mục đích của giao thức và thử đoán xem vấn đề tồn tại mà Đạt chỉ ra. Nếu có thể hãy chỉ ra giải pháp khắc phục cũng như ý tưởng giải quyết của Đạt.
+ans=Giao thức tạo khóa phiên cho A và B thông qua hỗ trợ của S (bao hàm sự xác thực của S đối với A) và hy vọng chống được kẻ địch biết khóa phiên cũ. Ý tưởng của người thiết kế là kẻ địch có khóa phiên cũ cũng không thể đáp ứng thành công ở bước 5 do không biết r1.
+Tuy nhiên kẻ địch có thể đã ghi chép toàn bộ các thông điệp trong quá khứ, nên truy được các thông điệp đã dùng với khóa phiên cũ và từ đó tìm ra r1. Đây là điểm yếu Đạt đã phát hiện. Giải pháp khắc phục là che giấu r1, chẳng hạn dùng băm trong bước 5.
+exp=Vì sao tìm được r1: có ks cũ, kẻ địch giải mã bước 4 cũ được r2, giải mã bước 5 cũ được r1 + r2, rồi trừ ra r1. Sau đó phát lại bước 3 cũ và trả lời đúng bước 5. Nếu bước 5 gửi {H(r1 || r2)} ks thì không tính ngược ra r1 được. Ngoài ra r1 đã gửi rõ ở bước 1, nên muốn che giấu r1 thật sự thì bước 1 cũng không được để lộ r1. Bài giảng: is-lec-b04 trang 24–27.
+note=Phần đáp án là của giảng viên (bản "đáp án vắn tắt"), đã biên tập câu chữ. Lưu ý r1 bị gửi rõ ở bước 1 là nhận xét của Claude, không có trong đáp án.
+@doc is-exam-ck20221
+@q 01|1|4|essay|Giao thức phân phối khóa|derived
+Giả sử A và B có cùng một bên tin cậy thứ 3 là C. A và B muốn thông qua C để thiết lập một khóa phiên $k_s$ sử dụng giao thức trao đổi khoá với hệ mật mã đối xứng như sau:
+1) Alice → Cathy: { request for session key to Bob } $k_{AC}$
+2) Cathy → Alice: { $k_s$ } $k_{AC}$ || { $k_s$ } $k_{BC}$
+3) Alice → Bob: { $k_s$ } $k_{BC}$
+Trong đó, $k_{AC}$, $k_{BC}$ lần lượt là khoá chung của A và C, khoá chung của B và C.
+a) Hãy phân tích điểm yếu của giao thức trên (1.5 điểm)
+b) Hãy chỉnh sửa lại giao thức để khắc phục các điểm yếu phân tích trong câu a (1.5 điểm)
+ans=a) Điểm yếu:
+- Bob không biết khóa $k_s$ dùng để nói chuyện với ai, vì thông điệp 3 không chứa danh tính của Alice.
+- Tấn công phát lại: Eve ghi lại thông điệp 3 và các bản tin dữ liệu mã hóa bằng $k_s$, sau đó gửi lại cho Bob. Bob không phân biệt được phiên cũ và phiên mới. Nếu $k_s$ cũ bị lộ, Eve mạo danh được Alice.
+- Alice cũng không biết thông điệp 2 là trả lời cho yêu cầu hiện tại hay là bản cũ bị phát lại.
+- Hai bên chưa xác nhận với nhau rằng bên kia đang có $k_s$.
+b) Một cách sửa (Needham-Schroeder có nhãn thời gian):
+1) A → C: A || B || r1
+2) C → A: { A || B || r1 || $k_s$ || { A || $k_s$ || T } $k_{BC}$ } $k_{AC}$
+3) A → B: { A || $k_s$ || T } $k_{BC}$
+4) B → A: { r2 } $k_s$
+5) A → B: { r2 − 1 } $k_s$
+Danh tính cho biết khóa thuộc về ai; r1 bảo đảm trả lời của C là mới; T giúp Bob loại khóa phiên cũ; bước 4 và 5 xác nhận hai bên cùng có $k_s$. Phép mã hóa cần có kiểm tra toàn vẹn.
+exp=Lời giải do Claude soạn dựa trên bài giảng is-lec-b04 trang 23–27; đề không kèm đáp án.
+@q 02|1|4|essay|Phân phối khóa công khai|derived
+Dưới đây là sơ đồ của một giao thức trao đổi khóa phiên sử dụng hệ mật mã khóa công khai, với $e_A$, $e_B$ tương ứng là khóa công khai của A và B, $k_s$ là khóa phiên được tạo ra.
+1) Alice → Bob: $e_A$
+2) Bob → Alice: $e_B$
+3) Alice → Bob: { $k_s$ } $e_B$
+a) Hãy phân tích điểm yếu của giao thức trên (1.5 điểm)
+b) Hãy chỉnh sửa lại giao thức để khắc phục các điểm yếu phân tích trong câu a (1.5 điểm)
+ans=a) Điểm yếu:
+- Khóa công khai không được xác thực nên bị tấn công man-in-the-middle: Eve thay $e_B$ bằng $e_E$ của mình, giải mã được $k_s$, rồi mã hóa lại bằng $e_B$ thật và gửi cho Bob. Eve đọc và sửa được mọi bản tin sau đó.
+- Bob không biết ai đã gửi $k_s$, vì ai cũng mã hóa được bằng $e_B$.
+- Không có yếu tố chống phát lại: Eve gửi lại được { $k_s$ } $e_B$ của phiên cũ.
+b) Một cách sửa: dùng chứng thư số do CA mà hai bên tin cậy cấp, kèm nonce và chữ ký.
+1) A → B: Cert_A || r1
+2) B → A: Cert_B || r2 || Sign_B(r1 || r2 || A)
+3) A → B: { A || $k_s$ } $e_B$ || Sign_A({ A || $k_s$ } $e_B$ || r1 || r2 || B)
+Mỗi bên kiểm tra chứng thư (chữ ký của CA, thời hạn, trạng thái thu hồi) trước khi dùng khóa, rồi kiểm tra chữ ký và nonce.
+exp=Lời giải do Claude soạn dựa trên bài giảng is-lec-b04 trang 32–33 (tấn công người đứng giữa) và 40–48 (chứng thư số); đề không kèm đáp án.
+@q 03|1|9|essay|An toàn an ninh mạng|derived
+a) Mục tiêu của chuẩn WEP là gì, trình bày các giao thức được sử dụng trong chuẩn WEP để đạt được các mục tiêu đó. (2 điểm)
+b) Trình bày các lỗ hổng trong việc đảm bảo tính mật và tính toàn vẹn của chuẩn WEP (2 điểm).
+ans=a) WEP nhằm làm cho mạng Wi-Fi an toàn tương đương mạng có dây, với ba mục tiêu:
+- Tính mật: mã hóa khung tin bằng mã dòng RC4, khóa mỗi khung là IV (24 bit) ghép với khóa chung (40 hoặc 104 bit). IV gửi rõ kèm khung tin.
+- Tính toàn vẹn: thêm giá trị kiểm tra ICV tính bằng CRC-32 vào dữ liệu rồi mã hóa cùng dữ liệu.
+- Kiểm soát truy cập: xác thực bằng khóa chung theo kiểu thách thức – đáp ứng (điểm truy cập gửi chuỗi ngẫu nhiên, máy trạm mã hóa rồi gửi lại).
+b) Lỗ hổng về tính mật:
+- IV chỉ có 24 bit nên bị lặp sau tối đa 2^24 khung; nếu chọn ngẫu nhiên thì trùng chỉ sau khoảng vài nghìn khung. Lặp IV nghĩa là lặp dòng khóa: c1 ⊕ c2 = m1 ⊕ m2.
+- Khóa chung dùng lâu dài cho mọi máy, không có cơ chế đổi khóa.
+- Một số IV yếu làm lộ dần các byte của khóa (tấn công FMS), nên thu đủ khung tin là khôi phục được khóa.
+- Bước xác thực lộ cả bản rõ và bản mã của chuỗi thách thức, tức là lộ một đoạn dòng khóa.
+Lỗ hổng về tính toàn vẹn:
+- CRC-32 không dùng khóa và là phép tuyến tính. Kẻ tấn công chọn thay đổi Δ, gửi c ⊕ (Δ || CRC(Δ)) thì khung tin sau giải mã vẫn có ICV hợp lệ, dù không biết khóa.
+- Không chống phát lại; biết một đoạn dòng khóa là chèn được khung tin giả.
+exp=Lời giải do Claude soạn từ kiến thức chung về WEP. Bài giảng trong bộ tài liệu này không trình bày WEP, nên hãy đối chiếu với tài liệu của lớp; phần lặp dòng khóa có thể xem ở is-lec-b02 trang 35–37.

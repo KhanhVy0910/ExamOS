@@ -1,0 +1,284 @@
+@doc ce-exam-gk20231
+Q|d1-01|1|1|Dữ liệu số
+(Đề 1 – trắc nghiệm) Trong các lựa chọn sau, lựa chọn nào không phải là bản tin số?
+A) Mã Morse
+B) Biểu đồ thống kê nồng độ bụi mịn tại một điểm trong thành phố có vượt ngưỡng nguy hiểm hay không
+C) Biểu đồ giá của các mã chứng khoán theo ngày
+D) Dữ liệu nhiệt độ từ vi điều khiển gửi ra LED 7 thanh
+ans=C|src=derived
+exp=A, B, D đều lấy giá trị từ một tập hữu hạn ký hiệu/mức; C là đồ thị giá trị biến thiên theo thời gian.
+note=Độ tin cậy thấp: đề không kèm đáp án.
+Q|d1-02|1|2|Tín hiệu tương tự và tín hiệu số
+Phát biểu sau đây là đúng hay sai: "Tín hiệu tương tự là tín hiệu không lặp lại theo chu kỳ"?
+A) Đúng
+B) Sai
+ans=B|src=derived
+exp=Tương tự/số và tuần hoàn/không tuần hoàn là hai cách phân loại độc lập; ví dụ $\sin t$ là tín hiệu tương tự tuần hoàn.
+Q|d1-03|1|1|Ưu nhược điểm truyền thông số
+Khả năng kháng tạp âm của truyền thông số so với truyền thông tương tự như thế nào? Chọn đáp án phù hợp nhất.
+A) Truyền thông số tốt hơn
+B) Truyền thông tương tự tốt hơn
+C) Không kết luận được
+ans=A|src=derived
+exp=Bộ thu số chỉ cần quyết định đúng ký hiệu trong tập hữu hạn nên loại bỏ được nhiễu nhỏ.
+Q|d1-04|1|2|Tín hiệu năng lượng
+Hãy xác định năng lượng của tín hiệu: $g(t)=5\sin(2\pi ft+\pi/2)$
+ans=∞|src=derived
+exp=Tín hiệu tuần hoàn có năng lượng vô hạn; công suất $P=5^2/2=12.5$.
+Q|d1-05|1|2|Tín hiệu năng lượng
+Tín hiệu sau đây có phải là tín hiệu năng lượng không? $x(t)=-\frac13t+1$ với $0\le t\le3$; $x(t)=0$ với $t<0$, $t>3$
+A) Có
+B) Không
+ans=A|src=derived
+exp=$E=\int_0^3(1-t/3)^2dt=1$, hữu hạn và khác 0.
+Q|d1-06|1|2|Phép toán với tín hiệu
+Tín hiệu $x(t)$ có dạng đồ thị như hình a) (giảm tuyến tính từ 1 tại $t=0$ về 0 tại $t=3$), xác định hàm $y(t)$ (với đồ thị như hình b): tăng tuyến tính từ 0 tại $t=-2/3$ đến 1 tại $t=1/3$ rồi về 0) theo $x(t)$?
+ans=y(t) = x(1 − 3t)|src=derived
+exp=Nén 3 lần, lật và dịch: tại $t=1/3$: $x(0)=1$; tại $t=-2/3$: $x(3)=0$.
+fig=1:0.5,0.15,0.95,0.28
+Q|d1-07|1|2|Tích chập
+Cho tín hiệu $x(t)=2$ với $1/2\le t\le3$, bằng 0 ngoài khoảng đó. Giá trị lớn nhất của $y(t)=x(t)*x(t)$ là bao nhiêu? Lưu ý: * là phép tích chập.
+ans=10|src=derived
+exp=Tự chập của xung chữ nhật biên độ $A$, độ rộng $W$ là xung tam giác đỉnh $A^2W=4\cdot2.5=10$ (tại $t=3.5$).
+Q|d1-08|1|3|Không gian Hamming
+Khoảng cách Hamming của 2 chuỗi bit: A = 110101 và B = 110101 là bao nhiêu?
+ans=0|src=derived
+exp=Hai chuỗi giống hệt nhau (theo chữ đọc được trong ảnh).
+Q|d1-09|1|3|Gán nhãn nhị phân
+Chùm tín hiệu $M=\{s_i,\ 1\le i\le8,\ i\in N\}$, với phép gán nhãn nhị phân (ánh xạ 1-1 giữa chùm tín hiệu M và không gian Hamming) thì mỗi dạng sóng truyền $s_i$ sẽ tương ứng với bao nhiêu bit?
+ans=3 bit|src=derived
+exp=$k=\log_2 8=3$.
+Q|d1-10|1,2|1|Kênh truyền
+Lựa chọn nào sau đây không phải là một kênh truyền trong truyền thông số?
+A) Cáp đồng trục
+B) Cáp quang
+C) Môi trường chân không
+D) Đường dẫn nhiệt
+ans=D|src=derived
+exp=Cáp đồng trục, cáp quang và chân không đều truyền được sóng điện từ/ánh sáng.
+Q|d1-tl|1|8|Mật độ phổ công suất
+TỰ LUẬN. Cho chùm tín hiệu: $M=\{s_1(t)=+3P_T(t),\ s_2(t)=+P_T(t),\ s_3(t)=-P_T(t),\ s_4(t)=-3P_T(t)\}$
+a) Xác định dạng không gian tín hiệu dưới dạng vector
+b) Tính trung bình và phương sai của các hệ số a[n] của các tín hiệu truyền
+c) Tính mật độ phổ công suất G(f) của không gian tín hiệu
+d) Vẽ mật độ phổ công suất G(f)
+src=derived
+exp=a) $b_1(t)=\frac{1}{\sqrt T}P_T(t)$; $s_1=(3\sqrt T)$, $s_2=(\sqrt T)$, $s_3=(-\sqrt T)$, $s_4=(-3\sqrt T)$. b) Với xung $p(t)=P_T(t)$, $a[n]\in\{\pm1,\pm3\}$ đồng xác suất: $\mu_a=0$, $\sigma_a^2=\frac{9+1+1+9}{4}=5$. c) $|P(f)|=T|\mathrm{sinc}(fT)|$, $G(f)=\frac{\sigma_a^2|P(f)|^2}{T}=5T\,\mathrm{sinc}^2(fT)$. d) Đỉnh $5T$ tại $f=0$, triệt tiêu tại $f=k/T$, $k\neq0$; búp chính rộng từ $-1/T$ đến $1/T$.
+Q|d2-02|2|2|Tín hiệu tương tự và tín hiệu số
+(Đề 2 – trắc nghiệm) Phát biểu sau đây là đúng hay sai: "Tín hiệu số là tín hiệu luôn lặp lại theo chu kỳ"?
+A) Đúng
+B) Sai
+ans=B|src=derived
+exp=Tín hiệu số không nhất thiết tuần hoàn, ví dụ chuỗi dữ liệu ngẫu nhiên.
+Q|d2-03|2|2|Tín hiệu công suất
+Hãy xác định công suất của tín hiệu: $g(t)=3\sin(2\pi ft+\pi/4)$
+ans=4.5|src=derived
+exp=$P=A^2/2=9/2=4.5$ (W).
+Q|d2-04|2|2|Tín hiệu công suất
+Tín hiệu sau đây có phải là tín hiệu công suất không? $x(t)=-\frac13t+1$ với $0\le t\le3$; $x(t)=0$ với $t<0$, $t>3$
+A) Có
+B) Không
+ans=B|src=derived
+exp=Năng lượng hữu hạn ($E=1$) nên công suất trung bình bằng 0: là tín hiệu năng lượng.
+Q|d2-05|2|1|Hệ thống truyền thông
+Trong hệ thống truyền thông số, vai trò của bộ chuyển đổi đầu vào để làm gì?
+A) Chuyển đổi tín hiệu từ dạng tương tự sang dạng số
+B) Để lọc nhiễu
+C) Chuyển đổi dữ liệu tương tự sang tín hiệu điện
+D) Không có đáp án đúng
+ans=C|src=derived
+exp=Bộ chuyển đổi đầu vào (input transducer) biến bản tin vật lý (âm thanh, ánh sáng…) thành tín hiệu điện.
+Q|d2-06|2|2|Phép toán với tín hiệu
+Tín hiệu $x(t)$ có dạng đồ thị như hình a) (giảm tuyến tính từ 1 tại $t=0$ về 0 tại $t=3$), xác định hàm $y(t)$ (với đồ thị như hình b): bằng 1 tại $t=-1$, giảm tuyến tính về 0 tại $t=1/2$) theo $x(t)$?
+ans=y(t) = x(2t + 2)|src=derived
+exp=Tại $t=-1$: $x(0)=1$; tại $t=1/2$: $x(3)=0$.
+fig=2:0.45,0.25,0.85,0.36
+Q|d2-07|2|2|Tích chập
+Cho tín hiệu $x(t)=3$ với $1\le t\le5$, bằng 0 ngoài khoảng đó. Giá trị lớn nhất của $y(t)=x(t)*x(t)$ là bao nhiêu? Lưu ý: * là phép tích chập.
+ans=36|src=derived
+exp=$A^2W=9\cdot4=36$ (tại $t=6$).
+Q|d2-08|2|3|Không gian Hamming
+Khoảng cách Hamming của 2 chuỗi bit: A = 110101 và B = 111011 là bao nhiêu?
+ans=3|src=derived
+exp=110101 ⊕ 111011 = 001110, có 3 bit 1.
+Q|d2-09|2|3|Gán nhãn nhị phân
+Chùm tín hiệu $M=\{s_i,\ 1\le i\le2,\ i\in N\}$, với phép gán nhãn nhị phân (ánh xạ 1-1 giữa chùm tín hiệu M và không gian Hamming) thì mỗi dạng sóng truyền $s_i$ sẽ tương ứng với bao nhiêu bit?
+ans=1 bit|src=derived
+exp=$\log_2 2=1$.
+Q|d2-10|2|2|Định lý lấy mẫu
+Tần số lấy mẫu của một tín hiệu tương tự cần tối thiểu là bao nhiêu (lần tần số lớn nhất) để có thể khôi phục nguyên vẹn tín hiệu đó từ các mẫu của nó?
+A) 1
+B) 2
+C) 4
+D) 8
+ans=B|src=derived
+exp=Định lý Nyquist–Shannon: $f_s\ge2f_{max}$.
+Q|d2-tl|2|6|Bộ lọc phối hợp
+TỰ LUẬN. Cho chùm tín hiệu: $M=\{s_1(t)=+2P_T(t),\ s_2(t)=-P_T(t)\}$
+a) Vẽ dạng sóng truyền cho chuỗi $u_T=10101001\ldots$
+b) Xác định bộ lọc phối hợp (MF)
+c) Xác định và vẽ đầu ra của bộ lọc phối hợp (trong trường hợp không tạp âm)
+d) Kiểm chứng giá trị mẫu đầu ra của bộ lọc phối hợp (tại t = (n+1)T) với các ký tự đã truyền
+src=derived
+exp=Giả sử gán nhãn $e(1)=s_1,\ e(0)=s_2$. a) Dạng sóng lần lượt ở các mức $+2,-1,+2,-1,+2,-1,-1,+2$, mỗi mức kéo dài $T$. b) $b_1(t)=\frac1{\sqrt T}P_T(t)$, $q(t)=b_1(T-t)=\frac1{\sqrt T}P_T(t)$. c) $b_1*q$ là xung tam giác đỉnh 1 tại $t=T$, đáy $[0,2T]$; đầu ra $y(t)=\sum_na[n]\,\triangle(t-nT)$ với $a[n]\in\{2\sqrt T,-\sqrt T\}$, tức đường gấp khúc nối các giá trị mẫu. d) $y((n+1)T)=a[n]$: $2\sqrt T,-\sqrt T,2\sqrt T,-\sqrt T,2\sqrt T,-\sqrt T,-\sqrt T,2\sqrt T$ — trùng các ký hiệu đã truyền, không có ISI.
+Q|k2-01|3|9|Tiêu chuẩn Nyquist
+(Bài kiểm tra giữa kỳ số 2 – Đề 01) Bộ lọc thông thấp lý tưởng có thoả mãn tiêu chuẩn Nyquist trong miền thời gian không?
+A) Có
+B) Không
+ans=A|src=derived
+exp=$\mathrm{sinc}(t/T)$ bằng 1 tại $t=0$ và bằng 0 tại $t=kT$.
+Q|k2-02|3|9|Nhiễu liên ký hiệu
+Cho không gian tín hiệu M được sinh bởi vector trực chuẩn $p(t)$ trong miền thời gian $[0,T]$. Giả sử sử dụng bộ lọc phối hợp với đáp ứng xung $h(t)=p(T-t)$. Khi đó, $x(t)=p(t)*h(t)$ phải thoả mãn điều kiện gì để hệ thống truyền thông tránh được hiện tượng nhiễu ISI?
+A) Tần số lớn nhất trong phổ tín hiệu của x(t) phải bằng 1/4T
+B) Tần số lớn nhất trong phổ tín hiệu của x(t) phải bằng 1/3T
+C) Tần số lớn nhất trong phổ tín hiệu của x(t) phải nhỏ hơn 1/2T
+D) Tần số lớn nhất trong phổ tín hiệu của x(t) phải bằng 1/2T
+ans=D|src=derived
+exp=Điều kiện cần là $f_{max}\ge1/2T$; trong các phương án chỉ D thoả.
+Q|k2-03|3|9|Bộ lọc cos nâng
+Một bộ lọc cosine nâng (raised cosine) với hệ số uốn là 0.99 có thoả mãn tiêu chuẩn Nyquist trong miền thời gian không?
+A) Không kết luận được
+B) Có
+C) Không
+ans=B|src=derived
+exp=Bộ lọc cos nâng thoả Nyquist với mọi $0\le\alpha\le1$.
+Q|k2-04|3|9|Bộ lọc cos nâng
+Bộ lọc cos nâng (raised cosine) có hệ số uốn là 0.5 và bộ lọc thông thấp lý tưởng có hiệu suất phổ bằng nhau?
+A) Đúng
+B) Sai
+ans=B|src=derived
+exp=Hiệu suất phổ giảm $(1+\alpha)=1.5$ lần so với bộ lọc lý tưởng.
+Q|k2-05|3|10|Điều chế băng tần cơ sở
+Phương án nào sau đây chỉ gồm các kỹ thuật điều chế băng tần cơ sở?
+A) 2-PSK, 2-QAM, 2-PAM
+B) 4-QAM, BPSK
+C) 4-PSK, 4-QAM, 4-FSK
+D) Không có đáp án
+ans=D|src=derived
+exp=PSK, QAM, FSK đều là điều chế thông dải; chỉ PAM là băng cơ sở.
+Q|k2-06|3|10|Điều chế băng tần cơ sở
+Phát biểu nào sau đây là đúng?
+A) Điều chế băng tần cơ sở có mật độ phổ công suất tập trung xung quanh tần số $nf_0$ (với $n\in N, f_0\neq0$)
+B) Điều chế băng tần dải qua có mật độ phổ công suất tập trung xung quanh tần số $nf_0$ (với $n\in N, f_0\neq0$)
+C) Điều chế băng tần cơ sở có mật độ phổ công suất tập trung xung quanh tần số $f_0=0$
+D) Không có đáp án
+ans=C|src=derived
+exp=Băng cơ sở: phổ quanh $f=0$; dải qua: phổ quanh $\pm f_0\neq0$.
+Q|k2-07|3|10|Điều chế 2-PAM
+Các tín hiệu trong không gian tín hiệu 2-PAM là:
+A) Trực giao
+B) Đối cực
+C) Cả trực giao và đối cực
+D) Chưa kết luận được
+ans=B|src=derived
+exp=$s_1=-s_2$.
+Q|k2-08|3|2|Biến đổi Fourier
+Có bao nhiêu thành phần tần số trong phổ (từ biến đổi Fourier) của một xung vuông [-T/2, T/2]?
+A) 1
+B) 2
+C) 3
+D) Không xác định được
+ans=D|src=derived
+exp=Phổ là hàm sinc liên tục, trải trên vô số tần số.
+Q|k2-09|3|10|Băng thông PAM
+Phương pháp điều chế số 2-PAM có tốc độ truyền bit là 10 kbps, giả sử bộ lọc thông thấp lý tưởng được sử dụng, thì băng thông tổng trong trường hợp lý tưởng là bao nhiêu?
+ans=5 kHz|src=derived
+exp=$B=R_s/2=10/2=5$ kHz.
+Q|k2-10|3|10|Băng thông PAM
+Cho một kênh với băng thông 2 kHz và tín hiệu truyền qua kênh này với sử dụng không gian 2-PAM và bộ lọc RRC có hệ số uốn 0.35. Tốc độ truyền bit lớn nhất có thể đạt được là bao nhiêu?
+ans=≈ 2963 bps|src=derived
+exp=$R_b=\frac{2B}{1+\alpha}=\frac{4000}{1.35}\approx2963$ bps.
+Q|k2-11|3|10|Biểu đồ mắt
+Độ mở của biểu đồ mắt (eye diagram) với không gian 2-PAM càng lớn thì hiệu năng của hệ thống:
+A) Tăng
+B) Giảm
+C) Có thời điểm tăng và có thời điểm giảm
+ans=A|src=derived
+exp=Mắt mở rộng nghĩa là dự trữ chống nhiễu và chống lệch thời điểm lấy mẫu lớn hơn.
+Q|k2-12|3|10|Xác suất lỗi PAM
+Hệ thống truyền thông số dùng không gian 2-PAM có thể cung cấp năng lượng truyền cho mỗi bit là $5\cdot10^{-6}$ [Watt.s]. Biết rằng công suất tạp âm trắng Gauss là $10^{-6}$ [Watt/Hz], xác suất lỗi ký tự của hệ thống là bao nhiêu? (Tham khảo bảng tra cứu hàm erfc)
+ans=≈ 7.8·10⁻⁴|src=derived
+exp=$P_s=\frac12\mathrm{erfc}(\sqrt5)\approx7.8\cdot10^{-4}$ (hiểu $N_0=10^{-6}$).
+Q|k2-13|3|10|Điều chế m-PAM
+Các tín hiệu trong không gian tín hiệu 8-PAM là:
+A) Đối cực từng cặp một
+B) Trực giao từng cặp một
+C) Cả trực giao và đối cực
+D) Chưa kết luận được
+ans=A|src=derived
+exp=Chòm sao đối xứng qua gốc: $\pm\alpha,\pm3\alpha,\pm5\alpha,\pm7\alpha$.
+Q|k2-14|3|10|Điều chế m-PAM
+Mỗi dạng sóng truyền trong không gian tín hiệu M-PAM tương ứng với bao nhiêu bit?
+ans=log₂M bit|src=derived
+Q|k2-15|3|10|Gán nhãn Gray
+Trong chòm sao (constellation) của không gian tín hiệu 16-PAM, khoảng giữa 2 vector sóng truyền có mã Gray lần lượt là 1100 và 1010 là bao nhiêu? Giả sử các dạng sóng truyền có dạng $s(t)=\sum_na[n]p(t-nT)$, với $a[n]=\{+\alpha,-\alpha\}$.
+ans=8α|src=derived
+exp=Trong mã Gray phản xạ, 1100 ở vị trí 8, 1010 ở vị trí 12 → 4 bước × $2\alpha=8\alpha$.
+Q|k2-16|3|10|Điều chế PAM
+Trong điều chế PAM thì các bit thông tin được liên hệ với đại lượng nào?
+A) Tần số sóng mang
+B) Pha của sóng mang
+C) Biên độ sóng mang
+D) Cả pha và biên độ sóng mang
+ans=C|src=derived
+Q|k2-17|3|11|Các loại điều chế
+Trong điều chế FSK thì các bit thông tin được liên hệ với đại lượng nào?
+A) Tần số sóng mang
+B) Pha của sóng mang
+C) Biên độ sóng mang
+D) Cả pha và biên độ sóng mang
+ans=A|src=derived
+Q|k2-18|3|10|Băng thông PAM
+Không gian tín hiệu 8-PAM có tốc độ truyền bit là 16 kbps. Trong trường hợp bộ lọc thông thấp lý tưởng, băng thông tổng trong trường hợp lý tưởng là bao nhiêu?
+ans=≈ 2.67 kHz|src=derived
+exp=$R_s=16/3\approx5.33$ kbaud; $B=R_s/2\approx2.67$ kHz.
+Q|k2-19|3|10|Hiệu suất phổ PAM
+Không gian tín hiệu 8-PAM có tốc độ truyền bit là 8 kbps. Hiệu suất phổ trong trường hợp sử dụng bộ lọc thông thấp lý tưởng so với sử dụng bộ lọc RRC có hệ số uốn 0.5 như thế nào?
+ans=Lớn hơn 1.5 lần (6 so với 4 bps/Hz)|src=derived
+exp=$\eta=\frac{2\log_2M}{1+\alpha}$: lý tưởng 6, RRC $6/1.5=4$ bps/Hz.
+Q|k2-20|3|10|Xác suất lỗi PAM
+Không gian tín hiệu 256-PAM có hiệu suất so với không gian tín hiệu 128-PAM như thế nào? (Viết đáp án xấp xỉ theo đơn vị dB.)
+ans=Kém hơn ≈ 5.4 dB|src=derived
+exp=Để cùng tỉ lệ lỗi cần $E_b/N_0$ tỉ lệ với $\frac{M^2-1}{3\log_2M}$: tỉ số $\frac{65535/24}{16383/21}\approx3.5\Rightarrow10\lg3.5\approx5.44$ dB.
+Q|k2-21|3|10|Điều chế m-PAM
+Trong phương pháp điều chế PAM, nếu tăng số lượng sóng mang thì năng lượng để truyền một bit sẽ thế nào?
+A) Tăng
+B) Giảm
+C) Không đổi
+D) Chưa kết luận được
+ans=A|src=derived
+exp=Hiểu "số lượng sóng" là số mức M: với cùng khoảng cách tối thiểu $2\alpha$, $E_b=\frac{(M^2-1)\alpha^2}{3\log_2M}$ tăng theo M.
+note=Cách diễn đạt của đề mơ hồ ("số lượng sóng mang"); độ tin cậy trung bình.
+Q|k2-22|3|10|So sánh xác suất lỗi
+Xác suất lỗi bit của phương pháp điều chế 2-PAM so với 4-ASK như thế nào?
+A) Giống nhau
+B) Nhỏ hơn
+C) Lớn hơn
+D) Chưa kết luận được
+ans=B|src=derived
+exp=4-ASK có cùng BER với 4-PAM, kém 2-PAM khoảng 4 dB.
+Q|k2-23|3|10|Điều chế ASK
+Hiệu suất phổ của phương pháp điều chế 128-ASK là bao nhiêu?
+ans=7 bps/Hz (bộ lọc lý tưởng)|src=derived
+exp=$\eta=\log_2128=7$ bps/Hz vì tín hiệu thông dải cần $B=R_s$.
+Q|k2-24|3|10|Điều chế ASK
+Hiệu suất phổ của phương pháp điều chế 4-ASK so với 4-PAM như thế nào?
+A) Bằng nhau
+B) Giảm một nửa
+C) Tăng một nửa
+D) Tăng gấp đôi
+ans=B|src=derived
+exp=ASK thông dải chiếm băng thông gấp đôi PAM băng cơ sở: 2 so với 4 bps/Hz.
+Q|k2-25|3|11|Điều chế 2-PSK
+Cho một kênh truyền với băng thông B, được tập trung xung quanh tần số 1 GHz. Nếu sử dụng phương pháp điều chế 2-PSK với bộ lọc RRC với hệ số uốn 0.5 thì kênh truyền có thể truyền tối đa bao nhiêu bit trên giây?
+ans=2B/3 bps|src=derived
+exp=$R_b=\frac{B}{1+\alpha}=\frac{B}{1.5}$.
+Q|k2-26|4|11|Điều chế 2-PSK
+Đầu ra của bộ lọc thông thấp trong sơ đồ thiết kế của bộ giải điều chế 2-PSK dùng để làm gì?
+ans=Được lấy mẫu tại cuối mỗi chu kỳ T để thu thành phần tín hiệu nhận trên cơ sở trực chuẩn, đưa vào bộ quyết định|src=derived
+exp=Sau khi nhân với sóng mang, bộ lọc thông thấp loại thành phần $2f_0$ và đóng vai trò bộ lọc phối hợp $p(T-t)$.
+Q|k2-27|4|11|Điều chế 4-PSK
+Trong điều chế 4-PSK, giả sử pha ban đầu của tín hiệu sóng truyền $s_1$ là $\pi/5$ thì pha của các tín hiệu còn lại là bao nhiêu?
+ans=7π/10, 6π/5, 17π/10|src=derived
+exp=Các pha cách đều $\pi/2$.
+=|ce-exam-chua-de:gk2-tl|4|Tự luận

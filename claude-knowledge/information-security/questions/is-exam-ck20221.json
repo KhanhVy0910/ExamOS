@@ -1,0 +1,73 @@
+{
+ "doc": "is-exam-ck20221",
+ "source": "information-security/past-exams/cuối kì/An toàn thông tin - cuối kì 20221.pdf",
+ "questions": [
+  {
+   "id": "is-exam-ck20221:01",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "Giao thức phân phối khóa",
+   "type": "essay",
+   "stem": "Giả sử A và B có cùng một bên tin cậy thứ 3 là C. A và B muốn thông qua C để thiết lập một khóa phiên $k_s$ sử dụng giao thức trao đổi khoá với hệ mật mã đối xứng như sau:\n1) Alice → Cathy: { request for session key to Bob } $k_{AC}$\n2) Cathy → Alice: { $k_s$ } $k_{AC}$ || { $k_s$ } $k_{BC}$\n3) Alice → Bob: { $k_s$ } $k_{BC}$\nTrong đó, $k_{AC}$, $k_{BC}$ lần lượt là khoá chung của A và C, khoá chung của B và C.\na) Hãy phân tích điểm yếu của giao thức trên (1.5 điểm)\nb) Hãy chỉnh sửa lại giao thức để khắc phục các điểm yếu phân tích trong câu a (1.5 điểm)",
+   "options": [],
+   "answer": "a) Điểm yếu:\n- Bob không biết khóa $k_s$ dùng để nói chuyện với ai, vì thông điệp 3 không chứa danh tính của Alice.\n- Tấn công phát lại: Eve ghi lại thông điệp 3 và các bản tin dữ liệu mã hóa bằng $k_s$, sau đó gửi lại cho Bob. Bob không phân biệt được phiên cũ và phiên mới. Nếu $k_s$ cũ bị lộ, Eve mạo danh được Alice.\n- Alice cũng không biết thông điệp 2 là trả lời cho yêu cầu hiện tại hay là bản cũ bị phát lại.\n- Hai bên chưa xác nhận với nhau rằng bên kia đang có $k_s$.\nb) Một cách sửa (Needham-Schroeder có nhãn thời gian):\n1) A → C: A || B || r1\n2) C → A: { A || B || r1 || $k_s$ || { A || $k_s$ || T } $k_{BC}$ } $k_{AC}$\n3) A → B: { A || $k_s$ || T } $k_{BC}$\n4) B → A: { r2 } $k_s$\n5) A → B: { r2 − 1 } $k_s$\nDanh tính cho biết khóa thuộc về ai; r1 bảo đảm trả lời của C là mới; T giúp Bob loại khóa phiên cũ; bước 4 và 5 xác nhận hai bên cùng có $k_s$. Phép mã hóa cần có kiểm tra toàn vẹn.",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20221",
+     "pages": [
+      1
+     ],
+     "no": "01"
+    }
+   ],
+   "explanation": "Lời giải do Claude soạn dựa trên bài giảng is-lec-b04 trang 23–27; đề không kèm đáp án."
+  },
+  {
+   "id": "is-exam-ck20221:02",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "Phân phối khóa công khai",
+   "type": "essay",
+   "stem": "Dưới đây là sơ đồ của một giao thức trao đổi khóa phiên sử dụng hệ mật mã khóa công khai, với $e_A$, $e_B$ tương ứng là khóa công khai của A và B, $k_s$ là khóa phiên được tạo ra.\n1) Alice → Bob: $e_A$\n2) Bob → Alice: $e_B$\n3) Alice → Bob: { $k_s$ } $e_B$\na) Hãy phân tích điểm yếu của giao thức trên (1.5 điểm)\nb) Hãy chỉnh sửa lại giao thức để khắc phục các điểm yếu phân tích trong câu a (1.5 điểm)",
+   "options": [],
+   "answer": "a) Điểm yếu:\n- Khóa công khai không được xác thực nên bị tấn công man-in-the-middle: Eve thay $e_B$ bằng $e_E$ của mình, giải mã được $k_s$, rồi mã hóa lại bằng $e_B$ thật và gửi cho Bob. Eve đọc và sửa được mọi bản tin sau đó.\n- Bob không biết ai đã gửi $k_s$, vì ai cũng mã hóa được bằng $e_B$.\n- Không có yếu tố chống phát lại: Eve gửi lại được { $k_s$ } $e_B$ của phiên cũ.\nb) Một cách sửa: dùng chứng thư số do CA mà hai bên tin cậy cấp, kèm nonce và chữ ký.\n1) A → B: Cert_A || r1\n2) B → A: Cert_B || r2 || Sign_B(r1 || r2 || A)\n3) A → B: { A || $k_s$ } $e_B$ || Sign_A({ A || $k_s$ } $e_B$ || r1 || r2 || B)\nMỗi bên kiểm tra chứng thư (chữ ký của CA, thời hạn, trạng thái thu hồi) trước khi dùng khóa, rồi kiểm tra chữ ký và nonce.",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20221",
+     "pages": [
+      1
+     ],
+     "no": "02"
+    }
+   ],
+   "explanation": "Lời giải do Claude soạn dựa trên bài giảng is-lec-b04 trang 32–33 (tấn công người đứng giữa) và 40–48 (chứng thư số); đề không kèm đáp án."
+  },
+  {
+   "id": "is-exam-ck20221:03",
+   "subject": "information-security",
+   "chapter": 9,
+   "topic": "An toàn an ninh mạng",
+   "type": "essay",
+   "stem": "a) Mục tiêu của chuẩn WEP là gì, trình bày các giao thức được sử dụng trong chuẩn WEP để đạt được các mục tiêu đó. (2 điểm)\nb) Trình bày các lỗ hổng trong việc đảm bảo tính mật và tính toàn vẹn của chuẩn WEP (2 điểm).",
+   "options": [],
+   "answer": "a) WEP nhằm làm cho mạng Wi-Fi an toàn tương đương mạng có dây, với ba mục tiêu:\n- Tính mật: mã hóa khung tin bằng mã dòng RC4, khóa mỗi khung là IV (24 bit) ghép với khóa chung (40 hoặc 104 bit). IV gửi rõ kèm khung tin.\n- Tính toàn vẹn: thêm giá trị kiểm tra ICV tính bằng CRC-32 vào dữ liệu rồi mã hóa cùng dữ liệu.\n- Kiểm soát truy cập: xác thực bằng khóa chung theo kiểu thách thức – đáp ứng (điểm truy cập gửi chuỗi ngẫu nhiên, máy trạm mã hóa rồi gửi lại).\nb) Lỗ hổng về tính mật:\n- IV chỉ có 24 bit nên bị lặp sau tối đa 2^24 khung; nếu chọn ngẫu nhiên thì trùng chỉ sau khoảng vài nghìn khung. Lặp IV nghĩa là lặp dòng khóa: c1 ⊕ c2 = m1 ⊕ m2.\n- Khóa chung dùng lâu dài cho mọi máy, không có cơ chế đổi khóa.\n- Một số IV yếu làm lộ dần các byte của khóa (tấn công FMS), nên thu đủ khung tin là khôi phục được khóa.\n- Bước xác thực lộ cả bản rõ và bản mã của chuỗi thách thức, tức là lộ một đoạn dòng khóa.\nLỗ hổng về tính toàn vẹn:\n- CRC-32 không dùng khóa và là phép tuyến tính. Kẻ tấn công chọn thay đổi Δ, gửi c ⊕ (Δ || CRC(Δ)) thì khung tin sau giải mã vẫn có ICV hợp lệ, dù không biết khóa.\n- Không chống phát lại; biết một đoạn dòng khóa là chèn được khung tin giả.",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20221",
+     "pages": [
+      1
+     ],
+     "no": "03"
+    }
+   ],
+   "explanation": "Lời giải do Claude soạn từ kiến thức chung về WEP. Bài giảng trong bộ tài liệu này không trình bày WEP, nên hãy đối chiếu với tài liệu của lớp; phần lặp dòng khóa có thể xem ở is-lec-b02 trang 35–37."
+  }
+ ],
+ "shared_question_refs": []
+}

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 444" width="350" height="444">
+  <rect width="350" height="444" fill="#ffffff" rx="6"/>
+  <defs>
+    <marker id="arrow-solid" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arrow-open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+    </marker>
+    <marker id="arrow-gen" viewBox="0 0 14 12" refX="13" refY="6" markerWidth="11" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#65a30d"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrow-navy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f296b"/>
+    </marker>
+  </defs>
+  <rect x="40" y="20" width="230" height="42" rx="4" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+  <text x="155.0" y="46" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#0f172a">Initial Requirements</text>
+  <line x1="155.0" y1="62" x2="155.0" y2="90" stroke="#65a30d" stroke-width="2.5" marker-end="url(#arrow-green)"/>
+  <rect x="40" y="92" width="230" height="42" rx="4" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+  <text x="155.0" y="118" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#0f172a">Initial Prototype</text>
+  <line x1="155.0" y1="134" x2="155.0" y2="162" stroke="#65a30d" stroke-width="2.5" marker-end="url(#arrow-green)"/>
+  <rect x="40" y="164" width="230" height="42" rx="4" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+  <text x="155.0" y="190" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#0f172a">Feedback</text>
+  <line x1="155.0" y1="206" x2="155.0" y2="234" stroke="#65a30d" stroke-width="2.5" marker-end="url(#arrow-green)"/>
+  <rect x="40" y="236" width="230" height="42" rx="4" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+  <text x="155.0" y="262" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#0f172a">Refine Requirements</text>
+  <line x1="155.0" y1="278" x2="155.0" y2="306" stroke="#65a30d" stroke-width="2.5" marker-end="url(#arrow-green)"/>
+  <rect x="40" y="308" width="230" height="42" rx="4" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+  <text x="155.0" y="334" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#0f172a">Refine Prototype</text>
+  <line x1="155.0" y1="350" x2="155.0" y2="378" stroke="#65a30d" stroke-width="2.5" marker-end="url(#arrow-green)"/>
+  <rect x="40" y="380" width="230" height="42" rx="4" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+  <text x="155.0" y="406" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#0f172a">Final Product</text>
+  <path d="M 270 329 L 312 329 L 312 185 L 273 185" fill="none" stroke="#65a30d" stroke-width="2.5" marker-end="url(#arrow-green)"/>
+</svg>

@@ -1,0 +1,933 @@
+@q os-bank-tn:001
+ref=os-lec-ch05:133;os-lec-dta:16
+why=Hai byte chữ ký ở cuối Master Boot là 55 AA.
+A=11BB không phải chữ ký trong bài giảng.
+B=AB54 không phải chữ ký trong bài giảng.
+C=14AD không phải chữ ký trong bài giảng.
+@q os-bank-tn:002
+ref=os-lec-dta:12;os-lec-ch05:147
+why=Một cluster có thể gồm 1, 2, 4, 8, 16, 32 hoặc 64 sector, chọn khi định dạng đĩa.
+A=Số sector mỗi cluster là một tham số trong boot sector nên không cố định.
+@q os-bank-tn:003
+ref=os-lec-dta:14;os-lec-ch05:210
+why=Mỗi phần tử thư mục dài 32 byte.
+B=64B là kích thước cả bảng phân vùng.
+C=48B không phải kích thước phần tử thư mục.
+D=16B là kích thước một phần tử bảng phân vùng.
+@q os-bank-tn:006
+ref=os-lec-ch05:120-125;os-lec-ch05:134
+why=Số hiệu sector dùng 6 bit và đánh số từ 1, nên mỗi rãnh tối đa 63 sector.
+A=127 cần 7 bit, vượt quá 6 bit dành cho sector.
+C=15 nhỏ hơn giá trị thường dùng của chuẩn IDE.
+D=31 chỉ tận dụng 5 bit.
+@q os-bank-tn:007
+ref=os-lec-dta:15;os-lec-ch05:197-205
+why=Các phần tử FAT ứng với cluster của một file tạo thành danh sách móc nối.
+A="Cluster Table" không có trong cấu trúc đĩa FAT.
+B=Root chỉ lưu cluster đầu tiên.
+C=Data area chứa nội dung file.
+@q os-bank-tn:008
+ref=os-lec-dta:16;os-lec-ch05:133
+why=Bảng phân vùng nằm trong Master Boot.
+A=Root chứa phần tử của các file.
+C=Boot Sector mô tả một đĩa logic, không mô tả các phân vùng.
+D="Sector Boot" chỉ là cách viết khác của Boot Sector.
+@q os-bank-tn:010
+ref=os-lec-dta:13;os-lec-ch05:147
+why=Trường ở offset 11h của Boot Sector (FAT16) lưu số phần tử của ROOT.
+A=Data area chỉ chứa dữ liệu của file.
+B=FAT quản lý cluster, không lưu kích thước ROOT.
+C=ROOT chỉ gồm các phần tử, không tự lưu số lượng.
+@q os-bank-tn:011
+ref=os-lec-ch05:199;os-lec-dta:15
+why=FAT32 dùng phần tử 32 bit.
+A=16B là 16 byte, nhầm đơn vị.
+B=32B là 32 byte, đó là kích thước phần tử thư mục.
+D=16 bit là phần tử của FAT16.
+@q os-bank-tn:012
+ref=os-lec-dta:11
+why=Hình trong bài giảng chia hệ thống quản lý file thành hệ thống truy nhập logic và hệ thống truy nhập vật lý (truy nhập cơ sở).
+B=Trái với hình trong bài giảng.
+@q os-bank-tn:013
+ref=os-lec-ch01:16-20
+why=Nêu đủ hai chức năng: quản lý tài nguyên và giúp khai thác phần cứng dễ dàng, hiệu quả.
+B=Thiếu quản lý tài nguyên.
+C="Điều hành hệ thống" không nêu rõ quản lý tài nguyên.
+D=Đây là các nhiệm vụ của từng thành phần, không phải chức năng chính.
+@q os-bank-tn:015
+ref=os-lec-ch02:89-93
+why=Luồng là đơn vị sử dụng CPU cơ bản, gồm định danh, bộ đếm lệnh, tập thanh ghi và ngăn xếp. Nguồn ghi khóa B, trái với bài giảng và với os-bank-ontap:071.
+C=Chỉ nói luồng xử lý mã, không nêu luồng gồm những gì.
+D=Ba phát biểu có phạm vi khác nhau, không cùng là định nghĩa đầy đủ.
+ans=A
+B=Chỉ nêu mã, thiếu bộ đếm lệnh, thanh ghi và ngăn xếp.
+@q os-bank-tn:016
+ref=os-lec-ch03:176;os-lec-dta:30
+why=Bài giảng: xác suất xảy ra bế tắc nhỏ nhưng tổn thất lớn.
+A=Xác suất lớn, tổn thất lớn thì dùng phòng ngừa.
+C=Tổn thất nhỏ thì không đáng chi phí kiểm tra trước mỗi lần phân phối.
+D=Xác suất nhỏ, tổn thất nhỏ thì dùng nhận biết và khắc phục.
+@q os-bank-tn:017
+ref=os-lec-ch01:62-63;os-lec-dta:4-5
+why=Hệ điều hành được định nghĩa theo nhiều góc độ quan sát, cả ba phát biểu đều đúng ở góc độ của mình.
+A=Đúng nhưng chưa đủ, đây là góc nhìn quản lý tài nguyên.
+B=Đúng nhưng chưa đủ, đây là góc nhìn hệ thống mô phỏng.
+C=Đúng nhưng chưa đủ, đây là góc nhìn giao diện với người dùng.
+@q os-bank-tn:018
+ref=os-lec-ch01:102
+why=Chương trình người dùng yêu cầu dịch vụ của hệ điều hành qua lời gọi hệ thống.
+B=Phần cứng báo cho hệ điều hành bằng ngắt.
+C=Chương trình phải qua hệ điều hành mới dùng được phần cứng.
+D=B và C sai.
+@q os-bank-tn:019
+ref=os-lec-ch01:85-93;os-lec19-ch05:12
+why=Theo khóa của nguồn: trình điều khiển gắn với thiết bị cụ thể và thường do hãng cung cấp. Bài giảng vẫn mô tả device driver là mã trong nhân, nên đây là lựa chọn "ít thuộc hệ điều hành nhất".
+A=Quản lý truy nhập file là thành phần của hệ điều hành.
+C=Lập lịch thuộc quản lý tiến trình.
+D=Quản lý bộ nhớ tự do thuộc quản lý bộ nhớ.
+@q os-bank-tn:020
+ref=os-lec-ch01:62;os-lec-dta:4-5
+why=Tạo ra máy logic với tài nguyên và khả năng mới là góc nhìn của nhà kỹ thuật.
+A=Người quản lý quan tâm quản lý chặt chẽ và khai thác tối ưu.
+B=Người sử dụng quan tâm sự thuận tiện.
+C=Người lập trình hệ thống coi hệ điều hành là môi trường đối thoại/mô phỏng.
+@q os-bank-tn:022
+ref=os-lec-dta:9
+why=Từ thế hệ III, processor điều khiển thiết bị điều khiển, thiết bị điều khiển mới điều khiển thiết bị ngoại vi.
+A=Đặt thiết bị ngoại vi trước thiết bị điều khiển là sai thứ tự.
+C=Processor phải ở mức cao nhất.
+D=Phương án B đúng.
+@q os-bank-tn:023
+ans=B
+ref=os-lec-ch02:143-144
+why=Bài giảng có năm tiêu chuẩn: sử dụng CPU, thông lượng, thời gian hoàn thành, thời gian chờ đợi, thời gian đáp ứng (nhỏ nhất). Nguồn không ghi đáp án. Theo đúng bài giảng thì cả A và B đều thuộc danh sách, nên đề có nhiều hơn một ý đúng; B được chọn vì xuất hiện trong mọi cách liệt kê thông dụng.
+A=Cũng là một trong năm tiêu chuẩn của bài giảng, đề không loại được ý này.
+C=Bài giảng không liệt kê công bằng trong năm tiêu chuẩn, dù nhiều giáo trình khác có nêu.
+D=Có ít nhất một mục tiêu đúng.
+@q os-bank-tn:024
+ref=os-lec-dta:7
+why=Nguyên lý mô đun: mỗi công việc là một mô đun độc lập, liên kết với nhau qua Input/Output.
+B=Macroprocessor nói về tự tạo chương trình khi cần.
+C=Phủ chức năng nói về làm một việc bằng nhiều cách.
+D=Giá trị chuẩn nói về tham số ngầm định.
+@q os-bank-tn:025
+ref=os-lec-dta:7
+why=Hệ thống chỉ tham chiếu tới bảng tham số điều khiển của đối tượng, không tham chiếu trực tiếp đối tượng vật lý.
+B=Giá trị chuẩn nói về tham số ngầm định.
+C=Bài giảng không có tên "bảng tham số tham chiếu".
+D=Phủ chức năng nói về làm một việc bằng nhiều cách.
+@q os-bank-tn:026
+ref=os-lec-dta:7
+why=Đây là phát biểu của nguyên lý phủ chức năng.
+B=Giá trị chuẩn nói về tham số ngầm định.
+C=Macroprocessor nói về tự tạo chương trình khi cần.
+D=Bảng tham số điều khiển nói về cách tham chiếu đối tượng.
+@q os-bank-tn:027
+ans=B
+ref=os-lec-dta:7
+why=Các mô đun độc lập, chỉ liên kết qua đầu vào và đầu ra, nên thêm hay thay một mô đun không ảnh hưởng phần còn lại. Nguồn không ghi đáp án, đây là suy luận từ nguyên lý mô đun.
+A=Phủ chức năng tạo sự thuận tiện và an toàn chức năng, không nói về cấu trúc mở.
+C=Giá trị chuẩn chỉ liên quan tới tham số.
+D=Macroprocessor nói về lắp ráp chương trình khi cần.
+@q os-bank-tn:029
+ref=os-lec-ch02:89-99
+why=Bài giảng chỉ yêu cầu ít nhất một luồng, không quy định số tối đa.
+A=1 là số tối thiểu.
+B=Tiến trình không thể không có luồng nào.
+C=Không có giới hạn 3 luồng.
+@q os-bank-tn:030
+ans=A
+ref=os-lec-ch01:87;os-lec-ch01:89
+why=Định vị file là việc của hệ thống quản lý file. Câu 127 của os-bank-ontap cùng nội dung cũng có đáp án này.
+B=Tổ chức bộ nhớ vật lý là nhiệm vụ của quản lý bộ nhớ.
+C=Tổ chức bộ nhớ logic là nhiệm vụ của quản lý bộ nhớ.
+D=Tái định vị tiến trình là nhiệm vụ của quản lý bộ nhớ.
+@q os-bank-tn:031
+ref=os-lec-dta:18
+why=Bài giảng ghi quản lý bộ nhớ logic chính là tổ chức chương trình, mỗi cách tổ chức ứng với một cấu trúc.
+B=Trái với bài giảng.
+@q os-bank-tn:032
+ref=os-lec-dta:18
+why=Chương trình biên tập lắp ráp các mô đun thành một mô đun duy nhất chứa đầy đủ thông tin.
+B=Trái với định nghĩa cấu trúc tuyến tính.
+@q os-bank-tn:033
+ref=os-lec-dta:19
+why=Bài giảng ghi rõ cấu trúc tuyến tính không dùng chung mô đun chương trình.
+A=Overlay giữ các mô đun riêng theo lớp nên có thể dùng lại.
+B=Phân trang có thể dùng chung trang mã (os-lec-ch04 trang 206).
+C=Cấu trúc module dễ dàng dùng chung mô đun.
+@q os-bank-tn:034
+ref=os-lec-dta:20
+why=Theo khóa của nguồn. Bài giảng ghi cấu trúc này biên tập riêng từng mô đun, tạo bảng quản lý mô đun và "tự động hoàn toàn", tức là do chương trình dịch/biên tập làm, không phải người dùng.
+A=Hệ điều hành chỉ nạp và quản lý các mô đun đã có.
+B=Người lập trình không phải tự phân chia khi quá trình là tự động.
+D=Chỉ nêu tính chất tự động, không nêu thành phần thực hiện.
+@q os-bank-tn:035
+ref=os-lec-ch04:173;os-lec-ch04:190
+why=Hệ thống xây dựng bảng quản lý trang khi nạp chương trình, vì chỉ lúc đó mới biết khung trang.
+A="Tự động" không nêu thành phần thực hiện.
+B=Phân trang trong suốt với người lập trình.
+C=Chương trình dịch không biết trang sẽ nằm ở khung nào.
+@q os-bank-tn:036
+ref=os-lec-dta:20
+why=Bài giảng ghi mỗi vùng có một danh sách quản lý bộ nhớ tự do.
+B=Bài giảng không dùng bitmap cho phân vùng cố định.
+C=Bài giảng quản lý phần tự do, không phải danh sách vùng đã cấp.
+D=Phương án A đúng theo bài giảng này. Lưu ý os-bank-ontap:130 lại ghi khóa "cả ba đều sai".
+@q os-bank-tn:037
+ref=os-lec-dta:21
+why=Hệ số song song biến thiên nên không có con số lớn nhất xác định trước.
+A=Hệ số song song thay đổi theo từng lúc nên không phải giới hạn.
+C=Vùng cố định thuộc chế độ khác.
+D="Hệ số nạp" không có trong bài giảng.
+@q os-bank-tn:038
+ans=B
+ref=os-lec-dta:21;os-lec-ch04:93
+why=Bài giảng ghi rõ tồn tại một danh sách quản lý bộ nhớ tự do duy nhất. Nguồn ghi khóa A (bitmap), trái với bài giảng.
+A=Bitmap không được bài giảng dùng cho phân vùng động.
+C=Bài giảng quản lý vùng tự do, không phải vùng đã cấp.
+D=Phương án B đúng.
+@q os-bank-tn:039
+ref=os-lec-ch04:145-148;os-lec-dta:21
+why=Mỗi mô đun ứng với một phần tử của bảng quản lý (SCB).
+A=1024 không phải con số cố định của phân đoạn.
+B=Chương trình có thể có nhiều hơn ba đoạn này.
+D=Phương án C đúng.
+@q os-bank-tn:040
+ref=os-lec-dta:25;os-lec-ch04:252-253
+why=Từ 80386, đơn vị ở chế độ phân trang là trang 4KB.
+B=2K không phải kích thước trang của 386.
+C=16K không phải kích thước trang của 386.
+D=8K không phải kích thước trang của 386.
+@q os-bank-tn:041
+ref=none|Bài giảng được cung cấp không trình bày bảng trang ngược
+why=Bảng trang ngược có một bảng duy nhất cho toàn hệ thống, mỗi phần tử ứng với một khung trang vật lý.
+A=4 bảng trái với ý tưởng dùng một bảng chung.
+B=2 bảng trái với ý tưởng dùng một bảng chung.
+D=3 bảng trái với ý tưởng dùng một bảng chung.
+@q os-bank-tn:042
+ref=os-lec-ch04:212-217
+why=Theo khóa của nguồn, chưa xác minh được. Bài giảng không ấn định số bảng: số mức tùy thiết kế và mỗi mức có thể có nhiều bảng. Con số 4 chỉ hợp lý với một cấu hình cụ thể mà đề không nêu.
+A=1 bảng là phân trang một mức hoặc bảng trang ngược.
+B=3 ứng với phân trang ba mức nếu chỉ đếm một bảng mỗi mức; đề không nêu số mức nên không loại trừ hẳn được.
+D=2 ứng với phân trang hai mức nếu chỉ đếm một bảng mỗi mức; đề không nêu số mức nên không loại trừ hẳn được.
+@q os-bank-tn:043
+ref=os-lec-dta:4;os-lec-ch01:48-51
+why=Theo bài giảng của thầy Đỗ Tuấn Anh có bốn tài nguyên: bộ nhớ, processor, thiết bị ngoại vi và tài nguyên chương trình; không phương án nào nêu đủ.
+A=Bộ nhớ ngoài và máy in chỉ là ví dụ thiết bị, liệt kê thiếu.
+B=Hệ điều hành là bên quản lý tài nguyên.
+C=Thiếu tài nguyên chương trình. Lưu ý bài giảng os-lec-ch01 chỉ nêu ba loại này, nên os-bank-ontap:076 lại coi đây là đáp án đúng.
+@q os-bank-tn:044
+ref=os-lec-ch01:7-12
+why=Bốn thành phần là phần cứng, hệ điều hành, chương trình ứng dụng và người sử dụng.
+A=Thiếu chương trình ứng dụng.
+B=Thiếu hệ điều hành.
+D=Thiếu người sử dụng.
+@q os-bank-tn:045
+ref=os-lec-ch01:55
+why=Shell nhận lệnh của người dùng và chuyển cho hệ điều hành.
+A=Phần cứng giao tiếp với hệ điều hành qua ngắt và trình điều khiển.
+B=Chương trình dùng lời gọi hệ thống.
+D=Phương án C đúng.
+@q os-bank-tn:047
+ref=os-lec-ch05:120-125
+why=Đĩa mềm 1.44MB có 2 mặt, 18 sector mỗi rãnh: 1*2*18 + 0*18 + (1 - 1) = 36.
+A=63 là số sector mỗi rãnh của đĩa IDE.
+B=31 không khớp công thức.
+C=127 không khớp công thức.
+@q os-bank-tn:048
+ref=os-lec-ch05:120-125
+why=66 = 1*63 + 3: cylinder 0, đầu từ 1, sector 3 + 1 = 4.
+A=Sector 65 không tồn tại vì mỗi rãnh có 63 sector.
+B=Đặt nhầm đầu từ vào vị trí cylinder.
+D=Phương án C đúng.
+@q os-bank-tn:049
+ref=os-lec-ch05:120-125
+why=4960 = 78*63 + 46: đầu từ 78, sector 47, vẫn ở cylinder 0 (đĩa IDE thường có 255 đầu từ).
+A=Cylinder 12 ứng với địa chỉ lớn hơn nhiều.
+B=Cylinder 3 cộng thêm 3*255*63 sector.
+C=Cylinder 34 cộng thêm 34*255*63 sector.
+@q os-bank-tn:050
+ref=os-lec-ch05:199;os-lec-dta:15
+why=Bài giảng ghi giá trị kết thúc chuỗi cluster của FAT16 là FFFF.
+A=FFF8 trên thực tế cũng thuộc nhóm giá trị kết thúc, nhưng bài giảng dùng FFFF.
+B=FFF0 thuộc nhóm giá trị để dành.
+C=0FFF là dấu kết thúc của FAT12.
+@q os-bank-tn:051
+ref=os-lec-dta:20
+why=Cấu trúc module không cần phân phối bộ nhớ liên tục.
+B=Dễ dùng chung mô đun là đặc điểm của cấu trúc này.
+C=Có bảng quản lý mô đun là đặc điểm của cấu trúc này.
+D=Biên tập riêng từng mô đun là đặc điểm của cấu trúc này.
+@q os-bank-tn:052
+ref=os-lec-dta:10
+why=Bài giảng nêu ba vai trò: song song vào ra với xử lý, đảm bảo độc lập, giảm số lần truy nhập vật lý. Tăng hiệu suất không nằm trong danh sách, chỉ là hệ quả chung.
+A=Là vai trò được nêu trong bài giảng.
+C=Là vai trò được nêu trong bài giảng.
+D=Là vai trò được nêu trong bài giảng.
+@q os-bank-tn:053
+ref=os-lec-ch05:144
+why=FAT32 đặt ROOT trong vùng dữ liệu nên vùng hệ thống không có ROOT.
+B=Thiếu hai bảng FAT.
+C=Có ROOT là cấu trúc của FAT12/FAT16.
+D=Thừa ROOT.
+@q os-bank-tn:054
+ans=C
+ref=os-lec19-ch05:7-12
+why=Chương trình vi điều khiển nằm sát phần cứng và ra lệnh trực tiếp cho thiết bị. Nguồn không ghi đáp án; suy ra từ vai trò của thiết bị điều khiển.
+A=Điều khiển cả hệ thống là vai trò của hệ điều hành.
+B=Điều khiển máy tính nói chung là vai trò của hệ điều hành.
+D=Các lớp phần mềm phía trên mới điều khiển gián tiếp.
+@q os-bank-tn:055
+ref=os-lec-ch03:27;os-lec-dta:27
+why=Đoạn găng là đoạn chương trình làm việc với tài nguyên găng.
+A=Vị trí "trong" không phải tiêu chí.
+B=Vị trí "ngoài" không phải tiêu chí.
+D=Tiến trình sử dụng tài nguyên găng chứ không "cho" tài nguyên.
+@q os-bank-tn:056
+ref=os-lec-ch03:23-25;os-lec-dta:27
+why=Tài nguyên găng có khả năng phục vụ đồng thời bị hạn chế, thường bằng 1.
+A=Quá rộng, không phải tài nguyên nào cũng găng.
+B=Vị trí bên trong không quyết định tính găng.
+C=Vị trí bên ngoài không quyết định tính găng.
+@q os-bank-tn:057
+ref=os-lec-dta:32
+why=Ba trạng thái cơ bản: sẵn sàng, thực hiện, chờ đợi.
+A=2 thiếu một trạng thái.
+C=4 không khớp cách chia nào trong bài giảng. Lưu ý os-lec-ch02 trang 22 đếm 5 trạng thái khi tính thêm khởi tạo và kết thúc.
+D=6 không khớp cách chia nào trong bài giảng.
+@q os-bank-tn:058
+ref=os-lec19-ch05:7-12
+why=Theo khóa của nguồn: chương trình vi điều khiển gắn với thiết bị, nằm ở mức phần cứng.
+A=Hệ điều hành là phần mềm hệ thống điển hình.
+C=Chương trình dịch là công cụ hệ thống.
+D=Chương trình biên dịch là công cụ hệ thống.
+@q os-bank-tn:059
+ans=C
+ref=none|Bài giảng được cung cấp không so sánh các hình thái giao tiếp
+why=Với biểu tượng, người dùng chỉ bấm chọn nên khó truyền thêm tham số; đó là thế mạnh của dòng lệnh. Nguồn không ghi đáp án.
+A=Bấm vào biểu tượng là đã ra lệnh nên nhanh.
+B=Có thể chọn nhiều biểu tượng cùng lúc.
+D=Hình ảnh dễ hiểu, không phụ thuộc ngôn ngữ.
+@q os-bank-tn:060
+ans=B
+ref=none|Bài giảng được cung cấp không so sánh các hình thái giao tiếp
+why=Bảng chọn chỉ cho chọn mục có sẵn nên khó bổ sung tham số. Nguồn không ghi đáp án.
+A=Chọn mục nhanh hơn gõ cả câu lệnh.
+C=Lệnh hiện sẵn nên không phải nhớ.
+D=Bảng chọn dạng chữ chạy được trên máy cấu hình thấp.
+@q os-bank-tn:061
+ref=os-lec-ch02:22-24
+why=Tiến trình chỉ vào trạng thái chờ khi đang chạy mà yêu cầu vào ra hoặc sự kiện; ở Ready nó chưa thực hiện lệnh nào để yêu cầu.
+A=Ở trạng thái Ready tiến trình chưa được chạy.
+C=Tiến trình Ready đã đủ tài nguyên, chỉ thiếu CPU.
+D=A và C sai.
+@q os-bank-tn:062
+ref=os-lec-ch02:22-24
+why=Tiến trình bị chặn còn thiếu tài nguyên hoặc sự kiện; khi có đủ nó phải về Ready trước rồi mới được điều phối.
+A=Tiến trình bị chặn không chạy.
+C=Tiến trình đã từng thực hiện rồi mới bị chặn.
+D=A và C sai.
+@q os-bank-tn:063
+ans=C
+ref=os-lec-ch04:40-46
+why=Thanh ghi cơ sở chứa địa chỉ đầu vùng nhớ của chương trình; địa chỉ vật lý bằng cơ sở cộng địa chỉ tương đối. Nguồn không ghi đáp án.
+A=Ô nhớ đầu tiên của bộ nhớ vật lý thường thuộc về hệ điều hành.
+B=Kích thước chương trình nạp vào thanh ghi giới hạn (limit).
+D=Địa chỉ tương đối được sinh ra khi thực hiện, không nạp vào thanh ghi cơ sở.
+@q os-bank-tn:064
+ans=D
+ref=none|Bài giảng được cung cấp không trình bày thuật toán NRU
+why=NRU ưu tiên thay trang thuộc lớp thấp nhất: chưa được truy nhập gần đây và chưa bị sửa (M = 0, R = 0), nên không phải ghi lại ra đĩa. Nguồn không ghi đáp án.
+A=M = 1, R = 0 là lớp kế tiếp vì phải ghi lại ra đĩa.
+B=M = 1, R = 1 là lớp được giữ lại lâu nhất.
+C=M = 0, R = 1 là trang vừa được dùng gần đây.
+@q os-bank-tn:065
+ans=B
+ref=os-lec-ch04:243-250
+why=Cơ hội thứ hai là FIFO có xét bit truy nhập: lấy trang vào sớm nhất, nếu bit R = 0 thì thay. Nguồn không ghi đáp án.
+A=Trang vào muộn nhất không phải lựa chọn của FIFO.
+C=Trang vào muộn nhất không phải lựa chọn của FIFO.
+D=Trang vào sớm nhất nhưng R = 1 thì được cho cơ hội thứ hai: xóa R về 0 và xét trang khác.
+@q os-bank-tn:066
+ans=C
+ref=os-lec-ch04:195
+why=Bài giảng tách ba chiến lược: nạp tất cả (toàn bộ chương trình), nạp trước (dự báo trang cần tiếp theo) và nạp theo yêu cầu. Nạp toàn bộ ngay từ đầu không phải A hay B, chỉ còn C, tức phân trang đơn giản không có bộ nhớ ảo. Nguồn không ghi đáp án.
+A=Nạp trước chỉ nạp các trang được dự báo sẽ cần.
+B=Nạp theo yêu cầu chỉ nạp khi cần thiết.
+D=A và B không nạp toàn bộ chương trình.
+@q os-bank-tn:067
+ref=os-lec-dta:24
+why=Bài giảng: hai loại là bộ nhớ chung (G) và bộ nhớ riêng (L).
+A=Đây là cách phân loại thiết bị nhớ, không phải bộ nhớ phân phối cho chương trình.
+C=Đây là các loại phần cứng nhớ.
+D=Đây là các loại phần cứng nhớ.
+@q os-bank-tn:068
+ref=os-lec-ch04:173;os-lec-ch04:190-194
+why=5457 = 1*4096 + 1361, trang 1 ở khung 7: 7*4096 + 1361 = 30033.
+B=21841 dùng khung 5 của trang 2.
+C=1936 nằm ở khung 0, không trang nào ở đó.
+D=30936 đúng khung 7 nhưng sai độ lệch.
+@q os-bank-tn:069
+ref=os-lec-ch04:173;os-lec-ch04:190-194
+why=6456 = 1*4096 + 2360, trang 1 ở khung 6: 6*4096 + 2360 = 26936.
+A=936 nằm ở khung 0, không trang nào ở đó.
+B=30936 nằm ở khung 7, là khung của trang 2.
+D=56936 nằm ở khung 13, không có trong bảng.
+@q os-bank-tn:070
+ref=os-lec-dta:21
+why=Bài giảng ghi hệ số song song cố định, bằng số vùng vì mỗi vùng thực hiện một chương trình.
+A="Hệ số nạp" không có trong bài giảng.
+B="Hệ số vùng" không có trong bài giảng.
+D="Hệ số vùng cố định" không có trong bài giảng.
+@q os-bank-tn:071
+ref=os-lec-ch04:98
+why=100k không đủ; 250k là vùng đầu tiên đủ cho 210k.
+B=300k là lựa chọn của Worst Fit.
+C=260k đứng sau 250k.
+D=100k nhỏ hơn 210k.
+E=Không có vùng trống 210k trong danh sách.
+@q os-bank-tn:072
+ref=os-lec-ch04:61-73
+why=Lấy mô đun lớn nhất mỗi lớp: 80 + 100 + 80 + 70 + 90 = 420K.
+A=380K không phải tổng các mô đun lớn nhất.
+B=610K đã cộng thừa mô đun cùng lớp.
+C=330K thiếu lớp 4.
+@q os-bank-tn:073
+ref=os-lec-dta:27
+why=Ba lớp: khóa trong, kiểm tra và xác lập, đèn báo.
+A=1 thiếu hai lớp.
+B=2 thiếu một lớp.
+D=4 thừa một lớp so với bài giảng.
+@q os-bank-tn:074
+ref=os-lec-dta:18
+why=Nhiệm vụ của biên tập là giải quyết các móc nối giữa các mô đun đích.
+A=File .exe chỉ là sản phẩm đầu ra.
+B=File .obj do chương trình dịch tạo ra.
+C=Thư viện chỉ là một phần trong các mô đun được liên kết.
+@q os-bank-tn:075
+ref=os-lec-dta:19;os-lec-ch04:50
+why=Bài giảng ghi thời gian thực hiện của cấu trúc tuyến tính là nhỏ nhất.
+A=Phân trang phải tra bảng trang.
+B=Overlay phải nạp thay thế mô đun.
+D=Phân đoạn phải tra bảng đoạn.
+E=Cấu trúc động vừa thực hiện vừa tìm kiếm, nạp và định vị.
+@q os-bank-tn:078
+ref=os-lec-ch02:146
+why=p0 0-7, p1 7-12, p2 12-18, p3 18-22. Chờ 0, 5, 7, 10, trung bình 22/4 = 5,5.
+A=4 ứng với tổng chờ 16.
+C=6,33 không thể là trung bình của bốn số nguyên.
+D=3 ứng với tổng chờ 12.
+@q os-bank-tn:079
+ref=os-lec-ch02:147
+why=p0 0-7, p3 7-11, p1 11-16, p2 16-22. Chờ 0, 2, 9, 12, trung bình 23/4 = 5,75.
+A=5 ứng với tổng chờ 20.
+C=6 ứng với tổng chờ 24.
+D=5,25 ứng với tổng chờ 21.
+@q os-bank-tn:080
+ref=os-lec-ch02:149
+why=p0 0-3, p1 3-6, p0 6-9, p2 9-12, p1 12-14, p0 14-15, p2 15-18. Chờ 8, 7, 7, trung bình 22/3 ≈ 7,33.
+A=7 ứng với tổng chờ 21.
+C=6,66 ứng với tổng chờ 20.
+D=7,66 ứng với tổng chờ 23.
+@q os-bank-tn:081
+ans=B
+ref=os-lec-ch02:23
+why=Mỗi bộ xử lý tại một thời điểm chỉ thực hiện một tiến trình. Nguồn không ghi đáp án.
+A=0 là khi CPU rảnh, không phải số tối đa.
+C=Số tối đa xác định được, bằng số bộ xử lý.
+D=Phương án B đúng.
+@q os-bank-tn:082
+ans=B
+ref=os-lec-ch03:158;os-lec-dta:29
+why=Dùng chung tài nguyên không phải điều kiện của bế tắc; tài nguyên chia sẻ được thì không ai phải chờ. Nguồn không ghi đáp án.
+A=Có tài nguyên găng là một trong bốn điều kiện.
+C=Không thu hồi được tài nguyên là một trong bốn điều kiện.
+D=A và C là điều kiện của bế tắc.
+@q os-bank-tn:083
+ref=os-lec-dta:7
+why=Bài giảng nêu Win.ini và Config.sys là ví dụ của bảng tham số điều khiển.
+A=Phủ chức năng nói về làm một việc bằng nhiều cách.
+B=Giá trị chuẩn minh họa bằng Autoexec.bat, Control Panel.
+D=Macroprocessor nói về tự tạo chương trình khi cần.
+@q os-bank-tn:084
+ref=os-lec-dta:30;os-lec-ch03:176
+why=Phòng ngừa áp dụng khi xác suất xuất hiện bế tắc lớn (và tổn thất lớn).
+A=Quy mô hệ thống không phải tiêu chí.
+B=Phòng ngừa dùng khi tổn thất lớn.
+D=Ít bế tắc thì dùng phòng tránh hoặc nhận biết.
+@q os-bank-tn:085
+ref=os-lec-dta:24
+why=Đúng nguyên tắc truy nhập theo bốn mức ưu tiên của IBM PC.
+B=Trái với nguyên tắc trong bài giảng.
+@q os-bank-tn:086
+ref=os-lec-ch04:61-65;os-lec-dta:19
+why=Các mô đun cùng lớp không tồn tại đồng thời nên tối đa n mô đun với n lớp.
+A=Phân phối theo sơ đồ tĩnh là đặc điểm được nêu.
+B=Tiết kiệm bộ nhớ vì các mô đun cùng lớp dùng chung vùng nhớ.
+C=Mô đun lớp i được gọi bởi mô đun lớp i-1 là đặc điểm được nêu.
+@q os-bank-tn:087
+ref=os-lec-dta:19
+why=Cấu trúc tuyến tính tốn bộ nhớ: chỉ 13% - 17% câu lệnh đóng vai trò tích cực.
+B=Thời gian thực hiện nhỏ nhất là đặc điểm được nêu.
+C=Lưu động cao là đặc điểm được nêu.
+D=Không dùng chung mô đun là đặc điểm được nêu.
+@q os-bank-tn:088
+ref=os-lec-dta:15
+why=Bài giảng ghi đúng như vậy: Bit Diskerror = 1 khi không có lỗi ở lần truy nhập cuối.
+B=Dễ nhầm vì tên bit là "error", nhưng giá trị 1 lại là không lỗi.
+@q os-bank-tn:089
+ref=os-lec-dta:15
+why=FAT chỉ có ba chức năng: quản lý bộ nhớ phân phối cho từng file, bộ nhớ tự do và bộ nhớ kém chất lượng.
+B=Là chức năng của FAT.
+C=Là chức năng của FAT.
+D=Là chức năng của FAT.
+@q os-bank-tn:090
+ref=os-lec-dta:14
+why=Các hệ thống của Microsoft và OS IBM có thư mục cấu trúc cây.
+A=Đúng nhưng chưa đủ, còn IBM OS.
+B=Bài giảng ghi UNIX có cấu trúc phân cấp.
+C=Đúng nhưng chưa đủ, còn MS-DOS.
+@q os-bank-tn:091
+ref=os-lec-dta:14
+why=Bài giảng phân biệt: UNIX có cấu trúc phân cấp, Microsoft và IBM có cấu trúc cây.
+B=MS-DOS có cấu trúc cây.
+C=IBM OS có cấu trúc cây.
+D=Windows NT là hệ thống của Microsoft nên có cấu trúc cây.
+@q os-bank-tn:092
+ref=os-lec-dta:13;os-lec-ch05:147
+why=Trường ở offset 16h ghi số sector của một bảng FAT (FAT16).
+A=1Eh không phải trường kích thước FAT.
+B=1Ch là địa chỉ boot sector trong đĩa vật lý (số sector ẩn).
+C=24h là kích thước FAT của FAT32.
+@q os-bank-tn:093
+ref=os-lec-dta:12
+why=Cluster là đơn vị phân phối cho người dùng.
+A=Sector là đơn vị đọc ghi của đĩa.
+B=Cylinder là khái niệm vật lý của đĩa.
+C=Track là khái niệm vật lý của đĩa.
+@q os-bank-tn:094
+ref=os-lec-dta:11
+why=Hệ thống quản lý file gồm truy nhập logic và truy nhập vật lý; điều khiển ổ đĩa thuộc quản lý thiết bị.
+B=Là một trong hai thành phần.
+C=Là một trong hai thành phần.
+@q os-bank-tn:095
+ref=os-lec-dta:11
+why=Hình trong bài giảng vẽ ba phòng đệm luân phiên vai trò đọc, xử lý, ghi.
+A=Một phòng đệm thì không xoay vòng được.
+B=Hai phòng đệm thiếu một vai trò.
+D=Bốn phòng đệm nhiều hơn số vai trò trong hình.
+@q os-bank-tn:096
+ref=os-lec-dta:11
+why=Bài giảng ghi thường áp dụng cho các hệ quản trị cơ sở dữ liệu.
+B=Trái với bài giảng.
+@q os-bank-tn:097
+ref=os-lec-dta:10
+why=Truy nhập theo giá trị phải chép dữ liệu từ phòng đệm sang biến nên tốn thời gian chuyển thông tin.
+A=Vạn năng là đặc điểm được nêu.
+B=Tốn bộ nhớ là đặc điểm được nêu.
+D=Hệ số song song cao là đặc điểm được nêu.
+@q os-bank-tn:098
+ref=os-lec-dta:10
+why=Bài giảng nêu cả ba: kém vạn năng, hệ số song song thấp, không tốn bộ nhớ và thời gian chuyển thông tin.
+A=Đúng nhưng chưa đủ.
+B=Đúng nhưng chưa đủ.
+C=Đúng nhưng chưa đủ.
+@q os-bank-tn:099
+ref=os-lec-dta:10
+why=Lệnh read/write của chương trình trao đổi với phòng đệm; hệ thống lo việc chuyển giữa phòng đệm và đĩa.
+A=Phòng đệm nằm trong RAM, nhưng RAM là câu trả lời quá chung.
+B=Cache là bước trung gian giữa đĩa và phòng đệm.
+C=Chương trình không đọc ghi thẳng ra đĩa.
+@q os-bank-tn:100
+ref=os-lec-dta:6
+why=Bài giảng này ghi "hạn chế truy nhập không hợp thức" ở tính Bảo vệ, tương ứng tính An toàn ở os-lec-ch01 trang 76.
+A=Tin cậy và chuẩn xác nói về kiểm tra mọi công việc.
+C=Hiệu quả nói về khai thác tài nguyên.
+D=Kế thừa và thích nghi nói về thay đổi theo thời gian.
+@q os-bank-tn:102
+ref=os-lec-dta:4;os-lec-ch01:62-63
+why=Người lập trình hệ thống coi hệ điều hành là hệ thống mô phỏng, tạo môi trường đối thoại giữa máy, thao tác viên và người dùng.
+B=Người dùng quan tâm sự thuận tiện.
+C=Nhà kỹ thuật quan tâm việc tạo máy logic từ máy vật lý.
+D=Người quản lý quan tâm quản lý chặt chẽ và khai thác tối ưu.
+@q os-bank-tn:103
+ref=os-lec-dta:8
+why=Đây là vai trò thuận tiện của nguyên lý giá trị chuẩn.
+A=Bảng tham số điều khiển nói về cách tham chiếu đối tượng.
+B=Macroprocessor nói về tự tạo chương trình khi cần.
+C=Phủ chức năng nói về làm một việc bằng nhiều cách.
+@q os-bank-tn:104
+ans=D
+ref=os-lec-ch01:7-12;os-lec-dta:8
+why=Quản lý hoạt động và tài nguyên của máy là việc của phần mềm hệ thống. Nguồn không ghi đáp án.
+A=Chương trình ứng dụng phục vụ công việc của người dùng.
+B=Thường trú chỉ nói về cách tồn tại trong bộ nhớ.
+C="Chương trình quản lý" không phải tên một loại phần mềm trong bài giảng.
+@q os-bank-tn:105
+ref=os-lec-ch01:102-103
+why=Hệ điều hành chạy ở chế độ đặc quyền (nhân), được thực hiện mọi lệnh máy; nguồn gọi là "độc quyền".
+A=Chế độ bảo vệ là chế độ làm việc của bộ xử lý Intel, không phải mức đặc quyền.
+C=Chế độ không đặc quyền dành cho chương trình người dùng.
+D=Chế độ thực là chế độ làm việc của bộ xử lý Intel.
+@q os-bank-tn:106
+ans=B
+ref=os-lec-ch01:17;os-lec-ch01:62
+why=Bài giảng coi hệ điều hành là máy tính ảo mở rộng từ máy vật lý, với khả năng mới. Nguồn ghi khóa D, không tìm được căn cứ trong bài giảng.
+A=Hệ điều hành là phần mềm.
+C=Chỉ nêu một việc của hệ điều hành.
+D=Hệ điều hành mở rộng khả năng của máy, không phải mở rộng phần mềm khác.
+@q os-bank-tn:108
+ans=A
+ref=os-lec-dta:14;os-lec-ch05:210
+why=Bốn byte cuối 29 A2 00 00 đọc ngược thành 0000A229h = 41513. Tên file (câu hỏi phụ) là BOOT.INI. Nguồn không ghi đáp án.
+B=10898 = 2A92h, không khớp trường kích thước.
+C=41512 lệch một đơn vị.
+D=10658 = 29A2h, do quên đảo thứ tự byte.
+@q os-bank-tn:109
+ref=os-lec-ch05:199-205;os-lec-dta:15-16
+why=Phần tử 4 → 002, 2 → 006, 6 → 00A (10), 10 → 003, 3 → FFF (hết): 4-2-6-10-3.
+A=Phần tử 4 chỉ tới 2, không phải 6.
+B=Phần tử 2 chỉ tới 6, không phải 10.
+D=Phần tử 2 chỉ tới 6, và 3 là cluster cuối.
+@q os-bank-tn:110
+ans=C
+ref=os-lec-ch02:149
+why=RR chia đều lượng tử theo vòng, không ưu tiên tiến trình ngắn. Nguồn không ghi đáp án.
+A=Đúng: phục vụ theo thứ tự vào hàng đợi sẵn sàng.
+B=Đúng: hết lượng tử thì CPU bị lấy lại.
+D=Đúng: đáp ứng nhanh nên hợp với hệ tương tác.
+@q os-bank-tn:112
+ref=os-lec-dta:6
+why=Đây là nội dung của tính Bảo vệ trong bài giảng.
+B=Thuận tiện nói về dễ sử dụng.
+C=Tin cậy và chuẩn xác nói về kiểm tra mọi công việc.
+D=Hiệu quả nói về khai thác tài nguyên.
+@q os-bank-tn:113
+ref=os-lec-dta:8
+why=Tham số thiếu được lấy từ bảng giá trị chuẩn nên người dùng không cần biết sâu về hệ thống.
+A=Bảng tham số điều khiển nói về cách tham chiếu đối tượng.
+C=Macroprocessor nói về tự tạo chương trình khi cần.
+D=Phủ chức năng nói về làm một việc bằng nhiều cách.
+@q os-bank-tn:114
+ref=os-lec-ch05:144
+why=FAT16 có ROOT nằm sau hai bảng FAT, trong vùng hệ thống.
+A=Thiếu ROOT; đây là cấu trúc FAT32.
+C=Thiếu hai bảng FAT.
+D=Thiếu một bảng FAT.
+@q os-bank-tn:115
+ref=os-lec-dta:8
+why=Bài giảng ghi cách gọi khác là nguyên tắc ngầm định (Default).
+B=Trái với bài giảng.
+@q os-bank-tn:116
+ref=os-lec-dta:10
+why=Bài giảng nêu đủ ba cặp độc lập.
+A=Đúng nhưng chưa đủ.
+B=Đúng nhưng chưa đủ.
+C=Đúng nhưng chưa đủ.
+@q os-bank-tn:117
+ref=os-lec-dta:11
+why=Theo khóa của nguồn: tăng hiệu suất chỉ là hệ quả chung, không nằm trong các vai trò được bài giảng nêu. Lưu ý os-bank-ontap:175 lại chọn "giảm số lần duyệt file".
+A=Khai thác thiết bị tối ưu có trong bài giảng.
+B=Bài giảng không nêu ý này; nguồn coi là vai trò của SPOOL, có thể vì thông tin được giữ trên đĩa trước khi đưa ra thiết bị.
+C=Giải phóng ràng buộc số lượng thiết bị có trong bài giảng.
+D=Bài giảng ghi "kỹ thuật lập trình hiệu quả".
+@q os-bank-tn:118
+ref=os-lec-dta:15
+why=Bài giảng ghi Bit Shutdown = 1 khi ra khỏi hệ thống đúng cách.
+B=Trái với bài giảng.
+@q os-bank-tn:120
+ref=os-lec-dta:15;os-lec-ch05:199
+why=Cluster hỏng của FAT32 mang giá trị 0FFFFFF7.
+A=0FFFFFF8 thuộc nhóm giá trị kết thúc chuỗi.
+B=0FFFFFFF là giá trị kết thúc chuỗi.
+C=FFFFFFFF là giá trị kết thúc chuỗi theo bài giảng.
+@q os-bank-tn:121
+ref=os-lec-dta:16
+why=Bài giảng ghi bảng phân vùng bắt đầu từ 1BEh (446).
+A=1CDh là byte cuối của phần tử thứ nhất.
+B=2BEh vượt quá 512 byte của sector.
+D=000h là chỗ bắt đầu của chương trình nhận biết.
+@q os-bank-tn:122
+ref=os-lec-dta:24
+why=Bốn mức 0 đến 3, cao nhất là 0, thấp nhất là 3.
+A=Có bốn mức, không phải ba.
+B=Có bốn mức, không phải ba.
+C=Các mức đánh số từ 0. Lưu ý đề hỏi "thấp nhất/cao nhất" nhưng D viết số nhỏ trước: mức 0 là ưu tiên cao nhất.
+@q os-bank-tn:123
+ref=os-lec-dta:19;os-lec-ch04:51-57
+why=Cấu trúc động nạp mô đun đầu, các mô đun khác được nạp khi cần tới.
+B=Tuyến tính gộp mọi mô đun thành một.
+C=Overlay cần sơ đồ phân lớp cho trước.
+D=Phân trang biên tập như cấu trúc tuyến tính.
+@q os-bank-tn:124
+ref=os-lec-dta:19
+why=Tiết kiệm bộ nhớ là ưu điểm của cấu trúc động, nên "tốn bộ nhớ" không phải nhược điểm của nó.
+B=Vừa chạy vừa tìm, nạp, định vị nên lâu.
+C=Kém lưu động là nhược điểm được nêu.
+D=Người dùng phải biết cơ chế quản lý bộ nhớ.
+@q os-bank-tn:125
+ref=os-lec-dta:16;os-lec-ch05:134
+why=Sector dùng 6 bit, cylinder dùng 10 bit.
+B=8 bit chỉ đánh số được 256 cylinder.
+C=Đảo ngược hai trường.
+D=4 bit chỉ đánh số được 16 sector.
+@q os-bank-tn:128
+ref=os-lec-ch04:225-233
+why=Phần tử SCB theo thứ tự dấu hiệu, địa chỉ, độ dài, đều nói về bảng PCB của mô đun.
+B=Ngược thứ tự.
+C=Đổi chỗ độ dài và địa chỉ.
+D=Dấu hiệu phải đứng đầu.
+@q os-bank-tn:129
+ref=os-lec-dta:23
+why=Phân trang không bị phân đoạn ngoài vì mọi khung trang bằng nhau.
+A=Không cần phân phối liên tục là đặc điểm được nêu.
+C=Bài giảng này ghi không sử dụng chung mô đun giữa các chương trình.
+D=PCB có thể rất lớn là đặc điểm được nêu.
+E=Không phụ thuộc cấu trúc chương trình nguồn là đặc điểm được nêu.
+@q os-bank-tn:130
+ref=os-lec-dta:21
+why=Một lần tới phần tử SCB, một lần tới dữ liệu.
+A=1 lần chưa tính tra bảng SCB.
+C=3 lần là của chế độ kết hợp mô đun và phân trang.
+D=4 lần không ứng với chế độ nào trong bài giảng này.
+@q os-bank-tn:131
+ref=os-lec-dta:22
+why=Một lần tới phần tử PCB, một lần tới dữ liệu.
+A=1 lần chưa tính tra bảng PCB.
+C=3 lần là của chế độ kết hợp mô đun và phân trang.
+D=4 lần không ứng với chế độ nào trong bài giảng này.
+@q os-bank-tn:132
+ref=os-lec-dta:22
+why=Bài giảng nêu đủ cả bốn đặc điểm.
+A=Đúng nhưng chưa đủ.
+B=Đúng nhưng chưa đủ.
+C=Đúng nhưng chưa đủ.
+D=Đúng nhưng chưa đủ.
+@q os-bank-tn:133
+ans=B
+ref=os-lec-dta:14;os-lec-ch05:228-239
+why=BD 0A 00 00 đọc ngược thành 0ABDh = 2749. Các câu phụ: cluster đầu 2E40h = 11840; tạo lúc 11h28m12s ngày 5/5/2011; tên READMBR.C; truy nhập cuối 5/5/2011; cập nhật lúc 15h14m30s ngày 5/5/2011. Nguồn không ghi đáp án.
+A=3034 = 0BDAh, đọc sai thứ tự nửa byte.
+C=2855 không khớp giá trị 0ABDh.
+D=3603 không khớp giá trị 0ABDh.
+@q os-bank-tn:136
+ref=os-lec-dta:16;os-lec-ch05:199-205
+why=6 → 009, 9 → 008, 8 → 007, 7 → 003, 3 → 005, 5 → 004, 4 → FFF: 6-9-8-7-3-5-4, đúng hình trong bài giảng.
+A=Phần tử 6 chỉ tới 9, không phải 8.
+B=Phần tử 6 chỉ tới 9, không phải 7.
+D=Phần tử 6 chỉ tới 9, không phải 7.
+@q os-bank-tn:137
+ref=os-lec-ch01:102-103
+why=Chương trình dịch là chương trình thường, chạy ở chế độ người dùng, không có đặc quyền.
+A=Chế độ đặc quyền dành cho nhân hệ điều hành.
+C=Chế độ thực là chế độ của bộ xử lý Intel.
+D=Chế độ bảo vệ là chế độ của bộ xử lý Intel.
+@q os-bank-tn:138
+ref=os-lec-dta:15
+why=Hình trong bài giảng: bit thứ hai từ trái của phần tử 1 là Bit Diskerror.
+A=x là Bit Shutdown.
+C=z luôn bằng 1, không mang ý nghĩa này.
+D=t luôn bằng 1, không mang ý nghĩa này.
+@q os-bank-tn:139
+ref=os-lec-dta:15
+why=Hình trong bài giảng: bit đầu tiên từ trái của phần tử 1 là Bit Shutdown.
+B=y là Bit Diskerror.
+C=z luôn bằng 1, không mang ý nghĩa này.
+D=t luôn bằng 1, không mang ý nghĩa này.
+@q os-bank-tn:141
+ref=os-lec-dta:11
+why=Bài giảng ghi: ai tạo SPOOL, người đó xử lý kết thúc.
+B=Trái với bài giảng.
+@q os-bank-tn:142
+ref=os-lec-dta:11
+why=Hai chương trình kênh: I theo thiết bị yêu cầu, II để ghi chương trình kênh I ra thiết bị trung gian.
+A=5 nhiều hơn số bài giảng nêu.
+B=4 nhiều hơn số bài giảng nêu.
+C=3 nhiều hơn số bài giảng nêu.
+@q os-bank-tn:143
+ref=os-lec-dta:11
+why=Bài giảng ghi SPOOL không can thiệp vào chương trình người dùng.
+A=Trái với bài giảng.
+@q os-bank-tn:144
+ref=os-lec-dta:11
+why=Hai giai đoạn: thực hiện và xử lý kết thúc.
+A=Bài giảng không có giai đoạn khởi tạo.
+B=Bài giảng không có giai đoạn khởi tạo và tách riêng xử lý.
+D=Bài giảng không có giai đoạn khởi tạo.
+@q os-bank-tn:145
+ref=os-lec-dta:9
+why=Bài giảng ghi phép trao đổi vào ra thực hiện theo nguyên lý Macroprocessor: tạo chương trình kênh rồi thực hiện.
+A=Bảng tham số điều khiển nói về cách tham chiếu đối tượng.
+B=Phủ chức năng nói về làm một việc bằng nhiều cách.
+C=Hai loại tham số nói về cách truyền tham số.
+@q os-bank-tn:146
+ref=os-lec-dta:9
+why=Bài giảng nêu cả ba hạn chế: tốc độ, số lượng, chủng loại.
+A=Đúng nhưng chưa đủ.
+B=Đúng nhưng chưa đủ.
+C=Đúng nhưng chưa đủ.
+@q os-bank-tn:147
+ref=os-lec-dta:8
+why=Hai loại là tham số vị trí và tham số khóa.
+A=Không phải tên hai loại trong bài giảng.
+B=Thiếu tham số vị trí.
+D=Thiếu tham số khóa.
+@q os-bank-tn:148
+ref=os-lec-dta:7
+why=Bảng tham số cấu hình hệ thống lưu trong CMOS, phục vụ mọi hệ điều hành.
+A=ROM không ghi lại được khi cấu hình thay đổi.
+B=Đĩa cứng chứa bảng tham số riêng của đĩa.
+D=RAM mất nội dung khi tắt máy.
+@q os-bank-tn:149
+ref=os-lec-dta:7
+why=Khi chưa có chương trình phù hợp, hệ thống tạo ra chương trình và thực hiện chương trình đó.
+A=Bảng tham số điều khiển nói về cách tham chiếu đối tượng.
+C=Phủ chức năng nói về làm một việc bằng nhiều cách.
+D=Hai loại tham số nói về cách truyền tham số.
+@q os-bank-tn:150
+ref=os-lec-dta:7
+why=Bài giảng ghi "đảm bảo thuận tiện cho người dùng" là vai trò của phủ chức năng.
+B=Vai trò của giá trị chuẩn được diễn đạt là không phải nhắc lại giá trị thường dùng.
+C=Macroprocessor nói về tự tạo chương trình khi cần.
+D=Bảng tham số điều khiển nói về cách tham chiếu đối tượng.
+@q os-bank-tn:151
+ref=os-lec-dta:7
+why=Với đĩa từ và CD, bảng tham số ghi ở phần đầu, gọi là vùng hệ thống.
+A=Header là chỗ ghi bảng tham số của file.
+C=Data area chứa dữ liệu.
+D=Phương án B đúng.
+@q os-bank-tn:152
+ref=os-lec-dta:16
+why=Hình trong bài giảng ghi chương trình nhận biết cấu trúc "như nhau với mọi đĩa cho mỗi loại OS".
+B=Trái với ghi chú trong hình.
+@q os-bank-tn:153
+ref=os-lec-dta:24
+why=Bài giảng ghi MCB dài 8 byte mỗi phần tử.
+A=16B không phải kích thước MCB ở chế độ bảo vệ.
+B=32B là kích thước phần tử thư mục.
+D=4B là kích thước con trỏ ngắt.
+@q os-bank-tn:154
+ref=os-lec-dta:29;os-lec-ch03:176
+why=Ba lớp: phòng ngừa, dự báo và tránh, nhận biết và khắc phục.
+A=Thiếu lớp dự báo và tránh.
+C="Điều hoà" không phải một lớp giải thuật.
+D="Điều hoà" không phải một lớp giải thuật, và thiếu phòng ngừa.
+@q os-bank-tn:155
+ref=os-lec-dta:35
+why=Bài giảng liệt kê Windows, UNIX và OS IBM cùng theo nguyên lý tập trung.
+A=Đúng nhưng chưa đủ.
+B=Đúng nhưng chưa đủ.
+C=Đúng nhưng chưa đủ.
+@q os-bank-tn:156
+ref=os-lec-dta:35
+why=Linux phát triển theo "thử và sai": mã nguồn mở, không có định hướng chung.
+A=IBM OS theo nguyên lý tập trung.
+B=UNIX theo nguyên lý tập trung.
+D=Windows theo nguyên lý tập trung.
+@q os-bank-tn:157
+ref=os-lec-dta:34
+why=Bài giảng ghi IBM PC có 256 loại sự kiện.
+A=7 loại là của IBM 360/370.
+B=128 không khớp bài giảng.
+D=3 không khớp bài giảng.
+@q os-bank-tn:158
+ref=os-lec-dta:34
+why=Cơ chế sự kiện và ngắt có từ máy tính thế hệ III.
+A=Thế hệ I chưa có cơ chế này.
+C=Thế hệ II chưa có cơ chế này.
+D=Phương án B đúng.
+@q os-bank-tn:159
+ref=os-lec-dta:17
+why=Bài giảng ghi đúng câu này: ánh xạ từ tên sang giá trị.
+B=Trái với bài giảng.
+@q os-bank-tn:160
+ref=os-lec-dta:18
+why=Bài giảng ghi bộ nhớ logic không giới hạn về kích thước.
+B=Có kích thước cụ thể là đặc điểm của bộ nhớ vật lý.
+@q os-bank-tn:161
+ref=os-lec-ch02:149
+why=Theo khóa của nguồn, nhưng tính lại không ra. Với số liệu trong đề: p1 3-23, p2 23-43, p1 43-60, p3 60-74; chờ 20, 13, 36; trung bình 69/3 = 23. Không phương án nào bằng 23, có thể số liệu của đề bị gõ sai.
+A=25 ứng với tổng chờ 75, không phải 69.
+B=25,67 ứng với tổng chờ 77, không phải 69.
+C=36,67 ứng với tổng chờ 110, không phải 69.
+@q os-bank-tn:162
+ref=os-lec-dta:33;os-lec-ch02:146
+why=FCFS có thời gian chờ trung bình lớn.
+B=Không cần input bổ sung là đặc điểm được nêu.
+C=Đơn giản là đặc điểm được nêu.
+D=Mọi tiến trình kết thúc được là đặc điểm được nêu.
+@q os-bank-tn:163
+ref=os-lec-dta:34
+why=Bài giảng ghi SJN khó dự báo thời điểm phục vụ tiến trình.
+A=Bài giảng này xếp SJN là không đẩy ra (non-preemptive).
+C=Tiến trình dài có nguy cơ không kết thúc được là đặc điểm được nêu.
+D=Thời gian chờ trung bình giảm là đặc điểm được nêu.
+@q os-bank-tn:164
+ref=os-lec-dta:34;os-lec-ch02:149
+why=Mọi tiến trình lần lượt được phục vụ nên đều kết thúc được.
+B=Lượng tử thời gian là tham số bắt buộc.
+C=RR có đẩy ra (preemptive).
+D=Bài giảng dta không nêu đây là đặc điểm của RR; thời gian chờ tùy vào lượng tử và bộ tiến trình.
+@q os-bank-tn:168
+ref=os-lec-dta:30
+why=Bài giảng nêu cả ba biện pháp chống tài nguyên găng.
+A=Đúng nhưng chưa đủ.
+B=Đúng nhưng chưa đủ.
+C=Đúng nhưng chưa đủ.
+@q os-bank-tn:171
+ref=os-lec-dta:34
+why=Bài giảng ghi IBM 360/370 có 7 loại sự kiện.
+A=128 không khớp bài giảng.
+C=64 không khớp bài giảng.
+D=256 loại là của IBM PC.
+@q os-bank-tn:172
+ref=os-lec-dta:35
+why=Bài giảng nêu cả ba loại cấu hình nhiều processor.
+A=Đúng nhưng chưa đủ.
+B=Đúng nhưng chưa đủ.
+C=Đúng nhưng chưa đủ.
+@q os-bank-tn:173
+ref=os-lec-dta:35
+why=Bài giảng: ngắt thường trú chương trình là Int 27.
+A=Int 20 là ngắt kết thúc chương trình.
+B=Int 11 liên quan tới bảng tham số.
+D=Int 13 là ngắt làm việc với đĩa.
+@q os-bank-tn:174
+ref=os-lec-dta:35
+why=Bài giảng ghi "Ngắt KT CT - Int 20". "KT" ở đây thực ra là kết thúc chương trình, đề đã hiểu nhầm thành "kiểm tra".
+B=Int 13 là ngắt làm việc với đĩa.
+C=Int 26 ghi đĩa theo địa chỉ tuyệt đối.
+D=Int 11 liên quan tới bảng tham số.
+@q os-bank-tn:175
+ref=os-lec-dta:35
+why=Mỗi ngắt ứng với một con trỏ 4 byte.
+A=4KB là kích thước trang.
+B=16KB không khớp bài giảng.
+D=16B không khớp bài giảng.
+@q os-bank-tn:176
+ref=os-lec-dta:35
+why=Véc tơ ngắt là tập 256 con trỏ, mỗi con trỏ 4 byte: 1KB.
+A=4KB gấp bốn lần giá trị đúng.
+B=32B chỉ đủ 8 con trỏ.
+D=16KB không khớp phép tính 256 * 4.
+@q os-bank-tn:177
+ref=os-lec-dta:30
+why=Bài giảng gọi đây là nguyên tắc phân phối, dùng để chống chờ đợi vòng tròn.
+B=Bài giảng không có "nguyên tắc xử lý".
+C=Điều độ nói về qua đoạn găng.
+D=Phòng ngừa là tên cả lớp giải thuật.
+@q os-bank-tn:178
+ref=os-lec-dta:30
+why=Bài giảng nêu hai công cụ: điểm gác và điểm ngắt.
+A=Đúng nhưng chưa đủ.
+B="Điểm tựa" không có trong bài giảng.
+C=Đúng nhưng chưa đủ.
+@q os-bank-tn:179
+ref=os-lec-dta:28
+why=Bài giảng ghi IBM PC dùng nhóm lệnh BTS, còn IBM 360/370 có một lệnh TS.
+A=Trái với bài giảng.
+@q os-bank-tn:180
+ref=os-lec-dta:26
+why=Bài giảng nêu hai cách: tập trung (lấy từ hệ thống) và phân tán (lấy từ vốn của tiến trình chính).
+B=Trái với bài giảng.

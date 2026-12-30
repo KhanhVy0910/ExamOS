@@ -1,0 +1,28 @@
+"""Gán chương + chủ đề theo từ khoá cho câu hỏi chưa phân loại (chapter_source='auto')."""
+import re
+R={'computer-networks':[
+(6,'HTTP và Web',r'http|cookie|\bweb\b|url|html|trình duyệt|browser|proxy'),(6,'DNS',r'\bdns\b|tên miền|domain name|name server|root server'),(6,'Thư điện tử và FTP',r'smtp|pop3|imap|\bmail|thư điện tử|\bftp\b|telnet|mime'),
+(5,'Kiểm soát tắc nghẽn TCP',r'tắc nghẽn|congestion|slow.?start|cwnd|ssthres|aimd'),
+(4,'NAT',r'\bnat\b|\bpat\b|overloading|địa chỉ (ip )?(riêng|công cộng)'),(4,'DHCP',r'dhcp|bootp'),(4,'ARP',r'\brarp\b|\barp\b'),(4,'ICMP',r'icmp|\bping\b|tracer(oute|t)|time.to.live|\bttl\b'),
+(4,'Định tuyến',r'ospf|\brip(v\d)?\b|\bbgp\b|định tuyến|routing|dijkstra|djisktra|bellman|next.?hop|link.?state|vector|véc.?tơ|autonomous|router'),
+(5,'TCP',r'\btcp\b(?!/ip)|ack number|sequence number|bắt tay|handshake|\bmss\b|\bsyn\b|\bfin\b'),(5,'UDP',r'\budp\b'),(5,'Tổng quan tầng giao vận',r'giao vận|transport|số hiệu cổng|port number|truyền vận|socket'),
+(4,'Phân mảnh IP',r'phân mảnh|fragment|mảnh'),
+(4,'Địa chỉ IP',r'\d+\.\d+\.\d+\.\d+|ipv[46]|địa chỉ ip|mặt nạ|subnet|mạng con|\bcidr\b|vlsm|địa chỉ lớp|lớp [abc]\b|class [abc]\b|quảng bá của mạng'),(4,'Tổng quan tầng mạng',r'tầng mạng|gói tin ip|giao thức ip|datagram|mạch ảo|virtual circuit|best.effort|bộ định tuyến'),
+(3,'Chuyển mạch LAN',r'switch|\bhub\b|cầu nối|bridge|vlan|\bstp\b|spanning|bảng mac|broadcast domain|collision domain|vùng xung đột|repeater'),(3,'Điều khiển truy nhập đường truyền',r'csma|token|aloha|tdma|fdma|cdma|đa truy nhập|multiple access|đụng độ|collision|tranh chấp'),
+(3,'Mạng LAN: Ethernet, không dây, WAN',r'ethernet|802\.\d+|10base|100base|1000base|fddi|wlan|wi-?fi|không dây|wireless|\bmac\b|ppp|hdlc|frame.?relay|\batm\b|isdn'),
+(3,'Phát hiện và sửa lỗi',r'\bcrc\b|parity|chẵn lẻ|checksum|hamming|phát hiện lỗi|sửa lỗi|chống nhiễu|mã phát hiện'),(3,'Kiểm soát luồng và lỗi ARQ',r'cửa sổ trượt|sliding|stop.and.wait|dừng và chờ|go.?back|selective|kiểm soát luồng|điều khiển luồng|flow control|\barq\b|phát lại|báo nhận'),(3,'Đóng khung và tầng liên kết',r'liên kết dữ liệu|data.?link|khung tin|chèn bit|\bllc\b|đóng khung|frame'),
+(2,'Mã hóa đường truyền và điều chế',r'manchester|nrz|bipolar|\bami\b|mã hóa đường|điều chế|modulat|\bask\b|\bfsk\b|\bpsk\b|\bqam\b|rz\b'),(2,'Môi trường truyền',r'cáp|cable|xoắn|\butp\b|quang|đồng trục|vi ba|sóng'),(2,'Tín hiệu và kênh truyền',r'tín hiệu|signal|nyquist|shannon|tần số|dồn kênh|phân kênh|ghép kênh|multiplex|decibel|suy hao|tầng vật lý|physical'),
+(1,'Chuyển mạch kênh và chuyển mạch gói',r'chuyển mạch|switching'),(1,'Tham số đường truyền',r'\bber\b|\brtt\b|trễ|băng thông|thông lượng|bandwidth|throughput|delay|\bmtu\b|bps'),(1,'Kiến trúc phân tầng',r'\bosi\b|tcp/ip|phân tầng|\btầng\b|layer|\bpdu\b|\bsdu\b|đóng gói|tiêu đề|header'),(1,'Khái niệm cơ bản',r'')],
+'operating-systems':[
+(5,'Hệ thống file FAT, Boot và phân vùng',r'\bfat(12|16|32)?\b|cluster|boot|master|phân vùng (chính|đĩa)|root\b|chữ kí|\bntfs\b|inode|i-node'),(5,'Đĩa từ',r'sector|cylinder|\btrack\b|đầu đọc|đầu từ|\bchs\b|đĩa cứng|đĩa mềm|disk schedul|sstf|\bscan\b|c-look|c-scan|tìm kiếm rãnh|mặt đĩa'),(5,'File và thư mục',r'\bfile\b|\btệp|thư mục|directory|tập tin|\bfcb\b|bản ghi logic'),
+(6,'Quản lý vào ra và thiết bị',r'spool|phòng đệm|buffer(ing)?\b(?!.*(producer|semaphore))|vào.?ra|\bi/o\b|ngoại vi|thiết bị|\bdma\b|kênh vào|driver|bàn phím|\bngắt\b|interrupt|\bint \d'),
+(4,'Bộ nhớ ảo và thay thế trang',r'bộ nhớ ảo|virtual mem|thay thế trang|page fault|lỗi trang|thiếu trang|đổi trang|\blru\b|\bopt\b|belady|thrash|page replacement|nạp trang|đổi trang'),(4,'Phân trang và phân đoạn',r'phân trang|phân đoạn|paging|\bpages?\b|segment|bảng trang|\btlb\b|khung trang|\btrang\b(?! (thái|bị))|(?<!giai )\bđoạn\b(?! găng)|\bframes?\b'),(4,'Phân vùng bộ nhớ',r'phân vùng|phân chương|first.?fit|best.?fit|worst.?fit|next.?fit|vùng nhớ|phân mảnh|fragmentation|\bmvt\b|\bmft\b|buddy'),(4,'Cấu trúc chương trình và địa chỉ',r'overlay|cấu trúc (tuyến|động|module|chương)|địa chỉ (logic|vật l|tương đối|tuyệt đối)|base.*limit|swapping|hoán đổi|bộ nhớ (vật|logic|trong|phân)|liên kết (động|tĩnh)|\blink(ing|er)\b|memory management|nạp chương trình|quản l[íý] bộ nhớ'),
+(3,'Bế tắc',r'bế tắc|deadlock|banker|chủ ngân hàng|đồ thị (cung|cấp|phân phối)|safe state|trạng thái an toàn|\bneed\b|allocation|available|hold and wait|circular|giữ và chờ|phòng ngừa'),(3,'Semaphore và các bài toán đồng bộ',r'semaphore|cờ hiệu|đèn báo|producer|consumer|sản xuất|người đọc|reader|triết gia|philosoph|\bwait\(|\bsignal\(|\bp\(\w+\)|\bv\(\w+\)|mutex|monitor'),(3,'Tài nguyên găng và đoạn găng',r'găng|critical|loại trừ|mutual|race|dekker|peterson|test.?and.?set|kiểm tra và xác lập|khóa trong|khoá trong|điều độ|đồng bộ|synchron|busy wait|tương tranh|đói tài nguyên'),
+(2,'Điều phối CPU',r'điều phối|lập lịch|đợt cpu|schedul|\bfcfs\b|\bsjf\b|\bsrtf?\b|round|\brr\b|lượng tử|quantum|burst|chờ đợi trung bình|waiting time|turnaround|preemptive|độc quyền|mlfq|\bcpu time|thời gian chờ|độ ưu tiên'),(2,'Truyền thông liên tiến trình',r'\bipc\b|truyền thông|thông điệp|message pass|\bpipe|shared memory|bộ nhớ dùng chung|\brpc\b|socket'),(2,'Luồng',r'luồng|thread'),(2,'Khái niệm tiến trình',r'tiến trình|process\b|processes|\bpcb\b|fork|\bexec|ngữ cảnh|context|zombie|hàng đợi'),
+(1,'Cấu trúc hệ điều hành',r'kernel|nhân\b|monolithic|microkernel|vi nhân|nguyên khối|phân lớp|lời gọi hệ thống|system call|shell|dịch vụ|dual.?mode|máy ảo|virtual machine|chế độ'),(1,'Khái niệm và phân loại hệ điều hành',r'')]}
+def classify(subject,stem,opts=''):
+    s=stem.lower();rules=R[subject]
+    for txt in (s,s+' '+opts.lower()):
+        for c,t,p in rules:
+            if p and re.search(p,txt): return c,t
+    return rules[-1][0],rules[-1][1]

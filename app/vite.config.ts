@@ -1,4 +1,4 @@
-import { defineConfig } from 'vite'
+import { defineConfig } from 'vitest/config'
 import react from '@vitejs/plugin-react'
 import tailwind from '@tailwindcss/vite'
 import { fileURLToPath } from 'node:url'
@@ -9,4 +9,5 @@ export default defineConfig({
   resolve: { alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) } },
   server: { port: 5180, strictPort: true, host: 'localhost' },
   build: { assetsDir: 'static', chunkSizeWarningLimit: 900 },
+  test: { include: ['tests/**/*.test.ts'], setupFiles: ['fake-indexeddb/auto'] },
 })

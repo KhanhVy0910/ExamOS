@@ -1,0 +1,600 @@
+{
+ "doc": "ce-bt01",
+ "source": "communication-engineering/exercises/BT01_KTTT_20261.pdf",
+ "questions": [
+  {
+   "id": "ce-bt01:1",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Dung lượng kênh Shannon",
+   "type": "short",
+   "stem": "Cho hệ thống có băng thông $B=20$ [MHz] và tỉ số tín hiệu trên nhiễu $SNR=12$ [dB].\n1) Tính dung lượng kênh Shannon $C$.\n2) Nếu SNR tăng thêm 3 [dB] (giữ nguyên $B$), dung lượng tăng bao nhiêu phần trăm?\n3) Nếu băng thông tăng gấp đôi nhưng SNR giữ nguyên 12 [dB], dung lượng thay đổi thế nào? So sánh với câu b) và rút ra nhận xét.",
+   "options": [],
+   "answer": "1) ≈ 81,5 Mbps; 2) tăng ≈ 23,4% (100,6 Mbps); 3) tăng gấp đôi (≈ 163 Mbps)",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt01",
+     "pages": [
+      3
+     ],
+     "no": "1"
+    }
+   ],
+   "explanation": "$SNR=10^{1,2}=15{,}85$; $C=20\\log_2(16{,}85)=81{,}5$ Mbps. Ở 15 dB: $20\\log_2(32{,}62)=100{,}6$ Mbps. Dung lượng tỉ lệ thuận với $B$ (khi SNR cố định) nhưng chỉ tăng theo logarit của SNR, nên tăng băng thông hiệu quả hơn tăng công suất. Công thức: ce-lec tr. 18–19."
+  },
+  {
+   "id": "ce-bt01:2",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Dung lượng kênh Shannon",
+   "type": "short",
+   "stem": "Một kênh truyền sử dụng băng thông $B=8$ [MHz], công suất tín hiệu thu $P=20$ [mW]. Nhiễu trắng có mật độ phổ công suất $N_0=2\\cdot10^{-10}$ [W/Hz].\n1) Tính công suất nhiễu trong băng $N=N_0B$.\n2) Tính SNR (dạng tuyến tính và dạng dB).\n3) Tính dung lượng kênh theo công thức Shannon.\nLưu ý: $SNR=P/(N_0B)$; $N_0$ là mật độ phổ [W/Hz], không phải công suất [W].",
+   "options": [],
+   "answer": "1) 1,6 mW; 2) 12,5 ≈ 10,97 dB; 3) ≈ 30,0 Mbps",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt01",
+     "pages": [
+      4
+     ],
+     "no": "2"
+    }
+   ],
+   "explanation": "$N=2\\cdot10^{-10}\\cdot8\\cdot10^6=1{,}6$ mW; $SNR=20/1{,}6=12{,}5$; $C=8\\log_2(13{,}5)=30{,}04$ Mbps."
+  },
+  {
+   "id": "ce-bt01:3",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Dung lượng kênh Shannon",
+   "type": "short",
+   "stem": "So sánh tốc độ truyền dữ liệu lý thuyết tối đa của ba hệ thống:\n| Hệ thống | B [MHz] | SNR [dB] |\n|---|---|---|\n| A | 40 | 6 |\n| B | 10 | 25 |\n| C | 20 | 15 |\n1) Tính dung lượng của từng hệ thống và sắp xếp theo thứ tự giảm dần.\n2) Tính hiệu suất phổ $C/B$ [bit/s/Hz] của từng hệ thống.\n3) Hệ thống có hiệu suất phổ cao nhất có phải là hệ thống có dung lượng lớn nhất không? Giải thích.",
+   "options": [],
+   "answer": "C (100,6 Mbps) > A (92,7 Mbps) > B (83,1 Mbps); C/B: A 2,32; B 8,31; C 5,03; không",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt01",
+     "pages": [
+      5
+     ],
+     "no": "3"
+    }
+   ],
+   "explanation": "$C_A=40\\log_2(1+10^{0,6})=92{,}7$; $C_B=10\\log_2(1+10^{2,5})=83{,}1$; $C_C=20\\log_2(1+10^{1,5})=100{,}6$ Mbps. B có hiệu suất phổ cao nhất nhưng dung lượng nhỏ nhất vì băng thông hẹp: dung lượng là tích của băng thông và hiệu suất phổ."
+  },
+  {
+   "id": "ce-bt01:4",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Dung lượng kênh Shannon",
+   "type": "short",
+   "stem": "Một nhóm sinh viên thiết kế liên kết backhaul vô tuyến cho trạm 5G với tốc độ dữ liệu mục tiêu 2 [Gbps].\n1) Giả sử $SNR=25$ [dB], tính băng thông tối thiểu cần thiết.\n2) Nếu nhà mạng chỉ được cấp phép $B=100$ [MHz], SNR tối thiểu (dB) phải là bao nhiêu?\n3) Kết quả câu b) có khả thi trong thực tế không? Đề xuất hai hướng giải quyết.",
+   "options": [],
+   "answer": "1) ≈ 240,7 MHz; 2) ≈ 60,2 dB; 3) không khả thi",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt01",
+     "pages": [
+      6
+     ],
+     "no": "4"
+    }
+   ],
+   "explanation": "$B=2\\cdot10^9/\\log_2(1+10^{2,5})=240{,}7$ MHz. $SNR=2^{20}-1\\approx10^6$, tức 60,2 dB, quá cao với liên kết vô tuyến. Hướng giải quyết: dùng băng rộng hơn (sóng milimet, gộp sóng mang); dùng nhiều ăng-ten (MIMO) để truyền song song nhiều luồng; hoặc rút ngắn chặng/dùng cáp quang."
+  },
+  {
+   "id": "ce-bt01:5",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Dung lượng kênh Shannon",
+   "type": "short",
+   "stem": "Cho hệ thống có dung lượng kênh $R(B)=B\\log_2\\left(1+\\frac S{BN_0}\\right)$, $\\frac S{N_0}=2\\cdot10^7$ [Hz] cố định.\n1) Chứng minh $R(B)$ đồng biến theo $B$. Từ đó, với $B\\in[B_{min},B_{max}]$, chọn $B$ tối ưu.\n2) Tính $R$ tại $B=1$, 10 và 100 [MHz].\n3) Tìm giới hạn $R_\\infty=\\lim_{B\\to\\infty}R(B)$. Gợi ý: $\\log_2(1+x)\\approx x\\log_2e$ khi $x$ đủ nhỏ ($x\\to0$).\n4) Vì sao tăng băng thông mãi không làm dung lượng tăng vô hạn?",
+   "options": [],
+   "answer": "1) $B=B_{max}$; 2) 4,39; 15,85; 26,30 Mbps; 3) $R_\\infty=\\frac S{N_0}\\log_2e\\approx28{,}85$ Mbps",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt01",
+     "pages": [
+      7
+     ],
+     "no": "5"
+    }
+   ],
+   "explanation": "Đặt $x=\\frac S{BN_0}$: $R'(B)=\\log_2e\\left[\\ln(1+x)-\\frac x{1+x}\\right]>0$ vì $\\ln(1+x)>\\frac x{1+x}$ với $x>0$. Khi $B\\to\\infty$, $x\\to0$ nên $R\\to B\\cdot x\\log_2e=\\frac S{N_0}\\log_2e$. Tăng $B$ thì công suất nhiễu $N_0B$ cũng tăng, SNR giảm, hai tác động bù nhau."
+  },
+  {
+   "id": "ce-bt01:6",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Thông số hệ thống số",
+   "type": "short",
+   "stem": "Xây dựng hệ thống số với yêu cầu: tốc độ bit $R_b=34$ [Mbps], băng thông $B=20$ [MHz], tần số trung tâm $f_c=18$ [GHz], độ trễ tối đa $D=500$ [ms].\n1) Tính hiệu suất phổ yêu cầu $\\eta=R_b/B$ [bit/s/Hz].\n2) Theo Shannon, SNR tối thiểu (dB) để có thể đạt $R_b$ là bao nhiêu?\n3) Giả sử mỗi ký hiệu chiếm băng thông xấp xỉ bằng tốc độ ký hiệu $R_s=R_b/k$. Xác định số tín hiệu $m=2^k$ nhỏ nhất của chùm tín hiệu.\n4) Nếu liên kết đi qua một vệ tinh GEO (độ cao 35 786 [km]), độ trễ lan truyền trạm → vệ tinh → trạm là bao nhiêu? Yêu cầu $D$ có được đáp ứng không?",
+   "options": [],
+   "answer": "1) 1,7; 2) ≈ 3,52 dB; 3) m = 4; 4) ≈ 238,6 ms, đáp ứng",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt01",
+     "pages": [
+      8
+     ],
+     "no": "6"
+    }
+   ],
+   "explanation": "$SNR_{min}=2^{1,7}-1=2{,}25$. $R_b/k\\le B$ cho $k\\ge1{,}7$ nên $k=2$. Trễ một chiều $\\frac{2\\cdot35786}{3\\cdot10^5}=238{,}6$ ms < 500 ms. Nếu cần khứ hồi hỏi–đáp thì khoảng 477 ms, chỉ còn dự trữ rất nhỏ cho xử lý."
+  },
+  {
+   "id": "ce-bt01:7",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Sơ đồ hệ thống truyền thông",
+   "type": "short",
+   "stem": "Phần 1. Xét một cuộc gọi video trên điện thoại qua mạng 4G. Với mỗi khối: nguồn tin, mã hóa nguồn, mã hóa kênh, điều chế, kênh truyền, giải điều chế, giải mã kênh, giải mã nguồn, nơi nhận tin, hãy:\n1) Mô tả chức năng của khối.\n2) Chỉ ra một công nghệ/thuật toán cụ thể tương ứng (ví dụ: H.264 cho mã hóa nguồn video).\nPhần 2. Một nhà mạng triển khai mạng ở vùng núi, kênh truyền có SNR ≈ 5 [dB].\n3) Tính hiệu suất phổ tối đa $C/B$. Vì sao dung lượng ở đây bị hạn chế (liên hệ fading diện rộng/diện hẹp)?\n4) Đề xuất ít nhất 3 giải pháp kỹ thuật hoặc kiến trúc để cải thiện hiệu năng.",
+   "options": [],
+   "answer": "3) $C/B=\\log_2(1+10^{0,5})\\approx2{,}06$ bit/s/Hz",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt01",
+     "pages": [
+      9
+     ],
+     "no": "7"
+    }
+   ],
+   "explanation": "1–2) Nguồn tin: camera, micro. Mã hóa nguồn: nén bỏ dư thừa (H.264, AMR). Mã hóa kênh: thêm dư thừa có kiểm soát để sửa lỗi (mã Turbo của 4G). Điều chế: ánh xạ bit thành dạng sóng (QPSK, 16-QAM trên OFDM). Kênh truyền: môi trường vô tuyến, gây suy hao, nhiễu, fading. Giải điều chế, giải mã kênh, giải mã nguồn: các phép ngược lại ở phía thu. Nơi nhận: màn hình, loa. 3) Núi che khuất và khoảng cách xa gây fading diện rộng (suy hao, bóng che); đa đường do phản xạ gây fading diện hẹp; cả hai làm SNR thấp. 4) Đặt thêm trạm/trạm lặp để rút ngắn khoảng cách; ăng-ten định hướng hoặc MIMO; băng tần thấp truyền xa; điều chế bậc thấp kèm mã sửa lỗi mạnh; dùng vệ tinh. Sơ đồ khối: ce-lec tr. 16–18."
+  },
+  {
+   "id": "ce-bt01:8",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Phân loại tín hiệu",
+   "type": "essay",
+   "stem": "Phân loại các tín hiệu sau theo 5 tiêu chí (liên tục/rời rạc, tương tự/số, tuần hoàn, năng lượng/công suất, tất định/ngẫu nhiên):\n1) Điện áp điện tâm đồ (ECG) tại đầu ra cảm biến, trước bộ ADC.\n2) File âm thanh WAV lấy mẫu 44,1 [kHz], 16 bit/mẫu.\n3) $x(t)=3\\cos(100\\pi t)+2\\sin(60\\pi t)$.\n4) Nhiễu nhiệt tại đầu vào bộ khuếch đại máy thu.\n5) $x[n]=(0,5)^n$ với $n\\ge0$, và $x[n]=0$ với $n<0$.",
+   "options": [],
+   "answer": null,
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt01",
+     "pages": [
+      10
+     ],
+     "no": "8"
+    }
+   ],
+   "explanation": "1) Liên tục, tương tự, gần tuần hoàn (không tuần hoàn chặt chẽ), công suất, ngẫu nhiên. 2) Rời rạc, số, không tuần hoàn, năng lượng (độ dài hữu hạn), ngẫu nhiên. 3) Liên tục, tương tự, tuần hoàn (50 Hz và 30 Hz nên $f_0=10$ Hz, $T_0=0{,}1$ s), công suất $P=\\frac92+\\frac42=6{,}5$, tất định. 4) Liên tục, tương tự, không tuần hoàn, công suất, ngẫu nhiên. 5) Rời rạc theo thời gian, biên độ không lượng tử hóa nên không phải tín hiệu số, không tuần hoàn, năng lượng $E=\\sum0{,}25^n=\\frac43$, tất định. Bài giảng: ce-lec tr. 30–41."
+  },
+  {
+   "id": "ce-bt01:9",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Lấy mẫu và lượng tử hóa",
+   "type": "short",
+   "stem": "Cho tín hiệu $x(t)=\\cos(2\\pi\\cdot3000\\,t)+0,5\\cos(2\\pi\\cdot7000\\,t)$.\n1) Xác định $f_{max}$ và tần số lấy mẫu tối thiểu theo định lý Nyquist–Shannon.\n2) Lấy mẫu với $f_s=10$ [kHz]: thành phần 7 [kHz] sẽ \"hiện\" ở tần số nào sau khi khôi phục? Hậu quả đối với thành phần 3 [kHz] là gì?\n3) Lấy mẫu với $f_s=16$ [kHz] và lượng tử hóa mỗi mẫu bằng 12 bit. Tính số mức lượng tử $L$ và tốc độ bit $R_b$.\n4) Để giảm $R_b$ xuống còn 128 [kbps] mà vẫn không xảy ra aliasing, cần thay đổi tham số nào và thay đổi thế nào?",
+   "options": [],
+   "answer": "1) 7 kHz, 14 kHz; 2) hiện ở 3 kHz; 3) L = 4096, 192 kbps; 4) giảm còn 8 bit/mẫu",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt01",
+     "pages": [
+      11
+     ],
+     "no": "9"
+    }
+   ],
+   "explanation": "2) $|7-10|=3$ kHz, trùng thành phần 3 kHz: sau khôi phục thành $1{,}5\\cos(2\\pi3000t)$, biên độ sai và không tách ra được. 3) $L=2^{12}=4096$; $R_b=16\\cdot12=192$ kbps. 4) Giữ $f_s=16$ kHz và giảm xuống 8 bit/mẫu; hoặc $f_s\\ge14$ kHz với 9 bit/mẫu ($14\\cdot9=126$ kbps). Không được giảm $f_s$ dưới 14 kHz. Đổi lại, nhiễu lượng tử tăng."
+  },
+  {
+   "id": "ce-bt01:10",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tín hiệu năng lượng và công suất",
+   "type": "short",
+   "stem": "Cho $A>0,\\ a>0$. Với mỗi tín hiệu dưới đây, xác định đó là tín hiệu năng lượng, tín hiệu công suất hay không thuộc loại nào. Tính năng lượng hoặc công suất (nếu có).\n1) $x_1(t)=Ae^{-at}u(t)$, trong đó $u(t)$ là hàm bước đơn vị (Heaviside): $u(t)=0$ khi $t<0$, $u(t)=1$ khi $t>0$.\n2) $x_2(t)=Ae^{-a|t|}$\n3) $x_3(t)=Ae^{-at}$, với mọi $t\\in\\mathbb R$\n4) $x_4(t)=A[u(t)-u(t-\\tau)]$ lặp lại tuần hoàn với chu kỳ $T_0>\\tau$\n5) $x_5(t)=Ae^{j(2\\pi f_0t+\\theta)}$",
+   "options": [],
+   "answer": "1) năng lượng, $\\frac{A^2}{2a}$; 2) năng lượng, $\\frac{A^2}a$; 3) không thuộc loại nào; 4) công suất, $\\frac{A^2\\tau}{T_0}$; 5) công suất, $A^2$",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt01",
+     "pages": [
+      12
+     ],
+     "no": "10"
+    }
+   ],
+   "explanation": "1) $\\int_0^\\infty A^2e^{-2at}dt=\\frac{A^2}{2a}$. 2) Gấp đôi câu 1 do đối xứng. 3) Khi $t\\to-\\infty$ tín hiệu tăng theo hàm mũ nên cả năng lượng lẫn công suất đều vô hạn. 4) Trung bình của $A^2$ trên phần $\\tau$ của chu kỳ. 5) $|x_5|^2=A^2$ không đổi. Bài giảng: ce-lec tr. 36–39."
+  },
+  {
+   "id": "ce-bt01:11",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tín hiệu năng lượng và công suất",
+   "type": "short",
+   "stem": "Các tín hiệu sau là tín hiệu năng lượng, tín hiệu công suất, hay không thuộc loại nào? Chứng minh.\n1) $x_1(t)=Kt^{-1/3}$ khi $t>0$; $0$ khi $t\\le0$\n2) $x_2(t)=K/t$ khi $t\\ge1$; $0$ khi $t<1$\n3) $x_3(t)=Kt^{-1/2}$ khi $t>0$; $0$ khi $t\\le0$",
+   "options": [],
+   "answer": "1) không thuộc loại nào; 2) tín hiệu năng lượng, $E=K^2$; 3) không thuộc loại nào",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt01",
+     "pages": [
+      13
+     ],
+     "no": "11"
+    }
+   ],
+   "explanation": "1) $\\int_0^\\tau K^2t^{-2/3}dt=3K^2\\tau^{1/3}\\to\\infty$ nên không phải tín hiệu năng lượng; công suất $\\frac1{2\\tau}3K^2\\tau^{1/3}\\to0$ nên cũng không phải tín hiệu công suất. 2) $\\int_1^\\infty\\frac{K^2}{t^2}dt=K^2$. 3) $\\int K^2\\frac{dt}t$ phân kỳ ngay tại $t=0$, nên năng lượng trên mọi khoảng chứa 0 đều vô hạn, công suất cũng vô hạn."
+  },
+  {
+   "id": "ce-bt01:12",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tín hiệu năng lượng và công suất",
+   "type": "short",
+   "stem": "Xác định đại lượng đặc trưng phù hợp (năng lượng hay công suất) cho các tín hiệu trong hình và tính giá trị của đại lượng đó.\n(a) $g_1(t)=3$ trên $[-2,0)$, $g_1(t)=3e^{-t/3}$ với $t\\ge0$, bằng 0 khi $t<-2$.\n(b) $g_2(t)$: sóng răng cưa tuần hoàn chu kỳ 4, $g_2(t)=t$ trên $(-2,2)$.",
+   "options": [],
+   "answer": "(a) năng lượng E = 31,5; (b) công suất P = 4/3",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt01",
+     "pages": [
+      14
+     ],
+     "no": "12"
+    }
+   ],
+   "images": [
+    "assets/questions/ce-bt01_12-1.webp"
+   ],
+   "explanation": "(a) $9\\cdot2+\\int_0^\\infty9e^{-2t/3}dt=18+13{,}5=31{,}5$. (b) $P=\\frac14\\int_{-2}^2t^2dt=\\frac14\\cdot\\frac{16}3=\\frac43$."
+  },
+  {
+   "id": "ce-bt01:13",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tín hiệu năng lượng và công suất",
+   "type": "multiple",
+   "stem": "Trong các tín hiệu sau, tín hiệu nào là tín hiệu năng lượng? (Có thể chọn nhiều đáp án)",
+   "options": [
+    {
+     "key": "A",
+     "text": "$x_1(t)=\\cos(4\\pi t)\\,u(t)$"
+    },
+    {
+     "key": "B",
+     "text": "$x_2(t)=e^{-2|t|}\\cos(10\\pi t)$"
+    },
+    {
+     "key": "C",
+     "text": "$x_3(t)=\\dfrac1{1+t^2}$"
+    },
+    {
+     "key": "D",
+     "text": "$x_4(t)=t\\,e^{-t^2}$"
+    },
+    {
+     "key": "E",
+     "text": "$x_5(t)=u(t)$"
+    },
+    {
+     "key": "F",
+     "text": "$x_6(t)=e^{-t},\\ t\\in\\mathbb R$"
+    }
+   ],
+   "answer": [
+    "B",
+    "C",
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt01",
+     "pages": [
+      15
+     ],
+     "no": "13"
+    }
+   ]
+  },
+  {
+   "id": "ce-bt01:14",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Phép toán với tín hiệu",
+   "type": "short",
+   "stem": "Cho tín hiệu $x(t)$ như hình. Vẽ dạng các tín hiệu sau (ghi rõ các điểm mốc trên trục thời gian):\n1) $x(-t)$; b) $x(t-1)$; 3) $x(2t+2)$; d) $x(1-t/2)$\n5) Viết biểu thức giải tích từng đoạn của $x(2t+2)$.",
+   "options": [],
+   "answer": "5) $x(2t+2)=2t+2$ khi $-1\\le t\\le0$; $=2$ khi $0<t\\le\\frac12$; $=0$ khác",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt01",
+     "pages": [
+      16
+     ],
+     "no": "14"
+    }
+   ],
+   "images": [
+    "assets/questions/ce-bt01_14-1.webp"
+   ],
+   "explanation": "Từ hình: $x(t)=t$ trên $[0,2]$, $x(t)=2$ trên $[2,3]$, 0 khác. $x(-t)$: bằng 2 trên $[-3,-2]$, $-t$ trên $[-2,0]$. $x(t-1)$: $t-1$ trên $[1,3]$, bằng 2 trên $[3,4]$. $x(2t+2)$: dịch trái 2 rồi co 2 lần, mốc $-1,\\ 0,\\ \\frac12$. $x(1-t/2)$: bằng 2 trên $[-4,-2]$, $1-\\frac t2$ trên $[-2,2]$. Bài giảng: ce-lec tr. 41–43."
+  },
+  {
+   "id": "ce-bt01:15",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Phép toán với tín hiệu",
+   "type": "essay",
+   "stem": "Cho tín hiệu $g(t)$ như hình. Vẽ các phiên bản biến đổi: a) $g(t-3)$; b) $g(t+2)$; c) $g(2t)$; d) $g(4-t)$.",
+   "options": [],
+   "answer": null,
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt01",
+     "pages": [
+      17
+     ],
+     "no": "15"
+    }
+   ],
+   "images": [
+    "assets/questions/ce-bt01_15-1.webp"
+   ],
+   "explanation": "Các mốc của $g$: nhảy từ 0 xuống −1 tại $t=2$, tăng tuyến tính qua 0 tại $t=6$ tới 0,5 tại $t=8$, giảm về 0 tại $t=12$. a) Mốc 5, 9, 11, 15. b) Mốc 0, 4, 6, 10. c) Mốc 1, 3, 4, 6. d) Lật và dịch: mốc $t=4-u$, tức −8 (bằng 0), −4 (đỉnh 0,5), −2 (qua 0), 2 (bằng −1 rồi nhảy về 0)."
+  },
+  {
+   "id": "ce-bt01:16",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Mã đường truyền",
+   "type": "short",
+   "stem": "Cho chuỗi bit $u_T=(01101100\\ldots)$ với tốc độ bit $R_b=2$ [Mbps], mức điện áp $V$.\n1) Tính $T_b$. Vẽ $s(t)$ sử dụng: NRZ lưỡng cực, NRZ đơn cực, RZ lưỡng cực, RZ đơn cực (quy ước bit 1 → mức dương).\n2) Tính năng lượng của mỗi tín hiệu trong chùm và năng lượng trung bình mỗi bit $E_b$ cho cả 4 dạng sóng (giả thiết bit 0/1 đồng xác suất).",
+   "options": [],
+   "answer": "$T_b=0{,}5$ µs; $E_b$: NRZ lưỡng cực $V^2T_b$, NRZ đơn cực $\\frac{V^2T_b}2$, RZ lưỡng cực $\\frac{V^2T_b}2$, RZ đơn cực $\\frac{V^2T_b}4$",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt01",
+     "pages": [
+      18
+     ],
+     "no": "16"
+    }
+   ],
+   "images": [
+    "assets/questions/ce-bt01_16-1.webp"
+   ],
+   "explanation": "Mức từng bit 0 1 1 0 1 1 0 0: NRZ lưỡng cực $-V,+V,+V,-V,+V,+V,-V,-V$ suốt chu kỳ; NRZ đơn cực $0,V,V,0,V,V,0,0$; hai loại RZ có cùng mức nhưng chỉ giữ nửa đầu chu kỳ, nửa sau về 0. Năng lượng tín hiệu (bit 1; bit 0): $V^2T_b;V^2T_b$ — $V^2T_b;0$ — $\\frac{V^2T_b}2;\\frac{V^2T_b}2$ — $\\frac{V^2T_b}2;0$. Bài giảng: ce-lec tr. 60–63."
+  },
+  {
+   "id": "ce-bt01:17",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Dạng sóng truyền",
+   "type": "short",
+   "stem": "Cho $u_T=(01101100\\ldots)$, $R_b=2$ [Mbps]. Gán nhãn tự nhiên ($m=2$: $0\\to s_1$, $1\\to s_2$; $m=4$: $00\\to s_1$, $01\\to s_2$, $10\\to s_3$, $11\\to s_4$). Vẽ dạng sóng truyền cho:\n- 2-PSK: $s_{1,2}(t)=\\pm VP_T(t)\\cos(2\\pi f_0t)$, $f_0=4$ [MHz]\n- 4-ASK: $\\{+3V,+V,-V,-3V\\}\\cdot P_T(t)\\sin(2\\pi f_0t)$, $f_0=4$ [MHz]\n- 4-PSK: $\\{\\cos,\\sin,-\\cos,-\\sin\\}$ như (3.22), $f_0=4$ [MHz]\n- 2-FSK: $f_1=4$ [MHz] cho bit 0, $f_2=6$ [MHz] cho bit 1\n1) Với mỗi sơ đồ, xác định $T$ và số chu kỳ sóng mang trong một ký hiệu.\n2) Liệt kê dãy tín hiệu $s_i(t)$ được phát.",
+   "options": [],
+   "answer": "2-PSK: T = 0,5 µs, 2 chu kỳ; 4-ASK và 4-PSK: T = 1 µs, 4 chu kỳ; 2-FSK: T = 0,5 µs, 2 chu kỳ (bit 0) và 3 chu kỳ (bit 1)",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt01",
+     "pages": [
+      19
+     ],
+     "no": "17"
+    }
+   ],
+   "explanation": "2-PSK: $s_1s_2s_2s_1s_2s_2s_1s_1$. 4-ASK (nhóm 01 10 11 00): $s_2s_3s_4s_1$, tức biên độ $+V,-V,-3V,+3V$. 4-PSK: $s_2s_3s_4s_1$, tức $\\sin,-\\cos,-\\sin,\\cos$. 2-FSK: $f_1f_2f_2f_1f_2f_2f_1f_1$. Bài giảng: ce-lec tr. 59–63."
+  },
+  {
+   "id": "ce-bt01:18",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Gán nhãn và năng lượng 4-PAM",
+   "type": "short",
+   "stem": "Xét chùm 4-PAM: $M=\\{s_1=-3VP_T(t),\\ s_2=-VP_T(t),\\ s_3=+VP_T(t),\\ s_4=+3VP_T(t)\\}$, $R_b=2$ [Mbps].\n1) Tính $k$, chu kỳ ký hiệu $T$ và tốc độ ký hiệu $R_s$.\n2) Với gán nhãn tự nhiên $00\\to s_1$, $01\\to s_2$, $10\\to s_3$, $11\\to s_4$, vẽ $s(t)$ cho $u_T=(01101100\\ldots)$.\n3) Đề xuất gán nhãn Gray cho chùm trên và vẽ lại $s(t)$.\n4) Bộ thu thường nhầm một ký hiệu sang ký hiệu lân cận. Với mỗi cách gán nhãn, nếu $s_2$ bị nhầm thành $s_3$ thì có bao nhiêu bit lỗi? Gán nhãn nào tốt hơn? Vì sao?\n5) Tính năng lượng trung bình mỗi ký hiệu $E_s$ và mỗi bit $E_b$.",
+   "options": [],
+   "answer": "1) k = 2, T = 1 µs, $R_s$ = 1 Msym/s; 4) tự nhiên 2 bit, Gray 1 bit; 5) $E_s=5V^2T$, $E_b=2{,}5V^2T$",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt01",
+     "pages": [
+      20
+     ],
+     "no": "18"
+    }
+   ],
+   "explanation": "2) Nhóm 01 10 11 00: mức $-V,+V,+3V,-3V$. 3) Gray $00\\to s_1,01\\to s_2,11\\to s_3,10\\to s_4$: mức $-V,+3V,+V,-3V$. 4) Gray tốt hơn vì lỗi sang ký hiệu kề chỉ sai 1 bit. 5) $E_s=\\frac{9+1+1+9}4V^2T$; $E_b=E_s/2$."
+  },
+  {
+   "id": "ce-bt01:19",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Gán nhãn Gray",
+   "type": "short",
+   "stem": "Hình bên là chùm 4-PSK với cách gán nhãn trong bài giảng (Hình 3.8).\n1) Tính khoảng cách Hamming giữa các cặp nhãn của các điểm kề nhau trên đường tròn. Cách gán nhãn này có phải gán nhãn Gray không?\n2) Đề xuất gán nhãn Gray. Kiểm tra lại câu a).\n3) Với gán nhãn Gray ở câu b), cho $u_T=(10011100\\ldots)$. Liệt kê pha sóng mang của từng ký hiệu (dạng $\\cos(2\\pi f_0t-\\varphi)$).\n4) Có tất cả bao nhiêu cách gán nhãn Gray cho chùm 4 điểm trên đường tròn?",
+   "options": [],
+   "answer": "1) 1, 2, 1, 2: không phải Gray; 2) 00, 01, 11, 10; 3) φ = 3π/2, π/2, π, 0; 4) 8 cách",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt01",
+     "pages": [
+      21
+     ],
+     "no": "19"
+    }
+   ],
+   "images": [
+    "assets/questions/ce-bt01_19-1.webp"
+   ],
+   "explanation": "Theo vòng $s_1(00),s_2(01),s_3(10),s_4(11)$: $d_H(00,01)=1$, $d_H(01,10)=2$, $d_H(10,11)=1$, $d_H(11,00)=2$. Với Gray 00→0, 01→π/2, 11→π, 10→3π/2 mọi cặp kề khác 1 bit; dãy 10 01 11 00 cho pha 3π/2, π/2, π, 0. Số cách: chọn nhãn cho $s_1$ (4), chọn hai láng giềng từ hai nhãn khác 1 bit (2), điểm còn lại xác định: $4\\cdot2=8$ (đã liệt kê kiểm tra)."
+  },
+  {
+   "id": "ce-bt01:20",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Không gian Hamming",
+   "type": "short",
+   "stem": "Cho không gian Hamming $H_4$.\n1) $H_4$ có bao nhiêu véc-tơ? Liệt kê theo thứ tự nhị phân.\n2) Tính khoảng cách Hamming giữa: (0000) và (1111); (1010) và (0101); (1100) và (1010).\n3) Có bao nhiêu cặp véc-tơ trong $H_4$ có $d_H=1$? Có bao nhiêu cặp có $d_H=2$?\n4) Tổng quát hóa: chứng minh số cặp véc-tơ trong $H_k$ có $d_H=d$ là $2^{k-1}\\binom kd$. Kiểm tra lại với $H_3$ (bài giảng).\n5) Vì sao có thể coi $H_k$ như các đỉnh của một siêu lập phương $k$ chiều? Cạnh của siêu lập phương ứng với điều gì?",
+   "options": [],
+   "answer": "1) 16; 2) 4, 4, 2; 3) 32 cặp và 48 cặp",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt01",
+     "pages": [
+      22
+     ],
+     "no": "20"
+    }
+   ],
+   "explanation": "1) 0000, 0001, …, 1111. 4) Mỗi véc-tơ có $\\binom kd$ véc-tơ cách nó $d$; có $2^k$ véc-tơ, mỗi cặp đếm 2 lần nên được $2^{k-1}\\binom kd$. Với $H_3$: 12, 12, 4 cặp cho $d=1,2,3$, tổng $28=\\binom82$. 5) Mỗi bit là một tọa độ 0/1; hai đỉnh nối nhau bằng một cạnh khi khác đúng 1 bit ($d_H=1$). Bài giảng: ce-lec tr. 57–58."
+  },
+  {
+   "id": "ce-bt01:21",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Gán nhãn Gray",
+   "type": "short",
+   "stem": "Một hệ thống sử dụng chùm 8-PSK (8 điểm cách đều nhau trên đường tròn) để truyền dữ liệu với $R_b=12$ [Mbps].\n1) Xác định số bit $k$ mỗi ký hiệu, chu kỳ ký hiệu $T$ và tốc độ ký hiệu $R_s$.\n2) Liệt kê không gian Hamming $H_k$ tương ứng.\n3) Đề xuất một gán nhãn nhị phân sao cho mọi cặp điểm kề nhau (kể cả cặp \"đầu–cuối\" của vòng tròn) chỉ khác nhau 1 bit.\n4) Giả sử thay bằng 16-PSK với cùng $R_s$: tốc độ bit mới là bao nhiêu? Cái giá phải trả là gì?",
+   "options": [],
+   "answer": "1) k = 3, T = 0,25 µs, $R_s$ = 4 Msym/s; 3) 000, 001, 011, 010, 110, 111, 101, 100; 4) 16 Mbps",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt01",
+     "pages": [
+      23
+     ],
+     "no": "21"
+    }
+   ],
+   "explanation": "2) $H_3=\\{000,001,010,011,100,101,110,111\\}$. 3) Mã Gray phản xạ, nhãn cuối 100 và nhãn đầu 000 cũng khác 1 bit. 4) $R_b=4\\cdot4=16$ Mbps; các điểm gần nhau hơn nên cùng năng lượng thì xác suất lỗi cao hơn, muốn giữ BER phải tăng công suất."
+  },
+  {
+   "id": "ce-bt01:22",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Tốc độ bit và dung lượng",
+   "type": "short",
+   "stem": "Ứng dụng truyền nhạc số: tín hiệu âm thanh stereo (2 kênh) có $f_{max}=20$ [kHz] được lấy mẫu ở $f_s=44,1$ [kHz], lượng tử hóa 16 bit/mẫu.\n1) Kiểm tra điều kiện Nyquist. Tính số mức lượng tử $L$ và tốc độ bit $R_b$ của dòng dữ liệu.\n2) Dòng bit được truyền bằng 8-PAM. Tính $T$ và $R_s$.\n3) Kênh truyền có $B=500$ [kHz], $SNR=20$ [dB]. Theo Shannon, có thể truyền dòng bit này không?\n4) Nếu nâng cấp lên chuẩn 48 [kHz]/24 bit (stereo), kênh trên còn đủ không?\n5) Nếu không đủ ở câu d), đề xuất cách xử lý dựa trên các khối của sơ đồ hệ thống truyền thông (Chương 1).",
+   "options": [],
+   "answer": "1) thỏa mãn; L = 65536; 1411,2 kbps; 2) T ≈ 2,126 µs, $R_s$ = 470,4 ksym/s; 3) được, C ≈ 3,33 Mbps; 4) vẫn đủ, 2,304 Mbps",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt01",
+     "pages": [
+      24
+     ],
+     "no": "22"
+    }
+   ],
+   "explanation": "$44{,}1>2\\cdot20$. $R_b=2\\cdot44{,}1\\cdot16=1411{,}2$ kbps. $C=0{,}5\\log_2(101)=3{,}33$ Mbps. $2\\cdot48\\cdot24=2304$ kbps < 3,33 Mbps nên theo Shannon vẫn truyền được. 5) Nếu kênh không đủ: nén ở mã hóa nguồn (AAC, MP3), tăng mức điều chế hoặc tăng SNR, mở rộng băng thông, mã kênh hiệu quả hơn."
+  },
+  {
+   "id": "ce-bt01:23",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Lỗi bit và mã lặp",
+   "type": "short",
+   "stem": "Chuỗi $u_T=(1011001110)$ được truyền qua kênh có nhiễu, phía thu nhận được $\\hat u_T=(1001011100)$.\n1) Tính khoảng cách Hamming $d_H(u_T,\\hat u_T)$. Xác định vị trí các bit lỗi.\n2) Ước lượng tỉ lệ lỗi bit (BER). Mẫu 10 bit có đủ để đánh giá $BER\\approx10^{-6}$ không? Cần khoảng bao nhiêu bit?\n3) Để chống lỗi, mỗi bit được lặp 3 lần (0 → 000, 1 → 111), phía thu quyết định theo đa số. Khoảng cách Hamming tối thiểu giữa hai từ mã là bao nhiêu? Mã này phát hiện được tối đa bao nhiêu lỗi, sửa được bao nhiêu lỗi trong một từ mã?\n4) Giải mã các từ nhận được: 010, 110, 111, 100. Đánh đổi của mã lặp là gì?",
+   "options": [],
+   "answer": "1) $d_H=3$, bit thứ 3, 6, 9; 2) BER ≈ 0,3, cần cỡ $10^7$–$10^8$ bit; 3) d = 3, phát hiện 2, sửa 1; 4) 0, 1, 1, 0",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt01",
+     "pages": [
+      25
+     ],
+     "no": "23"
+    }
+   ],
+   "explanation": "2) Để ước lượng tin cậy cần ít nhất vài chục đến 100 lỗi, tức $100/10^{-6}=10^8$ bit. 3) Phát hiện $d-1=2$, sửa $\\lfloor(d-1)/2\\rfloor=1$. 4) Đánh đổi: tốc độ mã 1/3, tốn gấp 3 lần băng thông hoặc thời gian."
+  },
+  {
+   "id": "ce-bt01:MP",
+   "subject": "communication-engineering",
+   "chapter": 12,
+   "topic": "Mô phỏng Monte-Carlo và nhiễu Gauss",
+   "type": "essay",
+   "stem": "Bài tập mô phỏng. Sử dụng MATLAB/Python (randn, hist, trapz, xcorr, fft, fftshift, mean, var) để thực hiện:\n1) Vẽ PDF lý thuyết của phân phối Gaussian với kỳ vọng $\\mu=1$ và phương sai $\\sigma^2=0,5$.\n2) Sinh $N=10^5$ mẫu Gaussian. Ước lượng $m=\\frac1N\\sum_iX_i$ và $s^2=\\frac1N\\sum_i(X_i-m)^2$, so sánh với $\\mu,\\sigma^2$.\n3) Vẽ histogram chuẩn hóa chồng lên PDF lý thuyết với $N\\in\\{10^2,\\ldots,10^6\\}$. Vẽ $|m-\\mu|$ theo $N$ (thang log) và nhận xét tốc độ hội tụ.\n4) Tính và vẽ hàm tự tương quan. Giải thích giá trị tại $\\tau=0$ và $\\tau\\ne0$.\n5) Vẽ mật độ phổ công suất (qua FFT). Vì sao gọi là nhiễu \"trắng\"?\n6) Sinh $10^4$ bit ngẫu nhiên, tạo dạng sóng NRZ lưỡng cực ($V=1$, 8 mẫu/bit), cộng nhiễu Gaussian với $\\sigma^2\\in\\{0,1;0,5;1\\}$. Vẽ dạng sóng phát/thu, quyết định bit theo dấu của mẫu giữa bit và ước lượng BER.\n(Sinh viên sử dụng mã nguồn tham khảo trong lecture note, chạy code và giải thích kết quả.)",
+   "options": [],
+   "answer": null,
+   "answer_source": null,
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt01",
+     "pages": [
+      26
+     ],
+     "no": "MP"
+    }
+   ],
+   "note": "Bài thực hành, không có đáp số. Mã tham khảo: ce-lec tr. 266–269."
+  },
+  {
+   "id": "ce-bt01:VN",
+   "subject": "communication-engineering",
+   "chapter": 12,
+   "topic": "Phân phối xác suất và mã đường truyền",
+   "type": "essay",
+   "stem": "Bài tập về nhà.\nPhần A – Các phân phối xác suất (cùng $\\mu=0,\\ \\sigma^2=1,\\ N=10^5$):\n```matlab\nX_gauss = randn(N,1);\nX_uniform = rand(N,1)*sqrt(12) - sqrt(12)/2;\nX_laplace = sign(rand(N,1)-0.5).*log(rand(N,1))/sqrt(2);\nX_rayl = raylrnd(1/sqrt(2),[N,1]); % kiem tra lai sigma^2\n```\n1) Vẽ PDF thực nghiệm của 4 phân phối trên cùng đồ thị; so sánh hình dạng, tính đối xứng.\n2) Kiểm tra phương sai thực nghiệm của X_rayl: có đúng bằng 1 không? Giải thích.\n3) Tính và so sánh hàm tự tương quan, PSD của 4 quá trình. Nhận xét.\nPhần B – Truyền thông số:\n4) Vẽ $C(B)$ theo Shannon với $S/N_0=2\\cdot10^7$ [Hz], $B\\in[0,1;500]$ [MHz], kèm tiệm cận $R_\\infty$ (Bài 5).\n5) Viết hàm `s = linecode(u, type, Rb, V)` sinh Bi-NRZ, Uni-NRZ, Bi-RZ, Uni-RZ; kiểm tra với $u_T=(01101100)$.\n(Sinh viên nộp báo cáo gồm mã nguồn có chú thích và giải thích kết quả thu được.)",
+   "options": [],
+   "answer": null,
+   "answer_source": null,
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt01",
+     "pages": [
+      27
+     ],
+     "no": "VN"
+    }
+   ],
+   "note": "Bài thực hành, không có đáp số. Gợi ý câu 2: Rayleigh tham số $b=1/\\sqrt2$ có $E\\{X^2\\}=2b^2=1$ nhưng phương sai $(2-\\frac\\pi2)b^2\\approx0{,}215$ và kỳ vọng khác 0, nên không bằng 1."
+  }
+ ],
+ "shared_question_refs": []
+}

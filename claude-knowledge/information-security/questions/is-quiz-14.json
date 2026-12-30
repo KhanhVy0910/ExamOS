@@ -1,0 +1,234 @@
+{
+ "doc": "is-quiz-14",
+ "source": "information-security/exercises/Quiz 14 - Lỗ hổng truy cập bộ nhớ (2) _ Quiz 14 - Lỗ hổng truy cập bộ nhớ (2) _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+ "questions": [
+  {
+   "id": "is-quiz-14:01",
+   "subject": "information-security",
+   "chapter": 7,
+   "topic": "Lỗ hổng truy cập bộ nhớ (2)",
+   "type": "single",
+   "stem": "Tính năng ASLR(Address Space Layout Randomization) trên các hệ điều hành là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lưu trữ các file hệ thống ở vị trí ngẫu nhiên trên ổ cứng mỗi khi khởi động"
+    },
+    {
+     "key": "B",
+     "text": "Cất các thông tin của lời gọi hàm vào vị trí ngẫu nhiên trong stack"
+    },
+    {
+     "key": "C",
+     "text": "Sử dụng địa chỉ ngẫu nhiên cho các vùng nhớ trong bộ nhớ ảo của tiến trình"
+    },
+    {
+     "key": "D",
+     "text": "Tất cả các đáp án"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-14",
+     "pages": [
+      1
+     ],
+     "no": 1,
+     "platform_id": "#f9d917"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-14:02",
+   "subject": "information-security",
+   "chapter": 7,
+   "topic": "Lỗ hổng truy cập bộ nhớ (2)",
+   "type": "single",
+   "stem": "Cho đoạn chương trình viết bằng C sau đây. Lỗ hổng xâu định dạng có thể được sửa như thế nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Xóa dòng lệnh số 2"
+    },
+    {
+     "key": "B",
+     "text": "Xóa dòng lệnh số 3"
+    },
+    {
+     "key": "C",
+     "text": "Sửa dòng lệnh số 3 thành printf(\"%s\", name);"
+    },
+    {
+     "key": "D",
+     "text": "Sửa dòng lệnh số 3 thành if(strlen(name) > 0) printf(name);"
+    },
+    {
+     "key": "E",
+     "text": "Sửa dòng lệnh số 2 thành fgets(name, 1024, stdin);"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-14",
+     "pages": [
+      1
+     ],
+     "no": 2,
+     "platform_id": "#11afdd"
+    }
+   ],
+   "images": [
+    "assets/questions/is-quiz-14_02.webp"
+   ]
+  },
+  {
+   "id": "is-quiz-14:03",
+   "subject": "information-security",
+   "chapter": 7,
+   "topic": "Lỗ hổng truy cập bộ nhớ (2)",
+   "type": "single",
+   "stem": "Trường hợp nào sau đây không truy cập bộ nhớ an toàn về không gian?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ghi đè dữ liệu sang vùng nhớ ngoài vùng nhớ chứa biến"
+    },
+    {
+     "key": "B",
+     "text": "Truy cập vào các ô nhớ trong vùng nhớ stack của hàm"
+    },
+    {
+     "key": "C",
+     "text": "Truy cập vào các ô nhớ trong vùng nhớ stack bên ngoài hàmz"
+    },
+    {
+     "key": "D",
+     "text": "Truy cập vào vùng nhớ heap"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-14",
+     "pages": [
+      1
+     ],
+     "no": 3,
+     "platform_id": "#99735e"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-14:04",
+   "subject": "information-security",
+   "chapter": 7,
+   "topic": "Lỗ hổng truy cập bộ nhớ (2)",
+   "type": "multiple",
+   "stem": "Trường hợp nào sau đây không truy cập bộ nhớ an toàn về thời gian?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Truy cập vào biến chưa được khởi tạo"
+    },
+    {
+     "key": "B",
+     "text": "Truy cập vào vùng nhớ chưa được cấp phát"
+    },
+    {
+     "key": "C",
+     "text": "Hàm không có kết quả trả về"
+    },
+    {
+     "key": "D",
+     "text": "Hàm không có tham số vào"
+    }
+   ],
+   "answer": [
+    "A",
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-14",
+     "pages": [
+      1,
+      2
+     ],
+     "no": 4,
+     "platform_id": "#9a74ca"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-14:05",
+   "subject": "information-security",
+   "chapter": 7,
+   "topic": "Lỗ hổng truy cập bộ nhớ (2)",
+   "type": "multiple",
+   "stem": "Tiền điều kiện của hàm sau là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "src != null"
+    },
+    {
+     "key": "B",
+     "text": "dst != null"
+    },
+    {
+     "key": "C",
+     "text": "n > 0"
+    },
+    {
+     "key": "D",
+     "text": "n <= strlen(src)"
+    },
+    {
+     "key": "E",
+     "text": "n <= strlen(dst)"
+    },
+    {
+     "key": "F",
+     "text": "strlen(dst) >= strlen(src)"
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "D",
+    "E"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-14",
+     "pages": [
+      2
+     ],
+     "no": 5,
+     "platform_id": "#6e4084"
+    }
+   ],
+   "images": [
+    "assets/questions/is-quiz-14_05.webp"
+   ]
+  }
+ ]
+}

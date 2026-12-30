@@ -1,0 +1,23 @@
+{
+  "subject": "ttud",
+  "name_vi": "Thuật toán ứng dụng",
+  "name_en": "Applied Algorithms",
+  "exam_date": "08/01/2027",
+  "exam_date_iso": "2027-01-08",
+  "total_slide_decks": 14,
+  "total_slides": 479,
+  "total_assets_rendered": 42,
+  "chapters": [
+    { "code": "ch01", "weeks": [1], "title": "Giới thiệu & Thư viện STL C++", "lesson_file": "lessons/ch01-gioi-thieu-va-stl.md", "slides": 29 },
+    { "code": "ch02", "weeks": [2, 3], "title": "Mảng cộng dồn, 2 con trỏ, RMQ, Segment Tree", "lesson_file": "lessons/ch02-ctdl-nang-cao.md", "slides": 36 },
+    { "code": "ch03", "weeks": [4, 5], "title": "Quay lui, Nhánh và Cận (CBUS, BinPacking 2D, CVRP)", "lesson_file": "lessons/ch03-quay-lui-nhanh-can.md", "slides": 51 },
+    { "code": "ch04a", "weeks": [6], "title": "Thuật toán Tham lam", "lesson_file": "lessons/ch04a-tham-lam.md", "slides": 38 },
+    { "code": "ch04b", "weeks": [7], "title": "Chia để trị & Giảm để trị", "lesson_file": "lessons/ch04b-chia-de-tri.md", "slides": 42 },
+    { "code": "ch04c", "weeks": [8, 9], "title": "Quy hoạch động & DP Bitmask", "lesson_file": "lessons/ch04c-quy-hoach-dong.md", "slides": 64 },
+    { "code": "ch05a", "weeks": [10, 11], "title": "DFS, Cầu, Khớp, SCC Tarjan & Thuật toán trên cây", "lesson_file": "lessons/ch05a-do-thi-dfs-cay.md", "slides": 64 },
+    { "code": "ch05b", "weeks": [12], "title": "Luồng cực đại & Cặp ghép Hungary", "lesson_file": "lessons/ch05b-luong-cuc-dai-cap-ghep.md", "slides": 38 },
+    { "code": "ch06", "weeks": [13], "title": "Thuật toán Hình học", "lesson_file": "lessons/ch06-hinh-hoc.md", "slides": 33 },
+    { "code": "ch07", "weeks": [14], "title": "Thuật toán Xử lý xâu", "lesson_file": "lessons/ch07-xu-ly-xau.md", "slides": 48 },
+    { "code": "ch08", "weeks": [15], "title": "Lý thuyết NP-đầy đủ & NP-khó", "lesson_file": "lessons/ch08-np-day-du.md", "slides": 36 }
+  ]
+}

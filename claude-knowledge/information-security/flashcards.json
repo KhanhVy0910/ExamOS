@@ -1,0 +1,3892 @@
+[
+ {
+  "id": "fc-is-ch01-q01",
+  "subject": "information-security",
+  "chapter": 1,
+  "front": "Ba yêu cầu với TCB?",
+  "back": "Không thể vòng tránh, chống sửa đổi, có thể thẩm tra.",
+  "refs": [
+   {
+    "doc": "is-lec-b01",
+    "pages": [
+     65
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch01-q02",
+  "subject": "information-security",
+  "chapter": 1,
+  "front": "Phân biệt lỗ hổng, mối đe dọa và rủi ro.",
+  "back": "Lỗ hổng là điểm yếu; mối đe dọa là điều kẻ tấn công có thể gây ra; rủi ro là khả năng xảy ra cùng thiệt hại.",
+  "refs": [
+   {
+    "doc": "is-lec-b01",
+    "pages": [
+     23
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch01-q03",
+  "subject": "information-security",
+  "chapter": 1,
+  "front": "Bốn cách xử lý nguy cơ khi thiết kế?",
+  "back": "Ngăn chặn, giảm thiểu, chấp nhận, chuyển nhượng rủi ro.",
+  "refs": [
+   {
+    "doc": "is-lec-b01",
+    "pages": [
+     41
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch01-q04",
+  "subject": "information-security",
+  "chapter": 1,
+  "front": "Mặc định an toàn được thực hiện thế nào?",
+  "back": "Dùng danh sách trắng, mặc định từ chối, quyền ban đầu là rỗng.",
+  "refs": [
+   {
+    "doc": "is-lec-b01",
+    "pages": [
+     55
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch01-q05",
+  "subject": "information-security",
+  "chapter": 1,
+  "front": "Vì sao không nên dựa vào \"giấu thiết kế\"?",
+  "back": "Phải giả định đối phương biết hệ thống (Shannon's Maxim).",
+  "refs": [
+   {
+    "doc": "is-lec-b01",
+    "pages": [
+     59
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch01-01t",
+  "subject": "information-security",
+  "chapter": 1,
+  "front": "Confidentiality (bí mật) là gì?",
+  "back": "Tài nguyên chỉ được tiếp cận bởi các bên được ủy quyền",
+  "refs": [
+   {
+    "doc": "is-lec-b01",
+    "pages": [
+     19
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch01-02t",
+  "subject": "information-security",
+  "chapter": 1,
+  "front": "Integrity (toàn vẹn) là gì?",
+  "back": "Tài nguyên chỉ được sửa đổi bởi các bên được ủy quyền",
+  "refs": [
+   {
+    "doc": "is-lec-b01",
+    "pages": [
+     19
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch01-03t",
+  "subject": "information-security",
+  "chapter": 1,
+  "front": "Availability (sẵn sàng) là gì?",
+  "back": "Tài nguyên sẵn sàng khi có yêu cầu",
+  "refs": [
+   {
+    "doc": "is-lec-b01",
+    "pages": [
+     19
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch01-04t",
+  "subject": "information-security",
+  "chapter": 1,
+  "front": "Chính sách an toàn (security policy) là gì?",
+  "back": "Tuyên bố về các mục tiêu, yêu cầu an toàn của hệ thống",
+  "refs": [
+   {
+    "doc": "is-lec-b01",
+    "pages": [
+     18
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch01-05t",
+  "subject": "information-security",
+  "chapter": 1,
+  "front": "Cơ chế an toàn là gì?",
+  "back": "Kỹ thuật, thủ tục để thi hành và đảm bảo chính sách được thực hiện",
+  "refs": [
+   {
+    "doc": "is-lec-b01",
+    "pages": [
+     21
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch01-06t",
+  "subject": "information-security",
+  "chapter": 1,
+  "front": "Mô hình đe dọa (threat model) là gì?",
+  "back": "Mô tả những mối đe dọa kẻ tấn công có thể gây ra và hậu quả",
+  "refs": [
+   {
+    "doc": "is-lec-b01",
+    "pages": [
+     23
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch01-07t",
+  "subject": "information-security",
+  "chapter": 1,
+  "front": "Lỗ hổng (vulnerability) là gì?",
+  "back": "Điểm yếu trong hệ thống có thể bị khai thác, lợi dụng",
+  "refs": [
+   {
+    "doc": "is-lec-b01",
+    "pages": [
+     23
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch01-08t",
+  "subject": "information-security",
+  "chapter": 1,
+  "front": "Tấn công thụ động là gì?",
+  "back": "Tấn công không can thiệp, không làm thay đổi hoạt động của hệ thống",
+  "refs": [
+   {
+    "doc": "is-lec-b01",
+    "pages": [
+     34
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch01-09t",
+  "subject": "information-security",
+  "chapter": 1,
+  "front": "Tấn công chủ động là gì?",
+  "back": "Tấn công can thiệp, làm thay đổi hoạt động của hệ thống",
+  "refs": [
+   {
+    "doc": "is-lec-b01",
+    "pages": [
+     34
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch01-10t",
+  "subject": "information-security",
+  "chapter": 1,
+  "front": "Tối thiểu hóa quyền (least privilege) là gì?",
+  "back": "Không cấp nhiều quyền hơn mức cần để hoàn thành nhiệm vụ",
+  "refs": [
+   {
+    "doc": "is-lec-b01",
+    "pages": [
+     44
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch01-11t",
+  "subject": "information-security",
+  "chapter": 1,
+  "front": "TOCTTOU là gì?",
+  "back": "Lỗ hổng do trạng thái thay đổi giữa lúc kiểm tra và lúc sử dụng",
+  "refs": [
+   {
+    "doc": "is-lec-b01",
+    "pages": [
+     57
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch01-12t",
+  "subject": "information-security",
+  "chapter": 1,
+  "front": "TCB là gì?",
+  "back": "Tập con phần cứng, phần mềm mà hệ thống dựa vào để đạt mục tiêu an toàn",
+  "refs": [
+   {
+    "doc": "is-lec-b01",
+    "pages": [
+     62
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch01-13t",
+  "subject": "information-security",
+  "chapter": 1,
+  "front": "Trusted path là gì?",
+  "back": "Kênh truyền thông mà các thành phần trên đó có thể tin cậy lẫn nhau",
+  "refs": [
+   {
+    "doc": "is-lec-b01",
+    "pages": [
+     62
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch01-01f",
+  "subject": "information-security",
+  "chapter": 1,
+  "front": "Công thức: Tỉ lệ cảnh báo sai và bỏ sót",
+  "back": "$$FPR=\\frac{FP}{FP+TN},\\quad FNR=\\frac{FN}{FN+TP}$$\n\nĐiều kiện: Slide chỉ nêu định nghĩa bằng lời; công thức là dạng chuẩn do Claude viết",
+  "refs": [
+   {
+    "doc": "is-lec-b01",
+    "pages": [
+     21
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch02-q01",
+  "subject": "information-security",
+  "chapter": 2,
+  "front": "Hai yêu cầu của Shannon với khóa trong hệ mật hoàn hảo?",
+  "back": "Khóa dài bằng bản tin và chỉ dùng một lần.",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     16
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch02-q02",
+  "subject": "information-security",
+  "chapter": 2,
+  "front": "Vì sao ECB không an toàn?",
+  "back": "Khối bản rõ giống nhau cho khối bản mã giống nhau nên lộ cấu trúc dữ liệu.",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     41,
+     42
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch02-q03",
+  "subject": "information-security",
+  "chapter": 2,
+  "front": "Điều kiện để CBC chống được CPA?",
+  "back": "IV phải ngẫu nhiên, đối phương không đoán được.",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     42,
+     43
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch02-q04",
+  "subject": "information-security",
+  "chapter": 2,
+  "front": "Bản tin đã đủ khối thì padding PKCS#7 làm gì?",
+  "back": "Thêm hẳn một khối đệm.",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     44
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch02-q05",
+  "subject": "information-security",
+  "chapter": 2,
+  "front": "Kích thước khóa, khối và số vòng của AES?",
+  "back": "Khóa 128/192/256 bit, khối 128 bit, 10/12/14 vòng.",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     40
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch02-q06",
+  "subject": "information-security",
+  "chapter": 2,
+  "front": "Vì sao không dùng 2DES?",
+  "back": "Bị tấn công meet-in-the-middle nên độ an toàn không hơn DES đáng kể.",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     39
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch02-q07",
+  "subject": "information-security",
+  "chapter": 2,
+  "front": "Gửi bí mật cho B thì dùng khóa nào?",
+  "back": "Mã bằng khóa công khai của B, B giải bằng khóa cá nhân.",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     53,
+     54
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch02-q08",
+  "subject": "information-security",
+  "chapter": 2,
+  "front": "Vì sao kết hợp khóa công khai với khóa đối xứng?",
+  "back": "Khóa công khai chậm nhưng tiện trao đổi khóa; khóa đối xứng nhanh để mã dữ liệu.",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     57,
+     58
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch02-q09",
+  "subject": "information-security",
+  "chapter": 2,
+  "front": "OTP có bảo vệ tính toàn vẹn không?",
+  "back": "Không, kẻ tấn công XOR vào bản mã sẽ làm bản rõ đổi theo ý muốn.",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     36
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch02-01t",
+  "subject": "information-security",
+  "chapter": 2,
+  "front": "Nguyên lý Kerckhoffs là gì?",
+  "back": "Hệ mật mã cần an toàn ngay cả khi đối phương biết mọi thông tin về hệ, trừ khóa bí mật",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     15
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch02-02t",
+  "subject": "information-security",
+  "chapter": 2,
+  "front": "Hệ mật hoàn hảo là gì?",
+  "back": "Hệ mà biết bản mã không làm thay đổi xác suất của bản rõ",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     15
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch02-03t",
+  "subject": "information-security",
+  "chapter": 2,
+  "front": "An toàn theo tính toán là gì?",
+  "back": "Kẻ tấn công chỉ thành công với xác suất không đáng kể trong thời gian giới hạn",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     17,
+     18
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch02-04t",
+  "subject": "information-security",
+  "chapter": 2,
+  "front": "KPA (tấn công biết trước bản rõ) là gì?",
+  "back": "Kẻ tấn công có các cặp bản rõ, bản mã được mã bằng cùng khóa",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     24
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch02-05t",
+  "subject": "information-security",
+  "chapter": 2,
+  "front": "CPA (tấn công chọn trước bản rõ) là gì?",
+  "back": "Kẻ tấn công được mã hóa các bản rõ tùy ý chọn",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     25
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch02-06t",
+  "subject": "information-security",
+  "chapter": 2,
+  "front": "CCA (tấn công chọn trước bản mã) là gì?",
+  "back": "Kẻ tấn công được cả mã hóa và giải mã tùy ý, trừ bản mã thử thách",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     26
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch02-07t",
+  "subject": "information-security",
+  "chapter": 2,
+  "front": "One-time-pad là gì?",
+  "back": "XOR bản tin với khóa ngẫu nhiên cùng độ dài, khóa chỉ dùng một lần",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     35
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch02-08t",
+  "subject": "information-security",
+  "chapter": 2,
+  "front": "Mật mã dòng (stream cipher) là gì?",
+  "back": "Mã hóa bằng XOR bản rõ với dòng khóa giả ngẫu nhiên",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     37
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch02-09t",
+  "subject": "information-security",
+  "chapter": 2,
+  "front": "Mật mã khối (block cipher) là gì?",
+  "back": "Mã hóa từng khối dữ liệu có kích thước cố định bằng khóa có kích thước cố định",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     38
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch02-10t",
+  "subject": "information-security",
+  "chapter": 2,
+  "front": "Meet-in-the-middle là gì?",
+  "back": "Tấn công gặp nhau ở giữa, làm 2DES không an toàn hơn DES đáng kể",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     39
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch02-11t",
+  "subject": "information-security",
+  "chapter": 2,
+  "front": "IV (vector khởi tạo) là gì?",
+  "back": "Giá trị đầu vào thêm để cùng bản rõ, cùng khóa cho bản mã khác nhau",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     42,
+     44
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch02-12t",
+  "subject": "information-security",
+  "chapter": 2,
+  "front": "Padding PKCS#7 là gì?",
+  "back": "Phần đệm n byte, mỗi byte mang giá trị n; luôn có ít nhất một byte",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     44
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch02-13t",
+  "subject": "information-security",
+  "chapter": 2,
+  "front": "Tấn công kênh bên là gì?",
+  "back": "Suy ra khóa từ thời gian, điện năng, bức xạ khi thiết bị mã hóa hoặc giải mã",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     47
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch02-14t",
+  "subject": "information-security",
+  "chapter": 2,
+  "front": "Entropy là gì?",
+  "back": "Độ đo tính bất định của thông tin, đơn vị bit",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     48
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch02-15t",
+  "subject": "information-security",
+  "chapter": 2,
+  "front": "PBKDF2 là gì?",
+  "back": "Hàm dẫn xuất khóa từ mật khẩu, thêm giá trị ngẫu nhiên và lặp nhiều vòng",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     48
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch02-16t",
+  "subject": "information-security",
+  "chapter": 2,
+  "front": "PRNG là gì?",
+  "back": "Bộ sinh số giả ngẫu nhiên, kéo dài seed ngắn thành chuỗi trông như ngẫu nhiên",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     50
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch02-17t",
+  "subject": "information-security",
+  "chapter": 2,
+  "front": "Mật mã khóa công khai là gì?",
+  "back": "Hệ dùng cặp khóa: khóa công khai và khóa cá nhân, mã bằng khóa này thì giải bằng khóa kia",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     53
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch02-18t",
+  "subject": "information-security",
+  "chapter": 2,
+  "front": "Sơ đồ lai là gì?",
+  "back": "Kết hợp: khóa công khai bảo vệ khóa phiên, khóa phiên đối xứng bảo vệ dữ liệu",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     58
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch02-01f",
+  "subject": "information-security",
+  "chapter": 2,
+  "front": "Công thức: Mã dịch vòng",
+  "back": "$$c=(m+k)\\bmod26,\\quad m=(c-k)\\bmod26$$\n\nĐiều kiện: 1 ≤ k ≤ 25, ký tự đánh số 0–25",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     28
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch02-02f",
+  "subject": "information-security",
+  "chapter": 2,
+  "front": "Công thức: Điều kiện hệ mật hoàn hảo",
+  "back": "$$\\Pr(M=m\\mid C=c)=\\Pr(M=m)$$\n\nĐiều kiện: Với mọi m và mọi c có Pr(C = c) > 0",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     15
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch02-03f",
+  "subject": "information-security",
+  "chapter": 2,
+  "front": "Công thức: Khoảng cách unicity",
+  "back": "$$u=\\frac{l_K\\log_2N}{\\log_2N-H(m)}$$\n\nĐiều kiện: Khóa và bản mã ngẫu nhiên, chung bảng chữ cái N ký tự",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     19
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch02-04f",
+  "subject": "information-security",
+  "chapter": 2,
+  "front": "Công thức: Entropy của ký tự bản rõ",
+  "back": "$$H(m)=-\\sum_ip(m_i)\\log_2p(m_i)$$\n\nĐiều kiện: Biết phân bố xác suất của các ký tự",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     19
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch02-05f",
+  "subject": "information-security",
+  "chapter": 2,
+  "front": "Công thức: Dùng lại khóa OTP",
+  "back": "$$c_1\\oplus c_2=m_1\\oplus m_2$$\n\nĐiều kiện: Hai bản tin mã cùng khóa k",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     35
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch02-06f",
+  "subject": "information-security",
+  "chapter": 2,
+  "front": "Công thức: Mã hóa và giải mã CBC",
+  "back": "$$c_i=E(k,m_i\\oplus c_{i-1}),\\quad m_i=D(k,c_i)\\oplus c_{i-1}$$\n\nĐiều kiện: c_0 = IV ngẫu nhiên, bản tin đã padding",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     42,
+     43
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch02-07f",
+  "subject": "information-security",
+  "chapter": 2,
+  "front": "Công thức: Mã hóa CTR",
+  "back": "$$c_i=m_i\\oplus E(k,IV+i)$$\n\nĐiều kiện: IV không lặp lại với cùng khóa",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     44
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch02-08f",
+  "subject": "information-security",
+  "chapter": 2,
+  "front": "Công thức: Giới hạn an toàn CBC",
+  "back": "$$\\frac{q^2L^2}{X}\\le2^{-80}$$\n\nĐiều kiện: Chống CPA, IV ngẫu nhiên",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     45
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch02-09f",
+  "subject": "information-security",
+  "chapter": 2,
+  "front": "Công thức: Số khóa của hệ khóa đối xứng",
+  "back": "$$\\frac{n(n-1)}2$$\n\nĐiều kiện: Mỗi cặp trong n bên có một khóa riêng",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     52
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch02-10f",
+  "subject": "information-security",
+  "chapter": 2,
+  "front": "Công thức: Tham số khóa RSA",
+  "back": "$$n=pq,\\quad\\Phi(n)=(p-1)(q-1),\\quad ed\\equiv1\\pmod{\\Phi(n)}$$\n\nĐiều kiện: p, q nguyên tố ngẫu nhiên; UCLN(e, Φ(n)) = 1",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     54
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch02-11f",
+  "subject": "information-security",
+  "chapter": 2,
+  "front": "Công thức: Mã hóa và giải mã RSA",
+  "back": "$$c=m^e\\bmod n,\\quad m=c^d\\bmod n$$\n\nĐiều kiện: m < n",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     54,
+     55
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch03-q01",
+  "subject": "information-security",
+  "chapter": 3,
+  "front": "MAC không cung cấp dịch vụ nào?",
+  "back": "Chống từ chối và giữ bí mật.",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     17
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch03-q02",
+  "subject": "information-security",
+  "chapter": 3,
+  "front": "Vì sao MAC không chống từ chối?",
+  "back": "Hai bên cùng khóa nên không chứng minh được với bên thứ ba ai đã tạo bản tin.",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     17
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch03-q03",
+  "subject": "information-security",
+  "chapter": 3,
+  "front": "Trong ba sơ đồ kết hợp, sơ đồ nào tốt nhất và vì sao?",
+  "back": "Encrypt-then-MAC: phát hiện bản mã bị sửa trước khi giải mã, luôn an toàn CCA.",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     30
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch03-q04",
+  "subject": "information-security",
+  "chapter": 3,
+  "front": "Băm rồi gửi kèm bản tin có chống được kẻ tấn công chủ động không?",
+  "back": "Không, kẻ tấn công sửa bản tin rồi tính lại băm; phải có khóa bí mật (HMAC).",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     51
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch03-q05",
+  "subject": "information-security",
+  "chapter": 3,
+  "front": "Hàm băm 160 bit cần khoảng bao nhiêu phép thử để tìm đụng độ?",
+  "back": "Khoảng 2^80 theo nghịch lý ngày sinh.",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     59
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch03-q06",
+  "subject": "information-security",
+  "chapter": 3,
+  "front": "Ký và kiểm tra chữ ký dùng khóa nào?",
+  "back": "Ký bằng khóa cá nhân người gửi, kiểm tra bằng khóa công khai người gửi.",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     70
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch03-q07",
+  "subject": "information-security",
+  "chapter": 3,
+  "front": "Vì sao ký trên giá trị băm thay vì bản tin?",
+  "back": "Giá trị băm ngắn, kích thước cố định, chỉ cần một phép mã khóa công khai.",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     70
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch03-q08",
+  "subject": "information-security",
+  "chapter": 3,
+  "front": "Vì sao không dùng chung khóa cho mã mật và MAC?",
+  "back": "Lộ khóa là mất cả bí mật lẫn toàn vẹn, và có thể làm yếu sơ đồ như CBC với CBC-MAC.",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     34
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch03-01t",
+  "subject": "information-security",
+  "chapter": 3,
+  "front": "Xác thực thông điệp là gì?",
+  "back": "Xác minh nội dung toàn vẹn, nguồn gốc tin cậy và đúng thời điểm của bản tin",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     5
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch03-02t",
+  "subject": "information-security",
+  "chapter": 3,
+  "front": "MAC là gì?",
+  "back": "Mã tính từ bản tin và khóa bí mật chung để kiểm tra toàn vẹn và nguồn gốc",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     10
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch03-03t",
+  "subject": "information-security",
+  "chapter": 3,
+  "front": "CBC-MAC là gì?",
+  "back": "MAC xây dựng từ mật mã khối theo kiểu móc xích",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     18
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch03-04t",
+  "subject": "information-security",
+  "chapter": 3,
+  "front": "Tấn công phát lại (replay attack) là gì?",
+  "back": "Gửi lại bản tin hợp lệ đã được chứng thực trong phiên trước đó",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     25
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch03-05t",
+  "subject": "information-security",
+  "chapter": 3,
+  "front": "Nonce là gì?",
+  "back": "Giá trị chỉ dùng một lần, thêm vào để chống phát lại",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     25
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch03-06t",
+  "subject": "information-security",
+  "chapter": 3,
+  "front": "Encrypt-then-MAC là gì?",
+  "back": "Mã hóa trước rồi tính MAC trên bản mã; luôn bảo đảm an toàn CCA",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     29,
+     30
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch03-07t",
+  "subject": "information-security",
+  "chapter": 3,
+  "front": "AEAD là gì?",
+  "back": "Mật mã có xác thực kèm dữ liệu bổ sung, gộp bí mật và toàn vẹn trong một thuật toán",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     35
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch03-08t",
+  "subject": "information-security",
+  "chapter": 3,
+  "front": "Hàm băm mật mã là gì?",
+  "back": "Hàm một chiều, chống đụng độ, cho đầu ra kích thước cố định",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     38
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch03-09t",
+  "subject": "information-security",
+  "chapter": 3,
+  "front": "Đụng độ (collision) là gì?",
+  "back": "Hai bản tin khác nhau có cùng giá trị băm",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     39
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch03-10t",
+  "subject": "information-security",
+  "chapter": 3,
+  "front": "Length extension attack là gì?",
+  "back": "Tính được băm của bản tin nối thêm mà không cần biết khóa đứng trước",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     52
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch03-11t",
+  "subject": "information-security",
+  "chapter": 3,
+  "front": "HMAC là gì?",
+  "back": "MAC dựa trên hàm băm, băm hai lần với ipad và opad",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     53
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch03-12t",
+  "subject": "information-security",
+  "chapter": 3,
+  "front": "Chữ ký số là gì?",
+  "back": "Dữ liệu gắn vào văn bản để chứng thực nguồn gốc và nội dung, tạo bằng khóa cá nhân",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     61
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch03-13t",
+  "subject": "information-security",
+  "chapter": 3,
+  "front": "Chữ ký mù là gì?",
+  "back": "Chữ ký mà người ký không biết nội dung văn bản",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     75
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch03-14t",
+  "subject": "information-security",
+  "chapter": 3,
+  "front": "Chống từ chối (non-repudiation) là gì?",
+  "back": "Người gửi không thể phủ nhận hành động đã ký",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     61
+    ]
+   },
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     74
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch03-01f",
+  "subject": "information-security",
+  "chapter": 3,
+  "front": "Công thức: Xác minh MAC",
+  "back": "$$V(k,m,t)=\\text{true}\\iff S(k,m)=t$$\n\nĐiều kiện: Hai bên cùng khóa k",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     10
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch03-02f",
+  "subject": "information-security",
+  "chapter": 3,
+  "front": "Công thức: Chống phát lại",
+  "back": "$$t=S(k,m\\,\\|\\,nonce)\\ \\text{hoặc}\\ S(k,m\\,\\|\\,timestamp)$$\n\nĐiều kiện: Bên nhận phải kiểm tra nonce chưa dùng hoặc thời gian còn hiệu lực",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     25
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch03-03f",
+  "subject": "information-security",
+  "chapter": 3,
+  "front": "Công thức: Giới hạn an toàn CBC-MAC",
+  "back": "$$P\\le\\frac{2q^2}{X}$$\n\nĐiều kiện: Cùng khóa cho q bản tin",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     24
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch03-04f",
+  "subject": "information-security",
+  "chapter": 3,
+  "front": "Công thức: HMAC",
+  "back": "$$H\\big((k\\oplus opad)\\,\\|\\,H((k\\oplus ipad)\\,\\|\\,m)\\big)$$\n\nĐiều kiện: H là hàm băm mật mã",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     53,
+     54
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch03-05f",
+  "subject": "information-security",
+  "chapter": 3,
+  "front": "Công thức: Nghịch lý ngày sinh",
+  "back": "$$P=1-\\frac{365\\cdot364\\cdots(365-n+1)}{365^n}$$\n\nĐiều kiện: Ngày sinh phân bố đều, độc lập",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     57
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch03-06f",
+  "subject": "information-security",
+  "chapter": 3,
+  "front": "Công thức: Số bản tin để tìm đụng độ",
+  "back": "$$2^{n/2}$$\n\nĐiều kiện: Xác suất thành công khoảng 0,5",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     59
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch03-07f",
+  "subject": "information-security",
+  "chapter": 3,
+  "front": "Công thức: Chữ ký RSA",
+  "back": "$$sig=H(m)^d\\bmod n,\\quad H(m)\\stackrel?=sig^e\\bmod n$$\n\nĐiều kiện: (d, n) của người ký; (e, n) dùng để thẩm tra",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     71
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch03-08f",
+  "subject": "information-security",
+  "chapter": 3,
+  "front": "Công thức: Chữ ký mù RSA",
+  "back": "$$m'=H(x)\\,r^e\\bmod n,\\quad s'=(m')^d\\bmod n,\\quad s=s'\\,r^{-1}\\bmod n$$\n\nĐiều kiện: r ngẫu nhiên, nguyên tố cùng nhau với n",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     76
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch04-q01",
+  "subject": "information-security",
+  "chapter": 4,
+  "front": "Diffie–Hellman bị tấn công nào và vì sao?",
+  "back": "Man-in-the-middle, vì các giá trị Y trao đổi không được xác thực.",
+  "refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     21
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch04-q02",
+  "subject": "information-security",
+  "chapter": 4,
+  "front": "Điểm yếu của Needham–Schroeder?",
+  "back": "Khóa phiên cũ bị lộ thì kẻ tấn công phát lại bước (4), B không biết khóa đó cũ.",
+  "refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     24,
+     25
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch04-q03",
+  "subject": "information-security",
+  "chapter": 4,
+  "front": "Denning khắc phục điểm yếu đó thế nào, đổi lại phải có gì?",
+  "back": "Thêm nhãn thời gian T; đổi lại các bên phải đồng bộ đồng hồ.",
+  "refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     26
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch04-q04",
+  "subject": "information-security",
+  "chapter": 4,
+  "front": "Vì sao nhãn thời gian T_B trong Kehne tốt hơn T của KDC?",
+  "back": "B tự tạo và tự kiểm tra nên không cần đồng bộ đồng hồ với bên khác.",
+  "refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     28
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch04-q05",
+  "subject": "information-security",
+  "chapter": 4,
+  "front": "Khóa công khai cần bảo đảm tính chất nào khi phân phối?",
+  "back": "Tính xác thực và toàn vẹn, không cần bí mật.",
+  "refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     31
+    ]
+   },
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     59
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch04-q06",
+  "subject": "information-security",
+  "chapter": 4,
+  "front": "Năm việc phải kiểm tra với một chứng thư số?",
+  "back": "Tên thực thể, hạn dùng, CA tin cậy, trạng thái thu hồi, chữ ký.",
+  "refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     48
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch04-q07",
+  "subject": "information-security",
+  "chapter": 4,
+  "front": "CRL và OCSP khác nhau thế nào?",
+  "back": "CRL tải cả danh sách, không cập nhật liên tục; OCSP hỏi trực tuyến từng chứng thư.",
+  "refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     50,
+     51
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch04-q08",
+  "subject": "information-security",
+  "chapter": 4,
+  "front": "CA có ưu điểm gì so với PKA?",
+  "back": "Chứng thư cấp một lần rồi các bên tự trao đổi, không phải hỏi bên thứ ba mỗi lần.",
+  "refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     36,
+     41
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch04-01t",
+  "subject": "information-security",
+  "chapter": 4,
+  "front": "Giao thức mật mã là gì?",
+  "back": "Chuỗi các bước các bên phải thực hiện, có dùng mật mã, để hoàn thành một tác vụ",
+  "refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     4
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch04-02t",
+  "subject": "information-security",
+  "chapter": 4,
+  "front": "Perfect forward secrecy là gì?",
+  "back": "Khóa ngắn hạn vẫn an toàn dù trong tương lai khóa dài hạn không còn an toàn",
+  "refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     6
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch04-03t",
+  "subject": "information-security",
+  "chapter": 4,
+  "front": "Khóa phiên (session key) là gì?",
+  "back": "Khóa ngắn hạn dùng để mã hóa dữ liệu trao đổi trong một phiên",
+  "refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     16
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch04-04t",
+  "subject": "information-security",
+  "chapter": 4,
+  "front": "Khóa chính (master key) là gì?",
+  "back": "Khóa dài hạn đã chia sẻ an toàn, dùng để trao đổi khóa phiên",
+  "refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     16
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch04-05t",
+  "subject": "information-security",
+  "chapter": 4,
+  "front": "Man-in-the-middle là gì?",
+  "back": "Kẻ tấn công đứng giữa, tráo khóa và giả làm mỗi bên với bên còn lại",
+  "refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     21
+    ]
+   },
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     33
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch04-06t",
+  "subject": "information-security",
+  "chapter": 4,
+  "front": "KDC là gì?",
+  "back": "Trung tâm phân phối khóa, bên thứ ba tin cậy sinh và chuyển khóa phiên",
+  "refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     22
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch04-07t",
+  "subject": "information-security",
+  "chapter": 4,
+  "front": "Nhãn thời gian (timestamp) là gì?",
+  "back": "Thời điểm tạo bản tin, dùng để phát hiện bản tin cũ bị phát lại",
+  "refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     26
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch04-08t",
+  "subject": "information-security",
+  "chapter": 4,
+  "front": "PKA là gì?",
+  "back": "Bên thứ ba tin cậy trả lời yêu cầu về khóa công khai của các bên",
+  "refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     36
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch04-09t",
+  "subject": "information-security",
+  "chapter": 4,
+  "front": "CA là gì?",
+  "back": "Tổ chức phát hành và quản lý chứng thư số",
+  "refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     40
+    ]
+   },
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     43
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch04-10t",
+  "subject": "information-security",
+  "chapter": 4,
+  "front": "Chứng thư số là gì?",
+  "back": "Văn bản điện tử chứng thực khóa công khai của một thực thể, có chữ ký của CA",
+  "refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     40
+    ]
+   },
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     43
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch04-11t",
+  "subject": "information-security",
+  "chapter": 4,
+  "front": "PKI là gì?",
+  "back": "Phần cứng, phần mềm, chính sách và thủ tục để tạo, quản lý, phân phối và thu hồi chứng thư số",
+  "refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     43
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch04-12t",
+  "subject": "information-security",
+  "chapter": 4,
+  "front": "CRL là gì?",
+  "back": "Danh sách chứng thư số bị thu hồi, được CA ký và công bố",
+  "refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     50
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch04-13t",
+  "subject": "information-security",
+  "chapter": 4,
+  "front": "OCSP là gì?",
+  "back": "Dịch vụ kiểm tra trực tuyến trạng thái chứng thư số",
+  "refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     51
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch04-01f",
+  "subject": "information-security",
+  "chapter": 4,
+  "front": "Công thức: Khóa công khai Diffie–Hellman",
+  "back": "$$Y_A=g^{X_A}\\bmod p,\\quad Y_B=g^{X_B}\\bmod p$$\n\nĐiều kiện: p nguyên tố; g là căn nguyên thủy của p; X < p giữ bí mật",
+  "refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     19
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch04-02f",
+  "subject": "information-security",
+  "chapter": 4,
+  "front": "Công thức: Khóa chung Diffie–Hellman",
+  "back": "$$k_S=Y_B^{X_A}=Y_A^{X_B}=g^{X_AX_B}\\bmod p$$\n\nĐiều kiện: Kênh đã được xác thực, nếu không sẽ bị man-in-the-middle",
+  "refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     19,
+     20
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch04-03f",
+  "subject": "information-security",
+  "chapter": 4,
+  "front": "Công thức: Chứng thư số",
+  "back": "$$Cert_A=E(k_{RCA},\\,ID_A\\,\\|\\,k_{UA}\\,\\|\\,Time_A)$$\n\nĐiều kiện: Bên kiểm tra có khóa công khai của CA một cách tin cậy",
+  "refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     40,
+     41
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch05-q01",
+  "subject": "information-security",
+  "chapter": 5,
+  "front": "Salt chống được gì và không chống được gì?",
+  "back": "Chống bảng băm tính sẵn và dò nhiều tài khoản cùng lúc; không chống dò riêng một tài khoản có mật khẩu yếu.",
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     9
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch05-q02",
+  "subject": "information-security",
+  "chapter": 5,
+  "front": "Vì sao CHAP an toàn hơn PAP?",
+  "back": "Mật khẩu không truyền trên kênh và challenge ngẫu nhiên chống phát lại.",
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     13
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch05-q03",
+  "subject": "information-security",
+  "chapter": 5,
+  "front": "Vì sao S/Key dùng chuỗi băm theo thứ tự ngược?",
+  "back": "Biết H_{n−1} không suy ra được H_{n−2} vì hàm băm một chiều.",
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     21,
+     22
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch05-q04",
+  "subject": "information-security",
+  "chapter": 5,
+  "front": "HOTP và TOTP mất đồng bộ do đâu?",
+  "back": "HOTP do lệch bộ đếm; TOTP do lệch đồng hồ hoặc trễ qua chu kỳ khác.",
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     24,
+     25
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch05-q05",
+  "subject": "information-security",
+  "chapter": 5,
+  "front": "Vì sao SMS OTP kém an toàn?",
+  "back": "Điện thoại bị nghe lén, trạm BTS giả, lỗ hổng SS7.",
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     25
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch05-q06",
+  "subject": "information-security",
+  "chapter": 5,
+  "front": "Trong ZKP, vì sao phải đổi r mỗi vòng?",
+  "back": "Dùng lại r cho cả b = 0 và b = 1 sẽ lộ s.",
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     19
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch05-01t",
+  "subject": "information-security",
+  "chapter": 5,
+  "front": "Xác thực danh tính là gì?",
+  "back": "Xác minh liên kết giữa chủ thể thật và danh tính đang truy cập",
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     2
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch05-02t",
+  "subject": "information-security",
+  "chapter": 5,
+  "front": "Xác thực đa yếu tố (MFA) là gì?",
+  "back": "Dùng nhiều hơn một yếu tố xác thực",
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     2
+    ]
+   },
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     20
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch05-03t",
+  "subject": "information-security",
+  "chapter": 5,
+  "front": "Tấn công từ điển là gì?",
+  "back": "So sánh giá trị băm lấy được với bảng băm của các mật khẩu phổ biến",
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     8
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch05-04t",
+  "subject": "information-security",
+  "chapter": 5,
+  "front": "Salt là gì?",
+  "back": "Giá trị ngẫu nhiên băm cùng mật khẩu và lưu kèm, khác nhau cho từng tài khoản",
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     8,
+     9
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch05-05t",
+  "subject": "information-security",
+  "chapter": 5,
+  "front": "Pepper là gì?",
+  "back": "Giá trị bí mật băm cùng mật khẩu, ngăn kẻ tấn công tự tạo từ điển",
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     10
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch05-06t",
+  "subject": "information-security",
+  "chapter": 5,
+  "front": "PAP là gì?",
+  "back": "Giao thức gửi trực tiếp mật khẩu, không an toàn",
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     13
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch05-07t",
+  "subject": "information-security",
+  "chapter": 5,
+  "front": "CHAP là gì?",
+  "back": "Giao thức thách đố – trả lời, mật khẩu không truyền trên kênh",
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     13
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch05-08t",
+  "subject": "information-security",
+  "chapter": 5,
+  "front": "Giao thức zero-knowledge là gì?",
+  "back": "Chứng minh mình nắm một thông tin mà không làm lộ nội dung thông tin đó",
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     17
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch05-09t",
+  "subject": "information-security",
+  "chapter": 5,
+  "front": "OTP là gì?",
+  "back": "Mật khẩu chỉ dùng cho một phiên hoặc một giao dịch",
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     21
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch05-10t",
+  "subject": "information-security",
+  "chapter": 5,
+  "front": "HOTP là gì?",
+  "back": "OTP tính từ khóa chung và bộ đếm bằng HMAC-SHA-1",
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     22
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch05-11t",
+  "subject": "information-security",
+  "chapter": 5,
+  "front": "TOTP là gì?",
+  "back": "OTP như HOTP nhưng thay bộ đếm bằng giá trị thời gian",
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     24
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch05-12t",
+  "subject": "information-security",
+  "chapter": 5,
+  "front": "Tấn công chuyển tiếp (relay attack) là gì?",
+  "back": "Lấy các yếu tố xác thực qua trang giả rồi dùng ngay trên hệ thống thật",
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     33
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch05-13t",
+  "subject": "information-security",
+  "chapter": 5,
+  "front": "SSO là gì?",
+  "back": "Đăng nhập một lần để truy cập nhiều ứng dụng trong một phiên làm việc",
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     35
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch05-01f",
+  "subject": "information-security",
+  "chapter": 5,
+  "front": "Công thức: Xác suất dò mật khẩu thành công",
+  "back": "$$P\\ge\\frac{T\\times G}{N}$$\n\nĐiều kiện: Dò trực tuyến, mật khẩu chọn trong N khả năng",
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     6
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch05-02f",
+  "subject": "information-security",
+  "chapter": 5,
+  "front": "Công thức: Lưu mật khẩu có salt",
+  "back": "$$[salt,\\ Hash(password\\,\\|\\,salt)]$$\n\nĐiều kiện: Salt ngẫu nhiên, riêng cho mỗi tài khoản",
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     8
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch05-03f",
+  "subject": "information-security",
+  "chapter": 5,
+  "front": "Công thức: Trả lời thách đố CHAP",
+  "back": "$$Hash(ID\\,\\|\\,Hash(password)\\,\\|\\,challenge)$$\n\nĐiều kiện: Challenge ngẫu nhiên, mới cho mỗi lần",
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     13
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch05-04f",
+  "subject": "information-security",
+  "chapter": 5,
+  "front": "Công thức: Kiểm tra Feige–Fiat–Shamir",
+  "back": "$$y^2\\equiv x\\,v^b\\pmod n$$\n\nĐiều kiện: v = s² mod n; x = r² mod n; y = r·s^b mod n",
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     17
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch05-05f",
+  "subject": "information-security",
+  "chapter": 5,
+  "front": "Công thức: Xác suất giả mạo sau n vòng ZKP",
+  "back": "$$2^{-n}$$\n\nĐiều kiện: Mỗi vòng bit b chọn ngẫu nhiên độc lập",
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     18
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch05-06f",
+  "subject": "information-security",
+  "chapter": 5,
+  "front": "Công thức: Xác minh S/Key",
+  "back": "$$Hash(H_{i-1})=H_i$$\n\nĐiều kiện: Server đang lưu H_i, client gửi H_{i−1}",
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     21,
+     22
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch05-07f",
+  "subject": "information-security",
+  "chapter": 5,
+  "front": "Công thức: Mã HOTP",
+  "back": "$$HOTP=DT(HMAC(K,C))\\bmod10^k$$\n\nĐiều kiện: K đã chia sẻ trước, C đồng bộ",
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     22,
+     23
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch05-08f",
+  "subject": "information-security",
+  "chapter": 5,
+  "front": "Công thức: Bộ đếm TOTP",
+  "back": "$$C=\\left\\lfloor\\frac{UnixTime-T_0}{X}\\right\\rfloor$$\n\nĐiều kiện: Đồng hồ hai bên lệch trong khoảng cho phép",
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     24
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch06-q01",
+  "subject": "information-security",
+  "chapter": 6,
+  "front": "ACL và capability list phân rã ma trận theo chiều nào?",
+  "back": "ACL theo cột (tài nguyên), capability theo hàng (chủ thể).",
+  "refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     5,
+     7
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch06-q02",
+  "subject": "information-security",
+  "chapter": 6,
+  "front": "Vì sao Bell–LaPadula cấm ghi xuống?",
+  "back": "Để người mức cao không làm rò thông tin mật vào tài liệu mức thấp.",
+  "refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     10
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch06-q03",
+  "subject": "information-security",
+  "chapter": 6,
+  "front": "Nhược điểm chính của DAC?",
+  "back": "Không kiểm soát được sự lan truyền quyền và dòng thông tin.",
+  "refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     8,
+     9
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch06-q04",
+  "subject": "information-security",
+  "chapter": 6,
+  "front": "Chuỗi rwxr-x--- viết dạng số là gì?",
+  "back": "750.",
+  "refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     17
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch06-q05",
+  "subject": "information-security",
+  "chapter": 6,
+  "front": "Vì sao người thường đổi được mật khẩu dù không có quyền ghi file mật khẩu?",
+  "back": "Lệnh passwd có setuid nên chạy với quyền root.",
+  "refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     19
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch06-q06",
+  "subject": "information-security",
+  "chapter": 6,
+  "front": "Permissive khác Enforcing trong SELinux thế nào?",
+  "back": "Permissive chỉ cảnh báo và ghi log, không chặn.",
+  "refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     20
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch06-01t",
+  "subject": "information-security",
+  "chapter": 6,
+  "front": "Điều khiển truy cập là gì?",
+  "back": "Chức năng cho phép chủ thể truy cập tài nguyên ở một mức quyền nhất định",
+  "refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     2
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch06-02t",
+  "subject": "information-security",
+  "chapter": 6,
+  "front": "Reference monitor là gì?",
+  "back": "Module kiểm tra quyền của mọi truy cập, không thể vòng tránh",
+  "refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     3
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch06-03t",
+  "subject": "information-security",
+  "chapter": 6,
+  "front": "Ma trận điều khiển truy cập (ACM) là gì?",
+  "back": "Bảng thể hiện quyền của từng chủ thể trên từng tài nguyên",
+  "refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     5
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch06-04t",
+  "subject": "information-security",
+  "chapter": 6,
+  "front": "ACL là gì?",
+  "back": "Danh sách gắn với tài nguyên, ghi các chủ thể và quyền của họ",
+  "refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     6
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch06-05t",
+  "subject": "information-security",
+  "chapter": 6,
+  "front": "Capability list là gì?",
+  "back": "Danh sách gắn với chủ thể, ghi tài nguyên và quyền trên tài nguyên đó",
+  "refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     7
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch06-06t",
+  "subject": "information-security",
+  "chapter": 6,
+  "front": "DAC là gì?",
+  "back": "Điều khiển truy cập tùy nghi, chủ sở hữu tài nguyên quyết định quyền",
+  "refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     8
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch06-07t",
+  "subject": "information-security",
+  "chapter": 6,
+  "front": "MAC (Mandatory Access Control) là gì?",
+  "back": "Điều khiển truy cập cưỡng bức theo chính sách chung dựa trên phân loại chủ thể và tài nguyên",
+  "refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     10
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch06-08t",
+  "subject": "information-security",
+  "chapter": 6,
+  "front": "Bell–LaPadula là gì?",
+  "back": "Mô hình bảo vệ tính bí mật: không đọc lên, không ghi xuống",
+  "refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     10
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch06-09t",
+  "subject": "information-security",
+  "chapter": 6,
+  "front": "Biba là gì?",
+  "back": "Mô hình bảo vệ tính toàn vẹn: không ghi lên, không đọc xuống",
+  "refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     11
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch06-10t",
+  "subject": "information-security",
+  "chapter": 6,
+  "front": "Chinese Wall là gì?",
+  "back": "Mô hình ngăn một chủ thể truy cập nhiều đối tượng trong cùng nhóm tranh chấp",
+  "refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     12
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch06-11t",
+  "subject": "information-security",
+  "chapter": 6,
+  "front": "RBAC là gì?",
+  "back": "Điều khiển truy cập theo vai trò, quyền gán cho vai trò thay vì từng người",
+  "refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     13
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch06-12t",
+  "subject": "information-security",
+  "chapter": 6,
+  "front": "Sticky bit là gì?",
+  "back": "Bit trên thư mục, chỉ cho chủ file, chủ thư mục hoặc root xóa và đổi tên file",
+  "refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     18
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch06-13t",
+  "subject": "information-security",
+  "chapter": 6,
+  "front": "setuid là gì?",
+  "back": "Bit cho phép tiến trình nhận Effective UID của chủ sở hữu file khi thực thi",
+  "refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     19
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch06-01f",
+  "subject": "information-security",
+  "chapter": 6,
+  "front": "Công thức: Điều kiện đọc, ghi Bell–LaPadula",
+  "back": "$$\\text{đọc}: L(s)\\ge L(o);\\quad\\text{ghi}: L(s)\\le L(o)$$\n\nĐiều kiện: Mô hình bí mật nhiều mức",
+  "refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     10
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch06-02f",
+  "subject": "information-security",
+  "chapter": 6,
+  "front": "Công thức: Điều kiện đọc, ghi Biba",
+  "back": "$$\\text{đọc}: I(s)\\le I(o);\\quad\\text{ghi}: I(s)\\ge I(o)$$\n\nĐiều kiện: Mô hình toàn vẹn nhiều mức",
+  "refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     11
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch06-03f",
+  "subject": "information-security",
+  "chapter": 6,
+  "front": "Công thức: Quyền Unix dạng số",
+  "back": "$$4r+2w+x$$\n\nĐiều kiện: Tính riêng cho chủ sở hữu, nhóm và người khác",
+  "refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     17
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch07-q01",
+  "subject": "information-security",
+  "chapter": 7,
+  "front": "Trong tấn công chèn mã, kẻ tấn công cần ghi đè giá trị nào?",
+  "back": "Địa chỉ trả về RIP, trỏ tới shellcode.",
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     22
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch07-q02",
+  "subject": "information-security",
+  "chapter": 7,
+  "front": "Vì sao non-executable stack không đủ?",
+  "back": "Vẫn dùng được mã có sẵn qua return-to-libc hoặc ROP.",
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     33
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch07-q03",
+  "subject": "information-security",
+  "chapter": 7,
+  "front": "Canary bị vượt qua bằng cách nào?",
+  "back": "Làm lộ giá trị canary, đoán, hoặc ghi vòng qua nó (xâu định dạng, heap, vtable).",
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     32
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch07-q04",
+  "subject": "information-security",
+  "chapter": 7,
+  "front": "Ký tự định dạng nào cho phép ghi vào bộ nhớ?",
+  "back": "%n.",
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     44
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch07-q05",
+  "subject": "information-security",
+  "chapter": 7,
+  "front": "len = −1 nguy hiểm thế nào khi gọi memcpy?",
+  "back": "Qua được phép so sánh có dấu len > 1024 nhưng thành 0xffffffff khi ép sang không dấu.",
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     45
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch07-q06",
+  "subject": "information-security",
+  "chapter": 7,
+  "front": "Vì sao đặt con trỏ về NULL sau free?",
+  "back": "Để truy cập nhầm sau đó lỗi ngay thay vì ghi vào vùng nhớ đã cấp cho đối tượng khác.",
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     53
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch07-q07",
+  "subject": "information-security",
+  "chapter": 7,
+  "front": "ASLR và non-executable pages kết hợp thì kẻ tấn công cần gì?",
+  "back": "Vừa phải làm lộ địa chỉ vùng nhớ, vừa phải ghi được chuỗi địa chỉ ROP.",
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     40
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch07-01t",
+  "subject": "information-security",
+  "chapter": 7,
+  "front": "Stack frame là gì?",
+  "back": "Vùng nhớ trên stack lưu dữ liệu của một lời gọi hàm: tham số, địa chỉ trả về, biến cục bộ",
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     6
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch07-02t",
+  "subject": "information-security",
+  "chapter": 7,
+  "front": "RIP (return instruction pointer) là gì?",
+  "back": "Giá trị EIP được lưu trên stack, là địa chỉ lệnh sẽ thực hiện khi hàm trả về",
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     11
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch07-03t",
+  "subject": "information-security",
+  "chapter": 7,
+  "front": "SFP (saved frame pointer) là gì?",
+  "back": "Giá trị EBP của hàm gọi được cất trên stack",
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     12
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch07-04t",
+  "subject": "information-security",
+  "chapter": 7,
+  "front": "Tràn bộ đệm (buffer overflow) là gì?",
+  "back": "Đưa vào bộ đệm nhiều dữ liệu hơn khả năng chứa của nó",
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     17
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch07-05t",
+  "subject": "information-security",
+  "chapter": 7,
+  "front": "Shellcode là gì?",
+  "back": "Mã độc chèn vào bộ nhớ để khai thác lỗ hổng, thường mở shell của hệ điều hành",
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     23
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch07-06t",
+  "subject": "information-security",
+  "chapter": 7,
+  "front": "Use-after-free là gì?",
+  "back": "Dùng vùng nhớ đã giải phóng, có thể đã được cấp cho kẻ tấn công",
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     29
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch07-07t",
+  "subject": "information-security",
+  "chapter": 7,
+  "front": "Canary (giá trị canh giữ) là gì?",
+  "back": "Giá trị ngẫu nhiên đặt trên stack để phát hiện việc ghi đè trước khi hàm trả về",
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     31,
+     32
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch07-08t",
+  "subject": "information-security",
+  "chapter": 7,
+  "front": "Return-to-libc là gì?",
+  "back": "Ghi đè địa chỉ trả về để nhảy tới hàm có sẵn trong thư viện C",
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     33
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch07-09t",
+  "subject": "information-security",
+  "chapter": 7,
+  "front": "ROP là gì?",
+  "back": "Ghép các gadget có sẵn trong bộ nhớ thành chuỗi lệnh tấn công",
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     33
+    ]
+   },
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     35
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch07-10t",
+  "subject": "information-security",
+  "chapter": 7,
+  "front": "Gadget là gì?",
+  "back": "Đoạn mã nhỏ đã nạp sẵn trong bộ nhớ, thường kết thúc bằng ret",
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     35
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch07-11t",
+  "subject": "information-security",
+  "chapter": 7,
+  "front": "ASLR là gì?",
+  "back": "Đặt mỗi vùng nhớ ở địa chỉ khác nhau mỗi lần chạy chương trình",
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     39
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch07-12t",
+  "subject": "information-security",
+  "chapter": 7,
+  "front": "PAC là gì?",
+  "back": "Mã xác thực đặt trong các bit không dùng của con trỏ 64 bit",
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     38
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch07-13t",
+  "subject": "information-security",
+  "chapter": 7,
+  "front": "Lỗ hổng xâu định dạng là gì?",
+  "back": "Xâu định dạng do người dùng kiểm soát hoặc không khớp danh sách tham số",
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     42
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch07-14t",
+  "subject": "information-security",
+  "chapter": 7,
+  "front": "Tràn số nguyên là gì?",
+  "back": "Biến số nguyên nhận giá trị nằm ngoài dải biểu diễn",
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     44
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch07-01f",
+  "subject": "information-security",
+  "chapter": 7,
+  "front": "Công thức: Khoảng cách tới địa chỉ trả về",
+  "back": "$$\\Delta=S_{buf}+4$$\n\nĐiều kiện: x86 32 bit, bộ đệm nằm sát SFP, không có canary hay byte căn lề",
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     23,
+     25
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch07-02f",
+  "subject": "information-security",
+  "chapter": 7,
+  "front": "Công thức: Điều kiện an toàn không gian",
+  "back": "$$b\\le p\\le e-s$$\n\nĐiều kiện: Mọi thao tác đọc, ghi qua con trỏ",
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     49
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch07-03f",
+  "subject": "information-security",
+  "chapter": 7,
+  "front": "Công thức: Số bit phải đoán khi có ASLR",
+  "back": "$$n-12$$\n\nĐiều kiện: Trang 4 KB nên 12 bit cuối không đổi",
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     40
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch07-04f",
+  "subject": "information-security",
+  "chapter": 7,
+  "front": "Công thức: Dải số nguyên n bit",
+  "back": "$$[-2^{n-1},\\,2^{n-1}-1]\\quad\\text{và}\\quad[0,\\,2^n-1]$$\n\nĐiều kiện: Có dấu (bù 2) và không dấu",
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     44
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch08-q01",
+  "subject": "information-security",
+  "chapter": 8,
+  "front": "Virus, worm, trojan khác nhau cốt lõi ở đâu?",
+  "back": "Virus cần người dùng kích hoạt; worm tự lây; trojan không tự lây, giả dạng vô hại.",
+  "refs": [
+   {
+    "doc": "is-lec-b08",
+    "pages": [
+     2
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch08-q02",
+  "subject": "information-security",
+  "chapter": 8,
+  "front": "Ba đoạn mã của virus?",
+  "back": "Lây nhiễm, kích hoạt, hoạt động.",
+  "refs": [
+   {
+    "doc": "is-lec-b08",
+    "pages": [
+     5
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch08-q03",
+  "subject": "information-security",
+  "chapter": 8,
+  "front": "Vì sao phát hiện theo đặc trưng thất bại với virus siêu đa hình?",
+  "back": "Mã thay đổi mỗi lần lây nên không còn mẫu cố định; phải dựa vào hành vi.",
+  "refs": [
+   {
+    "doc": "is-lec-b08",
+    "pages": [
+     10,
+     12
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch08-q04",
+  "subject": "information-security",
+  "chapter": 8,
+  "front": "Rootkit mức nào dễ phát hiện nhất?",
+  "back": "Mức người dùng; mức nhân khó hơn, dựa trên ảo hóa gần như không phát hiện được.",
+  "refs": [
+   {
+    "doc": "is-lec-b08",
+    "pages": [
+     14
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch08-q05",
+  "subject": "information-security",
+  "chapter": 8,
+  "front": "Phân tích tĩnh hơn phân tích động ở điểm nào?",
+  "back": "Không phải kích hoạt mã độc và xác định được tất cả cơ chế hoạt động.",
+  "refs": [
+   {
+    "doc": "is-lec-b08",
+    "pages": [
+     12
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch08-01t",
+  "subject": "information-security",
+  "chapter": 8,
+  "front": "Phần mềm độc hại (malware) là gì?",
+  "back": "Chương trình khi thực thi gây tổn hại tài nguyên hoặc chiếm quyền điều khiển hệ thống",
+  "refs": [
+   {
+    "doc": "is-lec-b08",
+    "pages": [
+     2
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch08-02t",
+  "subject": "information-security",
+  "chapter": 8,
+  "front": "Virus là gì?",
+  "back": "Mã độc cần hành động của người dùng để kích hoạt và lây nhiễm",
+  "refs": [
+   {
+    "doc": "is-lec-b08",
+    "pages": [
+     2
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch08-03t",
+  "subject": "information-security",
+  "chapter": 8,
+  "front": "Worm (sâu máy tính) là gì?",
+  "back": "Mã độc tự lây nhiễm, không cần hành động của người dùng",
+  "refs": [
+   {
+    "doc": "is-lec-b08",
+    "pages": [
+     2
+    ]
+   },
+   {
+    "doc": "is-lec-b08",
+    "pages": [
+     16
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch08-04t",
+  "subject": "information-security",
+  "chapter": 8,
+  "front": "Trojan là gì?",
+  "back": "Mã độc ẩn trong tệp có vẻ vô hại, không tự lây nhiễm",
+  "refs": [
+   {
+    "doc": "is-lec-b08",
+    "pages": [
+     2
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch08-05t",
+  "subject": "information-security",
+  "chapter": 8,
+  "front": "Ransomware là gì?",
+  "back": "Mã độc mã hóa dữ liệu của nạn nhân để đòi tiền",
+  "refs": [
+   {
+    "doc": "is-lec-b08",
+    "pages": [
+     3
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch08-06t",
+  "subject": "information-security",
+  "chapter": 8,
+  "front": "Botnet là gì?",
+  "back": "Mạng các máy bị nhiễm, bị điều khiển để thực hiện tấn công",
+  "refs": [
+   {
+    "doc": "is-lec-b08",
+    "pages": [
+     3
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch08-07t",
+  "subject": "information-security",
+  "chapter": 8,
+  "front": "Rootkit là gì?",
+  "back": "Mã độc che giấu sự có mặt bằng cách hook vào thư viện, nhân hoặc tầng ảo hóa",
+  "refs": [
+   {
+    "doc": "is-lec-b08",
+    "pages": [
+     14
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch08-08t",
+  "subject": "information-security",
+  "chapter": 8,
+  "front": "Virus đa hình là gì?",
+  "back": "Virus mã hóa thân của nó bằng khóa khác nhau sau mỗi lần lây nhiễm",
+  "refs": [
+   {
+    "doc": "is-lec-b08",
+    "pages": [
+     8
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch08-09t",
+  "subject": "information-security",
+  "chapter": 8,
+  "front": "Virus siêu đa hình là gì?",
+  "back": "Virus tự biến đổi mã nguồn nhưng giữ nguyên chức năng",
+  "refs": [
+   {
+    "doc": "is-lec-b08",
+    "pages": [
+     10
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch08-10t",
+  "subject": "information-security",
+  "chapter": 8,
+  "front": "Phát hiện dựa trên đặc trưng là gì?",
+  "back": "So sánh nội dung file với cơ sở dữ liệu mẫu mã độc đã biết",
+  "refs": [
+   {
+    "doc": "is-lec-b08",
+    "pages": [
+     7
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch08-11t",
+  "subject": "information-security",
+  "chapter": 8,
+  "front": "Phát hiện dựa trên hành vi là gì?",
+  "back": "Quan sát hoạt động của chương trình để nhận ra mã độc",
+  "refs": [
+   {
+    "doc": "is-lec-b08",
+    "pages": [
+     12
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch08-12t",
+  "subject": "information-security",
+  "chapter": 8,
+  "front": "Sandbox là gì?",
+  "back": "Môi trường cách ly để chạy và quan sát mã độc",
+  "refs": [
+   {
+    "doc": "is-lec-b08",
+    "pages": [
+     12
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch09-q01",
+  "subject": "information-security",
+  "chapter": 9,
+  "front": "Vì sao tiền tố /24 giả \"thắng\" /22 thật trong BGP hijacking?",
+  "back": "Router chọn đường theo longest matching nên ưu tiên tiền tố dài hơn.",
+  "refs": [
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     20
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch09-q02",
+  "subject": "information-security",
+  "chapter": 9,
+  "front": "SYN flood khai thác điểm nào của TCP?",
+  "back": "Server phải giữ tài nguyên chờ ACK cuối của bắt tay ba bước.",
+  "refs": [
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     36
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch09-q03",
+  "subject": "information-security",
+  "chapter": 9,
+  "front": "Vì sao DRDoS nguy hiểm?",
+  "back": "Che giấu nguồn, khuếch đại lưu lượng, không cần nhiều bot.",
+  "refs": [
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     34
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch09-q04",
+  "subject": "information-security",
+  "chapter": 9,
+  "front": "AH và ESP khác nhau thế nào?",
+  "back": "AH xác thực thông điệp; ESP bảo mật thông điệp, có thể kèm xác thực (ICV).",
+  "refs": [
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     25
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch09-q05",
+  "subject": "information-security",
+  "chapter": 9,
+  "front": "Hai giao thức con của TLS làm gì?",
+  "back": "Handshake dùng khóa công khai để trao đổi khóa; record dùng khóa đối xứng để bảo vệ dữ liệu.",
+  "refs": [
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     26
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch09-q06",
+  "subject": "information-security",
+  "chapter": 9,
+  "front": "Tường lửa không làm được gì?",
+  "back": "Không chống nguy cơ bên trong, lưu lượng không đi qua nó, dữ liệu mã hóa và tấn công chưa biết.",
+  "refs": [
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     40
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch09-q07",
+  "subject": "information-security",
+  "chapter": 9,
+  "front": "IDPS khác tường lửa ở điểm nào?",
+  "back": "IDPS theo dõi chuỗi gói tin và hành vi, tường lửa xử lý từng gói tin.",
+  "refs": [
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     42
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-is-ch09-01t",
+  "subject": "information-security",
+  "chapter": 9,
+  "front": "BGP hijacking là gì?",
+  "back": "Loan báo thông tin định tuyến giả để điều hướng lưu lượng của mạng khác",
+  "refs": [
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     19,
+     20
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch09-02t",
+  "subject": "information-security",
+  "chapter": 9,
+  "front": "RST injection là gì?",
+  "back": "Chèn gói tin RST giả mạo để ngắt kết nối TCP của người dùng",
+  "refs": [
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     21,
+     22
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch09-03t",
+  "subject": "information-security",
+  "chapter": 9,
+  "front": "Blind spoofing là gì?",
+  "back": "Giả mạo khi kẻ tấn công không quan sát được gói tin trao đổi, phải đoán số Sequence",
+  "refs": [
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     22,
+     23
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch09-04t",
+  "subject": "information-security",
+  "chapter": 9,
+  "front": "DNS cache poisoning là gì?",
+  "back": "Làm máy chủ DNS lưu bản ghi giả nhờ trả lời giả khớp QID đến trước trả lời thật",
+  "refs": [
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     24
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch09-05t",
+  "subject": "information-security",
+  "chapter": 9,
+  "front": "IPSec là gì?",
+  "back": "Bộ giao thức bảo mật mở rộng cho IPv4 và IPv6, gồm AH và ESP",
+  "refs": [
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     25
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch09-06t",
+  "subject": "information-security",
+  "chapter": 9,
+  "front": "SSL/TLS là gì?",
+  "back": "Giao thức mã mật và xác thực nằm giữa tầng giao vận và tầng ứng dụng",
+  "refs": [
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     26
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch09-07t",
+  "subject": "information-security",
+  "chapter": 9,
+  "front": "Do thám (reconnaissance) là gì?",
+  "back": "Hành vi thu thập thông tin về tổ chức và hệ thống trước khi tấn công",
+  "refs": [
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     29
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch09-08t",
+  "subject": "information-security",
+  "chapter": 9,
+  "front": "DoS là gì?",
+  "back": "Tấn công ngăn cản dịch vụ cung cấp tới người dùng",
+  "refs": [
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     32
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch09-09t",
+  "subject": "information-security",
+  "chapter": 9,
+  "front": "DDoS là gì?",
+  "back": "Tấn công từ chối dịch vụ thực hiện từ nhiều nguồn, thường dùng botnet",
+  "refs": [
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     33
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch09-10t",
+  "subject": "information-security",
+  "chapter": 9,
+  "front": "DRDoS là gì?",
+  "back": "Tấn công từ chối dịch vụ phản xạ: gửi yêu cầu giả nguồn là nạn nhân tới các máy phản xạ",
+  "refs": [
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     34
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch09-11t",
+  "subject": "information-security",
+  "chapter": 9,
+  "front": "SYN flood là gì?",
+  "back": "Gửi hàng loạt SYN mà không hoàn thành bắt tay ba bước để làm cạn tài nguyên máy chủ",
+  "refs": [
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     36
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch09-12t",
+  "subject": "information-security",
+  "chapter": 9,
+  "front": "Tường lửa là gì?",
+  "back": "Hệ thống ngăn chặn truy cập không hợp lệ đã biết giữa bên ngoài và vùng cần bảo vệ",
+  "refs": [
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     39
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch09-13t",
+  "subject": "information-security",
+  "chapter": 9,
+  "front": "IDPS là gì?",
+  "back": "Hệ thống giám sát, phát hiện và ngăn chặn hành vi tấn công dựa trên chuỗi gói tin và hành vi",
+  "refs": [
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     42
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch09-14t",
+  "subject": "information-security",
+  "chapter": 9,
+  "front": "Phát hiện dựa trên bất thường là gì?",
+  "back": "Xây dựng mô hình hành vi bình thường và đánh dấu hành vi nằm ngoài mô hình",
+  "refs": [
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     43
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-is-ch09-01f",
+  "subject": "information-security",
+  "chapter": 9,
+  "front": "Công thức: Hệ số khuếch đại",
+  "back": "$$A=\\frac{\\text{kích thước trả lời}}{\\text{kích thước yêu cầu}}$$\n\nĐiều kiện: Giao thức có phản hồi, không xác thực địa chỉ nguồn, thường trên UDP",
+  "refs": [
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     34
+    ]
+   },
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     37
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ }
+]

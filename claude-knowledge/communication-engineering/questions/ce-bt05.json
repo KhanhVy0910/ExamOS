@@ -1,0 +1,313 @@
+{
+ "doc": "ce-bt05",
+ "source": "communication-engineering/exercises/BT05_KTTT_20261.pdf",
+ "questions": [
+  {
+   "id": "ce-bt05:1",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Tốc độ bit lớn nhất",
+   "type": "short",
+   "stem": "Một kênh băng tần cơ sở có băng thông $B=4000$ [Hz]. Tính tốc độ bit lớn nhất $R_b$ có thể truyền qua kênh với điều chế 2-PAM và 256-PAM trong hai trường hợp:\n1) Bộ lọc thông thấp lý tưởng.\n2) Bộ lọc RRC với hệ số cuốn $\\alpha=0,25$.\nQuy ước (lecture note): băng cơ sở $B=\\frac R2(1+\\alpha)$; hiệu suất phổ $\\eta=R_b/B$, với $R=R_b/k,\\ k=\\log_2m$.",
+   "options": [],
+   "answer": "1) 8 kbps và 64 kbps; 2) 6,4 kbps và 51,2 kbps",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt05",
+     "pages": [
+      3
+     ],
+     "no": "1"
+    }
+   ],
+   "explanation": "$R_b=\\frac{2kB}{1+\\alpha}$ với $k=1$ và $k=8$. Bài giảng: ce-lec tr. 194, 215–216."
+  },
+  {
+   "id": "ce-bt05:2",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Khoảng cách tối thiểu m-PAM",
+   "type": "short",
+   "stem": "Vẽ chùm tín hiệu của hệ thống 4-PAM và 8-PAM (mức $\\pm A,\\pm3A,\\ldots$). Tính khoảng cách Euclid nhỏ nhất $d_{min}$ giữa hai điểm gần nhau nhất khi năng lượng trung bình mỗi bit $E_b=1$, và so sánh với 2-PAM. Gợi ý: chuẩn hóa $T=1$ (đơn vị $\\sqrt J$): $E_s=\\frac1m\\sum a_i^2A^2$, $E_b=E_s/k$.",
+   "options": [],
+   "answer": "2-PAM: 2; 4-PAM: ≈ 1,265; 8-PAM: ≈ 0,756",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt05",
+     "pages": [
+      4
+     ],
+     "no": "2"
+    },
+    {
+     "doc": "ce-lec",
+     "pages": [
+      219
+     ],
+     "no": "BT10.3"
+    }
+   ],
+   "explanation": "$E_s=\\frac{m^2-1}3A^2$ nên $d_{min}=2A=2\\sqrt{\\frac{3k}{m^2-1}E_b}$: 4-PAM $E_s=5A^2$, $A^2=0{,}4$; 8-PAM $E_s=21A^2$, $A^2=\\frac17$. So với 2-PAM, $d_{min}^2$ kém 3,98 dB và 8,45 dB."
+  },
+  {
+   "id": "ce-bt05:3",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Xác suất lỗi m-PAM",
+   "type": "short",
+   "stem": "Với m-PAM, xác suất lỗi bit tiệm cận là $BER\\approx\\frac{m-1}{mk}\\mathrm{erfc}\\left(\\sqrt{\\frac{3k}{m^2-1}\\frac{E_b}{N_0}}\\right)$.\n1) Viết công thức cho 2-PAM và 4-PAM.\n2) Tính BER của hai hệ ở $E_b/N_0=10$ [dB] và cho biết 4-PAM cần thêm khoảng bao nhiêu dB để bằng 2-PAM.",
+   "options": [],
+   "answer": "1) $\\frac12\\mathrm{erfc}\\sqrt{\\frac{E_b}{N_0}}$; $\\frac38\\mathrm{erfc}\\sqrt{\\frac{2E_b}{5N_0}}$; 2) 3,87·10⁻⁶ và 1,75·10⁻³; cần thêm ≈ 4 dB",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt05",
+     "pages": [
+      5
+     ],
+     "no": "3"
+    }
+   ],
+   "explanation": "So đối số erfc: $10\\lg2{,}5=3{,}98$ dB. Tính chính xác ở mức BER này (kể cả hệ số đứng trước) là 3,86 dB."
+  },
+  {
+   "id": "ce-bt05:4",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Mật độ phổ công suất PAM",
+   "type": "short",
+   "stem": "Bộ định dạng xung dùng bộ lọc thông thấp lý tưởng $p(t)=\\frac1{\\sqrt T}\\mathrm{sinc}(t/T)$. Vẽ và mô tả mật độ phổ công suất $G(f)$ của tín hiệu 2-PAM ($\\pm A\\sqrt T$, chu kỳ $T=T_b$) và 4-PAM ($\\pm A\\sqrt T,\\pm3A\\sqrt T$, chu kỳ $T=2T_b$). Xác định băng thông và hiệu suất phổ $\\eta$ của mỗi hệ. Gợi ý: $G(f)=\\sigma_a^2|P(f)|^2/T$ với $|P(f)|^2=T\\,\\mathrm{rect}(fT)$.",
+   "options": [],
+   "answer": "2-PAM: $G=A^2T\\,\\mathrm{rect}(fT)$, $B=\\frac{R_b}2$, η = 2; 4-PAM: $G=5A^2T\\,\\mathrm{rect}(fT)$, $B=\\frac{R_b}4$, η = 4 bps/Hz",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt05",
+     "pages": [
+      6
+     ],
+     "no": "4"
+    },
+    {
+     "doc": "ce-lec",
+     "pages": [
+      220
+     ],
+     "no": "BT10.6"
+    }
+   ],
+   "explanation": "$\\sigma_a^2=A^2T$ và $\\frac{1+1+9+9}4A^2T=5A^2T$. Cả hai phổ phẳng trong $|f|\\le\\frac1{2T}$, bằng 0 ngoài khoảng đó; 4-PAM có $T$ gấp đôi nên phổ hẹp bằng một nửa."
+  },
+  {
+   "id": "ce-bt05:5",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "So sánh hai hệ PAM",
+   "type": "short",
+   "stem": "So sánh hai hệ thống cùng tốc độ bit $R_b=48$ [kbps]:\n- Hệ A: 2-PAM dùng bộ lọc thông thấp lý tưởng.\n- Hệ B: 8-PAM dùng bộ lọc RRC với $\\alpha=0,3$.\n1) Tính tốc độ ký hiệu, băng thông chiếm dụng và hiệu suất phổ $\\eta$ của mỗi hệ.\n2) Ở cùng năng lượng bit $E_b$, khoảng cách $d_{min}^2$ của hệ nào lớn hơn và gấp bao nhiêu lần (đổi ra dB)? Nhận xét ưu, nhược điểm của mỗi hệ.\nGợi ý: $B=\\frac R2(1+\\alpha),\\ \\eta=R_b/B$; $d_{min}^2$ ở $E_b$ cho trước lấy từ Bài 2.",
+   "options": [],
+   "answer": "A: R = 48 kBd, B = 24 kHz, η = 2; B: R = 16 kBd, B = 10,4 kHz, η ≈ 4,62; $d_{min}^2$ của A lớn gấp 7 lần (8,45 dB)",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt05",
+     "pages": [
+      7
+     ],
+     "no": "5"
+    }
+   ],
+   "explanation": "$d_{min}^2=4E_b$ và $\\frac47E_b$. Hệ A chống nhiễu tốt hơn nhưng tốn băng thông, bộ lọc lý tưởng không thực hiện được. Hệ B tiết kiệm băng thông hơn một nửa và dùng bộ lọc thực tế, đổi lại cần thêm khoảng 8,45 dB."
+  },
+  {
+   "id": "ce-bt05:6",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "Năng lượng bit 2-PSK",
+   "type": "short",
+   "stem": "Dạng sóng truyền của 2-PSK: $s(t)=\\sum_na[n]\\,p(t-nT)\\cos(2\\pi f_0(t-nT))$ với $a[n]\\in\\{+A,-A\\}$ và $p(t)$ chuẩn hóa năng lượng đơn vị ($\\int_0^Tp^2(t)dt=1$), $f_0\\gg1/T$.\n1) Tính năng lượng mỗi bit dữ liệu $E_b=\\int_0^Ts^2(t)dt$.\n2) Xác định biên độ $A$ để năng lượng mỗi bit bằng $E_b$ (công suất trung bình $E_b/T$).",
+   "options": [],
+   "answer": "1) $E_b=\\frac{A^2}2$; 2) $A=\\sqrt{2E_b}$",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt05",
+     "pages": [
+      8
+     ],
+     "no": "6"
+    },
+    {
+     "doc": "ce-lec",
+     "pages": [
+      261
+     ],
+     "no": "BT11.2"
+    }
+   ],
+   "explanation": "$\\int A^2p^2\\cos^2=\\frac{A^2}2\\int p^2(1+\\cos4\\pi f_0t)dt\\approx\\frac{A^2}2$ vì $f_0\\gg1/T$ làm tích phân của số hạng dao động xấp xỉ 0. Bài giảng: ce-lec tr. 225–228."
+  },
+  {
+   "id": "ce-bt05:7",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "Vùng Voronoi 4-PSK",
+   "type": "short",
+   "stem": "Cho 4-PSK có chùm rời rạc $M=\\{s_0=(A,0),\\ s_1=(0,A),\\ s_2=(-A,0),\\ s_3=(0,-A)\\}$.\n1) Xác định vùng Voronoi của từng tín hiệu trong mặt phẳng tín hiệu.\n2) Tính $E_s,E_b$ và $d_{min}$. Thu được $\\rho=(0,3A;\\ 0,8A)$: quyết định ký hiệu nào?",
+   "options": [],
+   "answer": "$E_s=A^2$, $E_b=\\frac{A^2}2$, $d_{min}=A\\sqrt2$; quyết định $s_1$",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt05",
+     "pages": [
+      9
+     ],
+     "no": "7"
+    },
+    {
+     "doc": "ce-lec",
+     "pages": [
+      261
+     ],
+     "no": "BT11.3"
+    }
+   ],
+   "explanation": "Biên là hai đường chéo $\\rho_2=\\pm\\rho_1$. $V(s_0)$: $\\rho_1\\ge|\\rho_2|$; $V(s_1)$: $\\rho_2\\ge|\\rho_1|$; $V(s_2)$: $\\rho_1\\le-|\\rho_2|$; $V(s_3)$: $\\rho_2\\le-|\\rho_1|$. $0{,}8A>0{,}3A$ nên $\\rho\\in V(s_1)$. Bài giảng: ce-lec tr. 240–250."
+  },
+  {
+   "id": "ce-bt05:8",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "Tốc độ bit lớn nhất",
+   "type": "short",
+   "stem": "Một hệ thống truyền thông dải có băng thông $B=4000$ [Hz], tần số sóng mang $f_0=2$ [GHz], dùng điều chế m-PSK với $m=8$ hoặc $m=16$. Xác định tốc độ bit lớn nhất $R_b$ trong hai trường hợp:\n1) Bộ lọc thông thấp lý tưởng.\n2) Bộ lọc RRC với hệ số cuốn $\\alpha=0,2$.\nQuy ước (lecture note, thông dải): $B_{id}=R,\\ B=R(1+\\alpha),\\ R_b=kR$.",
+   "options": [],
+   "answer": "8-PSK: 12 kbps và 10 kbps; 16-PSK: 16 kbps và ≈ 13,33 kbps",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt05",
+     "pages": [
+      10
+     ],
+     "no": "8"
+    },
+    {
+     "doc": "ce-lec",
+     "pages": [
+      261
+     ],
+     "no": "BT11.4"
+    }
+   ],
+   "explanation": "$R_b=\\frac{kB}{1+\\alpha}$ với $k=3$ và $k=4$. Tần số sóng mang không ảnh hưởng tới kết quả."
+  },
+  {
+   "id": "ce-bt05:9",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "BER 8-PSK và 16-PSK",
+   "type": "short",
+   "stem": "Cho hệ thống 8-PSK dùng gán nhãn Gray, năng lượng mỗi bit $E_b=1$, trong kênh AWGN.\n1) Viết bảng ánh xạ giữa các chuỗi 3 bit và các điểm tín hiệu (góc pha, tọa độ).\n2) Tính khoảng cách Euclid nhỏ nhất $d_{min}$ và xấp xỉ BER khi $E_b/N_0=12$ [dB].\n3) Với 16-PSK (Gray) ở cùng $E_b/N_0$, tính xấp xỉ BER và so sánh hiệu suất phổ lý tưởng của hai hệ. Nhận xét.\nGợi ý: $BER\\approx\\frac1k\\mathrm{erfc}\\left(\\sqrt{k\\sin^2(\\pi/m)E_b/N_0}\\right)$; PSK thông dải: $\\eta_{id}=k$.",
+   "options": [],
+   "answer": "2) $d_{min}$ ≈ 1,326; BER ≈ 6,3·10⁻⁵; 3) BER ≈ 7,0·10⁻³; η = 3 và 4 bps/Hz",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt05",
+     "pages": [
+      11
+     ],
+     "no": "9"
+    },
+    {
+     "doc": "ce-lec",
+     "pages": [
+      261
+     ],
+     "no": "BT11.5"
+    }
+   ],
+   "explanation": "$E_s=3$, bán kính $\\sqrt3$. Ánh xạ: 000→0°, 001→45°, 011→90°, 010→135°, 110→180°, 111→225°, 101→270°, 100→315°; tọa độ $\\sqrt3(\\cos\\theta,\\sin\\theta)$. $d_{min}=2\\sqrt3\\sin(\\pi/8)$. 16-PSK lợi 1 bps/Hz nhưng BER kém khoảng 110 lần ở 12 dB. Bài giảng: ce-lec tr. 252–259."
+  },
+  {
+   "id": "ce-bt05:10",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "Chọn sơ đồ điều chế",
+   "type": "short",
+   "stem": "Bài tổng hợp. Một kênh thông dải có băng thông $B=1$ [MHz], dùng bộ lọc RRC với $\\alpha=0,25$ và điều chế 2-PSK, 4-PSK hoặc 8-PSK (Gray).\n1) Tính tốc độ ký hiệu $R$, tốc độ bit lớn nhất $R_b$ và hiệu suất phổ $\\eta$ của mỗi sơ đồ.\n2) Tính BER của mỗi sơ đồ ở $E_b/N_0=10$ [dB].\n3) Cần $R_b\\ge2$ [Mbps] và $BER\\le2\\cdot10^{-3}$: chọn sơ đồ nào?",
+   "options": [],
+   "answer": "1) R = 0,8 MBd; $R_b$ = 0,8; 1,6; 2,4 Mbps; η = 0,8; 1,6; 2,4; 2) 3,87·10⁻⁶; 3,87·10⁻⁶; 1,01·10⁻³; 3) 8-PSK",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt05",
+     "pages": [
+      12
+     ],
+     "no": "10"
+    }
+   ],
+   "explanation": "$R=\\frac B{1+\\alpha}$, $R_b=kR$. 2-PSK và 4-PSK cùng BER $\\frac12\\mathrm{erfc}\\sqrt{E_b/N_0}$. Chỉ 8-PSK đạt 2,4 ≥ 2 Mbps, và BER 1,01·10⁻³ ≤ 2·10⁻³."
+  },
+  {
+   "id": "ce-bt05:MP",
+   "subject": "communication-engineering",
+   "chapter": 12,
+   "topic": "Mô phỏng 8-PSK",
+   "type": "essay",
+   "stem": "Bài tập mô phỏng. Mô phỏng 8-PSK (nhãn Gray) ở mức véc-tơ trong kênh AWGN và so sánh với công thức tiệm cận:\n1) Sinh $10^6$ ký hiệu ngẫu nhiên, ánh xạ nhãn Gray lên chùm $\\sqrt{E_s}(\\cos\\frac{2\\pi i}8,\\sin\\frac{2\\pi i}8)$ với $E_b=1$.\n2) Thêm nhiễu $\\mathcal N(0,N_0/2)$ vào mỗi thành phần; quyết định ML theo khoảng cách nhỏ nhất (hoặc theo góc); khôi phục bit.\n3) Với $E_b/N_0=4,6,8,10,12$ [dB], vẽ SER và BER mô phỏng và so sánh với $SER\\approx\\mathrm{erfc}(\\sqrt{0,439E_b/N_0})$, $BER\\approx SER/3$. Quan sát chùm tín hiệu thu ở 8 [dB].\n(Sinh viên sử dụng mã nguồn tham khảo trong lecture note, chạy code và giải thích kết quả.)",
+   "options": [],
+   "answer": null,
+   "answer_source": null,
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt05",
+     "pages": [
+      13
+     ],
+     "no": "MP"
+    }
+   ],
+   "note": "Bài thực hành, không có đáp số. Mã tham khảo: ce-lec tr. 273–280."
+  },
+  {
+   "id": "ce-bt05:VN",
+   "subject": "communication-engineering",
+   "chapter": 12,
+   "topic": "So sánh PAM và PSK",
+   "type": "essay",
+   "stem": "Bài tập về nhà.\n1) Vẽ BER tiệm cận của m-PAM ($m=2,4,8$; công thức ở Bài 3) và của m-PSK ($m=4,8,16$) theo $E_b/N_0\\in[0,20]$ [dB] (thang log); rút ra $E_b/N_0$ cần để đạt $BER=10^{-5}$ cho từng sơ đồ.\n2) Lập bảng hiệu suất phổ lý tưởng và có RRC $\\alpha=0,3$ của m-PAM ($m=2,4,8$) và m-PSK ($m=4,8,16$); nhận xét sơ đồ nào có $\\eta$ cao hơn ở cùng $m$ và vì sao.\n(Sinh viên nộp báo cáo gồm mã nguồn có chú thích và giải thích kết quả thu được.)",
+   "options": [],
+   "answer": null,
+   "answer_source": null,
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt05",
+     "pages": [
+      14
+     ],
+     "no": "VN"
+    }
+   ],
+   "note": "Để đối chiếu câu 2: m-PAM $\\eta=\\frac{2k}{1+\\alpha}$, m-PSK $\\eta=\\frac k{1+\\alpha}$; cùng $m$ thì PAM gấp đôi vì băng cơ sở chỉ cần $R/2$."
+  }
+ ],
+ "shared_question_refs": []
+}

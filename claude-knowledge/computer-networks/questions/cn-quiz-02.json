@@ -1,0 +1,464 @@
+{
+ "doc": "cn-quiz-02",
+ "source": "computer-networks/exercises/quizzz hằng tuần/Quiz 2_ Kỹ thuật chuyển mạch gói và kiến trúc phân tầng _ Quiz 2_ Kỹ thuật chuyển mạch gói và kiến trúc phân tầng _ Chương trình học của IT3080 _ MOOC daotao.ai.pdf",
+ "questions": [
+  {
+   "id": "cn-quiz-02:01",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Chuyển mạch gói và kiến trúc phân tầng",
+   "type": "multiple",
+   "stem": "Ưu điểm của kỹ thuật chuyển mạch gói so với chuyển mạch kênh là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thời gian chuyển tiếp dữ liệu ngắn hơn"
+    },
+    {
+     "key": "B",
+     "text": "Không xảy ra tắc nghẽn"
+    },
+    {
+     "key": "C",
+     "text": "Không mất thời gian thiết lập kênh truyền"
+    },
+    {
+     "key": "D",
+     "text": "Hiệu suất sử dụng đường truyền cao hơn"
+    },
+    {
+     "key": "E",
+     "text": "Đảm bảo chất lượng dịch vụ"
+    }
+   ],
+   "answer": [
+    "C",
+    "D"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-02",
+     "pages": [
+      1
+     ],
+     "no": 1,
+     "platform_id": "#c48716"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-02:02",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Chuyển mạch gói và kiến trúc phân tầng",
+   "type": "single",
+   "stem": "Thông lượng là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lượng dữ liệu đã truyền đi đúng tới nút đích"
+    },
+    {
+     "key": "B",
+     "text": "Tốc độ truyền dữ liệu qua một điểm trong mạng"
+    },
+    {
+     "key": "C",
+     "text": "Tốc độ truyền dữ liệu cao nhất trên kết nối"
+    },
+    {
+     "key": "D",
+     "text": "Tất cả đáp án đều sai"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-02",
+     "pages": [
+      1
+     ],
+     "no": 2,
+     "platform_id": "#5a182c"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-02:03",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Chuyển mạch gói và kiến trúc phân tầng",
+   "type": "single",
+   "stem": "Thông số RTT(Round Trip Time) trong quá trình truyền tin cho biết điều gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thời gian chọn đường trên bộ định tuyến (router)"
+    },
+    {
+     "key": "B",
+     "text": "Trễ lan truyền tín hiệu trên đường truyền"
+    },
+    {
+     "key": "C",
+     "text": "Trễ hàng đợi trên các thiết bị chuyển tiếp"
+    },
+    {
+     "key": "D",
+     "text": "Trễ 2 chiều giữa nút nguồn và nút đích"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-02",
+     "pages": [
+      1,
+      2
+     ],
+     "no": 3,
+     "platform_id": "#8a3407"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-02:04",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Chuyển mạch gói và kiến trúc phân tầng",
+   "type": "short",
+   "stem": "Giả sử đường đi từ nút A đến nút B qua 3 liên kết với băng thông lần lượt là 4Mbps, 1Mbps và 2 Mbps. Giả sử các kết nối không truyền dữ liệu nào khác, trễ lan truyền và trễ tại các nút trung gian là không đáng kể. Thời gian để A truyền đến B một file có kích thước 10 MB là bao nhiêu giây?(Chỉ viết đáp án là số)",
+   "options": [],
+   "answer": "80",
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-02",
+     "pages": [
+      2
+     ],
+     "no": 4,
+     "platform_id": "#076377"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-02:05",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Chuyển mạch gói và kiến trúc phân tầng",
+   "type": "multiple",
+   "stem": "Phát biểu nào sau đây mô tả đúng về hệ thống mạng khi xảy ra tắc nghẽn?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Băng thông của mạng giảm xuống"
+    },
+    {
+     "key": "B",
+     "text": "Thông lượng của mạng giảm xuống"
+    },
+    {
+     "key": "C",
+     "text": "Thông lượng của mạng tăng lên"
+    },
+    {
+     "key": "D",
+     "text": "Độ trễ truyền tin tăng lên"
+    },
+    {
+     "key": "E",
+     "text": "Tỉ lệ gói tin bị mất tăng lên"
+    }
+   ],
+   "answer": [
+    "B",
+    "D",
+    "E"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-02",
+     "pages": [
+      2
+     ],
+     "no": 5,
+     "platform_id": "#5e6ed6"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-02:06",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Chuyển mạch gói và kiến trúc phân tầng",
+   "type": "single",
+   "stem": "Tại sao đường truyền phải có giá trị MTU(Maximum Transmission Unit) để giới hạn kích thước của gói tin được truyền?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Giảm xác suất đụng độ"
+    },
+    {
+     "key": "B",
+     "text": "Tăng tốc độ truyền tin"
+    },
+    {
+     "key": "C",
+     "text": "Giảm xác suất phải truyền lại dữ liệu"
+    },
+    {
+     "key": "D",
+     "text": "Tránh tắc nghẽn"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-02",
+     "pages": [
+      2
+     ],
+     "no": 6,
+     "platform_id": "#447504"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-02:07",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Chuyển mạch gói và kiến trúc phân tầng",
+   "type": "single",
+   "stem": "Mô tả nào sau đây là đúng về kiến trúc phân tầng trong hệ thống truyền thông?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tầng trên quyết định cách thức cung cấp dịch vụ của tầng dưới"
+    },
+    {
+     "key": "B",
+     "text": "Tầng dưới cung cấp dịch vụ cho tầng trên qua điểm truy cập dịch vụ (SAP-Service Access Point)"
+    },
+    {
+     "key": "C",
+     "text": "Thứ tự các tầng có thể thay đổi linh hoạt khi triển khai"
+    },
+    {
+     "key": "D",
+     "text": "Giao thức của các tầng không có mối liên quan với nhau"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-02",
+     "pages": [
+      2,
+      3
+     ],
+     "no": 7,
+     "platform_id": "#f1fc9d"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-02:08",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Chuyển mạch gói và kiến trúc phân tầng",
+   "type": "multiple",
+   "stem": "Trong kiến trúc phân tầng của hệ thống truyền thông, phát biểu nào sau đây là đúng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hoạt động của mỗi tầng không phụ thuộc vào các tầng khác"
+    },
+    {
+     "key": "B",
+     "text": "Mỗi mô hình phân tầng chọn một giao thức mạng để điều khiển hoạt động tất cả các tầng"
+    },
+    {
+     "key": "C",
+     "text": "Quá trình đóng gói dữ liệu tại bên gửi được thực hiện từ tầng trên xuống tầng dưới"
+    },
+    {
+     "key": "D",
+     "text": "Tại mỗi tầng, hai bên tham gia quá trình truyền tin phải sử dụng giao thức giống nhau"
+    }
+   ],
+   "answer": [
+    "C",
+    "D"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-02",
+     "pages": [
+      3
+     ],
+     "no": 8,
+     "platform_id": "#3dffc5"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-02:09",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Chuyển mạch gói và kiến trúc phân tầng",
+   "type": "multiple",
+   "stem": "Giao thức mạng là một tập hợp về các quy tắc truyền thông tin trong mạng máy tính. Các quy tắc này gồm những gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Loại hệ điều hành cần sử dụng"
+    },
+    {
+     "key": "B",
+     "text": "Loại thiết bị cần phải sử dụng"
+    },
+    {
+     "key": "C",
+     "text": "Cú pháp và ngữ nghĩa của dữ liệu"
+    },
+    {
+     "key": "D",
+     "text": "Cách thức xử lý dữ liệu"
+    },
+    {
+     "key": "E",
+     "text": "Thứ tự truyền của dữ liệu"
+    }
+   ],
+   "answer": [
+    "C",
+    "D",
+    "E"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-02",
+     "pages": [
+      3
+     ],
+     "no": 9,
+     "platform_id": "#a6a6a4"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-02:10",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Chuyển mạch gói và kiến trúc phân tầng",
+   "type": "single",
+   "stem": "Đóng gói dữ liệu(encapsulation) trong kiến trúc phân tầng được thực hiện như thế nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nén phần dữ liệu trong gói tin nhận được từ tầng trên"
+    },
+    {
+     "key": "B",
+     "text": "Thay thế tiêu đề của gói tin tầng trên bằng tiêu đề mới"
+    },
+    {
+     "key": "C",
+     "text": "Chỉ thực hiện thêm phần tiêu đề ở tầng dưới cùng"
+    },
+    {
+     "key": "D",
+     "text": "Thêm phần tiêu đề mới vào gói tin nhận được ở tầng trên"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-02",
+     "pages": [
+      3,
+      4
+     ],
+     "no": 10,
+     "platform_id": "#4f5089"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-02:11",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Chuyển mạch gói và kiến trúc phân tầng",
+   "type": "single",
+   "stem": "Tính trong suốt trong kiến trúc phân tầng thể hiện như thế nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Dữ liệu được đóng gói theo giao thức điều khiển"
+    },
+    {
+     "key": "B",
+     "text": "Hai tầng trên liên kết phải sử dụng giao thức giống nhau"
+    },
+    {
+     "key": "C",
+     "text": "Tầng trên sử dụng dịch vụ của tầng dưới qua điểm truy cập dịch vụ (SAP) mà không cần quan tâm cách thức tầng dưới thực hiện"
+    },
+    {
+     "key": "D",
+     "text": "Chức năng trên mỗi tầng là khác nhau"
+    },
+    {
+     "key": "E",
+     "text": "Mỗi tầng cung cấp nhiều dịch vụ khác nhau"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-02",
+     "pages": [
+      4
+     ],
+     "no": 11,
+     "platform_id": "#1a2b42"
+    }
+   ],
+   "source_feedback": "ảờ ú ( / ể )"
+  }
+ ]
+}

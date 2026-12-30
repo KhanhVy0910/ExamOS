@@ -1,0 +1,56 @@
+{
+ "doc": "cn-photo-s06",
+ "source": "computer-networks/past-exams/đề chụp/06.jpg",
+ "questions": [
+  {
+   "id": "cn-photo-s06:b4c1",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Địa chỉ IP",
+   "type": "short",
+   "stem": "(Báo cáo thực hành – Bài 4, câu 1) Cho một mạng có địa chỉ mạng 172.203.1.0, cần thiết lập một mạng con trong đó số máy tính kết nối mạng khoảng 200 máy. Địa chỉ trên thuộc lớp địa chỉ IP nào? Tại sao? Hãy thiết kế và tìm subnet mask để chia địa chỉ IP trên thành 32 mạng con? Tại sao? Với cách đặt cấu hình như trên, có thể địa chỉ hóa tối đa bao nhiêu mạng con? Tại sao?",
+   "options": [],
+   "answer": "Lớp B vì byte đầu nằm trong khoảng 128–191; 32 mạng con cần 5 bit → 255.255.248.0; tối đa 2^8 = 256 mạng con, vì 200 máy cần 8 bit host nên còn 8 bit cho mạng con",
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-s06",
+     "pages": [
+      1
+     ],
+     "no": "b4c1"
+    },
+    {
+     "doc": "cn-photo-t15",
+     "pages": [
+      1
+     ],
+     "no": "Bài 4"
+    }
+   ]
+  },
+  {
+   "id": "cn-photo-s06:b4c2",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Địa chỉ IP",
+   "type": "short",
+   "stem": "(Báo cáo thực hành – Bài 4, câu 2) Cho một mạng có subnet thuộc miền địa chỉ IP lớp C. Nếu phần subnet ID trong trường địa chỉ của mạng này là 0110: tìm subnet mask; địa chỉ 213.34.23.129 có thể thuộc subnet trên không; có thể đánh địa chỉ bao nhiêu subnet và số máy tối đa trên mỗi subnet?",
+   "options": [],
+   "answer": "255.255.255.240 (mượn 4 bit); không, vì subnet 0110 có byte cuối từ 96 đến 111; 16 subnet, mỗi subnet tối đa 2^4 − 2 = 14 host",
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-s06",
+     "pages": [
+      1
+     ],
+     "no": "b4c2"
+    }
+   ]
+  }
+ ],
+ "shared_question_refs": []
+}

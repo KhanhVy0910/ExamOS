@@ -1,0 +1,335 @@
+{
+ "doc": "is-quiz-12",
+ "source": "information-security/exercises/Quiz 12 - Phân quyền _ Quiz 12 - Phân quyền _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+ "questions": [
+  {
+   "id": "is-quiz-12:01",
+   "subject": "information-security",
+   "chapter": 6,
+   "topic": "Phân quyền",
+   "type": "multiple",
+   "stem": "Ma trận điều khiển truy cập chứa những thông tin gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Danh sách tài nguyên"
+    },
+    {
+     "key": "B",
+     "text": "Danh sách người dùng"
+    },
+    {
+     "key": "C",
+     "text": "Số lần người dùng được phép đăng nhập sai"
+    },
+    {
+     "key": "D",
+     "text": "Những hoạt động người dùng dùng được làm"
+    },
+    {
+     "key": "E",
+     "text": "Những hoạt động người dùng không được làm"
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "D"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-12",
+     "pages": [
+      1
+     ],
+     "no": 1,
+     "platform_id": "#2e7056"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-12:02",
+   "subject": "information-security",
+   "chapter": 6,
+   "topic": "Phân quyền",
+   "type": "single",
+   "stem": "Khó khăn khi cài đặt ma trận điều khiển truy cập đầy đủ trong hệ thống là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Kích thước ma trận quá lớn"
+    },
+    {
+     "key": "B",
+     "text": "Không thể liệt kê tất cả tài nguyên trong hệ thống"
+    },
+    {
+     "key": "C",
+     "text": "Không thể liệt kê tất cả người dùng trong hệ thống"
+    },
+    {
+     "key": "D",
+     "text": "Không thể định nghĩa được mọi hoạt đông cho người dùng thực hiện"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-12",
+     "pages": [
+      1
+     ],
+     "no": 2,
+     "platform_id": "#f4d215"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-12:03",
+   "subject": "information-security",
+   "chapter": 6,
+   "topic": "Phân quyền",
+   "type": "single",
+   "stem": "Tại sao cài đặt ma trận điều khiển truy cập đầy đủ trong hệ thống là không hiệu quả?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ma trận điều khiển truy cập thường là ma trận thưa"
+    },
+    {
+     "key": "B",
+     "text": "Thuật toán tìm kiếm thực hiện trên ma trận là phức tạp hơn"
+    },
+    {
+     "key": "C",
+     "text": "Cập nhật các giá trị cho các phần tử trong ma trận mất nhiều thời gian hơn"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-12",
+     "pages": [
+      1
+     ],
+     "no": 3,
+     "platform_id": "#686b8a"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-12:04",
+   "subject": "information-security",
+   "chapter": 6,
+   "topic": "Phân quyền",
+   "type": "multiple",
+   "stem": "Phát biểu nào sau đây là đúng về danh sách điều khiển truy cập (ACL)?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Biểu diễn cột của ma trận điều khiển truy cập"
+    },
+    {
+     "key": "B",
+     "text": "Biểu diễn hàng của ma trận điều khiển truy cập"
+    },
+    {
+     "key": "C",
+     "text": "Khi người dùng truy cập vào một đối tượng tài nguyên nào đó, tìm kiếm định danh của người dùng trong ACL để xác định quyền của người dùng với tài nguyên."
+    },
+    {
+     "key": "D",
+     "text": "Khi người dùng truy cập vào một đối tượng tài nguyên nào đó, tìm kiếm định danh của tài nguyên trong ACL để xác định quyền của người dùng với tài nguyên."
+    }
+   ],
+   "answer": [
+    "A",
+    "C"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-12",
+     "pages": [
+      1,
+      2
+     ],
+     "no": 4,
+     "platform_id": "#30d6b3"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-12:05",
+   "subject": "information-security",
+   "chapter": 6,
+   "topic": "Phân quyền",
+   "type": "multiple",
+   "stem": "Phát biểu nào sau đây là đúng về danh sách năng lực (C-List)?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Được gắn với một đối tượng tài nguyên cụ thể"
+    },
+    {
+     "key": "B",
+     "text": "Được gắn với một người dùng cụ thể"
+    },
+    {
+     "key": "C",
+     "text": "Khi người dùng truy cập vào một đối tượng tài nguyên nào đó, tìm kiếm định danh của tài nguyên trong C-List để xác định quyền của người dùng với tài nguyên."
+    },
+    {
+     "key": "D",
+     "text": "Không hỗ trợ chia sẻ quyền truy cập từ người dùng này sang người dùng khác"
+    }
+   ],
+   "answer": [
+    "B",
+    "C"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-12",
+     "pages": [
+      2
+     ],
+     "no": 5,
+     "platform_id": "#01dbd1"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-12:06",
+   "subject": "information-security",
+   "chapter": 6,
+   "topic": "Phân quyền",
+   "type": "single",
+   "stem": "Alice đến rạp chiếu phim và mua vé để xem một bộ phim nào đó. Alice xuất trình vé cho người soát vé và được bước vào phòng chiếu. Vé xem phim là một ví dụ của_______?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ma trận điều khiển truy cập"
+    },
+    {
+     "key": "B",
+     "text": "Danh sách điều khiển truy cập"
+    },
+    {
+     "key": "C",
+     "text": "Danh sách năng lực"
+    },
+    {
+     "key": "D",
+     "text": "Mật khẩu"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-12",
+     "pages": [
+      2
+     ],
+     "no": 6,
+     "platform_id": "#8e11c1"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-12:07",
+   "subject": "information-security",
+   "chapter": 6,
+   "topic": "Phân quyền",
+   "type": "single",
+   "stem": "Trong hệ thống sử dụng mô hình điều khiển truy cập tùy nghi(DAC), Alice chia sẻ quyền đọc file secret.dat cho Bob. Có cách nào để đảm bảo Charlie không đọc được file này không?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Có"
+    },
+    {
+     "key": "B",
+     "text": "Không"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-12",
+     "pages": [
+      2
+     ],
+     "no": 7,
+     "platform_id": "#1b1c08"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-12:08",
+   "subject": "information-security",
+   "chapter": 6,
+   "topic": "Phân quyền",
+   "type": "short",
+   "stem": "Trong mô hình Bell-Lapadula, có các nhãn bảo mật cho người dùng như sau (TS,{An, Bình}), (S,{Cường}). Các nhãn bảo mật cho dữ liệu là (TS, {File1, File2}), (S, {File3}). Ma trận điều khiển truy cập nào sau đây mô tả đúng quyền truy cập của người dùng theo các nhãn này. Kí hiệu r là quyền đọc, w là quyền ghi. Quyền truy cập của mỗi người dùng (An, Bình, Cường) trên File 1 là gì?",
+   "options": [],
+   "answer": "An: rw; Bình: rw; Cường: w",
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-12",
+     "pages": [
+      2,
+      3
+     ],
+     "no": 8,
+     "platform_id": "#2f3ef9"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-12:09",
+   "subject": "information-security",
+   "chapter": 6,
+   "topic": "Phân quyền",
+   "type": "short",
+   "stem": "Trong mô hình Biba, có các nhãn bảo mật cho người dùng như sau (Crucial,{An}), (Very Important,{Cường}), (Important,{Bình}). Các nhãn bảo mật cho dữ liệu là (Crucial, {File1, File2}), (Very Important, {File3}). Ma trận điều khiển truy cập nào sau đây mô tả đúng quyền truy cập của người dùng theo các nhãn này. Kí hiệu r là quyền đọc, w là quyền ghi. Quyền truy cập của mỗi người dùng (An, Bình, Cường) trên File 3 là gì?",
+   "options": [],
+   "answer": "An: w; Bình: r; Cường: rw",
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-12",
+     "pages": [
+      3
+     ],
+     "no": 9,
+     "platform_id": "#af8108"
+    }
+   ]
+  }
+ ]
+}

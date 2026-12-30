@@ -1,0 +1,613 @@
+{
+ "doc": "cn-photo-t03",
+ "source": "computer-networks/past-exams/đề chụp/3.jpg",
+ "questions": [
+  {
+   "id": "cn-photo-t03:01",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Kiến trúc phân tầng",
+   "type": "single",
+   "stem": "HTTP thuộc lớp nào trong mô hình OSI?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Transport layer"
+    },
+    {
+     "key": "B",
+     "text": "Application layer"
+    },
+    {
+     "key": "C",
+     "text": "Data link layer"
+    },
+    {
+     "key": "D",
+     "text": "Network layer"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t03",
+     "pages": [
+      1
+     ],
+     "no": "01"
+    }
+   ]
+  },
+  {
+   "id": "cn-photo-t03:02",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "Tổng quan tầng giao vận",
+   "type": "single",
+   "stem": "Giao thức và cổng nào ở lớp vận chuyển (transport layer) được sử dụng bởi ứng dụng duyệt web?",
+   "options": [
+    {
+     "key": "A",
+     "text": "TCP, port 80"
+    },
+    {
+     "key": "B",
+     "text": "UDP, port 80"
+    },
+    {
+     "key": "C",
+     "text": "TCP, port 21"
+    },
+    {
+     "key": "D",
+     "text": "UDP, port 21"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t03",
+     "pages": [
+      1
+     ],
+     "no": "02"
+    }
+   ],
+   "student_selected": [
+    "A",
+    "B"
+   ],
+   "explanation": "HTTP chạy trên TCP cổng 80; cổng 21 là FTP."
+  },
+  {
+   "id": "cn-photo-t03:03",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Hình trạng mạng",
+   "type": "single",
+   "stem": "Topology mạng nào yêu cầu một bộ tập trung (Hub)?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mesh"
+    },
+    {
+     "key": "B",
+     "text": "Star"
+    },
+    {
+     "key": "C",
+     "text": "Bus"
+    },
+    {
+     "key": "D",
+     "text": "Ring"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t03",
+     "pages": [
+      1
+     ],
+     "no": "03"
+    }
+   ]
+  },
+  {
+   "id": "cn-photo-t03:04",
+   "subject": "computer-networks",
+   "chapter": 2,
+   "topic": "Tín hiệu và kênh truyền",
+   "type": "single",
+   "stem": "Trong ______ transmission, dung lượng kênh được chia sẻ bởi hai thiết bị trong toàn bộ thời gian truyền thông.",
+   "options": [
+    {
+     "key": "A",
+     "text": "simplex"
+    },
+    {
+     "key": "B",
+     "text": "half-duplex"
+    },
+    {
+     "key": "C",
+     "text": "full-duplex"
+    },
+    {
+     "key": "D",
+     "text": "half-simplex"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t03",
+     "pages": [
+      1
+     ],
+     "no": "04"
+    }
+   ]
+  },
+  {
+   "id": "cn-photo-t03:05",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Giao thức",
+   "type": "single",
+   "stem": "Khái niệm ______ để chỉ hai tính chất: khi nào dữ liệu có thể được truyền đi và tốc độ mà nó có thể được truyền.",
+   "options": [
+    {
+     "key": "A",
+     "text": "Semantics"
+    },
+    {
+     "key": "B",
+     "text": "Syntax"
+    },
+    {
+     "key": "C",
+     "text": "Timing"
+    },
+    {
+     "key": "D",
+     "text": "Không lựa chọn nào đúng"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t03",
+     "pages": [
+      1
+     ],
+     "no": "05"
+    }
+   ],
+   "student_selected": [
+    "D"
+   ],
+   "explanation": "Ba yếu tố của giao thức: cú pháp (syntax), ngữ nghĩa (semantics), thời gian (timing: khi nào gửi và gửi nhanh thế nào)."
+  },
+  {
+   "id": "cn-photo-t03:06",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Kiến trúc phân tầng",
+   "type": "single",
+   "stem": "Khi gói dữ liệu chuyển từ lớp dưới lên lớp trên, phần tiêu đề được ______.",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thêm vào"
+    },
+    {
+     "key": "B",
+     "text": "Loại bỏ"
+    },
+    {
+     "key": "C",
+     "text": "Sắp xếp lại"
+    },
+    {
+     "key": "D",
+     "text": "Thay đổi"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t03",
+     "pages": [
+      1
+     ],
+     "no": "06"
+    }
+   ]
+  },
+  {
+   "id": "cn-photo-t03:07",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Kiến trúc phân tầng",
+   "type": "single",
+   "stem": "Khi dữ liệu được truyền từ thiết bị A đến thiết bị B, phần header trong gói tin ở lớp 4 (theo mô hình TCP 5 lớp) của A được đọc bởi lớp ______ của B.",
+   "options": [
+    {
+     "key": "A",
+     "text": "Physical"
+    },
+    {
+     "key": "B",
+     "text": "Transport"
+    },
+    {
+     "key": "C",
+     "text": "Application"
+    },
+    {
+     "key": "D",
+     "text": "Không lựa chọn nào đúng"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t03",
+     "pages": [
+      1
+     ],
+     "no": "07"
+    }
+   ]
+  },
+  {
+   "id": "cn-photo-t03:08",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "UDP",
+   "type": "single",
+   "stem": "Giao thức ______ là giao thức từ tiến trình tới tiến trình (process-to-process protocol), nó chỉ gắn thêm địa chỉ cổng, checksum, và chiều dài gói vào dữ liệu từ lớp cao hơn gửi xuống.",
+   "options": [
+    {
+     "key": "A",
+     "text": "TCP"
+    },
+    {
+     "key": "B",
+     "text": "UDP"
+    },
+    {
+     "key": "C",
+     "text": "IP"
+    },
+    {
+     "key": "D",
+     "text": "Không lựa chọn nào đúng"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t03",
+     "pages": [
+      1
+     ],
+     "no": "08"
+    }
+   ],
+   "student_selected": [
+    "C"
+   ]
+  },
+  {
+   "id": "cn-photo-t03:09",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Điều khiển truy nhập đường truyền",
+   "type": "single",
+   "stem": "Trong phương pháp ______, sau khi trạm nhận thấy kênh truyền rỗi, trạm gửi frame ngay lập tức. Nếu kênh truyền bận, nó tiếp tục \"cảm nhận\" kênh cho đến khi nhận thấy kênh truyền rỗi.",
+   "options": [
+    {
+     "key": "A",
+     "text": "nonpersistent"
+    },
+    {
+     "key": "B",
+     "text": "1-persistent"
+    },
+    {
+     "key": "C",
+     "text": "p-persistent"
+    },
+    {
+     "key": "D",
+     "text": "none of the above"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t03",
+     "pages": [
+      1
+     ],
+     "no": "09"
+    }
+   ]
+  },
+  {
+   "id": "cn-photo-t03:10",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Điều khiển truy nhập đường truyền",
+   "type": "single",
+   "stem": "Trong phương pháp ______, máy trạm tiếp tục \"lắng nghe\" kênh truyền sau khi gửi khung để chắc chắn khung được truyền thành công và nếu xảy ra va chạm, khung đó được truyền lại.",
+   "options": [
+    {
+     "key": "A",
+     "text": "CSMA/CA"
+    },
+    {
+     "key": "B",
+     "text": "CSMA/CD"
+    },
+    {
+     "key": "C",
+     "text": "(a) hoặc (b)"
+    },
+    {
+     "key": "D",
+     "text": "(a) và (b)"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t03",
+     "pages": [
+      1
+     ],
+     "no": "10"
+    }
+   ]
+  },
+  {
+   "id": "cn-photo-t03:11",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Mạng LAN: Ethernet, không dây, WAN",
+   "type": "single",
+   "stem": "Chiều dài frame tối thiểu của 10-Mbps Ethernet là ______ bytes.",
+   "options": [
+    {
+     "key": "A",
+     "text": "32"
+    },
+    {
+     "key": "B",
+     "text": "80"
+    },
+    {
+     "key": "C",
+     "text": "128"
+    },
+    {
+     "key": "D",
+     "text": "không lựa chọn nào đúng"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t03",
+     "pages": [
+      1
+     ],
+     "no": "11"
+    }
+   ],
+   "explanation": "Khung Ethernet tối thiểu 64 byte."
+  },
+  {
+   "id": "cn-photo-t03:12",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Mạng LAN: Ethernet, không dây, WAN",
+   "type": "single",
+   "stem": "Trong Ethernet, trường ______ được thêm vào ở lớp vật lý và không phải là một phần của frame.",
+   "options": [
+    {
+     "key": "A",
+     "text": "CRC"
+    },
+    {
+     "key": "B",
+     "text": "preamble"
+    },
+    {
+     "key": "C",
+     "text": "address"
+    },
+    {
+     "key": "D",
+     "text": "không lựa chọn nào đúng"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t03",
+     "pages": [
+      1
+     ],
+     "no": "12"
+    }
+   ],
+   "student_selected": [
+    "D"
+   ],
+   "explanation": "Preamble (7 byte + SFD) được thêm ở lớp vật lý để đồng bộ."
+  },
+  {
+   "id": "cn-photo-t03:13",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Địa chỉ IP",
+   "type": "single",
+   "stem": "Tìm tổng số địa chỉ trong một block nếu biết một địa chỉ trong block đó là 12.2.2.7/24.",
+   "options": [
+    {
+     "key": "A",
+     "text": "32"
+    },
+    {
+     "key": "B",
+     "text": "64"
+    },
+    {
+     "key": "C",
+     "text": "256"
+    },
+    {
+     "key": "D",
+     "text": "không lựa chọn nào đúng"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t03",
+     "pages": [
+      1
+     ],
+     "no": "13"
+    }
+   ]
+  },
+  {
+   "id": "cn-photo-t03:14",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Địa chỉ IP",
+   "type": "single",
+   "stem": "Đâu là địa chỉ cuối cùng trong block nếu biết một địa chỉ trong block đó là 12.2.2.6/30?",
+   "options": [
+    {
+     "key": "A",
+     "text": "12.2.2.2"
+    },
+    {
+     "key": "B",
+     "text": "12.2.2.6"
+    },
+    {
+     "key": "C",
+     "text": "12.2.2.7"
+    },
+    {
+     "key": "D",
+     "text": "không lựa chọn nào đúng"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t03",
+     "pages": [
+      1
+     ],
+     "no": "14"
+    }
+   ],
+   "explanation": "Khối /30 chứa 12.2.2.4 – 12.2.2.7."
+  },
+  {
+   "id": "cn-photo-t03:15",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Phân mảnh IP",
+   "type": "single",
+   "stem": "Một IPv4 datagram được chia thành 3 datagrams nhỏ hơn. Mệnh đề nào sau đây là đúng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bit DM (Do Not Fragmentation) được thiết lập cho tất cả các datagram"
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t03",
+     "pages": [
+      1
+     ],
+     "no": "15"
+    }
+   ],
+   "partial": true,
+   "note": "Các phương án còn lại nằm ở trang 4 của đề, không có trong bộ ảnh."
+  }
+ ],
+ "shared_question_refs": []
+}

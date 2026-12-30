@@ -1,0 +1,283 @@
+@doc cn-exam-20181
+Q|c01|1|3|Điều khiển truy nhập đường truyền
+a. Giải thích ngắn gọn nguyên lý của các phương pháp điều khiển truy nhập đường truyền CSMA (Carrier Sense Multiple Access). (0,25 điểm)
+b. Tại sao có đụng độ xảy ra trong các phương pháp này? (0,25 điểm)
+c. Trong phương pháp CSMA/CD, các bên xử lý như thế nào khi phát hiện đụng độ? (0,5 điểm)
+ans=a. "Nghe trước khi nói": cảm nhận năng lượng sóng mang trên đường truyền. Nếu tồn tại sóng mang thì đường truyền đang bận; ngược lại, đường truyền rỗi và có thể truy nhập. b. Tín hiệu mất một khoảng thời gian mới lan truyền khắp đường truyền; trong thời gian này các nút khác có thể chưa cảm nhận được sóng mang nên cho rằng đường truyền rỗi và truy nhập. c. Nút đang truyền phát hiện đụng độ đầu tiên truyền tín hiệu JAM để duy trì đụng độ cho các nút khác cảm nhận được; nếu số lần thử truyền lại vượt quá giá trị tối đa thì báo lỗi truyền. Các nút cảm nhận được đụng độ tính khoảng thời gian back-off và không truy nhập trong thời gian này.|src=key
+note=Đáp án chính thức: cn-exam-dapan1 trang 1.
+Q|c02|1|5|TCP
+Sau một khoảng thời gian quan sát quá trình 2 máy A, B sử dụng giao thức TCP để trao đổi dữ liệu, người ta thu được các gói tin có thông số như sơ đồ. Trong đó #ACK là ACK Number và #SEQ là Sequence Number trong phần tiêu đề của các gói tin.
+(A→B: ACK = x, SEQ = 1700; B→A: ACK = 6400, SEQ = 1300; A→B: ACK = 3200, SEQ = y; B→A: ACK = 6400, SEQ = z)
+a. Các giá trị x, y, z là bao nhiêu? (0,75 điểm)
+b. Tổng kích thước dữ liệu hai bên đã trao đổi thành công trong thời gian quan sát là bao nhiêu byte (không kể kích thước phần tiêu đề của gói tin)? (0,25 điểm)
+ans=a. x = 1300, y = 6400, z = 3200. b. (6400 − 1700) + (3200 − 1300) + (6400 − 6400) = 6600 byte.|src=key
+exp=Gói tin cuối chưa xác định đã truyền thành công hay chưa do trong thời gian quan sát không thấy gói tin báo nhận.
+note=Đáp án chính thức: cn-exam-dapan1 trang 1.
+fig=1:0.6,0.2,1,0.52
+Q|c03|1|4|Phân mảnh IP
+a. Tại sao trong quá trình chuyển tiếp, gói tin IP có thể bị phân mảnh? (0,25 điểm)
+b. Giải thích cách thức các mảnh này được hợp lại thành gói tin ban đầu? (0,75 điểm)
+ans=a. Do gói tin IP có kích thước lớn hơn giá trị MTU của đường truyền trên chặng tiếp theo. b. Các mảnh được hợp lại tại nút đích: trường Identification để tìm các mảnh của cùng 1 gói tin; trường Flag để xác định đã nhận được mảnh cuối hay chưa; trường Offset để sắp xếp và ghép các mảnh theo thứ tự.|src=key
+note=Đáp án chính thức: cn-exam-dapan1 trang 2.
+Q|c04|1|1|Kiến trúc phân tầng
+Vẽ mô hình phân tầng TCP/IP và đặt các giao thức sau vào đúng tầng: CSMA/CD, DNS, HTTP, IP, RIP, TCP, UDP
+ans=Tầng ứng dụng: DNS, HTTP; Tầng giao vận: TCP, UDP; Tầng mạng (liên mạng): IP, RIP; Tầng liên kết dữ liệu (hoặc tầng truy nhập mạng nếu vẽ 4 tầng): CSMA/CD; Tầng vật lý.|src=key
+note=Đáp án chính thức: cn-exam-dapan1 trang 2. Theo chuẩn, RIP chạy trên UDP nên đôi khi được xếp vào tầng ứng dụng; đáp án môn học xếp RIP ở tầng mạng.
+Q|c05|1|1|Hình trạng mạng
+a. Mạng sau sử dụng hình trạng (topology) nào? (0,25 điểm)
+b. Nêu tên các loại thiết bị trung tâm và tên chuẩn LAN có thể sử dụng (0,75 điểm)
+ans=a. Mạng hình sao. b. Thiết bị trung tâm: Hub, Switch, Router. Chuẩn LAN (nêu 1 trong số): 10BASE-T, 10BASE-F, 100BASE-T, 100BASE-TX, 100BASE-FX, 1000BASE-T.|src=key
+note=Đáp án chính thức: cn-exam-dapan1 trang 2–3.
+fig=1:0.6,0.66,1,0.85
+Q|c06|1,2|3|Chuyển mạch LAN
+Bảng MAC Table của một Switch có nội dung như sau:
+
+| Host | Interface |
+|---|---|
+| aa-aa-aa-11-11-11 | Fa0/1 |
+| bb-bb-bb-22-22-22 | Fa0/1 |
+| cc-cc-cc-33-33-33 | Fa0/2 |
+
+Giải thích xử lý của switch khi nhận được các gói tin Ethernet sau:
+Gói tin 1: Địa chỉ nguồn = dd-dd-dd-44-44-44, Địa chỉ đích = bb-bb-bb-22-22-22 (0,5 điểm)
+Gói tin 2: Địa chỉ nguồn = aa-aa-aa-11-11-11, Địa chỉ đích = ee-ee-ee-55-55-55 (0,5 điểm)
+ans=Gói tin 1: địa chỉ nguồn chưa có trong MAC Table nên theo cơ chế tự học, switch bổ sung địa chỉ này; tìm theo địa chỉ đích, switch chuyển gói tin ra cổng Fa0/1. Gói tin 2: địa chỉ đích không tồn tại trong MAC Table, switch quảng bá gói tin ra tất cả các cổng, trừ cổng nhận được gói tin.|src=key
+note=Đáp án chính thức: cn-exam-dapan1 trang 3.
+Q|c07|2|2|Mã hóa đường truyền và điều chế
+Vẽ biểu diễn của xung tín hiệu trong điều chế Manchester và Manchester vi sai cho chuỗi bit 0111 0010
+ans=Xem hình trong cn-exam-dapan1 trang 3. Manchester: bit 0 = cao→thấp, bit 1 = thấp→cao ở giữa bit. Manchester vi sai: luôn chuyển mức ở giữa bit; bit 0 có thêm chuyển mức ở đầu bit, bit 1 không có (hai dạng sóng đối nhau tùy mức ban đầu).|src=key
+Q|c08|2|4|Địa chỉ IP
+Cho sơ đồ một mạng máy tính như hình vẽ. Cổng E0 của bộ định tuyến R có địa chỉ IP 192.168.1.161 /27
+a. Địa chỉ trên thuộc phân lớp nào? (0,25 điểm)
+b. Mạng có địa chỉ là bao nhiêu? (0,25 điểm)
+c. Hãy cho biết địa chỉ IP có thể gán cho mỗi nút mạng sau? (0,5 điểm)
+ans=a. Lớp C. b. 192.168.1.160 /27. c. Các địa chỉ bất kỳ từ 192.168.1.162 đến 192.168.1.190, không trùng nhau. Ví dụ PC1: 192.168.1.162, PC2: 192.168.1.163, PC3: 192.168.1.164.|src=key
+note=Đáp án chính thức: cn-exam-dapan1 trang 4.
+fig=2:0.6,0.26,1,0.56
+Q|c09|2|5|TCP
+Vẽ sơ đồ quá trình thiết lập liên kết TCP và giải thích các bước thực hiện (1 điểm)
+ans=Bước 1 (SYN): A gửi gói tin TCP có cờ SYN để yêu cầu thiết lập kết nối, Sequence number ngẫu nhiên, không mang dữ liệu. Bước 2 (SYN/ACK): nếu chấp nhận, B gửi lại gói tin có 2 cờ SYN và ACK, Sequence number ngẫu nhiên, không mang dữ liệu. Bước 3 (ACK): A gửi lại gói tin có cờ ACK; gói này có thể mang theo dữ liệu muốn gửi cho B.|src=key
+note=Đáp án chính thức kèm sơ đồ: cn-exam-dapan1 trang 4.
+Q|c10|2|1|Tham số đường truyền
+a. Trình bày khái niệm Round Trip Time? (0,25 điểm)
+b. Liệt kê các yếu tố ảnh hưởng tới Round Trip Time (0,75 điểm)
+ans=a. RTT (trễ 2 chiều) là khoảng thời gian từ khi nút nguồn gửi dữ liệu đi cho tới khi nhận được dữ liệu trả lời của nút đích. b. Khả năng xử lý tại các nút đầu cuối (trễ đầu cuối); khả năng xử lý của các nút trung gian (trễ trung gian); băng thông đường truyền (trễ truyền tin); tải của mạng (trễ trung gian); khoảng cách giữa nút nguồn và nút đích (trễ lan truyền tín hiệu).|src=key
+note=Đáp án chính thức: cn-exam-dapan1 trang 4–5.
+Q|c11|2|5|Kiểm soát tắc nghẽn TCP
+Giả sử trên liên kết TCP đã được thiết lập, bên nhận luôn sử dụng cửa sổ nhận có kích thước 16800 byte. Tại thời điểm quan sát, bên gửi sử dụng cửa sổ kiểm soát tắc nghẽn có kích thước 21000 byte, ngưỡng kiểm soát tắc nghẽn là 16800 byte.
+a. Nếu bên gửi nhận được gói tin ACK báo thành công, nó có thể gửi lượng dữ liệu có kích thước tối đa là bao nhiêu? Hãy giải thích. (0,5 điểm)
+b. Nếu bên gửi xảy ra time-out, nó có thể gửi lượng dữ liệu có kích thước tối đa là bao nhiêu? Hãy giải thích.
+ans=a. Cwnd = 21000 > ssthresh = 16800 → đang ở giai đoạn tránh tắc nghẽn. Khi nhận ACK, Cwnd = 21000 + MSS; Rwnd = 16800; Swnd = min{Cwnd, Rwnd} = 16800 byte. b. Khi time-out, quá trình bắt đầu lại ở Slow Start nên Cwnd = 1 MSS; Swnd = min{Cwnd, Rwnd} = 1 MSS.|src=key
+note=Đáp án chính thức: cn-exam-dapan1 trang 5.
+Q|c12|2,3|6|Thư điện tử và FTP
+Alice truy cập vào tài khoản email trên gmail.com qua trình duyệt Web và gửi một email tới địa chỉ của Bob trên yahoo.com. Bob sử dụng phần mềm email client Microsoft Outlook để nhận thư. Điền tên các giao thức cần thiết của tầng ứng dụng trong kịch bản truyền thông trên vào hình vẽ: (1) Máy trạm của Alice – Máy chủ tên miền; (2) Máy trạm của Alice – gmail.com; (3) gmail.com – yahoo.com; (4) Máy chủ tên miền – Máy trạm của Bob; (5) yahoo.com – Máy trạm của Bob.
+ans=(1) DNS; (2) HTTP hoặc HTTPS; (3) SMTP; (4) DNS; (5) POP hoặc IMAP|src=key
+note=Đáp án chính thức: cn-exam-dapan2 trang 5 (hình điền sẵn; cùng câu hỏi).
+fig=3:0.05,0.05,1,0.42
+Q|c13|3,4|4|Định tuyến
+Cho sơ đồ mạng và địa chỉ của các mạng và router như sau:
+
+| | Địa chỉ | | Địa chỉ |
+|---|---|---|---|
+| Mạng 1 | 1.0.0.0 /8 | R2-E2 | 12.0.0.2 |
+| Mạng 2 | 2.2.0.0 /16 | R2-E3 | 24.0.0.1 |
+| Mạng 3 | 3.3.3.0 /25 | R3-E0 | 3.3.3.1 |
+| R1-E0 | 1.0.0.1 | R3-E1 | 23.0.0.1 |
+| R1-E1 | 13.0.0.1 | R3-E2 | 34.0.0.1 |
+| R1-E2 | 12.0.0.1 | R3-E3 | 13.0.0.2 |
+| R2-E0 | 2.2.0.1 | R4-E0 | 34.0.0.2 |
+| R2-E1 | 23.0.0.1 | R4-E1 | 24.0.0.2 |
+
+Giả sử chi phí của mỗi tuyến đường là số chặng. Hoàn thành thông tin các tuyến đường sau trong bảng định tuyến của R4 (Mạng đích, Cổng chuyển tiếp, Chặng kế tiếp, Chi phí): 1.0.0.0 /8; 2.2.0.0 /16; 3.3.3.0 /25
+ans=1.0.0.0 /8: cổng R4-E1 (24.0.0.2), next hop 24.0.0.1 hoặc cổng R4-E0 (34.0.0.2), next hop 34.0.0.1; chi phí 2. 2.2.0.0 /16: R4-E1 (24.0.0.2), 24.0.0.1, chi phí 1. 3.3.3.0 /25: R4-E0 (34.0.0.2), 34.0.0.1, chi phí 1.|src=key
+note=Đáp án chính thức: cn-exam-dapan1 trang 6–7. Đề in R2-E1 và R3-E1 cùng địa chỉ 23.0.0.1 (lỗi in; một trong hai phải là 23.0.0.2), không ảnh hưởng đáp án.
+fig=3:0.48,0.48,1,0.75
+@doc cn-exam-dapan2
+Q|c01|1|4|Địa chỉ IP
+(Đề 2 – 20181) Cho sơ đồ một mạng máy tính như hình vẽ. Cổng E0 của bộ định tuyến R có địa chỉ IP 192.168.1.97 /27
+a. Địa chỉ trên thuộc phân lớp nào? b. Mạng có địa chỉ là bao nhiêu? c. Hãy cho biết địa chỉ IP có thể gán cho mỗi nút mạng (PC1, PC2, PC3)?
+ans=a. Lớp C. b. 192.168.1.96 /27. c. Các địa chỉ từ 192.168.1.98 đến 192.168.1.126, không trùng nhau. Ví dụ PC1: 192.168.1.98, PC2: 192.168.1.99, PC3: 192.168.1.100.|src=key
+note=Đáp án gốc ghi dải bắt đầu từ .97, nhưng .97 đã gán cho cổng E0 của router.
+Q|c02|1,2|3|Chuyển mạch LAN
+(Đề 2 – 20181) Bảng MAC Table của một Switch có nội dung như sau:
+
+| Host | Interface |
+|---|---|
+| aa-aa-aa-11-11-11 | Fa0/2 |
+| bb-bb-bb-22-22-22 | Fa0/1 |
+| cc-cc-cc-33-33-33 | Fa0/1 |
+
+Giải thích xử lý của switch khi nhận được các gói tin Ethernet sau:
+Gói tin 1: Địa chỉ nguồn = bb-bb-bb-22-22-22, Địa chỉ đích = ee-ee-ee-55-55-55
+Gói tin 2: Địa chỉ nguồn = dd-dd-dd-44-44-44, Địa chỉ đích = cc-cc-cc-33-33-33
+ans=Gói tin 1: địa chỉ đích không có trong MAC Table → quảng bá ra tất cả các cổng, trừ cổng nhận. Gói tin 2: địa chỉ nguồn chưa có → switch tự học, bổ sung vào bảng; chuyển gói tin ra cổng Fa0/1.|src=key
+=|cn-exam-20181:c09|2|3
+Q|c04|2|2|Mã hóa đường truyền và điều chế
+(Đề 2 – 20181) Vẽ biểu diễn của xung tín hiệu trong điều chế Manchester và Manchester vi sai cho chuỗi bit 0100 1110
+ans=Xem hình đáp án (trang 2). Manchester: bit 0 = cao→thấp, bit 1 = thấp→cao ở giữa bit. Manchester vi sai: bit 0 có chuyển mức ở đầu bit, bit 1 không; luôn chuyển mức ở giữa bit.|src=key
+fig=2:0,0.42,1,0.8
+=|cn-exam-20181:c01|2,3|5
+=|cn-exam-20181:c04|3|6
+Q|c07|4|5|TCP
+(Đề 2 – 20181) Sau một khoảng thời gian quan sát quá trình 2 máy A, B sử dụng giao thức TCP để trao đổi dữ liệu, người ta thu được các gói tin có thông số như sơ đồ. (B→A: ACK = 2800, SEQ = 3700; A→B: ACK = x, SEQ = y; B→A: ACK = z, SEQ = 5800; A→B: ACK = 5800, SEQ = 7700)
+a. Các giá trị x, y, z là bao nhiêu?
+b. Tổng kích thước dữ liệu hai bên đã trao đổi thành công trong thời gian quan sát là bao nhiêu byte (không kể tiêu đề)?
+ans=a. x = 5800, y = 2800, z = 7700. b. (5800 − 3700) + (7700 − 2800) + (5800 − 5800) = 7000 byte.|src=key
+exp=Gói tin cuối chưa xác định đã truyền thành công hay chưa do không thấy gói tin báo nhận.
+fig=4:0.62,0.04,1,0.34
+=|cn-exam-20181:c05|4|8
+=|cn-exam-20181:c12|4,5|9
+Q|c10|5|5|Kiểm soát tắc nghẽn TCP
+(Đề 2 – 20181) Bên nhận luôn sử dụng cửa sổ nhận có kích thước 21000 byte. Tại thời điểm quan sát, bên gửi sử dụng cửa sổ kiểm soát tắc nghẽn có kích thước 28000 byte, ngưỡng kiểm soát tắc nghẽn là 21000 byte.
+a. Nếu bên gửi nhận được gói tin ACK báo thành công, nó có thể gửi lượng dữ liệu tối đa là bao nhiêu? b. Nếu bên gửi xảy ra time-out thì sao?
+ans=a. Tránh tắc nghẽn: Cwnd = 28000 + MSS; Rwnd = 21000 → Swnd = min{Cwnd, Rwnd} = 21000 byte. b. Trở lại Slow Start: Cwnd = 1 MSS → gửi tối đa 1 MSS.|src=key
+Q|c11|5,6|4|Định tuyến
+(Đề 2 – 20181) Cho sơ đồ mạng và địa chỉ của các mạng và router như hình (Mạng 1 1.0.0.0/8 nối R1-E0 1.0.0.1; Mạng 2 2.2.0.0/16 nối R2-E0 2.2.0.1; Mạng 3 3.3.3.0/25 nối R3-E0 3.3.3.1; R1-E2 12.0.0.1 – R2-E2 12.0.0.2; R1-E1 13.0.0.1 – R3-E3 13.0.0.2; R2-E1 – R3-E1 mạng 23.0.0.x; R3-E2 34.0.0.1 – R4-E0 34.0.0.2). Giả sử chi phí của mỗi tuyến đường là số chặng. Hoàn thành các tuyến đường sau trong bảng định tuyến của R1: 1.0.0.0 /8; 2.2.0.0 /16; 3.3.3.0 /25
+ans=1.0.0.0 /8: R1-E0 (1.0.0.1), nối trực tiếp, chi phí 0. 2.2.0.0 /16: R1-E2 (12.0.0.1), next hop 12.0.0.2, chi phí 1. 3.3.3.0 /25: R1-E1 (13.0.0.1), next hop 13.0.0.2, chi phí 1.|src=key
+fig=6:0,0,1,0.4
+=|cn-exam-20181:c03|6|12
+=|cn-exam-20181:c10|6,7|13
+@doc cn-exam-dapan1
+=|cn-exam-20181:c01|1|đáp án câu 1
+=|cn-exam-20181:c13|6,7|đáp án câu 13
+@doc cn-exam-20212
+Q|c01|1|1|Khái niệm cơ bản
+a. Các cách phân loại mạng được thực hiện căn cứ vào những yếu tố nào?
+b. Với từng phương pháp phân loại, nêu rõ ưu nhược điểm và phạm vi ứng dụng của các loại?
+ans=Theo khoảng cách địa lý (PAN, LAN, MAN, WAN); theo hình trạng (trục, sao, vòng, lưới); theo kỹ thuật chuyển mạch (kênh, gói); theo phương tiện truyền (có dây, không dây); theo mô hình ứng dụng (client-server, P2P). LAN: tốc độ cao, trễ nhỏ, phạm vi hẹp – dùng cho gia đình, tòa nhà; WAN: phạm vi rộng nhưng chi phí và trễ cao. Chuyển mạch kênh: đảm bảo tài nguyên, hợp thoại, nhưng lãng phí khi rỗi; chuyển mạch gói: tận dụng tốt băng thông, hợp dữ liệu bùng phát, nhưng có thể trễ, mất, sai thứ tự. Hình trục: rẻ, dễ đụng độ; hình sao: dễ quản trị, phụ thuộc thiết bị trung tâm; hình vòng: không đụng độ, một nút hỏng ảnh hưởng cả vòng; hình lưới: tin cậy cao, chi phí lớn.|src=derived
+note=Tài liệu nguồn không có đáp án; dàn ý trả lời do Claude soạn theo bài giảng chương 1.
+Q|c02|1|3|Điều khiển truy nhập đường truyền
+a. Phân tích và so sánh bản chất hai phương pháp đa truy cập TDMA và FDMA?
+b. Tại sao đa truy cập trong đường dây cáp đồng lại cần sử dụng phương pháp CSMA/CD và còn trong mạng không dây lại sử dụng CSMA/CA?
+c. Tại sao đa truy cập Slotted ALOHA có hiệu suất truyền thành công cao hơn ALOHA?
+ans=a. Cả hai chia tài nguyên thành kênh con cố định, không đụng độ nhưng lãng phí khi nút không có dữ liệu. TDMA chia theo khe thời gian: mỗi nút dùng toàn bộ băng tần trong khe của mình, cần đồng bộ thời gian. FDMA chia theo dải tần: các nút truyền đồng thời liên tục, mỗi nút chỉ có một phần băng tần, cần dải tần bảo vệ. b. Trên cáp đồng, nút vừa phát vừa nghe được nên phát hiện đụng độ rồi dừng ngay (CD) là hiệu quả. Trong mạng không dây, tín hiệu phát của chính mình lấn át tín hiệu thu và có hiện tượng nút ẩn, nên không phát hiện được đụng độ tin cậy; phải tránh trước bằng thời gian chờ, back-off, ACK và RTS/CTS (CA). c. Slotted ALOHA chỉ cho phát ở đầu khe nên khoảng thời gian dễ đụng độ giảm từ 2 lần xuống 1 lần thời gian phát khung: hiệu suất cực đại 1/e ≈ 37% so với 1/(2e) ≈ 18%.|src=derived
+note=Tài liệu nguồn không có đáp án.
+Q|c03|1|5|Kiểm soát tắc nghẽn TCP
+Giả sử trong một khoảng thời gian nào đó quan sát quá trình truyền dữ liệu giữa hai ứng dụng được điều khiển bởi giao thức TCP, ta thu được đồ thị điều khiển tắc nghẽn như hình (lượt gửi 6–25; cwnd: 31, 32, 33, 34, 1, 2, 4, 8, 16, 17, 18, 19, 20, 10, 11, 12, 13, 1, 2, 4). Hãy giải thích:
+a. Giai đoạn Slow start bắt đầu tại những lượt gửi nào?
+b. Đoạn nào biểu diễn giai đoạn tránh tắc nghẽn?
+c. Tại lượt gửi nào, phía gửi xảy ra timeout?
+ans=a. Lượt 10 và lượt 23 (cwnd = 1, sau đó tăng gấp đôi). b. Các đoạn cwnd tăng 1 mỗi lượt: lượt 6–9, 14–18 và 19–22. c. Timeout xảy ra ở lượt 9 và lượt 22 (lượt kế tiếp cwnd rơi về 1). Ở lượt 18 là 3 ACK trùng: cwnd giảm từ 20 xuống 10.|src=derived
+note=Tài liệu nguồn không có đáp án; số liệu đọc từ đồ thị.
+fig=1:0.25,0.32,0.8,0.64
+Q|c04|1|5|Tổng quan tầng giao vận
+Hãy phân tích và so sánh ưu nhược điểm của hai giao thức TCP và UDP?
+ans=TCP: hướng liên kết, tin cậy (đánh số, ACK, phát lại), đảm bảo thứ tự, kiểm soát luồng và tắc nghẽn; đổi lại tốn thời gian thiết lập, tiêu đề 20–60 byte, chậm hơn. Dùng cho Web, email, truyền file. UDP: không liên kết, tiêu đề 8 byte, gửi ngay, nhanh và đơn giản, hỗ trợ quảng bá; nhưng không đảm bảo tới đích, thứ tự, và không kiểm soát luồng/tắc nghẽn. Dùng cho DNS, DHCP, thoại, video thời gian thực.|src=derived
+note=Tài liệu nguồn không có đáp án.
+Q|c05|1|4|Tổng quan tầng mạng
+Tại một router của Internet có cấu trúc Input-Buffer với kích thước 3 đầu vào và 3 đầu ra, hãy nêu rõ các bước mà router cần thực hiện kèm vẽ hình minh hoạ khi một IP packet đến tại đầu vào số 1 và cần ra ở đầu ra số 3?
+ans=(1) Cổng vào 1 nhận tín hiệu, khôi phục khung, kiểm tra lỗi, bóc tiêu đề tầng liên kết. (2) Kiểm tra checksum tiêu đề IP, giảm TTL (TTL = 0 thì hủy và gửi ICMP). (3) Tra bảng chuyển tiếp theo longest prefix match → cổng ra 3. (4) Xếp gói vào hàng đợi đầu vào của cổng 1, chờ bộ lập lịch cấp phép qua kết cấu chuyển mạch 3×3; nếu gói ở đầu hàng đợi khác cũng cần cổng 3 thì phải chờ (có thể gây nghẽn đầu hàng – HOL blocking). (5) Chuyển gói qua kết cấu chuyển mạch tới cổng ra 3. (6) Cổng ra 3 phân mảnh nếu vượt MTU, đóng khung mới và phát lên đường truyền.|src=derived
+note=Tài liệu nguồn không có đáp án.
+Q|c06|1|3|Kiểm soát luồng và lỗi ARQ
+Các gói dữ liệu có độ dài n bytes được truyền qua một kênh truyền có lỗi với tốc độ truyền 4 kbps với thời gian trễ là 20 ms theo phương thức truyền Stop and Wait. Bản tin báo nhận có độ dài 1 byte. Để hiệu suất kênh truyền đạt được ít nhất là 50% thì độ dài của gói là bao nhiêu?
+ans=n ≥ 21 byte|src=key
+exp=$T_{data}=8n/4$ ms = 2n ms, $T_{ACK}$ = 2 ms, trễ hai chiều 40 ms: 2n/(2n + 2 + 40) ≥ 0,5 → n ≥ 21.
+note=Trùng với đáp án câu 5 của Đề số 1 (cn-exam-de1-final trang 1): "Để η ≥ 0.5 thì n≥21". Khác câu tự luận 20231 ở chỗ 20 ms là trễ một chiều.
+Q|c07|1|1|Kiến trúc phân tầng
+Một người sử dụng trình duyệt web để gửi yêu cầu truy cập vào trang web www.hust.edu.vn, hãy liệt kê các giao thức đã được sử dụng theo thứ tự của mô hình phân tầng OSI?
+ans=Ứng dụng: DNS (phân giải tên miền), HTTP/HTTPS; trình diễn/phiên: TLS nếu dùng HTTPS; giao vận: UDP (cho DNS), TCP (cho HTTP); mạng: IP (kèm ICMP khi có lỗi); liên kết dữ liệu: ARP để tìm địa chỉ MAC, Ethernet 802.3 hoặc Wi-Fi 802.11; vật lý: 1000BASE-T, sóng vô tuyến…|src=derived
+note=Tài liệu nguồn không có đáp án.
+Q|c08|2|1|Kiến trúc phân tầng
+Trình bày nguyên lý đóng gói dữ liệu trong kiến trúc phân tầng của mô hình TCP từ tầng (N=3, IP) xuống tầng (N=2, Ethernet IEEE 802.3). Nếu so sánh với mô hình OSI thì PDU(3), SDU(2), PCI(2), PDU(2) tương ứng với các trường nào của khung Ethernet IEEE 802.3?
+ans=Gói tin IP (PDU tầng 3) được chuyển nguyên vẹn xuống tầng 2 và trở thành SDU(2); tầng 2 thêm thông tin điều khiển PCI(2) để tạo PDU(2) = PCI(2) + SDU(2). Trong khung Ethernet: PDU(3) = SDU(2) = trường Data (46–1500 byte); PCI(2) = tiêu đề (địa chỉ MAC đích, MAC nguồn, Length/Type) và đuôi FCS/CRC; PDU(2) = toàn bộ khung Ethernet.|src=derived
+note=Tài liệu nguồn không có đáp án.
+Q|c09|2|1|Kiến trúc phân tầng
+So sánh hai mô hình phân lớp OSI và TCP/IP?
+ans=Giống: cùng phân tầng, tầng dưới cung cấp dịch vụ cho tầng trên, đều có tầng ứng dụng, giao vận, mạng. Khác: OSI có 7 tầng, là mô hình tham chiếu lý thuyết, tách rõ dịch vụ/giao diện/giao thức; TCP/IP có 4 (hoặc 5) tầng, là mô hình thực tế của Internet, giao thức có trước mô hình; tầng ứng dụng TCP/IP gộp ứng dụng, trình diễn và phiên của OSI; tầng truy nhập mạng gộp liên kết dữ liệu và vật lý.|src=derived
+note=Tài liệu nguồn không có đáp án.
+Q|c10|2|4|Phân mảnh IP
+Hãy trả lời các câu hỏi sau:
+a. Một mạng có địa chỉ IP là 202.91.1.128 /26. Mạng này có thể cung cấp tối đa bao nhiêu địa chỉ máy trạm?
+b. Một gói tin IP có kích thước phần dữ liệu (payload) là 1200 byte bị phân thành 3 mảnh có giá trị Fragment Offset lần lượt là 0, 69, 138. Phần dữ liệu trong các mảnh này có kích thước lần lượt là bao nhiêu byte?
+ans=a. 2^6 − 2 = 62 địa chỉ. b. 552, 552 và 96 byte.|src=derived
+exp=b. Offset tính theo đơn vị 8 byte: 69×8 = 552; (138 − 69)×8 = 552; 1200 − 1104 = 96.
+@doc cn-exam-gk20202
+Q|c01|1|1|Kiến trúc phân tầng
+Map following protocols, mechanisms to corresponding layers of TCP/IP model: CSMA, Manchester, Ethernet, HTTP, UDP, IP, ICMP, OSPF
+ans=CSMA: data link; Manchester: physical; Ethernet: data link (và physical); HTTP: application; UDP: transport; IP: network; ICMP: network; OSPF: network|src=derived
+note=Đề in "UCP", hiểu là UDP. Tài liệu nguồn không có đáp án.
+Q|c02|1|4|Địa chỉ IP
+Let's generate an IP address from your student ID by inserting a "dot" after each two digits. For example, if your student ID is 12345678 then the IP address is 12.34.56.78.
+a) What is IP address generated?
+b) If netmask of this IP address is 27, what is the address of the network this address belongs to? Explain how did you find it.
+ans=Với ví dụ trong đề: a) 12.34.56.78. b) 12.34.56.64/27.|src=derived
+exp=/27: khối 32 địa chỉ; 78 = 010|01110 → giữ 3 bit đầu 010|00000 = 64. Làm tương tự với mã số của mình: octet cuối chia lấy phần nguyên cho 32 rồi nhân 32.
+Q|c03|1|3|Kiểm soát luồng và lỗi ARQ
+Data packets of length L=100 bytes each are sent over a channel of 100kbps. The propagation delay from the source to the destination (or in the reversed direction) is 20ms. Data are transmitted using Sliding windows flow control mechanism.
+a) The channel utilization efficiency is defined as the ratio between time spent for transmitting data at the source and the channel occupation time. What is the channel utilization efficiency function? Explain how you arrive to this function.
+b) What should be the window size so that the channel utilization efficiency is 50%?
+ans=a) $\eta=\frac{W\,t_F}{t_F+2t_P}$ khi $W t_F< t_F+2t_P$, ngược lại $\eta=1$ (bỏ qua thời gian phát ACK). b) W = 3.|src=derived
+exp=$t_F$ = 800/100000 = 8 ms, $2t_P$ = 40 ms → η = 8W/48 = W/6 = 0,5 → W = 3.
+Q|c04|1|4|Chia mạng con
+An administrator is given a space of IP addresses corresponding to the network 192.168.4.0 /24, he has to form N subnetworks from this space. N = the last digit of your student number mod 5 + 2. Explain how to form subnetworks and: a. value of N. b. Network address of each subnet? The netmask for each subnet? c. The maximum number of hosts allowable in each subnetwork?
+ans=Với N = 3 (ví dụ trong đề): mượn 2 bit (2^2 = 4 ≥ 3) → mặt nạ /26 = 255.255.255.192; các mạng con 192.168.4.0, 192.168.4.64, 192.168.4.128 (dư 192.168.4.192); tối đa 2^6 − 2 = 62 máy mỗi mạng.|src=derived
+exp=Tổng quát: N = 2 → mượn 1 bit, /25, 126 máy; N = 3–4 → /26, 62 máy; N = 5–6 → 3 bit, /27, 30 máy.
+Q|c05|1,2|4|Định tuyến
+A company has three LANs for its three branches in Saigon, Da Nang and Hanoi, see figure. The three LANs are connected to each other by routers named Hanoi router, Saigon router and Danang router (Hanoi router nối Internet qua 4.7.10.10).
+a) Assign IP addresses and network masks for all interfaces (Hn/Sg/Dn-workstation Eth0; Eth0, Eth1, Eth2 của ba router). Interfaces of the same link should be assigned IP addresses belonging to the same subnetwork.
+b) What is the network address of Hanoi LAN? Saigon LAN? and Danang LAN?
+c) What should be the routing table of routers Hanoi, Saigon and Danang so that computers in all LAN can communicate with each other and with the Internet.
+ans=Một lời giải mẫu: a) chọn 3 mạng LAN 192.168.1.0/24 (Hanoi), 192.168.2.0/24 (Saigon), 192.168.3.0/24 (Danang), mỗi liên kết router–router dùng một mạng /30 riêng (vd 10.0.0.0/30, 10.0.0.4/30, 10.0.0.8/30); giao diện router phía LAN lấy .1, máy trạm lấy .10. b) Chính là ba địa chỉ mạng LAN đã chọn. c) Mỗi router: các mạng nối trực tiếp; một dòng tĩnh cho mỗi LAN xa qua địa chỉ next hop ở đầu kia liên kết; router không nối Internet đặt tuyến mặc định 0.0.0.0/0 trỏ về router nối Internet, còn router nối Internet đặt 0.0.0.0/0 qua next hop phía ISP.|src=derived
+note=Bài thiết kế mở, có nhiều đáp án đúng; tài liệu nguồn không có đáp án.
+fig=2:0,0.45,1,1
+Q|c06|2|5|UDP
+Why does UDP exist? Would it not have been enough to just let user processes encapsulate data directly in IP packets?
+ans=Không đủ. IP chỉ đưa gói tới đúng máy; UDP bổ sung số hiệu cổng để dồn/phân kênh tới đúng tiến trình, và checksum kiểm tra cả phần dữ liệu. UDP vẫn giữ được sự đơn giản, không liên kết, ít phụ phí cho các ứng dụng không cần độ tin cậy của TCP.|src=derived
+note=Tài liệu nguồn không có đáp án.
+@doc cn-exam-gk20211
+Q|c01|1|2|Mã hóa đường truyền và điều chế
+Vẽ biểu diễn của xung tín hiệu sinh ra khi sử dụng các phương pháp mã hóa NRZ-L và Manchester cho chuỗi bit: 00001010
+ans=Xem hình trong bài giải viết tay cn-exam-gk20211-giai trang 1. Manchester theo quy ước đáp án môn học: bit 0 = cao→thấp, bit 1 = thấp→cao ở giữa bit; NRZ-L: mỗi giá trị bit giữ một mức cố định suốt thời gian bit.|src=solution
+Q|c02|1|1|Kiến trúc phân tầng
+Ánh xạ các giao thức, chuẩn sau đây vào các tầng tương ứng của mô hình TCP/IP: ICMP, DNS, IP, CSMA, SSL, HTTP, TDMA, Aloha
+ans=ICMP: tầng mạng; DNS: tầng ứng dụng; IP: tầng mạng; CSMA: tầng liên kết dữ liệu; SSL: tầng giao vận (nằm giữa giao vận và ứng dụng); HTTP: tầng ứng dụng; TDMA: tầng liên kết dữ liệu; Aloha: tầng liên kết dữ liệu|src=solution
+Q|c03|1|4|Định tuyến
+Trong bảng định tuyến của một router có chứa các dòng với các địa chỉ mạng đích như dưới đây. Khi nhận được một gói tin IP có địa chỉ đích 67.125.90.13, router sẽ chuyển tiếp gói tin như thế nào? Giải thích
+
+| Network | Interface |
+|---|---|
+| 67.125.64.0 /19 | Eth0 |
+| 67.125.0.0 /17 | Eth1 |
+| 67.125.96.0 /19 | Eth2 |
+| 67.125.128.0 /17 | Eth3 |
+ans=Chuyển tiếp qua Eth0.|src=solution
+exp=67.125.90.13 thuộc 67.125.64.0/19 (64–95) và 67.125.0.0/17 (0–127); theo longest prefix match chọn /19 → Eth0.
+Q|c04|1|3|Kiểm soát luồng và lỗi ARQ
+Các gói dữ liệu có độ dài 100 bytes được truyền qua một kênh truyền với tốc độ truyền N (kbps) với thời gian trễ lan truyền theo một chiều từ nút gửi đến nút nhận hoặc ngược lại là 20 ms. Hỏi tổng thời gian truyền dữ liệu, tính đến khi nhận được báo nhận cuối cùng là bao lâu trong 2 trường hợp dưới đây. Giá trị N bằng 2 số cuối của Mã số sinh viên (ví dụ 20183345 thì N = 45 kbps).
+a) Stop and Wait. Bản tin báo nhận có độ dài 1 byte.
+b) Sliding window, kích thước cửa sổ bằng 8. Bản tin báo nhận có độ dài 1 byte.
+ans=Đề không cho tổng lượng dữ liệu. Bài giải trong nguồn (N = 45 kbps, tự chọn 10^5 gói) cho a) ≈ 5795,6 s; b) ≈ 1777,5 s.|src=solution
+exp=$t_F$ = 800/45000 = 17,78 ms, $t_{ACK}$ = 8/45000 = 0,178 ms. a) Mỗi gói mất 17,78 + 0,178 + 40 = 57,96 ms → k gói mất 57,96k ms. b) 8 $t_F$ = 142 ms > 57,96 ms nên bên gửi phát liên tục: T ≈ k×17,78 + 0,178 + 40 ms.
+note=Số gói 10^5 suy ra từ kết quả của bài giải viết tay.
+Q|c05|2|4|Chia mạng con
+Mạng có địa chỉ 10.10.1.0 /24 được chia thành N mạng con, với N = chữ số cuối trong mã số SV của bạn mod 4 + 2 (ví dụ 20183345 thì N = 5 mod 4 + 2 = 3). Hãy giải thích cách chia và tính toán cho biết: a. giá trị của N. b. Địa chỉ mạng của mỗi mạng con, mặt nạ của các mạng con? c. Số địa chỉ máy trạm có thể cấp phát trong mỗi mạng con là bao nhiêu?
+ans=Bài giải trong nguồn với N = 2: mượn 1 bit → mặt nạ /25 (255.255.255.128); hai mạng con 10.10.1.0 và 10.10.1.128; mỗi mạng 2^7 − 2 = 126 máy. Với N = 3 hoặc 4: /26, 62 máy; N = 5: /27, 30 máy.|src=solution
+Q|c06|2|4|Định tuyến
+Cho sơ đồ mạng như hình. Các router có địa chỉ các giao diện như sau: B có B1, B2; C có C1, C2; D có D1, D2, D3; X có 1 giao diện địa chỉ X. (B nối mạng 155.0.0.0/8, C nối mạng 133.133.0.0/16, D nối mạng 203.203.203.0/24; B1–C1, B2–D1, C2–D2, D3–X, X nối Internet.) Thiết lập bảng định tuyến trên các router B, C, D để các mạng nối với chúng có thể gửi dữ liệu cho nhau và gửi dữ liệu ra Internet.
+ans=Router B: 155.0.0.0/8 trực tiếp; 133.133.0.0/16 → C1; 203.203.203.0/24 → D1; 0.0.0.0/0 → D1. Router C: 133.133.0.0/16 trực tiếp; 155.0.0.0/8 → B1; 203.203.203.0/24 → D2; 0.0.0.0/0 → D2. Router D: 203.203.203.0/24 trực tiếp; 155.0.0.0/8 → B2; 133.133.0.0/16 → C2; 0.0.0.0/0 → X.|src=derived
+note=Cột sau mũi tên là next hop. Bài giải viết tay trong nguồn (cn-exam-gk20211-giai) chỉ trình bày bảng của router B; bảng của C và D do Claude suy ra.
+fig=2:0,0.35,1,0.75
+Q|c07|2|5|Kiểm soát tắc nghẽn TCP
+- Nêu dấu hiệu phát hiện tắc nghẽn của TCP
+- Nêu cách TCP xử lý tắc nghẽn tương ứng mỗi trường hợp
+ans=Dấu hiệu: hết thời gian chờ ACK (time-out) hoặc nhận 3 ACK trùng. Time-out: ssthresh = ½ cwnd, cwnd = 1 MSS, quay lại slow start. 3 ACK trùng: ssthresh = ½ cwnd, cwnd giảm xuống giá trị ngưỡng mới và chuyển sang congestion avoidance.|src=solution
+@doc cn-exam-de1-final
+Q|c08|1,2|4|Định tuyến
+(Đề số 1, câu 8) So sánh giao thức định tuyến dạng link-state và distance-vector (nêu 2 điểm khác nhau).
+ans=Nêu 2 trong số: (1) Link-state tính toán đường đi tập trung tại mỗi router; distance-vector tính toán phân tán tại nhiều router. (2) Link-state phải thu thập toàn bộ topo mạng trước khi tính đường đi; distance-vector mỗi nút chỉ biết kết nối với hàng xóm. (3) Link-state dùng giải thuật Dijkstra; distance-vector dùng Bellman-Ford.|src=key
+note=Tài liệu nguồn chỉ có đáp án; đề bài được dựng lại từ nội dung đáp án.
+Q|c10|2|6|DNS
+(Đề số 1, câu 10) a. Tên miền là gì? Phân giải tên miền là gì? b. Hoàn thành sơ đồ phân giải tên miền test.example.com, trong đó Server1 phân giải tương tác, Server2 phân giải đệ quy.
+ans=a. Tên miền là một chuỗi ký tự được sử dụng làm định danh tại tầng ứng dụng cho các nút mạng. Phân giải tên miền là hoạt động tìm kiếm các thông tin của một tên miền, điển hình là địa chỉ IP được ánh xạ từ tên miền đó. b. Client hỏi Server1 → Server1 trả về máy chủ ns1.example.com; Client hỏi Server2 → Server2 hỏi Server3, nhận địa chỉ 1.2.3.4 rồi trả lời Client.|src=key
+note=Tài liệu nguồn chỉ có đáp án; đề bài được dựng lại từ nội dung đáp án.
+fig=2:0.1,0.2,0.95,0.48
+Q|c11|2|4|NAT
+(Đề số 1, câu 11) a. NAT là gì? b. PAT là gì? PC (10.0.1.2) trong LAN 10.0.1.0/24 truy cập Web Server (1.2.3.4) qua router có e1 = 10.0.1.1, e2 = 2.2.2.2 dùng PAT; điền địa chỉ và số hiệu cổng trên các gói tin.
+ans=a. NAT là cơ chế chuyển đổi địa chỉ IP trên gói tin được gửi từ mạng cục bộ sang mạng công cộng và ngược lại. b. PAT chuyển đổi cả địa chỉ IP và số hiệu cổng ứng dụng. Đi, trong LAN: 10.0.1.2:10012 → 1.2.3.4:80 (hoặc 443); sau router: 2.2.2.2:(cổng bất kỳ > 1023) → 1.2.3.4:80 (443). Về, trước router: 1.2.3.4:80 (443) → 2.2.2.2:(cổng đó); trong LAN: 1.2.3.4:80 (443) → 10.0.1.2:10012.|src=key
+note=Tài liệu nguồn chỉ có đáp án; đề bài được dựng lại từ nội dung đáp án.
+fig=2:0.05,0.55,1,0.82
+Q|c12|2,3|5|Tổng quan tầng giao vận
+(Đề số 1, câu 12) Trình bày nhiệm vụ cơ bản của tầng giao vận và cách tầng giao vận thực hiện dồn kênh/phân kênh.
+ans=Tầng giao vận vận chuyển dữ liệu giữa các tiến trình ứng dụng chạy trên các máy: dồn kênh dữ liệu từ các ứng dụng khác nhau và nhờ tầng mạng truyền đi, phân kênh dữ liệu nhận được từ tầng mạng đến các ứng dụng khác nhau. Để làm việc này, tầng giao vận đánh địa chỉ cho các ứng dụng trên cùng một máy bằng số hiệu cổng; mọi dữ liệu gửi đi đều gắn số hiệu cổng nguồn và cổng đích. Gói tin UDP và TCP đều có trường source port và destination port.|src=key
+note=Tài liệu nguồn chỉ có đáp án; đề bài được dựng lại từ nội dung đáp án.
+=|cn-exam-20212:c06|1|5

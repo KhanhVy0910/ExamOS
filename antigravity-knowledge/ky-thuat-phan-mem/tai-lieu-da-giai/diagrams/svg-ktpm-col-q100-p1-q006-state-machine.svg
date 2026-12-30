@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 595 340" width="595" height="340">
+  <rect x="0" y="0" width="595" height="340" fill="#ffffff"/>
+  
+  <defs>
+    <style>
+      .title { font-family: "Segoe UI", Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #1e293b; }
+      .sub { font-family: "Segoe UI", Arial, sans-serif; font-size: 11px; fill: #475569; }
+      .label { font-family: "Segoe UI", Arial, sans-serif; font-size: 11.5px; fill: #0f172a; }
+      .label-b { font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #0f172a; }
+      .label-sm { font-family: "Segoe UI", Arial, sans-serif; font-size: 10px; fill: #1e293b; }
+      .stereo { font-family: "Segoe UI", Arial, sans-serif; font-size: 9.5px; font-style: italic; fill: #334155; }
+      .mult { font-family: "Segoe UI", Arial, sans-serif; font-size: 11px; font-weight: 600; fill: #0f172a; }
+      .annot { font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #b91c1c; }
+      .cls-box { fill: #f8fafc; stroke: #1e293b; stroke-width: 1.5; }
+      .cls-blue { fill: #e0f2fe; stroke: #0369a1; stroke-width: 1.5; }
+      .uc { fill: #f1f5f9; stroke: #334155; stroke-width: 1.4; }
+      .boundary { fill: #ffffff; stroke: #475569; stroke-width: 1.3; }
+      .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.2; rx: 6; }
+      .line { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+      .dashed { stroke: #334155; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+      .annot-line { stroke: #b91c1c; stroke-width: 1.6; stroke-dasharray: 6,4; fill: none; }
+    </style>
+    <marker id="arrow-open" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M1,1 L9,5 L1,9" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+    </marker>
+    <marker id="arrow-solid" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arrow-red" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,1 L8,4.5 L0,8 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="gen" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#1e293b" stroke-width="1.4"/>
+    </marker>
+    <marker id="agg-start" markerWidth="16" markerHeight="12" refX="1" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M1,6 L8,1 L15,6 L8,11 z" fill="#ffffff" stroke="#1e293b" stroke-width="1.4"/>
+    </marker>
+    <marker id="comp-start" markerWidth="16" markerHeight="12" refX="1" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M1,6 L8,1 L15,6 L8,11 z" fill="#1e293b" stroke="#1e293b" stroke-width="1.2"/>
+    </marker>
+    <marker id="agg-end" markerWidth="16" markerHeight="12" refX="15" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M1,6 L8,1 L15,6 L8,11 z" fill="#ffffff" stroke="#1e293b" stroke-width="1.4"/>
+    </marker>
+    <marker id="comp-end" markerWidth="16" markerHeight="12" refX="15" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M1,6 L8,1 L15,6 L8,11 z" fill="#1e293b" stroke="#1e293b" stroke-width="1.2"/>
+    </marker>
+  </defs>
+
+  <text x="290" y="24" text-anchor="middle" class="title">UML State Machine Diagram (Vòng đời cuộc gọi)</text>
+  <circle cx="230" cy="40" r="10" fill="#0f172a"/>
+  <line x1="230" y1="50" x2="230" y2="76" class="line" marker-end="url(#arrow-open)"/>
+  <line x1="230" y1="120" x2="230" y2="176" class="line" marker-end="url(#arrow-open)"/>
+  <text x="240" y="152" text-anchor="start" class="label-sm">dial</text>
+  <line x1="230" y1="220" x2="230" y2="276" class="line" marker-end="url(#arrow-open)"/>
+  <text x="240" y="252" text-anchor="start" class="label-sm">receiveCall</text>
+  <line x1="285" y1="299" x2="358" y2="299" class="line" marker-end="url(#arrow-open)"/>
+  <text x="322" y="315" text-anchor="middle" class="label-sm">chat</text>
+  <line x1="415" y1="278" x2="415" y2="222" class="line" marker-end="url(#arrow-open)"/>
+  <text x="425" y="252" text-anchor="start" class="label-sm">hangUp</text>
+  <line x1="415" y1="178" x2="415" y2="122" class="line" marker-end="url(#arrow-open)"/>
+  <circle cx="415" cy="108" r="11" fill="#ffffff" stroke="#0f172a" stroke-width="1.6"/>
+  <circle cx="415" cy="108" r="7" fill="#0f172a"/>
+  <rect x="175" y="78" width="110" height="42" rx="10" fill="#7dd3fc" stroke="#0f172a" stroke-width="1.4"/>
+  <text x="230" y="103" text-anchor="middle" class="label-b">Dialing</text>
+  <rect x="175" y="178" width="110" height="42" rx="10" fill="#7dd3fc" stroke="#0f172a" stroke-width="1.4"/>
+  <text x="230" y="203" text-anchor="middle" class="label-b">Calling</text>
+  <rect x="175" y="278" width="110" height="42" rx="10" fill="#7dd3fc" stroke="#0f172a" stroke-width="1.4"/>
+  <text x="230" y="303" text-anchor="middle" class="label-b">CallReceived</text>
+  <rect x="360" y="278" width="110" height="42" rx="10" fill="#7dd3fc" stroke="#0f172a" stroke-width="1.4"/>
+  <text x="415" y="303" text-anchor="middle" class="label-b">InTalk</text>
+  <rect x="360" y="178" width="110" height="42" rx="10" fill="#7dd3fc" stroke="#0f172a" stroke-width="1.4"/>
+  <text x="415" y="203" text-anchor="middle" class="label-b">CallTerminated</text>
+  <line x1="315" y1="40" x2="245" y2="40" class="annot-line" marker-end="url(#arrow-red)"/>
+  <text x="322" y="44" text-anchor="start" class="annot">Initial State</text>
+  <line x1="100" y1="99" x2="170" y2="99" class="annot-line" marker-end="url(#arrow-red)"/>
+  <text x="94" y="103" text-anchor="end" class="annot">State</text>
+  <line x1="120" y1="149" x2="222" y2="149" class="annot-line" marker-end="url(#arrow-red)"/>
+  <text x="114" y="153" text-anchor="end" class="annot">Transition</text>
+  <line x1="495" y1="108" x2="432" y2="108" class="annot-line" marker-end="url(#arrow-red)"/>
+  <text x="502" y="112" text-anchor="start" class="annot">Final State</text>
+</svg>

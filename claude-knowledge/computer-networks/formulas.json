@@ -1,0 +1,634 @@
+[
+ {
+  "id": "formula-cn-ch01-01",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "name": "Trễ truyền tin",
+  "latex": "d_{trans}=\\frac LR",
+  "conditions": "Tính cho một gói trên một liên kết",
+  "variables": [
+   "L: kích thước gói [bit]",
+   "R: băng thông [bps]"
+  ],
+  "example": "1000 byte trên 10 Mbps mất 0,8 ms",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     79
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-cn-ch01-02",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "name": "Trễ lan truyền",
+  "latex": "d_{prop}=\\frac ds",
+  "conditions": "Một liên kết; cáp thường lấy s ≈ 2·10^8 m/s",
+  "variables": [
+   "d: độ dài đường truyền",
+   "s: tốc độ lan truyền"
+  ],
+  "example": "1000 km mất 5 ms",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     79
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-cn-ch01-03",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "name": "Tổng trễ tại một nút",
+  "latex": "d_{nodal}=d_{proc}+d_{queue}+d_{trans}+d_{prop}",
+  "conditions": "Cộng qua từng nút trên đường đi",
+  "variables": [
+   "proc: xử lý",
+   "queue: hàng đợi",
+   "trans: truyền tin",
+   "prop: lan truyền"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     79,
+     80
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-cn-ch01-04",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "name": "Cường độ lưu lượng",
+  "latex": "\\rho=\\frac{La}R",
+  "conditions": "ρ gần 0: trễ hàng đợi nhỏ; ρ → 1: trễ rất lớn; ρ > 1: hàng đợi tràn, mất gói",
+  "variables": [
+   "a: tốc độ gói đến [gói/s]",
+   "L: kích thước gói",
+   "R: băng thông"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     81
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-cn-ch01-05",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "name": "Thông lượng qua nhiều liên kết",
+  "latex": "T=\\min(R_1,R_2,\\dots,R_n)",
+  "conditions": "Các liên kết nối tiếp, không chia sẻ với luồng khác",
+  "variables": [
+   "R_i: băng thông liên kết i"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     77
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-cn-ch01-06",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "name": "Xác suất đúng k trong n người dùng cùng truyền",
+  "latex": "P(k)=C_n^kp^k(1-p)^{n-k}",
+  "conditions": "Các người dùng độc lập, mỗi người hoạt động với xác suất p",
+  "variables": [
+   "n: số người dùng",
+   "p: xác suất hoạt động"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     67,
+     68
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-cn-ch01-07",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "name": "Tỉ lệ mất gói",
+  "latex": "\\frac{\\text{số gói mất}}{\\text{tổng số gói truyền}}",
+  "conditions": "Trong một khoảng quan sát",
+  "variables": [],
+  "example": null,
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     75
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-cn-ch02-01",
+  "subject": "computer-networks",
+  "chapter": 2,
+  "name": "Tốc độ dữ liệu và tốc độ tín hiệu",
+  "latex": "R=D\\cdot\\log_2M",
+  "conditions": "M là số trạng thái của mỗi đơn vị tín hiệu; mã NRZ có R = D, mã Manchester có R = D/2",
+  "variables": [
+   "R: tốc độ dữ liệu [bit/s]",
+   "D: tốc độ tín hiệu [baud]"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "cn-lec-ch02",
+    "pages": [
+     34
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-cn-ch02-02",
+  "subject": "computer-networks",
+  "chapter": 2,
+  "name": "Hiệu suất mã khối nB/mB",
+  "latex": "\\eta=\\frac nm",
+  "conditions": "Tỉ lệ bit dữ liệu trên bit truyền",
+  "variables": [
+   "n: số bit dữ liệu",
+   "m: số bit mã"
+  ],
+  "example": "4B/5B có hiệu suất 80%",
+  "refs": [
+   {
+    "doc": "cn-lec-ch02",
+    "pages": [
+     33
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-cn-ch03-01",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "name": "Tính CRC",
+  "latex": "R=(F\\cdot2^k)\\bmod P,\\quad T=F\\cdot2^k+R",
+  "conditions": "Phép chia modulo 2 (XOR không nhớ); k là bậc đa thức sinh",
+  "variables": [
+   "F: dữ liệu",
+   "P: chuỗi ứng với đa thức sinh",
+   "T: chuỗi truyền"
+  ],
+  "example": "F = 1010010001, G = x^4+x+1 cho R = 0101",
+  "refs": [
+   {
+    "doc": "cn-lec-ch03",
+    "pages": [
+     15,
+     16
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-cn-ch03-02",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "name": "Hiệu suất tối đa của ALOHA",
+  "latex": "\\eta_{pure}=\\frac1{2e}\\approx18{,}4\\%,\\quad\\eta_{slotted}=\\frac1e\\approx36{,}8\\%",
+  "conditions": "Nhiều nút, tải tối ưu",
+  "variables": [
+   "e: cơ số logarit tự nhiên"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "cn-lec-ch03",
+    "pages": [
+     29,
+     30
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-cn-ch03-03",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "name": "Kích thước khung tối thiểu của CSMA/CD",
+  "latex": "L_{min}=2\\cdot d_{prop}\\cdot R",
+  "conditions": "Điều kiện để phát hiện được đụng độ khi còn đang truyền; suy ra từ nguyên lý vừa truyền vừa nghe, slide không ghi công thức",
+  "variables": [
+   "d_prop: trễ lan truyền giữa hai nút xa nhất",
+   "R: băng thông"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "cn-lec-ch03",
+    "pages": [
+     31,
+     33
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-cn-ch04-01",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "name": "Số địa chỉ máy trạm của mạng /n",
+  "latex": "N=2^{32-n}-2",
+  "conditions": "IPv4; trừ địa chỉ mạng và địa chỉ quảng bá",
+  "variables": [
+   "n: số bit phần mạng"
+  ],
+  "example": "/27 có 30 địa chỉ",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     21
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-cn-ch04-02",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "name": "Chia mạng con",
+  "latex": "2^k\\ge S,\\quad n'=n+k",
+  "conditions": "Chia mạng /n thành S mạng con bằng nhau",
+  "variables": [
+   "k: số bit mượn",
+   "n': mặt nạ mới"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     27
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-cn-ch04-03",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "name": "Kích thước header IPv4",
+  "latex": "L_{header}=4\\cdot HLEN\\ \\text{byte}",
+  "conditions": "HLEN từ 5 đến 15, tức 20–60 byte",
+  "variables": [
+   "HLEN: giá trị trường Header length"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     32
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-cn-ch04-04",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "name": "Dữ liệu tối đa mỗi mảnh",
+  "latex": "D=8\\left\\lfloor\\frac{MTU-20}8\\right\\rfloor,\\quad \\text{offset}_i=\\frac{(i-1)D}8",
+  "conditions": "Header 20 byte không có tùy chọn; mảnh cuối mang phần còn lại",
+  "variables": [
+   "D: số byte dữ liệu",
+   "i: thứ tự mảnh từ 1"
+  ],
+  "example": "MTU 1500 cho D = 1480",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     38,
+     39
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-cn-ch04-05",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "name": "Phương trình Bellman–Ford",
+  "latex": "d_x(y)=\\min_v\\{c(x,v)+d_v(y)\\}",
+  "conditions": "v chạy qua mọi hàng xóm của x",
+  "variables": [
+   "c(x,v): chi phí tới hàng xóm",
+   "d_v(y): khoảng cách từ v tới y"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     93
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-cn-ch04-06",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "name": "Cập nhật trong Dijkstra",
+  "latex": "d[v]=\\min(d[v],\\ d[u]+c(u,v))",
+  "conditions": "Chi phí không âm; u vừa được đưa vào tập đã xét",
+  "variables": [
+   "d[v]: chi phí hiện thời từ nguồn tới v"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     107
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-cn-ch04-07",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "name": "Chi phí mặc định OSPF",
+  "latex": "cost=\\frac{100\\ \\text{Mbps}}{\\text{băng thông cổng}}",
+  "conditions": "Làm tròn, giá trị nhỏ nhất là 1; quản trị viên có thể đặt lại",
+  "variables": [],
+  "example": "Ethernet 10 Mbps có chi phí 10",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     112,
+     113
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-cn-ch05-01",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "name": "Hiệu năng stop-and-wait",
+  "latex": "U=\\frac{L/R}{RTT+L/R}",
+  "conditions": "Không lỗi, bỏ qua thời gian truyền ACK",
+  "variables": [
+   "L: kích thước gói [bit]",
+   "R: băng thông"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     27
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-cn-ch05-02",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "name": "Hiệu năng pipeline",
+  "latex": "U=\\frac{n\\cdot L/R}{RTT+L/R}",
+  "conditions": "n gói gửi liên tục, giá trị không vượt quá 1",
+  "variables": [
+   "n: số gói trong cửa sổ"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     29
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-cn-ch05-03",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "name": "Số báo nhận TCP",
+  "latex": "Ack\\#=Seq\\#+\\text{số byte dữ liệu}",
+  "conditions": "Segment nhận đúng thứ tự; SYN/FIN tính như 1 byte",
+  "variables": [
+   "Seq#: số hiệu byte đầu tiên"
+  ],
+  "example": "Seq = 92, 8 byte cho Ack = 100",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     42
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-cn-ch05-04",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "name": "Lượng dữ liệu gửi tối đa",
+  "latex": "W=\\min(Rwnd,Cwnd)",
+  "conditions": "Tổng dữ liệu đã gửi mà chưa được báo nhận",
+  "variables": [
+   "Rwnd: cửa sổ nhận",
+   "Cwnd: cửa sổ tắc nghẽn"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     63
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-cn-ch05-05",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "name": "Cửa sổ nhận",
+  "latex": "Rwnd=RcvBuffer-(LastByteRcvd-LastByteRead)",
+  "conditions": "Tính ở bên nhận",
+  "variables": [
+   "RcvBuffer: kích thước bộ đệm nhận"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     64
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-cn-ch05-06",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "name": "Ước lượng RTT",
+  "latex": "EstRTT_i=\\alpha\\,EstRTT_{i-1}+(1-\\alpha)\\,SampleRTT_{i-1}",
+  "conditions": "0 < α < 1, Jacobson đề nghị α = 0,875",
+  "variables": [
+   "SampleRTT: RTT đo được"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     56
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-cn-ch05-07",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "name": "Độ lệch và timeout",
+  "latex": "DevRTT_i=(1-\\beta)DevRTT_{i-1}+\\beta|SampleRTT_{i-1}-EstRTT_{i-1}|,\\quad Timeout_i=EstRTT_i+4\\,DevRTT_i",
+  "conditions": "β = 0,25",
+  "variables": [
+   "DevRTT: độ lệch RTT"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     57
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-cn-ch05-08",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "name": "Phản ứng khi tắc nghẽn",
+  "latex": "ssthresh=\\frac{Cwnd}2;\\quad Cwnd=\\begin{cases}1\\ MSS&\\text{timeout}\\\\ssthresh&\\text{3 ACK trùng}\\end{cases}",
+  "conditions": "Dùng Cwnd tại thời điểm xảy ra sự kiện",
+  "variables": [
+   "MSS: kích thước segment tối đa"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     69
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-cn-ch06-01",
+  "subject": "computer-networks",
+  "chapter": 6,
+  "name": "Thời gian tải trang HTTP/1.0",
+  "latex": "T=(n+1)\\left(2RTT+\\frac LR\\right)",
+  "conditions": "Tải tuần tự, trang có n đối tượng cùng kích thước L, bỏ qua thời gian xử lý; suy ra từ sơ đồ, slide không ghi công thức",
+  "variables": [
+   "n: số đối tượng nhúng",
+   "L: kích thước đối tượng",
+   "R: băng thông"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "cn-lec-ch06",
+    "pages": [
+     46
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-cn-ch06-02",
+  "subject": "computer-networks",
+  "chapter": 6,
+  "name": "Thời gian tải trang HTTP/1.1 không pipeline",
+  "latex": "T=RTT+(n+1)\\left(RTT+\\frac LR\\right)",
+  "conditions": "Một liên kết TCP, cùng giả thiết trên; suy ra từ sơ đồ, slide không ghi công thức",
+  "variables": [
+   "RTT đầu: bắt tay TCP"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "cn-lec-ch06",
+    "pages": [
+     47
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ }
+]

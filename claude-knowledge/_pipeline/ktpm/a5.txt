@@ -1,0 +1,93 @@
+376 D|180|B có liên kết riêng với Y và thừa hưởng từ A liên kết với X nên cần cả hai: X ∧ Y.|A: Thiếu liên kết trực tiếp với Y.|B: Thiếu tác nhân vai trò X.|C: Vế "chỉ X" bỏ mất liên kết trực tiếp với Y nên biểu thức sai.
+436 DEG|180|B có liên kết riêng với Y và thừa hưởng từ A liên kết với X; Y kế thừa X nên thay X được. Cần (X v Y) ^ Y, tức X ^ Y hoặc Y ^ Y.|A: Thiếu Y.|B: Thừa một tác nhân.|C: Thiếu Y.|F: Vế "chỉ X" thiếu Y.|H: Thiếu Y.|I: Cho phép X ^ X, thiếu Y.|J: Thiếu tác nhân cho vai trò X.
+446 D|145-146|Yêu cầu phi chức năng là các ràng buộc mà hệ thống phải tuân theo khi cung cấp dịch vụ.|A: Yêu cầu của người dùng gồm cả chức năng lẫn phi chức năng.|B: Nhu cầu không phải là ràng buộc.|C: Dịch vụ hệ thống cung cấp là yêu cầu chức năng.
+651 CD|303|Theo khóa LMS, hai hình thức là tu sửa và thích hợp. Lưu ý: giáo trình liệt kê đủ bốn hình thức gồm tu sửa, thích nghi, cải tiến và phòng ngừa, nên khóa này có vẻ thiếu.|A: Khóa LMS không chọn, nhưng giáo trình vẫn xếp đây là một hình thức bảo trì.|B: Khóa LMS không chọn, nhưng giáo trình vẫn xếp đây là một hình thức bảo trì.
+652 ABCD|298-302|Quản lý kiểm thử gồm lập kế hoạch và rủi ro, chọn chiến lược, phân công và đào tạo, đánh giá và báo cáo.
+653 ABD|290-292|Ba câu lệnh return nằm ở node 3, 5 và 6.|C: Node 2 là điều kiện, không trả về kết quả.
+654 CD|290-292|Node 2 kiểm tra điểm tổng kết < 4, node 4 kiểm tra qt < 3 hoặc ck < 3.|A: Node 1 chỉ nhận dữ liệu đầu vào.|B: Node 3 là câu lệnh return false.
+655 D|293-296|Bốn phương pháp hộp đen: phân lớp tương đương, giá trị biên, bảng quyết định, kiểm thử trạng thái.|A: "Phân tích giá trị của biến" không phải tên phương pháp; thiếu phân lớp tương đương.|B: Dùng tên không đúng cho hai phương pháp.|C: "Kiểm thử hoạt động" không phải phương pháp hộp đen.
+656 A|284-288|Xét miền dữ liệu đầu vào là việc của kiểm thử hộp đen.|B: Đây là bao phủ lệnh.|C: Đây là bao phủ nhánh.|D: Đây là bao phủ đường dẫn.
+657 D|146,191-193|Khả chuyển và bảo trì là chất lượng bên trong mà người phát triển quan tâm.|A: Đúng nhưng chưa đủ.|B: Đúng nhưng chưa đủ.|C: Sẵn có là quan điểm người dùng.
+658 C|-gt|Theo bài đã chấm, tỉ lệ là 35%. Con số này thay đổi theo tài liệu nên chỉ dùng cho câu này.|A: Khác tỉ lệ bài đã chấm.|B: Khác tỉ lệ bài đã chấm.|D: Khác tỉ lệ bài đã chấm.
+659 A|282-283|Mọi ca đều đạt chỉ nói rằng bộ kiểm thử này không phát hiện được lỗi.|B: Một ca thất bại có thể do nhiều lỗi.|C: Có thể còn lỗi chưa được kiểm tới.|D: Kiểm thử không chứng minh được phần mềm hết lỗi.
+660 ACD|302-304|Bảo trì cần hiểu chức năng, đặc tả, điều kiện kiểm thử và mã nguồn hiện có.|B: Đối tượng người dùng không phải là hiểu về phần mềm.
+661 ABCD|298-302|Theo khóa LMS, cả bốn việc đều thuộc khâu chuẩn bị: phân tích yêu cầu, thiết kế ca, dựng môi trường, ghi nhật ký.
+662 BCD|299|Giáo trình nêu ba việc: mục tiêu và tiêu chí chất lượng, thủ tục kiểm thử, nguồn lực.|A: Kết quả cần đạt của phần mềm thuộc quản lý yêu cầu.
+663 D|303|Làm hệ thống tốt hơn, nhanh hơn là bảo trì hoàn chỉnh (cải tiến).|A: Thích nghi là đổi theo môi trường.|B: Phòng tránh là chuẩn bị cho thay đổi tương lai.|C: Sửa lỗi là khắc phục khiếm khuyết.
+664 B|282-283|Đạt nghĩa là kết quả thực tế trùng kết quả mong đợi, tức ca này không phát hiện lỗi.|A: Vẫn khẳng định được là ca này đạt.|C: Có thể còn lỗi ở trường hợp khác.|D: Kiểm thử thành công là kiểm thử tìm ra lỗi.
+665 D|281-282|Kiểm thử chấp nhận do người dùng cuối làm để xác nhận đáp ứng nhu cầu.|A: Nhóm kiểm thử lo kiểm thử hệ thống.|B: Kỹ sư hệ thống không đại diện người dùng.|C: Người phát triển lo kiểm thử đơn vị.
+666 D|281-282|Kiểm thử beta do khách hàng làm tại môi trường thật của họ; kiểm thử alpha làm ở phía nhà phát triển.|A: Hộp trắng là kỹ thuật dựa trên mã.|B: Hồi quy là kiểm lại sau khi thay đổi.|C: Hộp xám kết hợp hộp đen và hộp trắng.
+668 D|283-284|Hộp trắng thiết kế ca kiểm thử từ cấu trúc bên trong của chương trình.|A: Đây là hộp đen.|B: Hộp trắng chủ yếu do lập trình viên làm.|C: Đây là hộp đen.
+669 A|283-284|Kiểm thử dựa trên mã nguồn là kiểm thử hộp trắng.|B: Kiểm thử đơn vị là một mức kiểm thử, không phải kỹ thuật.|C: Hộp đen không xem mã.|D: Hồi quy là kiểm lại sau khi thay đổi.
+670 D|286-287|Yêu cầu về nhánh rẽ thuộc bao phủ nhánh, không phải bao phủ lệnh.|A: Là yêu cầu của bao phủ lệnh.|B: Là việc cần làm khi bao phủ lệnh.|C: Là yêu cầu của bao phủ lệnh.
+671 A|293-294|Các lớp được chia từ miền dữ liệu đầu vào và đầu ra.|B: Khóa không chọn: đây là hệ quả, không phải căn cứ của kỹ thuật.|C: Không phải lúc nào cũng xác định được lớp.|D: Ngược lại: mọi điểm trong một lớp phải cho hành vi như nhau.
+672 C|293-294|Bước chính là xác định các lớp tương đương từ đầu vào và đầu ra.|A: Phải lấy giá trị đại diện của từng lớp, không phải giá trị bất kỳ.|B: Khóa không chọn: tính hợp lệ được xét khi chia lớp, không phải một bước riêng.|D: Các lớp không giao nhau.
+673 A|286-287|Bao phủ lệnh có mục tiêu bảo đảm mỗi câu lệnh được thực thi ít nhất một lần, nên kiểm chứng được mọi câu lệnh.|B: Hạn chế của kỹ thuật này là không xét hết nhánh và đường đi, không phải bỏ sót câu lệnh.
+674 B|293|Hộp đen lấy đặc tả yêu cầu làm căn cứ.|A: Từ dưới lên là cách tích hợp.|C: Hộp trắng dựa trên mã.|D: Từ trên xuống là cách tích hợp.
+675 C|282-284|Đơn vị nhỏ, lập trình viên có mã nên thường dùng hộp trắng.|A: Tích hợp là mức kiểm thử khác.|B: Hộp đen thường dùng ở mức hệ thống, chấp nhận.|D: Hồi quy là kiểm lại sau khi thay đổi.
+676 C|293|Hộp đen lấy đặc tả yêu cầu làm căn cứ.|A: Hồi quy là chạy lại ca cũ.|B: Chấp nhận là một mức, không phải kỹ thuật.|D: Hộp trắng dựa trên mã.
+677 D|39-40|Nguyên mẫu giúp làm rõ yêu cầu để viết đặc tả, thử sớm và giảm chi phí sửa lỗi.|A: Đúng nhưng chưa đủ.|B: Đúng nhưng chưa đủ.|C: Đúng nhưng chưa đủ.
+678 D|282-283|Giáo trình: lỗi là sự khác biệt giữa sản phẩm với các yêu cầu đặt ra.|A: Mong muốn ngoài yêu cầu không phải lỗi.|B: Lỗi còn gồm cả phi chức năng.|C: Ai cũng có thể phát hiện lỗi.
+679 D|281-282|Mỗi pha phát triển ứng với một mức kiểm thử.|A: Chỉ nói một nhánh của chữ V.|B: Thiếu thiết kế, lập trình.|C: Đúng tinh thần nhưng không nêu được sự tương ứng từng pha.
+680 A|280-281|Mật độ lỗi là số lỗi trên kích thước sản phẩm, đo chất lượng sản phẩm cuối.|B: Dự án đo bằng chi phí, tiến độ.|C: Quá trình đo bằng hiệu quả loại bỏ lỗi.|D: Bảo trì đo bằng thời gian sửa, số yêu cầu tồn.
+681 D|281|Validation kiểm tra sản phẩm có thỏa mãn yêu cầu của khách hàng không, bằng cách chạy sản phẩm.|A: Đảm bảo chất lượng là hoạt động bao trùm cả quy trình.|B: Quản lý chất lượng rộng hơn.|C: Verification xét sản phẩm có làm đúng đặc tả không, chủ yếu là xem xét tĩnh.
+682 D|281|Theo giáo trình, verification xét hệ thống có được xây dựng đúng không (built right).|A: Validation xét có xây đúng thứ khách hàng cần không.|B: Đảm bảo chất lượng rộng hơn.|C: Quản lý chất lượng rộng hơn.
+683 ABD|302|Giáo trình: sửa đổi phần mềm đã phát triển để chỉnh lỗi, cải thiện hiệu năng, thích ứng môi trường.|C: Khóa không chọn: yêu cầu mới của khách hàng không nằm trong định nghĩa của giáo trình.
+684 B|281-282|Mô hình chữ V đánh giá từ cả góc nhìn người phát triển lẫn người dùng, không chỉ người dùng cuối.|A: Đúng: đây là validation.|C: Đúng: đây là định nghĩa của mô hình.|D: Đúng: đây là verification.
+685 D|282-284|Kiểm thử chỉ tìm ra lỗi, không khẳng định được phần mềm hết lỗi.|A: Đúng: có hai kỹ thuật cơ bản.|B: Đúng: cả hai đều phải chạy chương trình.|C: Đúng: ca kiểm thử nhằm phát hiện nhiều lỗi.
+686 D|282-283|Sai vì ca kiểm thử gồm đầu vào và kết quả mong đợi, không phải kết quả lúc chạy.|A: Đúng theo giáo trình.|B: Đúng theo giáo trình.|C: Đúng theo giáo trình.
+687 D|284,293|Phân vùng tương đương là kỹ thuật hộp đen.|A: Thuộc luồng dữ liệu của hộp trắng.|B: Thuộc luồng điều khiển của hộp trắng.|C: Thuộc luồng dữ liệu của hộp trắng.
+688 B|283-284|Sai vì hộp trắng cần hiểu mã nên người dùng không tham gia.|A: Đúng: dùng được khi tích hợp.|C: Đúng: do lập trình viên hoặc kiểm thử viên làm.|D: Đúng: hợp với kiểm thử đơn vị.
+689 B|286-288|Sai vì có nhánh không có dữ liệu nào đi tới được do điều kiện mâu thuẫn.|A: Đúng: có thể không tìm được dữ liệu.|C: Đúng: đi hết nhánh thì qua hết lệnh.|D: Đúng: bao phủ nhánh mạnh hơn bao phủ lệnh.
+690 B|293|Sai vì hộp đen không dựa vào cấu trúc bên trong.|A: Đúng: dựa trên yêu cầu và chức năng.|C: Đúng: do kiểm thử viên làm.|D: Đúng: hộp đen không cho biết lỗi nằm ở đâu.
+691 BD|298-299,302|Giáo trình: đây là quy trình có hệ thống, xác định sản phẩm có đạt yêu cầu theo đặc tả ban đầu không.|A: Quy trình không phụ thuộc yêu cầu riêng của từng khách hàng.|C: Phối hợp với khách hàng không phải định nghĩa.
+692 ACD|303-304|Bảo trì phòng ngừa tính tới thay đổi tương lai, cần hiểu bên trong chương trình để thiết kế và lập trình lại.|B: Đây là bảo trì tu sửa.
+693 C|282-283|Sai vì kiểm thử nhằm tìm lỗi, không chứng minh được là không có lỗi.|A: Đúng: bộ dữ liệu nên gọn.|B: Đúng: phải có chọn lọc.|D: Đúng: cần khả năng tìm ra lỗi cao.
+694 C|293|Hộp đen kiểm tra chức năng qua đầu vào và đầu ra.|A: Chấp nhận là một mức kiểm thử.|B: Hệ thống là một mức kiểm thử.|D: Hộp trắng kiểm tra cấu trúc.
+695 D|283-284|Hộp trắng kiểm tra cấu trúc và giải thuật bên trong.|A: Dưới lên là cách tích hợp.|B: Hộp đen không xem bên trong.|C: Tích hợp là một mức kiểm thử.
+696 C|302-304|Bảo trì cũng đi qua phân tích, thiết kế, lập trình, kiểm thử như khi phát triển.|A: Bỏ qua việc hiểu và phân tích.|B: Bỏ qua kiểm thử.|D: Không phải lúc nào cũng phải thiết kế lại.
+697 ABD|298-302|Quy trình gồm quản lý kiểm thử, chuẩn bị và lập kế hoạch, thực thi.|C: Đánh giá kết quả là việc con nằm trong quản lý và thực thi kiểm thử.
+698 BCD|302-304|Bảo trì phải cập nhật tài liệu, kiểm thử tích hợp và chạy lại các ca kiểm thử cũ.|A: Môi trường có thể đã thay đổi nên không thể chỉ dùng môi trường cũ.
+699 ABCD|300|Giáo trình nêu cả bốn: làm việc trên cùng mã nguồn, phiên bản cơ sở ổn định, truy ra phiên bản có lỗi, hỗ trợ kiểm thử tự động.
+700 ABD|300-301|Mã thống nhất giúp bảo trì dễ hơn, phát hiện lỗi sớm, và chia sẻ tri thức giữa các thành viên.|C: Mục tiêu là làm việc chung trên mã thống nhất, không phải độc lập.
+701 ABCD|299-300|Giáo trình nêu đủ: xác định chức năng, hạn chế và ngoại lệ, nắm vấn đề dự án, cung cấp cơ sở ước tính.
+702 D|287-288|Bao phủ nhánh yêu cầu mỗi điểm quyết định đều đi qua cả hai hướng.|A: Phải xét cả đúng lẫn sai.|B: Đây chỉ là bao phủ lệnh.|C: Xác định đầu ra không phải mục đích.
+703 C|290-292|qt = 4, ck = 8: 4×0,3 + 8×0,7 = 6,8 ≥ 4 và cả hai điểm ≥ 3 nên trả về true.|A: qt = 2 < 3 nên trả về false.|B: Có một đáp án đúng.|D: 1×0,3 + 5×0,7 = 3,8 < 4 nên trả về false.
+704 B|290-292|qt = 1, ck = 5: 1×0,3 + 5×0,7 = 3,8 < 4 nên điều kiện đúng và trả về false.|A: Có một đáp án đúng.|C: 4×0,3 + 8×0,7 = 6,8 nên điều kiện sai.|D: 2×0,3 + 8×0,7 = 6,2 nên điều kiện sai.
+705 A|290-292|qt = 2, ck = 8: tổng 6,2 ≥ 4 nên từ node 2 sang 4; qt < 3 nên sang node 5, trả về false.|B: Có dữ liệu đi được đường này.|C: Tổng 3,8 < 4 nên đi 1-2-3.|D: Đi 1-2-4-6 và trả về true.
+706 ABD|282-284|Giáo trình lưu ý: tính dễ kiểm thử phụ thuộc cấu trúc, phải thiết kế trước kết quả, và chạy lại ca cũ khi có thay đổi.|C: Môi trường phát triển không nằm trong các lưu ý này.
+707 A|281|IEEE nói về yêu cầu đặt ra và mong đợi của khách hàng hoặc người dùng, không nói yêu cầu của người phát triển.|B: Có trong định nghĩa.|C: Có trong định nghĩa.|D: Có trong định nghĩa.
+708 C|282-284|Dữ liệu kiểm thử nhằm tìm lỗi, đủ bao quát và tốn ít công sức nhất.|A: Đúng nhưng chưa đủ.|B: Đúng nhưng chưa đủ.|D: Đúng nhưng chưa đủ.
+709 B|-gt|Độ ưu tiên cho biết lỗi nào phải sửa trước.|A: Mức nghiêm trọng cho biết lỗi ảnh hưởng nặng tới đâu, không quyết định thứ tự sửa.|C: Khả năng sửa được không nói lên thứ tự.|D: Theo vết là liên hệ lỗi với yêu cầu, mã nguồn.
+711 D|28-30|Thẩm định (kiểm định) xét lại sản phẩm so với yêu cầu, nên theo bài đã chấm là làm sau mọi giai đoạn phát triển.|A: Chỉ sau đặc tả thì chưa có sản phẩm.|B: Bỏ sót giai đoạn đặc tả.|C: Thiếu chữ "tất cả" nên không khẳng định đã xong mọi giai đoạn.
+712 B|284-292|Vẽ đồ thị, xác định đường đi, chọn dữ liệu cho từng đường, rồi mới lập test case.|A: Bước cuối của bài toán là xác định test case, chưa phải thực hiện.|C: Không thể thiết kế test case trước khi có đồ thị.|D: Không thể thiết kế test case trước khi xác định đường đi.
+713 B|293-297|Xác định dữ liệu và miền giá trị, chia lớp, lấy giá trị đại diện, rồi lập test case.|A: Bỏ qua bước chia lớp.|C: Chia lớp trước khi biết dữ liệu đầu vào là ngược.|D: Thiết kế test case trước khi chia lớp là ngược.
+714 ABD|302|Giáo trình nêu: thực thi ca kiểm thử, phân tích kết quả, thu thập kết quả và ghi lại lỗi.|C: Thiết kế ca kiểm thử thuộc pha chuẩn bị.
+715 D|282-283|Kiểm thử hồi quy chạy lại sau thay đổi để chắc phần cũ không hỏng.|A: Kiểm thử hệ thống là một mức, không gắn với thay đổi.|B: Tích hợp kiểm tra việc ghép module.|C: Retesting chỉ kiểm lại đúng lỗi vừa sửa.
+716 B|281-282|Đi từ đơn vị nhỏ nhất, tới ghép nối, rồi cả hệ thống.|A: Không thể bắt đầu bằng cả hệ thống.|C: Ngược thứ tự.|D: Phải tích hợp xong mới kiểm thử hệ thống.
+717 C|284-288|Bao phủ mọi đường dẫn kéo theo bao phủ nhánh và bao phủ lệnh.|A: Có câu lệnh không bao giờ tới được.|B: Bao phủ nhánh và lệnh yếu hơn nên không thay được bao phủ đường dẫn.|D: Khóa không chọn, dù nhiều tài liệu vẫn gọi bao phủ nhánh là bao phủ quyết định.
+718 B|63-66|Lập kế hoạch, đảm bảo chất lượng và kiểm soát phạm vi đều là việc của quản trị dự án.|A: Thuộc quản trị dự án.|C: Thuộc quản trị dự án.|D: Thuộc quản trị dự án.
+719 A|302|Bảo trì là sửa đổi và phát triển tiếp hệ thống đã bàn giao.|B: Đây là thiết kế.|C: Đây là lập trình.|D: Đây là kiểm định.
+720 D|282|Kiểm định xét lại giải pháp có đúng yêu cầu ban đầu không.|A: Đây là đặc tả.|B: Đây là thiết kế.|C: Đây là lập trình.
+721 D|36-42|Các mô hình lặp cho phép quay lại mọi giai đoạn.|A: Đúng nhưng chưa đủ.|B: Đúng nhưng chưa đủ.|C: Đúng nhưng chưa đủ.
+722 D|28-30,147|Đặc tả là hiểu vấn đề và ghi lại yêu cầu của người dùng.|A: Đây là thiết kế.|B: Đây là lập trình.|C: Đây là kiểm định.
+723 C|39-40|Lỗi phát hiện sớm sửa rẻ hơn nhiều so với lúc đã hoàn thành.|A: Phần mềm nào cũng cần bảo trì.|B: Chấp nhận nguyên mẫu không bảo đảm sản phẩm hết lỗi.|D: Nguyên mẫu không phải tài liệu đào tạo.
+724 A|281-282|Kiểm thử tích hợp tìm lỗi ở chỗ các module trao đổi với nhau.|B: Đây là một mức kiểm thử, không phải kỹ thuật.|C: Đây là kiểm thử đơn vị.|D: Từng module đã được kiểm ở mức đơn vị.
+725 ABCD|298-302|Kiểm thử là nền tảng của đảm bảo chất lượng, làm ở nhiều mức, nhiều pha và cho cả khía cạnh phi chức năng.
+726 ACD/|296-297|Miền được chia bởi các đường biên: điểm Toán 70 và 100, điểm Lý 70 và 100, điểm trung bình 80. Khóa nguồn chấp nhận từng đáp án riêng; cả ba phát biểu đều là đường biên.|B: Có đáp án đúng.
+727 A|296-297|Chỉ miền 3 thỏa cả ba điều kiện nên sáu miền còn lại đều không đạt.|B: Thiếu miền 7 (Toán < 70).|C: Thiếu miền 2, 4, 7.|D: Thiếu miền 2 và 7.
+728 B|296-297|Miền 3 có Toán ≥ 70, Lý ≥ 70 và nằm trên đường trung bình 80.|A: Miền 4 có trung bình dưới 80.|C: Miền 2 có Lý < 70, miền 7 có Toán < 70.|D: Có đáp án đúng.
+729 ABCD|296-297|<80, 50>: Lý < 70 nên false. <75, 75>: trung bình 75 < 80 nên false. <86, 86>: thỏa cả ba nên true. <96, 66>: Lý < 70 nên false.
+730 B|146,191-193|Kiểm tra được là chất lượng bên trong mà kỹ sư quan tâm.|A: Sẵn sàng là quan điểm người dùng.|C: Sử dụng được là quan điểm người dùng.|D: Bài chấm không chọn; linh hoạt được xếp theo quan điểm người dùng.
+731 B|283|Giáo trình không nêu việc chọn kỹ thuật là khó khăn.|A: Là khó khăn được giáo trình nêu.|C: Là khó khăn được giáo trình nêu.|D: Là khó khăn được giáo trình nêu.
+732 A|293-296|Hộp đen không xét kiến trúc chương trình nên đây không phải nhược điểm của nó.|B: Là nhược điểm.|C: Là nhược điểm.|D: Là nhược điểm.
+733 B|15-20|Kỹ nghệ phần mềm nhằm đáp ứng nhu cầu tăng mà vẫn giữ được ngân sách. Đáp án theo bài đã chấm.|A: Chất lượng chỉ là một mặt.|C: Tiến độ chỉ là một mặt.|D: Độ tin cậy chỉ là một mặt.
+734 C|281-282|Kiểm thử tích hợp xác nhận giao diện giữa các module hoạt động đúng.|A: Đây là kiểm thử hệ thống.|B: Đây là kiểm thử hiệu năng.|D: Đây là kiểm tra cấu hình thiết bị.
+735 A|282-284|Thiết kế ca trước rồi mới chọn dữ liệu đáp ứng yêu cầu của ca.|B: Dữ liệu chưa xử lý vẫn dùng được để thử.|C: Ngược: dữ liệu phụ thuộc vào ca kiểm thử.|D: Không thể chuẩn bị hết dữ liệu thực tế.
+736 A|281-282|Các mức kiểm thử là đơn vị, tích hợp, hệ thống và xác nhận.|B: Kiểm thử cấu trúc là kỹ thuật, không phải mức.|C: Hồi quy là loại kiểm thử làm ở mọi mức.|D: Vận hành không nằm trong bốn mức này.
+737 ACD|280,298-299|Khó khăn chính: đặc tả thiếu nhất quán, quan điểm chất lượng khác nhau, tiêu chí bảo trì và tái sử dụng mâu thuẫn với tính hiệu quả (câu trong nguồn bị cụt chữ).|B: Khóa không chọn: đây là lỗi thực hiện, không phải vấn đề mấu chốt của chất lượng.
+738 ABCD|298-301|Giáo trình nêu cả quản lý dự án, yêu cầu, cấu hình và mã nguồn.
+739 A|280|Giáo trình xét chất lượng theo góc nhìn người dùng, sản xuất, sản phẩm và kinh tế.|B: Kỹ năng không phải góc nhìn về chất lượng.|C: Tiềm năng, người phân tích không phải góc nhìn về chất lượng.|D: Chỉ liệt kê các vai trò con người.
+740 ABD|302-304|Bảo trì phải cập nhật tài liệu, tu sửa cần lập trình và kiểm thử, thêm chức năng thì cần cả thiết kế.|C: Các thành phần phụ thuộc nhau nên không bảo trì độc lập được.
+741 C|284-285|Đồ thị luồng điều khiển thể hiện các đường đi từ đầu đến cuối chương trình.|A: Đây là biểu đồ cấu trúc.|B: Nó không mô tả cấu trúc dữ liệu.|D: Đây là luồng dữ liệu.
+742 BCD|293-296|Mỗi lớp chỉ cần một đại diện nên ít ca hơn mà vẫn xét được mọi miền.|A: Khóa không chọn: phải lấy giá trị đại diện của lớp, không phải bất kỳ.

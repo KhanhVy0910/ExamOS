@@ -1,0 +1,335 @@
+527 07 exam20211-003 [HÌNH exam20211-scan-p004] ?
+Phát biểu nào sau đây là đúng về biểu đồ lớp trong UML?
+ A Mỗi thuộc tính của lớp đều phải có kiểu giá trị
+ B Mọi lớp đều cần phải có các thuộc tính và các phương thức
+ C Các phương thức có thể có tham số và kiểu giá trị trả về
+ D Một lớp có thể là lớp trừu tượng nhưng không có một phương thức trừu tượng nào
+ E Mỗi lớp trong biểu đồ lớp đều có một phần mô tả thông tin chung về class, vai trò và trách nhiệm
+#528 07 maianh-p2-013 ≈527 ?
+   - A=Mọi lớp đều cầ B=Mỗi lớp trong  C=Mỗi thuộc tính D=Các phương thứ E=Một lớp có thể
+#529 07 exam20211-007 [HÌNH exam20211-scan-p008] ?
+Phát biểu nào sau đây là đúng về quan hệ composition giữa hai lớp A và B?
+ A Nhiều thể hiện của lớp B có thể liên kết với cùng một thể hiện của lớp C
+ B Thể hiện của lớp B cũng là thể hiện của lớp A
+ C Một thể hiện của lớp C có thể không liên kết với bất kỳ thể hiện nào của lớp B
+ D Một thể hiện của lớp A liên kết với * thể hiện của lớp C
+#530 07 maianh-p2-016 [HÌNH maianh-gf-p025-01] ?
+Phát biểu nào sau đây là đúng về quan hệ composition giữa hai lớp A và B
+ A Quan hệ composition là một kiểu đặc biệt của association, là phiên bản nhiều ràng buộc hơn của quan hệ kết tập aggregation
+ B A là một phần của B
+ C B là một phần của A
+ D Nếu thể hiện của A bị xoá thì thể hiện của B liên kết với A thông qua quan hệ composition cũng bị xoá theo
+ E Nếu thể hiện của A bị xoá thì các thể hiện của B liên kết với A thông qua quan hệ composition không bị ảnh hưởng
+ F Các composite object (thể hiện của các lớp composite, có quan hệ composition với các lớp khác) giúp tạo ra một cấu trúc cây
+ G Quan hệ composition của A và B có thể được cài đặt trong mã nguồn bằng các phương thức của A có tham số tham chiếu tới B
+#531 07 maianh-p2-014 [HÌNH maianh-gf-p023-01] ?
+Phát biểu nào sau đây là đúng với biểu đồ lớp dưới đây?
+ A Hai thể hiện của lớp D liên kết với 0 hoặc nhiều thể hiện của lớp A
+ B Mỗi thể hiện của lớp B sẽ liên kết với chính xác 2 thể hiện của lớp D
+ C Không có thể hiện trực tiếp từ lớp A
+ D Nhiều thể hiện của lớp C có thể liên kết với 1 thể hiện của lớp D
+ E Lớp B và lớp C có thể có nhiều thuộc tính giống nhau
+#532 07 exam20211-001 [HÌNH exam20211-scan-p001,exam20211-scan-p002] ?
+Phát biểu nào sau đây là đúng với biểu đồ lớp sau đây?
+ A Một Flat có thể liên kết với nhiều Tenant thông qua các Leasing Contract khác nhau
+ B Một Tenant có thể liên kết với cùng 1 Flat nhiều lần qua các Leasing Contract khác nhau
+ C Một Flat có thể liên kết với nhiều Tenant thông qua cùng 1 Leasing Contract
+ D Nếu 1 Flat bị xoá thì toàn bộ Leasing Contract liên kết với nó cũng bị xoá theo
+ E Nếu 1 Tenant bị xoá thì toàn bộ Leasing Contract liên kết với nó cũng bị xoá theo
+#533 07 exam20221-006 [HÌNH exam20221-p003-01] ≈532 ?
+   - A=Một Tenant có  B=Một Flat có th C=Nếu 1 Flat bị  D=Nếu 1 Tenant b E=Một Flat có th
+#534 07 exam20221-034 [HÌNH exam20221-p014-01] ?
+Phát biểu nào sau đây là đúng với biểu đồ lớp sau đây
+ A Tồn tại các thể hiện của lớp B không liên kết với bất kỳ một thể hiện nào của lớp A1 và A2
+ B Tồn tại các thể hiện của lớp B không liên kết với bất kỳ một thể hiện nào của lớp A1
+ C Một thể hiện không trực tiếp của lớp A có thể liên kết với một thể hiện của lớp A2
+ D Một đối tượng của lớp A1 có quan hệ với lớp A thông qua quan hệ ”là một phần”
+#535 07 maianh-p2-018 [HÌNH maianh-gf-p027-01] ?
+Phát biểu nào sau đây là đúng với biểu đồ lớp sau đây?
+ A Một thể hiện của lớp A liên kết với * thể hiện của lớp C
+ B Một thể hiện của lớp C có thể không liên kết với bất kỳ thể hiện nào của lớp B
+ C Nhiều thể hiện của lớp B có thể liên kết với cùng một thể hiện của lớp C
+ D Thể hiện của lớp B cũng là thể hiện của lớp A
+#536 07 maianh-p2-019 [HÌNH maianh-gf-p028-01] ?
+Phát biểu nào sau đây là đúng với biểu đồ lớp sau đây
+ A Có thể tồn tại hai thể hiện của lớp E có liên kết với cùng 1 thể hiện của lớp A và cùng 1 thể hiện của lớp C
+ B Mỗi một thể hiện của lớp A chỉ liên kết với duy nhất một thể hiện của lớp E
+ C Tồn tại thể hiện của lớp E có thể liên kết với 1 thể hiện của lớp A và không thể hiện nào của lớp C
+ D Các thể hiện khác nhau của lớp C có thể liên kết với cùng một thể hiện của lớp D
+ E Một thể hiện của lớp D có thể liên kết với các thể hiện không trực tiếp của lớp B
+ F Một thể hiện không trực tiếp của lớp B có thể liên kết với duy nhất 1 thể hiện của lớp E
+#537 07 exam20211-002 [HÌNH exam20211-scan-p003] ?
+Phát biểu nào sau đây về biểu đồ class sau là đúng?
+ A A là một phần của B
+ B Cấu trúc các object tạo từ các quan hệ này tạo ra một cấu trúc cây
+ C Nếu một thể hiện của A bị xoá, thể hiện của B liên kết với A qua quan hệ này cũng bị xoá theo
+ D Nếu một thể hiện của B bị xoá, thể hiện của A liên kết với B qua quan hệ này cũng bị xoá theo
+ E Nếu một thể hiện của A bị xoá, thể hiện của B liên kết với A qua quan hệ này không bị ảnh hưởng
+#538 07 maianh-p2-004 [HÌNH maianh-gf-p015-01] ?
+Phát biểu nào sau đây về biểu đồ class sau là đúng?
+ A Nếu một thể hiện của A bị xoá, thể hiện của B liên kết với A qua quan hệ này không bị ảnh hưởng
+ B Một chuỗi các liên kết kết tập tạo thành một đồ thị có hướng không có chu trình
+ C A là một phần của B
+ D Nếu một thể hiện của A bị xoá, thể hiện của B liên kết với A qua quan hệ này cũng bị xoá theo
+ E Nếu một thể hiện của B bị xoá, thể hiện của A liên kết với B qua quan hệ này cũng bị xoá theo
+ F Cấu trúc các object tạo từ các quan hệ này tạo ra một cấu trúc cây
+ G B là một phần của A
+#539 07 q100-p2-026 
+Phát biểu nào sau đây về biểu đồ class sau là đúng?
+*A Nếu một thể hiện của A bị xoá, thể hiện của B liên kết với A qua quan hệ này không bị ảnh hưởng
+*B Một chuỗi các liên kết kết tập tạo thành một đồ thị có hướng không có chu trình
+ C A là một phần của B
+ D Nếu một thể hiện của A bị xoá, thể hiện của B liên kết với A qua quan hệ này cũng bị xoá theo
+ E Cấu trúc các object tạo từ các quan hệ này tạo ra một cấu trúc cây
+*F B là một phần của A
+#540 07 maianh-p2-015 ?
+Phát biểu nào sau đây đúng về một lớp trừu tượng?
+ A Lớp trừu tượng được tạo ra để thể hiện tính đa hình của hướng đối tượng
+ B Một lớp trừu tượng cần phải có ít nhất một phương thức trừu tượng
+ C Một lớp trừu tượng cần phải có ít nhất một phương thức cụ thể
+ D Một lớp trừu tượng cần phải có ít nhất một lớp con của nó
+ E Một lớp trừu tượng không thể có thể hiện trực tiếp và chỉ hữu dụng khi có ít nhất một lớp con
+#541 07 lms-pr07-004 
+Phát biểu phù hợp cho các lớp phân tích thuộc nhóm lớp thực thể (entity class)?
+ A Ranh giới giữa hệ thống và các tác nhân
+*B Đóng gói thông tin hệ thống sử dụng
+ C Tất cả các lựa chọn còn lại đều sai
+ D Lớp chứa logic điều khiển của ca sử dụng
+#542 07 lms-0703-001 
+Phát biểu ”Phụ thuộc vào trừu tượng hóa, không phụ thuộc vào thực thi” phù hợp với nguyên lý thiết kế cơ bản nào?
+ A Nguyên lý tách biệt giao diện (ISP)
+ B Nguyên lý thay thế Liskov (LSP)
+ C Nguyên lý mở-đóng (OCP)
+*D Nguyên lý tráo đổi phụ thuộc (DIP)
+#543 07 lms-0702-002 
+Phát biểu sau phù hợp với lựa chọn nào: ”Cấu trúc hoặc tổ chức của các thành phần phần mềm (mô-đun), cách thức mà các thành phần này tương tác và cấu trúc dữ liệu được các thành phần sử dụng”
+ A Che giấu thông tin (Information hiding)
+ B Tái cấu trúc (Refactoring)
+*C Kiến trúc (Architecture)
+ D Mẫu thiết kế (Design patterns)
+#544 07 q100-p1-095 
+Phát biểu đúng về biểu đồ trạng thái (State diagram)?
+*A Chỉ ra những tương tác của hệ thống đối với sự kiện bên ngoài
+ B Đưa ra hình ảnh chức năng biến đổi luồng dữ liệu
+ C Đưa ra hình ảnh về các đối tượng dữ liệu
+ D Chỉ ra hình ảnh dữ liệu được biến đổi như thế nào bởi hệ thống
+#545 07 lms-ch07-end-004 
+Phương án mô tả phù hợp cho một thành phần phần mềm?
+ A Tất cả các lựa chọn còn lại đều đúng.
+ B Theo góc nhìn hướng đối tượng, một thành phần bao gồm logic xử lý, cấu trúc dữ liệu bên trong cần thiết để triển khai logic đó và một giao diện cho phép thành phần được gọi và dữ liệu được truyền đến nó.
+*C Một phần có tính mô-đun, có thể triển khai và thay thế của một hệ thống. Nó đóng gói việc thực thi và đưa ra một tập các giao diện.
+ D Theo góc nhìn quy ước, một thành phần bao gồm một tập các lớp cộng tác.
+#546 07 lms-0708-003 [HÌNH lms-0708-p002-01] 
+Phần bôi đỏ trong hình dưới đây tương ứng với hình thức hỗ trợ tương tác nào ?
+*A Chỉ dẫn
+ B Định vị
+ C Trợ giúp
+ D Liên kết thông tin
+#547 07 maianh-p2-008 ?
+Quan hệ Association
+ A Biểu diễn mối quan hệ giữa các thể hiện của lớp
+ B Biểu diễn mối quan hệ về mặt cấu trúc giữa các lớp
+ C Mỗi association cần phải có một tên duy nhất
+ D Có thể có thêm các kí hiệu biểu diễn multiplicity ở hai đầu của quan hệ
+ E Có thể có hướng hoặc vô hướng
+#548 07 q100-p2-051 
+Quan hệ kết tập (aggregation) trong biểu đồ class là một trường hợp đặc biệt của
+*A association
+ B realization
+ C generalization
+ D composition
+#549 07 maianh-p2-009 ?
+Quan hệ tổng quát hoá giữa một lớp cha và lớp con thể hiện:
+ A Lớp con kế thừa toàn bộ thuộc tính của lớp cha
+ B Một lớp con chỉ được kế thừa từ một lớp cha duy nhất để tránh hiệu ứng kim cương
+ C Lớp cha không được là abstract
+ D Lớp con không được là abstract
+#550 07 lms-0707-001 [HÌNH lms-0707-p001-01] 
+Quan sát màn hình giao diện trang web dantri.com.vn dưới đây. Các nội dung được khoanh đỏ trong hình thuộc loại nào ?
+*A Nội dung một chiều
+ B Lưới thông tin
+ C Kiến trúc thông tin
+ D Nội dung tương tác
+#551 07 lms-0707-002 [HÌNH lms-0707-p002-01] 
+Quan sát màn hình giao diện đăng ký tài khoản Google dưới đây. Các phần tử giao diện được khoanh đỏ trong hình thuộc loại nào ?
+ A Tiêu đề
+ B Nút bấm
+*C Ô nhập liệu
+ D Nhãn văn bản
+#552 07 lms-ch07-end-011 [HÌNH lms-ch07-end-p008-01] ≈551 
+   B A=Nút bấm B=Ô nhập liệu C=Nhãn văn bản D=Tiêu đề
+#553 07 q100-p1-029 
+Sự quan trọng của thiết kế phần mềm thể hiện qua mối quan hệ của thiết kế với?
+ A Sự chính xác
+ B Sự phức tạp
+*C Chất lượng
+ D Phạm vi
+#554 07 lms-0701-001 
+Sự quan trọng của thiết kế phần mềm được thể hiển qua sự ảnh hưởng của thiết kế đối với?
+ A Độ phức tạp (Complexity) của phần mềm
+*B Chất lượng (Quality) của phần mềm
+ C Hiệu quả (Efficiency) của phần mềm
+ D Sự chính xác (Accuracy) của phần mềm
+#555 07 lms-0702-004 
+Thiết kế hướng đối tượng dẫn đến sự liên kết lỏng (low coupling) giữa các đối tượng vì một đối tượng không cần thiết phải biết bất cứ điều gì về cách thức mà một đối tượng khác sẽ cung cấp dịch vụ.
+*A Đúng
+ B Sai
+#556 07 lms-0701-002 
+Thiết kế nên cung cấp một bức tranh hoàn chỉnh của phần mềm. Các mô hình thiết kế thể hiện các nội dung nào của phần mềm?
+ A Dữ liệu
+*B Tất cả các phương án còn lại
+ C Kiến trúc
+ D Giao diện
+#557 07 q100-p2-087 
+Thiết kế phần mềm là:
+ A Một hoạt động phải chịu các ràng buộc
+ B Chỉ định bản chất và thành phần của sản phẩm phần mềm
+ C Đáp ứng nhu cầu và mong đợi của khách hàng
+*D Tất cả những đáp án trên
+#558 07 lms-0702-005 
+Thuật ngữ nào mô tả một vấn đề xảy ra hết lần này đến lần khác trong môi trường của chúng ta và sau đó mô tả cốt lõi của giải pháp cho vấn đề đó theo một cách mà bạn có thể sử dụng nó hàng triệu lần mà không bao giờ phải làm lại một việc lần thứ hai?
+ A Trừu tượng hóa (Abstraction)
+ B Phân tách mối quan tâm (Separation of concerns)
+*C Mẫu thiết kế (Design patterns)
+ D Mô đun hoá (Modularity)
+#559 07 q100-p1-096 
+Thuật ngữ nào sau đây thể hiện số liên kết của một đối tượng với một đối tượng khác?
+ A Coupling
+ B Tất cả các lựa chọn còn lại
+*C Cardinality
+ D Linkness
+#560 07 q100-p2-074 
+Thông tin nào sau đây có thể thêm vào các quan hệ associations trong class diagram
+*A Tên của quan hệ có thể có thêm các kí hiệu chỉ phạm vi truy cập
+*B Multiplicity ở hai đầu của association
+*C Mũi tên ở một đầu để chỉ chiều của quan hệ
+*D Tên của quan hệ có thể có ở cả hai đầu của association
+#561 07 q100-p2-040 
+Trong 6 giai đoạn của thiết kế phần mềm: 1/ Thiết kế kiến trúc 2/ Thiết kế cấu trúc dữ liệu 3/ Đặc tả trừu tượng 4/ Thiết kế thuật toán 5/ Thiết kế giao diện 6/ Thiết kế các thành phần. Quá trình thiết kế chi tiết được thực hiện theo thứ tự:
+*A 1 – 3 – 5 – 6 – 2 – 4
+ B 1 – 3 – 2 – 4 – 6 – 5
+ C 1 – 3 – 5 – 2 – 4 – 6
+ D 1 – 2 – 3 – 4 – 5 – 6
+#562 07 q100-p1-046 
+Trong biểu đồ trình tự (sequence diagram), dòng đời họat động (life line) là?
+ A Hình chữ nhật hẹp đứng để nhấn mạnh rằng một đối tượng chỉ họat động trong suốt phần kịch bản tương ứng
+ B Thông điệp phản hồi
+*C Đường thẳng đứng dưới một đối tượng chỉ rõ khoảng thời gian trôi qua của đối tượng
+ D Thông điệp
+#563 07 q100-p2-088 
+Trong chất lượng thiết kế phần mềm, độ đo "sự kết dính" là gì?
+*A Độ đo về tính khớp lại với nhau của các phần trong mô đun đó
+ B Độ ghép nối với nhau giữa các đơn vị hay mô đun của hệ thống
+ C Các phần tử trong mô đun được ghép lại trong một dãy điều khiển
+ D Các thành phần cùng thực hiện các chức năng tương tự đặt vào một mô đun
+#564 07 exam20191-mcq-006 ?
+Trong các tính chất sau, tính chất nào là đặc trưng của thiết kế hướng đối tượng?
+ A Các đối tượng liên lạc với nhau thông qua các biến dùng chung.
+ B Các đối tượng liên lạc với nhau thông qua trao đổi thông báo.
+ C Các đối tượng độc lập với nhau và không liên lạc.
+ D Các đối tượng chia sẻ với nhau thông qua trạng thái hệ thống tập trung. (Đề 1) - Trang 1 BỘ MÔN CÔNG NGHỆ PHẦN MỀM ĐỀ THI HỌC KỲ 1 NĂM HỌC 2019-2020 Thời gian: 90 phút Ngày thi: 13/01/2020 Mã học phần: IT3180 Tên học phần: Nhập môn công nghệ phần mềm Đề 1 Họ và tên sinh viên:………………………………………………………………………. Mã số sinh viên:…………………… …………………… Mã lớp: …………………… 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 A ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ B ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ C ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ D ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪
+#565 07 q100-p2-042 ≈564 
+   A A=Các đối tượng  B=Các đối tượng  C=Các đối tượng  D=Các đối tượng 
+#566 07 q100-p1-041 
+Trong lập trình cấu trúc, nhân tố quan trọng cho việc xây dựng logic module trong khởi tạo chương trình?
+ A Sử dụng chú giải hiệu quả để hiểu chương trình khi đọc mã
+*B Được mô tả với 3 cấu trúc điều khiển cơ bản: “tuần tự”, “rẽ nhánh” và “lặp”
+ C Kích thước chuẩn cho mỗi mô đun từ 100 đến 150 bước
+ D Nguyên tắc thụt cột giúp cho việc đọc chương trình dễ hơn
+#567 07 lms-pr07-001 
+Trong mô hình kiến trúc MVC, thành phần tương ứng với V là?
+*A Giao diện hiển thị, tương tác người dùng
+ B Tất cả các lựa chọn còn lại đều sai
+ C Đóng gói thông tin hay dữ liệu nghiệp vụ
+ D Xử lý logic nghiệp vụ, phối hợp các thành phần khác
+#568 07 lms-ch07-end-013 
+Trong phân tích và thiết kế hướng đối tượng, các lớp đối tượng được xác định bằng cách ...?
+ A Phân tích theo khía cạnh ngữ pháp mô tả hệ thống (lớp đối tượng và thuộc tính thường là các danh từ)
+*B Tất cả các lựa chọn còn lại
+ C Xem xét các đối tượng trong miền ứng dụng
+ D Phân tích các trường hợp sử dụng để xác định các lớp đối tượng
+#569 02 q100-p2-097 
+Trong quá trình phát triển phần mềm, giai đoạn thiết kế phần mềm có nghĩa là?
+ A Xây dựng một hệ thống thực thi được dựa vào thiết kế.
+ B Thẩm định lại tính đúng đắn của giải pháp theo yêu cầu ban đầu đã đặt ra.
+*C Xây dựng giải pháp cho vấn đề.
+ D Nhận biết vấn đề, bài toán thực tế, các yêu cầu mà người dùng đặt ra.
+#570 07 q100-p2-069 
+Trong quá trình phát triển phần mềm, giai đoạn thiết kế phần mềm có nghĩa là :
+*A Xây dựng không gian giải pháp cho vấn đề.
+ B Nhận biết vấn đề, bài toán thực tế, các yêu cầu mà người dùng đặt ra.
+ C Xây dựng một hệ thống thực hiện được dựa vào thiết kế.
+ D Thẩm định lại tính đúng đắn của giải pháp theo yêu cầu ban đầu đã đặt ra
+#571 07 exam20211-016 [HÌNH exam20211-scan-p019] ?
+Trong sơ đồ use-case của UML, mối quan hệ tổng quát hoá (generalization relationship) giữa usecase A và usecase B (được hiểu là B là một trường hợp đặc biệt của A) có nghĩa là:
+ A A không được trừu tượng
+ B B kế thừa tất cả các mối quan hệ từ A
+ C A kế thừa tất cả các mối quan hệ từ B
+ D B có thể được thực thi thay vì A
+#572 07 maianh-p1-013 
+Trong Sơ đồ Use case của UML, mối quan hệ tổng quát hóa (generalization relationship) giữa usecase A và usecase B (B is a specialization of A) có nghĩa là:
+*A B kế thừa tất cả các mối quan hệ từ A
+ B A không được trừu tượng
+ C B có thể được thực thi thay vì A
+ D A kế thừa tất cả các mối quan hệ từ B
+#573 07 lms-ch07-end-006 
+Trong thiết kế dữ liệu, kết quả thiết kế có thể được biểu diễn ở mức trừu tượng nào?
+*A Tất cả các lựa chọn còn lại đều đúng
+ B Mô hình dữ liệu logic
+ C Mô hình dữ liệu vật lý
+ D Mô hình dữ liệu quan niệm
+#574 07 lms-0704-002 
+Trong thiết kế dữ liệu theo mô hình dữ liệu quan hệ khi gặp quan hệ nhiều - nhiều, giải pháp thường thực hiện là?
+*A Tách thành hai quan hệ một - nhiều và nhiều - một
+ B Giữ nguyên không cần thay đổi
+ C Xoá đi một quan hệ
+ D Gộp hai tập thực thể thành một tập thực thể
+#575 07 lms-pr07-003 
+Trong thiết kế hướng đối tượng, cơ chế nào sau đây cho phép một số lớp đối tượng trong hệ thống phân cấp lớp có các phương thức khác nhau có cùng tên??
+*A Polymorphism
+ B Aggregation
+ C Tất cả các lựa chọn còn lại đều sai
+ D Composition
+#576 07 q100-p2-075 
+Trong thiết kế hướng đối tượng, phát biểu nào sau đây không thể hiện sự liên kết (coupling) giữa hai class A và B?
+ A A là lớp con của B
+ B Phương thức của A có tham số tham chiếu tới B
+ C A có một thuộc tính tham chiếu tới B
+ D A có gọi tới một phương thức của B thông qua một biến cục bộ tham chiếu tới B
+*E Không lựa chọn nào đúng
+#577 07 q100-p2-002 
+Trong thiết kế phần mềm, giai đoạn thiết kế kiến trúc là
+ A Các kiến trúc dữ liệu được dùng trong việc thực hiện hệ thống được thiết kế chi tiết và được đặc tả
+*B Các hệ con tạo nên hệ tổng thể và các quan hệ của chúng là được minh định và ghi thành tài liệu.
+ C Các dịch vụ cung cấp bởi một hệ con được phân chia qua các thành phần của hệ con đó
+ D Đối với các hệ con, đặc tả các dịch vụ mà nó phải cung cấp và các ràng buộc mà nó phải tuân
+#578 07 lms-pr01-002 
+Tài liệu nào bao gồm kiến trúc tổng thể của phần mềm và kiểm tra tính khả thi của nó với yêu cầu của khách hàng?
+ A Chi tiết mã phần mềm
+*B Chi tiết kiến trúc phần mềm
+ C Kế hoạch chi tiết
+ D Hướng dẫn sử dụng
+#579 07 lms-0705-001 
+Tìm cụm từ điền vào chỗ trống: ”..... có thể có nhiều dạng nhưng luôn hoàn thành hai nhiệm vụ cơ bản : truyền đạt thông tin từ hệ tương tác tới người dùng, và truyền đạt thông tin từ người dùng đến hệ tương tác.”
+ A Quy trình thiết kế giao diện
+ B Nguyên tắc thiết kế giao diện
+ C Công cụ hỗ trợ thiết kế giao diện
+*D Giao diện người dùng
+#580 07 exam20211-008 [HÌNH exam20211-scan-p009,exam20211-scan-p010] ?
+Tình huống sau đây có thể được biểu diễn như thế nào? Mỗi một Talk chỉ được phép thực hiện bởi 1 Professor hoặc 1 trợ giảng.
+ A [UML diagram] Talk (*—1) Professor và Talk (*—1) Assistant với ràng buộc nét đứt {xor} giữa hai liên kết
+ B [UML diagram] Talk (*—1) Professor và Talk (*—1) Assistant không có ràng buộc {xor}
+ C [UML diagram] Talk (*—1) {abstract} Staff, với Professor và Assistant kế thừa từ Staff
+ D [UML diagram] Một lớp duy nhất Talk có thuộc tính lecturer: String
+#581 07 maianh-p2-007 [HÌNH maianh-gf-p017-01,maianh-gf-p017-02] ?
+Tình huống sau đây được mô hình hoá như thế nào bằng biểu đồ class diagram? Mỗi một nhà hàng có ít nhất 1 nhà bếp, một nhà bếp là một phần của chính xác một nhà hàng
+ A Option 1
+ B Option 2
+ C Option 3
+ D Option 4
+#582 07 q100-p2-004 
+Tình huống sau đây được mô hình hoá như thế nào bằng biểu đồ class diagram? Mỗi một nhà hàng có ít nhất 1 nhà bếp, một nhà bếp là một phần của chính xác một nhà hàng.
+ A Option 1: Restaurant (thoi đặc) 1..* – 1..* Kitchen
+*B Option 2: Restaurant (thoi đặc) 1 – 1..* Kitchen
+ C Option 3: Restaurant 1..* – 1 (thoi đặc) Kitchen
+ D Option 4: Restaurant (thoi rỗng) 1 – * Kitchen

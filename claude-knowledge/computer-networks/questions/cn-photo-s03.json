@@ -1,0 +1,36 @@
+{
+ "doc": "cn-photo-s03",
+ "source": "computer-networks/past-exams/đề chụp/03.jpg",
+ "questions": [
+  {
+   "id": "cn-photo-s03:b1",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Địa chỉ IP",
+   "type": "short",
+   "stem": "(Báo cáo thực hành – biến thể với mạng 170.5.0.0) Xác định các thông số chia mạng con và lập bảng 8 mạng con đầu tiên.",
+   "options": [],
+   "answer": "Lớp B; mặt nạ mặc định 255.255.0.0; 6 mạng con; mượn 3 bit; mặt nạ 255.255.224.0; 8 mạng con; 8190 địa chỉ/mạng. Các mạng: 170.5.0.0, .32.0, .64.0, .96.0, .128.0, .160.0, .192.0, .224.0; quảng bá lần lượt 170.5.31.255, .63.255, .95.255, .127.255, .159.255, .191.255, .223.255, .255.255",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-s03",
+     "pages": [
+      1
+     ],
+     "no": "b1"
+    },
+    {
+     "doc": "cn-photo-t12",
+     "pages": [
+      1
+     ],
+     "no": "Bài 1"
+    }
+   ],
+   "note": "Bài làm ghi mặt nạ 255.255.240.0 — sai, vì mượn 3 bit cho 255.255.224.0 (bảng địa chỉ của họ cũng theo /19)."
+  }
+ ],
+ "shared_question_refs": []
+}

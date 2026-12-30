@@ -1,0 +1,621 @@
+@q cn-photo-t03:15
+ans=-
+ref=cn-lec-ch04:37-40
+why=Ảnh đề chỉ còn phương án A, các phương án khác nằm ở trang bị thiếu. A sai nên chưa xác định được đáp án đúng.
+A=Bit DF (cấm phân mảnh) mà bật thì router không được chia gói; gói đã bị chia nghĩa là DF = 0.
+@q cn-bank-crypto:001
+ref=cn-lec-ch01:11-14
+why=Mạng máy tính là các máy tính kết nối với nhau để trao đổi dữ liệu, làm việc chung.
+B=Đi dây và cài đặt chỉ là việc triển khai mạng.
+C=Hệ phân tán chạy trên mạng, không đồng nghĩa với mạng.
+D=Client-Server chỉ là một mô hình ứng dụng trên mạng.
+@q cn-bank-crypto:002
+ref=cn-lec-ch06:7-10
+why=Máy khách gửi yêu cầu, máy chủ trả lời.
+A=Các máy ngang hàng là mô hình P2P.
+D=Hệ phân tán là khái niệm rộng hơn.
+E=Mô hình cơ bản chỉ có hai bên; ba lớp là một biến thể.
+@q cn-bank-crypto:003
+ref=cn-lec-ch03:56-58
+why=IEEE 802.11 là chuẩn mạng không dây.
+A=FDDI dùng cáp quang.
+B=10Base-T dùng cáp xoắn đôi.
+D=ISDN dùng đường dây điện thoại.
+@q cn-bank-crypto:004
+ans=A,B,C
+ref=cn-lec-ch01:14;cn-lec-ch01:91-97
+why=Giao thức là bộ quy tắc trao đổi và xử lý dữ liệu, mỗi tầng có giao thức riêng. Nguồn tô A, B, D nhưng C khớp với định nghĩa trong bài giảng còn D thì không.
+D=Mô hình phân tầng là cách tổ chức các giao thức, không phải giao thức.
+@q cn-bank-crypto:005
+ref=cn-lec-ch01:100-101
+why=OSI có 7 tầng: vật lý, liên kết dữ liệu, mạng, giao vận, phiên, trình diễn, ứng dụng.
+A=Internet Layer là tên trong mô hình TCP/IP.
+B=Access Layer thuộc mô hình thiết kế mạng của Cisco.
+D=OSI không có tầng này.
+F=Core Layer thuộc mô hình thiết kế mạng của Cisco.
+@q cn-bank-crypto:006
+ref=cn-lec-ch01:101-102
+why=TCP/IP có tầng ứng dụng, giao vận, liên mạng và phần truy nhập mạng bên dưới.
+B=Access Layer thuộc mô hình thiết kế mạng của Cisco.
+C=Distribution Layer thuộc mô hình thiết kế mạng của Cisco.
+D=Tầng biểu diễn chỉ có trong OSI.
+F=Core Layer thuộc mô hình thiết kế mạng của Cisco.
+@q cn-bank-crypto:007
+ref=cn-lec-ch01:91-97;cn-lec-ch01:109-119
+why=Đơn vị dữ liệu của tầng liên kết là khung tin.
+B=Packet thuộc tầng mạng.
+C=Datagram thuộc tầng mạng hoặc UDP.
+D=TPDU thuộc tầng giao vận.
+E=Segment thuộc tầng giao vận (TCP).
+F=Bit thuộc tầng vật lý.
+@q cn-bank-crypto:008
+ref=cn-lec-ch01:91-97;cn-lec-ch01:109-119
+why=Đơn vị dữ liệu của tầng mạng là gói tin.
+A=Frame thuộc tầng liên kết dữ liệu.
+C=Datagram cũng hay dùng cho gói IP, nhưng tên chung của tầng mạng là packet.
+D=TPDU thuộc tầng giao vận.
+E=Segment thuộc tầng giao vận (TCP).
+F=Bit thuộc tầng vật lý.
+@q cn-bank-crypto:009
+ref=cn-lec-ch02:3
+why=Tầng vật lý biến bit thành tín hiệu.
+A=Tầng ứng dụng không làm việc với tín hiệu.
+C=Tầng liên kết làm việc với khung tin.
+D=Tầng mạng làm việc với gói tin.
+E=Tầng giao vận làm việc với segment.
+F=Tầng biểu diễn lo khuôn dạng dữ liệu.
+@q cn-bank-crypto:010
+ref=cn-lec-ch05:4-5;cn-lec-ch05:39
+why=Theo khóa là tầng giao vận: nó kiểm tra lỗi và phát lại từ đầu cuối tới đầu cuối để dữ liệu tới đúng.
+A=Tầng ứng dụng dựa vào dịch vụ của tầng dưới.
+B=Tầng vật lý chỉ truyền tín hiệu.
+C=Tầng liên kết chỉ đảm bảo trên một liên kết.
+D=Tầng mạng đưa gói tới máy đích nhưng không đảm bảo (best-effort).
+F=Tầng biểu diễn lo khuôn dạng dữ liệu.
+@q cn-bank-crypto:011
+ref=cn-lec-ch01:101
+why=Tầng biểu diễn chuyển đổi khuôn dạng, mã hóa, nén dữ liệu.
+A=Tầng ứng dụng cung cấp dịch vụ cho người dùng.
+B=Tầng vật lý truyền tín hiệu.
+C=Tầng liên kết truyền khung tin.
+D=Tầng mạng định tuyến.
+E=Tầng giao vận truyền giữa hai tiến trình.
+@q cn-bank-crypto:012
+ref=cn-lec-ch01:101;cn-lec-ch04:4-9
+why=Định tuyến là chức năng của tầng mạng.
+A=Tầng ứng dụng không chọn đường.
+B=Tầng vật lý chỉ truyền tín hiệu.
+C=Tầng liên kết chỉ truyền trên một liên kết.
+E=Tầng giao vận truyền giữa hai tiến trình.
+F=Tầng biểu diễn lo khuôn dạng dữ liệu.
+G=Tầng phiên quản lý phiên làm việc.
+@q cn-bank-crypto:013
+ans=B,C,D,F
+ref=cn-lec-ch02:3-4;cn-lec-ch02:14-21
+why=Tầng vật lý gồm đường truyền, chuẩn ghép nối, cách mã hóa tín hiệu và dòng bit. Nguồn không tô D, nhưng bài giảng xếp mã đường truyền vào tầng này.
+A=Khung tin thuộc tầng liên kết dữ liệu.
+E=Segment thuộc tầng giao vận.
+@q cn-bank-crypto:014
+ref=cn-lec-ch02:7-12
+why=Năm phương án này đều là môi trường mang tín hiệu.
+A=Khung tin là đơn vị dữ liệu, không phải phương tiện truyền.
+@q cn-bank-crypto:015
+ref=cn-lec-ch02:8-10
+why=Single-mode là cáp quang đơn mode.
+A=Cáp không bọc là UTP, STP là cáp có bọc.
+B=UTP là cáp xoắn đôi, không phải cáp đồng trục.
+D=Multi-mode là đa mode.
+@q cn-bank-crypto:016
+ans=C
+ref=cn-lec-ch03:8;cn-lec-ch03:42-44
+why=Trong mạng cục bộ, tầng liên kết tìm máy theo địa chỉ MAC. Nguồn tô thêm E, nhưng địa chỉ IP thuộc tầng mạng.
+A=Địa chỉ logic dùng ở tầng mạng.
+B=Số hiệu cổng dùng ở tầng giao vận.
+D=Default gateway là cấu hình của tầng mạng.
+E=Địa chỉ IP dùng ở tầng mạng.
+@q cn-bank-crypto:017
+ans=A
+ref=cn-lec-ch04:11-15;cn-lec-ch04:42-47
+why=Router chuyển tiếp dựa vào phần địa chỉ mạng của địa chỉ logic (IP) đích. Nguồn tô D, nhưng default gateway chỉ là nơi gửi gói ra khi đích ở mạng khác.
+B=Số hiệu cổng dùng ở tầng giao vận.
+C=Địa chỉ vật lý dùng ở tầng liên kết dữ liệu.
+D=Default gateway không dùng để xác định mạng đích.
+@q cn-bank-crypto:018
+ref=cn-lec-ch05:9-10
+why=Tầng giao vận dùng số hiệu cổng để tìm đúng tiến trình trên máy đích.
+A=Địa chỉ logic do tầng mạng dùng.
+C=Địa chỉ vật lý do tầng liên kết dùng.
+D=Default gateway là cấu hình của tầng mạng.
+@q cn-bank-crypto:019
+ref=cn-lec-ch03:53-55
+why=IEEE 802.3 là chuẩn Ethernet.
+A=802.5 là Token Ring.
+C=802.11 là mạng không dây.
+D=802.4 là Token Bus.
+@q cn-bank-crypto:020
+ref=cn-lec-ch03:8
+why=Địa chỉ MAC dài 48 bit, tức 6 byte.
+A=6 là số byte.
+B=8 bit chỉ là một byte.
+C=16 bit là độ dài số hiệu cổng.
+D=32 bit là độ dài địa chỉ IPv4.
+@q cn-bank-crypto:021
+ref=cn-lec-ch04:11-13
+why=Địa chỉ IPv4 dài 32 bit.
+A=6 bit quá ngắn.
+B=8 bit chỉ là một octet.
+C=16 bit là độ dài số hiệu cổng.
+E=48 bit là độ dài địa chỉ MAC.
+@q cn-bank-crypto:022
+ans=D
+ref=none|Bài giảng nêu địa chỉ MAC 48 bit nhưng không nói ý nghĩa của từng bit.
+why=Bit đầu là bit I/G: 0 là địa chỉ của một máy, 1 là địa chỉ nhóm. Nguồn tô A, nhưng quản lý toàn cầu hay cục bộ do bit thứ hai (U/L) quy định.
+A=Đây là ý nghĩa của bit U/L, bit kế tiếp.
+B=Đây là ý nghĩa của bit U/L, bit kế tiếp.
+C=Giá trị 1 là địa chỉ nhóm.
+@q cn-bank-crypto:023
+ref=cn-lec-ch01:106;cn-lec-ch05:7
+why=TCP và UDP là hai giao thức tầng giao vận.
+A=IP thuộc tầng mạng.
+D=FTP thuộc tầng ứng dụng.
+E=DNS thuộc tầng ứng dụng.
+@q cn-bank-crypto:024
+ans=A,E
+ref=cn-lec-ch01:106;cn-lec-ch04:142-143
+why=IP và ICMP thuộc tầng mạng. Nguồn tô A, B, nhưng TCP thuộc tầng giao vận.
+B=TCP thuộc tầng giao vận.
+C=UDP thuộc tầng giao vận.
+D=FTP thuộc tầng ứng dụng.
+@q cn-bank-crypto:025
+ans=D
+ref=cn-lec-ch05:63-65
+why=Kiểm soát luồng báo bên gửi dừng khi bộ đệm đầy. Nguồn tô A, nhưng phân đoạn chỉ là chia nhỏ dữ liệu.
+A=Phân đoạn không ngăn được việc quá tải.
+B=Gửi thêm gói tin không giải quyết được bộ đệm đầy.
+C=Báo nhận chỉ cho biết đã nhận; thông tin làm bên gửi dừng là cửa sổ nhận.
+E=BPDU là thông điệp của giao thức STP.
+@q cn-bank-crypto:026
+ans=B
+ref=cn-lec-ch05:37-40;cn-lec-ch04:9
+why=Chỉ TCP thiết lập liên kết trước khi truyền. Nguồn tô thêm A, trái với bài giảng.
+A=IP không hướng liên kết.
+C=UDP không hướng liên kết.
+@q cn-bank-crypto:027
+ans=A,C
+ref=cn-lec-ch04:9;cn-lec-ch05:12
+why=IP và UDP gửi dữ liệu mà không thiết lập liên kết. Nguồn chỉ tô C.
+B=TCP hướng liên kết.
+@q cn-bank-crypto:028
+ref=cn-lec-ch02:8-12
+why=Cáp quang không bị nhiễu điện từ nên ít lỗi nhất.
+A=Cáp đồng trục vẫn chịu nhiễu điện từ.
+B=UTP không có lớp bọc nên dễ nhiễu.
+D=Sóng vô tuyến dễ bị nhiễu và vật cản.
+@q cn-bank-crypto:029
+ans=D
+ref=cn-lec-ch02:10
+why=Sợi đơn mode ít tán xạ nên truyền xa nhất, hàng chục km. Nguồn tô C, nhưng đa mode đi gần hơn.
+A=Đồng trục chỉ vài trăm mét.
+B=UTP chỉ khoảng 100 mét.
+C=Đa mode bị tán xạ giữa các mode nên đi gần hơn đơn mode.
+@q cn-bank-crypto:030
+ans=A,C,D
+ref=cn-lec-ch03:4-7
+why=Ba cách đánh dấu ranh giới khung: ghi độ dài, chèn bit, và dùng cờ kèm chèn byte. Bài giảng chỉ nêu chức năng đóng khung, không đi vào từng cách.
+B=Cửa sổ trượt dùng để kiểm soát luồng.
+@q cn-bank-crypto:031
+ref=cn-lec-ch03:10-20
+why=Hamming và CRC đều là mã kiểm soát lỗi (Hamming còn sửa được lỗi). Bài giảng chỉ trình bày CRC, checksum và parity.
+B=Cửa sổ trượt dùng để kiểm soát luồng.
+C=Chèn bit dùng để đánh dấu ranh giới khung.
+@q cn-bank-crypto:032
+ans=B,D
+ref=cn-lec-ch05:27-35
+why=Go-Back-N gửi lại từ khung lỗi trở đi; Selective Repeat giữ khung tốt và chỉ gửi lại khung thiếu. Nguồn tô C, nhưng mô tả ở C không phải Stop-and-Wait.
+A=Gửi từng khung rồi chờ là Stop-and-Wait, không phải pipelining.
+C=Stop-and-Wait gửi một khung rồi chờ báo nhận.
+@q cn-bank-crypto:033
+ref=cn-lec-ch03:31-33
+why=Collision Detect là phát hiện đụng độ khi đang truyền.
+A=Đây là CS (Carrier Sense).
+C=Đây là MA (Multiple Access).
+D=Đây là song công toàn phần.
+@q cn-bank-crypto:034
+ref=cn-lec-ch03:31-33
+why=Carrier Sense là nghe xem đường truyền có bận không.
+B=Đây là CD (Collision Detect).
+C=Đây là MA (Multiple Access).
+D=Đây là song công toàn phần.
+@q cn-bank-crypto:035
+ref=cn-lec-ch03:31-33
+why=Multiple Access là nhiều nút cùng dùng chung đường truyền.
+A=Đây là CS (Carrier Sense).
+B=Đây là CD (Collision Detect).
+D=Đây là song công toàn phần.
+@q cn-bank-crypto:036
+ref=cn-lec-ch03:31-33
+why=CSMA/CD phát hiện đụng độ rồi chờ một thời gian ngẫu nhiên (backoff).
+A=Đây là TDMA.
+C=Đây là FDMA.
+D=Chờ thời gian cố định thì các nút sẽ lại đụng nhau.
+@q cn-bank-crypto:037
+ref=cn-lec-ch03:55
+why=Baseband dùng toàn bộ kênh cho một tín hiệu; đó là chữ BASE trong 100BASE-T.
+A=Đây là broadband.
+B=Đây là CSMA/CD.
+D=Đây là song công toàn phần.
+@q cn-bank-crypto:038
+ans=B,C,D
+ref=cn-lec-ch03:53-55
+why=Ethernet dùng CSMA/CD, truyền baseband, và chạy song công toàn phần khi nối qua switch. Nguồn tô A thay cho C, trái với chữ BASE trong tên chuẩn.
+A=Ethernet dùng baseband, không dùng broadband.
+@q cn-bank-crypto:039
+ref=cn-lec-ch02:14;cn-lec-ch03:7
+why=Full-duplex truyền hai chiều cùng lúc; half-duplex mỗi lúc chỉ một chiều.
+A=Truyền đồng thời hai chiều là full-duplex.
+D=Cáp đồng trục dùng chung cho nhiều máy chỉ chạy half-duplex.
+@q cn-bank-crypto:040
+ref=cn-lec-ch02:14-19
+why=DTE là thiết bị đầu cuối, DCE là thiết bị truyền dẫn trung gian. Bài giảng không giải thích hai thuật ngữ này.
+B=Switch, router được xếp vào DCE trong câu này.
+D=Máy tính, máy in là DTE.
+@q cn-bank-crypto:041
+ref=cn-lec-ch03:6;cn-lec-ch03:57
+why=LLC là lớp con trên, giao tiếp với tầng mạng.
+A=802.2 là chuẩn của LLC.
+B=802.3 là chuẩn của Ethernet (MAC).
+D=MAC mới nằm ngay trên tầng vật lý.
+@q cn-bank-crypto:042
+ans=A,B,D,F
+ref=cn-lec-ch03:54
+why=Khung gồm Preamble, địa chỉ đích, địa chỉ nguồn, độ dài/kiểu, dữ liệu và FCS. Nguồn chỉ tô A.
+C=Khung Ethernet không đánh số thứ tự.
+E=Ethernet không có báo nhận.
+@q cn-bank-crypto:043
+ans=A,C,D
+ref=cn-lec-ch03:55
+why=Cáp xoắn đôi tối đa 100 m; cáp quang 100Base-FX tới 2000 m ở chế độ full-duplex. Nguồn chỉ tô A, C. Bài giảng không nêu khoảng cách của từng chuẩn.
+B=10Base-2 tối đa 185 mét; 500 mét là 10Base-5.
+@q cn-bank-crypto:044
+ref=cn-lec-ch03:55
+why=Cáp xoắn đôi tối đa 100 m, cáp quang đa mode 1000Base-SX tối đa 550 m. Bài giảng không nêu khoảng cách của từng chuẩn.
+B=10Base-2 tối đa 185 mét; 500 mét là 10Base-5.
+@q cn-bank-crypto:045
+ans=A,B,C
+ref=cn-lec-ch03:33
+why=Phát hiện đụng độ thì gửi tín hiệu JAM, chờ backoff rồi gửi lại khung. Nguồn chỉ tô A.
+D=CRC phát hiện lỗi khung, không xử lý đụng độ.
+@q cn-bank-crypto:046
+ans=A,B,C,D
+ref=cn-lec-ch02:27;cn-lec-ch02:33
+why=Cả bốn cặp chuẩn và mã đều đúng. Nguồn chỉ tô A. Bài giảng nêu Manchester cho Ethernet 10 Mbps và họ mã nB/mB.
+@q cn-bank-crypto:047
+ans=D
+ref=cn-lec-ch03:55
+why=Gigabit trên cáp xoắn đôi dùng cả 4 cặp, mỗi cặp 250 Mb/s với nhịp 125 MHz. Nguồn tô C, nhưng một cặp dây không chạy được 1 GHz. Bài giảng không nêu chi tiết này.
+A=4 cặp ở 25 MHz là 100Base-T4.
+B=2 cặp ở mức 100 Mb/s là Fast Ethernet.
+C=Cáp xoắn đôi thông thường không đáp ứng được nhịp 1 GHz trên một cặp.
+@q cn-bank-crypto:048
+ans=D
+ref=cn-lec-ch03:55;cn-lec-ch02:33
+why=Mã 4B/5B thêm 25% nên cần nhịp 125 MHz để đạt 100 Mb/s, trên 2 cặp dây (một gửi, một nhận). Nguồn tô B.
+A=4 cặp ở 25 MHz là 100Base-T4.
+B=100 MHz chưa tính phần dư của mã 4B/5B.
+C=Không chuẩn nào trong bài dùng 1 cặp ở 1 GHz.
+@q cn-bank-crypto:049
+ans=B,C
+ref=none|Bài giảng không trình bày Carrier Extension và Frame Bursting.
+why=Gigabit Ethernet truyền khung quá nhanh nên phải kéo dài thời gian phát để vẫn kịp phát hiện đụng độ ở khoảng cách khoảng 200 m.
+A=Fast Ethernet không cần hai kỹ thuật này.
+D=25 m là khoảng cách nếu không dùng hai kỹ thuật này.
+@q cn-bank-crypto:050
+ref=cn-lec-ch03:48-49
+why=Hub/repeater ở tầng vật lý, bridge ở tầng liên kết dữ liệu.
+B=Router hoạt động tới tầng mạng.
+D=Switch hoạt động ở tầng liên kết dữ liệu.
+@q cn-bank-crypto:051
+ref=cn-lec-ch03:48;cn-lec-ch03:51
+why=Hub là repeater nhiều cổng, phát lại tín hiệu ra mọi cổng nên không giảm đụng độ.
+A=Hub hoạt động ở tầng vật lý.
+@q cn-bank-crypto:052
+ref=cn-lec-ch03:42-44;cn-lec-ch03:48-49
+why=Switch là bridge nhiều cổng, mỗi cổng là một vùng xung đột riêng.
+A=Switch hoạt động ở tầng liên kết dữ liệu.
+D=Định tuyến là việc của router.
+@q cn-bank-crypto:053
+ans=B,C
+ref=cn-lec-ch03:48-49
+why=Router tách vùng quảng bá; bridge và switch tách vùng xung đột nhưng giữ chung một vùng quảng bá. Nguồn tô D thay cho C.
+A=Hub gộp mọi cổng thành một vùng xung đột.
+D=Ngược lại: một vùng quảng bá, nhiều vùng xung đột.
+@q cn-bank-crypto:054
+ref=cn-lec-ch03:48-49
+why=Repeater khuếch đại tín hiệu để kéo dài cáp, router định tuyến.
+C=Bridge hoạt động ở tầng liên kết dữ liệu.
+D=Switch hoạt động ở tầng liên kết dữ liệu.
+@q cn-bank-crypto:055
+ref=cn-lec-ch03:44;cn-lec-ch03:49
+why=Bridge nhận đủ khung, kiểm tra CRC, rồi mới lọc và chuyển đi.
+B=CRC tính trên cả khung nên phải nhận đủ mới kiểm tra được.
+C=Cut-through là chế độ của một số switch.
+@q cn-bank-crypto:056
+ans=A,C,E
+ref=cn-lec-ch03:42-44
+why=Ba chức năng của switch: học địa chỉ, chuyển và lọc khung, tránh vòng lặp (bằng STP). Nguồn chỉ tô C. Bài giảng nêu hai chức năng đầu.
+B=Định tuyến là việc của router.
+D=Vòng lặp là điều phải tránh.
+F=Switch không cấp địa chỉ IP.
+@q cn-bank-crypto:057
+ans=B,C,F
+ref=cn-lec-ch04:42-48
+why=Router định tuyến, chuyển tiếp và lọc gói, làm việc với địa chỉ IP. Nguồn tô A, B; đề không có đáp án chính thức nên bộ ba này là suy luận từ bài giảng.
+A=Học địa chỉ MAC là chức năng của switch.
+D=Vòng lặp là điều phải tránh.
+E=Đây là chức năng của switch ở tầng liên kết; ở tầng mạng, việc này do giao thức định tuyến và TTL lo.
+@q cn-bank-crypto:058
+ans=A,B,C,E
+ref=cn-lec-ch03:42-44
+why=Bridge học địa chỉ nguồn, tràn khi chưa biết đích, chuyển khi đã biết, và lọc khi đích ở cùng cổng. Nguồn chỉ tô C.
+D=Định tuyến là việc của router.
+F=Bridge không cấp địa chỉ IP.
+@q cn-bank-crypto:059
+ans=B,C,D
+ref=none|Bài giảng không trình bày Spanning Tree.
+why=STA là Spanning Tree Algorithm: dựng cây chứa mọi nút để loại vòng lặp. Nguồn tô A, D, nhưng tên ở A là bịa.
+A=Không có thuật toán tên Shrinking Tree.
+E=Mục tiêu là cây không vòng lặp, không phải đường ngắn nhất giữa mọi cặp nút.
+@q cn-bank-crypto:060
+ans=B,C,D
+ref=none|Bài giảng không trình bày Spanning Tree.
+why=STP là Spanning Tree Protocol, chuẩn IEEE 802.1D, dùng STA để tránh vòng lặp.
+A=Không có giao thức tên Shrinking Tree.
+E=STP chạy ở tầng liên kết dữ liệu, không phải giao thức định tuyến.
+@q cn-bank-crypto:061
+ans=A,B,D
+ref=none|Bài giảng không trình bày Spanning Tree.
+why=Các bridge trao đổi BPDU, cộng chi phí các cổng để chọn đường tốt nhất tới gốc, và cập nhật liên tục.
+C=STA không dùng Dijkstra; mỗi bridge chỉ dựa vào BPDU của hàng xóm.
+E=STP không phải giao thức định tuyến.
+@q cn-bank-crypto:062
+ans=A,E
+ref=cn-lec-ch03:59-64
+why=VLAN là mạng LAN ảo chia theo logic, chuẩn IEEE 802.1Q. Nguồn chỉ tô A dù đề yêu cầu hai câu.
+B=Đây là VPN.
+C=Đây là mạng LAN thông thường.
+D=Đây là mạng WAN.
+@q cn-bank-crypto:063
+ans=A,B,D,E,F
+ref=cn-lec-ch04:4-9;cn-lec-ch04:32-35
+why=Tầng mạng đóng gói, đánh địa chỉ logic, định tuyến, và có thể tham gia quản lý tắc nghẽn, chất lượng dịch vụ. Nguồn tô C, D, E. Bài giảng nêu rõ A, B, D; hai ý E, F là theo cách phân loại phổ biến trong giáo trình.
+C=Địa chỉ vật lý thuộc tầng liên kết dữ liệu.
+G=Truyền theo địa chỉ vật lý là việc của tầng liên kết dữ liệu.
+@q cn-bank-crypto:064
+ref=cn-lec-ch01:65;cn-lec-ch04:42-48
+why=Mỗi router tra bảng để chọn chặng kế tiếp, và mỗi gói được xử lý độc lập.
+B=Đây là mạng kênh ảo.
+D=Đây là mạng kênh ảo; gói tin IP phải mang địa chỉ đích đầy đủ.
+@q cn-bank-crypto:065
+ans=A,C
+ref=cn-lec-ch04:103-109
+why=Đây là Shortest Path Routing (Dijkstra): gán cho mỗi đỉnh khoảng cách ngắn nhất từ gốc và đỉnh đi trước. Nguồn tô màu cam cả B.
+B=OSPF là một giao thức dùng thuật toán này, không phải thuật toán.
+D=RIP dùng Bellman-Ford.
+@q cn-bank-crypto:066
+ans=A,C,D
+ref=cn-lec-ch04:92-101
+why=Router trao đổi vec-tơ khoảng cách, lưu vào bảng; RIP dùng thuật toán này.
+B=Shortest Path Routing là cách gọi của thuật toán Dijkstra.
+@q cn-bank-crypto:067
+ans=B,C
+ref=cn-lec-ch04:103-114
+why=Link-State Routing là thuật toán của OSPF.
+A=Distance Vector là thuật toán khác.
+D=RIP dùng vec-tơ khoảng cách.
+@q cn-bank-crypto:068
+ans=A,B,D
+ref=cn-lec-ch04:103-114
+why=Tìm hàng xóm, xác định chi phí, gửi thông tin liên kết tới mọi router, rồi chạy Dijkstra.
+C=Thông tin gửi đi là LSA và gửi tới mọi router, không phải thông tin RIP.
+@q cn-bank-crypto:069
+ans=B,D,E
+ref=cn-lec-ch04:99-101;cn-lec-ch04:110-116
+why=RIP quảng bá bảng định tuyến; OSPF dùng LSA và chia vùng.
+A=RIP dùng vec-tơ khoảng cách.
+C=OSPF dùng trạng thái liên kết (Dijkstra).
+@q cn-bank-crypto:070
+ans=B,C,E
+ref=cn-lec-ch04:92-101
+why=Mỗi dòng gồm đích, chi phí tới đích và chặng kế tiếp.
+A=Bảng không cần địa chỉ của chính router.
+D=Router không quan tâm gói đã qua đâu.
+@q cn-bank-crypto:071
+ans=B,C
+ref=cn-lec-ch04:110-114
+why=Exchange khởi đầu việc đồng bộ dữ liệu trạng thái liên kết, Flood lan truyền các thay đổi. Bài giảng chỉ nêu việc lan truyền LSA.
+A=Xác định hàng xóm là việc của giao thức Hello.
+D=Hello chỉ tìm hàng xóm và kiểm tra kết nối.
+@q cn-bank-crypto:072
+ans=E
+ref=cn-lec-ch04:4-13;cn-lec-ch04:73-79
+why=IP quy định cách đánh địa chỉ. Nguồn tô thêm B, trái với bài giảng.
+A=IP thuộc tầng mạng.
+B=IP không hướng kết nối.
+C=IP không thiết lập đường và không đảm bảo thứ tự.
+D=IP chỉ chuyển tiếp theo bảng; tìm đường là việc của giao thức định tuyến. Nếu đề dùng "định tuyến" theo nghĩa rộng gồm cả chuyển tiếp thì D cũng được coi là đúng.
+@q cn-bank-crypto:073
+ans=B,E,F
+ref=cn-lec-ch04:32-35
+why=Tiêu đề IPv4 có địa chỉ đích, TOS (nay là DS) và Identification.
+A=Preamble thuộc khung Ethernet.
+C=Số báo nhận thuộc tiêu đề TCP.
+D=Địa chỉ vật lý thuộc khung tầng liên kết.
+@q cn-bank-crypto:074
+ans=A,D
+ref=cn-lec-ch04:32
+why=TOS gồm 3 bit ưu tiên rồi các bit D (trễ thấp), T (thông lượng cao), R (tin cậy cao). Nguồn tô màu cam cả bốn. Bài giảng chỉ nêu trường DS thay cho TOS.
+B=D = 1 là ưu tiên độ trễ thấp.
+C=T = 1 là ưu tiên thông lượng cao.
+@q cn-bank-crypto:075
+ref=cn-lec-ch04:11-15
+why=Địa chỉ IPv4 dài 32 bit, viết thành 4 số, gồm phần mạng và phần máy.
+C=48 bit là địa chỉ MAC.
+D=Địa chỉ vật lý là địa chỉ MAC.
+@q cn-bank-crypto:076
+ans=A,F
+ref=cn-lec-ch04:42-48
+why=Máy phải nối vào cổng router cùng mạng: A thuộc 193.160.1.0 (cổng 1), B thuộc 193.160.2.0 (cổng 3).
+B=Cổng 2 thuộc mạng 193.162.161.0.
+C=Cổng 3 thuộc mạng của B.
+D=Cổng 1 thuộc mạng của A.
+E=Cổng 2 thuộc mạng 193.162.161.0.
+@q cn-bank-crypto:077
+ans=B,D,E
+ref=cn-lec-ch04:16
+why=Lớp C có octet đầu từ 192 đến 223, lớp D từ 224 đến 239.
+A=101 thuộc lớp A.
+C=129 thuộc lớp B.
+@q cn-bank-crypto:078
+ans=-
+ref=cn-lec-ch04:16
+why=Không có phương án nào đúng; nguồn cũng không đánh dấu phương án nào.
+A=10 thuộc lớp A.
+B=160 thuộc lớp B.
+C=192 thuộc lớp C.
+D=203 thuộc lớp C.
+E=225 thuộc lớp D.
+@q cn-bank-crypto:079
+ans=B
+ref=cn-lec-ch04:18-21
+why=/28 chia theo khối 16: 25 thuộc khối bắt đầu từ 16, phần máy là 25 - 16 = 9.
+A=Đây là cách chia của /24.
+C=8 không phải bội của 16.
+D=Phần máy phải là 9.
+@q cn-bank-crypto:080
+ans=D
+ref=cn-lec-ch04:18-21
+why=/29 chia theo khối 8: 25 thuộc khối bắt đầu từ 24, phần máy là 1.
+A=Đây là cách chia của /24.
+B=Đây là kết quả của /28.
+C=17 vượt quá 3 bit phần máy.
+@q cn-bank-crypto:081
+ans=B
+ref=cn-lec-ch04:15;cn-lec-ch04:18-21
+why=/28 có khối 16: mạng từ .176 đến .191, địa chỉ cuối là quảng bá.
+A=.192 là địa chỉ của mạng kế tiếp.
+C=.177 là máy đầu tiên.
+D=.223 thuộc mạng khác.
+@q cn-bank-crypto:082
+ans=C
+ref=cn-lec-ch04:15;cn-lec-ch04:18-21
+why=/26 có khối 64: mạng từ .128 đến .191, địa chỉ cuối là quảng bá.
+A=.193 thuộc mạng kế tiếp.
+B=.192 là địa chỉ của mạng kế tiếp.
+D=.190 là máy cuối cùng.
+@q cn-bank-crypto:083
+ans=A
+ref=cn-lec-ch04:18-21
+why=/28 có khối 16: .200 thuộc mạng từ .192 đến .207, chứa .196.
+B=.191 thuộc mạng .176.
+C=.177 thuộc mạng .176.
+D=.223 thuộc mạng .208.
+@q cn-bank-crypto:084
+ans=A
+ref=cn-lec-ch04:15;cn-lec-ch04:18-21
+why=/27 có khối 32: .200 thuộc mạng từ .192 đến .223, chứa .196.
+B=.191 thuộc mạng .160.
+C=.177 thuộc mạng .160.
+D=.223 nằm trong dải này nhưng là địa chỉ quảng bá, không gán cho máy được.
+@q cn-bank-crypto:085
+ref=cn-lec-ch06:21-23
+why=DNS là Domain Name System, tìm địa chỉ IP từ tên miền.
+A=Đây là ARP.
+B=Đây là RARP.
+@q cn-bank-crypto:086
+ans=C
+ref=cn-lec-ch06:23-33
+why=Không gian tên miền được tổ chức hình cây.
+A=Đây là ARP.
+B=Đây là RARP.
+D=Việc tìm kiếm đi từ gốc xuống nhánh.
+@q cn-bank-crypto:087
+ans=A,D
+ref=cn-lec-ch04:152-154
+why=ARP tìm địa chỉ MAC từ địa chỉ IP bằng cách quảng bá trong mạng LAN.
+B=Đây là RARP.
+C=Đây là DNS.
+@q cn-bank-crypto:088
+ans=B,D
+ref=cn-lec-ch04:152
+why=RARP (Reverse ARP) làm ngược với ARP: tìm địa chỉ IP từ địa chỉ MAC. Bài giảng chỉ trình bày ARP.
+A=Đây là ARP.
+C=Đây là DNS.
+@q cn-bank-crypto:089
+ans=A,B,D
+ref=cn-lec-ch04:142-147
+why=ICMP (Internet Control Message Protocol) gửi thông tin lỗi và điều khiển trong gói IP; ping dùng ICMP.
+C=Đây là DNS.
+@q cn-bank-crypto:090
+ans=A,C,D,E
+ref=cn-lec-ch05:4-10;cn-lec-ch05:62-69
+why=Tầng giao vận đóng gói dữ liệu, truyền giữa hai đầu cuối, kiểm soát luồng và tắc nghẽn. Nguồn chỉ tô C.
+B=Liên kết các mạng là việc của tầng mạng.
+@q cn-bank-crypto:091
+ans=C
+ref=cn-lec-ch05:4-5
+why=Tầng giao vận chỉ cài ở hệ thống cuối. Nguồn tô A, nhưng tầng này chuyển dữ liệu xuống tầng mạng, không trực tiếp tới tầng vật lý.
+A=Tầng giao vận chỉ giao tiếp với tầng mạng ngay bên dưới.
+B=Liên kết các mạng là việc của tầng mạng.
+D=Router chỉ cần tới tầng mạng.
+@q cn-bank-crypto:092
+ans=B
+ref=cn-lec-ch05:9-10;cn-lec-ch01:90
+why=Tầng giao vận gửi nhận theo số hiệu cổng. Nguồn tô màu cam C, D, nhưng hai điểm truy cập bị đổi chỗ cho nhau.
+A=Router và địa chỉ IP thuộc phạm vi của tầng mạng.
+C=TSAP là điểm giao tiếp với tầng trên.
+D=NSAP là điểm giao tiếp với tầng mạng.
+@q cn-bank-crypto:093
+ans=B,C,E
+ref=cn-lec-ch05:37-42
+why=TCP thiết lập liên kết trước, truyền ổn định và đánh số thứ tự. Nguồn tô D thay cho E.
+A=TCP thuộc tầng giao vận.
+D=TCP giao tiếp với ứng dụng qua số hiệu cổng.
+@q cn-bank-crypto:094
+ref=cn-lec-ch05:40-47
+why=Ba giai đoạn: thiết lập liên kết, truyền dữ liệu, đóng liên kết.
+B=Đặt thông số cửa sổ nằm trong bước thiết lập; còn thiếu bước kết thúc.
+C=Báo nhận nằm trong bước truyền dữ liệu; còn thiếu bước thiết lập và kết thúc.
+@q cn-bank-crypto:095
+ans=A,B,D,E
+ref=cn-lec-ch05:38
+why=Tiêu đề TCP có cổng nguồn, cổng đích, số thứ tự và số báo nhận. Nguồn tô C và bỏ E.
+C=Địa chỉ IP nằm trong tiêu đề IP.
+@q cn-bank-crypto:096
+ans=A,B,D,E
+ref=cn-lec-ch05:38
+why=Tiêu đề TCP có cửa sổ, số báo nhận, cổng đích và các cờ. Nguồn tô C và bỏ A, E.
+C=Địa chỉ IP nằm trong tiêu đề IP.
+@q cn-bank-crypto:097
+ans=A,C,D
+ref=cn-lec-ch05:67-74
+why=TCP kiểm soát tắc nghẽn bằng slow start, tránh tắc nghẽn, phát lại nhanh và hồi phục nhanh.
+B=Số báo nhận dùng để truyền tin cậy.
+E=Số thứ tự dùng để sắp xếp và phát hiện mất gói.
+@q cn-bank-crypto:098
+ans=A,B
+ref=cn-lec-ch05:68-69
+why=Slow start bắt đầu với 1 gói và tăng theo mỗi ACK nhận được, trong giới hạn của cửa sổ; B nêu đầy đủ hơn A.
+C=Time-out đưa cwnd về 1 MSS, không phải giảm một nửa.
+D=Đây là thuật toán phát lại nhanh.
+@q cn-bank-crypto:099
+ref=cn-lec-ch06:27;cn-lec-ch06:67-74
+why=DNS dùng cổng 53, FTP dùng cổng 21 cho kết nối điều khiển.
+A=WWW dùng cổng 80; cổng 25 là của SMTP.
+B=SMTP dùng cổng 25; cổng 80 là của WWW.
+D=Chỉ POP dùng cổng 110, còn IMAP dùng cổng 143.
+@q cn-bank-crypto:100
+ref=cn-lec-ch05:12-13
+why=UDP thuộc tầng giao vận, tiêu đề có cổng nguồn và cổng đích.
+B=UDP không hướng kết nối.
+C=UDP không đánh số thứ tự.
+E=UDP không báo nhận.

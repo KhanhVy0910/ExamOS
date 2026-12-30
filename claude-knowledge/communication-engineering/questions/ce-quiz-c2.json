@@ -1,0 +1,793 @@
+{
+ "doc": "ce-quiz-c2",
+ "source": "communication-engineering/exercises/Quiz C2 _ Bài tập luyện tập Chương 2 _ Chương trình học của IT4593 _ MOOC daotao.ai.pdf",
+ "questions": [
+  {
+   "id": "ce-quiz-c2:01",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tín hiệu",
+   "type": "single",
+   "stem": "Đặc điểm nào sau đây mô tả chính xác một tín hiệu liên tục theo thời gian (continuous-time signal)?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tín hiệu chỉ được xác định tại những thời điểm rời rạc."
+    },
+    {
+     "key": "B",
+     "text": "Tín hiệu chỉ được mô tả bằng chuỗi bit nhị phân."
+    },
+    {
+     "key": "C",
+     "text": "Tín hiệu có giá trị xác định tại mọi thời điểm trong một khoảng thời gian liên tục."
+    },
+    {
+     "key": "D",
+     "text": "Biên độ của tín hiệu chỉ nhận một tập hợp hữu hạn các giá trị."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c2",
+     "pages": [
+      1
+     ],
+     "no": 1,
+     "platform_id": null
+    }
+   ]
+  },
+  {
+   "id": "ce-quiz-c2:02",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tín hiệu",
+   "type": "single",
+   "stem": "Khác biệt chính giữa tín hiệu tương tự (analog) và tín hiệu số (digital) nằm ở yếu tố nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tín hiệu tương tự có miền thời gian liên tục; tín hiệu số có miền thời gian rời rạc."
+    },
+    {
+     "key": "B",
+     "text": "Tín hiệu tương tự có biên độ liên tục; tín hiệu số có biên độ chỉ nhận một tập hợp hữu hạn các giá trị."
+    },
+    {
+     "key": "C",
+     "text": "Tín hiệu tương tự dễ xử lý bằng máy tính hơn."
+    },
+    {
+     "key": "D",
+     "text": "Tín hiệu số không bị ảnh hưởng bởi nhiễu."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c2",
+     "pages": [
+      1
+     ],
+     "no": 2,
+     "platform_id": null
+    }
+   ]
+  },
+  {
+   "id": "ce-quiz-c2:03",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tín hiệu",
+   "type": "single",
+   "stem": "Quá trình chuyển đổi một tín hiệu tương tự liên tục thành một tín hiệu số (digital) bao gồm những bước nào sau đây?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Đồng bộ pha, Lọc thông thấp, và Mã hóa."
+    },
+    {
+     "key": "B",
+     "text": "Lấy mẫu, Lượng tử hóa, và Mã hóa."
+    },
+    {
+     "key": "C",
+     "text": "Chuẩn hóa, Biến đổi Fourier, và Lấy mẫu."
+    },
+    {
+     "key": "D",
+     "text": "Biến đổi Fourier và Lọc phối hợp."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c2",
+     "pages": [
+      1
+     ],
+     "no": 3,
+     "platform_id": null
+    }
+   ]
+  },
+  {
+   "id": "ce-quiz-c2:04",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tín hiệu",
+   "type": "single",
+   "stem": "Đặc điểm nào sau đây là ưu điểm nổi bật của kênh có dây (wired channel) so với kênh không dây?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Linh hoạt, dễ triển khai, phạm vi rộng."
+    },
+    {
+     "key": "B",
+     "text": "Độ tin cậy cao và khả năng truyền tải dữ liệu với băng thông rất lớn (ví dụ: cáp quang)."
+    },
+    {
+     "key": "C",
+     "text": "Dễ bị nhiễu từ các nguồn sóng khác và các yếu tố môi trường."
+    },
+    {
+     "key": "D",
+     "text": "Dễ bị nghe trộm hoặc đánh cắp dữ liệu."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c2",
+     "pages": [
+      1,
+      2
+     ],
+     "no": 4,
+     "platform_id": null
+    }
+   ]
+  },
+  {
+   "id": "ce-quiz-c2:05",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tín hiệu",
+   "type": "single",
+   "stem": "Một tín hiệu $x(t)=\\cos(8\\pi t)+\\cos(14\\pi t)+\\cos^2(8\\pi t)$. Tần số lấy mẫu tối thiểu theo định lý Nyquist là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "8 Hz."
+    },
+    {
+     "key": "B",
+     "text": "7 Hz."
+    },
+    {
+     "key": "C",
+     "text": "14 Hz."
+    },
+    {
+     "key": "D",
+     "text": "16 Hz."
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c2",
+     "pages": [
+      2
+     ],
+     "no": 5,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c2_05.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c2:06",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tín hiệu",
+   "type": "multiple",
+   "stem": "Phát biểu nào sau đây là đúng về tín hiệu công suất:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tín hiệu công suất là tín hiệu tuần hoàn."
+    },
+    {
+     "key": "B",
+     "text": "Công suất của tín hiệu công suất được tính bằng công thức $P_T=\\lim_{T\\to\\infty}\\frac1T\\int_{-T/2}^{T/2}|g^2(t)|\\,dt$"
+    },
+    {
+     "key": "C",
+     "text": "Tín hiệu tuần hoàn là tín hiệu công suất"
+    },
+    {
+     "key": "D",
+     "text": "Một tín hiệu vừa có thể là tín hiệu năng lượng vừa có thể là tín hiệu công suất."
+    }
+   ],
+   "answer": [
+    "B",
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c2",
+     "pages": [
+      2
+     ],
+     "no": 6,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c2_06.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c2:07",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tín hiệu",
+   "type": "multiple",
+   "stem": "Tín hiệu nào dưới đây là tín hiệu công suất?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$s(t)=2\\cos^2(2\\pi f_0t)$"
+    },
+    {
+     "key": "B",
+     "text": "$s(t)=\\text{const}$ (hằng số khác 0)"
+    },
+    {
+     "key": "C",
+     "text": "$s(t)=e^{j2\\pi f_0t}$"
+    },
+    {
+     "key": "D",
+     "text": "$s(t)=P_T(t)$"
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c2",
+     "pages": [
+      2
+     ],
+     "no": 7,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c2_07.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c2:08",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tín hiệu",
+   "type": "multiple",
+   "stem": "Một hệ thống truyền thông số đang truyền một chuỗi dữ liệu nhị phân với tốc độ bit $R_b=8\\,\\text{Mbps}$. Tính khoảng thời gian tồn tại $T_b$ của mỗi bit trong quá trình truyền.",
+   "options": [
+    {
+     "key": "A",
+     "text": "$0.125\\,\\mu\\text{s}$"
+    },
+    {
+     "key": "B",
+     "text": "$0.125\\,\\text{s}$"
+    },
+    {
+     "key": "C",
+     "text": "$125\\,\\text{ns}$"
+    },
+    {
+     "key": "D",
+     "text": "$125\\,\\text{ps}$"
+    }
+   ],
+   "answer": [
+    "A",
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c2",
+     "pages": [
+      2,
+      3
+     ],
+     "no": 8,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c2_08.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c2:09",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tín hiệu",
+   "type": "multiple",
+   "stem": "Một tín hiệu tương tự có tần số cao nhất là $f_{\\max}=16\\,\\text{kHz}$. Nếu tần số lấy mẫu là $f_s=16\\,\\text{kHz}$ thì điều gì sẽ xảy ra?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tín hiệu đầu ra khôi phục được bình thường."
+    },
+    {
+     "key": "B",
+     "text": "Đầu ra không thu được gì cả."
+    },
+    {
+     "key": "C",
+     "text": "Không thể khôi phục được tín hiệu gốc."
+    },
+    {
+     "key": "D",
+     "text": "Xảy ra hiện tượng chồng phổ."
+    }
+   ],
+   "answer": [
+    "C",
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c2",
+     "pages": [
+      3
+     ],
+     "no": 9,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c2_09.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c2:10",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tín hiệu",
+   "type": "multiple",
+   "stem": "Xác định và tính năng lượng/công suất của tín hiệu $x(t)=Ae^{-at},\\ A>0,\\ a>0$.",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac{A^2}{a}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac{A^2}{2a}$"
+    },
+    {
+     "key": "C",
+     "text": "Là tín hiệu năng lượng."
+    },
+    {
+     "key": "D",
+     "text": "Là tín hiệu công suất."
+    }
+   ],
+   "answer": [
+    "B",
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c2",
+     "pages": [
+      3
+     ],
+     "no": 10,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c2_10.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c2:11",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tín hiệu",
+   "type": "multiple",
+   "stem": "Cho tín hiệu $x(t)=\\mathrm{rect}(t)=1$ nếu $-\\frac12\\le t\\le\\frac12$; $0$ ngược lại. Phổ biên độ $|X(f)|$ của tín hiệu $x(t)$ là",
+   "options": [
+    {
+     "key": "A",
+     "text": "$|X(f)|=\\frac{\\sin(\\pi f)}{\\pi f}$"
+    },
+    {
+     "key": "B",
+     "text": "$|X(f)|=\\frac{\\sin(\\pi f)}{\\pi f},f\\ne0;\\ 1,f=0$"
+    },
+    {
+     "key": "C",
+     "text": "$|X(f)|=\\left|\\frac{\\sin(\\pi f)}{\\pi f}\\right|,f\\ne0;\\ 1,f=0$"
+    },
+    {
+     "key": "D",
+     "text": "$|X(f)|=1$"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c2",
+     "pages": [
+      3,
+      4
+     ],
+     "no": 11,
+     "platform_id": null
+    }
+   ]
+  },
+  {
+   "id": "ce-quiz-c2:12",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tín hiệu",
+   "type": "multiple",
+   "stem": "Trong các tín hiệu sau đây, những tín hiệu nào là tín hiệu năng lượng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$x_1(t)=\\sin(2\\pi t)$"
+    },
+    {
+     "key": "B",
+     "text": "$x_2(t)=\\sin(2\\pi t)\\,e^{-|t|}$"
+    },
+    {
+     "key": "C",
+     "text": "$x_3(t)=e^{-t^2}$"
+    },
+    {
+     "key": "D",
+     "text": "$x_4(t)=t\\,e^{-|t|}$"
+    }
+   ],
+   "answer": [
+    "B",
+    "C",
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c2",
+     "pages": [
+      4
+     ],
+     "no": 12,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c2_12.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c2:13",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tín hiệu",
+   "type": "single",
+   "stem": "Giả sử ta muốn lưu trữ một tín hiệu liên tục $x(t)$ trên máy tính. Ta thực hiện quá trình lấy mẫu với chu kỳ lấy mẫu $T_s>0$, thu được dãy $x[n]=x(nT_s),\\ n\\in\\mathbb Z$. Trong các phát biểu dưới đây, những phát biểu nào là chính xác?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nếu $x(t)$ là một tín hiệu tuần hoàn thì $x[n]$ cũng là một tín hiệu tuần hoàn."
+    },
+    {
+     "key": "B",
+     "text": "Nếu tần số lớn nhất trong phổ của $x(t)$ là $f_{\\max}$ thì tần số lấy mẫu nhỏ nhất để tránh hiện tượng nhiễu lấy mẫu (aliasing) là $2f_{\\max}$."
+    },
+    {
+     "key": "C",
+     "text": "Nếu $x(t)$ là một tín hiệu năng lượng thì $x[n]$ cũng là một tín hiệu năng lượng."
+    },
+    {
+     "key": "D",
+     "text": "Nếu $x[n]$ là một tín hiệu tuần hoàn thì $x(t)$ cũng là một tín hiệu tuần hoàn."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c2",
+     "pages": [
+      4
+     ],
+     "no": 13,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c2_13.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c2:14",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tín hiệu",
+   "type": "single",
+   "stem": "Cho tín hiệu năng lượng $x(t)$ có năng lượng là $E$. Năng lượng của tín hiệu $y(t)=x(2t-3)$ là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "$E$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac E2$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac E4$"
+    },
+    {
+     "key": "D",
+     "text": "$2E$"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c2",
+     "pages": [
+      4
+     ],
+     "no": 14,
+     "platform_id": null
+    }
+   ]
+  },
+  {
+   "id": "ce-quiz-c2:15",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tín hiệu",
+   "type": "multiple",
+   "stem": "Cho hai tín hiệu năng lượng $x(t)$ và $y(t)$ thỏa mãn $x(t),y(t)>0,\\forall t\\in\\mathbb R$. Trong các tín hiệu sau đây, những tín hiệu nào là tín hiệu năng lượng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$x(t)+y(t)$"
+    },
+    {
+     "key": "B",
+     "text": "$2x(t)+3y(t)\\cdot e^{-2|t|}$"
+    },
+    {
+     "key": "C",
+     "text": "$x(t)\\cdot\\sin(2\\pi t)$"
+    },
+    {
+     "key": "D",
+     "text": "$3x(t)+1$"
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c2",
+     "pages": [
+      5
+     ],
+     "no": 15,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c2_15.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c2:16",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tín hiệu",
+   "type": "multiple",
+   "stem": "Trong các phát biểu sau đây, những phát biểu nào là chính xác?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tín hiệu tuần hoàn là tín hiệu công suất."
+    },
+    {
+     "key": "B",
+     "text": "Tín hiệu tuần hoàn là tín hiệu năng lượng."
+    },
+    {
+     "key": "C",
+     "text": "Nếu $x(t)$ là một tín hiệu công suất thì $x(2t)$ cũng là một tín hiệu công suất."
+    },
+    {
+     "key": "D",
+     "text": "Tồn tại tín hiệu năng lượng $x(t)$ thỏa mãn $\\lim_{t\\to+\\infty}x(t)=L>0$."
+    }
+   ],
+   "answer": [
+    "A",
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c2",
+     "pages": [
+      5
+     ],
+     "no": 16,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c2_16.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c2:17",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tín hiệu",
+   "type": "single",
+   "stem": "Cho tín hiệu $x(t)=3\\cos(2\\pi t)+4\\sin(3\\pi t)-\\cos\\left(4\\pi t+\\frac\\pi6\\right)$. Tần số lấy mẫu tối thiểu cần thiết theo định lý Nyquist là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "1.5"
+    },
+    {
+     "key": "C",
+     "text": "4"
+    },
+    {
+     "key": "D",
+     "text": "2"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c2",
+     "pages": [
+      5
+     ],
+     "no": 17,
+     "platform_id": null
+    }
+   ]
+  },
+  {
+   "id": "ce-quiz-c2:18",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tín hiệu",
+   "type": "multiple",
+   "stem": "Trong các tín hiệu sau đây, những tín hiệu nào là tín hiệu tuần hoàn?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$x(t)=2\\cos(2t)+3\\sin(2t),\\ \\forall t\\in\\mathbb R$"
+    },
+    {
+     "key": "B",
+     "text": "$x[n]=2\\cos(2n)-\\sin(2n),\\ \\forall n\\in\\mathbb Z$"
+    },
+    {
+     "key": "C",
+     "text": "$x(t)=\\cos^2(2\\pi t),\\ \\forall t\\in\\mathbb R$"
+    },
+    {
+     "key": "D",
+     "text": "$x[n]=\\cos^3\\left(\\frac{n\\pi}2+\\frac\\pi3\\right),\\ \\forall n\\in\\mathbb Z$"
+    }
+   ],
+   "answer": [
+    "A",
+    "C",
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c2",
+     "pages": [
+      5
+     ],
+     "no": 18,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c2_18.webp"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,325 @@
+{
+ "doc": "cn-photo-r842",
+ "source": "computer-networks/past-exams/đề chụp/Hình rnh842.jpg",
+ "questions": [
+  {
+   "id": "cn-photo-r842:05",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Hình trạng mạng",
+   "type": "single",
+   "stem": "Ethernet 10baseT có thể dùng cho đồ hình mạng nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Linear topology"
+    },
+    {
+     "key": "B",
+     "text": "Star topology"
+    },
+    {
+     "key": "C",
+     "text": "Ring topology"
+    },
+    {
+     "key": "D",
+     "text": "Tất cả các đáp án trên"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-r842",
+     "pages": [
+      1
+     ],
+     "no": "05"
+    },
+    {
+     "doc": "cn-photo-r843",
+     "pages": [
+      1
+     ],
+     "no": "5"
+    },
+    {
+     "doc": "cn-photo-mmt11",
+     "pages": [
+      1
+     ],
+     "no": "5–7, 12–15"
+    }
+   ]
+  },
+  {
+   "id": "cn-photo-r842:06",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Điều khiển truy nhập đường truyền",
+   "type": "single",
+   "stem": "Trong CSMA/CD, sau lần xung đột thứ ba, xác suất một node chọn giá trị K=2 là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.25"
+    },
+    {
+     "key": "B",
+     "text": "0.33"
+    },
+    {
+     "key": "C",
+     "text": "0.125"
+    },
+    {
+     "key": "D",
+     "text": "0"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-r842",
+     "pages": [
+      1
+     ],
+     "no": "06"
+    }
+   ],
+   "explanation": "Sau xung đột thứ 3, K chọn đều trong {0,…,7} → 1/8."
+  },
+  {
+   "id": "cn-photo-r842:07",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Điều khiển truy nhập đường truyền",
+   "type": "single",
+   "stem": "Trong giao thức CSMA/CD, khi một nút có nhu cầu truy nhập kênh truyền nhưng phát hiện kênh truyền đang bận, nó sẽ:",
+   "options": [
+    {
+     "key": "A",
+     "text": "đợi cho đến khi kênh truyền rỗi thì bắt đầu gửi gói"
+    },
+    {
+     "key": "B",
+     "text": "back-off theo hàm mũ"
+    },
+    {
+     "key": "C",
+     "text": "bắt đầu gửi gói"
+    },
+    {
+     "key": "D",
+     "text": "không có đáp án nào trong các đáp án trên"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-r842",
+     "pages": [
+      1
+     ],
+     "no": "07"
+    }
+   ]
+  },
+  {
+   "id": "cn-photo-r842:12",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Mạng LAN: Ethernet, không dây, WAN",
+   "type": "single",
+   "stem": "Khoảng cách liên khung dài nhất trong 802.11 là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "SIFS"
+    },
+    {
+     "key": "B",
+     "text": "DIFS"
+    },
+    {
+     "key": "C",
+     "text": "PIFS"
+    },
+    {
+     "key": "D",
+     "text": "None of the above"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-r842",
+     "pages": [
+      1
+     ],
+     "no": "12"
+    },
+    {
+     "doc": "cn-photo-r843",
+     "pages": [
+      1
+     ],
+     "no": "12"
+    }
+   ],
+   "explanation": "SIFS < PIFS < DIFS (chưa xét EIFS)."
+  },
+  {
+   "id": "cn-photo-r842:13",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Mạng LAN: Ethernet, không dây, WAN",
+   "type": "single",
+   "stem": "WiFi là công nghệ mạng nào sau đây:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wireless LAN"
+    },
+    {
+     "key": "B",
+     "text": "Wireless MAN"
+    },
+    {
+     "key": "C",
+     "text": "Broadband Wireless"
+    },
+    {
+     "key": "D",
+     "text": "802.16"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-r842",
+     "pages": [
+      1
+     ],
+     "no": "13"
+    },
+    {
+     "doc": "cn-photo-r843",
+     "pages": [
+      1
+     ],
+     "no": "13"
+    }
+   ]
+  },
+  {
+   "id": "cn-photo-r842:14",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Địa chỉ IP",
+   "type": "single",
+   "stem": "Một mạng thuộc lớp B trên Internet có địa chỉ mặt nạ mạng là 255.255.240.0. Tính số lượng host có thể có trong mạng này?",
+   "options": [
+    {
+     "key": "A",
+     "text": "4096"
+    },
+    {
+     "key": "B",
+     "text": "4094"
+    },
+    {
+     "key": "C",
+     "text": "65534"
+    },
+    {
+     "key": "D",
+     "text": "(đáp án khác)"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-r842",
+     "pages": [
+      1
+     ],
+     "no": "14"
+    }
+   ],
+   "explanation": "12 bit host → 2^12 − 2 = 4094."
+  },
+  {
+   "id": "cn-photo-r842:15",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Địa chỉ IP",
+   "type": "single",
+   "stem": "Tính địa chỉ kết hợp (CIDR) cho các địa chỉ IP sau: 128.56.24.0/24; 128.56.25.0/24; 128.56.26.0/24; 128.56.27.0/24.",
+   "options": [
+    {
+     "key": "A",
+     "text": "128.56.24.0/24"
+    },
+    {
+     "key": "B",
+     "text": "128.56.0.0/24"
+    },
+    {
+     "key": "C",
+     "text": "128.56.24.0/22"
+    },
+    {
+     "key": "D",
+     "text": "(đáp án khác)"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-r842",
+     "pages": [
+      1
+     ],
+     "no": "15"
+    },
+    {
+     "doc": "cn-photo-r844",
+     "pages": [
+      1
+     ],
+     "no": "15"
+    }
+   ]
+  }
+ ],
+ "shared_question_refs": []
+}

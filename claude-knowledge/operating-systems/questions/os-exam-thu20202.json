@@ -1,0 +1,36 @@
+{
+ "doc": "os-exam-thu20202",
+ "source": "operating-systems/past-exams/Đề-thi-thử-nguyên-lý-hệ-điều-hành.pdf",
+ "questions": [
+  {
+   "id": "os-exam-thu20202:21",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Bộ điều phối",
+   "type": "short",
+   "stem": "(2 điểm) Hãy giải thích sự khác nhau giữa 2 bộ Job Scheduler và CPU Scheduler.",
+   "options": [],
+   "answer": "Job Scheduler chọn công việc từ bộ nhớ ngoài nạp vào bộ nhớ trong, chạy không thường xuyên và quyết định mức đa chương trình; CPU Scheduler chọn tiến trình trong hàng đợi sẵn sàng để cấp CPU, chạy rất thường xuyên nên phải nhanh.",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-thu20202",
+     "pages": [
+      7
+     ],
+     "no": "21"
+    },
+    {
+     "doc": "os-note-hai",
+     "pages": [
+      15
+     ],
+     "no": "TL-jobcpu"
+    }
+   ],
+   "explanation": "Xem os-lec-ch02 trang 35–37. (1) Nguồn chọn: Job Scheduler (long-term) lấy từ hàng đợi công việc ở bộ nhớ ngoài, CPU Scheduler (short-term) lấy từ hàng đợi sẵn sàng. (2) Tần suất: Job Scheduler có thể vài giây hoặc vài phút mới chạy một lần, CPU Scheduler chạy khoảng 100ms/lần. (3) Yêu cầu tốc độ: Job Scheduler có thể chậm, CPU Scheduler phải nhanh vì thời gian điều phối là thời gian phí. (4) Vai trò: Job Scheduler điều khiển số tiến trình trong bộ nhớ và nên trộn hợp lý tiến trình thiên về tính toán và thiên về vào ra."
+  }
+ ],
+ "shared_question_refs": []
+}

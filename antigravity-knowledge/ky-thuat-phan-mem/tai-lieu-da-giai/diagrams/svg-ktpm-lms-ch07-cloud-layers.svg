@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 310" width="420" height="310">
+  <rect width="420" height="310" fill="#ffffff" rx="6"/>
+  <defs>
+    <marker id="arrow-solid" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arrow-open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+    </marker>
+    <marker id="arrow-gen" viewBox="0 0 14 12" refX="13" refY="6" markerWidth="11" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#65a30d"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrow-navy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f296b"/>
+    </marker>
+  </defs>
+  <rect x="14" y="14" width="392" height="60" rx="4" fill="#fde68a" stroke="#d97706" stroke-width="1.6"/>
+  <text x="210" y="50" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#0f172a">Business process</text>
+  <rect x="14" y="88" width="392" height="60" rx="4" fill="#e2e8f0" stroke="#64748b" stroke-width="1.6"/>
+  <text x="210" y="114" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#0f172a">Application data</text>
+  <text x="210" y="134" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#1e293b">(SaaS – Software as a Service)</text>
+  <rect x="14" y="162" width="392" height="60" rx="4" fill="#fed7aa" stroke="#ea580c" stroke-width="1.6"/>
+  <text x="210" y="188" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#0f172a">OS, middleware</text>
+  <text x="210" y="208" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#1e293b">(PaaS – Platform as a Service)</text>
+  <rect x="14" y="236" width="392" height="60" rx="4" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.6"/>
+  <text x="210" y="262" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#0f172a">Networking, Hardware, Storage</text>
+  <text x="210" y="282" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#1e293b">(IaaS – Infrastructure as a Service)</text>
+</svg>

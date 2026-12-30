@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 428" width="460" height="428" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="openTri" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="11" markerHeight="11" orient="auto">
+      <path d="M1,1 L13,7 L1,13 Z" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+    </marker>
+    <marker id="openV" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto">
+      <path d="M1,1 L11,6 L1,11" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+    </marker>
+    <marker id="openVBlue" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto">
+      <path d="M1,1 L11,6 L1,11" fill="none" stroke="#1d4ed8" stroke-width="1.8"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M1,2 L11,6 L1,10 Z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M1,2 L11,6 L1,10 Z" fill="#65a30d"/>
+    </marker>
+    <marker id="hollowDiamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="18" markerHeight="11" orient="auto">
+      <path d="M1,6 L10,1 L19,6 L10,11 Z" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+    </marker>
+    <marker id="filledDiamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="18" markerHeight="11" orient="auto">
+      <path d="M1,6 L10,1 L19,6 L10,11 Z" fill="#1e293b" stroke="#1e293b" stroke-width="1.2"/>
+    </marker>
+  </defs>
+  <rect width="460" height="428" fill="#ffffff" rx="8" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="230.0" y="26" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0f172a">Đề cuối kỳ 20221 — Câu 25: Sơ đồ mô hình chế thử</text>
+  <rect x="85" y="50" width="260" height="38" fill="#f8fafc" stroke="#0f172a" stroke-width="2" rx="4"/>
+  <text x="215" y="74" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Initial Requirements</text>
+  <line x1="215" y1="88" x2="215" y2="110" stroke="#65a30d" stroke-width="2.5" marker-end="url(#arrowGreen)"/>
+  <rect x="85" y="112" width="260" height="38" fill="#eff6ff" stroke="#0f172a" stroke-width="2" rx="4"/>
+  <text x="215" y="136" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Initial Prototype</text>
+  <line x1="215" y1="150" x2="215" y2="172" stroke="#65a30d" stroke-width="2.5" marker-end="url(#arrowGreen)"/>
+  <rect x="85" y="174" width="260" height="38" fill="#f8fafc" stroke="#0f172a" stroke-width="2" rx="4"/>
+  <text x="215" y="198" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Feedback</text>
+  <line x1="215" y1="212" x2="215" y2="234" stroke="#65a30d" stroke-width="2.5" marker-end="url(#arrowGreen)"/>
+  <rect x="85" y="236" width="260" height="38" fill="#f8fafc" stroke="#0f172a" stroke-width="2" rx="4"/>
+  <text x="215" y="260" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Refine Requirements</text>
+  <line x1="215" y1="274" x2="215" y2="296" stroke="#65a30d" stroke-width="2.5" marker-end="url(#arrowGreen)"/>
+  <rect x="85" y="298" width="260" height="38" fill="#eff6ff" stroke="#0f172a" stroke-width="2" rx="4"/>
+  <text x="215" y="322" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Refine Prototype</text>
+  <line x1="215" y1="336" x2="215" y2="358" stroke="#65a30d" stroke-width="2.5" marker-end="url(#arrowGreen)"/>
+  <rect x="85" y="360" width="260" height="38" fill="#dcfce7" stroke="#0f172a" stroke-width="2" rx="4"/>
+  <text x="215" y="384" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Final Product</text>
+  <polyline points="345,317 395,317 395,193 347,193" fill="none" stroke="#65a30d" stroke-width="2.5" marker-end="url(#arrowGreen)"/>
+  <text x="404" y="258" font-size="10.5" font-weight="600" fill="#4d7c0f">lặp lại</text>
+</svg>

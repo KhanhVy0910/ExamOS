@@ -1,0 +1,318 @@
+303 05 lms-ch05-end-011 [HÌNH lms-ch05-end-p005-01] 
+Phát triển phiên bản 1.2 của thực thể obj thành các phiên bản 1.3 và 2.0 như hình minh họa trong hệ thống quản lý phiên bản được gọi là?
+ A Merging
+*B Branching
+ C Check-in
+ D Check-out
+#304 05 lms-0503-001 
+Phân nhánh phiên bản (version branching) được sử dụng cho?
+*A Tất cả các lựa chọn còn lại đều đúng
+ B Thay đổi đồng thời trên các thành phần mã nguồn
+ C Phát triển thử nghiệm tính năng mới của phần mềm
+ D Đường phát triển độc lập của các lập trình viên
+#305 05 lms-ch05-end-012 
+Phương án nào có thể được xác định là mục cấu hình phần mềm (Software Configuration Item)?
+ A Tài liệu thiết kế phần mềm, tài liệu hướng dẫn sử dụng
+ B Tài liệu đặc tả yêu cầu phần mềm
+ C Trình điều khiển cho các trường hợp kiểm thử
+*D Tất cả các phương án còn lại
+#306 05 lms-0502-002 
+Phương án nào phù hợp với mô tả về hoạt động đánh giá cấu hình phần mềm bổ sung cho việc xét duyệt kỹ thuật và đảm bảo rằng thay đổi đã được thực hiện đúng cách?
+ A Nhận dạng mục cấu hình (Configuration item identification)
+ B Báo cáo trạng thái cấu hình (Configuration status reporting)
+ C Kiểm soát thay đổi (Change control)
+*D Kiểm toán cấu hình (Configuration audit)
+#307 05 lms-ch05-end-008 
+Phần mềm hiện tại đang phát hành phiên bản 2.0.0. Nhà phát triển đã thực hiện sửa một lỗi (bug) nhỏ trong mã nguồn nhằm khắc phục việc hiển thị không chính xác của một nút bấm trên giao diện. Định danh phiên bản nào phù hợp để gán cho phần mềm sau thao tác sửa lỗi này?
+ A 3.0.0
+ B 1.2.1
+*C 2.0.1
+ D 2.1.0
+#308 05 q100-p1-056 
+Quy trình nào sau đây liên quan đến việc phân tích chi phí và lợi ích của những thay đổi được đề xuất?
+ A Xây dựng hệ thống
+*B Quản lý thay đổi
+ C Quản lý phát hành
+ D Quản lý phiên bản
+#309 05 lms-ch05-end-004 
+Quản lý cấu hình hỗ trợ kiểm soát thay đổi bằng cách?
+ A Ánh xạ cơ sở hạ tầng tới các ứng dụng và quy trình kinh doanh
+ B Đánh giá tác động của lỗi dịch vụ và tìm kiếm nguyên nhân liên quan
+*C Đánh giá chi phí và tác động liên quan đến sự thay đổi
+ D Xác định xu hướng và nguyên nhân gốc rễ
+#310 05 q100-p1-092 
+Quản lý cấu hình hỗ trợ Quản lý thay đổi bằng cách:
+ A Xác định xu hướng và nguyên nhân gốc rễ
+ B Đánh giá tác động của lỗi dịch vụ và tìm kiếm các thay đổi liên quan
+*C Đánh giá rủi ro và tác động liên quan đến thay đổi
+ D Ánh xạ cơ sở hạ tầng tới các ứng dụng và quy trình kinh doanh
+#311 05 lms-ch05-end-019 
+Quản lý cấu hình phần mềm (SCM) nằm trong các hoạt động bao trùm (umbrella activities)?
+*A Đúng
+ B Sai
+#312 05 exam20221-040 ?
+Sự cần thiết của QL cấu hình phần mềm:
+ A Giúp xác định các tác động của thay đổi và kiểm soát trong pha “Xác định yêu cầu, PT Hệ thống và TK Hệ thống”
+ B Giúp xác định các tác động của thay đổi và kiểm soát trong tất cả các pha trong vòng đời phần mềm.
+ C SCM ngăn ngừa các lỗi có thể tránh được phát sinh từ các thay đổi xung đột
+ D Giúp xác định các tác động của thay đổi và kiểm soát trong pha “Xác định yêu cầu và PT Hệ thống”
+#313 05 lms-0501-002 
+Thay đổi của phần mềm có thể ảnh hưởng đến các sản phẩm nào?
+ A Các tài liệu trong quá trình phát triển phần mềm
+*B Tất cả các phương án còn lại
+ C Kế hoạch dự án
+ D Mã nguồn phần mềm
+#314 05 exam20221-013 ?
+Theo định nghĩa về baseline trong quản lý cấu hình phần mềm, phát biểu nào sau đây là đúng?
+ A Khi có một thay đổi được tạo ra, có thể cập nhật trực tiếp vào baseline và thông báo cho các bên có liên quan về thay đổi này một cách chính thống
+ B Baseline chứa tất cả các yếu tố khác nhau được biết đến với tên chúng là yếu tố cấu hình phần mềm (software configuration items)
+ C Baseline là cơ sở để phát triển hệ thống tại các cột mốc của quá trình phát triển, khi một thay đổi được tạo ra cần phải có sự đồng thuận của tất cả các bên trong dự án mới được cập nhật vào baseline.
+#315 05 lms-ch05-end-006 
+Thuật ngữ nào sau đây phù hợp nhất với phát biểu ”Sự kết hợp các nhánh phiên bản để tạo phiên bản mới của thành phần bao gồm tất cả các thay đổi đã được thực hiện”?
+ A Codeline
+ B Baseline
+ C Branching
+*D Merging
+#316 05 exam20191-mcq-010 ?
+Thành phần của một kế hoạch quản lý cấu hình cho phép thiết lập phạm vi và hướng dẫn cho phiên bản hiện tại của phần mềm?
+ A Phạm vi (Scope of Software)
+ B Tài liệu tham chiếu (References)
+ C Thành phần cấu hình (Configuration Item)
+ D Cấ u hình cơ bản (Baseline)
+#317 05 q100-p2-095 
+Thành phần của một kế hoạch quản lý cấu hình cho phép thiết lập phạm vi và hướng dẫn cho phiên bản hiện tại của phần mềm?
+ A Phạm vi (Scope of Software)
+ B Tài liệu tham chiếu (References)
+ C Thành phần cấu hình (Configuration Item)
+*D Cấu hình cơ bản (Baseline)
+#318 05 lms-0503-004 
+Trong các hệ thống quản lý phiên bản, lựa chọn nào mô tả phù hợp cho thao tác check-in?
+ A Nhà phát triển sao chép những thành phần cần sử dụng hoặc sửa đổi từ kho lưu trữ vào không gian làm việc riêng
+ B Hợp nhất các nhánh phiên bản để tạo phiên bản mới của thành phần bao gồm tất cả các thay đổi đã được thực hiện
+ C Các lựa chọn còn lại đều không đúng
+*D Nhà phát triển hoàn thành các thay đổi của mình trên không gian làm việc riêng, các thành phần đã thay đổi sẽ được trả lại vào kho lưu trữ
+#319 05 lms-pr04-001 
+Trong hệ thống kiểm soát phiên bản Git, mục đích của tệp tin ”.gitignore”?
+ A Mô tả các thông tin cơ bản về phần mềm
+ B Chứa nội dung của giấy phép sao chép và sử dụng, bao gồm một số thông tin bản quyền
+ C Chứa thông tin username và email của nhà phát triển
+*D Cho biết những tệp nào không được đồng bộ hóa với kho lưu trữ
+#320 05 lms-0503-003 
+Trong hệ thống quản lý phiên bản, các hoạt động phân nhánh và hợp nhất phiên bản (version branching and merging) được thể hiện bằng cấu trúc được gọi là?
+*A Version Graph
+ B History Tree
+ C Các lựa chọn còn lại đều không đúng
+ D Structure Chart
+#321 05 lms-ch05-end-010 
+Trong hệ thống quản lý phiên bản Git, mô tả nào phù hợp cho trạng thái Staged của tệp tin?
+ A Tất cả các lựa chọn còn lại đều không đúng
+ B Dữ liệu (các thay đổi) đã được lưu trữ an toàn trong kho lưu trữ cục bộ
+*C Đánh dấu tệp tin đã được chỉnh sửa trong phiên bản hiện tại để đưa vào snapshot lần commit tiếp theo
+ D Tệp tin chưa được theo dõi phiên bản
+#322 05 lms-ch05-end-018 
+Trong hệ thống quản lý phiên bản, thao tác nào đảm bảo rằng những thay đổi trên một tệp mã nguồn được thực hiện bởi một nhà phát triển sẽ có sẵn cho tất cả những nhà phát triển khác?
+ A Branching
+ B Check-out
+ C Merging
+*D Check-in
+#323 05 lms-ch05-end-016 
+Trong khóa học này, thuật ngữ SCM là viết tắt cho?
+ A Software Change Management
+ B Supply Chain Management
+ C System Crossover Management
+*D Software Configuration Management
+#324 05 lms-0503-002 
+Trong quá trình làm việc với công cụ quản lý phiên bản, chuỗi hoạt động nào là phù hợp để chỉnh sửa tệp mã nguồn hiện có?
+ A Check-out, thực hiện sửa đổi tệp mã nguồn ở phía máy chủ và check-in
+ B Check-in, sửa đổi bản sao của tệp mã nguồn trên máy cục bộ và check-out
+*C Check-out, sửa đổi bản sao của tệp mã nguồn trên máy cục bộ và check-in
+ D Check-in, thực hiện sửa đổi tệp mã nguồn ở phía máy chủ và check-out
+#325 05 exam20221m-017 [HÌNH exam20221-mock-p007,exam20221-mock-p013] ?
+Tuỳ lệnh cho phép khi chuyển đến một nhánh, nếu nhánh đó không tồn tại thì tạo nhánh mới tương ứng?
+ A -b
+ B -new
+ C -n
+ D -new-branch
+#326 05 lms-0502-001 
+Vai trò chịu trách nhiệm xác định các mục cấu hình và xác định các thủ tục để tạo các sự tăng trưởng và các bản phát hành?
+ A Tất cả các phương án còn lại
+ B Lập trình viên
+*C Người quản lý cấu hình
+ D Ban kiểm soát thay đổi
+#327 05 q100-p2-033 
+Việc kết hợp các mã nguồn chương trình, thư viện và dữ liệu, biên dịch sau đó liên kết để tạo ra một hệ thống thực thi được là:
+*A Xây dựng hệ thống
+ B Quản lý phiên bản bàn giao
+ C Quản lý thay đổi
+ D Quản lý cấu hình
+#328 05 q100-p2-041 
+Điều gì kết hợp các thủ tục và công cụ để quản lý các phiên bản khác nhau của các đối tượng cấu hình được tạo ra trong quy trình phát triển phần mềm?
+ A Quản lý thay đổi (Change Control)
+*B Quản lý phiên bản (Version Control)
+ C SCIs
+ D Không có đáp án nào đúng
+#329 05 lms-0504-001 
+Điều nào sau đây cần được xem xét khi lựa chọn công cụ quản lý cấu hình phần mềm?
+*A Tất cả các phương án còn lại
+ B Môi trường phát triển
+ C Yêu cầu phần cứng
+ D Hỗ trợ hệ điều hành
+#330 05 q100-p2-089 
+Đáp án nào trong các đáp án sau không phải là một nhiệm cụ của quản lý cấu hình phần mềm?
+ A Xác định các thành phần cấu hình
+*B Quản lý rủi ro
+ C Quản lý phiên bản bàn giao
+ D Quản lý nhánh phát triển
+#331 05 exam20221-042 ?
+Đâu không là định nghĩa của công nghệ phần mềm?
+ A Là lĩnh vực liên quan đến lý thuyết, phương pháp và công cụ dùng cho phát triển phần mềm
+ B Là việc xây dựng phần mềm nhiều phiên bản bởi nhiều người
+ C Là lĩnh vực khoa học về các phương pháp luận, kỹ thuật và công cụ tích hợp trong quy trình sản xuất và vận hành phần mềm nhằm tạo ra phần mềm với những chất lượng mong muốn
+ D Là lĩnh vực khoa học để tạo ra chương trình máy tính, dữ liệu và các tài liệu liên quan
+#332 05 lms-ch05-end-009 
+Đặc trưng của hệ thống kiểm soát phiên bản?
+ A Ghi lại lịch sử thay đổi
+ B Sử dụng các cơ chế lưu trữ phiên bản hiệu quả
+ C Định danh phiên bản và bản phát hành
+*D Tất cả các phương án còn lại
+#333 06 lms-ch06-end-017 [HÌNH lms-ch06-end-p011-01] 
+Actor T có thể thực hiện use-case nào?
+*A J
+ B C
+ C B
+#334 06 maianh-s008 [HÌNH maianh-slide-p039] ?
+Actors in a use case diagram ...
+ A ... might use the described system.
+ B ... interact with the described system.
+ C ... represent roles of the users of the described system.
+ D ... can be linked to abstract and non-abstract use cases via associations.
+ E ... interact with the system in the form of <<include>>-relationships.
+ F ... might be used by the described system.
+ G ... are always located within the described system.
+ H ... can be linked to each other by inheritance.
+ I ... communicate with use cases and other actors.
+#335 06 lms-0604-002 
+Biểu đồ máy hữu hạn trạng thái mô hình hoá khía cạnh nào của hệ thống phần mềm?
+ A Mô hình hoá các sự kiện dẫn tới một chức năng nào đó được thực hiện
+ B Mô hình hoá các ràng buộc và điều kiện dẫn tới sự chuyển trạng thái của một đối tượng dữ liệu cụ thể
+*C Mô hình hoá các trạng thái khác nhau của một đối tượng dữ liệu cụ thể trong hệ thống và các sự kiện/bộ kích hoạt dẫn tới sự chuyển trạng thái đó
+ D Mô hình hoá sự chuyển trạng thái của các đối tượng khác nhau trong hệ thống
+#336 06 lms-0603-004 /
+Biểu đồ nào giúp mô hình hoá nghiệp vụ của hệ thống?
+*A Biểu đồ hoạt động
+ B Biểu đồ tuần tự
+*C Biểu đồ ca sử dụng
+*D Biểu đồ máy trạng thái
+#337 06 lms-pr01-004 
+Bước nào không phải là bước của kỹ thuật xác định yêu cầu?
+*A Yêu cầu thiết kế
+ B Phân tích yêu cầu
+ C Gợi ý yêu cầu
+ D Tài liệu yêu cầu
+#338 06 maianh-p1-011 
+Bước đầu tiên của phân tích yêu cầu là gì?
+*A Xác định bên liên quan
+ B Liệt kê các yêu cầu
+ C Thu thập yêu cầu
+ D Tất cả những điều đã đề cập
+#339 06 q100-p1-078 
+Ca sử dụng (usecase) chứa những mô tả về?
+ A Những testcases cho sản phẩm phần mềm
+*B Phần mềm thực hiện như thế nào khi được dùng trong một tình huống cho trước
+ C Những công cụ CASE sẽ được dùng như thế nào để xây dựng hệ thống
+ D Kế hoạch xây dựng cho sản phẩm phần mềm
+#340 06 lms-0604-004 
+Chọn phát biểu đúng nhất của Kho dữ liệu trong mô hình hướng luồng dữ liệu DFD
+ A Là nơi lưu trữ dữ liệu cho Hệ thống
+ B Là tiền đề để xây dựng các thực thể dữ liệu khi PT Hệ thống về dữ liệu
+ C Là 1 trong 5 thành phần của mô hình DFD
+*D Là nơi lưu trữ dữ liệu cần thiết, lâu dài cho các tiến trình xử lý của hệ thống
+#341 06 lms-0603-005 [HÌNH lms-0603-p003-01] 
+Các biểu đồ nào của UML thể hiện góc nhìn tĩnh (static view) của hệ thống?
+ A Biểu đồ máy hữu hạn
+*B Biểu đồ lớp và biểu đồ triển khai
+ C Biểu đồ ca sử dụng
+ D Biểu đồ cộng tác
+#342 06 lms-0603-003 
+Các biểu đồ nào của UML thể hiện góc nhìn động của hệ thống?
+ A Biểu đồ gói
+ B Biểu đồ lớp
+*C Biểu đồ cộng tác
+ D Biểu đồ thành phần và biểu đồ triển khai
+#343 06 q100-p2-028 
+Các mức đặc tả yêu cầu:
+ A Định ra yêu cầu, đặc tả yêu cầu, đặc tả chức năng
+*B Định ra yêu cầu, đặc tả yêu cầu, đặc tả thiết kế.
+ C Đặc tả chức năng, đặc tả phần mềm, đặc tả thiết kế.
+ D Định ra yêu cầu, đặc tả phần mềm, đặc tả thiết kế.
+#344 06 q100-p2-029 
+Có bao nhiêu giai đoạn trong phân tích yêu cầu
+ A 3
+ B 4
+*C 5
+ D 6
+#345 06 lms-0604-005 
+Công cụ đặc tả hình thức các yêu cầu chức năng của phần mềm theo tiếp cận cấu trúc. Chọn phát biểu đúng nhất.
+ A Đặc tả bằng ngôn ngữ tự nhiên có cấu trúc
+*B Biểu đồ luồng dữ liệu DFD, Máy trạng thái hữu hạn FSM, Mạng Petri
+ C Tất cả các mục trên
+ D Biểu đồ luồng dữ liệu DFD, Máy trạng thái hữu hạn FSM, Mạng Petri, ngôn ngữ đặc tả Z
+#346 06 exam20231gk-009 [HÌNH exam20231-gk-p005,exam20231-gk-p006] ?
+Given the following use case diagram using UML2 standard. Which of the following statements are correct? 1) As Z extends X, during the course of X, Z might or might not be invoked. Since Z communicates with C, therefore C might or might not communicate with X. 2) B communicates with Y, C inherits from B therefore C can also communicate with Y. B or C can communicate with Y, separately. Y inherits from X and X communicates with A then A can communicate with Y. A and B can communicate with Y together. 3) C inherits from B, B communicates with Y then C can communicate with Y. A communicates with X, Y inherits from X then A can communicate with Y. A and C can communicate with Y together. 4) C or B can communicate with Z.
+ A 1
+ B 2
+ C 1 and 4
+ D 1 and 2
+ E 2 and 3
+ F 2
+ G 3
+#347 06 exam20231gk-008 [HÌNH exam20231-gk-p004,exam20231-gk-p005] ?
+Given the following use case diagram using UML2 standard. Which of the following statements are correct? 1) Because A communicates with X, B inherits from A then B can communicate with X too. 2) Because Y inherits from X, Y can communicate with A through communication of X. Moreover, Y includes Z therefore A or B can communicate with Z. 3) Because Z inherits from W, Z can communicate with C through communication of W. Consequently, there are two actors of the same role C can communicate with Z at the same time. 4) A and B can communicate with X or Y together.
+ A 1
+ B 1 and 2
+ C 2 and 3
+ D 1 and 3
+ E 3
+ F 4
+#348 06 exam20231gk-007 [HÌNH exam20231-gk-p004] ?
+Given the following use case diagram using UML2 standard. Which of the following statements are correct about the use-case Y? 1) Only one actor of role A and one actor of role B can do Y together. 2) Two actors of the same role A can communicate with Y, together. 3) One actor of role B and two actors of role A can communicate with Y at the same time. 4) Three actors of the same role A can communicate with Y at the same time. 5) Y inherits from X the communication with A, therefore there are two actors of role A can communicate with Y at the same time. 6) Two actors of role B and one actor of role A can communicate with Y, together.
+ A 1
+ B 2
+ C 2 and 5
+ D 3
+ E 4
+ F 6
+#349 06 maianh-s021 [HÌNH maianh-slide-p052] ?
+How do you model the following situation with a UML2 use case diagram: A mechanic does a car service. During that service, it might be necessary to change the break unit.
+ A [Diagram A] Actor 'mechanic' associates with both 'change break unit' (top) and 'do car service' (bottom). Dashed arrow labeled «extend» from 'change break unit' pointing down to 'do car service'.
+ B [Diagram B] Actor 'mechanic' associates with both 'change break unit' and 'do car service'. Dashed arrow labeled «extend» from 'do car service' pointing up to 'change break unit'.
+ C [Diagram C] Actor 'mechanic' associates with both 'change break unit' and 'do car service'. Dashed arrow labeled «include» from 'change break unit' pointing down to 'do car service'.
+ D [Diagram D] Actor 'mechanic' associates with both 'change break unit' and 'do car service'. Dashed arrow labeled «include» from 'do car service' pointing up to 'change break unit'.
+ E [Diagram E] Actor 'mechanic' associates with both 'change break unit' and 'do car service'. Solid generalization arrow (hollow triangle) from 'change break unit' pointing down to 'do car service'.
+#350 06 maianh-s010 [HÌNH maianh-slide-p041] ?
+How do you model the following situation with a UML2 use case diagram: A person goes for lunch. In the course of that it might be necessary that the person withdraws cash from an ATM.
+ A [Diagram A] Actor 'person' associates with both 'go for lunch' and 'withdraw cash'. Dashed arrow labeled «extend» from 'withdraw cash' pointing up to 'go for lunch'.
+ B [Diagram B] Actor 'person' associates with both 'go for lunch' and 'withdraw cash'. Solid generalization arrow (hollow triangle) from 'go for lunch' pointing down to 'withdraw cash'.
+ C [Diagram C] Actor 'person' associates with both 'go for lunch' and 'withdraw cash'. Dashed arrow labeled «include» from 'withdraw cash' pointing up to 'go for lunch'.
+ D [Diagram D] Actor 'person' associates with both 'go for lunch' and 'withdraw cash'. Dashed arrow labeled «include» from 'go for lunch' pointing down to 'withdraw cash'.
+ E [Diagram E] Actor 'person' associates with both 'go for lunch' and 'withdraw cash'. Dashed arrow labeled «extend» from 'go for lunch' pointing down to 'withdraw cash'.
+ F [Diagram F] Actor 'person' associates with both 'go for lunch' and 'withdraw cash'. Solid generalization arrow (hollow triangle) from 'withdraw cash' pointing up to 'go for lunch'.
+#351 06 maianh-s017 [HÌNH maianh-slide-p048] ?
+How do you model the following situation with a UML2 use case diagram: A travel booking is cancelled by a staff member or by the department head (who also is a staff member).
+ A [Diagram A] Actors 'staff' and 'department head' both generalize (hollow triangle arrows) up to '{abstract} staff'. Only '{abstract} staff' associates with 'cancel booking'.
+ B [Diagram B] Actor 'staff' generalizes up to 'department head' (hollow triangle arrow pointing up from 'staff' to 'department head'). Only 'department head' associates with 'cancel booking'.
+ C [Diagram C] Actor 'department head' generalizes up to 'staff' (hollow triangle arrow pointing up from 'department head' to 'staff'). Only 'staff' associates with 'cancel booking'.
+ D [Diagram D] Actors 'department head' and 'staff' both associate directly with 'cancel booking'. No generalization between actors.
+#352 06 exam20231gk-006 [HÌNH exam20231-gk-p003,exam20231-gk-p004] ?
+How do you model the following situation with a UML2 use case diagram? “In an insurance company, either a seller SD or a seller MD can make contract with a customer, but nobody else. During this course, the customer needs to sign and approve the contract. The contract is finally confirmed by the director of the insurance company.” 1) 2) 3) 4) 5)
+ A 1
+ B 2
+ C 3
+ D 4
+ E 5
+#353 06 maianh-s009 [HÌNH maianh-slide-p040] ?
+How do you model the following situation with a UML2 use case diagram: The directors or his secretary are allowed to make an appointment, but nobody else.
+ A [Diagram A] Actors 'secretary' (top) and 'director' (bottom) both associate with 'make appointment'. Solid generalization arrow (hollow triangle) points up from 'director' to 'secretary' ('director' inherits from 'secretary').
+ B [Diagram B] Actors 'secretary' and 'director' both generalize (hollow triangle arrows) up to '{abstract} staff'. Only '{abstract} staff' associates with 'make appointment'.
+ C [Diagram C] Actors 'secretary' and 'director' both associate directly with 'make appointment'. No generalization between actors.
+ D [Diagram D] Actors 'secretary' and 'director' both generalize (hollow triangle arrows) up to concrete actor 'staff' (not marked {abstract}). Only 'staff' associates with 'make appointment'.

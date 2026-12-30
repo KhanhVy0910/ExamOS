@@ -1,0 +1,1315 @@
+[
+ {
+  "id": "formula-ce-ch01-01",
+  "subject": "communication-engineering",
+  "chapter": 1,
+  "name": "Điều kiện lấy mẫu Nyquist–Shannon",
+  "latex": "f_s \\ge 2f_{max}",
+  "conditions": "Tín hiệu có phổ giới hạn tới f_max",
+  "variables": [
+   "f_s: tần số lấy mẫu",
+   "f_max: tần số cao nhất trong phổ"
+  ],
+  "example": "f_max = 4 kHz cần f_s ≥ 8 kHz",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     15
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     33
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch01-02",
+  "subject": "communication-engineering",
+  "chapter": 1,
+  "name": "Tỉ số tín hiệu trên nhiễu",
+  "latex": "SNR=\\frac{P}{N_0B}",
+  "conditions": "Nhiễu trắng có mật độ phổ N0 trong băng thông B",
+  "variables": [
+   "P: công suất tín hiệu [W]",
+   "N_0: mật độ phổ nhiễu [W/Hz]",
+   "B: băng thông [Hz]"
+  ],
+  "example": "P = 100 mW, N0 = 10^-9 W/Hz, B = 10 MHz cho SNR = 10",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     19
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch01-03",
+  "subject": "communication-engineering",
+  "chapter": 1,
+  "name": "Dung lượng kênh Shannon",
+  "latex": "C=B\\log_2(1+SNR)",
+  "conditions": "Kênh AWGN; SNR tính theo số lần, không phải dB",
+  "variables": [
+   "C: dung lượng [bit/s]",
+   "B: băng thông [Hz]"
+  ],
+  "example": "B = 20 MHz, SNR = 30 dB cho C ≈ 199,3 Mbps",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     19
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch02-01",
+  "subject": "communication-engineering",
+  "chapter": 2,
+  "name": "Năng lượng tín hiệu",
+  "latex": "E_g=\\int_{-\\infty}^{\\infty}|g(t)|^2dt",
+  "conditions": "Tín hiệu liên tục; tín hiệu rời rạc thay tích phân bằng tổng",
+  "variables": [
+   "g(t): tín hiệu"
+  ],
+  "example": "Xung biên độ A dài T có E = A²T",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     36,
+     37
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch02-02",
+  "subject": "communication-engineering",
+  "chapter": 2,
+  "name": "Công suất trung bình",
+  "latex": "P_g=\\lim_{T\\to\\infty}\\frac1T\\int_{-T/2}^{T/2}|g(t)|^2dt",
+  "conditions": "Tín hiệu tuần hoàn chỉ cần lấy trung bình trên một chu kỳ",
+  "variables": [
+   "T: độ dài khoảng quan sát"
+  ],
+  "example": "A cos(ω₀t+θ) có P = A²/2",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     38,
+     39
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch02-03",
+  "subject": "communication-engineering",
+  "chapter": 2,
+  "name": "Sai số lượng tử tối đa",
+  "latex": "e_{max}=\\frac{x_{max}-x_{min}}{2^{n+1}}",
+  "conditions": "Lượng tử đều với n bit, làm tròn về mức gần nhất",
+  "variables": [
+   "n: số bit mỗi mẫu",
+   "x_max, x_min: biên của dải"
+  ],
+  "example": "Dải 8 V, n = 3 cho sai số tối đa 0,5 V",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     35
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch02-04",
+  "subject": "communication-engineering",
+  "chapter": 2,
+  "name": "Tín hiệu lấy mẫu",
+  "latex": "s_\\delta(t)=s(t)\\sum_{n}\\delta(t-nT)=\\sum_n s(nT)\\delta(t-nT)",
+  "conditions": "Lấy mẫu lý tưởng, chu kỳ T = 1/f_s",
+  "variables": [
+   "T: chu kỳ lấy mẫu"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     32,
+     33
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch03-01",
+  "subject": "communication-engineering",
+  "chapter": 3,
+  "name": "Thời gian bit và ký hiệu",
+  "latex": "T_b=\\frac1{R_b},\\quad T=kT_b,\\quad R=\\frac{R_b}{k}",
+  "conditions": "Mỗi ký hiệu mang k bit",
+  "variables": [
+   "R_b: tốc độ bit",
+   "R: tốc độ ký hiệu",
+   "T: chu kỳ ký hiệu"
+  ],
+  "example": "R_b = 1000 bps cho T_b = 1 ms",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     53
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     56
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch03-02",
+  "subject": "communication-engineering",
+  "chapter": 3,
+  "name": "Số tín hiệu trong chùm",
+  "latex": "m=2^k\\iff k=\\log_2m",
+  "conditions": "Dùng hết các nhóm k bit",
+  "variables": [
+   "m: số tín hiệu",
+   "k: số bit mỗi ký hiệu"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     56
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch03-03",
+  "subject": "communication-engineering",
+  "chapter": 3,
+  "name": "Khoảng cách Hamming",
+  "latex": "d_H(x,y)=\\sum_{i=1}^{n}|x_i-y_i|",
+  "conditions": "Hai chuỗi nhị phân cùng độ dài",
+  "variables": [
+   "x, y: hai chuỗi nhị phân"
+  ],
+  "example": "d_H(101,111) = 1",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     58
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch04-01",
+  "subject": "communication-engineering",
+  "chapter": 4,
+  "name": "Mô hình kênh AWGN",
+  "latex": "r(t)=s(t)+n(t)",
+  "conditions": "H(f) = 1; n(t) Gauss, kỳ vọng 0, mật độ phổ N0/2",
+  "variables": [
+   "s: tín hiệu phát",
+   "n: nhiễu",
+   "r: tín hiệu thu"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     72
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch04-02",
+  "subject": "communication-engineering",
+  "chapter": 4,
+  "name": "Hệ số chiếu lên cơ sở",
+  "latex": "s_{ij}=\\int_0^Ts_i(t)b_j(t)dt",
+  "conditions": "b_j thuộc cơ sở trực chuẩn trên [0, T)",
+  "variables": [
+   "s_ij: tọa độ thứ j của s_i"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     77,
+     78
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch04-03",
+  "subject": "communication-engineering",
+  "chapter": 4,
+  "name": "Khôi phục tín hiệu từ véc-tơ",
+  "latex": "s_i(t)=\\sum_{j=1}^{d}s_{ij}b_j(t)",
+  "conditions": "s_i thuộc không gian sinh bởi cơ sở",
+  "variables": [
+   "d: số chiều"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     74
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     78
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch04-04",
+  "subject": "communication-engineering",
+  "chapter": 4,
+  "name": "Bước Gram–Schmidt",
+  "latex": "b_i^*(t)=s_i(t)-\\sum_{j=1}^{i-1}s_{ij}b_j(t),\\quad b_i(t)=\\frac{b_i^*(t)}{\\sqrt{E(b_i^*)}}",
+  "conditions": "Chỉ chuẩn hóa khi b_i^* khác 0",
+  "variables": [
+   "b_i^*: phần của s_i vuông góc với các cơ sở trước"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     74,
+     75
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch04-05",
+  "subject": "communication-engineering",
+  "chapter": 4,
+  "name": "Bảo toàn năng lượng",
+  "latex": "E=\\int_0^Ts^2(t)dt=\\sum_{j=1}^{d}s_j^2=\\|\\mathbf s\\|^2",
+  "conditions": "s(t) thuộc không gian tín hiệu, cơ sở trực chuẩn",
+  "variables": [
+   "s_j: tọa độ"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     79
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch04-06",
+  "subject": "communication-engineering",
+  "chapter": 4,
+  "name": "Năng lượng trung bình",
+  "latex": "E_s=\\frac1m\\sum_{i=1}^{m}\\|\\mathbf s_i\\|^2,\\quad E_b=\\frac{E_s}{k}",
+  "conditions": "Các tín hiệu đồng xác suất; k = log2 m",
+  "variables": [
+   "E_s: năng lượng ký hiệu",
+   "E_b: năng lượng bit"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     79,
+     80
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch05-01",
+  "subject": "communication-engineering",
+  "chapter": 5,
+  "name": "Thành phần nhiễu trên cơ sở",
+  "latex": "n_j\\sim\\mathcal N\\left(0,\\frac{N_0}2\\right)",
+  "conditions": "Kênh AWGN, cơ sở trực chuẩn; các n_j độc lập",
+  "variables": [
+   "n_j: hình chiếu của nhiễu lên b_j"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     89,
+     90
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch05-02",
+  "subject": "communication-engineering",
+  "chapter": 5,
+  "name": "Tiêu chuẩn MAP",
+  "latex": "\\hat x=\\arg\\max_x\\Pr(Y=y|X=x)\\Pr(X=x)",
+  "conditions": "Biết xác suất tiên nghiệm",
+  "variables": [
+   "x: tín hiệu phát",
+   "y: quan sát"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     94,
+     96
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch05-03",
+  "subject": "communication-engineering",
+  "chapter": 5,
+  "name": "Tiêu chuẩn ML",
+  "latex": "\\hat x=\\arg\\max_x\\Pr(Y=y|X=x)",
+  "conditions": "Tương đương MAP khi các x đồng xác suất",
+  "variables": [
+   "x: tín hiệu phát",
+   "y: quan sát"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     95,
+     96
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch05-04",
+  "subject": "communication-engineering",
+  "chapter": 5,
+  "name": "Khoảng cách tối thiểu",
+  "latex": "\\mathbf s_R=\\arg\\min_{\\mathbf s_i\\in\\mathcal M}\\sum_{j=1}^{d}(\\rho_j-s_{ij})^2",
+  "conditions": "Tiêu chuẩn ML trên kênh AWGN",
+  "variables": [
+   "ρ: véc-tơ nhận"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     98
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch05-05",
+  "subject": "communication-engineering",
+  "chapter": 5,
+  "name": "Vùng Voronoi",
+  "latex": "V(\\mathbf s_i)=\\{\\rho\\in\\mathbb R^d: d_E(\\rho,\\mathbf s_i)\\le d_E(\\rho,\\mathbf s),\\ \\forall\\mathbf s\\in\\mathcal M\\}",
+  "conditions": "ML với nhiễu Gauss",
+  "variables": [
+   "d_E: khoảng cách Euclid"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     99
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch06-01",
+  "subject": "communication-engineering",
+  "chapter": 6,
+  "name": "Đáp ứng xung bộ lọc phối hợp",
+  "latex": "h(t)=b_j(T-t)",
+  "conditions": "Lấy mẫu đầu ra tại t = T, xung dài T",
+  "variables": [
+   "b_j: tín hiệu cơ sở"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     108
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch06-02",
+  "subject": "communication-engineering",
+  "chapter": 6,
+  "name": "Đầu ra tại thời điểm lấy mẫu",
+  "latex": "y(T)=\\int_0^T\\rho(\\tau)b_j(\\tau)d\\tau=\\rho_j",
+  "conditions": "Bộ lọc phối hợp với b_j",
+  "variables": [
+   "ρ_j: hình chiếu của tín hiệu nhận"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     108,
+     109
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch06-03",
+  "subject": "communication-engineering",
+  "chapter": 6,
+  "name": "Quyết định của bộ thu tương quan",
+  "latex": "\\mathbf s_R=\\arg\\max_i\\left(\\int_0^T\\rho(t)s_i(t)dt-\\frac{E_{s_i}}2\\right)",
+  "conditions": "ML trên kênh AWGN",
+  "variables": [
+   "E_{s_i}: năng lượng của s_i"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     115,
+     116
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch07-01",
+  "subject": "communication-engineering",
+  "chapter": 7,
+  "name": "Quan hệ SNR và Eb/N0",
+  "latex": "\\frac SN=\\frac{E_b}{N_0}\\cdot\\frac{R_b}{B}=\\frac{E_b}{N_0}\\eta",
+  "conditions": "Nhiễu trắng trong băng thông B",
+  "variables": [
+   "η: hiệu suất phổ",
+   "E_b: năng lượng bit"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     126,
+     127
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch07-02",
+  "subject": "communication-engineering",
+  "chapter": 7,
+  "name": "Hiệu suất phổ",
+  "latex": "\\eta=\\frac{R_b}{B}",
+  "conditions": "Mọi hệ thống truyền số",
+  "variables": [
+   "R_b: tốc độ bit",
+   "B: băng thông"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     127
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch07-03",
+  "subject": "communication-engineering",
+  "chapter": 7,
+  "name": "Xác suất Gauss vượt ngưỡng",
+  "latex": "\\Pr(n>x)=\\frac12\\mathrm{erfc}\\left(\\frac{x-\\mu}{\\sqrt2\\,\\sigma}\\right)",
+  "conditions": "n ~ N(μ, σ²); với AWGN: μ = 0, σ² = N0/2 thì bằng ½erfc(x/√N0)",
+  "variables": [
+   "μ: kỳ vọng",
+   "σ²: phương sai"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     130,
+     131
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch07-04",
+  "subject": "communication-engineering",
+  "chapter": 7,
+  "name": "Lỗi theo khoảng cách hai tín hiệu",
+  "latex": "\\Pr{}_s(e)=\\frac12\\mathrm{erfc}\\left(\\frac{d}{2\\sqrt{N_0}}\\right)",
+  "conditions": "Hai tín hiệu đồng xác suất, AWGN, quyết định ML",
+  "variables": [
+   "d: khoảng cách Euclid giữa hai tín hiệu"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     134
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch07-05",
+  "subject": "communication-engineering",
+  "chapter": 7,
+  "name": "BER tín hiệu đối cực",
+  "latex": "\\Pr{}_b(e)=\\frac12\\mathrm{erfc}\\sqrt{\\frac{E_b}{N_0}}",
+  "conditions": "Hai tín hiệu ±√Eb đồng xác suất, AWGN, ML",
+  "variables": [
+   "E_b: năng lượng bit",
+   "N_0: mật độ phổ nhiễu"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     134,
+     135
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch07-06",
+  "subject": "communication-engineering",
+  "chapter": 7,
+  "name": "BER trung bình theo gán nhãn",
+  "latex": "\\Pr{}_b(e)=\\frac1m\\sum_{i=1}^{m}\\sum_{j\\ne i}\\frac{d_H(v_j,v_i)}{k}\\Pr(\\rho\\in V(s_j)|s_T=s_i)",
+  "conditions": "Các ký hiệu đồng xác suất",
+  "variables": [
+   "d_H: khoảng cách Hamming",
+   "k: số bit mỗi ký hiệu"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     129,
+     130
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch08-01",
+  "subject": "communication-engineering",
+  "chapter": 8,
+  "name": "BER tín hiệu trực giao",
+  "latex": "\\Pr{}_b(e)=\\frac12\\mathrm{erfc}\\sqrt{\\frac{E_b}{2N_0}}",
+  "conditions": "Hai tín hiệu trực giao cùng năng lượng, AWGN, ML",
+  "variables": [
+   "E_b: năng lượng bit"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     143
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch08-02",
+  "subject": "communication-engineering",
+  "chapter": 8,
+  "name": "SER tiệm cận",
+  "latex": "\\Pr{}_s(e)\\approx\\frac12A_{min}\\mathrm{erfc}\\sqrt{\\frac{d_{min}^2}{4N_0}}",
+  "conditions": "SNR cao",
+  "variables": [
+   "A_min: số láng giềng gần nhất",
+   "d_min: khoảng cách nhỏ nhất"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     145
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch08-03",
+  "subject": "communication-engineering",
+  "chapter": 8,
+  "name": "BER tiệm cận",
+  "latex": "\\Pr{}_b(e)\\approx\\frac12\\frac{w_{min}}{k}\\mathrm{erfc}\\sqrt{\\frac{d_{min}^2}{4N_0}}",
+  "conditions": "SNR cao",
+  "variables": [
+   "w_min: tổng khoảng cách Hamming",
+   "k = log2 m"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     145
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch08-04",
+  "subject": "communication-engineering",
+  "chapter": 8,
+  "name": "PSD từ tự tương quan",
+  "latex": "G_s(f)=\\int_{-\\infty}^{\\infty}R_s(\\tau)e^{-j2\\pi f\\tau}d\\tau",
+  "conditions": "Quá trình dừng",
+  "variables": [
+   "R_s(τ) = E{s(t)s(t+τ)}"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     148
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch08-05",
+  "subject": "communication-engineering",
+  "chapter": 8,
+  "name": "PSD của tín hiệu điều chế tuyến tính",
+  "latex": "G_s(f)=\\sigma_a^2\\frac{|P(f)|^2}{T}",
+  "conditions": "a[n] độc lập, kỳ vọng 0, phương sai σ_a²",
+  "variables": [
+   "P(f): phổ của xung p(t)",
+   "T: chu kỳ ký hiệu"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     152
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch08-06",
+  "subject": "communication-engineering",
+  "chapter": 8,
+  "name": "PSD xung đối cực chữ nhật",
+  "latex": "G_s(f)=A^2T\\left(\\frac{\\sin\\pi fT}{\\pi fT}\\right)^2",
+  "conditions": "Biên độ ±A đồng xác suất, xung chữ nhật dài T",
+  "variables": [
+   "A: biên độ"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     153
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch08-07",
+  "subject": "communication-engineering",
+  "chapter": 8,
+  "name": "PSD khi nhân sóng mang",
+  "latex": "G_{s'}(f)=\\frac14\\left[G_s(f-f_0)+G_s(f+f_0)\\right]",
+  "conditions": "s'(t) = s(t)cos(2πf0t), f0 lớn hơn băng thông",
+  "variables": [
+   "f_0: tần số sóng mang"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     156
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch08-08",
+  "subject": "communication-engineering",
+  "chapter": 8,
+  "name": "PSD qua hệ LTI",
+  "latex": "G_r(f)=|H(f)|^2G_s(f)",
+  "conditions": "Hệ tuyến tính bất biến theo thời gian",
+  "variables": [
+   "H(f): đáp ứng tần số"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     154
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch09-01",
+  "subject": "communication-engineering",
+  "chapter": 9,
+  "name": "Đáp ứng tổng hợp",
+  "latex": "x(t)=p(t)\\otimes q(t)",
+  "conditions": "Kênh lý tưởng H(f) = 1",
+  "variables": [
+   "p: bộ lọc phát",
+   "q: bộ lọc thu",
+   "⊗: tích chập"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     168,
+     169
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch09-02",
+  "subject": "communication-engineering",
+  "chapter": 9,
+  "name": "Mẫu nhận có ISI",
+  "latex": "\\rho[n]=x[0]a[n]+\\sum_{i\\ne0}x[i]a[n-i]",
+  "conditions": "Không xét nhiễu",
+  "variables": [
+   "x[i] = x(t0 + iT)"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     169
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch09-03",
+  "subject": "communication-engineering",
+  "chapter": 9,
+  "name": "Nyquist miền thời gian",
+  "latex": "x(t_0+iT)=\\begin{cases}1&i=0\\\\0&i\\ne0\\end{cases}",
+  "conditions": "Không có ISI",
+  "variables": [
+   "T: chu kỳ ký hiệu",
+   "t_0: thời điểm lấy mẫu đầu"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     173
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch09-04",
+  "subject": "communication-engineering",
+  "chapter": 9,
+  "name": "Nyquist miền tần số",
+  "latex": "\\sum_{n=-\\infty}^{\\infty}X\\left(f-\\frac nT\\right)=T",
+  "conditions": "Tương đương điều kiện miền thời gian",
+  "variables": [
+   "X(f): phổ của x(t)"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     173
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch09-05",
+  "subject": "communication-engineering",
+  "chapter": 9,
+  "name": "Xung cốt nâng",
+  "latex": "x(t)=\\frac{\\sin(\\pi t/T)}{\\pi t/T}\\cdot\\frac{\\cos(\\alpha\\pi t/T)}{1-(2\\alpha t/T)^2}",
+  "conditions": "0 ≤ α ≤ 1",
+  "variables": [
+   "α: hệ số cuốn"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     178
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch09-06",
+  "subject": "communication-engineering",
+  "chapter": 9,
+  "name": "Băng thông băng cơ sở với RC/RRC",
+  "latex": "B=\\frac{1+\\alpha}{2T}=\\frac R2(1+\\alpha)",
+  "conditions": "Tín hiệu băng cơ sở; α = 0 cho băng thông Nyquist tối thiểu",
+  "variables": [
+   "R: tốc độ ký hiệu"
+  ],
+  "example": "R = 1 Msymbol/s, α = 0,5 cho B = 0,75 MHz",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     181
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch10-01",
+  "subject": "communication-engineering",
+  "chapter": 10,
+  "name": "Hiệu suất phổ m-PAM",
+  "latex": "\\eta=\\frac{2k}{1+\\alpha}",
+  "conditions": "Băng cơ sở, bộ lọc RRC; α = 0 cho 2k",
+  "variables": [
+   "k = log2 m",
+   "α: hệ số cuốn"
+  ],
+  "example": "4-PAM, α = 0,5 cho η ≈ 2,67 bit/s/Hz",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     211
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch10-02",
+  "subject": "communication-engineering",
+  "chapter": 10,
+  "name": "Hiệu suất phổ m-ASK",
+  "latex": "\\eta=\\frac{k}{1+\\alpha}",
+  "conditions": "Thông dải, bộ lọc RRC; α = 0 cho k",
+  "variables": [
+   "k = log2 m"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     218
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch10-03",
+  "subject": "communication-engineering",
+  "chapter": 10,
+  "name": "BER tiệm cận m-PAM",
+  "latex": "\\Pr{}_b(e)\\approx\\frac{m-1}{mk}\\mathrm{erfc}\\sqrt{\\frac{3k}{m^2-1}\\frac{E_b}{N_0}}",
+  "conditions": "Gán nhãn Gray, SNR cao, AWGN",
+  "variables": [
+   "m: số mức",
+   "k = log2 m"
+  ],
+  "example": "4-PAM: (3/8)erfc√(0,4·Eb/N0)",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     214
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch10-04",
+  "subject": "communication-engineering",
+  "chapter": 10,
+  "name": "Phổ mã lưỡng cực NRZ",
+  "latex": "G_s(f)=A^2T\\,\\mathrm{sinc}^2(fT)",
+  "conditions": "Bit độc lập, đồng xác suất",
+  "variables": [
+   "A: biên độ",
+   "T: chu kỳ bit"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     199
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch10-05",
+  "subject": "communication-engineering",
+  "chapter": 10,
+  "name": "Phổ mã Manchester",
+  "latex": "G_s(f)=A^2T\\frac{\\sin^4(\\pi fT/2)}{(\\pi fT/2)^2}",
+  "conditions": "Bit độc lập, đồng xác suất, biên độ ±A",
+  "variables": [
+   "T: chu kỳ bit"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     203
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch10-06",
+  "subject": "communication-engineering",
+  "chapter": 10,
+  "name": "Phổ mã đơn cực NRZ",
+  "latex": "G_s(f)=\\frac{A^2}4T\\,\\mathrm{sinc}^2(fT)+\\frac{A^2}4\\delta(f)",
+  "conditions": "a[n] ∈ {A, 0} đồng xác suất",
+  "variables": [
+   "δ(f): thành phần một chiều"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     205,
+     206
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch10-07",
+  "subject": "communication-engineering",
+  "chapter": 10,
+  "name": "Băng thông với RRC",
+  "latex": "B_{cs}=\\frac{R_b}{2k}(1+\\alpha),\\quad B_{td}=\\frac{R_b}{k}(1+\\alpha)",
+  "conditions": "cs: băng cơ sở (m-PAM); td: thông dải (m-ASK, m-PSK)",
+  "variables": [
+   "R_b: tốc độ bit"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     211
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     218
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch11-01",
+  "subject": "communication-engineering",
+  "chapter": 11,
+  "name": "Tín hiệu m-PSK",
+  "latex": "s_i(t)=A\\,p(t)\\cos(2\\pi f_0t-\\varphi_i),\\quad\\varphi_i=\\Phi+(i-1)\\frac{2\\pi}m",
+  "conditions": "i = 1,…,m; các tín hiệu cùng năng lượng",
+  "variables": [
+   "Φ: pha ban đầu"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     241
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     252
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch11-02",
+  "subject": "communication-engineering",
+  "chapter": 11,
+  "name": "Tín hiệu cầu phương",
+  "latex": "s(t)=i(t)\\cos(2\\pi f_0t)+q(t)\\sin(2\\pi f_0t)=\\mathrm{Re}\\{[i(t)-jq(t)]e^{j2\\pi f_0t}\\}",
+  "conditions": "Quy ước dấu theo giáo trình",
+  "variables": [
+   "i: cùng pha",
+   "q: vuông pha"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     238,
+     239
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch11-03",
+  "subject": "communication-engineering",
+  "chapter": 11,
+  "name": "BER 2-PSK và 4-PSK",
+  "latex": "\\Pr{}_b(e)=\\frac12\\mathrm{erfc}\\sqrt{\\frac{E_b}{N_0}}",
+  "conditions": "AWGN, ML; 4-PSK gán nhãn Gray",
+  "variables": [
+   "E_b: năng lượng bit"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     235
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     250
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch11-04",
+  "subject": "communication-engineering",
+  "chapter": 11,
+  "name": "SER 4-PSK",
+  "latex": "\\Pr{}_s(e)=1-\\left(1-\\frac12\\mathrm{erfc}\\sqrt{\\frac{E_b}{N_0}}\\right)^2",
+  "conditions": "AWGN, ML, hai nhánh độc lập",
+  "variables": [
+   "E_b: năng lượng bit"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     250
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch11-05",
+  "subject": "communication-engineering",
+  "chapter": 11,
+  "name": "BER tiệm cận m-PSK",
+  "latex": "\\Pr{}_b(e)\\approx\\frac1k\\mathrm{erfc}\\sqrt{k\\frac{E_b}{N_0}\\sin^2\\frac\\pi m}",
+  "conditions": "m ≥ 4, gán nhãn Gray, SNR cao",
+  "variables": [
+   "k = log2 m"
+  ],
+  "example": "8-PSK: (1/3)erfc√(0,439·Eb/N0); 16-PSK: (1/4)erfc√(0,152·Eb/N0)",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     259
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch11-06",
+  "subject": "communication-engineering",
+  "chapter": 11,
+  "name": "Hiệu suất phổ m-PSK",
+  "latex": "\\eta=\\frac{k}{1+\\alpha},\\quad B=\\frac{R_b}k(1+\\alpha)",
+  "conditions": "Thông dải, bộ lọc RRC",
+  "variables": [
+   "α: hệ số cuốn"
+  ],
+  "example": "R_b = 10 Mbps, 4-PSK, α = 0,25 cho B = 6,25 MHz",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     229
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     244
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     255,
+     256
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-ce-ch12-01",
+  "subject": "communication-engineering",
+  "chapter": 12,
+  "name": "Ước lượng kỳ vọng và phương sai",
+  "latex": "\\hat\\mu=\\frac1N\\sum_{i=1}^NX_i,\\quad\\hat\\sigma^2=\\frac1N\\sum_{i=1}^N(X_i-\\hat\\mu)^2",
+  "conditions": "Các mẫu độc lập cùng phân phối; N lớn",
+  "variables": [
+   "N: số mẫu"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     267
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ }
+]

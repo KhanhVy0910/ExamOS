@@ -1,0 +1,254 @@
+{
+ "doc": "is-quiz-02",
+ "source": "information-security/exercises/Quiz 2 - Các nguyên tắc ATBM _ Quiz 2 - Các nguyên tắc ATBM _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+ "questions": [
+  {
+   "id": "is-quiz-02:01",
+   "subject": "information-security",
+   "chapter": 1,
+   "topic": "Nguyên tắc ATBM",
+   "type": "single",
+   "stem": "Kiến trúc của thành ốc của An Dương Vương là ví dụ minh họa cho việc thực hiện (những) nguyên tắc ATBM nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Kiểm soát hoàn toàn"
+    },
+    {
+     "key": "B",
+     "text": "Phân quyền tối thiểu"
+    },
+    {
+     "key": "C",
+     "text": "Xử lý mặc định an toàn"
+    },
+    {
+     "key": "D",
+     "text": "Bảo vệ theo chiều sâu"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-02",
+     "pages": [
+      1
+     ],
+     "no": 1,
+     "platform_id": "#876e2d"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-02:02",
+   "subject": "information-security",
+   "chapter": 1,
+   "topic": "Nguyên tắc ATBM",
+   "type": "single",
+   "stem": "Lọ Lem đi dự tiệc về muộn nên không thể vào nhà vì bà mẹ kế đã khóa cửa. Nhưng nàng phát hiện cửa sổ chưa cài chốt nên đã vào được qua lối đó. Nguyên tắc nào không được tuân thủ đã trực tiếp gây ra lỗ hổng ATBM?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Kiểm soát hoàn toàn mọi truy cập"
+    },
+    {
+     "key": "B",
+     "text": "Tối thiểu hóa quyền"
+    },
+    {
+     "key": "C",
+     "text": "Bảo vệ theo chiều sâu"
+    },
+    {
+     "key": "D",
+     "text": "Chia sẻ tối thiểu"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-02",
+     "pages": [
+      1
+     ],
+     "no": 2,
+     "platform_id": "#383163"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-02:03",
+   "subject": "information-security",
+   "chapter": 1,
+   "topic": "Nguyên tắc ATBM",
+   "type": "multiple",
+   "stem": "Sau khi phát hiện hang chứa kho báu bị đột nhập, 40 tên cướp quyết định nâng cấp cánh cửa đá để ngay cả khi thần chú bị lộ thì không ai có thể đi vào. Chúng đã mất một khoản tiền lớn để làm điều này. (Những) nguyên tắc an toàn bảo mật nào đã được thể hiện trong tình huống này?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bảo vệ theo chiều sâu"
+    },
+    {
+     "key": "B",
+     "text": "ATBM là bài toán kinh tế"
+    },
+    {
+     "key": "C",
+     "text": "Dễ sử dụng cho người dùng"
+    },
+    {
+     "key": "D",
+     "text": "Thiết kế mở"
+    }
+   ],
+   "answer": [
+    "A",
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-02",
+     "pages": [
+      1,
+      2
+     ],
+     "no": 3,
+     "platform_id": "#6f02ca"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-02:04",
+   "subject": "information-security",
+   "chapter": 1,
+   "topic": "Nguyên tắc ATBM",
+   "type": "single",
+   "stem": "Quản trị viên bảo vệ mật khẩu cho tài khoản của người dùng bằng cách lưu vào một file và cất giữ trong thư mục mà chỉ mình anh ta biết. Anh ta đã vi phạm nguyên tắc ATBM nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tối thiểu hóa quyền"
+    },
+    {
+     "key": "B",
+     "text": "Dễ dàng cho người sử dụng"
+    },
+    {
+     "key": "C",
+     "text": "Đơn giản trong thiết kế"
+    },
+    {
+     "key": "D",
+     "text": "Thiết kế mở"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-02",
+     "pages": [
+      2
+     ],
+     "no": 4,
+     "platform_id": "#9facd4"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-02:05",
+   "subject": "information-security",
+   "chapter": 1,
+   "topic": "Nguyên tắc ATBM",
+   "type": "single",
+   "stem": "Sau khi Alice là trưởng nhóm hoàn thành một dự án cho công ty, cô ấy được chuyển vào làm thành viên trong nhóm của Bob để thực hiện một dự án khác. Alice không còn truy cập được vào hệ thống quản lý dự án của công ty. Nguyên tắc nào đã được áp dụng ở đây?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Đơn giản trong thiết kế"
+    },
+    {
+     "key": "B",
+     "text": "Thiết kế mở"
+    },
+    {
+     "key": "C",
+     "text": "Kiểm soát hoàn toàn"
+    },
+    {
+     "key": "D",
+     "text": "Tối thiểu hóa quyền"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-02",
+     "pages": [
+      2
+     ],
+     "no": 5,
+     "platform_id": "#e03daf"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-02:06",
+   "subject": "information-security",
+   "chapter": 1,
+   "topic": "Nguyên tắc ATBM",
+   "type": "single",
+   "stem": "Trong tiểu thuyết \"Tiếu ngạo giang hồ\" của Kim Dung, giáo chủ Ma giáo Nhậm Ngã Hành bị giam trong một nhà lao mà cánh cửa có 4 ổ khóa. Mỗi người trong Giang Nam tứ hữu được giao giữ một chìa khóa. (Những) nguyên tắc an toàn bảo mật nào đã được áp dụng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bảo vệ theo chiều sâu"
+    },
+    {
+     "key": "B",
+     "text": "Tối thiểu hóa quyền"
+    },
+    {
+     "key": "C",
+     "text": "Chia sẻ trách nhiệm"
+    },
+    {
+     "key": "D",
+     "text": "Xử lý mặc định an toàn"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-02",
+     "pages": [
+      2
+     ],
+     "no": 6,
+     "platform_id": "#e17946"
+    }
+   ]
+  }
+ ]
+}

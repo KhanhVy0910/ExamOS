@@ -1,0 +1,314 @@
+{
+ "doc": "is-quiz-01",
+ "source": "information-security/exercises/Quiz 1 - Các khái niệm cơ bản về ATTT _ Quiz 1 - Các khái niệm cơ bản về ATTT _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+ "questions": [
+  {
+   "id": "is-quiz-01:01",
+   "subject": "information-security",
+   "chapter": 1,
+   "topic": "Khái niệm cơ bản về ATTT",
+   "type": "multiple",
+   "stem": "(Những) hành động nào sau đây tạo ra lỗ hổng an toàn an ninh thông tin?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Không cập nhật phần mềm"
+    },
+    {
+     "key": "B",
+     "text": "Đăng nhập tài khoản cá nhân khi đang truy cập mạng WiFi tại nơi công cộng"
+    },
+    {
+     "key": "C",
+     "text": "Quản trị viên đọc lén cơ sở dữ liệu chứa mật khẩu của người dùng"
+    },
+    {
+     "key": "D",
+     "text": "Cài đặt phần mềm diệt virus"
+    }
+   ],
+   "answer": [
+    "A",
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-01",
+     "pages": [
+      1
+     ],
+     "no": 1,
+     "platform_id": "#03b6b4"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-01:02",
+   "subject": "information-security",
+   "chapter": 1,
+   "topic": "Khái niệm cơ bản về ATTT",
+   "type": "single",
+   "stem": "Tên của mô hình CIA là viết tắt của những từ nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Computer, Internet, Application"
+    },
+    {
+     "key": "B",
+     "text": "Correctness, Integrity, Avaibility"
+    },
+    {
+     "key": "C",
+     "text": "Confidentiality, Integrity, Anonymity"
+    },
+    {
+     "key": "D",
+     "text": "Correctness, Integration, Appication"
+    },
+    {
+     "key": "E",
+     "text": "Confidentiality, Integrity, Avaibility"
+    }
+   ],
+   "answer": [
+    "E"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-01",
+     "pages": [
+      1,
+      2
+     ],
+     "no": 2,
+     "platform_id": "#961989"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-01:03",
+   "subject": "information-security",
+   "chapter": 1,
+   "topic": "Khái niệm cơ bản về ATTT",
+   "type": "single",
+   "stem": "Nếu dữ liệu bị mất mà không thể khôi phục thì hệ thống không đáp ứng được (những) yêu cầu an toàn bảo mật nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tính bí mật"
+    },
+    {
+     "key": "B",
+     "text": "Tính toàn vẹn"
+    },
+    {
+     "key": "C",
+     "text": "Tính sẵn sàng"
+    },
+    {
+     "key": "D",
+     "text": "Tính xác thực"
+    },
+    {
+     "key": "E",
+     "text": "Tính ẩn danh"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-01",
+     "pages": [
+      2
+     ],
+     "no": 3,
+     "platform_id": "#71d8e9"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-01:04",
+   "subject": "information-security",
+   "chapter": 1,
+   "topic": "Khái niệm cơ bản về ATTT",
+   "type": "single",
+   "stem": "Khi Bob truy cập mua sách trên website, anh ta phát hiện có thể đổi số tiền cần thanh toán từ 100$ thành 10$. Website không đạt được (những) yêu cầu an toàn bảo mật nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tính bí mật"
+    },
+    {
+     "key": "B",
+     "text": "Tính toàn vẹn"
+    },
+    {
+     "key": "C",
+     "text": "Tính sẵn sàng"
+    },
+    {
+     "key": "D",
+     "text": "Tính xác thực"
+    },
+    {
+     "key": "E",
+     "text": "Tính ẩn danh"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-01",
+     "pages": [
+      2
+     ],
+     "no": 4,
+     "platform_id": "#ba0efd"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-01:05",
+   "subject": "information-security",
+   "chapter": 1,
+   "topic": "Khái niệm cơ bản về ATTT",
+   "type": "single",
+   "stem": "Một ví dụ về yêu cầu_______ là \"Chỉ nhân viên phòng nhân sự mới biết thông tin bảng lương của công ty\".",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tính sẵn sàng"
+    },
+    {
+     "key": "B",
+     "text": "Tính xác thực"
+    },
+    {
+     "key": "C",
+     "text": "Tính ẩn danh"
+    },
+    {
+     "key": "D",
+     "text": "Tính bí mật"
+    },
+    {
+     "key": "E",
+     "text": "Tính toàn vẹn"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-01",
+     "pages": [
+      2
+     ],
+     "no": 5,
+     "platform_id": "#f961bc"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-01:06",
+   "subject": "information-security",
+   "chapter": 1,
+   "topic": "Khái niệm cơ bản về ATTT",
+   "type": "multiple",
+   "stem": "Website mà bạn xây dựng cho khách hàng bị đối thủ tấn công an toàn bảo mật. Bạn sẽ thực hiện (những) hành động nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sử dụng các công cụ tấn công để kiểm thử tìm ra lỗ hổng"
+    },
+    {
+     "key": "B",
+     "text": "Sử dụng các công cụ để tấn công đáp trả đối phương một cách thích đáng"
+    },
+    {
+     "key": "C",
+     "text": "Tìm cách vá lỗ hổng bảo mật của website"
+    },
+    {
+     "key": "D",
+     "text": "Cáo buộc nhân viên quản trị website của khách hàng đã vi phạm các nguyên tắc ATTT"
+    }
+   ],
+   "answer": [
+    "A",
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-01",
+     "pages": [
+      2,
+      3
+     ],
+     "no": 6,
+     "platform_id": "#04fc3a"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-01:07",
+   "subject": "information-security",
+   "chapter": 1,
+   "topic": "Khái niệm cơ bản về ATTT",
+   "type": "single",
+   "stem": "Công ty của bạn sử dụng một hệ thống để quản lý mã nguồn của các dự án sản xuất phần mềm. Bạn thấy rằng hệ thống này không thực hiện sao lưu dữ liệu. Bạn sẽ làm gì trong trường hợp này?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Không cần làm gì vì đó là trách nhiệm của quản trị viên hệ thống."
+    },
+    {
+     "key": "B",
+     "text": "Tự sao lưu mã nguồn của chính mình bằng cách đưa lên các dịch vụ lưu trữ trực tuyến"
+    },
+    {
+     "key": "C",
+     "text": "Tự sao lưu mã nguồn của mình bằng các sap chép sang thiết bị nhớ cá nhân"
+    },
+    {
+     "key": "D",
+     "text": "Giải thích với quản trị viên hệ thống đây là một lỗ hổng an toàn an ninh thông tin"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-01",
+     "pages": [
+      3
+     ],
+     "no": 7,
+     "platform_id": "#5c9f79"
+    }
+   ],
+   "source_feedback": "Câu trảlời đã được gửi"
+  }
+ ]
+}

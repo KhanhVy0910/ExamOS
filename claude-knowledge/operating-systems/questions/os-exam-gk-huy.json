@@ -1,0 +1,873 @@
+{
+ "doc": "os-exam-gk-huy",
+ "source": "operating-systems/past-exams/OS - giữa kì thầy Huy.pdf",
+ "questions": [
+  {
+   "id": "os-exam-gk-huy:A-C01",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Trạng thái tiến trình",
+   "type": "single",
+   "stem": "Cho chương trình sau:\n```c\nint main () { int i = 0;\n  printf(\"Hello students\\n\");\n  for (i = 9; i > 3; i--)\n    if (i % 3 == 0) printf(\"Bye\\n\");\n  return 0; }\n```\nSau khi thực hiện chương trình trên, tiến trình tương ứng sẽ chuyển sang trạng thái chờ đợi (waiting) bao nhiêu lần?",
+   "options": [
+    {
+     "key": "A",
+     "text": "2"
+    },
+    {
+     "key": "B",
+     "text": "3"
+    },
+    {
+     "key": "C",
+     "text": "4"
+    },
+    {
+     "key": "D",
+     "text": "5"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-huy",
+     "pages": [
+      1,
+      13
+     ],
+     "no": "A-C01"
+    }
+   ]
+  },
+  {
+   "id": "os-exam-gk-huy:A-C02",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Phân loại hệ điều hành",
+   "type": "single",
+   "stem": "Hệ điều hành đầu tiên GM-NAA IO thuộc về lớp hệ thống nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Xử lý theo lô đơn chương trình"
+    },
+    {
+     "key": "B",
+     "text": "Xử lý theo lô đa chương trình"
+    },
+    {
+     "key": "C",
+     "text": "Hệ thống chia sẻ thời gian"
+    },
+    {
+     "key": "D",
+     "text": "Hệ thống thời gian thực"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-huy",
+     "pages": [
+      1,
+      13
+     ],
+     "no": "A-C02"
+    }
+   ]
+  },
+  {
+   "id": "os-exam-gk-huy:A-C03",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Bộ xử lý lệnh (Shell)",
+   "type": "single",
+   "stem": "Chương trình Shell có chức năng là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Che phủ các thành phần của hệ điều hành (HĐH)"
+    },
+    {
+     "key": "B",
+     "text": "Cung cấp môi trường đối thoại người-máy"
+    },
+    {
+     "key": "C",
+     "text": "Đảm bảo máy tính động ổn định, tin cậy"
+    },
+    {
+     "key": "D",
+     "text": "Kiểm soát gas trong máy tính"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-huy",
+     "pages": [
+      1,
+      13
+     ],
+     "no": "A-C03"
+    }
+   ]
+  },
+  {
+   "id": "os-exam-gk-huy:A-C13",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Bộ điều phối",
+   "type": "single",
+   "stem": "Chương trình điều phối làm nhiệm vụ lựa chọn chương trình yêu cầu thực thi từ bộ nhớ ngoài và chuyển vào bộ nhớ trong là",
+   "options": [
+    {
+     "key": "A",
+     "text": "Medium-term scheduler"
+    },
+    {
+     "key": "B",
+     "text": "CPU scheduler"
+    },
+    {
+     "key": "C",
+     "text": "Long term scheduler"
+    },
+    {
+     "key": "D",
+     "text": "Short-term scheduler"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-huy",
+     "pages": [
+      2,
+      14
+     ],
+     "no": "A-C13"
+    }
+   ]
+  },
+  {
+   "id": "os-exam-gk-huy:A-C23",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Địa chỉ trong phân trang",
+   "type": "single",
+   "stem": "Một chương trình được chia thành 8 trang. Kích thước 1 khung trang (frame) là 2KB. Biết bộ nhớ trong được chia thành 16 frame. Cần bao nhiêu bit để biểu diễn địa chỉ vật lý?",
+   "options": [
+    {
+     "key": "A",
+     "text": "12"
+    },
+    {
+     "key": "B",
+     "text": "13"
+    },
+    {
+     "key": "C",
+     "text": "14"
+    },
+    {
+     "key": "D",
+     "text": "15"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-huy",
+     "pages": [
+      2,
+      14
+     ],
+     "no": "A-C23"
+    }
+   ]
+  },
+  {
+   "id": "os-exam-gk-huy:A-C35",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Điều phối đa xử lý",
+   "type": "single",
+   "stem": "Trong hệ thống đa xử lý đối xứng, khi chỉ sử dụng hàng đợi toàn cục, vấn đề nào sau đây có thể gặp phải?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nghẽn tại một bộ xử lý"
+    },
+    {
+     "key": "B",
+     "text": "Mất cân bằng tải"
+    },
+    {
+     "key": "C",
+     "text": "2 bộ xử lý cùng chạy 1 tiến trình"
+    },
+    {
+     "key": "D",
+     "text": "Không câu nào đúng"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-huy",
+     "pages": [
+      3,
+      15
+     ],
+     "no": "A-C35"
+    }
+   ],
+   "note": "Trong ảnh gốc in \"hàng đợi toàn cục bộ\"; hiểu là \"toàn cục\" vì đề B câu 35 hỏi riêng về hàng đợi cục bộ."
+  },
+  {
+   "id": "os-exam-gk-huy:A-C38",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Lỗi trang",
+   "type": "single",
+   "stem": "Cho đoạn chương trình sau:\n```c\nint A[100][100];\nvoid main() {\n  for (int i = 0; i < 100; i++)\n    for (int j = 0; j < 100; j++)\n      A[i][j] = 0;\n}\n```\nGiả sử sau khi biên dịch và cho thực hiện chương trình, hệ thống cấp cho tiến trình 3 frame, trong đó 1 frame để lưu trữ phần code và 2 frame dùng để lưu trữ phần data. Biết kích thước mỗi frame là 100B, kích thước kiểu int là 4B. Thuật toán FIFO được áp dụng để thay thế trang. Có bao nhiêu lỗi trang xảy ra khi đoạn chương trình trên được thực hiện?",
+   "options": [
+    {
+     "key": "A",
+     "text": "100"
+    },
+    {
+     "key": "B",
+     "text": "400"
+    },
+    {
+     "key": "C",
+     "text": "1000"
+    },
+    {
+     "key": "D",
+     "text": "10000"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-huy",
+     "pages": [
+      3,
+      4,
+      15,
+      16
+     ],
+     "no": "A-C38"
+    }
+   ]
+  },
+  {
+   "id": "os-exam-gk-huy:B-C09",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Tiêu chuẩn điều phối",
+   "type": "single",
+   "stem": "Trong hệ thống chia sẻ thời gian, yếu tố nào sau đây được quan tâm nhiều hơn?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thông lượng"
+    },
+    {
+     "key": "B",
+     "text": "Thời gian tồn tại của tiến trình"
+    },
+    {
+     "key": "C",
+     "text": "Thời gian chờ đợi của tiến trình"
+    },
+    {
+     "key": "D",
+     "text": "Thời gian đáp ứng của tiến trình"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-huy",
+     "pages": [
+      5,
+      9
+     ],
+     "no": "B-C09"
+    }
+   ]
+  },
+  {
+   "id": "os-exam-gk-huy:B-C10",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Phân loại hệ điều hành",
+   "type": "single",
+   "stem": "Đâu là nhược điểm của hệ thống xử lý theo lô đa chương trình?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chia sẻ thời gian làm việc của bộ xử lý với các chương trình"
+    },
+    {
+     "key": "B",
+     "text": "Chạy nhiều chương trình đồng thời trong bộ nhớ trong"
+    },
+    {
+     "key": "C",
+     "text": "Không cho phép người dùng tương tác với chương trình"
+    },
+    {
+     "key": "D",
+     "text": "Giảm lãng phí thời gian làm việc của bộ xử lý"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-huy",
+     "pages": [
+      5,
+      9
+     ],
+     "no": "B-C10"
+    }
+   ]
+  },
+  {
+   "id": "os-exam-gk-huy:B-C11",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Phân loại hệ điều hành",
+   "type": "single",
+   "stem": "Với hệ thống thời gian thực, tiêu chuẩn điều phối nào được áp dụng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thời gian chờ đợi nhỏ nhất"
+    },
+    {
+     "key": "B",
+     "text": "Thời gian phản hồi nhỏ nhất"
+    },
+    {
+     "key": "C",
+     "text": "Công bằng"
+    },
+    {
+     "key": "D",
+     "text": "Kịp thời hạn"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-huy",
+     "pages": [
+      6,
+      10
+     ],
+     "no": "B-C11"
+    }
+   ]
+  },
+  {
+   "id": "os-exam-gk-huy:B-C14",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Điều phối CPU",
+   "type": "single",
+   "stem": "Trong hệ thống có các tiến trình với các thông tin như trong bảng sau:\n| Tiến trình | CPU-Burst (ms) | Thời điểm xuất hiện | Độ ưu tiên |\n|---|---|---|---|\n| P1 | 24 | 0 | 3 |\n| P2 | 12 | 5 | 2 |\n| P3 | 10 | 8 | 4 |\n| P4 | 15 | 10 | 1 |\nThời gian chờ đợi trung bình của các tiến trình khi điều phối theo FCFS là",
+   "options": [
+    {
+     "key": "A",
+     "text": "18"
+    },
+    {
+     "key": "B",
+     "text": "23"
+    },
+    {
+     "key": "C",
+     "text": "20,75"
+    },
+    {
+     "key": "D",
+     "text": "19"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-huy",
+     "pages": [
+      6,
+      10
+     ],
+     "no": "B-C14"
+    }
+   ]
+  },
+  {
+   "id": "os-exam-gk-huy:B-C15",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Điều phối CPU",
+   "type": "single",
+   "stem": "Trong hệ thống có các tiến trình với các thông tin như trong bảng sau:\n| Tiến trình | CPU-Burst (ms) | Thời điểm xuất hiện | Độ ưu tiên |\n|---|---|---|---|\n| P1 | 24 | 0 | 3 |\n| P2 | 12 | 5 | 2 |\n| P3 | 10 | 8 | 4 |\n| P4 | 15 | 10 | 1 |\nThời gian chờ đợi trung bình của các tiến trình khi điều phối theo SJN là",
+   "options": [
+    {
+     "key": "A",
+     "text": "19"
+    },
+    {
+     "key": "B",
+     "text": "20,25"
+    },
+    {
+     "key": "C",
+     "text": "19,5"
+    },
+    {
+     "key": "D",
+     "text": "22"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-huy",
+     "pages": [
+      6,
+      10
+     ],
+     "no": "B-C15"
+    }
+   ]
+  },
+  {
+   "id": "os-exam-gk-huy:B-C16",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Điều phối CPU",
+   "type": "single",
+   "stem": "Trong hệ thống có các tiến trình với các thông tin như trong bảng sau:\n| Tiến trình | CPU-Burst (ms) | Thời điểm xuất hiện | Độ ưu tiên |\n|---|---|---|---|\n| P1 | 24 | 0 | 3 |\n| P2 | 12 | 5 | 2 |\n| P3 | 10 | 8 | 4 |\n| P4 | 15 | 10 | 1 |\nThời gian chờ đợi trung bình của các tiến trình khi điều phối theo SRTF là",
+   "options": [
+    {
+     "key": "A",
+     "text": "9,25"
+    },
+    {
+     "key": "B",
+     "text": "13,25"
+    },
+    {
+     "key": "C",
+     "text": "21,5"
+    },
+    {
+     "key": "D",
+     "text": "15,75"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-huy",
+     "pages": [
+      6,
+      10
+     ],
+     "no": "B-C16"
+    }
+   ]
+  },
+  {
+   "id": "os-exam-gk-huy:B-C17",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Điều phối CPU",
+   "type": "single",
+   "stem": "Trong hệ thống có các tiến trình với các thông tin như trong bảng sau:\n| Tiến trình | CPU-Burst (ms) | Thời điểm xuất hiện | Độ ưu tiên |\n|---|---|---|---|\n| P1 | 24 | 0 | 3 |\n| P2 | 12 | 5 | 2 |\n| P3 | 10 | 8 | 4 |\n| P4 | 15 | 10 | 1 |\nThời gian chờ đợi trung bình của các tiến trình khi điều phối theo Round Robin với quantum = 4 (ms) là",
+   "options": [
+    {
+     "key": "A",
+     "text": "25,275"
+    },
+    {
+     "key": "B",
+     "text": "24"
+    },
+    {
+     "key": "C",
+     "text": "30,25"
+    },
+    {
+     "key": "D",
+     "text": "22,225"
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-huy",
+     "pages": [
+      6,
+      10
+     ],
+     "no": "B-C17"
+    }
+   ],
+   "note": "Tính ra 31,25 (P3 đến lúc t = 8 đứng trước P1 vừa hết lượt) hoặc 32,25 (P1 đứng trước P3); không phương án nào khớp, gần nhất là C."
+  },
+  {
+   "id": "os-exam-gk-huy:B-C18",
+   "subject": "operating-systems",
+   "chapter": 3,
+   "topic": "Kiểm tra và xác lập (Test and Set)",
+   "type": "single",
+   "stem": "Theo phương pháp kiểm tra và xác lập, trước khi vào đoạn găng, tiến trình cần phải kiểm tra",
+   "options": [
+    {
+     "key": "A",
+     "text": "byte khoá của tiến trình khác"
+    },
+    {
+     "key": "B",
+     "text": "khoá chung của tài nguyên"
+    },
+    {
+     "key": "C",
+     "text": "lệnh Testand Set"
+    },
+    {
+     "key": "D",
+     "text": "lệnh Swap"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-huy",
+     "pages": [
+      6,
+      10
+     ],
+     "no": "B-C18"
+    }
+   ],
+   "student_selected": [
+    "C"
+   ]
+  },
+  {
+   "id": "os-exam-gk-huy:B-C19",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Bộ nhớ của tiến trình",
+   "type": "single",
+   "stem": "Cho đoạn chương trình sau:\n```c\n#include <windows.h>\n#include <stdio.h>\nint x = 2, y = 3;\nvoid T1(){ while(1){ x = y + 1; printf(\"%6d\", x); } }\nvoid T2(){ while(1){ y = 2; y = y + 2; } }\nint main(){\n  HANDLE h1, h2; DWORD Id;\n  h1=CreateThread(NULL,0,(LPTHREAD_START_ROUTINE)T1,NULL,0,&Id);\n  h2=CreateThread(NULL,0,(LPTHREAD_START_ROUTINE)T2,NULL,0,&Id);\n  WaitForSingleObject(h1,INFINITE);\n  WaitForSingleObject(h2,INFINITE);\n  return 0; }\n```\nBiến x, y nằm trong vùng nào của tiến trình tương ứng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "mã lệnh"
+    },
+    {
+     "key": "B",
+     "text": "dữ liệu"
+    },
+    {
+     "key": "C",
+     "text": "stack"
+    },
+    {
+     "key": "D",
+     "text": "thanh ghi"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-huy",
+     "pages": [
+      6,
+      10
+     ],
+     "no": "B-C19"
+    }
+   ]
+  },
+  {
+   "id": "os-exam-gk-huy:B-C20",
+   "subject": "operating-systems",
+   "chapter": 3,
+   "topic": "Tương tranh giữa các luồng",
+   "type": "single",
+   "stem": "Cho đoạn chương trình sau:\n```c\nint x = 2, y = 3;\nvoid T1(){ while(1){ x = y + 1; printf(\"%6d\", x); } }\nvoid T2(){ while(1){ y = 2; y = y + 2; } }\n```\nHàm main tạo hai luồng chạy song song T1 và T2. Các giá trị nào có thể được in ra?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1,2,3"
+    },
+    {
+     "key": "B",
+     "text": "4,5,6"
+    },
+    {
+     "key": "C",
+     "text": "2,4,6"
+    },
+    {
+     "key": "D",
+     "text": "3,4,5"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-huy",
+     "pages": [
+      6,
+      10
+     ],
+     "no": "B-C20"
+    }
+   ]
+  },
+  {
+   "id": "os-exam-gk-huy:B-C24",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Địa chỉ trong phân trang",
+   "type": "single",
+   "stem": "Một chương trình được chia thành 8 trang. Kích thước 1 khung trang (frame) là 1KB. Cần bao nhiêu bit để biểu diễn địa chỉ logic?",
+   "options": [
+    {
+     "key": "A",
+     "text": "11"
+    },
+    {
+     "key": "B",
+     "text": "12"
+    },
+    {
+     "key": "C",
+     "text": "13"
+    },
+    {
+     "key": "D",
+     "text": "14"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-huy",
+     "pages": [
+      6,
+      10
+     ],
+     "no": "B-C24"
+    }
+   ]
+  },
+  {
+   "id": "os-exam-gk-huy:B-C31",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Điều phối đa xử lý",
+   "type": "single",
+   "stem": "Trong điều phối hệ thống đa xử lý, khi chỉ có local queue thì có thể gặp vấn đề nào sau đây?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tắc nghẽn tại một bộ xử lý"
+    },
+    {
+     "key": "B",
+     "text": "Sự mất cân bằng tải"
+    },
+    {
+     "key": "C",
+     "text": "Sự thất lạc tiến trình"
+    },
+    {
+     "key": "D",
+     "text": "Không câu nào đúng"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-huy",
+     "pages": [
+      7,
+      11
+     ],
+     "no": "B-C31"
+    }
+   ]
+  },
+  {
+   "id": "os-exam-gk-huy:B-C34",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Bộ xử lý lệnh (Shell)",
+   "type": "single",
+   "stem": "Vai trò của trình thông dịch lệnh SHELL là",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ẩn thông tin chi tiết về kernel của HĐH"
+    },
+    {
+     "key": "B",
+     "text": "Thực hiện lời gọi hệ thống"
+    },
+    {
+     "key": "C",
+     "text": "Quản lý bộ lệnh"
+    },
+    {
+     "key": "D",
+     "text": "Cung cấp môi trường giao tiếp giữa người dùng và máy"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-huy",
+     "pages": [
+      7,
+      11
+     ],
+     "no": "B-C34"
+    }
+   ]
+  },
+  {
+   "id": "os-exam-gk-huy:B-C35",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Điều phối đa xử lý",
+   "type": "single",
+   "stem": "Trong hệ thống đa xử lý đối xứng, khi chỉ sử dụng hàng đợi cục bộ, vấn đề nào sau đây có thể gặp phải?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nghẽn tại một bộ xử lý"
+    },
+    {
+     "key": "B",
+     "text": "Mất cân bằng tải"
+    },
+    {
+     "key": "C",
+     "text": "Mất tiến trình"
+    },
+    {
+     "key": "D",
+     "text": "Không câu nào đúng"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-huy",
+     "pages": [
+      7,
+      11
+     ],
+     "no": "B-C35"
+    }
+   ]
+  }
+ ],
+ "shared_question_refs": []
+}

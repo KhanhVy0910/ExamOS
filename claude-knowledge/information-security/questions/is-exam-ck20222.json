@@ -1,0 +1,658 @@
+{
+ "doc": "is-exam-ck20222",
+ "source": "information-security/past-exams/cuối kì/An toàn thông tin - cuối kì 20222.pdf",
+ "questions": [
+  {
+   "id": "is-exam-ck20222:02",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Mã xác thực thông điệp (MAC)",
+   "type": "single",
+   "stem": "Thành phần mật mã nào dưới đây là thích hợp nhất để đạt được tính toàn vẹn thông điệp giữa hai người dùng đã có chung một khóa chia sẻ?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mã xác thực thông điệp."
+    },
+    {
+     "key": "B",
+     "text": "Hàm băm kháng xung đột."
+    },
+    {
+     "key": "C",
+     "text": "Sơ đồ mã khoá đối xứng."
+    },
+    {
+     "key": "D",
+     "text": "Sơ đồ mã khoá công khai."
+    },
+    {
+     "key": "E",
+     "text": "Mã khối."
+    },
+    {
+     "key": "F",
+     "text": "Sơ đồ chữ ký số."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20222",
+     "pages": [
+      1
+     ],
+     "no": "02"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20222:04",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Cơ bản về mật mã",
+   "type": "single",
+   "stem": "Nén dữ liệu thường sử dụng trong lưu trữ và truyền dữ liệu. Giả sử bạn muốn dùng nén dữ liệu kết hợp với mã hóa. Lựa chọn nào dưới đây có ý nghĩa nhất:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nén sau đó mã hóa."
+    },
+    {
+     "key": "B",
+     "text": "Mã hóa sau đó nén."
+    },
+    {
+     "key": "C",
+     "text": "Thứ tự không quan trọng – không trường hợp nào nén được dữ liệu."
+    },
+    {
+     "key": "D",
+     "text": "Thứ tự không quan trọng – cả hai đều tốt."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20222",
+     "pages": [
+      2
+     ],
+     "no": "04"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20222:07",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa công khai",
+   "type": "multiple",
+   "stem": "Hệ mật mã khóa công khai có",
+   "options": [
+    {
+     "key": "A",
+     "text": "khoá mã hoá và khoá giải mã giống nhau."
+    },
+    {
+     "key": "B",
+     "text": "khoá công khai để mã hoá và khoá bí mật để giải mã."
+    },
+    {
+     "key": "C",
+     "text": "khoá bí mật để mã hoá và khoá công khai để giải mã."
+    },
+    {
+     "key": "D",
+     "text": "hai khoá khác nhau."
+    }
+   ],
+   "answer": [
+    "B",
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20222",
+     "pages": [
+      3
+     ],
+     "no": "07"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20222:09",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa công khai",
+   "type": "single",
+   "stem": "Nhắc lại rằng hoán vị cửa sập RSA được định nghĩa trong nhóm $\\mathbb{Z}_N^*$ với $N$ là tích của hai số nguyên tố lớn. Khóa công khai là $(N, e)$ và khóa bí mật là $(N, d)$ trong đó $d$ là nghịch đảo của $e$ trong $\\mathbb{Z}_{\\varphi(N)}^*$.\nGiả sử trong thuật toán RSA, thay vì dùng hợp số $N$ bạn lại dùng số nguyên tố $p$. Trong trường hợp này, bằng những cách nào dưới đây người ta có thể tính được khóa bí mật $(N, d)$ từ khóa công khai $(N, e)$.",
+   "options": [
+    {
+     "key": "A",
+     "text": "$d \\leftarrow -e \\pmod p$."
+    },
+    {
+     "key": "B",
+     "text": "$d \\leftarrow e^2 \\pmod p$."
+    },
+    {
+     "key": "C",
+     "text": "$d \\leftarrow e^{-1} \\pmod p$."
+    },
+    {
+     "key": "D",
+     "text": "$d \\leftarrow e^{-1} \\pmod{p-1}$."
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20222",
+     "pages": [
+      3,
+      4
+     ],
+     "no": "09"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20222:10",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Logarit rời rạc",
+   "type": "multiple",
+   "stem": "Xét $G$ là một nhóm cyclic cấp $q$ và $g$ là một phần tử sinh. Giả sử rằng bài toán logarit rời rạc là khó trong $G$. Những bài toán nào dưới đây cũng là khó trong $G$? (đề có năm phương án)",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lấy ngẫu nhiên $y \\in G$, tìm $x$ sao cho $g^x = y$"
+    },
+    {
+     "key": "B",
+     "text": "Lấy ngẫu nhiên hai giá trị $x \\in \\mathbb{Z}_q$ và $y \\in G$, tính $y^x \\cdot g$"
+    },
+    {
+     "key": "C",
+     "text": "Lấy ngẫu nhiên $x \\in \\mathbb{Z}_q$, tìm $y$ sao cho $g^x = y$"
+    },
+    {
+     "key": "D",
+     "text": "Tìm $x$ và $y$ sao cho $g^x = y$."
+    },
+    {
+     "key": "E",
+     "text": "Lấy ngẫu nhiên $y \\in G$, tìm $x$ sao cho $g^{x+1} = y$"
+    }
+   ],
+   "answer": [
+    "A",
+    "E"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20222",
+     "pages": [
+      4
+     ],
+     "no": "10"
+    }
+   ],
+   "note": "Cụm \"(đề có năm phương án)\" do Claude thêm để phân biệt với bản bốn phương án của đề khác."
+  },
+  {
+   "id": "is-exam-ck20222:12",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Chữ ký số",
+   "type": "short",
+   "stem": "Ta xem xét sơ đồ chữ ký ElGamal. Bạn có khoá bí mật của Bob $sk = d = (12)$ và khoá công khai tương ứng $pk = (p, g, g^d) = (29, 2, 7)$. Hãy tính chữ ký Elgamal $(r, s)$ cho thông điệp $m = 20$ và khoá tạm thời $k_E = 5$.\nChú ý: Hãy viết chữ ký dưới dạng (r,s) không có dấu cách ở giữa.",
+   "options": [],
+   "answer": "(3,8)",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20222",
+     "pages": [
+      5
+     ],
+     "no": "12"
+    }
+   ],
+   "explanation": "r = 2^5 mod 29 = 3. k_E⁻¹ mod 28: 5·17 = 85 ≡ 1 nên bằng 17. s = (20 − 12·3)·17 mod 28 = (−16)·17 mod 28 = 8."
+  },
+  {
+   "id": "is-exam-ck20222:13",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Chữ ký số",
+   "type": "single",
+   "stem": "Cho sơ đồ chữ ký RSA (không kết hợp với hàm băm) với khoá công khai $(n = 9797, e = 7)$, những chữ ký nào dưới đây là hợp lệ?",
+   "options": [
+    {
+     "key": "A",
+     "text": "(m = 2601, σ = 7496)"
+    },
+    {
+     "key": "B",
+     "text": "(m = 1894, σ = 8667)"
+    },
+    {
+     "key": "C",
+     "text": "(m = 4707, σ = 4976)"
+    },
+    {
+     "key": "D",
+     "text": "(m = 2016, σ = 8159)"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20222",
+     "pages": [
+      5
+     ],
+     "no": "13"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20222:14",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "Diffie-Hellman",
+   "type": "single",
+   "stem": "Giả sử ta sửa đổi giao thức Diffie-Hellman như sau. Alice vẫn tương tác như thông thường, tức là chọn số ngẫu nhiên $a$ trong $\\{1,\\ldots,p-1\\}$ và gửi cho Bob $A \\leftarrow g^a$. Bob, tuy vậy, chọn số ngẫu nhiên $b$ trong $\\{1,\\ldots,p-1\\}$ và gửi cho Alice $B \\leftarrow g^{1/b}$. Giá trị chia sẻ bí mật secret nào dưới đây họ có thể sinh và làm thế nào họ sinh được?",
+   "options": [
+    {
+     "key": "A",
+     "text": "secret = $g^{a/b}$. Alice tính giá trị secret bằng $B^a$ và Bob tính bằng $A^{1/b}$."
+    },
+    {
+     "key": "B",
+     "text": "secret = $g^{ab}$. Alice tính giá trị secret bằng $B^a$ và Bob tính bằng $A^b$."
+    },
+    {
+     "key": "C",
+     "text": "secret = $g^{a/b}$. Alice tính giá trị secret bằng $B^{1/b}$ và Bob tính bằng $A^a$."
+    },
+    {
+     "key": "D",
+     "text": "secret = $g^{ab}$. Alice tính giá trị secret bằng $B^{1/a}$ và Bob tính bằng $A^b$."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20222",
+     "pages": [
+      5
+     ],
+     "no": "14"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20222:15",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "Diffie-Hellman",
+   "type": "short",
+   "stem": "Xét $\\mathbb{Z}_{19}^*$ là một nhóm cyclic với 3 là một phần tử sinh. Hãy tính giá trị $\\mathrm{DH}_3(15, 18)$ trong nhóm này.",
+   "options": [],
+   "answer": "18",
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20222",
+     "pages": [
+      5,
+      6
+     ],
+     "no": "15"
+    }
+   ],
+   "explanation": "3^5 = 15 và 18 ≡ −1 = 3^9 (mod 19). DH = 18^5 = (−1)^5 = −1 ≡ 18. Bài giảng: is-lec-b04 trang 19–20."
+  },
+  {
+   "id": "is-exam-ck20222:17",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Số học đồng dư",
+   "type": "short",
+   "stem": "Hãy dùng thuật toán Euclid mở rộng để tính $30^{-1} \\bmod 113$.",
+   "options": [],
+   "answer": "49",
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20222",
+     "pages": [
+      6
+     ],
+     "no": "17"
+    }
+   ],
+   "explanation": "113 = 3·30 + 23; 30 = 23 + 7; 23 = 3·7 + 2; 7 = 3·2 + 1. Truy ngược được 1 = 49·30 − 13·113. Kiểm tra: 49·30 = 1470 = 13·113 + 1."
+  },
+  {
+   "id": "is-exam-ck20222:18",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa công khai",
+   "type": "short",
+   "stem": "Xét sơ đồ mã hoá RSA được cài đặt các tham số $p = 13$ và $q = 19$. Khoá công khai là $e = 17$. Ta cần giải mã bản mã $y = 12$. Ta giải mã được bản rõ $x$ bằng bao nhiêu?",
+   "options": [],
+   "answer": "103",
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20222",
+     "pages": [
+      6
+     ],
+     "no": "18"
+    }
+   ],
+   "explanation": "n = 247, φ(n) = 12·18 = 216, d = 17⁻¹ mod 216 = 89 (17·89 = 1513 = 7·216 + 1). x = 12^89 mod 247 = 103. Kiểm tra: 103^17 mod 247 = 12. Bài giảng: is-lec-b02 trang 55."
+  },
+  {
+   "id": "is-exam-ck20222:19",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa công khai",
+   "type": "single",
+   "stem": "Xét $G$ là một nhóm cyclic (còn gọi là nhóm vòng) cấp $n$ và xét một biến thể sau đây của hệ mật mã ElGamal trong $G$:\n- Hàm sinh khoá: chọn một phần tử sinh ngẫu nhiên $g$ trong $G$ và một số ngẫu nhiên $x$ trong $\\mathbb{Z}_n$. Output $pk = (g, h = g^x)$ và $sk = (g, x)$.\n- Hàm mã hoá $E(pk, m \\in G)$: chọn một số ngẫu nhiên $r$ trong $\\mathbb{Z}_n$ và output $(g^r, m \\cdot h^r)$.\n- Hàm giải mã $D(sk, (c_0, c_1))$: output $c_1 / c_0^x$.\nBiến thể ElGamal này không an toàn trước tấn công chọn bản mã vì ta có thể dễ dàng tính toán trên bản mã. Có nghĩa rằng, xét $(c_0, c_1)$ là output của $E(pk, m_0)$ và xét $(c_2, c_3)$ là output của $E(pk, m_1)$. Khi đó, cho hai bản mã này, ta có thể dễ dàng xây dựng được bản mã của $m_0 \\cdot m_1$ như sau:",
+   "options": [
+    {
+     "key": "A",
+     "text": "$(c_0 \\cdot c_3, c_1 \\cdot c_2)$ là mã hoá của $m_0 \\cdot m_1$."
+    },
+    {
+     "key": "B",
+     "text": "$(c_0 \\cdot c_2, c_1 \\cdot c_3)$ là mã hoá của $m_0 \\cdot m_1$."
+    },
+    {
+     "key": "C",
+     "text": "$(c_0 / c_3, c_1 / c_2)$ là mã hoá của $m_0 \\cdot m_1$."
+    },
+    {
+     "key": "D",
+     "text": "$(c_0 + c_2, c_1 + c_3)$ là mã hoá của $m_0 \\cdot m_1$."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20222",
+     "pages": [
+      6,
+      7
+     ],
+     "no": "19"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20222:20",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Logarit rời rạc",
+   "type": "short",
+   "stem": "Hãy tính logarit rời rạc của 4 với cơ sở 3 trong $\\mathbb{Z}_{17}^*$.",
+   "options": [],
+   "answer": "12",
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20222",
+     "pages": [
+      7
+     ],
+     "no": "20"
+    }
+   ],
+   "explanation": "Lũy thừa của 3 mod 17: 3, 9, 10, 13, 5, 15, 11, 16, 14, 8, 7, 4 nên 3^12 = 4."
+  },
+  {
+   "id": "is-exam-ck20222:21",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Số học đồng dư",
+   "type": "short",
+   "stem": "Hãy dùng thuật toán tính luỹ thừa nhanh để tính $779^{201602} \\bmod 11413$ biết rằng $11413 = (101 \\times 113)$.",
+   "options": [],
+   "answer": "1952",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20222",
+     "pages": [
+      7
+     ],
+     "no": "21"
+    }
+   ],
+   "explanation": "φ(11413) = 11200 và 201602 = 18·11200 + 2 nên kết quả là 779² mod 11413 = 606841 − 53·11413 = 1952."
+  },
+  {
+   "id": "is-exam-ck20222:22",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Mã xác thực thông điệp (MAC)",
+   "type": "single",
+   "stem": "Xét CBC MAC với hàm mã hóa dựa trên AES (sơ đồ trong đề: mỗi khối được XOR với đầu ra trước đó rồi mã hóa bằng khóa k, khối đầu XOR với 0, kết quả là đầu ra của lần mã hóa cuối).\nGiả sử rằng ta tính tag cho một thông điệp $m$ bao gồm $x$ khối AES. Xét $m'$ là thông điệp dài $x$-block sinh từ $m$ bằng cách đảo bit cuối của $m$ (cụ thể, nếu bit cuối của $m$ là $b$ thì bit cuối của $m'$ là $b \\oplus 1$). Cần bao nhiêu lần gọi AES để có thể tính tag cho $m'$ từ tag của $m$ và khóa MAC? (trong câu hỏi này, ta có thể bỏ qua việc padding mà đơn giản giả sử rằng độ dài thông điệp là chia hết cho kích thước khối của AES)",
+   "options": [
+    {
+     "key": "A",
+     "text": "4"
+    },
+    {
+     "key": "B",
+     "text": "5"
+    },
+    {
+     "key": "C",
+     "text": "x"
+    },
+    {
+     "key": "D",
+     "text": "2"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20222",
+     "pages": [
+      7,
+      8
+     ],
+     "no": "22"
+    }
+   ],
+   "note": "Bút đỏ trong đề chọn 4. Nếu giảng viên dùng CBC-MAC có bước mã hóa cuối với khóa thứ hai (is-lec-b03 trang 20) thì đáp án là 4; theo đúng sơ đồ in trong đề thì là 2.",
+   "images": [
+    "assets/is-exam-ck20222/p0008.webp"
+   ]
+  },
+  {
+   "id": "is-exam-ck20222:23",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Mã xác thực thông điệp (MAC)",
+   "type": "single",
+   "stem": "Giả sử một hệ MAC $(S, V)$ được dùng để bảo vệ các file trong hệ thống bằng cách thêm một MAC tag vào mỗi file. Thuật toán ký MAC $S$ được áp dụng trên nội dung của file và không có gì khác. Kiểu tấn công giả mạo nào dưới đây mà hệ thống này không thể chống được?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hoán đổi hai file trong hệ thống file."
+    },
+    {
+     "key": "B",
+     "text": "Thay thế tag và nội dung của một file bằng tag và nội dung của file đặt trên máy tính khác cũng được bảo vệ bởi cùng hệ MAC, nhưng với khóa khác."
+    },
+    {
+     "key": "C",
+     "text": "Thay thế nội dung của một file với việc ghép hai file trên hệ thống."
+    },
+    {
+     "key": "D",
+     "text": "Xóa byte cuối của nội dung file."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20222",
+     "pages": [
+      8
+     ],
+     "no": "23"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20222:24",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Chế độ mật mã khối",
+   "type": "short",
+   "stem": "Xét hệ mã khối BkExam chuyên dùng cho việc thi học kỳ. BkExam sử dụng các chữ cái để mã hoá. Hàm mã hoá BkExam với khoá cụ thể $K$ được cho bởi bảng sau (A ứng với 0, …, Z ứng với 25):\n| m | A | B | C | D | E | F | G | H | I | J | K | L | M |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| $E_K(m)$ | P | K | X | C | Y | W | R | S | E | J | U | D | G |\n| m | N | O | P | Q | R | S | T | U | V | W | X | Y | Z |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| $E_K(m)$ | O | Z | A | T | N | M | V | F | H | L | I | B | Q |\nDo phép toán $\\oplus$ không định nghĩa trên tập $\\{A,\\ldots,Z\\}$, ta thay thế nó với phép cộng theo modun 26 (ví dụ, $C \\oplus D = F$ và $Y \\oplus C = A$).\nBản mã của thông điệp \"TETA\" dùng CBC mode với IV = H là gì? Chú ý: Bạn phải viết cả IV vào bản mã.",
+   "options": [],
+   "answer": "HPVZQ",
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20222",
+     "pages": [
+      8,
+      9
+     ],
+     "no": "24"
+    }
+   ],
+   "explanation": "T + H = 19 + 7 ≡ 0 = A → P; E + P = 19 = T → V; T + V = 40 ≡ 14 = O → Z; A + Z = 25 = Z → Q. Bản mã: H P V Z Q. Bài giảng: is-lec-b02 trang 42."
+  },
+  {
+   "id": "is-exam-ck20222:25",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã one-time-pad",
+   "type": "short",
+   "stem": "Giả sử bạn biết mã hóa của thông điệp \"gui duc 100d\" dùng one time pad encryption là 5c73d5340a948c86981bc294 (đề trong tài liệu nguồn bị cắt tại đây, thiếu thông điệp thứ hai).",
+   "options": [],
+   "answer": null,
+   "answer_source": null,
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20222",
+     "pages": [
+      9
+     ],
+     "no": "25"
+    }
+   ],
+   "note": "Bản in thiếu phần còn lại của câu hỏi nên không có đáp án. Dạng đầy đủ xem câu 26–30 của đề cuối kỳ 20211."
+  }
+ ],
+ "shared_question_refs": [
+  {
+   "id": "is-exam-ck20211:03",
+   "pages": [
+    1
+   ],
+   "no": "01"
+  },
+  {
+   "id": "is-exam-ck20211:02",
+   "pages": [
+    2
+   ],
+   "no": "03"
+  },
+  {
+   "id": "is-exam-ck20211:05",
+   "pages": [
+    2
+   ],
+   "no": "05"
+  },
+  {
+   "id": "is-exam-ck20211:01",
+   "pages": [
+    2,
+    3
+   ],
+   "no": "06"
+  },
+  {
+   "id": "is-exam-gk20192:06",
+   "pages": [
+    3
+   ],
+   "no": "08"
+  },
+  {
+   "id": "is-exam-ck20211:20",
+   "pages": [
+    4
+   ],
+   "no": "11"
+  },
+  {
+   "id": "is-exam-gk20222:09",
+   "pages": [
+    6
+   ],
+   "no": "16"
+  }
+ ]
+}

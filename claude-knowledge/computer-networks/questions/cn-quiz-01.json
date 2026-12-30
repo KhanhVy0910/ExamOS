@@ -1,0 +1,177 @@
+{
+ "doc": "cn-quiz-01",
+ "source": "computer-networks/exercises/quizzz hằng tuần/Quiz 1_ Các khái niệm cơ bản trong Mạng máy tính _ Quiz 1_ Các khái niệm cơ bản trong Mạng máy tính _ Chương trình học của IT3080 _ MOOC daotao.ai.pdf",
+ "questions": [
+  {
+   "id": "cn-quiz-01:01",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Khái niệm cơ bản",
+   "type": "multiple",
+   "stem": "Phát biểu nào sau đây là đúng về băng tần?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Là tần số cao nhất của tín hiệu có thể truyền đi"
+    },
+    {
+     "key": "B",
+     "text": "Là tất cả các tần số của tín hiệu có thể truyền đi"
+    },
+    {
+     "key": "C",
+     "text": "Băng tần tín hiệu càng rộng thì mạng có khả năng truyền dữ liệu với tốc độ càng cao"
+    }
+   ],
+   "answer": [
+    "B",
+    "C"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-01",
+     "pages": [
+      1
+     ],
+     "no": 1,
+     "platform_id": "#fb6fbe"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-01:02",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Khái niệm cơ bản",
+   "type": "single",
+   "stem": "Giá trị BER (Bit Error Rate/Ratio = Số bít lỗi/Tổng số bít truyền) phản ánh đặc trưng nào sau đây của đường truyền?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thông lượng"
+    },
+    {
+     "key": "B",
+     "text": "Độ suy hao tín hiệu"
+    },
+    {
+     "key": "C",
+     "text": "Tốc độ truyền tin tối đa"
+    },
+    {
+     "key": "D",
+     "text": "Độ tin cậy"
+    },
+    {
+     "key": "E",
+     "text": "Độ trễ"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-01",
+     "pages": [
+      1
+     ],
+     "no": 2,
+     "platform_id": "#18884b"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-01:03",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Khái niệm cơ bản",
+   "type": "multiple",
+   "stem": "Phát biểu nào sau đây là đúng về chuyển mạch kênh?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Trong mạng chuyển mạch kênh, do trước khi truyền dữ liệu, kênh truyền đã được thiết lập nên các giao thức tầng trên luôn là giao thức hướng không kết nối (connectionless)."
+    },
+    {
+     "key": "B",
+     "text": "Để tăng độ tin cậy khi truyền tải dữ liệu, một kênh làm việc và một kênh dự phòng sẽ được thiết lập cho mỗi liên kết."
+    },
+    {
+     "key": "C",
+     "text": "Tài nguyên của mỗi kênh được xác định trong giai đoạn thiết lập kênh và không đổi trong suốt quá trình truyền dữ liệu."
+    },
+    {
+     "key": "D",
+     "text": "Kênh sẽ được giải phóng khi một trong hai bên bất kỳ ngắt liên kết"
+    },
+    {
+     "key": "E",
+     "text": "Tài nguyên của mỗi kênh là như nhau với mọi liên kết, không phụ thuộc vào yêu cầu chất lượng dịch vụ."
+    }
+   ],
+   "answer": [
+    "C",
+    "D"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-01",
+     "pages": [
+      1,
+      2
+     ],
+     "no": 3,
+     "platform_id": "#84f0c3"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-01:04",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Khái niệm cơ bản",
+   "type": "single",
+   "stem": "Băng thông là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Là tốc độ truyền dữ liệu tức thời trên kết nối"
+    },
+    {
+     "key": "B",
+     "text": "Là tốc độ truyền dữ liệu cao nhất có thể đạt được trên kết nối"
+    },
+    {
+     "key": "C",
+     "text": "Là dải tần số tín hiệu có thể truyền đi"
+    },
+    {
+     "key": "D",
+     "text": "Tất cả các đáp án trên đều sai"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-01",
+     "pages": [
+      2
+     ],
+     "no": 4,
+     "platform_id": "#b975dc"
+    }
+   ]
+  }
+ ]
+}

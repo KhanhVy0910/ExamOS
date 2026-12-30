@@ -1,0 +1,220 @@
+{
+ "doc": "is-quiz-10",
+ "source": "information-security/exercises/Quiz 10. Các giao thức phân phối khóa công khai _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+ "questions": [
+  {
+   "id": "is-quiz-10:01",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "Phân phối khóa công khai",
+   "type": "short",
+   "stem": "Trong một nhóm có 5 người dùng muốn trao đổi khóa công khai của nhau theo mô hình không tập trung. Nếu mỗi phiên thực hiện trao đổi khóa giữa 2 người thì cần thực hiện bao nhiêu phiên để mỗi người biết khóa công khai của những người còn lại?",
+   "options": [],
+   "answer": "10",
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-10",
+     "pages": [
+      1
+     ],
+     "no": 1,
+     "platform_id": "#11c0d2"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-10:02",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "Phân phối khóa công khai",
+   "type": "short",
+   "stem": "Trong một nhóm có 50 người dùng muốn trao đổi khóa công khai của nhau theo mô hình không tập trung. Nếu mỗi phiên thực hiện trao đổi khóa giữa 2 người thì cần thực hiện bao nhiêu phiên để mỗi người biết khóa công khai của những người còn lại?",
+   "options": [],
+   "answer": "1225",
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-10",
+     "pages": [
+      1
+     ],
+     "no": 2,
+     "platform_id": "#4ff65b"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-10:03",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "Phân phối khóa công khai",
+   "type": "multiple",
+   "stem": "(Những) Phát biểu nào sau đây là đúng về giao thức phân phối khóa công khai sử dụng PKA?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tất cả các phần tử trong hệ thống cần đăng ký khóa công khai với PKA"
+    },
+    {
+     "key": "B",
+     "text": "Yêu cầu của giao thức là PKA chia sẻ một khóa bí mật khác nhau với mỗi phần tử"
+    },
+    {
+     "key": "C",
+     "text": "Cần phải có nhãn thời gian cho các bản tin phân phối khóa để chống tấn công phát lại"
+    },
+    {
+     "key": "D",
+     "text": "Các bên chỉ cần được phân phối khóa công khai một lần để sử dụng lâu dài"
+    }
+   ],
+   "answer": [
+    "A",
+    "C"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-10",
+     "pages": [
+      1
+     ],
+     "no": 3,
+     "platform_id": "#3491e2"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-10:04",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "Phân phối khóa công khai",
+   "type": "single",
+   "stem": "Trong hệ thống PKI, thành phần nào có chức năng chính là phát hành và quản lý chứng chỉ số?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Certificate Authority"
+    },
+    {
+     "key": "B",
+     "text": "Registration Authority"
+    },
+    {
+     "key": "C",
+     "text": "Certificate Repository"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-10",
+     "pages": [
+      1
+     ],
+     "no": 4,
+     "platform_id": "#a4c6f1"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-10:05",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "Phân phối khóa công khai",
+   "type": "single",
+   "stem": "Trường nào trong chứng chỉ số X.509 được sử dụng để khẳng định chứng chỉ không bị giả mạo?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Subject"
+    },
+    {
+     "key": "B",
+     "text": "Validity"
+    },
+    {
+     "key": "C",
+     "text": "Signature"
+    },
+    {
+     "key": "D",
+     "text": "Issuer"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-10",
+     "pages": [
+      1,
+      2
+     ],
+     "no": 5,
+     "platform_id": "#7a1f97"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-10:06",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "Phân phối khóa công khai",
+   "type": "multiple",
+   "stem": "Chứng chỉ số là hợp lệ nếu nó thỏa mãn (những) điều kiện nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tên thực thể trùng với thông tin trong trường Subject"
+    },
+    {
+     "key": "B",
+     "text": "CA phát hành chứng chỉ số là đáng tin cậy"
+    },
+    {
+     "key": "C",
+     "text": "Thời điểm kiểm tra nằm trong hạn sử dụng"
+    },
+    {
+     "key": "D",
+     "text": "Chữ ký trên chứng chỉ số là hợp lệ"
+    },
+    {
+     "key": "E",
+     "text": "Chứng chỉ số chưa bị thu hồi"
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-10",
+     "pages": [
+      2
+     ],
+     "no": 6,
+     "platform_id": "#725368"
+    }
+   ]
+  }
+ ]
+}

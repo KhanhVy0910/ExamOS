@@ -1,0 +1,3483 @@
+{
+ "doc": "ce-exam-chua-de",
+ "source": "communication-engineering/past-exams/Bản sao của Kỹ thuật truyền thông - chữa đề các kì.pdf",
+ "questions": [
+  {
+   "id": "ce-exam-chua-de:c0c15d",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Hệ thống truyền thông",
+   "type": "single",
+   "stem": "Một hệ thống truyền thông hoàn chỉnh bao gồm?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nguồn tin, Kênh truyền, Bộ thu, Bộ chuyển đổi đầu ra"
+    },
+    {
+     "key": "B",
+     "text": "Bản tin, Bộ phát, Kênh truyền, Bộ thu"
+    },
+    {
+     "key": "C",
+     "text": "Bộ chuyển đổi đầu vào, Bộ phát, Kênh truyền, Bộ thu, Bộ chuyển đổi đầu ra"
+    },
+    {
+     "key": "D",
+     "text": "Bộ phát, Kênh truyền, Bộ thu"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      1,
+      8
+     ],
+     "no": "c0c15d"
+    },
+    {
+     "doc": "ce-exam-ck20211",
+     "pages": [
+      10
+     ],
+     "no": "27"
+    },
+    {
+     "doc": "ce-exam-gk20221",
+     "pages": [
+      1
+     ],
+     "no": "1"
+    }
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:439329",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Miền thời gian và miền tần số",
+   "type": "single",
+   "stem": "Phát biểu nào sau đây là đúng (chọn đáp án đúng nhất)?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Biểu diễn miền thời gian và biểu diễn miền tần số cho chúng ta thông tin về thông lượng của kênh truyền"
+    },
+    {
+     "key": "B",
+     "text": "Biểu diễn miền thời gian và biểu diễn miền tần số cho chúng ta hiểu biết đầy đủ về tính chất của tín hiệu"
+    },
+    {
+     "key": "C",
+     "text": "Biểu diễn miền thời gian và biểu diễn miền tần số cho chúng ta thông tin về tính chất của nguồn tin và kênh truyền"
+    },
+    {
+     "key": "D",
+     "text": "Biểu diễn miền thời gian và biểu diễn miền tần số cho chúng ta thông tin về phổ của tín hiệu, phục vụ thiết kế bộ thu"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      1,
+      7
+     ],
+     "no": "439329"
+    },
+    {
+     "doc": "ce-exam-ck20211",
+     "pages": [
+      8
+     ],
+     "no": "19"
+    },
+    {
+     "doc": "ce-exam-ck20221",
+     "pages": [
+      20,
+      33
+     ],
+     "no": null
+    },
+    {
+     "doc": "ce-exam-gk20221",
+     "pages": [
+      1
+     ],
+     "no": "2"
+    }
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:ff02cb",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Băng thông",
+   "type": "single",
+   "stem": "Băng thông của tín hiệu là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Vùng tần số được Cục tần số cấp phép cho kênh truyền"
+    },
+    {
+     "key": "B",
+     "text": "Tốc độ truyền dữ liệu của nguồn tin"
+    },
+    {
+     "key": "C",
+     "text": "Vùng tần số mà phần lớn năng lượng của tín hiệu tập trung ở đó"
+    },
+    {
+     "key": "D",
+     "text": "Tốc độ truyền tối đa của kênh truyền"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      1,
+      7
+     ],
+     "no": "ff02cb"
+    },
+    {
+     "doc": "ce-exam-ck20211",
+     "pages": [
+      12
+     ],
+     "no": "32"
+    },
+    {
+     "doc": "ce-exam-ck20221",
+     "pages": [
+      15,
+      28
+     ],
+     "no": null
+    },
+    {
+     "doc": "ce-exam-gk20221",
+     "pages": [
+      1
+     ],
+     "no": "3"
+    }
+   ],
+   "student_selected": [
+    "B"
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:x-2psk",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "Điều chế 2-PSK",
+   "type": "single",
+   "stem": "2-PSK?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Dữ liệu nhị phân được biểu diễn theo 2 giá trị thay đổi của góc pha tín hiệu cosine"
+    },
+    {
+     "key": "B",
+     "text": "Dữ liệu nhị phân được biểu diễn theo 2 giá trị thay đổi của góc pha"
+    },
+    {
+     "key": "C",
+     "text": "Dữ liệu nhị phân được biểu diễn theo 2 giá trị thay đổi của tần số"
+    },
+    {
+     "key": "D",
+     "text": "Không có phương án đúng"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      1
+     ],
+     "no": "x-2psk"
+    },
+    {
+     "doc": "ce-exam-ck20221",
+     "pages": [
+      22,
+      35
+     ],
+     "no": null
+    },
+    {
+     "doc": "ce-exam-gk20221",
+     "pages": [
+      1,
+      2
+     ],
+     "no": "4"
+    }
+   ],
+   "student_selected": [
+    "A"
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:x-white",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Nhiễu AWGN",
+   "type": "single",
+   "stem": "Tính chất \"white\" của AWGN là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Không có đáp án đúng"
+    },
+    {
+     "key": "B",
+     "text": "Mật độ công suất phổ tạp âm như nhau ở tần số cao và khác nhau ở tần số thấp"
+    },
+    {
+     "key": "C",
+     "text": "Mật độ công suất phổ tạp âm như nhau trên mọi tần số"
+    },
+    {
+     "key": "D",
+     "text": "Mật độ công suất phổ tạp âm như nhau ở tần số thấp, và khác nhau ở tần số cao"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      1,
+      7
+     ],
+     "no": "x-white"
+    },
+    {
+     "doc": "ce-exam-ck20211",
+     "pages": [
+      2
+     ],
+     "no": "2"
+    },
+    {
+     "doc": "ce-exam-ck20221",
+     "pages": [
+      4
+     ],
+     "no": null
+    },
+    {
+     "doc": "ce-exam-gk20221",
+     "pages": [
+      2
+     ],
+     "no": "5"
+    }
+   ],
+   "student_selected": [
+    "B"
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:441358",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Gram-Schmidt",
+   "type": "single",
+   "stem": "Thuật toán Gram-Schmidt dùng để làm gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Xây dựng cơ sở trực giao của chùm tín hiệu"
+    },
+    {
+     "key": "B",
+     "text": "Xây dựng cơ sở trực chuẩn của chùm tín hiệu"
+    },
+    {
+     "key": "C",
+     "text": "Xây dựng các biểu diễn phối hợp tuyến tính của tín hiệu trong chùm"
+    },
+    {
+     "key": "D",
+     "text": "Không có đáp án đúng"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      1,
+      2,
+      8
+     ],
+     "no": "441358"
+    },
+    {
+     "doc": "ce-exam-ck20211",
+     "pages": [
+      5
+     ],
+     "no": "10"
+    },
+    {
+     "doc": "ce-exam-gk20221",
+     "pages": [
+      2
+     ],
+     "no": "6"
+    }
+   ],
+   "student_selected": [
+    "B"
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:8eb338",
+   "subject": "communication-engineering",
+   "chapter": 6,
+   "topic": "Bộ lọc phối hợp",
+   "type": "single",
+   "stem": "Bộ lọc phối hợp dùng để làm gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Xác định biểu diễn vector"
+    },
+    {
+     "key": "B",
+     "text": "Tính phép chiếu tín hiệu nhận được lên các tín hiệu trong cơ sở trực chuẩn"
+    },
+    {
+     "key": "C",
+     "text": "Tính vùng Voronoi"
+    },
+    {
+     "key": "D",
+     "text": "Chống lại hiện tượng ISI"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      2,
+      9,
+      10
+     ],
+     "no": "8eb338"
+    },
+    {
+     "doc": "ce-exam-ck20211",
+     "pages": [
+      2
+     ],
+     "no": "3"
+    },
+    {
+     "doc": "ce-exam-ck20221",
+     "pages": [
+      7
+     ],
+     "no": null
+    },
+    {
+     "doc": "ce-exam-gk20221",
+     "pages": [
+      2
+     ],
+     "no": "7"
+    }
+   ],
+   "explanation": "Ghi chú tay trong nguồn: $h(t)=b_j(T-t)$."
+  },
+  {
+   "id": "ce-exam-chua-de:x-bpsk",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "Điều chế 2-PSK",
+   "type": "single",
+   "stem": "BPSK điều chế với?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1 bit/ký hiệu"
+    },
+    {
+     "key": "B",
+     "text": "4 bit/ký hiệu"
+    },
+    {
+     "key": "C",
+     "text": "2 bit/ký hiệu"
+    },
+    {
+     "key": "D",
+     "text": "Không có đáp án đúng"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      2,
+      8
+     ],
+     "no": "x-bpsk"
+    },
+    {
+     "doc": "ce-exam-ck20211",
+     "pages": [
+      11
+     ],
+     "no": "28"
+    },
+    {
+     "doc": "ce-exam-ck20221",
+     "pages": [
+      9
+     ],
+     "no": null
+    },
+    {
+     "doc": "ce-exam-ck20231",
+     "pages": [
+      12,
+      13
+     ],
+     "no": null
+    },
+    {
+     "doc": "ce-exam-gk20221",
+     "pages": [
+      3
+     ],
+     "no": "8"
+    }
+   ],
+   "student_selected": [
+    "A"
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:x-isi",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Nhiễu liên ký hiệu",
+   "type": "single",
+   "stem": "Khái niệm ISI là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Inter Signaling Interference"
+    },
+    {
+     "key": "B",
+     "text": "Inter Symbol Interference"
+    },
+    {
+     "key": "C",
+     "text": "Inter Signal Interference"
+    },
+    {
+     "key": "D",
+     "text": "Không có đáp án đúng"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      2,
+      8,
+      9
+     ],
+     "no": "x-isi"
+    },
+    {
+     "doc": "ce-exam-ck20211",
+     "pages": [
+      9
+     ],
+     "no": "22"
+    },
+    {
+     "doc": "ce-exam-ck20221",
+     "pages": [
+      5
+     ],
+     "no": null
+    },
+    {
+     "doc": "ce-exam-gk20221",
+     "pages": [
+      3
+     ],
+     "no": "9"
+    }
+   ],
+   "student_selected": [
+    "B"
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:de6a9f",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Điều chế tuyến tính",
+   "type": "single",
+   "stem": "Phát biểu nào đúng: Điều chế tuyến tính (linear modulation)?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A và B"
+    },
+    {
+     "key": "B",
+     "text": "B: băng thông tín hiệu băng cơ sở sẽ tập trung quanh tần số sóng mang ($f_0$) và giá trị đối xứng ($-f_0$)"
+    },
+    {
+     "key": "C",
+     "text": "A: là kỹ thuật đưa phổ tín hiệu lên tần số sóng mang tương ứng"
+    },
+    {
+     "key": "D",
+     "text": "Không có đáp án đúng"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      2,
+      8
+     ],
+     "no": "de6a9f"
+    },
+    {
+     "doc": "ce-exam-ck20211",
+     "pages": [
+      3
+     ],
+     "no": "4"
+    },
+    {
+     "doc": "ce-exam-ck20221",
+     "pages": [
+      21,
+      34
+     ],
+     "no": null
+    },
+    {
+     "doc": "ce-exam-gk20221",
+     "pages": [
+      3
+     ],
+     "no": "10"
+    }
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:dde562",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Hệ thống truyền thông số tốt",
+   "type": "single",
+   "stem": "Điều kiện nào cần thỏa mãn để có một hệ thống truyền thông kỹ thuật số tốt",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tất cả các phương án đều đúng"
+    },
+    {
+     "key": "B",
+     "text": "Độ tin cậy cao"
+    },
+    {
+     "key": "C",
+     "text": "Công suất truyền thấp"
+    },
+    {
+     "key": "D",
+     "text": "Tốc độ truyền cao"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      3,
+      7
+     ],
+     "no": "dde562"
+    },
+    {
+     "doc": "ce-exam-ck20211",
+     "pages": [
+      5
+     ],
+     "no": "12"
+    },
+    {
+     "doc": "ce-exam-ck20221",
+     "pages": [
+      8
+     ],
+     "no": null
+    },
+    {
+     "doc": "ce-exam-gk20221",
+     "pages": [
+      3
+     ],
+     "no": "11"
+    }
+   ],
+   "student_selected": [
+    "A"
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:x-noise",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Nhiễu AWGN",
+   "type": "single",
+   "stem": "Tạp âm trong chương trình học có tính chất gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Trắng, cộng, gaussian và ergodic"
+    },
+    {
+     "key": "B",
+     "text": "Trắng, cộng, gaussian"
+    },
+    {
+     "key": "C",
+     "text": "Trắng, cộng, gaussian và nhân tạo"
+    },
+    {
+     "key": "D",
+     "text": "Trắng, cộng"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      3,
+      8
+     ],
+     "no": "x-noise"
+    },
+    {
+     "doc": "ce-exam-ck20211",
+     "pages": [
+      9
+     ],
+     "no": "23"
+    },
+    {
+     "doc": "ce-exam-ck20221",
+     "pages": [
+      13,
+      26
+     ],
+     "no": null
+    },
+    {
+     "doc": "ce-exam-ck20231",
+     "pages": [
+      6,
+      7
+     ],
+     "no": null
+    },
+    {
+     "doc": "ce-exam-ck20232",
+     "pages": [
+      2,
+      10
+     ],
+     "no": null
+    },
+    {
+     "doc": "ce-exam-gk20221",
+     "pages": [
+      4
+     ],
+     "no": "12"
+    }
+   ],
+   "student_selected": [
+    "A"
+   ],
+   "explanation": "Ghi chú trong nguồn: ergodic — thống kê độc lập với thời gian."
+  },
+  {
+   "id": "ce-exam-chua-de:a30a8f",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tín hiệu công suất",
+   "type": "single",
+   "stem": "Phát biểu nào sau đây đúng với tín hiệu công suất $g(t)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tín hiệu công suất hội tụ đến một giá trị dương"
+    },
+    {
+     "key": "B",
+     "text": "Tín hiệu công suất có thể là hàm tuần hoàn"
+    },
+    {
+     "key": "C",
+     "text": "Tín hiệu có thể vừa là tín hiệu năng lượng và tín hiệu công suất tùy thuộc vào khoảng thời gian xem xét"
+    },
+    {
+     "key": "D",
+     "text": "Tín hiệu công suất phân kỳ khi $t\\to\\infty$"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      3
+     ],
+     "no": "a30a8f"
+    },
+    {
+     "doc": "ce-exam-ck20221",
+     "pages": [
+      11,
+      24,
+      41
+     ],
+     "no": null
+    },
+    {
+     "doc": "ce-exam-gk20221",
+     "pages": [
+      4
+     ],
+     "no": "13"
+    }
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:x-conv",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Biến đổi Fourier",
+   "type": "single",
+   "stem": "Tích chập trong miền thời gian là phép nhân trong …?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Miền phẳng (Plane domain)"
+    },
+    {
+     "key": "B",
+     "text": "Miền tần số"
+    },
+    {
+     "key": "C",
+     "text": "Miền không gian"
+    },
+    {
+     "key": "D",
+     "text": "Miền thời gian"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      3
+     ],
+     "no": "x-conv"
+    },
+    {
+     "doc": "ce-exam-ck20221",
+     "pages": [
+      18,
+      31
+     ],
+     "no": null
+    },
+    {
+     "doc": "ce-exam-ck20231",
+     "pages": [
+      18
+     ],
+     "no": null
+    },
+    {
+     "doc": "ce-exam-gk20221",
+     "pages": [
+      4
+     ],
+     "no": "14"
+    }
+   ],
+   "student_selected": [
+    "B"
+   ],
+   "note": "Đề bài do người chữa viết tay."
+  },
+  {
+   "id": "ce-exam-chua-de:496b27",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Bộ lọc thông thấp",
+   "type": "single",
+   "stem": "Phát biểu nào sau đây về đáp ứng tần số của bộ lọc thông thấp là đúng",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cho qua tất cả tần số dưới tần số cắt"
+    },
+    {
+     "key": "B",
+     "text": "Cho qua tất cả tần số trên tần số đã xác định trước"
+    },
+    {
+     "key": "C",
+     "text": "Cho qua tất cả tần số giống nhau"
+    },
+    {
+     "key": "D",
+     "text": "Cho qua tất cả tần số trên tần số cắt"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      3
+     ],
+     "no": "496b27"
+    },
+    {
+     "doc": "ce-exam-ck20221",
+     "pages": [
+      23,
+      36
+     ],
+     "no": null
+    },
+    {
+     "doc": "ce-exam-gk20221",
+     "pages": [
+      4
+     ],
+     "no": "15"
+    }
+   ],
+   "student_selected": [
+    "A"
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:a9670d",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Bộ lọc căn cos nâng",
+   "type": "single",
+   "stem": "Đáp ứng xung của bộ lọc root-raised cosine được xác định bởi",
+   "options": [
+    {
+     "key": "A",
+     "text": "Một hàm chữ nhật"
+    },
+    {
+     "key": "B",
+     "text": "Một hàm sin"
+    },
+    {
+     "key": "C",
+     "text": "Một hàm root raised cosine"
+    },
+    {
+     "key": "D",
+     "text": "Một hàm raised cosine"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      3,
+      4
+     ],
+     "no": "a9670d"
+    },
+    {
+     "doc": "ce-exam-ck20221",
+     "pages": [
+      6,
+      43
+     ],
+     "no": null
+    },
+    {
+     "doc": "ce-exam-gk20221",
+     "pages": [
+      5
+     ],
+     "no": "16"
+    }
+   ],
+   "student_selected": [
+    "C"
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:3d3464",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Bộ lọc căn cos nâng",
+   "type": "single",
+   "stem": "Bộ lọc root raised cosine có thể",
+   "options": [
+    {
+     "key": "A",
+     "text": "Giảm nhiễu liên ký tự trong tín hiệu nhận được"
+    },
+    {
+     "key": "B",
+     "text": "Tăng thành phần tần số thấp của tín hiệu mong muốn"
+    },
+    {
+     "key": "C",
+     "text": "Giảm thiểu tất cả nhiễu tần số từ tín hiệu nhận được"
+    },
+    {
+     "key": "D",
+     "text": "Không có đáp án đúng"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      4
+     ],
+     "no": "3d3464"
+    },
+    {
+     "doc": "ce-exam-ck20221",
+     "pages": [
+      10,
+      43
+     ],
+     "no": null
+    },
+    {
+     "doc": "ce-exam-gk20221",
+     "pages": [
+      5
+     ],
+     "no": "17"
+    }
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:aa54ce",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Tiêu chuẩn Nyquist",
+   "type": "single",
+   "stem": "Ví dụ về các bộ lọc thỏa mãn tiêu chí Nyquist không có ISI",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cả bộ lọc raised và bộ lọc root raised cosine"
+    },
+    {
+     "key": "B",
+     "text": "Bộ lọc Raised"
+    },
+    {
+     "key": "C",
+     "text": "Bộ lọc Root raised cosine filter"
+    },
+    {
+     "key": "D",
+     "text": "Bộ lọc Cosine"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      4
+     ],
+     "no": "aa54ce"
+    },
+    {
+     "doc": "ce-exam-ck20221",
+     "pages": [
+      2,
+      39
+     ],
+     "no": null
+    },
+    {
+     "doc": "ce-exam-gk20221",
+     "pages": [
+      5
+     ],
+     "no": "18"
+    }
+   ],
+   "student_selected": [
+    "C"
+   ],
+   "note": "Người chữa chọn A (RRC, Raised, RC → No ISI). Chặt chẽ hơn: một bộ lọc RRC đơn lẻ không thoả Nyquist, chỉ cặp RRC phát–thu (tích bằng RC) mới thoả."
+  },
+  {
+   "id": "ce-exam-chua-de:99fd74",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Tốc độ ký hiệu",
+   "type": "single",
+   "stem": "Tỷ lệ kí hiệu (symbol rate) cho biết",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tỷ lệ nhận ký tự tối đa có"
+    },
+    {
+     "key": "B",
+     "text": "Tốc độ truyền ký tự tối đa"
+    },
+    {
+     "key": "C",
+     "text": "Băng thông tối đa được phân bổ cho hệ thống"
+    },
+    {
+     "key": "D",
+     "text": "Giá trị ISI tối đa cho phép"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      4
+     ],
+     "no": "99fd74"
+    },
+    {
+     "doc": "ce-exam-ck20221",
+     "pages": [
+      3,
+      39
+     ],
+     "no": null
+    },
+    {
+     "doc": "ce-exam-gk20221",
+     "pages": [
+      5,
+      6
+     ],
+     "no": "19"
+    }
+   ],
+   "student_selected": [
+    "B"
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:2c8747",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Định lý lấy mẫu",
+   "type": "single",
+   "stem": "Theo định lý lấy mẫu Nyquist-Shannon, hiện tượng aliasing xuất hiện nếu",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tốc độ lấy mẫu phải nhỏ hơn hai lần băng thông hệ thống"
+    },
+    {
+     "key": "B",
+     "text": "Hiệu ứng aliasing được hỗ trợ bởi một định lý khác, không phải định lý Nyquist-Shannon"
+    },
+    {
+     "key": "C",
+     "text": "Tốc độ lấy mẫu ít nhất gấp đôi băng thông hệ thống"
+    },
+    {
+     "key": "D",
+     "text": "Tín hiệu được lấy mẫu thưa"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      4
+     ],
+     "no": "2c8747"
+    },
+    {
+     "doc": "ce-exam-ck20221",
+     "pages": [
+      16,
+      29,
+      42
+     ],
+     "no": null
+    },
+    {
+     "doc": "ce-exam-gk20221",
+     "pages": [
+      6
+     ],
+     "no": "20"
+    }
+   ],
+   "explanation": "Điều kiện không chồng phổ: $f_s\\ge2f_{max}$."
+  },
+  {
+   "id": "ce-exam-chua-de:x-snr",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "SNR",
+   "type": "single",
+   "stem": "SNR đề cập đến",
+   "options": [
+    {
+     "key": "A",
+     "text": "Serial to notch ratio"
+    },
+    {
+     "key": "B",
+     "text": "Tỷ số tín hiệu trên nhiễu"
+    },
+    {
+     "key": "C",
+     "text": "Serial to noise ratio"
+    },
+    {
+     "key": "D",
+     "text": "Tỷ số tín hiệu trên notch"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      4,
+      5
+     ],
+     "no": "x-snr"
+    },
+    {
+     "doc": "ce-exam-ck20221",
+     "pages": [
+      17,
+      30
+     ],
+     "no": null
+    },
+    {
+     "doc": "ce-exam-gk20221",
+     "pages": [
+      6
+     ],
+     "no": "21"
+    }
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:x-mf-shape",
+   "subject": "communication-engineering",
+   "chapter": 6,
+   "topic": "Bộ lọc phối hợp",
+   "type": "single",
+   "stem": "Xét dạng xung của tín hiệu $s(t)$ như hình (tăng tuyến tính từ 0 tại $t=0$ đến 1 tại $t=T$). Đáp ứng xung của bộ lọc phối hợp (matched filter) cho tín hiệu này là",
+   "options": [
+    {
+     "key": "A",
+     "text": "Xung tam giác: tăng từ 0 đến 1 rồi giảm về 0"
+    },
+    {
+     "key": "B",
+     "text": "Xung răng cưa tăng từ 0 (tại 0) đến 1 (tại T), giống s(t)"
+    },
+    {
+     "key": "C",
+     "text": "Xung răng cưa giảm từ 1 (tại 0) về 0 (tại T)"
+    },
+    {
+     "key": "D",
+     "text": "Xung răng cưa tăng từ 0 (tại -T) đến 1 (tại 0)"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      5
+     ],
+     "no": "x-mf-shape"
+    },
+    {
+     "doc": "ce-exam-ck20221",
+     "pages": [
+      1,
+      17,
+      30,
+      37,
+      38
+     ],
+     "no": null
+    },
+    {
+     "doc": "ce-exam-gk20221",
+     "pages": [
+      6,
+      7
+     ],
+     "no": "22"
+    }
+   ],
+   "student_selected": [
+    "A"
+   ],
+   "explanation": "$h(t)=s(T-t)$: lật tín hiệu theo thời gian rồi dịch $T$.",
+   "images": [
+    "assets/questions/ce-exam-chua-de_x-mf-shape-1.webp"
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:d4d4f6",
+   "subject": "communication-engineering",
+   "chapter": 6,
+   "topic": "Bộ lọc phối hợp",
+   "type": "single",
+   "stem": "Phát biểu nào sau đây đúng về bộ lọc phối hợp (matched filter)",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nó đo lường mối tương quan giữa tín hiệu nhận được và đáp ứng xung của nó"
+    },
+    {
+     "key": "B",
+     "text": "Các đặc tính của bộ lọc phối hợp (matched filter) phù hợp với tín hiệu đầu vào"
+    },
+    {
+     "key": "C",
+     "text": "Đáp ứng xung của bộ lọc phối hợp (matched filter) phụ thuộc vào hình dạng tín hiệu"
+    },
+    {
+     "key": "D",
+     "text": "Tất cả đáp án trên"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      5
+     ],
+     "no": "d4d4f6"
+    },
+    {
+     "doc": "ce-exam-ck20221",
+     "pages": [
+      12,
+      25,
+      44
+     ],
+     "no": null
+    },
+    {
+     "doc": "ce-exam-gk20221",
+     "pages": [
+      7
+     ],
+     "no": "23"
+    }
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:3b6d0f",
+   "subject": "communication-engineering",
+   "chapter": 6,
+   "topic": "Bộ lọc phối hợp",
+   "type": "single",
+   "stem": "Đối với một tín hiệu truyền đi $s(t)$ được định nghĩa như sau $s(t)=A$ nếu $0\\le t\\le1$ và $2\\le t\\le4$, ngược lại $s(t)=0$. Tín hiệu nhận được $r(t)=s(t)+n(t)$ trong đó $n(t)$ là nhiễu với mật độ phổ công suất $N_0/2$ [W/Hz]. Tỷ số tín hiệu trên nhiễu tối đa tại đầu ra của bộ lọc thích nghi là",
+   "options": [
+    {
+     "key": "A",
+     "text": "$6A^2/N_0$"
+    },
+    {
+     "key": "B",
+     "text": "$2A^2/N_0$"
+    },
+    {
+     "key": "C",
+     "text": "$4A^2/N_0$"
+    },
+    {
+     "key": "D",
+     "text": "$A^2/N_0$"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      5,
+      6
+     ],
+     "no": "3b6d0f"
+    },
+    {
+     "doc": "ce-exam-ck20221",
+     "pages": [
+      14,
+      27,
+      40
+     ],
+     "no": null
+    },
+    {
+     "doc": "ce-exam-ck20231",
+     "pages": [
+      10
+     ],
+     "no": null
+    },
+    {
+     "doc": "ce-exam-gk20221",
+     "pages": [
+      7,
+      8
+     ],
+     "no": "24"
+    }
+   ],
+   "explanation": "$E=\\int_0^1A^2dt+\\int_2^4A^2dt=3A^2$; $SNR_{max}=\\frac{E}{N_0/2}=\\frac{6A^2}{N_0}$."
+  },
+  {
+   "id": "ce-exam-chua-de:a48bea",
+   "subject": "communication-engineering",
+   "chapter": 6,
+   "topic": "Bộ lọc phối hợp",
+   "type": "single",
+   "stem": "Nếu tín hiệu đầu vào $s(t)=e^{-|t|}$ được đưa đến bộ lọc thích nghi, tín hiệu đầu ra sẽ có phổ biên độ là",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac{2}{1+\\omega^2}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac{2}{(1+\\omega^2)^2}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac{4}{(1+\\omega^2)^2}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac{1}{1+\\omega^2}$"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      6
+     ],
+     "no": "a48bea"
+    },
+    {
+     "doc": "ce-exam-ck20221",
+     "pages": [
+      19,
+      32,
+      40
+     ],
+     "no": null
+    },
+    {
+     "doc": "ce-exam-gk20221",
+     "pages": [
+      8
+     ],
+     "no": "25"
+    }
+   ],
+   "explanation": "$S(\\omega)=\\frac{2}{1+\\omega^2}$. Bộ lọc thích nghi có $|H(\\omega)|=|S(\\omega)|$ nên đầu ra $|Y(\\omega)|=|S(\\omega)|^2=\\frac{4}{(1+\\omega^2)^2}$.",
+   "note": "Người chữa trong nguồn khoanh A (đó là phổ của tín hiệu vào, chưa nhân với bộ lọc)."
+  },
+  {
+   "id": "ce-exam-chua-de:x-rx-process",
+   "subject": "communication-engineering",
+   "chapter": 5,
+   "topic": "Quyết định tại bộ thu",
+   "type": "single",
+   "stem": "Quy trình xác định bit nhận được tại bộ thu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sử dụng Voronoi và Maximum Likelihood, kết hợp ánh xạ ngược"
+    },
+    {
+     "key": "B",
+     "text": "Chiếu tín hiệu nhận được lên các tín hiệu trong cơ sở trực chuẩn, xác định biểu diễn vector của tín hiệu \"gần nhất\", ánh xạ ngược xác định bit truyền"
+    },
+    {
+     "key": "C",
+     "text": "Không có đáp án đúng"
+    },
+    {
+     "key": "D",
+     "text": "Sử dụng tiêu chí Maximum Likelihood"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      6
+     ],
+     "no": "x-rx-process"
+    },
+    {
+     "doc": "ce-exam-ck20211",
+     "pages": [
+      3
+     ],
+     "no": "6"
+    }
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:x-digital-adv",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Ưu nhược điểm truyền thông số",
+   "type": "single",
+   "stem": "Đâu là ưu điểm của truyền thông kỹ thuật số so với truyền thông tương tự (chọn đáp án đúng nhất)?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Kháng tạp âm và tạo thuận lợi cho việc ứng dụng các kỹ thuật tiên tiến trong xử lý tín hiệu"
+    },
+    {
+     "key": "B",
+     "text": "Chi phí và độ phức tạp thấp hơn"
+    },
+    {
+     "key": "C",
+     "text": "Kháng tạp âm và nâng cao độ trung thực của bản tin nhận được so với bản tin gốc"
+    },
+    {
+     "key": "D",
+     "text": "Kháng tạp âm và tăng an toàn, bảo mật thông tin"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      6
+     ],
+     "no": "x-digital-adv"
+    },
+    {
+     "doc": "ce-exam-ck20211",
+     "pages": [
+      12
+     ],
+     "no": "31"
+    }
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:x-ortho-basis",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Cơ sở trực chuẩn",
+   "type": "single",
+   "stem": "Cơ sở trực chuẩn được xây dựng từ một chùm tín hiệu là?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tập hợp các tín hiệu trực giao lẫn nhau, có năng lượng hữu hạn, với số phần tử nhỏ nhất đủ để biểu diễn các tín hiệu trong chùm"
+    },
+    {
+     "key": "B",
+     "text": "Không có đáp án đúng"
+    },
+    {
+     "key": "C",
+     "text": "Tập hợp các tín hiệu trực giao"
+    },
+    {
+     "key": "D",
+     "text": "Tập hợp các tín hiệu trực giao lẫn nhau và có năng lượng đơn vị, với số phần tử nhỏ nhất đủ để biểu diễn các tín hiệu trong chùm"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      6
+     ],
+     "no": "x-ortho-basis"
+    },
+    {
+     "doc": "ce-exam-ck20211",
+     "pages": [
+      9
+     ],
+     "no": "24"
+    }
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:x-digital-dis",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Ưu nhược điểm truyền thông số",
+   "type": "single",
+   "stem": "Nhược điểm của truyền thông kỹ thuật số",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chi phí thấp hơn"
+    },
+    {
+     "key": "B",
+     "text": "Phức tạp hơn"
+    },
+    {
+     "key": "C",
+     "text": "Cần nhiều băng thông và phức tạp hơn"
+    },
+    {
+     "key": "D",
+     "text": "Cần nhiều băng thông"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      7
+     ],
+     "no": "x-digital-dis"
+    },
+    {
+     "doc": "ce-exam-ck20211",
+     "pages": [
+      6
+     ],
+     "no": "14"
+    }
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:x-eye",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Biểu đồ mắt",
+   "type": "single",
+   "stem": "Công dụng của eye diagram?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Không có đáp án đúng"
+    },
+    {
+     "key": "B",
+     "text": "Xác định thời điểm lấy mẫu tối ưu xác định đầu ra bộ lọc phối hợp"
+    },
+    {
+     "key": "C",
+     "text": "Xác định tần suất lấy mẫu xác định đầu ra bộ lọc phối hợp"
+    },
+    {
+     "key": "D",
+     "text": "Xác định thời điểm truyền tín hiệu"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      7
+     ],
+     "no": "x-eye"
+    },
+    {
+     "doc": "ce-exam-ck20211",
+     "pages": [
+      11
+     ],
+     "no": "29"
+    }
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:x-mpsk",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "Điều chế m-PSK",
+   "type": "single",
+   "stem": "M-PSK là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Dữ liệu nhị phân được biểu diễn theo m giá trị thay đổi của góc pha tín hiệu cosine"
+    },
+    {
+     "key": "B",
+     "text": "Dữ liệu nhị phân được biểu diễn theo m giá trị thay đổi của góc pha"
+    },
+    {
+     "key": "C",
+     "text": "Không có phương án đúng"
+    },
+    {
+     "key": "D",
+     "text": "Dữ liệu nhị phân được biểu diễn theo m giá trị thay đổi của tần số"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      7
+     ],
+     "no": "x-mpsk"
+    },
+    {
+     "doc": "ce-exam-ck20211",
+     "pages": [
+      7
+     ],
+     "no": "16"
+    }
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:x-why-isi",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Nhiễu liên ký hiệu",
+   "type": "single",
+   "stem": "Tại sao xuất hiện ISI?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Do lọc tín hiệu phù hợp kênh truyền"
+    },
+    {
+     "key": "B",
+     "text": "Do tần số quá cao"
+    },
+    {
+     "key": "C",
+     "text": "Do biên độ tín hiệu lớn"
+    },
+    {
+     "key": "D",
+     "text": "Do truyền dữ liệu quá nhanh"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      7
+     ],
+     "no": "x-why-isi"
+    },
+    {
+     "doc": "ce-exam-ck20211",
+     "pages": [
+      10
+     ],
+     "no": "26"
+    }
+   ],
+   "explanation": "Hiện tượng ISI xảy ra bên miền thời gian sau lọc bên miền tần số."
+  },
+  {
+   "id": "ce-exam-chua-de:x-tcpip",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Hệ thống truyền thông",
+   "type": "single",
+   "stem": "Kỹ thuật truyền thông nằm chủ yếu ở tầng nào trong mô hình TCP/IP",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tầng Vật lý"
+    },
+    {
+     "key": "B",
+     "text": "Tầng Liên kết dữ liệu"
+    },
+    {
+     "key": "C",
+     "text": "Không có đáp án đúng"
+    },
+    {
+     "key": "D",
+     "text": "Tất cả các tầng, trừ tầng ứng dụng"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      7,
+      8
+     ],
+     "no": "x-tcpip"
+    },
+    {
+     "doc": "ce-exam-ck20211",
+     "pages": [
+      5
+     ],
+     "no": "11"
+    }
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:x-why-basis",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Cơ sở trực chuẩn",
+   "type": "single",
+   "stem": "Tại sao phải biểu diễn tín hiệu qua cơ sở trực chuẩn?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Để đưa bài toán xác định bit dữ liệu truyền đi thông qua xác định dạng biểu diễn vector tương ứng trên không gian tọa độ"
+    },
+    {
+     "key": "B",
+     "text": "Để đưa bài toán xác định bit dữ liệu truyền đi thông qua xác định dạng sóng tín hiệu tương ứng"
+    },
+    {
+     "key": "C",
+     "text": "Để dễ dàng nhận dòng bit"
+    },
+    {
+     "key": "D",
+     "text": "Để truyền dòng bit hiệu quả hơn"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      8
+     ],
+     "no": "x-why-basis"
+    },
+    {
+     "doc": "ce-exam-ck20211",
+     "pages": [
+      11
+     ],
+     "no": "30"
+    }
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:x-4ask",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Điều chế ASK",
+   "type": "single",
+   "stem": "4-ASK là phương pháp mã hóa tín hiệu mà?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Dữ liệu nhị phân được biểu diễn theo 4 mức biên độ tín hiệu"
+    },
+    {
+     "key": "B",
+     "text": "Dữ liệu nhị phân được biểu diễn theo 4 mức biên độ tín hiệu cosine"
+    },
+    {
+     "key": "C",
+     "text": "Dữ liệu nhị phân được biểu diễn theo 4 mức tần số tín hiệu"
+    },
+    {
+     "key": "D",
+     "text": "Dữ liệu nhị phân được biểu diễn theo 4 mức giá trị tín hiệu"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      8
+     ],
+     "no": "x-4ask"
+    },
+    {
+     "doc": "ce-exam-ck20211",
+     "pages": [
+      12
+     ],
+     "no": "33"
+    }
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:x-digitize",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Số hóa",
+   "type": "single",
+   "stem": "Quy trình chuyển mẫu tín hiệu tương tự sang dạng số được gọi là?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Rời rạc hóa"
+    },
+    {
+     "key": "B",
+     "text": "Lượng tử hóa"
+    },
+    {
+     "key": "C",
+     "text": "Số hóa"
+    },
+    {
+     "key": "D",
+     "text": "Điều chế"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      8
+     ],
+     "no": "x-digitize"
+    },
+    {
+     "doc": "ce-exam-ck20211",
+     "pages": [
+      6
+     ],
+     "no": "13"
+    }
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:x-diff",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Tạp âm",
+   "type": "single",
+   "stem": "Điều gì làm tín hiệu nhận được khác với tín hiệu đã được truyền đi (chọn đáp án đúng nhất)?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Do xuất hiện của các hiện tượng gây nhiễu nhân tạo"
+    },
+    {
+     "key": "B",
+     "text": "Do xuất hiện của tạp âm"
+    },
+    {
+     "key": "C",
+     "text": "Do xuất hiện của các hiện tượng gây nhiễu tự nhiên"
+    },
+    {
+     "key": "D",
+     "text": "Do xuất hiện của tạp âm và các nguồn nhiễu"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      8
+     ],
+     "no": "x-diff"
+    },
+    {
+     "doc": "ce-exam-ck20211",
+     "pages": [
+      6
+     ],
+     "no": "15"
+    }
+   ],
+   "note": "Phương án C, D bổ sung từ đề cuối kỳ 20211 câu 15 (thứ tự gốc ở đó khác). D cũng hợp lý theo nghĩa rộng; người chữa chọn B."
+  },
+  {
+   "id": "ce-exam-chua-de:x-fsk",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "Các loại điều chế",
+   "type": "single",
+   "stem": "Hai giá trị nhị phân được biểu diễn bởi hai tần số khác nhau trong?",
+   "options": [
+    {
+     "key": "A",
+     "text": "PSK"
+    },
+    {
+     "key": "B",
+     "text": "ASK"
+    },
+    {
+     "key": "C",
+     "text": "FSK"
+    },
+    {
+     "key": "D",
+     "text": "Không có phương án nào đúng"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      9
+     ],
+     "no": "x-fsk"
+    },
+    {
+     "doc": "ce-exam-ck20211",
+     "pages": [
+      4
+     ],
+     "no": "8"
+    }
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:x-env",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Ưu nhược điểm truyền thông số",
+   "type": "single",
+   "stem": "Truyền thông số thì …… với thay đổi của môi trường",
+   "options": [
+    {
+     "key": "A",
+     "text": "không phụ thuộc"
+    },
+    {
+     "key": "B",
+     "text": "ít mẫn cảm"
+    },
+    {
+     "key": "C",
+     "text": "không có đáp án đúng"
+    },
+    {
+     "key": "D",
+     "text": "mẫn cảm"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      9
+     ],
+     "no": "x-env"
+    },
+    {
+     "doc": "ce-exam-ck20211",
+     "pages": [
+      3
+     ],
+     "no": "5"
+    }
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:x-power-sig",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tín hiệu công suất",
+   "type": "single",
+   "stem": "Tín hiệu công suất là tín hiệu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "là tín hiệu tuần hoàn và có năng lượng hữu hạn"
+    },
+    {
+     "key": "B",
+     "text": "là tín hiệu tuần hoàn và tồn tại trong khoảng thời gian xác định"
+    },
+    {
+     "key": "C",
+     "text": "không có đáp án đúng"
+    },
+    {
+     "key": "D",
+     "text": "là tín hiệu có năng lượng không hữu hạn"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      9
+     ],
+     "no": "x-power-sig"
+    },
+    {
+     "doc": "ce-exam-ck20211",
+     "pages": [
+      10
+     ],
+     "no": "25"
+    }
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:x-ser-ber",
+   "subject": "communication-engineering",
+   "chapter": 7,
+   "topic": "Tỉ lệ lỗi ký hiệu và lỗi bit",
+   "type": "single",
+   "stem": "Khi nào thì SER tương ứng với BER?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Không có đáp án đúng"
+    },
+    {
+     "key": "B",
+     "text": "Thời gian truyền ký hiệu gấp m lần thời gian truyền dòng bit"
+    },
+    {
+     "key": "C",
+     "text": "Tốc độ truyền ký hiệu và tốc độ truyền dòng bit là như nhau"
+    },
+    {
+     "key": "D",
+     "text": "Thời gian truyền dòng bit gấp m lần thời gian truyền ký hiệu"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      9
+     ],
+     "no": "x-ser-ber"
+    },
+    {
+     "doc": "ce-exam-ck20211",
+     "pages": [
+      13
+     ],
+     "no": "35"
+    }
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:x-digital-msg",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Dữ liệu số",
+   "type": "single",
+   "stem": "Bản tin nào sau đây là bản tin số (digital)?",
+   "options": [
+    {
+     "key": "A",
+     "text": "File nhạc"
+    },
+    {
+     "key": "B",
+     "text": "Bản ghi hình"
+    },
+    {
+     "key": "C",
+     "text": "Đo đạc của nhiệt kế phòng làm việc"
+    },
+    {
+     "key": "D",
+     "text": "Bản ghi âm thanh"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      9
+     ],
+     "no": "x-digital-msg"
+    },
+    {
+     "doc": "ce-exam-ck20211",
+     "pages": [
+      8
+     ],
+     "no": "21"
+    }
+   ],
+   "explanation": "Người chữa đánh dấu: file nhạc là D (digital); bản ghi hình (băng đen), nhiệt kế, bản ghi âm thanh là A (analog)."
+  },
+  {
+   "id": "ce-exam-chua-de:x-temp",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Tạp âm",
+   "type": "single",
+   "stem": "Nhiệt độ hoạt động của bộ thu phải:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Không ảnh hưởng đến khả năng thu nhận"
+    },
+    {
+     "key": "B",
+     "text": "Thấp"
+    },
+    {
+     "key": "C",
+     "text": "Cao"
+    },
+    {
+     "key": "D",
+     "text": "Không có đáp án đúng"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      9
+     ],
+     "no": "x-temp"
+    },
+    {
+     "doc": "ce-exam-ck20211",
+     "pages": [
+      4
+     ],
+     "no": "7"
+    }
+   ],
+   "explanation": "Công suất tạp âm nhiệt $N=kTB$ tăng theo nhiệt độ, nên bộ thu cần nhiệt độ thấp để giảm nhiễu.",
+   "note": "Người chữa trong nguồn khoanh A; hai kết quả mâu thuẫn, cần hỏi giảng viên."
+  },
+  {
+   "id": "ce-exam-chua-de:x-awgn",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Nhiễu AWGN",
+   "type": "single",
+   "stem": "Kênh AWGN là viết tắt của gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Add White Gauss Noise"
+    },
+    {
+     "key": "B",
+     "text": "Additive White Gauss Noise"
+    },
+    {
+     "key": "C",
+     "text": "Additive White Gaussian Noise"
+    },
+    {
+     "key": "D",
+     "text": "Additional White Gaussian Noise"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      9
+     ],
+     "no": "x-awgn"
+    },
+    {
+     "doc": "ce-exam-ck20211",
+     "pages": [
+      7
+     ],
+     "no": "18"
+    }
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:x-bitrate",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Tốc độ bit",
+   "type": "single",
+   "stem": "Số lượng bit truyền trong một giây được gọi là?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tốc độ mã hóa"
+    },
+    {
+     "key": "B",
+     "text": "Tốc độ điều chế"
+    },
+    {
+     "key": "C",
+     "text": "Tốc độ truyền dữ liệu"
+    },
+    {
+     "key": "D",
+     "text": "Không có đáp án đúng"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      10
+     ],
+     "no": "x-bitrate"
+    },
+    {
+     "doc": "ce-exam-ck20211",
+     "pages": [
+      7
+     ],
+     "no": "17"
+    }
+   ],
+   "explanation": "Đó là tốc độ bit $R_b$ (tốc độ truyền dữ liệu, bit/s).",
+   "note": "Người chữa chỉ ghi \"$R_b$ ???\", không chốt đáp án."
+  },
+  {
+   "id": "ce-exam-chua-de:x-ergodic",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Quá trình ergodic",
+   "type": "single",
+   "stem": "Thế nào là một tiến trình ergodic?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thuộc tính thời thống kê có thể được nghiên cứu từ thuộc tính thời gian"
+    },
+    {
+     "key": "B",
+     "text": "Thuộc tính thời gian có thể được nghiên cứu từ thuộc tính thống kê"
+    },
+    {
+     "key": "C",
+     "text": "Thuộc tính thời gian và thuộc tính thống kê tương tự nhau"
+    },
+    {
+     "key": "D",
+     "text": "Tất cả đều đúng"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      10
+     ],
+     "no": "x-ergodic"
+    },
+    {
+     "doc": "ce-exam-ck20211",
+     "pages": [
+      4
+     ],
+     "no": "9"
+    }
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:x-cycle",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Tốc độ bit",
+   "type": "single",
+   "stem": "Nếu tần số tín hiệu bằng m lần tốc độ truyền dòng bit R thì trong một chu kỳ tín hiệu sẽ truyền được?",
+   "options": [
+    {
+     "key": "A",
+     "text": "(1/m)·R (bit)"
+    },
+    {
+     "key": "B",
+     "text": "1/(mR) (bit)"
+    },
+    {
+     "key": "C",
+     "text": "mR (bit)"
+    },
+    {
+     "key": "D",
+     "text": "(1/m) (bit)"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      10
+     ],
+     "no": "x-cycle"
+    },
+    {
+     "doc": "ce-exam-ck20211",
+     "pages": [
+      13
+     ],
+     "no": "34"
+    }
+   ],
+   "explanation": "$f=mR_b\\Rightarrow\\frac1T=mR_b\\Rightarrow R_bT=\\frac1m$."
+  },
+  {
+   "id": "ce-exam-chua-de:gk2-01",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Tiêu chuẩn Nyquist",
+   "type": "single",
+   "stem": "(Bài kiểm tra giữa kỳ số 2 – Đề 02) 1) Bộ lọc thông thấp lý tưởng có thoả mãn tiêu chuẩn Nyquist trong miền tần số không?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Có"
+    },
+    {
+     "key": "B",
+     "text": "Không"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      11
+     ],
+     "no": "gk2-01"
+    }
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:gk2-02",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Nhiễu liên ký hiệu",
+   "type": "single",
+   "stem": "Cho không gian tín hiệu M được sinh bởi vector trực chuẩn $p(t)$ trong miền thời gian $[0,T]$. Giả sử sử dụng bộ lọc phối hợp với đáp ứng xung $h(t)=p(T-t)$. Khi đó, nếu phổ tần số $X(f)$ của $x(t)=p(t)*h(t)$ có thành phần tần số lớn nhất lớn hơn $1/T$ thì phát biểu nào sau đây là đúng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hệ thống chắc chắn bị hiện tượng nhiễu ISI với bất kỳ lựa chọn hàm x(t) nào"
+    },
+    {
+     "key": "B",
+     "text": "Luôn lựa chọn được hàm x(t) để hệ thống loại bỏ được hiện tượng nhiễu ISI"
+    },
+    {
+     "key": "C",
+     "text": "Cả A và B đều không đúng"
+    },
+    {
+     "key": "D",
+     "text": "Cả A và B đều đúng"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      11
+     ],
+     "no": "gk2-02"
+    }
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:gk2-03",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Bộ lọc cos nâng",
+   "type": "single",
+   "stem": "Một bộ lọc cos nâng (raised cosine) với hệ số uốn là 0.01 có thoả mãn tiêu chuẩn Nyquist trong miền thời gian không?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Không kết luận được"
+    },
+    {
+     "key": "B",
+     "text": "Không"
+    },
+    {
+     "key": "C",
+     "text": "Có"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      11
+     ],
+     "no": "gk2-03"
+    }
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:gk2-04",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Bộ lọc căn cos nâng",
+   "type": "single",
+   "stem": "Hệ số uốn của bộ lọc RRC càng lớn thì hiệu suất phổ càng giảm, đúng hay sai?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Đúng"
+    },
+    {
+     "key": "B",
+     "text": "Sai"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      11
+     ],
+     "no": "gk2-04"
+    }
+   ],
+   "explanation": "Với 2-PAM: $\\eta=\\frac{2}{1+\\alpha}$ bps/Hz."
+  },
+  {
+   "id": "ce-exam-chua-de:gk2-05",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Điều chế băng tần dải qua",
+   "type": "single",
+   "stem": "Phương án nào sau đây chỉ gồm các kỹ thuật điều chế băng tần dải qua?",
+   "options": [
+    {
+     "key": "A",
+     "text": "M-PSK, M-QAM, M-PAM"
+    },
+    {
+     "key": "B",
+     "text": "2-QAM, BPSK, 2-PAM"
+    },
+    {
+     "key": "C",
+     "text": "4-PSK, 4-QAM, 4-FSK"
+    },
+    {
+     "key": "D",
+     "text": "Không có đáp án"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      11
+     ],
+     "no": "gk2-05"
+    }
+   ],
+   "explanation": "PAM là điều chế băng cơ sở nên A, B bị loại."
+  },
+  {
+   "id": "ce-exam-chua-de:gk2-06",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Điều chế băng tần dải qua",
+   "type": "single",
+   "stem": "Phát biểu nào sau đây là đúng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Điều chế băng tần dải qua có mật độ phổ công suất tập trung xung quanh tần số $f_0\\neq0$"
+    },
+    {
+     "key": "B",
+     "text": "Điều chế băng tần dải qua có mật độ phổ công suất tập trung xung quanh tần số $nf_0$ (với $n\\in N, f_0\\neq0$)"
+    },
+    {
+     "key": "C",
+     "text": "Điều chế băng tần dải qua có mật độ phổ công suất tập trung xung quanh tần số $f_0=0$"
+    },
+    {
+     "key": "D",
+     "text": "Không có đáp án"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      11
+     ],
+     "no": "gk2-06"
+    }
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:gk2-07",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Điều chế 2-PAM",
+   "type": "single",
+   "stem": "Trong không gian tín hiệu 2-PAM mỗi dạng sóng tín hiệu được truyền đi tương ứng với bao nhiêu bit?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1 bit"
+    },
+    {
+     "key": "B",
+     "text": "2 bit"
+    },
+    {
+     "key": "C",
+     "text": "3 bit"
+    },
+    {
+     "key": "D",
+     "text": "4 bit"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      11
+     ],
+     "no": "gk2-07"
+    }
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:gk2-08",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Hiệu suất phổ PAM",
+   "type": "short",
+   "stem": "Phương pháp điều chế số 2-PAM sử dụng bộ lọc thông thấp lý tưởng, có tốc độ truyền bit là 5 kbps thì hiệu suất phổ là bao nhiêu?",
+   "options": [],
+   "answer": "2 bps/Hz",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      11
+     ],
+     "no": "gk2-08"
+    }
+   ],
+   "explanation": "$\\eta=2\\log_2M=2$ bps/Hz với bộ lọc thông thấp lý tưởng."
+  },
+  {
+   "id": "ce-exam-chua-de:gk2-09",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Hiệu suất phổ PAM",
+   "type": "short",
+   "stem": "Cho một kênh với băng thông 1 kHz và tín hiệu truyền qua kênh này với sử dụng không gian 2-PAM và bộ lọc thông thấp lý tưởng. Tốc độ truyền bit lớn nhất có thể đạt được là bao nhiêu?",
+   "options": [],
+   "answer": "2000 bps",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      11
+     ],
+     "no": "gk2-09"
+    }
+   ],
+   "explanation": "$R_b=2B=2\\cdot1000=2000$ bps."
+  },
+  {
+   "id": "ce-exam-chua-de:gk2-10",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Biểu đồ mắt",
+   "type": "short",
+   "stem": "Biểu đồ mắt (eye diagram) dùng để làm gì?",
+   "options": [],
+   "answer": "Xác định thời điểm lấy mẫu tối ưu ở đầu ra bộ lọc phối hợp",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      11
+     ],
+     "no": "gk2-10"
+    }
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:gk2-11",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Xác suất lỗi PAM",
+   "type": "short",
+   "stem": "Hệ thống truyền thông số dùng không gian 2-PAM có thể cung cấp năng lượng truyền cho mỗi bit là $10^{-6}$ [Watt.s]. Biết rằng công suất tạp âm trắng Gauss là $10^{-7}$ [Watt/Hz], xác suất lỗi bit của hệ thống là bao nhiêu? (Tham khảo bảng tra cứu hàm erfc)",
+   "options": [],
+   "answer": "≈ 3.87·10⁻⁶",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      11
+     ],
+     "no": "gk2-11"
+    }
+   ],
+   "explanation": "$P_b=\\frac12\\mathrm{erfc}\\sqrt{E_b/N_0}=\\frac12\\mathrm{erfc}(\\sqrt{10})\\approx3.87\\cdot10^{-6}$ (hiểu $10^{-7}$ là $N_0$)."
+  },
+  {
+   "id": "ce-exam-chua-de:gk2-12",
+   "subject": "communication-engineering",
+   "chapter": 7,
+   "topic": "So sánh xác suất lỗi",
+   "type": "single",
+   "stem": "Hệ thống A sử dụng không gian 2-PAM và hệ thống B sử dụng không gian 2-FSK, trong cùng điều kiện nhiễu trắng Gauss thì xác suất lỗi bit của hệ thống A so với hệ thống B là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bằng nhau"
+    },
+    {
+     "key": "B",
+     "text": "Lớn hơn"
+    },
+    {
+     "key": "C",
+     "text": "Nhỏ hơn"
+    },
+    {
+     "key": "D",
+     "text": "Không kết luận được"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      11
+     ],
+     "no": "gk2-12"
+    }
+   ],
+   "explanation": "2-PAM (đối cực): $\\frac12\\mathrm{erfc}\\sqrt{E_b/N_0}$; 2-FSK (trực giao): $\\frac12\\mathrm{erfc}\\sqrt{E_b/2N_0}$, kém 3 dB."
+  },
+  {
+   "id": "ce-exam-chua-de:gk2-13",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Điều chế m-PAM",
+   "type": "short",
+   "stem": "Không gian tín hiệu 8-PAM có tốc độ truyền bit là 8 kbps. Thời gian tồn tại của mỗi dạng sóng truyền là bao nhiêu?",
+   "options": [],
+   "answer": "0.375 ms",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      11
+     ],
+     "no": "gk2-13"
+    }
+   ],
+   "explanation": "$T=\\log_2 8/R_b=3/8000=0.375$ ms."
+  },
+  {
+   "id": "ce-exam-chua-de:gk2-14",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Gán nhãn Gray",
+   "type": "short",
+   "stem": "Trong chòm sao (constellation) của không gian tín hiệu 16-PAM, khoảng giữa 2 vector sóng truyền có mã Gray lần lượt là 0010 và 1010 là bao nhiêu? Giả sử các dạng sóng truyền có dạng $s(t)=\\sum_na[n]p(t-nT)$, với $a[n]=\\{+\\alpha,-\\alpha\\}$.",
+   "options": [],
+   "answer": "18α",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      11
+     ],
+     "no": "gk2-14"
+    }
+   ],
+   "explanation": "Thứ tự Gray phản xạ: 0000,0001,0011,0010,0110,0111,0101,0100,1100,1101,1111,1110,1010,1011,1001,1000. 0010 ở vị trí 3, 1010 ở vị trí 12 → 9 bước × $2\\alpha=18\\alpha$.",
+   "note": "Giả định mã Gray phản xạ chuẩn và hai mức kề nhau cách $2\\alpha$."
+  },
+  {
+   "id": "ce-exam-chua-de:gk2-15",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Gán nhãn Gray",
+   "type": "short",
+   "stem": "Trong chòm sao (constellation) của không gian tín hiệu 16-PAM, khoảng giữa 2 vector sóng truyền có mã Gray lần lượt là 1100 và 1011 là bao nhiêu? Giả sử các dạng sóng truyền có dạng $s(t)=\\sum_na[n]p(t-nT)$, với $a[n]=\\{+\\alpha,-\\alpha\\}$.",
+   "options": [],
+   "answer": "10α",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      11
+     ],
+     "no": "gk2-15"
+    }
+   ],
+   "explanation": "1100 ở vị trí 8, 1011 ở vị trí 13 → 5 bước × $2\\alpha=10\\alpha$.",
+   "note": "Cùng giả định với câu 14."
+  },
+  {
+   "id": "ce-exam-chua-de:gk2-16",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "Điều chế PSK",
+   "type": "single",
+   "stem": "Trong điều chế PSK thì các bit thông tin được liên hệ với đại lượng nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tần số sóng mang"
+    },
+    {
+     "key": "B",
+     "text": "Pha của sóng mang"
+    },
+    {
+     "key": "C",
+     "text": "Biên độ sóng mang"
+    },
+    {
+     "key": "D",
+     "text": "Cả pha và biên độ sóng mang"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      11
+     ],
+     "no": "gk2-16"
+    }
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:gk2-17",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Hiệu suất phổ PAM",
+   "type": "short",
+   "stem": "Không gian tín hiệu 16-PAM có tốc độ truyền bit là 16 kbps. Trong trường hợp bộ lọc thông thấp lý tưởng, hiệu suất phổ là bao nhiêu?",
+   "options": [],
+   "answer": "8 bps/Hz",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      11
+     ],
+     "no": "gk2-17"
+    }
+   ],
+   "explanation": "$\\eta=2\\log_2 16=8$ bps/Hz ($R_s=4$ kbaud, $B=2$ kHz)."
+  },
+  {
+   "id": "ce-exam-chua-de:gk2-18",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Băng thông với bộ lọc RRC",
+   "type": "short",
+   "stem": "Không gian tín hiệu 4-PAM có tốc độ truyền bit là 8 kbps. Băng thông tổng trong trường hợp sử dụng bộ lọc thông thấp lý tưởng so với sử dụng bộ lọc RRC có hệ số uốn 0.25 như thế nào?",
+   "options": [],
+   "answer": "Nhỏ hơn 1.25 lần (2 kHz so với 2.5 kHz)",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      11
+     ],
+     "no": "gk2-18"
+    }
+   ],
+   "explanation": "$R_s=4$ kbaud; lý tưởng $B=R_s/2=2$ kHz; RRC $B=\\frac{R_s}{2}(1+0.25)=2.5$ kHz."
+  },
+  {
+   "id": "ce-exam-chua-de:gk2-19",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Xác suất lỗi PAM",
+   "type": "short",
+   "stem": "Không gian tín hiệu 256-PAM có xác suất lỗi bit xấp xỉ bao nhiêu, giả sử năng lượng để truyền một bit $5\\cdot10^{-6}$ [Watt.s] và công suất tạp âm trắng Gauss $10^{-7}$ [Watt/Hz]. (Tham khảo bảng tra cứu hàm erfc)",
+   "options": [],
+   "answer": "≈ 0.106",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      11
+     ],
+     "no": "gk2-19"
+    }
+   ],
+   "explanation": "$P_b\\approx\\frac{M-1}{M\\log_2M}\\mathrm{erfc}\\sqrt{\\frac{3\\log_2M}{M^2-1}\\frac{E_b}{N_0}}$ với $E_b/N_0=50$: đối số $\\approx0.135$, $\\mathrm{erfc}\\approx0.848$, $P_b\\approx0.106$."
+  },
+  {
+   "id": "ce-exam-chua-de:gk2-20",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Điều chế m-PAM",
+   "type": "single",
+   "stem": "Trong phương pháp điều chế PAM, nếu tăng số lượng sóng mang thì tốc độ truyền bit sẽ thế nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tăng"
+    },
+    {
+     "key": "B",
+     "text": "Giảm"
+    },
+    {
+     "key": "C",
+     "text": "Không đổi"
+    },
+    {
+     "key": "D",
+     "text": "Chưa kết luận được"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      11
+     ],
+     "no": "gk2-20"
+    }
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:gk2-21",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "So sánh xác suất lỗi",
+   "type": "single",
+   "stem": "Xác suất lỗi bit của phương pháp điều chế 2-PAM so với 2-ASK như thế nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Giống nhau"
+    },
+    {
+     "key": "B",
+     "text": "Nhỏ hơn"
+    },
+    {
+     "key": "C",
+     "text": "Lớn hơn"
+    },
+    {
+     "key": "D",
+     "text": "Chưa kết luận được"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      11
+     ],
+     "no": "gk2-21"
+    }
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:gk2-22",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Điều chế ASK",
+   "type": "single",
+   "stem": "Phổ tín hiệu của phương pháp điều chế 4-ASK tập trung chính ở vùng nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Xung quanh tần số $f_0\\ (f_0=0)$ Hz"
+    },
+    {
+     "key": "B",
+     "text": "Xung quanh tần số $+f_0\\ (f_0\\neq0)$ Hz"
+    },
+    {
+     "key": "C",
+     "text": "Xung quanh tần số $\\pm f_0\\ (f_0\\neq0)$ Hz"
+    },
+    {
+     "key": "D",
+     "text": "Không có đáp án đúng"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      11
+     ],
+     "no": "gk2-22"
+    }
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:gk2-23",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Điều chế ASK",
+   "type": "single",
+   "stem": "Trong trường hợp sử dụng bộ lọc thông thấp lý tưởng, băng thông tổng của phương pháp điều chế 128-ASK là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1 Hz"
+    },
+    {
+     "key": "B",
+     "text": "2 Hz"
+    },
+    {
+     "key": "C",
+     "text": "7 Hz"
+    },
+    {
+     "key": "D",
+     "text": "Không xác định được"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      11
+     ],
+     "no": "gk2-23"
+    }
+   ],
+   "explanation": "$B=R_s=R_b/7$ phụ thuộc tốc độ truyền, đề không cho nên không xác định được."
+  },
+  {
+   "id": "ce-exam-chua-de:gk2-24",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "Điều chế 2-PSK",
+   "type": "short",
+   "stem": "Cho một kênh truyền với băng thông B, được tập trung xung quanh tần số 1 GHz. Nếu sử dụng phương pháp điều chế 2-PSK với bộ lọc thông thấp lý tưởng thì kênh truyền có thể truyền tối đa bao nhiêu bit trên giây?",
+   "options": [],
+   "answer": "B bps",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      11
+     ],
+     "no": "gk2-24"
+    }
+   ],
+   "explanation": "Điều chế thông dải: $B=R_s$, 2-PSK có 1 bit/ký hiệu nên $R_b=B$."
+  },
+  {
+   "id": "ce-exam-chua-de:gk2-25",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "Điều chế 2-PSK",
+   "type": "single",
+   "stem": "Đầu ra của bộ lọc thông thấp trong sơ đồ thiết kế của bộ giải điều chế 2-PSK phải được lấy mẫu vào thời điểm nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Đầu mỗi chu kỳ T"
+    },
+    {
+     "key": "B",
+     "text": "Chính giữa mỗi chu kỳ T"
+    },
+    {
+     "key": "C",
+     "text": "Cuối mỗi chu kỳ T"
+    },
+    {
+     "key": "D",
+     "text": "Tại thời điểm bất kỳ trong chu kỳ T"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      11
+     ],
+     "no": "gk2-25"
+    }
+   ]
+  },
+  {
+   "id": "ce-exam-chua-de:gk2-26",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "Điều chế 4-PSK",
+   "type": "short",
+   "stem": "Trong điều chế 4-PSK, giả sử pha ban đầu của tín hiệu sóng truyền $s_1$ là $\\pi/6$ thì pha của các tín hiệu còn lại là bao nhiêu?",
+   "options": [],
+   "answer": "2π/3, 7π/6, 5π/3",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      11
+     ],
+     "no": "gk2-26"
+    }
+   ],
+   "explanation": "Các pha cách đều $\\pi/2$."
+  },
+  {
+   "id": "ce-exam-chua-de:gk2-27",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "So sánh xác suất lỗi",
+   "type": "single",
+   "stem": "Xác suất lỗi bit của phương pháp điều chế 2-PSK so với 4-PSK như thế nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nhỏ hơn"
+    },
+    {
+     "key": "B",
+     "text": "Bằng nhau"
+    },
+    {
+     "key": "C",
+     "text": "Lớn hơn"
+    },
+    {
+     "key": "D",
+     "text": "Chưa kết luận được"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      11,
+      12
+     ],
+     "no": "gk2-27"
+    }
+   ],
+   "explanation": "4-PSK có cùng BER với 2-PSK (với gán nhãn Gray)."
+  },
+  {
+   "id": "ce-exam-chua-de:gk2-tl",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Tiêu chuẩn Nyquist",
+   "type": "essay",
+   "stem": "PHẦN II: TỰ LUẬN. Giải thích tại sao thành phần tần số lớn nhất $f_{max}$ của phổ tín hiệu $X(f)$ cần phải tối thiểu bằng $1/2T$ để có thể loại bỏ hiện tượng nhiễu ISI. Chú thích: $X(f)$ là biến đổi Fourier của $x(t)=p(t)*q(t)$, với $p(t)$ là vector trực chuẩn trong miền thời gian $[0,T]$ và $q(t)=p(T-t)$ là đáp ứng xung của bộ lọc phối hợp.",
+   "options": [],
+   "answer": null,
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-chua-de",
+     "pages": [
+      11,
+      12
+     ],
+     "no": "gk2-tl"
+    },
+    {
+     "doc": "ce-exam-gk20231",
+     "pages": [
+      4
+     ],
+     "no": "Tự luận"
+    }
+   ],
+   "explanation": "Không ISI khi $\\sum_kX(f-k/T)=T$ với mọi $f$. Các bản sao của $X(f)$ cách nhau $1/T$, mỗi bản rộng $2f_{max}$. Nếu $f_{max}<\\frac{1}{2T}$ thì $2f_{max}<1/T$, giữa hai bản sao có khoảng trống nên tổng không thể là hằng số. Vì vậy cần $f_{max}\\ge\\frac1{2T}$; dấu bằng ứng với bộ lọc thông thấp lý tưởng."
+  }
+ ],
+ "shared_question_refs": []
+}

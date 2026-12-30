@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 326" width="448" height="326">
+  <rect width="448" height="326" fill="#ffffff" rx="6"/>
+  <defs>
+    <marker id="arrow-solid" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arrow-open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+    </marker>
+    <marker id="arrow-gen" viewBox="0 0 14 12" refX="13" refY="6" markerWidth="11" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#65a30d"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrow-navy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f296b"/>
+    </marker>
+  </defs>
+  <rect x="165" y="14" width="175" height="126" fill="#fefce8" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="165" y1="44" x2="340" y2="44" stroke="#0f172a" stroke-width="1.3"/>
+  <line x1="165" y1="74" x2="340" y2="74" stroke="#0f172a" stroke-width="1.3"/>
+  <text x="252.5" y="34" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" font-style="italic" fill="#0f172a">Node</text>
+  <text x="175" y="61" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#1e293b"># name : String</text>
+  <text x="175" y="91" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-style="italic" fill="#1e293b">+ streamIn() : void</text>
+  <text x="175" y="109" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-style="italic" fill="#1e293b">+ streamOut() : void</text>
+  <text x="175" y="127" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-style="italic" fill="#1e293b">+ listChildren() : void</text>
+  <rect x="66" y="198" width="170" height="110" fill="#fefce8" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="66" y1="228" x2="236" y2="228" stroke="#0f172a" stroke-width="1.3"/>
+  <line x1="66" y1="242" x2="236" y2="242" stroke="#0f172a" stroke-width="1.3"/>
+  <text x="151.0" y="218" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700"  fill="#0f172a">Directory</text>
+  <text x="76" y="259" font-family="Segoe UI, Arial, sans-serif" font-size="11.5"  fill="#1e293b">+ streamIn() : void</text>
+  <text x="76" y="277" font-family="Segoe UI, Arial, sans-serif" font-size="11.5"  fill="#1e293b">+ streamOut() : void</text>
+  <text x="76" y="295" font-family="Segoe UI, Arial, sans-serif" font-size="11.5"  fill="#1e293b">+ listChildren() : void</text>
+  <rect x="262" y="198" width="170" height="110" fill="#fefce8" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="262" y1="228" x2="432" y2="228" stroke="#0f172a" stroke-width="1.3"/>
+  <line x1="262" y1="242" x2="432" y2="242" stroke="#0f172a" stroke-width="1.3"/>
+  <text x="347.0" y="218" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700"  fill="#0f172a">File</text>
+  <text x="272" y="259" font-family="Segoe UI, Arial, sans-serif" font-size="11.5"  fill="#1e293b">+ streamIn() : void</text>
+  <text x="272" y="277" font-family="Segoe UI, Arial, sans-serif" font-size="11.5"  fill="#1e293b">+ streamOut() : void</text>
+  <text x="272" y="295" font-family="Segoe UI, Arial, sans-serif" font-size="11.5"  fill="#1e293b">+ listChildren() : void</text>
+  <line x1="175" y1="198" x2="215" y2="140" stroke="#0f172a" stroke-width="1.5" marker-end="url(#arrow-gen)"/>
+  <line x1="322" y1="198" x2="288" y2="140" stroke="#0f172a" stroke-width="1.5" marker-end="url(#arrow-gen)"/>
+  <polygon points="66,258 55,251 44,258 55,265" fill="#0f172a" stroke="#0f172a" stroke-width="1.3"/>
+  <path d="M 44 258 L 22 258 L 22 76 L 165 76" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="38" y="282" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#0f172a">0..1</text>
+  <text x="148" y="92" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#0f172a">*</text>
+</svg>

@@ -1,0 +1,58 @@
+{
+ "doc": "cn-photo-t02",
+ "source": "computer-networks/past-exams/đề chụp/2.jpg",
+ "questions": [
+  {
+   "id": "cn-photo-t02:b2b",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "TCP",
+   "type": "short",
+   "stem": "(Đề 1, 03/06/2015 – Bài 2b, 1 điểm) Hình dưới đây thể hiện một đoạn trong quá trình truyền các đoạn dữ liệu của TCP: bản tin 4 (trạm → chủ, Payload = 50 byte, Seq = 501, Ack = 1001), bản tin 5 (chủ → trạm), bản tin 6 (trạm → chủ, Payload = 100 byte), bản tin 7 (chủ → trạm). Hãy hoàn thiện nốt các thông tin còn thiếu trong bảng.",
+   "options": [],
+   "answer": "Bản tin 5: ACK=1, SYN=0, FIN=0, Payload=0, Seq=1001, Ack=551. Bản tin 6: ACK=1, Payload=100, Seq=551, Ack=1001. Bản tin 7: ACK=1, Payload=0, Seq=1001, Ack=651.",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t02",
+     "pages": [
+      1
+     ],
+     "no": "b2b"
+    }
+   ],
+   "explanation": "Ack = Seq + độ dài dữ liệu của đoạn vừa nhận: 501+50 = 551; 551+100 = 651.",
+   "note": "Một số ô viết tay trong ảnh mờ và không đúng quy tắc.",
+   "images": [
+    "assets/questions/cn-photo-t02_b2b-1.webp"
+   ]
+  },
+  {
+   "id": "cn-photo-t02:b2c",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "TCP",
+   "type": "short",
+   "stem": "(Đề 1, 03/06/2015 – Bài 2c, 1 điểm) Hình dưới đây thể hiện quá trình giải phóng kết nối TCP: bản tin 8 (trạm → chủ) ACK=0, SYN=0, FIN=1, Seq=2000, Ack=3000; bản tin 9 và 10 (chủ → trạm); bản tin 11 (trạm → chủ). Hãy hoàn thiện các thông tin còn thiếu trong bảng.",
+   "options": [],
+   "answer": "Bản tin 9: ACK=1, FIN=0, Seq=3000, Ack=2001. Bản tin 10: ACK=1, FIN=1, Seq=3000, Ack=2001. Bản tin 11: ACK=1, FIN=0, Seq=2001, Ack=3001. (Payload đều bằng 0)",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t02",
+     "pages": [
+      1
+     ],
+     "no": "b2c"
+    }
+   ],
+   "explanation": "Cờ FIN tiêu thụ một số thứ tự nên bên nhận báo nhận Seq + 1.",
+   "images": [
+    "assets/questions/cn-photo-t02_b2c-1.webp"
+   ]
+  }
+ ],
+ "shared_question_refs": []
+}

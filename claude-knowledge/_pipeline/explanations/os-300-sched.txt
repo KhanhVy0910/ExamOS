@@ -1,0 +1,241 @@
+@q os-bank-300:225
+ref=os-lec-ch02:146
+why=Thứ tự chạy: P1 0-7, P2 7-9, P3 9-10, P4 10-18. Chờ: P1 = 0, P2 = 6, P3 = 6, P4 = 5. Trung bình 17/4 = 4,25.
+A=2 là thời gian chờ trung bình của SRTF.
+C=7,5 ứng với tổng chờ 30, trong khi tổng đúng là 17.
+D=4 là thời gian chờ trung bình của SJF.
+@q os-bank-300:226
+ref=os-lec-ch02:146
+why=Thứ tự chạy: P1 0-7, P2 7-15, P3 15-19, P4 19-22, P5 22-29. Chờ: P1 = 0, P2 = 5, P3 = 11, P4 = 15, P5 = 16. Trung bình 47/5 = 9,4.
+A=14,2 ứng với tổng chờ 71, trong khi tổng đúng là 47.
+B=7,2 là thời gian chờ trung bình của SJF.
+C=9,2 ứng với tổng chờ 46, trong khi tổng đúng là 47.
+@q os-bank-300:227
+ref=os-lec-ch02:146
+why=Thứ tự chạy: P1 0-1, P2 3-4, P3 5-6, P4 6-9. Chờ: P1 = 0, P2 = 0, P3 = 0, P4 = 1. Trung bình 1/4 = 0,25.
+B=1,45 x 4 = 5,8 không phải số nguyên nên không thể là trung bình của 4 thời gian chờ nguyên.
+C=0,75 ứng với tổng chờ 3, trong khi tổng đúng là 1.
+D=1,25 ứng với tổng chờ 5, trong khi tổng đúng là 1.
+@q os-bank-300:228
+ref=os-lec-ch02:146
+why=Thứ tự chạy: P1 0-7, P2 7-10, P3 10-18, P4 18-21. Chờ: P1 = 0, P2 = 2, P3 = 4, P4 = 12. Trung bình 18/4 = 4,5.
+A=3,7 x 4 = 14,8 không phải số nguyên nên không thể là trung bình của 4 thời gian chờ nguyên.
+B=3,25 là thời gian chờ trung bình của SJF.
+C=6,75 ứng với tổng chờ 27, trong khi tổng đúng là 18.
+@q os-bank-300:229
+ref=os-lec-ch02:146
+why=Thứ tự chạy: P1 0-8, P2 8-11, P3 11-15, P4 15-21, P5 21-26. Chờ: P1 = 0, P2 = 8, P3 = 10, P4 = 13, P5 = 18. Trung bình 49/5 = 9,8.
+A=6,8 là thời gian chờ trung bình của SJF.
+B=14 ứng với tổng chờ 70, trong khi tổng đúng là 49.
+C=10,4 ứng với tổng chờ 52, trong khi tổng đúng là 49.
+@q os-bank-300:230
+ref=os-lec-ch02:147
+why=Thứ tự chạy: P2 0-3, P1 3-9, P4 9-12, P5 12-15, P3 15-23. Chờ: P1 = 3, P2 = 0, P3 = 12, P4 = 4, P5 = 6. Trung bình 25/5 = 5.
+A=7,6 là thời gian chờ trung bình của FCFS.
+B=4,6 là thời gian chờ trung bình của SRTF.
+C=9,4 ứng với tổng chờ 47, trong khi tổng đúng là 25.
+@q os-bank-300:231
+ref=os-lec-ch02:147
+why=Thứ tự chạy: P1 0-6, P2 6-8, P4 8-13, P3 13-20. Chờ: P1 = 0, P2 = 1, P3 = 8, P4 = 2. Trung bình 11/4 = 2,75.
+A=4,25 ứng với tổng chờ 17, trong khi tổng đúng là 11.
+C=4,5 ứng với tổng chờ 18, trong khi tổng đúng là 11.
+D=3,25 là thời gian chờ trung bình của FCFS.
+@q os-bank-300:232
+ref=os-lec-ch02:147
+why=Thứ tự chạy: P1 0-7, P4 7-10, P5 10-15, P2 15-21, P3 21-27. Chờ: P1 = 0, P2 = 14, P3 = 20, P4 = 4, P5 = 7. Trung bình 45/5 = 9.
+A=8,8 là thời gian chờ trung bình của SRTF.
+B=17 ứng với tổng chờ 85, trong khi tổng đúng là 45.
+D=10,6 là do tính thời gian chờ từ mốc 0, quên trừ thời điểm đến.
+@q os-bank-300:233
+ref=os-lec-ch02:147
+why=Thứ tự chạy: P1 0-3, P2 3-6, P3 6-8, P4 8-15. Chờ: P1 = 0, P2 = 3, P3 = 1, P4 = 2. Trung bình 6/4 = 1,5.
+B=2 ứng với tổng chờ 8, trong khi tổng đúng là 6.
+C=1,7 x 4 = 6,8 không phải số nguyên nên không thể là trung bình của 4 thời gian chờ nguyên.
+D=0,9 x 4 = 3,6 không phải số nguyên nên không thể là trung bình của 4 thời gian chờ nguyên.
+@q os-bank-300:234
+ref=os-lec-ch02:147
+why=Thứ tự chạy: P1 0-7, P2 7-9, P4 9-15, P3 15-22. Chờ: P1 = 0, P2 = 4, P3 = 10, P4 = 3. Trung bình 17/4 = 4,25.
+A=4,5 là thời gian chờ trung bình của FCFS.
+B=6,5 ứng với tổng chờ 26, trong khi tổng đúng là 17.
+D=3,75 là thời gian chờ trung bình của SRTF.
+@q os-bank-300:235
+ref=os-lec-ch02:147
+why=Thứ tự chạy: P3 0-1, P4 1-3, P3 3-6, P2 6-11, P1 11-17, P5 17-24. Chờ: P1 = 11, P2 = 6, P3 = 2, P4 = 0, P5 = 13. Trung bình 32/5 = 6,4.
+A=6,6 là thời gian chờ trung bình của SJF.
+C=8,8 là thời gian chờ trung bình của FCFS.
+D=11,6 ứng với tổng chờ 58, trong khi tổng đúng là 32.
+@q os-bank-300:236
+ref=os-lec-ch02:147
+why=Thứ tự chạy: P1 0-2, P2 3-4, P3 4-9, P4 9-13, P5 13-19. Chờ: P1 = 0, P2 = 0, P3 = 0, P4 = 4, P5 = 8. Trung bình 12/5 = 2,4.
+A=1,6 ứng với tổng chờ 8, trong khi tổng đúng là 12.
+C=4,2 ứng với tổng chờ 21, trong khi tổng đúng là 12.
+D=2,6 ứng với tổng chờ 13, trong khi tổng đúng là 12.
+@q os-bank-300:237
+ref=os-lec-ch02:147
+why=Thứ tự chạy: P2 0-4, P3 4-6, P4 6-8, P5 8-12, P1 12-17. Chờ: P1 = 12, P2 = 0, P3 = 2, P4 = 4, P5 = 4. Trung bình 22/5 = 4,4.
+A=3,8 ứng với tổng chờ 19, trong khi tổng đúng là 22.
+B=7 ứng với tổng chờ 35, trong khi tổng đúng là 22.
+C=6 là do tính thời gian chờ từ mốc 0, quên trừ thời điểm đến.
+@q os-bank-300:238
+ref=os-lec-ch02:147
+why=Thứ tự chạy: P1 0-3, P3 3-6, P4 6-13, P2 13-21. Chờ: P1 = 0, P2 = 12, P3 = 1, P4 = 2. Trung bình 15/4 = 3,75.
+B=5,25 là thời gian chờ trung bình của FCFS.
+C=8 ứng với tổng chờ 32, trong khi tổng đúng là 15.
+D=2,95 x 4 = 11,8 không phải số nguyên nên không thể là trung bình của 4 thời gian chờ nguyên.
+@q os-bank-300:239
+ref=os-lec-ch02:147
+why=Thứ tự chạy: P1 0-2, P2 2-6, P4 6-7, P1 7-12, P3 12-18. Chờ: P1 = 5, P2 = 0, P3 = 8, P4 = 0. Trung bình 13/4 = 3,25.
+B=5,75 là thời gian chờ trung bình của FCFS.
+C=6,25 là do tính thời gian chờ từ mốc 0, quên trừ thời điểm đến.
+D=3,75 là thời gian chờ trung bình của SJF.
+@q os-bank-300:240
+ref=os-lec-ch02:147
+why=Thứ tự chạy: P1 0-2, P3 2-6, P5 6-9, P1 9-15, P2 15-21, P4 21-27. Chờ: P1 = 7, P2 = 13, P3 = 0, P4 = 16, P5 = 0. Trung bình 36/5 = 7,2.
+A=8 là thời gian chờ trung bình của SJF.
+B=13,8 ứng với tổng chờ 69, trong khi tổng đúng là 36.
+C=9,8 là thời gian chờ trung bình của FCFS.
+@q os-bank-300:241
+ref=os-lec-ch02:146;os-lec-ch02:143-144
+why=Thứ tự chạy: P1 0-8, P2 8-15, P3 15-23, P4 23-25, P5 25-27. Thời gian hoàn thành = lúc kết thúc - thời điểm đến; thời gian chờ = thời gian hoàn thành - thời gian CPU. D: P1 kết thúc lúc 8, P5 kết thúc lúc 27.
+A=P2 kết thúc lúc 15, P1 kết thúc lúc 8.
+B=P2 chờ 15 - 2 - 7 = 6.
+C=P4 hoàn thành trong 25 - 5 = 20.
+E=P3 kết thúc lúc 23, P1 kết thúc lúc 8.
+@q os-bank-300:242
+ref=os-lec-ch02:147;os-lec-ch02:143-144
+why=Thứ tự chạy: P1 0-8, P3 8-10, P2 10-14, P4 14-19, P5 19-26. Thời gian hoàn thành = lúc kết thúc - thời điểm đến; thời gian chờ = thời gian hoàn thành - thời gian CPU. A: P1 chờ 8 - 0 - 8 = 0.
+B=P2 chờ 14 - 2 - 4 = 8.
+C=P4 hoàn thành trong 19 - 3 = 16.
+D=P5 kết thúc lúc 26, P4 kết thúc lúc 19.
+E=P2 chờ 14 - 2 - 4 = 8.
+@q os-bank-300:243
+ref=os-lec-ch02:147;os-lec-ch02:143-144
+why=Thứ tự chạy: P1 0-4, P2 4-5, P3 5-7, P4 7-9, P2 9-16. Thời gian hoàn thành = lúc kết thúc - thời điểm đến; thời gian chờ = thời gian hoàn thành - thời gian CPU. A: P4 chờ 9 - 6 - 2 = 1; D: P3 kết thúc lúc 7, P2 kết thúc lúc 16.
+B=P3 hoàn thành trong 7 - 5 = 2.
+C=P2 hoàn thành trong 16 - 2 = 14.
+E=P1 chờ 4 - 0 - 4 = 0.
+@q os-bank-300:244
+ref=os-lec-ch02:149;os-lec-ch02:143-144
+why=Thứ tự chạy: P1 0-2, P2 2-5, P3 5-9, P4 9-13, P5 13-17, P3 17-19, P4 19-23, P5 23-26. Thời gian hoàn thành = lúc kết thúc - thời điểm đến; thời gian chờ = thời gian hoàn thành - thời gian CPU. A: P3 chờ 19 - 2 - 6 = 11; E: P5 chờ 26 - 6 - 7 = 13.
+B=P3 hoàn thành trong 19 - 2 = 17.
+C=P4 kết thúc lúc 23, P1 kết thúc lúc 2.
+D=P3 chờ 19 - 2 - 6 = 11.
+@q os-bank-300:245
+ref=os-lec-ch02:148;os-lec-ch02:143-144
+why=Thứ tự chạy: P1 0-5, P2 5-6, P4 6-13, P3 13-16. Thời gian hoàn thành = lúc kết thúc - thời điểm đến; thời gian chờ = thời gian hoàn thành - thời gian CPU. A: P4 kết thúc lúc 13, P3 kết thúc lúc 16; C: P1 chờ 5 - 0 - 5 = 0; E: P3 hoàn thành trong 16 - 5 = 11.
+B=P2 hoàn thành trong 6 - 1 = 5.
+D=P4 hoàn thành trong 13 - 5 = 8.
+@q os-bank-300:246
+ref=os-lec-ch02:146;os-lec-ch02:143-144
+why=Thứ tự chạy: P1 0-3, P2 3-7, P3 7-10, P4 10-16, P5 16-18. Thời gian hoàn thành = lúc kết thúc - thời điểm đến; thời gian chờ = thời gian hoàn thành - thời gian CPU. A: P5 chờ 18 - 6 - 2 = 10; B: P3 hoàn thành trong 10 - 1 = 9; E: P3 kết thúc lúc 10, P5 kết thúc lúc 18.
+C=P5 chờ 18 - 6 - 2 = 10.
+D=P5 hoàn thành trong 18 - 6 = 12.
+@q os-bank-300:247
+ref=os-lec-ch02:147;os-lec-ch02:143-144
+why=Thứ tự chạy: P1 0-2, P2 2-3, P3 4-8, P4 8-13, P5 13-20. Thời gian hoàn thành = lúc kết thúc - thời điểm đến; thời gian chờ = thời gian hoàn thành - thời gian CPU. C: P2 hoàn thành trong 3 - 2 = 1.
+A=P2 chờ 3 - 2 - 1 = 0.
+B=P5 kết thúc lúc 20, P3 kết thúc lúc 8.
+D=P5 kết thúc lúc 20, P4 kết thúc lúc 13.
+E=P5 hoàn thành trong 20 - 6 = 14.
+@q os-bank-300:248
+ref=os-lec-ch02:147;os-lec-ch02:143-144
+why=Thứ tự chạy: P1 0-4, P3 4-5, P4 5-7, P1 7-10, P2 10-18. Thời gian hoàn thành = lúc kết thúc - thời điểm đến; thời gian chờ = thời gian hoàn thành - thời gian CPU. A: P3 kết thúc lúc 5, P4 kết thúc lúc 7; D: P4 hoàn thành trong 7 - 4 = 3; E: P3 chờ 5 - 4 - 1 = 0.
+B=P1 kết thúc lúc 10, P3 kết thúc lúc 5.
+C=P1 chờ 10 - 0 - 7 = 3.
+@q os-bank-300:249
+ref=os-lec-ch02:149;os-lec-ch02:143-144
+why=Thứ tự chạy: P1 0-3, P2 3-6, P1 6-8, P3 8-11, P4 11-14, P2 14-16, P3 16-19, P4 19-22. Thời gian hoàn thành = lúc kết thúc - thời điểm đến; thời gian chờ = thời gian hoàn thành - thời gian CPU. B: P4 chờ 22 - 6 - 6 = 10; C: P2 hoàn thành trong 16 - 2 = 14.
+A=P2 kết thúc lúc 16, P1 kết thúc lúc 8.
+D=P2 chờ 16 - 2 - 5 = 9.
+E=P3 chờ 19 - 6 - 6 = 7.
+@q os-bank-300:250
+ref=os-lec-ch02:148;os-lec-ch02:143-144
+why=Thứ tự chạy: P1 0-2, P2 2-3, P3 3-4, P4 4-9, P5 9-15. Thời gian hoàn thành = lúc kết thúc - thời điểm đến; thời gian chờ = thời gian hoàn thành - thời gian CPU. E: P3 hoàn thành trong 4 - 2 = 2.
+A=P3 hoàn thành trong 4 - 2 = 2.
+B=P3 kết thúc lúc 4, P2 kết thúc lúc 3.
+C=P3 kết thúc lúc 4, P1 kết thúc lúc 2.
+D=P2 chờ 3 - 1 - 1 = 1.
+@q os-bank-300:251
+ref=os-lec-ch02:146;os-lec-ch02:143-144
+why=Thứ tự chạy: P1 0-5, P2 5-7, P3 7-8, P4 8-9, P5 9-17. Thời gian hoàn thành = lúc kết thúc - thời điểm đến; thời gian chờ = thời gian hoàn thành - thời gian CPU. A: P4 hoàn thành trong 9 - 5 = 4; B: P1 hoàn thành trong 5 - 0 = 5; D: P3 kết thúc lúc 8, P5 kết thúc lúc 17; E: P3 kết thúc lúc 8, P4 kết thúc lúc 9.
+C=P3 chờ 8 - 3 - 1 = 4.
+@q os-bank-300:252
+ref=os-lec-ch02:147;os-lec-ch02:143-144
+why=Thứ tự chạy: P1 0-8, P2 8-9, P4 9-14, P3 14-22. Thời gian hoàn thành = lúc kết thúc - thời điểm đến; thời gian chờ = thời gian hoàn thành - thời gian CPU. C: P4 kết thúc lúc 14, P3 kết thúc lúc 22; E: P2 hoàn thành trong 9 - 2 = 7.
+A=P4 kết thúc lúc 14, P2 kết thúc lúc 9.
+B=P3 kết thúc lúc 22, P4 kết thúc lúc 14.
+D=P2 chờ 9 - 2 - 1 = 6.
+@q os-bank-300:253
+ref=os-lec-ch03:233-250
+why=Cần thêm: P1 (1,2,0), P2 (4,0,0), P3 (3,0,4), P4 (0,2,2). Còn lại ban đầu (1,2,1). A: tài nguyên còn lại tăng dần (3,5,4) (sau P1) → (6,6,7) (sau P4) → (8,8,9) (sau P3) → (8,8,9) (sau P2), mọi tiến trình đều chạy được. B: tài nguyên còn lại tăng dần (3,5,4) (sau P1) → (5,7,6) (sau P3) → (8,8,9) (sau P4) → (8,8,9) (sau P2), mọi tiến trình đều chạy được.
+C=Ban đầu còn (1,2,1), không đủ cho P2 cần (4,0,0).
+D=Ban đầu còn (1,2,1), không đủ cho P4 cần (0,2,2).
+E=Ban đầu còn (1,2,1), không đủ cho P4 cần (0,2,2).
+@q os-bank-300:254
+ref=os-lec-ch03:233-250
+why=Cần thêm: P1 (1,2,2), P2 (3,3,4), P3 (1,1,2), P4 (2,3,1). Còn lại ban đầu (2,2,3). C: tài nguyên còn lại tăng dần (5,3,3) (sau P3) → (5,3,6) (sau P4) → (5,4,6) (sau P1) → (8,7,9) (sau P2), mọi tiến trình đều chạy được. D: tài nguyên còn lại tăng dần (2,3,3) (sau P1) → (5,4,3) (sau P3) → (5,4,6) (sau P4) → (8,7,9) (sau P2), mọi tiến trình đều chạy được.
+A=Ban đầu còn (2,2,3), không đủ cho P2 cần (3,3,4).
+B=Ban đầu còn (2,2,3), không đủ cho P2 cần (3,3,4).
+E=Sau P1 còn (2,3,3), không đủ cho P2 cần (3,3,4).
+@q os-bank-300:255
+ref=os-lec-ch03:233-250
+why=Cần thêm: P1 (4,2,2), P2 (3,0,3), P3 (4,1,4), P4 (2,4,0). Còn lại ban đầu (3,2,3). A: tài nguyên còn lại tăng dần (6,4,3) (sau P2) → (6,6,5) (sau P4) → (9,6,7) (sau P3) → (11,7,10) (sau P1), mọi tiến trình đều chạy được. D: tài nguyên còn lại tăng dần (6,4,3) (sau P2) → (6,6,5) (sau P4) → (8,7,8) (sau P1) → (11,7,10) (sau P3), mọi tiến trình đều chạy được.
+B=Sau P2 còn (6,4,3), không đủ cho P3 cần (4,1,4).
+C=Ban đầu còn (3,2,3), không đủ cho P3 cần (4,1,4).
+E=Ban đầu còn (3,2,3), không đủ cho P1 cần (4,2,2).
+@q os-bank-300:256
+ref=os-lec-ch03:233-250
+why=Cần thêm: P1 (2,1,0), P2 (2,3,2), P3 (2,1,4), P4 (0,1,0). Còn lại ban đầu (2,2,1). B: tài nguyên còn lại tăng dần (4,3,1) (sau P1) → (4,3,4) (sau P4) → (4,3,6) (sau P2) → (5,4,7) (sau P3), mọi tiến trình đều chạy được. D: tài nguyên còn lại tăng dần (2,2,4) (sau P4) → (4,3,4) (sau P1) → (4,3,6) (sau P2) → (5,4,7) (sau P3), mọi tiến trình đều chạy được. E: tài nguyên còn lại tăng dần (2,2,4) (sau P4) → (3,3,5) (sau P3) → (3,3,7) (sau P2) → (5,4,7) (sau P1), mọi tiến trình đều chạy được.
+A=Sau P1 còn (4,3,1), không đủ cho P3 cần (2,1,4).
+C=Ban đầu còn (2,2,1), không đủ cho P2 cần (2,3,2).
+@q os-bank-300:257
+ref=os-lec-ch03:233-250
+why=Cần thêm: P1 (0,4,4), P2 (0,0,4), P3 (0,3,0), P4 (4,2,4). Còn lại ban đầu (3,3,2). B: tài nguyên còn lại tăng dần (6,3,4) (sau P3) → (7,3,4) (sau P4) → (9,6,6) (sau P2) → (12,8,6) (sau P1), mọi tiến trình đều chạy được. E: tài nguyên còn lại tăng dần (6,3,4) (sau P3) → (8,6,6) (sau P2) → (9,6,6) (sau P4) → (12,8,6) (sau P1), mọi tiến trình đều chạy được.
+A=Ban đầu còn (3,3,2), không đủ cho P4 cần (4,2,4).
+C=Ban đầu còn (3,3,2), không đủ cho P4 cần (4,2,4).
+D=Ban đầu còn (3,3,2), không đủ cho P2 cần (0,0,4).
+@q os-bank-300:258
+ref=os-lec-ch03:233-250
+why=Cần thêm: P1 (1,3,0), P2 (4,3,2), P3 (3,0,3), P4 (0,1,1). Còn lại ban đầu (3,2,3). A: tài nguyên còn lại tăng dần (5,2,6) (sau P3) → (7,5,9) (sau P4) → (7,8,11) (sau P1) → (10,11,13) (sau P2), mọi tiến trình đều chạy được. D: tài nguyên còn lại tăng dần (5,2,6) (sau P3) → (7,5,9) (sau P4) → (10,8,11) (sau P2) → (10,11,13) (sau P1), mọi tiến trình đều chạy được.
+B=Ban đầu còn (3,2,3), không đủ cho P2 cần (4,3,2).
+C=Ban đầu còn (3,2,3), không đủ cho P1 cần (1,3,0).
+E=Sau P3 còn (5,2,6), không đủ cho P2 cần (4,3,2).
+@q os-bank-300:259
+ref=os-lec-ch03:233-250
+why=Cần thêm: P1 (4,0,4), P2 (1,2,0), P3 (3,4,0), P4 (3,3,0). Còn lại ban đầu (3,2,1). A: tài nguyên còn lại tăng dần (4,4,3) (sau P2) → (6,5,4) (sau P3) → (8,7,6) (sau P1) → (10,7,6) (sau P4), mọi tiến trình đều chạy được. B: tài nguyên còn lại tăng dần (4,4,3) (sau P2) → (6,4,3) (sau P4) → (8,5,4) (sau P3) → (10,7,6) (sau P1), mọi tiến trình đều chạy được. C: tài nguyên còn lại tăng dần (4,4,3) (sau P2) → (6,5,4) (sau P3) → (8,5,4) (sau P4) → (10,7,6) (sau P1), mọi tiến trình đều chạy được.
+D=Ban đầu còn (3,2,1), không đủ cho P4 cần (3,3,0).
+E=Ban đầu còn (3,2,1), không đủ cho P4 cần (3,3,0).
+@q os-bank-300:260
+ref=os-lec-ch03:233-250
+why=Cần thêm: P1 (4,3,0), P2 (3,0,1), P3 (1,3,2), P4 (3,1,2). Còn lại ban đầu (3,1,3). D: tài nguyên còn lại tăng dần (6,4,4) (sau P4) → (8,4,7) (sau P3) → (9,4,7) (sau P1) → (11,6,8) (sau P2), mọi tiến trình đều chạy được. E: tài nguyên còn lại tăng dần (6,4,4) (sau P4) → (7,4,4) (sau P1) → (9,6,5) (sau P2) → (11,6,8) (sau P3), mọi tiến trình đều chạy được.
+A=Ban đầu còn (3,1,3), không đủ cho P3 cần (1,3,2).
+B=Ban đầu còn (3,1,3), không đủ cho P1 cần (4,3,0).
+C=Ban đầu còn (3,1,3), không đủ cho P3 cần (1,3,2).
+@q os-bank-300:261
+ref=os-lec-ch03:233-250
+why=Cần thêm: P1 (2,4,1), P2 (1,0,0), P3 (2,1,2), P4 (0,1,3). Còn lại ban đầu (3,2,2). B: tài nguyên còn lại tăng dần (3,4,5) (sau P3) → (4,5,8) (sau P1) → (6,5,8) (sau P2) → (6,7,11) (sau P4), mọi tiến trình đều chạy được. D: tài nguyên còn lại tăng dần (5,2,2) (sau P2) → (5,4,5) (sau P3) → (6,5,8) (sau P1) → (6,7,11) (sau P4), mọi tiến trình đều chạy được. E: tài nguyên còn lại tăng dần (3,4,5) (sau P3) → (5,4,5) (sau P2) → (5,6,8) (sau P4) → (6,7,11) (sau P1), mọi tiến trình đều chạy được.
+A=Sau P2 còn (5,2,2), không đủ cho P4 cần (0,1,3).
+C=Ban đầu còn (3,2,2), không đủ cho P4 cần (0,1,3).
+@q os-bank-300:262
+ref=os-lec-ch03:233-250
+why=Cần thêm: P1 (3,4,0), P2 (4,1,2), P3 (4,1,0), P4 (1,3,0). Còn lại ban đầu (3,3,3). A: tài nguyên còn lại tăng dần (5,4,4) (sau P4) → (5,7,7) (sau P1) → (5,8,7) (sau P2) → (5,10,8) (sau P3), mọi tiến trình đều chạy được. B: tài nguyên còn lại tăng dần (5,4,4) (sau P4) → (5,5,4) (sau P2) → (5,7,5) (sau P3) → (5,10,8) (sau P1), mọi tiến trình đều chạy được. C: tài nguyên còn lại tăng dần (5,4,4) (sau P4) → (5,6,5) (sau P3) → (5,9,8) (sau P1) → (5,10,8) (sau P2), mọi tiến trình đều chạy được.
+D=Ban đầu còn (3,3,3), không đủ cho P2 cần (4,1,2).
+E=Ban đầu còn (3,3,3), không đủ cho P2 cần (4,1,2).
+@q os-bank-300:263
+ref=os-lec-ch03:233-250
+why=Cần thêm: P1 (0,0,0), P2 (1,4,0), P3 (3,0,3), P4 (3,0,0). Còn lại (2,2,1), P1 có nhu cầu không vượt quá phần này.
+A=P3 cần thêm (3,0,3), vượt quá phần còn lại (2,2,1).
+B=P4 cần thêm (3,0,0), vượt quá phần còn lại (2,2,1).
+C=P2 cần thêm (1,4,0), vượt quá phần còn lại (2,2,1).
+@q os-bank-300:264
+ref=os-lec-ch03:233-250
+why=Cần thêm: P1 (4,4,1), P2 (0,0,0), P3 (2,1,1), P4 (0,2,1). Còn lại (3,0,2), P2 có nhu cầu không vượt quá phần này.
+A=P3 cần thêm (2,1,1), vượt quá phần còn lại (3,0,2).
+B=P1 cần thêm (4,4,1), vượt quá phần còn lại (3,0,2).
+D=P4 cần thêm (0,2,1), vượt quá phần còn lại (3,0,2).
+@q os-bank-300:265
+ref=os-lec-ch03:233-250
+why=Cần thêm: P1 (2,3,1), P2 (0,2,3), P3 (0,3,0), P4 (2,1,0). Còn lại (1,2,3), P2 có nhu cầu không vượt quá phần này.
+B=P4 cần thêm (2,1,0), vượt quá phần còn lại (1,2,3).
+C=P1 cần thêm (2,3,1), vượt quá phần còn lại (1,2,3).
+D=P3 cần thêm (0,3,0), vượt quá phần còn lại (1,2,3).

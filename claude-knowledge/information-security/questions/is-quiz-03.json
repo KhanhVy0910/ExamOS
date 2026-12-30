@@ -1,0 +1,244 @@
+{
+ "doc": "is-quiz-03",
+ "source": "information-security/exercises/Quiz 3- Cơ bản về mật mã _ Quiz 3- Cơ bản về mật mã _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+ "questions": [
+  {
+   "id": "is-quiz-03:01",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Cơ bản về mật mã",
+   "type": "single",
+   "stem": "Mật mã dịch vòng sử dụng (những) toán tử nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thay thế ký tự"
+    },
+    {
+     "key": "B",
+     "text": "Hoán vị các ký tự"
+    },
+    {
+     "key": "C",
+     "text": "Phép toán XOR"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-03",
+     "pages": [
+      1
+     ],
+     "no": 1,
+     "platform_id": "#486b5f"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-03:02",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Cơ bản về mật mã",
+   "type": "single",
+   "stem": "Theo nguyên lý Kerckhoff, cần giữ mật thông tin gì trong hệ mật mã?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thuật toán mã hóa"
+    },
+    {
+     "key": "B",
+     "text": "Thuật toán giải mã"
+    },
+    {
+     "key": "C",
+     "text": "Khuôn dạng bản tin gốc"
+    },
+    {
+     "key": "D",
+     "text": "Thuật toán sinh khóa"
+    },
+    {
+     "key": "E",
+     "text": "Giá trị khóa"
+    }
+   ],
+   "answer": [
+    "E"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-03",
+     "pages": [
+      1
+     ],
+     "no": 2,
+     "platform_id": "#68ba4c"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-03:03",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Cơ bản về mật mã",
+   "type": "multiple",
+   "stem": "(Những) Phát biểu nào sau đầy là đúng về hệ mật hoàn hảo là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hệ mật hoàn hảo chỉ tồn tại trên lý thuyết, không thể thiết kế một hệ mật hoàn hảo mà có thể sử dụng trên thực tế"
+    },
+    {
+     "key": "B",
+     "text": "Trước mọi thuật toán tấn công hiệu quả(có độ phức tạp đa thức), hệ mật hoàn hảo luôn an toàn"
+    },
+    {
+     "key": "C",
+     "text": "Trong hệ mật hoàn hảo, xác suất xuất hiện của mọi giá trị khóa là như nhau"
+    },
+    {
+     "key": "D",
+     "text": "Trong hệ mật hoàn hảo, khóa phải có kích thước tối thiểu bằng kích thước bản tin gốc"
+    },
+    {
+     "key": "E",
+     "text": "Khi thiết kế được một hệ mật hoàn hảo, khóa có thể dùng lại mà không ảnh hưởng đến tính an toàn"
+    }
+   ],
+   "answer": [
+    "B",
+    "C",
+    "D"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-03",
+     "pages": [
+      1
+     ],
+     "no": 3,
+     "platform_id": "#adbc86"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-03:04",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Cơ bản về mật mã",
+   "type": "multiple",
+   "stem": "Để giảm độ rủi ro hệ thống mật mã bị tấn công vét cạn, (những) phương pháp nào sau đây được sử dụng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Đảo ngược nội dung bản tin trước khi mã hóa"
+    },
+    {
+     "key": "B",
+     "text": "Sử dụng khóa có kích thước lớn hơn"
+    },
+    {
+     "key": "C",
+     "text": "Tạo sinh khóa hoàn toàn ngẫu nhiên"
+    },
+    {
+     "key": "D",
+     "text": "Nén bản tin gốc trước khi mã hóa"
+    }
+   ],
+   "answer": [
+    "B",
+    "C"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-03",
+     "pages": [
+      1,
+      2
+     ],
+     "no": 4,
+     "platform_id": "#c8bcf6"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-03:05",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Cơ bản về mật mã",
+   "type": "short",
+   "stem": "Giả sử trung bình kẻ tấn công mất 100 năm để bẻ khóa được hệ mật mã bằng phương pháp vét cạn. Nếu hắn biết được chắc chắn giá trị của 2 bit khóa thì thời gian tấn công là bao nhiêu năm?",
+   "options": [],
+   "answer": "25",
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-03",
+     "pages": [
+      2
+     ],
+     "no": 5,
+     "platform_id": "#2692ba"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-03:06",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Cơ bản về mật mã",
+   "type": "short",
+   "stem": "Giả sử kẻ tấn công thực hiện tấn công sử dụng phương pháp tấn công vét cạn với tốc độ thử mỗi khóa mất 1 chu kỳ CPU. Tốc độ CPU ước tính trên máy tính kẻ tấn công sử dụng là 16 GHz. Khóa cần phải có kích thước tối thiểu là bao nhiêu bit để trong thời gian tấn công 100 năm thì xác -60 xuất thành công của kẻ tấn công nhỏ hơn 2 ?",
+   "options": [],
+   "answer": "126",
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-03",
+     "pages": [
+      2
+     ],
+     "no": 6,
+     "platform_id": "#7675bd"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-03:07",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Cơ bản về mật mã",
+   "type": "short",
+   "stem": "Giả sử kẻ tấn công thực hiện tấn công sử dụng phương pháp tấn công vét cạn với tốc độ thử mỗi khóa mất 1 chu kỳ CPU. Tốc độ CPU ước tính trên máy tính kẻ tấn công sử dụng là 16x10^6 GHz. Khóa cần phải có kích thước tối thiểu là bao nhiêu bit để trong thời gian tấn công 100 năm thì xác xuất thành công của kẻ tấn công nhỏ hơn 1/2^60.",
+   "options": [],
+   "answer": "146",
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-03",
+     "pages": [
+      2
+     ],
+     "no": 7,
+     "platform_id": "#bb86e2"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,715 @@
+{
+ "doc": "ce-quiz-c4",
+ "source": "communication-engineering/exercises/Quiz 4 _ Bài tập luyện tập Chương 4 _ Chương trình học của IT4593 _ MOOC daotao.ai.pdf",
+ "questions": [
+  {
+   "id": "ce-quiz-c4:01",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Không gian tín hiệu",
+   "type": "single",
+   "stem": "Xét không gian tín hiệu $\\mathcal S$ được sinh bởi chùm tín hiệu $\\mathcal M=\\{s_1(t)=3VP_T(t)\\cos(2\\pi f_0t),\\ s_2(t)=VP_T(t)\\cos(2\\pi f_0t),\\ s_3(t)=-VP_T(t)\\cos(2\\pi f_0t),\\ s_4(t)=-3VP_T(t)\\cos(2\\pi f_0t)\\}$. Số chiều của không gian tín hiệu $\\mathcal S$ là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "4"
+    },
+    {
+     "key": "B",
+     "text": "2"
+    },
+    {
+     "key": "C",
+     "text": "1"
+    },
+    {
+     "key": "D",
+     "text": "3"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c4",
+     "pages": [
+      1
+     ],
+     "no": 1,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c4_01.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c4:02",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Không gian tín hiệu",
+   "type": "single",
+   "stem": "Xét không gian tín hiệu $\\mathcal S$ với một cơ sở trực chuẩn là $\\mathcal B=\\{b_1(t),b_2(t)\\}$. Năng lượng của tín hiệu $s(t)=b_1(t)+2b_2(t)$ là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "5"
+    },
+    {
+     "key": "B",
+     "text": "$\\sqrt5$"
+    },
+    {
+     "key": "C",
+     "text": "3"
+    },
+    {
+     "key": "D",
+     "text": "$\\sqrt3$"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c4",
+     "pages": [
+      1
+     ],
+     "no": 2,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c4_02.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c4:03",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Không gian tín hiệu",
+   "type": "single",
+   "stem": "Xét không gian tín hiệu $\\mathcal S$ với một cơ sở trực chuẩn là $\\mathcal B=\\{b_1(t),b_2(t)\\}$. Biểu diễn vector của tín hiệu $s(t)=3b_1(t)-4b_2(t)$ là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\vec s=(4,3)$"
+    },
+    {
+     "key": "B",
+     "text": "$\\vec s=(-3,4)$"
+    },
+    {
+     "key": "C",
+     "text": "$\\vec s=(3,-4)$"
+    },
+    {
+     "key": "D",
+     "text": "$\\vec s=(-4,-3)$"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c4",
+     "pages": [
+      1,
+      2
+     ],
+     "no": 3,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c4_03.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c4:04",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Không gian tín hiệu",
+   "type": "single",
+   "stem": "Xét không gian tín hiệu $\\mathcal S$ được sinh bởi chùm tín hiệu $\\mathcal M=\\{s_1(t)=VP_T(t)\\cos(2\\pi f_0t),\\ s_2(t)=VP_T(t)\\sin(2\\pi f_0t),\\ s_3(t)=-VP_T(t)\\cos(2\\pi f_0t),\\ s_4(t)=-3VP_T(t)\\sin(2\\pi f_0t)\\}$. Biết rằng $f_0=\\frac1T$. Một cơ sở trực chuẩn của không gian tín hiệu $\\mathcal S$ là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\left\\{\\sqrt{\\frac2T}P_T(t)\\cos(2\\pi f_0t),\\ \\sqrt{\\frac2T}P_T(t)\\sin(2\\pi f_0t)\\right\\}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\{VP_T(t)\\cos(2\\pi f_0t),\\ VP_T(t)\\sin(2\\pi f_0t)\\}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\{P_T(t)\\cos(2\\pi f_0t),\\ 2P_T(t)\\sin(2\\pi f_0t)\\}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\{VP_T(t)\\cos(2\\pi f_0t),\\ -VP_T(t)\\cos(2\\pi f_0t)\\}$"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c4",
+     "pages": [
+      2
+     ],
+     "no": 4,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c4_04.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c4:05",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Không gian tín hiệu",
+   "type": "multiple",
+   "stem": "Thuật toán Gram–Schmidt có thể được sử dụng để làm gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Xác định số chiều của không gian tín hiệu"
+    },
+    {
+     "key": "B",
+     "text": "Tìm một cơ sở trực chuẩn của không gian tín hiệu"
+    },
+    {
+     "key": "C",
+     "text": "Tìm hình chiếu của tín hiệu lên các vector trong cơ sở trực chuẩn"
+    },
+    {
+     "key": "D",
+     "text": "Xây dựng một hệ tín hiệu trực chuẩn từ một hệ tín hiệu bất kỳ"
+    }
+   ],
+   "answer": [
+    "B",
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c4",
+     "pages": [
+      2
+     ],
+     "no": 5,
+     "platform_id": null
+    }
+   ]
+  },
+  {
+   "id": "ce-quiz-c4:06",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Không gian tín hiệu",
+   "type": "multiple",
+   "stem": "Xét không gian tín hiệu $\\mathcal S$ được sinh bởi hệ $\\{s_1(t),s_2(t),s_3(t),s_4(t)\\}$. Sau khi thực hiện chuẩn trực Gram–Schmidt, ta thu được cơ sở trực chuẩn $\\{\\phi_1(t),\\phi_2(t)\\}$. Trong các phát biểu dưới đây, những phát biểu nào là chính xác?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\mathcal S=\\{\\alpha_1\\phi_1(t)+\\alpha_2\\phi_2(t)\\mid\\alpha_i\\in\\mathbb R\\}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\mathcal S=\\{\\alpha_1^2\\phi_1(t)+\\alpha_2^2\\phi_2(t)\\mid\\alpha_i\\in\\mathbb R\\}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\mathcal S=\\{\\alpha_1s_1(t)+\\alpha_2s_2(t)\\mid\\alpha_i\\in\\mathbb R\\}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\mathcal S=\\{\\alpha_1s_1(t)+\\alpha_2s_2(t)+\\alpha_3s_3(t)+\\alpha_4s_4(t)\\mid\\alpha_i\\in\\mathbb R\\}$"
+    }
+   ],
+   "answer": [
+    "A",
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c4",
+     "pages": [
+      2,
+      3
+     ],
+     "no": 6,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c4_06.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c4:07",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Không gian tín hiệu",
+   "type": "multiple",
+   "stem": "Trong các phát biểu sau đây về không gian tín hiệu, những phát biểu nào là chính xác?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mọi tín hiệu trong không gian tín hiệu đều có thể được biểu diễn dưới dạng một tổ hợp tuyến tính của các tín hiệu cơ sở"
+    },
+    {
+     "key": "B",
+     "text": "Mọi hệ tín hiệu trực chuẩn đều có thể được sử dụng làm cơ sở trực chuẩn của không gian tín hiệu"
+    },
+    {
+     "key": "C",
+     "text": "Để xác định biểu diễn vector của một tín hiệu, ta có thể chiếu tín hiệu đó lên các tín hiệu trong cơ sở trực chuẩn"
+    },
+    {
+     "key": "D",
+     "text": "Mọi hệ tín hiệu trực chuẩn đều độc lập tuyến tính"
+    }
+   ],
+   "answer": [
+    "A",
+    "C",
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c4",
+     "pages": [
+      3
+     ],
+     "no": 7,
+     "platform_id": null
+    }
+   ]
+  },
+  {
+   "id": "ce-quiz-c4:08",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Không gian tín hiệu",
+   "type": "multiple",
+   "stem": "Xét một không gian tín hiệu $\\mathcal S$ được sinh bởi hệ tín hiệu $\\{s_1(t),s_2(t),s_3(t),s_4(t)\\}$. Giả sử ta đã tìm được cơ sở trực chuẩn $\\{\\phi_1(t),\\phi_2(t)\\}$. Trong các hệ tín hiệu sau đây, những hệ tín hiệu nào cũng có thể được sử dụng làm cơ sở trực chuẩn của không gian tín hiệu $\\mathcal S$?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\{\\phi_1(t)-\\phi_2(t),\\ \\phi_1(t)+\\phi_2(t)\\}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\{\\phi_1(t)-\\phi_2(t),\\ \\phi_1(t)+2\\phi_2(t)\\}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\left\\{\\frac1{\\sqrt5}(\\phi_1(t)+2\\phi_2(t)),\\ \\frac1{\\sqrt5}(2\\phi_1(t)-\\phi_2(t))\\right\\}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\{\\phi_2(t),\\ \\phi_1(t)\\}$"
+    }
+   ],
+   "answer": [
+    "C",
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c4",
+     "pages": [
+      3
+     ],
+     "no": 8,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c4_08.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c4:09",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Không gian tín hiệu",
+   "type": "multiple",
+   "stem": "Xét tiến trình ngẫu nhiên $\\{X(t)\\}=\\{x_1(t),x_2(t),\\ldots,x_n(t),\\ldots\\}$. Tiến trình ngẫu nhiên này là tiến trình ergodic khi nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mọi mẫu của tiến trình ngẫu nhiên này đều là độc lập với nhau"
+    },
+    {
+     "key": "B",
+     "text": "Các đặc trưng thống kê của tiến trình ngẫu nhiên này có thể được suy ra từ một chuỗi các mẫu đủ dài của nó"
+    },
+    {
+     "key": "C",
+     "text": "Mọi mẫu của tiến trình ngẫu nhiên này đều có cùng phân phối xác suất"
+    },
+    {
+     "key": "D",
+     "text": "Với mọi mẫu $x_n(t)$ của tiến trình, ta đều có $\\overline{X_n}=\\overline X$"
+    }
+   ],
+   "answer": [
+    "B",
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c4",
+     "pages": [
+      3,
+      4
+     ],
+     "no": 9,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c4_09.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c4:10",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Không gian tín hiệu",
+   "type": "single",
+   "stem": "Cơ sở trực chuẩn $B=\\{b_1(t),b_2(t),\\ldots,b_d(t)\\}$ của không gian tín hiệu có đặc điểm gì về mặt năng lượng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tích phân bình phương của $b_j(t)$ trên chu kỳ $T$ bằng 0"
+    },
+    {
+     "key": "B",
+     "text": "Tích phân tích của hai tín hiệu bất kỳ $b_i(t)b_j(t)$ bằng 1"
+    },
+    {
+     "key": "C",
+     "text": "Mỗi cơ sở $b_j(t)$ phải có năng lượng đơn vị, tức $\\int_0^Tb_j^2(t)\\,dt=1$"
+    },
+    {
+     "key": "D",
+     "text": "Tổng năng lượng của tất cả các tín hiệu cơ sở bằng $m$"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c4",
+     "pages": [
+      4
+     ],
+     "no": 10,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c4_10.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c4:11",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Không gian tín hiệu",
+   "type": "single",
+   "stem": "Thuật toán nào được sử dụng để xây dựng cơ sở trực chuẩn $B$ một cách tổng quát từ một chùm tín hiệu $M$ cho trước?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thuật toán Nyquist–Shannon"
+    },
+    {
+     "key": "B",
+     "text": "Thuật toán Viterbi"
+    },
+    {
+     "key": "C",
+     "text": "Thuật toán Gram–Schmidt"
+    },
+    {
+     "key": "D",
+     "text": "Thuật toán lượng tử hóa"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c4",
+     "pages": [
+      4
+     ],
+     "no": 11,
+     "platform_id": null
+    }
+   ]
+  },
+  {
+   "id": "ce-quiz-c4:12",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Không gian tín hiệu",
+   "type": "single",
+   "stem": "Quá trình rời rạc hóa tín hiệu (Signal Discretization), tức ánh xạ tín hiệu liên tục $a(t)$ sang tín hiệu rời rạc $a_j$, được thực hiện bằng cách nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tính biến đổi Fourier của tín hiệu"
+    },
+    {
+     "key": "B",
+     "text": "Nhân tín hiệu $a(t)$ với chuỗi xung Dirac"
+    },
+    {
+     "key": "C",
+     "text": "Tính hàm tự tương quan $R_S(\\tau)$"
+    },
+    {
+     "key": "D",
+     "text": "Chiếu tín hiệu $a(t)$ lên các thành phần của cơ sở trực chuẩn $b_j(t)$ để tìm hệ số $a_j=\\int_0^Ta(t)b_j(t)\\,dt$"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c4",
+     "pages": [
+      4,
+      5
+     ],
+     "no": 12,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c4_12.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c4:13",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Không gian tín hiệu",
+   "type": "single",
+   "stem": "Năng lượng của tín hiệu $a(t)$ trong miền liên tục $(E_a(t))$ và năng lượng của vector $\\mathbf a$ trong không gian Euclid $(E_a)$ có mối quan hệ gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$E_a(t)=\\sqrt{E_a}$"
+    },
+    {
+     "key": "B",
+     "text": "$E_a(t)=E_a$"
+    },
+    {
+     "key": "C",
+     "text": "$E_a(t)=2E_a$"
+    },
+    {
+     "key": "D",
+     "text": "$E_a(t)=dE_a$"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c4",
+     "pages": [
+      5
+     ],
+     "no": 13,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c4_13.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c4:14",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Không gian tín hiệu",
+   "type": "single",
+   "stem": "Nếu một chùm tín hiệu $M$ có $m=16$ tín hiệu và mỗi tín hiệu mang $k$ bit, năng lượng trên bit $(E_b)$ được tính như thế nào? (Giả sử chuỗi dữ liệu nhị phân ngẫu nhiên lý tưởng, các vector nhị phân $v\\in\\mathbb H_k$)",
+   "options": [
+    {
+     "key": "A",
+     "text": "$E_b=\\frac{E_s}4$"
+    },
+    {
+     "key": "B",
+     "text": "$E_b=E_s$"
+    },
+    {
+     "key": "C",
+     "text": "$E_b=\\frac{E_s}{16}$"
+    },
+    {
+     "key": "D",
+     "text": "$E_b=kE_s$"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c4",
+     "pages": [
+      5
+     ],
+     "no": 14,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c4_14.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c4:15",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Không gian tín hiệu",
+   "type": "multiple",
+   "stem": "Mô hình Kênh Nhiễu Trắng Cộng Gaussian (AWGN) được thảo luận trong Chương 4 có những đặc tính gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tính tuyến tính và bất biến theo thời gian"
+    },
+    {
+     "key": "B",
+     "text": "Đáp ứng tần số lý tưởng $H(f)=1$ (không gây suy hao)"
+    },
+    {
+     "key": "C",
+     "text": "Nhiễu Gaussian $n(t)$ có tính cộng, tức $r(t)=s(t)+n(t)$"
+    },
+    {
+     "key": "D",
+     "text": "Nhiễu $n(t)$ có mật độ phổ công suất $G_n(f)$ không đều theo tần số"
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c4",
+     "pages": [
+      5
+     ],
+     "no": 15,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c4_15.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c4:16",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Không gian tín hiệu",
+   "type": "multiple",
+   "stem": "Các tính chất nào sau đây là yêu cầu đối với các tín hiệu trong Cơ sở Trực chuẩn $B=\\{b_1(t),b_2(t),\\ldots,b_d(t)\\}$?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Các tín hiệu phải đôi một vuông góc nhau (trực giao), tức $\\int_0^Tb_j(t)b_i(t)\\,dt=0$"
+    },
+    {
+     "key": "B",
+     "text": "Mỗi tín hiệu phải có năng lượng đơn vị, tức $\\int_0^Tb_j^2(t)\\,dt=1$"
+    },
+    {
+     "key": "C",
+     "text": "Số phần tử $d$ phải luôn bằng số tín hiệu $m$ trong chùm $M$"
+    },
+    {
+     "key": "D",
+     "text": "Các tín hiệu cơ sở không nhất thiết phải là duy nhất khi sử dụng Thuật toán Gram–Schmidt"
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c4",
+     "pages": [
+      6
+     ],
+     "no": 16,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c4_16.webp"
+   ]
+  }
+ ]
+}

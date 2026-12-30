@@ -1,0 +1,58 @@
+{
+ "doc": "cn-photo-r839",
+ "source": "computer-networks/past-exams/đề chụp/Hình rnh839.jpg",
+ "questions": [
+  {
+   "id": "cn-photo-r839:b2",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Phân mảnh IP",
+   "type": "short",
+   "stem": "(Bài 2, 2 điểm) Giả sử router nhận được một gói tin IP có chứa 1200 byte dữ liệu và chuyển tiếp nó đến mạng có kích thước gói tối đa (MTU) là 400 byte. Giả sử IP header có kích thước 20 byte.\na) Router cần phải tạo bao nhiêu mảnh (fragment) cho mỗi gói tin trên?\nb) Tính tổng chiều dài các gói tin được gửi đến mạng kế tiếp?\nc) Giá trị offset và more bit trong mỗi fragment gửi đi?\nd) Thực hiện ghép các mảnh ở các router trung gian có hiệu quả không? Giải thích?",
+   "options": [],
+   "answer": "a) 4 mảnh; b) 396×3 + 92 = 1280 byte; c) offset 0, 47, 94, 141; MF = 1, 1, 1, 0; d) Không hiệu quả",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-r839",
+     "pages": [
+      1
+     ],
+     "no": "b2"
+    },
+    {
+     "doc": "cn-photo-r840",
+     "pages": [
+      1
+     ],
+     "no": "Bài 2 (c, d)"
+    },
+    {
+     "doc": "cn-photo-mmt1",
+     "pages": [
+      1
+     ],
+     "no": "Bài 2"
+    },
+    {
+     "doc": "cn-photo-mmt8",
+     "pages": [
+      1
+     ],
+     "no": "Bài 2"
+    },
+    {
+     "doc": "cn-photo-mmt9",
+     "pages": [
+      1
+     ],
+     "no": "Bài 2 (c, d)"
+    }
+   ],
+   "explanation": "Dữ liệu mỗi mảnh tối đa ⌊380/8⌋·8 = 376 byte → 376, 376, 376, 72. Tổng = 1200 + 4×20 = 1280 byte. Ghép ở router trung gian tốn thời gian, bộ nhớ, làm giảm hiệu năng; các mảnh có thể đi đường khác nhau; và nếu mạng sau có MTU nhỏ lại phải phân mảnh lần nữa → chỉ ghép ở đích.",
+   "note": "Hai bài làm trong ảnh đều có lỗi: r839/r840 chia đều 300 byte (offset lẻ 37,5) và đảo cờ MF; mmt1 chia đúng 376 byte nhưng cộng tổng thành 1260."
+  }
+ ],
+ "shared_question_refs": []
+}

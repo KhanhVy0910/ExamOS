@@ -1,0 +1,238 @@
+{
+ "doc": "cn-exam-20212",
+ "source": "computer-networks/past-exams/De-thi_MMT_20212- Lớp CNTT.doc",
+ "questions": [
+  {
+   "id": "cn-exam-20212:c01",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Khái niệm cơ bản",
+   "type": "short",
+   "stem": "a. Các cách phân loại mạng được thực hiện căn cứ vào những yếu tố nào?\nb. Với từng phương pháp phân loại, nêu rõ ưu nhược điểm và phạm vi ứng dụng của các loại?",
+   "options": [],
+   "answer": "Theo khoảng cách địa lý (PAN, LAN, MAN, WAN); theo hình trạng (trục, sao, vòng, lưới); theo kỹ thuật chuyển mạch (kênh, gói); theo phương tiện truyền (có dây, không dây); theo mô hình ứng dụng (client-server, P2P). LAN: tốc độ cao, trễ nhỏ, phạm vi hẹp – dùng cho gia đình, tòa nhà; WAN: phạm vi rộng nhưng chi phí và trễ cao. Chuyển mạch kênh: đảm bảo tài nguyên, hợp thoại, nhưng lãng phí khi rỗi; chuyển mạch gói: tận dụng tốt băng thông, hợp dữ liệu bùng phát, nhưng có thể trễ, mất, sai thứ tự. Hình trục: rẻ, dễ đụng độ; hình sao: dễ quản trị, phụ thuộc thiết bị trung tâm; hình vòng: không đụng độ, một nút hỏng ảnh hưởng cả vòng; hình lưới: tin cậy cao, chi phí lớn.",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-20212",
+     "pages": [
+      1
+     ],
+     "no": "c01"
+    }
+   ],
+   "note": "Tài liệu nguồn không có đáp án; dàn ý trả lời do Claude soạn theo bài giảng chương 1."
+  },
+  {
+   "id": "cn-exam-20212:c02",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Điều khiển truy nhập đường truyền",
+   "type": "short",
+   "stem": "a. Phân tích và so sánh bản chất hai phương pháp đa truy cập TDMA và FDMA?\nb. Tại sao đa truy cập trong đường dây cáp đồng lại cần sử dụng phương pháp CSMA/CD và còn trong mạng không dây lại sử dụng CSMA/CA?\nc. Tại sao đa truy cập Slotted ALOHA có hiệu suất truyền thành công cao hơn ALOHA?",
+   "options": [],
+   "answer": "a. Cả hai chia tài nguyên thành kênh con cố định, không đụng độ nhưng lãng phí khi nút không có dữ liệu. TDMA chia theo khe thời gian: mỗi nút dùng toàn bộ băng tần trong khe của mình, cần đồng bộ thời gian. FDMA chia theo dải tần: các nút truyền đồng thời liên tục, mỗi nút chỉ có một phần băng tần, cần dải tần bảo vệ. b. Trên cáp đồng, nút vừa phát vừa nghe được nên phát hiện đụng độ rồi dừng ngay (CD) là hiệu quả. Trong mạng không dây, tín hiệu phát của chính mình lấn át tín hiệu thu và có hiện tượng nút ẩn, nên không phát hiện được đụng độ tin cậy; phải tránh trước bằng thời gian chờ, back-off, ACK và RTS/CTS (CA). c. Slotted ALOHA chỉ cho phát ở đầu khe nên khoảng thời gian dễ đụng độ giảm từ 2 lần xuống 1 lần thời gian phát khung: hiệu suất cực đại 1/e ≈ 37% so với 1/(2e) ≈ 18%.",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-20212",
+     "pages": [
+      1
+     ],
+     "no": "c02"
+    }
+   ],
+   "note": "Tài liệu nguồn không có đáp án."
+  },
+  {
+   "id": "cn-exam-20212:c03",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "Kiểm soát tắc nghẽn TCP",
+   "type": "short",
+   "stem": "Giả sử trong một khoảng thời gian nào đó quan sát quá trình truyền dữ liệu giữa hai ứng dụng được điều khiển bởi giao thức TCP, ta thu được đồ thị điều khiển tắc nghẽn như hình (lượt gửi 6–25; cwnd: 31, 32, 33, 34, 1, 2, 4, 8, 16, 17, 18, 19, 20, 10, 11, 12, 13, 1, 2, 4). Hãy giải thích:\na. Giai đoạn Slow start bắt đầu tại những lượt gửi nào?\nb. Đoạn nào biểu diễn giai đoạn tránh tắc nghẽn?\nc. Tại lượt gửi nào, phía gửi xảy ra timeout?",
+   "options": [],
+   "answer": "a. Lượt 10 và lượt 23 (cwnd = 1, sau đó tăng gấp đôi). b. Các đoạn cwnd tăng 1 mỗi lượt: lượt 6–9, 14–18 và 19–22. c. Timeout xảy ra ở lượt 9 và lượt 22 (lượt kế tiếp cwnd rơi về 1). Ở lượt 18 là 3 ACK trùng: cwnd giảm từ 20 xuống 10.",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-20212",
+     "pages": [
+      1
+     ],
+     "no": "c03"
+    }
+   ],
+   "note": "Tài liệu nguồn không có đáp án; số liệu đọc từ đồ thị.",
+   "images": [
+    "assets/questions/cn-exam-20212_c03-1.webp"
+   ]
+  },
+  {
+   "id": "cn-exam-20212:c04",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "Tổng quan tầng giao vận",
+   "type": "short",
+   "stem": "Hãy phân tích và so sánh ưu nhược điểm của hai giao thức TCP và UDP?",
+   "options": [],
+   "answer": "TCP: hướng liên kết, tin cậy (đánh số, ACK, phát lại), đảm bảo thứ tự, kiểm soát luồng và tắc nghẽn; đổi lại tốn thời gian thiết lập, tiêu đề 20–60 byte, chậm hơn. Dùng cho Web, email, truyền file. UDP: không liên kết, tiêu đề 8 byte, gửi ngay, nhanh và đơn giản, hỗ trợ quảng bá; nhưng không đảm bảo tới đích, thứ tự, và không kiểm soát luồng/tắc nghẽn. Dùng cho DNS, DHCP, thoại, video thời gian thực.",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-20212",
+     "pages": [
+      1
+     ],
+     "no": "c04"
+    }
+   ],
+   "note": "Tài liệu nguồn không có đáp án."
+  },
+  {
+   "id": "cn-exam-20212:c05",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Tổng quan tầng mạng",
+   "type": "short",
+   "stem": "Tại một router của Internet có cấu trúc Input-Buffer với kích thước 3 đầu vào và 3 đầu ra, hãy nêu rõ các bước mà router cần thực hiện kèm vẽ hình minh hoạ khi một IP packet đến tại đầu vào số 1 và cần ra ở đầu ra số 3?",
+   "options": [],
+   "answer": "(1) Cổng vào 1 nhận tín hiệu, khôi phục khung, kiểm tra lỗi, bóc tiêu đề tầng liên kết. (2) Kiểm tra checksum tiêu đề IP, giảm TTL (TTL = 0 thì hủy và gửi ICMP). (3) Tra bảng chuyển tiếp theo longest prefix match → cổng ra 3. (4) Xếp gói vào hàng đợi đầu vào của cổng 1, chờ bộ lập lịch cấp phép qua kết cấu chuyển mạch 3×3; nếu gói ở đầu hàng đợi khác cũng cần cổng 3 thì phải chờ (có thể gây nghẽn đầu hàng – HOL blocking). (5) Chuyển gói qua kết cấu chuyển mạch tới cổng ra 3. (6) Cổng ra 3 phân mảnh nếu vượt MTU, đóng khung mới và phát lên đường truyền.",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-20212",
+     "pages": [
+      1
+     ],
+     "no": "c05"
+    }
+   ],
+   "note": "Tài liệu nguồn không có đáp án."
+  },
+  {
+   "id": "cn-exam-20212:c06",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Kiểm soát luồng và lỗi ARQ",
+   "type": "short",
+   "stem": "Các gói dữ liệu có độ dài n bytes được truyền qua một kênh truyền có lỗi với tốc độ truyền 4 kbps với thời gian trễ là 20 ms theo phương thức truyền Stop and Wait. Bản tin báo nhận có độ dài 1 byte. Để hiệu suất kênh truyền đạt được ít nhất là 50% thì độ dài của gói là bao nhiêu?",
+   "options": [],
+   "answer": "n ≥ 21 byte",
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-20212",
+     "pages": [
+      1
+     ],
+     "no": "c06"
+    },
+    {
+     "doc": "cn-exam-de1-final",
+     "pages": [
+      1
+     ],
+     "no": "5"
+    }
+   ],
+   "explanation": "$T_{data}=8n/4$ ms = 2n ms, $T_{ACK}$ = 2 ms, trễ hai chiều 40 ms: 2n/(2n + 2 + 40) ≥ 0,5 → n ≥ 21.",
+   "note": "Trùng với đáp án câu 5 của Đề số 1 (cn-exam-de1-final trang 1): \"Để η ≥ 0.5 thì n≥21\". Khác câu tự luận 20231 ở chỗ 20 ms là trễ một chiều."
+  },
+  {
+   "id": "cn-exam-20212:c07",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Kiến trúc phân tầng",
+   "type": "short",
+   "stem": "Một người sử dụng trình duyệt web để gửi yêu cầu truy cập vào trang web www.hust.edu.vn, hãy liệt kê các giao thức đã được sử dụng theo thứ tự của mô hình phân tầng OSI?",
+   "options": [],
+   "answer": "Ứng dụng: DNS (phân giải tên miền), HTTP/HTTPS; trình diễn/phiên: TLS nếu dùng HTTPS; giao vận: UDP (cho DNS), TCP (cho HTTP); mạng: IP (kèm ICMP khi có lỗi); liên kết dữ liệu: ARP để tìm địa chỉ MAC, Ethernet 802.3 hoặc Wi-Fi 802.11; vật lý: 1000BASE-T, sóng vô tuyến…",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-20212",
+     "pages": [
+      1
+     ],
+     "no": "c07"
+    }
+   ],
+   "note": "Tài liệu nguồn không có đáp án."
+  },
+  {
+   "id": "cn-exam-20212:c08",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Kiến trúc phân tầng",
+   "type": "short",
+   "stem": "Trình bày nguyên lý đóng gói dữ liệu trong kiến trúc phân tầng của mô hình TCP từ tầng (N=3, IP) xuống tầng (N=2, Ethernet IEEE 802.3). Nếu so sánh với mô hình OSI thì PDU(3), SDU(2), PCI(2), PDU(2) tương ứng với các trường nào của khung Ethernet IEEE 802.3?",
+   "options": [],
+   "answer": "Gói tin IP (PDU tầng 3) được chuyển nguyên vẹn xuống tầng 2 và trở thành SDU(2); tầng 2 thêm thông tin điều khiển PCI(2) để tạo PDU(2) = PCI(2) + SDU(2). Trong khung Ethernet: PDU(3) = SDU(2) = trường Data (46–1500 byte); PCI(2) = tiêu đề (địa chỉ MAC đích, MAC nguồn, Length/Type) và đuôi FCS/CRC; PDU(2) = toàn bộ khung Ethernet.",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-20212",
+     "pages": [
+      2
+     ],
+     "no": "c08"
+    }
+   ],
+   "note": "Tài liệu nguồn không có đáp án."
+  },
+  {
+   "id": "cn-exam-20212:c09",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Kiến trúc phân tầng",
+   "type": "short",
+   "stem": "So sánh hai mô hình phân lớp OSI và TCP/IP?",
+   "options": [],
+   "answer": "Giống: cùng phân tầng, tầng dưới cung cấp dịch vụ cho tầng trên, đều có tầng ứng dụng, giao vận, mạng. Khác: OSI có 7 tầng, là mô hình tham chiếu lý thuyết, tách rõ dịch vụ/giao diện/giao thức; TCP/IP có 4 (hoặc 5) tầng, là mô hình thực tế của Internet, giao thức có trước mô hình; tầng ứng dụng TCP/IP gộp ứng dụng, trình diễn và phiên của OSI; tầng truy nhập mạng gộp liên kết dữ liệu và vật lý.",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-20212",
+     "pages": [
+      2
+     ],
+     "no": "c09"
+    }
+   ],
+   "note": "Tài liệu nguồn không có đáp án."
+  },
+  {
+   "id": "cn-exam-20212:c10",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Phân mảnh IP",
+   "type": "short",
+   "stem": "Hãy trả lời các câu hỏi sau:\na. Một mạng có địa chỉ IP là 202.91.1.128 /26. Mạng này có thể cung cấp tối đa bao nhiêu địa chỉ máy trạm?\nb. Một gói tin IP có kích thước phần dữ liệu (payload) là 1200 byte bị phân thành 3 mảnh có giá trị Fragment Offset lần lượt là 0, 69, 138. Phần dữ liệu trong các mảnh này có kích thước lần lượt là bao nhiêu byte?",
+   "options": [],
+   "answer": "a. 2^6 − 2 = 62 địa chỉ. b. 552, 552 và 96 byte.",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-20212",
+     "pages": [
+      2
+     ],
+     "no": "c10"
+    }
+   ],
+   "explanation": "b. Offset tính theo đơn vị 8 byte: 69×8 = 552; (138 − 69)×8 = 552; 1200 − 1104 = 96."
+  }
+ ],
+ "shared_question_refs": []
+}

@@ -1,0 +1,547 @@
+{
+ "doc": "ce-quiz-c5",
+ "source": "communication-engineering/exercises/Quiz _ Quiz luyện tập _ Chương trình học của IT4593 _ MOOC daotao.ai.pdf",
+ "questions": [
+  {
+   "id": "ce-quiz-c5:01",
+   "subject": "communication-engineering",
+   "chapter": 5,
+   "topic": "Lý thuyết ra quyết định",
+   "type": "multiple",
+   "stem": "Trong hệ thống truyền thông số qua kênh nhiễu $r(t)=s(t)+n(t)$ tuân theo phân phối Gaussian $N(0,\\sigma^2)$ với $\\sigma^2=\\frac{N_0}2$, bộ thu có nhiệm vụ khôi phục tín hiệu truyền đi $s(t)$. Khi phân tích trong không gian tín hiệu $S$ sinh bởi cơ sở trực chuẩn $B=\\{b_j(t)\\}_{j=1}^d$, điều nào sau đây là ĐÚNG?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tín hiệu nhận được $r(t)$ thường không thuộc không gian tín hiệu $S$ $(r(t)\\notin S)$"
+    },
+    {
+     "key": "B",
+     "text": "Bộ thu có thể chiếu nhiễu $n(t)$ lên cơ sở trực chuẩn $B$ để thu được thành phần nhiễu $n_S(t)\\in S$, độc lập thống kê với thành phần nhiễu $e(t)$ không thuộc $S$"
+    },
+    {
+     "key": "C",
+     "text": "Véc-tơ nhận được $r$ (sau khi chiếu $r(t)$ lên $B$) chứa thống kê đầy đủ để khôi phục tín hiệu truyền $s_T$"
+    },
+    {
+     "key": "D",
+     "text": "Các thành phần nhiễu rời rạc $n_j$ của $n$ độc lập thống kê với nhau và có phương sai $\\sigma^2=\\frac{N_0}2$"
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c5",
+     "pages": [
+      1
+     ],
+     "no": 1,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c5_01.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c5:02",
+   "subject": "communication-engineering",
+   "chapter": 5,
+   "topic": "Lý thuyết ra quyết định",
+   "type": "multiple",
+   "stem": "Tiêu chuẩn Cực đại Hậu nghiệm (MAP) và Cực đại Khả năng xảy ra (ML) là hai nguyên lý cơ bản trong lý thuyết ra quyết định tại bộ thu. Chọn những phát biểu ĐÚNG:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tiêu chuẩn MAP luôn cho cùng lời giải với bài toán tối thiểu hóa xác suất xảy ra lỗi xác định ký hiệu $P_r(s_R\\ne s_T)$"
+    },
+    {
+     "key": "B",
+     "text": "Tiêu chuẩn ML chỉ được sử dụng khi bộ thu biết chính xác phân phối tiên nghiệm $P_r(X=x)$ của các tín hiệu truyền đi"
+    },
+    {
+     "key": "C",
+     "text": "Hai tiêu chuẩn MAP và ML là tương đương và đưa ra cùng một quyết định nếu giả định rằng tất cả các tín hiệu truyền đi $s_i$ có xác suất xuất hiện $P_r(s_T=s_i)$ bằng nhau"
+    },
+    {
+     "key": "D",
+     "text": "Tiêu chuẩn ML tìm kiếm tín hiệu $s_R$ cực đại hóa xác suất điều kiện $P_r(r=\\rho|s_T=s_i)$"
+    }
+   ],
+   "answer": [
+    "A",
+    "C",
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c5",
+     "pages": [
+      1
+     ],
+     "no": 2,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c5_02.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c5:03",
+   "subject": "communication-engineering",
+   "chapter": 5,
+   "topic": "Lý thuyết ra quyết định",
+   "type": "multiple",
+   "stem": "Trong hệ thống truyền thông số sử dụng chùm tín hiệu $M$ qua kênh nhiễu trắng cộng Gaussian (AWGN), Tiêu chuẩn Cực đại Khả năng xảy ra (ML) trở nên đơn giản hơn. Điều nào sau đây là ĐÚNG về Tiêu chuẩn ML trong trường hợp này?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tiêu chuẩn ML tương đương với việc chọn tín hiệu $s_R$ có khoảng cách Euclid ngắn nhất tới tín hiệu nhận được $\\rho$"
+    },
+    {
+     "key": "B",
+     "text": "Công thức tính khoảng cách Euclid giữa tín hiệu nhận $\\rho=(\\rho_1,\\rho_2,\\ldots,\\rho_d)$ và tín hiệu mẫu $s_i=(s_{i1},s_{i2},\\ldots,s_{id})$ là $d_E^2(\\rho-s_i)=\\sum_{j=1}^d(\\rho_j-s_{ij})^2$"
+    },
+    {
+     "key": "C",
+     "text": "Tiêu chuẩn ML được tối ưu hóa thành $s_R=\\arg\\min_{s_i\\in M}d_E^2(\\rho-s_i)$"
+    },
+    {
+     "key": "D",
+     "text": "Các thành phần nhiễu rời rạc $n_j$ tuân theo phân phối Gaussian với kỳ vọng $\\mu=0$ và phương sai $\\sigma^2=\\frac{N_0}2$"
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c5",
+     "pages": [
+      1,
+      2
+     ],
+     "no": 3,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c5_03.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c5:04",
+   "subject": "communication-engineering",
+   "chapter": 5,
+   "topic": "Lý thuyết ra quyết định",
+   "type": "multiple",
+   "stem": "Sau khi chiếu tín hiệu nhận $r(t)$ lên cơ sở trực chuẩn, ta thu được vector $r=s_T+n$, trong đó $s_T$ là vector tín hiệu truyền đi (đã biết) và $n$ là vector nhiễu Gaussian. Giả sử $s_T=s_i$, các thành phần vector nhiễu $n_j$ có đặc điểm nào sau đây?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thành phần $n_j$ là biến ngẫu nhiên Gaussian với kỳ vọng $E[r_j]=s_{ij}$ và phương sai $\\sigma_j^2=\\frac{N_0}2$"
+    },
+    {
+     "key": "B",
+     "text": "Hai thành phần tín hiệu nhiễu $r_i$ và $r_j$ (với $i\\ne j$) là độc lập thống kê"
+    },
+    {
+     "key": "C",
+     "text": "Nếu ta biểu diễn tín hiệu nhận $\\rho$ theo xác suất có mật độ chuẩn hóa điều kiện, thì $f_r(\\rho\\mid s_T=s_i)$ có mật độ xác suất Gaussian đơn biến"
+    },
+    {
+     "key": "D",
+     "text": "Mật độ xác suất $f_r(\\rho\\mid s_T=s_i)$ tỷ lệ thuận với $d_E^2(\\rho-s_i)$"
+    }
+   ],
+   "answer": [
+    "A",
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c5",
+     "pages": [
+      2
+     ],
+     "no": 4,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c5_04.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c5:05",
+   "subject": "communication-engineering",
+   "chapter": 5,
+   "topic": "Lý thuyết ra quyết định",
+   "type": "multiple",
+   "stem": "Vùng Voronoi $V(s_i)$ là một khái niệm hình học được ứng dụng để trực quan hóa quá trình ra quyết định dựa trên tiêu chuẩn khoảng cách ngắn nhất. Điều nào sau đây là ĐÚNG về Vùng Voronoi trong bối cảnh này?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Vùng Voronoi $V(s_i)$ là tập hợp các điểm $\\rho$ trong không gian $\\mathbb R^2$ mà tại đó bộ thu ra quyết định chọn $s_R=s_i$"
+    },
+    {
+     "key": "B",
+     "text": "Vùng Voronoi $V(s_i)$ là tập hợp các điểm $\\rho$ có khoảng cách Euclid đến tín hiệu mẫu $s_i$ lớn hơn hoặc bằng khoảng cách đến bất kỳ tín hiệu mẫu nào khác $s_j$, với $j\\ne i$"
+    },
+    {
+     "key": "C",
+     "text": "Ranh giới (boundary) của các vùng Voronoi được xác định bởi các điểm có khoảng cách bằng nhau đến hai hoặc nhiều tín hiệu mẫu $s_i$ lân cận"
+    },
+    {
+     "key": "D",
+     "text": "Tiêu chuẩn quyết định dựa trên Vùng Voronoi có thể được viết gọn là: Với $r=\\rho$, nếu $\\rho\\in V(s_i)$, ta chọn $s_R=s_i$."
+    }
+   ],
+   "answer": [
+    "A",
+    "C",
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c5",
+     "pages": [
+      2
+     ],
+     "no": 5,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c5_05.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c5:06",
+   "subject": "communication-engineering",
+   "chapter": 5,
+   "topic": "Lý thuyết ra quyết định",
+   "type": "single",
+   "stem": "Giả sử tập tín hiệu $M=(-1,0),(1,0),(0,1),(0,-1)$, phương sai nhiễu $N_0=0.5$, và tín hiệu nhận được $r=(0.5,0.4)$. Hãy xác định tín hiệu quyết định theo tiêu chuẩn ML.",
+   "options": [
+    {
+     "key": "A",
+     "text": "$(-1,0)$"
+    },
+    {
+     "key": "B",
+     "text": "$(1,0)$"
+    },
+    {
+     "key": "C",
+     "text": "$(0,1)$"
+    },
+    {
+     "key": "D",
+     "text": "$(0,-1)$"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c5",
+     "pages": [
+      2
+     ],
+     "no": 6,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c5_06.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c5:07",
+   "subject": "communication-engineering",
+   "chapter": 5,
+   "topic": "Lý thuyết ra quyết định",
+   "type": "single",
+   "stem": "Điều nào sau đây mô tả ĐÚNG nhất về vai trò của đường biên Voronoi và ảnh hưởng của nhiễu Gaussian trong quá trình ra quyết định ở bộ thu sử dụng tiêu chuẩn khoảng cách ngắn nhất?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Đường biên Voronoi dịch chuyển theo độ lớn của nhiễu để đảm bảo tỷ lệ lỗi bit (BER) luôn ở mức tối thiểu."
+    },
+    {
+     "key": "B",
+     "text": "Đường biên Voronoi là ranh giới cố định được xác định bởi vị trí hình học của các điểm tín hiệu mẫu; khi nhiễu tăng, xác suất tín hiệu thu vượt qua đường biên này sẽ tăng."
+    },
+    {
+     "key": "C",
+     "text": "Vùng Voronoi mở rộng ra khi nhiễu tăng, làm tăng khoảng cách tối thiểu $d_{\\min}$ giữa các tín hiệu mẫu."
+    },
+    {
+     "key": "D",
+     "text": "Đường biên Voronoi là tập hợp các điểm có xác suất hậu nghiệm $Pr(s_T|r)$ bằng nhau, và nó luôn bằng không khi nhiễu AWGN tăng lên."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c5",
+     "pages": [
+      2,
+      3
+     ],
+     "no": 7,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c5_07.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c5:08",
+   "subject": "communication-engineering",
+   "chapter": 5,
+   "topic": "Lý thuyết ra quyết định",
+   "type": "single",
+   "stem": "Đối với mô hình kênh truyền AWGN, đâu là đại lượng thống kê đầy đủ giúp chúng ta có thể xác định được tín hiệu $s(t)$ từ tín hiệu $r(t)$?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bản thân tín hiệu thu được $r(t)$"
+    },
+    {
+     "key": "B",
+     "text": "Hình chiếu trực giao của $r(t)$ lên không gian tín hiệu $S$"
+    },
+    {
+     "key": "C",
+     "text": "Cả hai đáp án trên"
+    },
+    {
+     "key": "D",
+     "text": "Không có đáp án đúng"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c5",
+     "pages": [
+      3
+     ],
+     "no": 8,
+     "platform_id": null
+    }
+   ]
+  },
+  {
+   "id": "ce-quiz-c5:09",
+   "subject": "communication-engineering",
+   "chapter": 5,
+   "topic": "Lý thuyết ra quyết định",
+   "type": "multiple",
+   "stem": "Xét tập tín hiệu sau đây trên không gian tín hiệu 2 chiều $\\mathcal M=\\{s_1=(1,0),\\ s_2=(1,1),\\ s_3=(0,1),\\ s_4=(-1,1),\\ s_5=(-1,0),\\ s_6=(-1,-1),\\ s_7=(0,-1),\\ s_8=(1,-1)\\}$. Phát biểu nào sau đây là chính xác?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$V(s_4)\\subseteq\\{(x,y)\\in\\mathbb R^2:x\\le-\\frac12,\\ y\\ge\\frac12\\}$"
+    },
+    {
+     "key": "B",
+     "text": "$V(s_2)\\subseteq\\{(x,y)\\in\\mathbb R^2:x\\ge0,\\ y\\ge0\\}$"
+    },
+    {
+     "key": "C",
+     "text": "$V(s_4)\\subseteq\\{(x,y)\\in\\mathbb R^2:-1\\le x\\le0,\\ 0\\le y\\le1\\}$"
+    },
+    {
+     "key": "D",
+     "text": "$V(s_4)\\subseteq\\{(x,y)\\in\\mathbb R^2:(x+1)^2+(y-1)^2\\le1\\}$"
+    }
+   ],
+   "answer": [
+    "A",
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c5",
+     "pages": [
+      3
+     ],
+     "no": 9,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c5_09.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c5:10",
+   "subject": "communication-engineering",
+   "chapter": 5,
+   "topic": "Lý thuyết ra quyết định",
+   "type": "single",
+   "stem": "Giả sử tín hiệu gửi đi nằm trong tập tín hiệu $\\overline M=\\{s_1=(1,0),\\ s_2=(\\frac{\\sqrt2}2,\\frac{\\sqrt2}2),\\ s_3=(0,1),\\ s_4=(-\\frac{\\sqrt2}2,\\frac{\\sqrt2}2),\\ s_5=(-1,0),\\ s_6=(-\\frac{\\sqrt2}2,-\\frac{\\sqrt2}2),\\ s_7=(0,-1),\\ s_8=(\\frac{\\sqrt2}2,-\\frac{\\sqrt2}2)\\}$. Tín hiệu được gửi đi qua kênh AWGN, phương sai nhiễu $N_0=0.5$ và tín hiệu nhận được là $r=(0.2,0.7)$. Tín hiệu quyết định theo tiêu chuẩn ML là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "$s_3=(0,1)$"
+    },
+    {
+     "key": "B",
+     "text": "$s_2=\\left(\\frac{\\sqrt2}2,\\frac{\\sqrt2}2\\right)$"
+    },
+    {
+     "key": "C",
+     "text": "$s_4=\\left(-\\frac{\\sqrt2}2,\\frac{\\sqrt2}2\\right)$"
+    },
+    {
+     "key": "D",
+     "text": "$s_1=(1,0)$"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c5",
+     "pages": [
+      3,
+      4
+     ],
+     "no": 10,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c5_10.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c5:11",
+   "subject": "communication-engineering",
+   "chapter": 5,
+   "topic": "Lý thuyết ra quyết định",
+   "type": "single",
+   "stem": "Xét tập tín hiệu sau đây trên không gian tín hiệu 1 chiều $\\mathcal M=\\{s_1=+\\alpha,\\ s_2=-\\alpha\\},\\ \\alpha>0$. Phát biểu nào sau đây là chính xác?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$V(s_2)\\subseteq\\{x\\in\\mathbb R:x\\ge0\\}$"
+    },
+    {
+     "key": "B",
+     "text": "$V(s_2)\\subseteq\\{x\\in\\mathbb R:x\\le0\\}$"
+    },
+    {
+     "key": "C",
+     "text": "$V(s_2)\\subseteq\\{x\\in\\mathbb R:x\\ge\\alpha\\}$"
+    },
+    {
+     "key": "D",
+     "text": "$V(s_2)\\subseteq\\{x\\in\\mathbb R:x\\le-\\alpha\\}$"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c5",
+     "pages": [
+      4
+     ],
+     "no": 11,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c5_11.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c5:12",
+   "subject": "communication-engineering",
+   "chapter": 5,
+   "topic": "Lý thuyết ra quyết định",
+   "type": "multiple",
+   "stem": "Xét mô hình kênh truyền Rayleigh fading đơn giản có dạng $r(t)=h\\cdot s(t)+n(t)$, trong đó $h\\in(0,1)$ là hệ số fading Rayleigh, biểu diễn sự suy hao ngẫu nhiên của tín hiệu do môi trường truyền. Phát biểu nào sau đây là đúng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Giả sử kênh truyền không có nhiễu, tín hiệu nhận được $r(t)$ có biên độ nhỏ hơn tín hiệu đã truyền $s(t)$"
+    },
+    {
+     "key": "B",
+     "text": "Giả sử kênh truyền không có nhiễu, nếu như tín hiệu $s(t)$ là một tín hiệu năng lượng thì tín hiệu nhận được $r(t)$ cũng là một tín hiệu năng lượng và có năng lượng ít hơn so với $s(t)$"
+    },
+    {
+     "key": "C",
+     "text": "Giả sử $n(t)$ là nhiễu Gaussian với kỳ vọng bằng 0 và phương sai bằng $\\frac{N_0}2$, khi đó tiêu chuẩn ML vẫn tương đương với việc tìm tín hiệu $s$ sao cho $d_E(r,s)$ nhỏ nhất"
+    },
+    {
+     "key": "D",
+     "text": "Tỷ lệ nhiễu trên tín hiệu (SNR) của mô hình kênh truyền Rayleigh fading này luôn lớn hơn tỷ lệ nhiễu trên tín hiệu (SNR) của kênh truyền AWGN với cùng loại nhiễu"
+    }
+   ],
+   "answer": [
+    "A",
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c5",
+     "pages": [
+      4
+     ],
+     "no": 12,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c5_12.webp"
+   ]
+  }
+ ]
+}

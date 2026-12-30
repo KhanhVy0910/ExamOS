@@ -1,0 +1,294 @@
+# ch04c | Nguyên lý quy hoạch động | w08-09:7-18
+Q[d] Khi nào quy hoạch động có lợi hơn đệ quy thông thường?
++ Khi các bài toán con lặp lại nhiều lần | Lưu kết quả giúp mỗi bài toán con chỉ tính một lần.
+- Khi các bài toán con độc lập, không trùng nhau | Lúc đó chia để trị là đủ, lưu lại không giúp gì.
+- Khi bài toán không có công thức truy hồi | Quy hoạch động cần công thức truy hồi.
+- Khi dữ liệu đầu vào đã sắp xếp | Không liên quan.
+%%
+Q[t] Hàm đệ quy có nhớ dùng `mem` khởi tạo bằng −1. Điều kiện đúng để dùng lại kết quả đã lưu là gì?
++ `if (mem[n] != -1) return mem[n];` | Khác −1 nghĩa là đã tính. Slide s17, s32, s39 viết nhầm thành `== -1`.
+- `if (mem[n] == -1) return mem[n];` | Trả ngay −1 khi chưa tính, kết quả sai.
+- `if (mem[n] == 0) return 0;` | Ô chưa tính có giá trị −1, không phải 0.
+- `if (n != -1) return mem[n];` | n luôn khác −1 nên trả về ô chưa tính.
+%%
+Q[t] Đoạn mã sau in ra gì?
+```cpp
+int calls = 0;
+function<int(int)> F = [&](int n) -> int {
+    calls++;
+    if (n <= 2) return 1;
+    return F(n - 1) + F(n - 2);
+};
+int r = F(6);
+cout << r << ' ' << calls;
+```
++ 8 15 | F(6) = 8; số lời gọi khi không có nhớ là 2·F(6) − 1 = 15.
+- 8 6 | Chỉ có thể ít lời gọi như vậy khi lưu kết quả hoặc dùng vòng lặp.
+- 8 9 | Là số lời gọi 2n − 3 = 9 khi có nhớ.
+- 5 9 | F(6) là 8, còn 5 là F(5).
+R
+%%
+# ch04c | Đoạn con tổng lớn nhất (Kadane) | w08-09:19-27
+Q[d] `MaxSum(i)` là tổng lớn nhất của đoạn con **kết thúc tại** `i`. Công thức truy hồi là gì?
++ `max(a[i], a[i] + MaxSum(i-1))` | Hoặc bắt đầu đoạn mới tại i, hoặc nối dài đoạn tốt nhất kết thúc tại i − 1.
+- `max(MaxSum(i-1), a[i] + MaxSum(i-1))` | Vế đầu là đoạn không kết thúc tại i, công thức sai ở s20.
+- `a[i] + MaxSum(i-1)` | Không cho phép bắt đầu lại khi tổng trước đó âm.
+- `max(0, a[i])` | Bỏ qua khả năng nối với các phần tử phía trước.
+%%
+Q[t] Với `a = [-2, 3, -1, 4, -6, 5]`, dãy giá trị `MaxSum(1..6)` là gì?
++ −2, 3, 2, 6, 0, 5 | Mỗi giá trị là max(a[i], a[i] + giá trị trước): 3, 3−1, 2+4, 6−6, max(5, 0+5).
+- −2, 3, 3, 6, 6, 6 | Đây là giá trị lớn nhất tính đến i, không phải đoạn kết thúc tại i.
+- −2, 1, 0, 4, −2, 3 | Đây là mảng cộng dồn.
+- 0, 3, 2, 6, 0, 5 | Đoạn phải khác rỗng nên MaxSum(1) = −2.
+%%
+Q[t] Dãy toàn số âm `[-5, -2, -8]`, đoạn phải khác rỗng. Khởi tạo `ans = 0` cho kết quả gì?
++ 0, sai vì đáp án đúng là −2 | Không có đoạn khác rỗng nào có tổng 0; phải khởi tạo ans = MaxSum(1).
+- −2, đúng | Mọi MaxSum(i) đều âm nên ans không bao giờ được cập nhật khỏi 0.
+- −15 | Là tổng cả dãy.
+- −5 | Là phần tử đầu, không phải lớn nhất.
+%%
+# ch04c | Đổi tiền quy hoạch động | w08-09:29-34
+Q[d] `MinCoin(i, x)` là số đồng ít nhất để đổi `x` bằng `i` mệnh giá đầu (không giới hạn số lượng). Công thức là gì?
++ `min(1 + MinCoin(i, x - D[i]), MinCoin(i-1, x))` | Hoặc dùng thêm một đồng D[i] và vẫn được dùng tiếp, hoặc bỏ hẳn mệnh giá i.
+- `min(1 + MinCoin(i-1, x - D[i]), MinCoin(i-1, x))` | Chỉ cho dùng mỗi mệnh giá tối đa một lần (kiểu cái túi 0/1).
+- `1 + MinCoin(i, x - D[i])` | Bắt buộc luôn dùng D[i], bỏ sót phương án không dùng.
+- `MinCoin(i, x - D[i]) + MinCoin(i-1, x)` | Đây là dạng đếm số cách, không phải tìm ít đồng nhất.
+%%
+Q[t] Mệnh giá `{1, 4, 6}`, số tiền 8. Số đồng ít nhất là bao nhiêu?
++ 2 | 4 + 4; tham lam sẽ cho 6 + 1 + 1 (3 đồng).
+- 3 | Là kết quả của tham lam.
+- 8 | Toàn đồng 1.
+- 4 | Có nhiều cách ít đồng hơn.
+V mincoin([1,4,6],8)
+%%
+Q[t] Đếm số cách đổi tiền **không phân biệt thứ tự**: vòng lặp nào đúng?
++ Ngoài: từng mệnh giá; trong: số tiền tăng dần, `f[x] += f[x - d]` | Mỗi tổ hợp được đếm một lần vì các mệnh giá được xét theo thứ tự cố định.
+- Ngoài: số tiền; trong: từng mệnh giá, `f[x] += f[x - d]` | Đếm cả thứ tự: 1 + 2 và 2 + 1 thành hai cách.
+- Ngoài: từng mệnh giá; trong: số tiền giảm dần, `f[x] += f[x - d]` | Mỗi mệnh giá chỉ dùng được tối đa một lần.
+- Chỉ một vòng theo số tiền, `f[x] = f[x - 1] + 1` | Không xét tới các mệnh giá.
+%%
+# ch04c | Dãy con tăng dài nhất (LIS) | w08-09:35-44
+Q[d] `LIS(i)` trong slide có nghĩa là gì?
++ Độ dài dãy con tăng dài nhất **kết thúc tại** phần tử thứ `i` | Vì vậy đáp án cuối là max của LIS(i) với mọi i.
+- Độ dài dãy con tăng dài nhất trong `i` phần tử đầu | Định nghĩa này không biết phần tử cuối nên không viết được truy hồi đơn giản.
+- Độ dài dãy con tăng dài nhất bắt đầu từ `i` | Cũng dùng được nhưng không phải định nghĩa của slide.
+- Phần tử cuối của dãy con tăng dài nhất | Đó là giá trị, không phải độ dài.
+%%
+Q[t] Dãy `[5, 2, 8, 6, 3, 6, 9, 7]` có dãy con tăng chặt dài nhất bao nhiêu phần tử?
++ 4 | Ví dụ 2, 3, 6, 9 hoặc 2, 3, 6, 7.
+- 3 | Có dãy dài hơn, ví dụ 2, 3, 6, 7.
+- 5 | Không chọn được cả 9 và 7 vì 9 đứng trước 7.
+- 8 | Dãy không tăng toàn bộ.
+V lis([5,2,8,6,3,6,9,7])
+%%
+Q[t] Thuật toán LIS O(n log n) dùng mảng `tails` và `lower_bound`. Đổi `lower_bound` thành `upper_bound` thì kết quả là gì?
++ Độ dài dãy con **không giảm** dài nhất | Phần tử bằng nhau được nối thêm thay vì thay thế.
+- Độ dài dãy con giảm dài nhất | Cần đảo dấu hoặc duyệt ngược.
+- Không thay đổi | Khác nhau khi dãy có phần tử bằng nhau, ví dụ [2, 2].
+- Thuật toán sai hoàn toàn | Vẫn đúng, nhưng cho bài toán khác.
+%%
+Q[t] Với dãy `[3, 4, 1, 2, 5]`, nội dung `tails` sau khi xét hết là gì?
++ [1, 2, 5] | [3] → [3,4] → [1,4] → [1,2] → [1,2,5].
+- [3, 4, 5] | Là một LIS nhưng tails lưu phần tử cuối nhỏ nhất cho mỗi độ dài.
+- [1, 4, 5] | 2 đã thay 4 ở vị trí độ dài 2.
+- [1, 2, 3, 4, 5] | Độ dài tails bằng độ dài LIS là 3.
+V tails([3,4,1,2,5])
+%%
+# ch04c | Dãy con chung dài nhất (LCS) | w08-09:45-52
+Q[d] Khi `X[i] = Y[j]`, công thức LCS có thêm phương án nào?
++ `1 + LCS(i-1, j-1)` | Ghép hai ký tự bằng nhau rồi xét phần còn lại của cả hai xâu.
+- `1 + LCS(i-1, j)` | Ký tự Y[j] có thể bị dùng lại.
+- `2 + LCS(i-1, j-1)` | Mỗi cặp ghép chỉ thêm một ký tự vào dãy chung.
+- `LCS(i-1, j) + LCS(i, j-1)` | Đây không phải phép lấy tối ưu.
+%%
+Q[t] LCS của `ABCBDAB` và `BDCABA` có độ dài bao nhiêu?
++ 4 | Ví dụ BCBA hoặc BDAB.
+- 3 | Có dãy chung dài hơn, ví dụ BCBA.
+- 5 | Không tồn tại dãy chung dài 5.
+- 6 | Bằng cả xâu thứ hai, nhưng xâu này không phải dãy con của xâu đầu.
+V lcs('ABCBDAB','BDCABA')
+%%
+Q[t] Hai xâu dài 10^4 ký tự, mảng `int mem[10005][10005]` tốn khoảng bao nhiêu bộ nhớ?
++ 400 MB | 10⁸ ô × 4 byte = 4 × 10⁸ byte, vượt giới hạn 256 MB thường gặp.
+- 100 MB | Mới tính số ô, chưa nhân 4 byte.
+- 40 MB | Thiếu một chữ số 0: 10⁴ × 10⁴ = 10⁸.
+- 4 MB | Ứng với bảng 1000 × 1000.
+%%
+# ch04c | Quy hoạch động bitmask (TSP) | w08-09:53-63
+Q[d] Trong `TSP(i, S)`, `S` biểu diễn điều gì?
++ Tập các đỉnh đã thăm, mỗi bit ứng với một đỉnh | Bit j bằng 1 nghĩa là đỉnh j đã thăm.
+- Tổng chi phí đã đi | Chi phí là giá trị của hàm, không phải tham số.
+- Số đỉnh đã thăm | Chỉ biết số lượng thì không biết còn đỉnh nào.
+- Đỉnh kế tiếp cần đi | Đỉnh kế tiếp là biến j trong vòng lặp.
+%%
+Q[t] `S = 13` (nhị phân 1101) với các đỉnh đánh số từ 0. Kết luận nào đúng?
++ Đã thăm các đỉnh 0, 2, 3 | Bit 0, 2, 3 bằng 1.
+- Đã thăm các đỉnh 1, 3, 4 | Đánh số từ 1 thay vì từ 0.
+- Đã thăm các đỉnh 0, 1, 3 | Đọc bit từ trái sang; bit 0 ở bên phải.
+- Chỉ còn đỉnh 0 chưa thăm | Bit 0 bằng 1 nên đỉnh 0 đã thăm; đỉnh 1 mới chưa thăm.
+%%
+Q[t] Độ phức tạp thời gian của quy hoạch động bitmask cho TSP là gì?
++ O(n² · 2^n) | Có n · 2ⁿ trạng thái, mỗi trạng thái thử n đỉnh kế tiếp.
+- O(n · 2^n) | Mới là số trạng thái, chưa nhân số phép chuyển.
+- O(n!) | Là chi phí duyệt mọi hoán vị.
+- O(n³) | TSP là bài NP-khó, chưa biết thuật toán đa thức.
+%%
+Q[t] Biểu thức nào thêm đỉnh `j` vào tập `S`?
++ `S | (1 << j)` | Phép OR bật bit j lên 1, giữ nguyên các bit khác.
+- `S & (1 << j)` | Dùng để kiểm tra bit j.
+- `S + j` | Cộng j không tương ứng bật bit j.
+- `S | j` | j cần được đổi thành 2^j trước.
+%%
+# ch05a | DFS và phân loại cạnh | w10:5-6,34-37
+Q[d] Trong DFS trên đồ thị **vô hướng**, chỉ tồn tại những loại cạnh nào?
++ Cạnh cây và cạnh ngược | Cạnh nối tới đỉnh đã thăm luôn nối với tổ tiên hoặc con cháu.
+- Cạnh cây và cạnh vòng | Cạnh vòng cần hai đỉnh không có quan hệ tổ tiên; điều này không xảy ra ở đồ thị vô hướng.
+- Cả bốn loại | Cạnh xuôi và cạnh vòng chỉ có ở đồ thị có hướng.
+- Chỉ cạnh cây | Đồ thị có chu trình sẽ có cạnh ngược.
+%%
+Q[t] Đồ thị có hướng `1→2, 2→3, 1→3, 3→1`. DFS từ 1, xét đỉnh kề tăng dần. Cạnh `1→3` là loại gì?
++ Cạnh xuôi | 3 đã được thăm qua 2, và 3 là con cháu của 1.
+- Cạnh cây | 3 được thăm lần đầu từ 2, không phải từ 1.
+- Cạnh ngược | Cạnh ngược đi từ con cháu lên tổ tiên, ở đây là 3→1.
+- Cạnh vòng | 1 là tổ tiên của 3 nên hai đỉnh có quan hệ.
+%%
+Q[t] Dấu hiệu nào cho biết đồ thị có hướng chứa chu trình?
++ DFS gặp cạnh ngược | Cạnh ngược nối con cháu về tổ tiên còn đang mở, khép kín một chu trình.
+- DFS gặp cạnh xuôi | Cạnh xuôi đi cùng chiều với đường trên cây, không tạo chu trình.
+- DFS gặp cạnh vòng | Cạnh vòng nối tới nhánh đã đóng, không khép kín đường đi.
+- Số cạnh lớn hơn số đỉnh | Đồ thị có hướng không chu trình vẫn có thể có tới n(n−1)/2 cạnh.
+%%
+Q[t] Với danh sách kề, DFS toàn bộ đồ thị tốn bao nhiêu thời gian?
++ O(|V| + |E|) | Mỗi đỉnh thăm một lần, mỗi cạnh xét một hoặc hai lần.
+- O(|V|²) | Là chi phí khi dùng ma trận kề.
+- O(|V| · |E|) | Không có lý do xét lại toàn bộ cạnh cho mỗi đỉnh.
+- O(|E| log |V|) | Hệ số log chỉ xuất hiện khi dùng hàng đợi ưu tiên hoặc sắp xếp.
+%%
+# ch05a | Cạnh cầu | w10:39-42
+Q[d] Cạnh cây `(u, v)` với `u` là cha của `v` là cầu khi nào?
++ `Low[v] > Num[u]` | Từ cây con của v không có đường nào khác quay về u hoặc cao hơn.
+- `Low[v] >= Num[u]` | Đây là điều kiện của đỉnh khớp; khi bằng nhau vẫn còn đường khác về u.
+- `Low[u] > Num[v]` | Đảo vai trò của cha và con.
+- `Low[v] < Num[u]` | Cây con của v còn đi lên được đỉnh cao hơn u nên cạnh này nằm trên một chu trình.
+%%
+Q[t] Đồ thị có hai cạnh song song nối 1 và 2. Bỏ qua cha bằng `if (v == parent) continue;` sẽ gây lỗi gì?
++ Báo nhầm (1, 2) là cầu | Cả hai cạnh đều bị bỏ qua; đúng ra chỉ được bỏ qua đúng cạnh vừa đi, theo mã cạnh.
+- Lặp vô hạn | Mảng Num ngăn việc thăm lại.
+- Bỏ sót mọi cầu của đồ thị | Các cầu khác vẫn được tìm đúng.
+- Không có lỗi | Khi còn một cạnh song song, bỏ một cạnh thì đồ thị vẫn liên thông nên không phải cầu.
+%%
+Q[t] Đồ thị vô hướng: `1-2, 2-3, 3-1, 3-4, 4-5`. Có bao nhiêu cầu?
++ 2 | Các cạnh 3-4 và 4-5; ba cạnh còn lại nằm trên chu trình.
+- 1 | Còn thiếu một trong hai cạnh ở nhánh 3-4-5.
+- 5 | Cạnh nằm trên chu trình 1-2-3 không phải cầu.
+- 0 | Bỏ cạnh 4-5 làm đỉnh 5 bị tách ra.
+V bridges(5,[(1,2),(2,3),(3,1),(3,4),(4,5)])
+%%
+# ch05a | Đỉnh khớp | w10:43-45
+Q[d] Gốc của cây DFS là đỉnh khớp khi nào?
++ Khi có từ hai con trở lên trên cây DFS | Hai cây con không có cạnh nối nhau nên bỏ gốc sẽ tách chúng.
+- Khi có một con `v` với `Low[v] >= Num[gốc]` | Điều kiện này luôn đúng với gốc nên không dùng được.
+- Khi bậc của gốc từ hai trở lên | Trên một chu trình, gốc có bậc 2 nhưng chỉ có một con và không phải khớp.
+- Không bao giờ | Đỉnh giữa của đường đi 1-2-3 nếu chọn làm gốc vẫn là khớp.
+%%
+Q[t] Đồ thị `1-2, 2-3, 3-1, 3-4, 4-5, 5-3`. Đỉnh khớp và cầu của đồ thị là gì?
++ Đỉnh khớp là 3, không có cầu | Hai tam giác chung đỉnh 3: bỏ 3 thì tách đôi, nhưng mọi cạnh đều nằm trên chu trình.
+- Đỉnh khớp là 3, cầu là 3-4 | Bỏ 3-4 thì 4 vẫn nối với 3 qua 5.
+- Không có đỉnh khớp, không có cầu | Bỏ 3 thì {1, 2} và {4, 5} không còn liên thông.
+- Đỉnh khớp là 1 và 3, không có cầu | Bỏ 1 thì 2 vẫn nối với 3.
+%%
+Q[t] Khi tìm đỉnh khớp, gặp đỉnh `w` đã thăm (cạnh ngược từ `v`), phải cập nhật thế nào?
++ `Low[v] = min(Low[v], Num[w])` | Low chỉ cho phép đi qua một cạnh ngược.
+- `Low[v] = min(Low[v], Low[w])` | Đi quá một cạnh ngược, có thể vượt qua đỉnh khớp w và bỏ sót khớp.
+- `Low[w] = min(Low[w], Num[v])` | Cập nhật sai đỉnh.
+- `Num[v] = Num[w]` | Num là thứ tự thăm, không được đổi.
+%%
+# ch05a | Thành phần liên thông mạnh (Tarjan) | w10:46-49
+Q[d] Trong thuật toán Tarjan, đỉnh `u` là gốc của một thành phần liên thông mạnh khi nào?
++ `Num[u] == Low[u]` | Từ cây con của u không thể quay lên đỉnh cao hơn u.
+- `Low[u] < Num[u]` | u còn đi lên được tổ tiên nên thuộc thành phần của tổ tiên.
+- `Num[u] == 1` | Chỉ là đỉnh thăm đầu tiên.
+- `u` không có cạnh ra | Đỉnh có cạnh ra vẫn có thể là gốc.
+%%
+Q[t] Đồ thị `1→2, 1→3, 3→2`. Nếu quên kiểm tra `v` còn trong ngăn xếp thì kết quả là gì?
++ Gộp nhầm 1 và 3 vào một thành phần | Low[3] nhận Num[2] = 2 < Num[3] = 3 nên 3 không được nhận là gốc và bị lấy ra cùng 1.
+- Vẫn đúng: 3 thành phần | Đúng chỉ khi có kiểm tra inStack.
+- Gộp cả ba đỉnh thành một thành phần | Đỉnh 2 đã được tách riêng trước khi thăm 3.
+- Chương trình lặp vô hạn | Mỗi đỉnh vẫn chỉ được thăm một lần.
+V tarjan_nostack()
+%%
+Q[t] Đồ thị có hướng `1→2, 2→3, 3→1, 3→4, 4→5, 5→4`. Có bao nhiêu thành phần liên thông mạnh?
++ 2 | {1, 2, 3} và {4, 5}.
+- 1 | Từ 4 không quay lại được 3.
+- 3 | 4 và 5 đi tới nhau nên cùng một thành phần.
+- 5 | Có hai chu trình nên các đỉnh trên chu trình được gộp lại.
+V scc(5,[(1,2),(2,3),(3,1),(3,4),(4,5),(5,4)])
+%%
+# ch05a | Đường đi dài nhất trên cây | w11:5-7
+Q[d] Thuật toán tìm đường đi dài nhất trên cây (trọng số không âm) gồm những bước nào?
++ DFS từ đỉnh bất kỳ tìm đỉnh xa nhất `x`, rồi DFS từ `x` tìm đỉnh xa nhất `y` | Đường x–y là đường dài nhất; tổng O(|V|).
+- DFS từ mỗi đỉnh rồi lấy lớn nhất | Đúng nhưng tốn O(|V|²).
+- DFS một lần từ gốc rồi lấy khoảng cách lớn nhất | Đường dài nhất có thể không đi qua gốc theo kiểu một nhánh.
+- Tìm hai lá có số thứ tự lớn nhất | Số thứ tự không liên quan khoảng cách.
+%%
+Q[t] Cây có cạnh `(1,2,3), (2,3,4), (2,4,5), (4,5,1)` dạng (u, v, trọng số). Độ dài đường đi dài nhất là bao nhiêu?
++ 10 | Đường 3–2–4–5: 4 + 5 + 1 = 10.
+- 9 | Là đường 1–2–4–5 (3 + 5 + 1) hoặc 3–2–4 (4 + 5).
+- 13 | Là tổng mọi cạnh, không nằm trên một đường.
+- 8 | Là đường 1–2–4.
+V diam(5,[(1,2,3),(2,3,4),(2,4,5),(4,5,1)])
+%%
+# ch05a | Tổng đường đi trên cây (đổi gốc) | w11:8-13
+Q[d] `DFS1` tính `N(u)` và `d(u)`. Công thức cập nhật từ con `v` với cạnh trọng số `w` là gì?
++ `d(u) += d(v) + N(v) × w` | Mỗi trong N(v) đỉnh của cây con v phải đi thêm cạnh w để tới u.
+- `d(u) += d(v) + w` | Chỉ tính cạnh w một lần thay vì cho mọi đỉnh của cây con.
+- `d(u) += d(v) × w` | Không có ý nghĩa khoảng cách.
+- `d(u) = max(d(u), d(v) + w)` | Đây là tính độ sâu lớn nhất, không phải tổng.
+%%
+Q[t] Khi chuyển gốc từ `u` sang con `v` qua cạnh `w`, với `n` đỉnh, tổng đường đi thay đổi thế nào?
++ `f(v) = f(u) + (n − 2·N(v)) × w` | N(v) đỉnh gần thêm w, còn n − N(v) đỉnh xa thêm w.
+- `f(v) = f(u) + n × w` | Bỏ qua các đỉnh được lại gần hơn.
+- `f(v) = f(u) − N(v) × w` | Bỏ qua các đỉnh bị xa hơn.
+- `f(v) = f(u) + w` | Chỉ đúng khi chênh lệch số đỉnh hai phía bằng 1.
+%%
+Q[t] Cây hình sao gồm tâm 1 nối với 2, 3, 4, 5, mọi cạnh có trọng số 1. `f(1)` và `f(2)` là bao nhiêu?
++ 4 và 7 | f(1) = 4 × 1; f(2) = 1 + 3 × 2 = 7 (hoặc 4 + (5 − 2) × 1).
+- 4 và 4 | Đỉnh 2 phải đi qua tâm để đến các lá khác.
+- 4 và 8 | Đỉnh 2 cách tâm 1, chỉ ba lá còn lại cách 2.
+- 5 và 7 | Có 4 đỉnh khác tâm nên f(1) = 4.
+%%
+# ch05a | BFS, DSU, Kruskal, Dijkstra (bổ trợ) | w01:6;w06:5
+Q[d] Cần tìm đường đi ít cạnh nhất từ một đỉnh trên đồ thị không trọng số. Nên dùng gì?
++ BFS | Thăm theo từng mức khoảng cách nên lần đầu tới đỉnh là đường ít cạnh nhất.
+- DFS | Đường DFS tìm được không chắc ngắn nhất.
+- Kruskal | Dùng để tìm cây khung nhỏ nhất.
+- Tarjan | Dùng để tìm thành phần liên thông mạnh.
+%%
+Q[t] Dijkstra có thể sai khi nào?
++ Khi có cạnh trọng số âm | Đỉnh đã chốt có thể còn được cải thiện qua cạnh âm, trái với giả thiết của thuật toán.
+- Khi đồ thị có chu trình | Chu trình trọng số không âm không ảnh hưởng.
+- Khi đồ thị có hướng | Dùng được cho cả đồ thị có hướng.
+- Khi có cạnh trọng số 0 | Trọng số 0 vẫn là không âm.
+%%
+Q[t] Kruskal xét các cạnh theo thứ tự nào và bỏ qua cạnh khi nào?
++ Trọng số tăng dần; bỏ qua khi hai đầu đã cùng tập trong DSU | Thêm cạnh như vậy sẽ tạo chu trình.
+- Trọng số giảm dần; bỏ qua khi hai đầu đã cùng tập | Cách này cho cây khung lớn nhất.
+- Trọng số tăng dần; bỏ qua khi hai đầu khác tập | Ngược lại: khác tập thì phải lấy.
+- Thứ tự bất kỳ; bỏ qua cạnh có trọng số lớn hơn trung bình | Không có quy tắc như vậy.
+%%
+Q[t] Đoạn mã sau in ra gì?
+```cpp
+vector<int> p = {0, 1, 2, 3, 4, 5};
+function<int(int)> find = [&](int x) { return p[x] == x ? x : p[x] = find(p[x]); };
+auto unite = [&](int a, int b) { p[find(a)] = find(b); };
+unite(1, 2); unite(3, 4); unite(2, 3);
+int c = 0;
+for (int i = 1; i <= 5; i++) if (find(i) == i) c++;
+cout << c;
+```
++ 2 | Hai tập: {1, 2, 3, 4} và {5}.
+- 3 | Sau unite(2, 3), hai tập {1, 2} và {3, 4} đã nhập làm một.
+- 1 | Đỉnh 5 chưa được gộp với ai.
+- 5 | Ban đầu có 5 tập, mỗi lần gộp hai tập khác nhau giảm 1.
+R
+%%

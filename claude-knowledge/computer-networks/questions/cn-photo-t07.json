@@ -1,0 +1,128 @@
+{
+ "doc": "cn-photo-t07",
+ "source": "computer-networks/past-exams/đề chụp/7.jpg",
+ "questions": [
+  {
+   "id": "cn-photo-t07:18",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Tổng quan tầng mạng",
+   "type": "single",
+   "stem": "Nhiệm vụ chuyển packet từ input queue sang output queue trong một router được thực hiện bởi ______.",
+   "options": [
+    {
+     "key": "A",
+     "text": "input and output ports"
+    },
+    {
+     "key": "B",
+     "text": "routing processor"
+    },
+    {
+     "key": "C",
+     "text": "switching fabrics"
+    },
+    {
+     "key": "D",
+     "text": "không lựa chọn nào đúng"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t07",
+     "pages": [
+      1
+     ],
+     "no": "18"
+    }
+   ]
+  },
+  {
+   "id": "cn-photo-t07:19",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Định tuyến",
+   "type": "single",
+   "stem": "Trong định tuyến ______, đường có chi phí nhỏ nhất giữa hai nút bất kỳ là đường có số chặng tối thiểu.",
+   "options": [
+    {
+     "key": "A",
+     "text": "path vector"
+    },
+    {
+     "key": "B",
+     "text": "distance vector"
+    },
+    {
+     "key": "C",
+     "text": "link state"
+    },
+    {
+     "key": "D",
+     "text": "không lựa chọn nào đúng"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t07",
+     "pages": [
+      1
+     ],
+     "no": "19"
+    }
+   ]
+  },
+  {
+   "id": "cn-photo-t07:20",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "UDP",
+   "type": "single",
+   "stem": "Để sử dụng các dịch vụ của UDP, ta cần ______ địa chỉ socket.",
+   "options": [
+    {
+     "key": "A",
+     "text": "4"
+    },
+    {
+     "key": "B",
+     "text": "2"
+    },
+    {
+     "key": "C",
+     "text": "3"
+    },
+    {
+     "key": "D",
+     "text": "không lựa chọn nào đúng"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t07",
+     "pages": [
+      1
+     ],
+     "no": "20"
+    }
+   ],
+   "explanation": "Một cặp địa chỉ socket: của client và của server."
+  }
+ ],
+ "shared_question_refs": []
+}

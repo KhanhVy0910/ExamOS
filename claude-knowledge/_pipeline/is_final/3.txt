@@ -1,0 +1,357 @@
+@doc is-exam-thu20211
+@q 01|1|2|short|Số học đồng dư|derived
+Hãy dùng thuật toán tính luỹ thừa nhanh để tính $779^{279998} \bmod 11413$ biết rằng $11413 = (101 \times 113)$.
+ans=4695
+exp=φ(11413) = 11200 và 279998 = 25·11200 − 2 nên kết quả là 779⁻² mod 11413 = 4695.
+note=Dòng điền đáp án của đề lại ghi $770^{279998}$. Người làm bài điền 4695, khớp với cơ số 779; nếu tính với 770 thì kết quả là 5013.
+@dup 02|1|is-exam-ck20211:21|
+@dup 03|1|is-exam-ck20211:10|
+@q 04|1|2|short|Đường cong elliptic|derived
+{EC}
+Xét điểm $P = (13,10)$. Hãy tính điểm $Q = 312 \cdot P$.
+{PQ}
+ans=(0,11)
+exp=P = 11G. 312·11 = 3432 ≡ 12 (mod 19) nên Q = 12G = (0,11).
+@q 05|1|4|short|Diffie-Hellman|derived
+Xét $\mathbb{Z}_{19}^*$ là một nhóm cyclic với 3 là một phần tử sinh. Hãy tính giá trị $\mathrm{DH}_3(11, 8)$ trong nhóm này.
+ans=1
+exp=8 = 3^3 nên DH = 11^3 = 1331 mod 19 = 1. Bài giảng: is-lec-b04 trang 19–20.
+@q 06|2|2|short|Chế độ mật mã khối|derived
+{BK}
+{XOR}
+Bản mã của thông điệp "XX" dùng CBC mode với IV = S là gì? Chú ý: Bạn phải viết cả IV vào bản mã.
+ans=SAI
+exp=X + S = 23 + 18 ≡ 15 = P → A; X + A = X → I. Bản mã: S A I. Bài giảng: is-lec-b02 trang 42.
+@dup 07|2|is-exam-gk20222:04|
+@q 08|2|2|short|Chế độ mật mã khối|derived
+{BK}
+Bản mã của thông điệp "DVKDQVXQNQ" dùng ECB mode là gì?
+ans=CHUCTHITOT
+exp=Tra bảng từng chữ: D→C, V→H, K→U, D→C, Q→T, V→H, X→I, Q→T, N→O, Q→T. Bài giảng: is-lec-b02 trang 41.
+@q 09|2|3|multiple|Chữ ký số|derived
+{SIG:3}
+A) (m = 2015, σ = 1695)
+B) (m = 4706, σ = 1683)
+C) (m = 1894, σ = 1629)
+D) (m = 2600, σ = 8502)
+ans=C,D
+ref=is-lec-b03:71
+why=Chữ ký hợp lệ khi σ³ mod 9797 = m: 1629³ ≡ 1894 và 8502³ ≡ 2600.
+A=1695³ mod 9797 = 2179 ≠ 2015.
+B=1683³ mod 9797 = 5742 ≠ 4706.
+@dup 10|2|is-exam-ck20211:25|
+@dup 11|3|is-exam-ck20211:01|
+@dup 12|3|is-exam-ck20211:06|
+@q 13|3|3|short|Chữ ký số|derived
+{EG:21:35}
+ans=(40,31)
+exp=r = 23^35 mod 97 = 40; 35⁻¹ mod 96 = 11; s = (21 − 67·40)·11 mod 96 = 31.
+@q 14|3|2|short|Mật mã khóa công khai|derived
+Xét sơ đồ mã hoá RSA được cài đặt các tham số $p = 13$ và $q = 11$. Khoá công khai là $e = 7$. Ta cần giải mã bản mã $y = 10$. Ta giải mã được bản rõ $x$ bằng bao nhiêu?
+ans=10
+exp=n = 143, φ(n) = 120, d = 103. x = 10^103 mod 143 = 10. Kiểm tra: 10^7 mod 143 = 10 (10 là một điểm bất động của phép mã hóa này). Bài giảng: is-lec-b02 trang 55.
+@q 15|3|2|short|Logarit rời rạc|derived
+Hãy tính logarit rời rạc của 10 với cơ sở 2 trong $\mathbb{Z}_{13}^*$.
+ans=10
+exp=Lũy thừa của 2 mod 13: 2, 4, 8, 3, 6, 12, 11, 9, 5, 10 nên 2^10 = 10.
+@dup 16|3|is-exam-ck20211:22|
+@q 17|4|3|multiple|Chữ ký số|derived
+{SIG:3}
+A) (m = 3310, σ = 1874)
+B) (m = 3964, σ = 1871)
+C) (m = 9067, σ = 1870)
+D) (m = 5078, σ = 1873)
+ans=A,D
+ref=is-lec-b03:71
+why=Chữ ký hợp lệ khi σ³ mod 9797 = m: 1874³ ≡ 3310 và 1873³ ≡ 5078.
+B=1871³ mod 9797 = 3134 ≠ 3964.
+C=1870³ mod 9797 = 9207 ≠ 9067.
+@q 18|4|4|short|Diffie-Hellman|derived
+Xét $\mathbb{Z}_{19}^*$ là một nhóm cyclic với 3 là một phần tử sinh. Hãy tính giá trị $\mathrm{DH}_3(2, 4)$ trong nhóm này.
+ans=6
+exp=2 = 3^7 nên DH = 4^7 mod 19 = 16384 mod 19 = 6. Bài giảng: is-lec-b04 trang 19–20.
+@q 19|4|2|short|Logarit rời rạc|derived
+Hãy tính logarit rời rạc của 9 với cơ sở 2 trong $\mathbb{Z}_{13}^*$.
+ans=8
+exp=Lũy thừa của 2 mod 13: 2, 4, 8, 3, 6, 12, 11, 9 nên 2^8 = 9.
+@q 20|4|3|multiple|Chữ ký số|derived
+{SIG:3}
+A) (m = 6006, σ = 1869)
+B) (m = 8987, σ = 1872)
+C) (m = 6022, σ = 1868)
+D) (m = 6549, σ = 1867)
+ans=C,D
+ref=is-lec-b03:71
+why=Chữ ký hợp lệ khi σ³ mod 9797 = m: 1868³ ≡ 6022 và 1867³ ≡ 6549.
+A=1869³ mod 9797 = 6906 ≠ 6006.
+B=1872³ mod 9797 = 8287 ≠ 8987.
+note=Trong ảnh nguồn câu này chỉ còn các phương án, mất phần đề. Đề được lấy theo các câu cùng dạng (n = 9797, e = 3); với khóa này có đúng hai phương án khớp.
+@dup 21|4|is-exam-ck20211:02|
+@q 22|5|2|short|Mật mã one-time-pad|derived
+{OTP:010d}
+ans=6c73d5240a948c86991ac294
+exp=c₂ = c₁ ⊕ m₁ ⊕ m₂: 1→0 (⊕01), 0→1 (⊕01), 0→0 nên 98 1b c2 thành 99 1a c2. Bài giảng: is-lec-b02 trang 35.
+note=Câu này xuất hiện hai lần trong đề (câu 22 và 26).
+@q 23|5|2|short|Số học đồng dư|derived
+Hãy dùng thuật toán tính luỹ thừa nhanh để tính $779^{280001} \bmod 11413$ biết rằng $11413 = (101 \times 113)$.
+ans=779
+exp=φ(11413) = 11200 và 280001 = 25·11200 + 1 nên kết quả là 779.
+note=Trong đề thi thử 20211, dòng điền đáp án lại ghi $770^{279999}$; giá trị đó bằng 2416.
+@q 24|5|2|short|Mật mã khóa công khai|derived
+Xét sơ đồ mã hoá RSA được cài đặt các tham số $p = 11$ và $q = 13$. Khoá công khai là $e = 7$. Ta cần giải mã bản mã $y = 5$. Ta giải mã được bản rõ $x$ bằng bao nhiêu?
+ans=125
+exp=n = 143, φ(n) = 120, d = 103. x = 5^103 mod 143 = 125. Kiểm tra: 125^7 mod 143 = 5. Bài giảng: is-lec-b02 trang 55.
+@q 25|5|2|short|Logarit rời rạc|derived
+Hãy tính logarit rời rạc của 11 với cơ sở 2 trong $\mathbb{Z}_{13}^*$.
+ans=7
+exp=Lũy thừa của 2 mod 13: 2, 4, 8, 3, 6, 12, 11 nên 2^7 = 11.
+@dup 26|5|is-exam-thu20211:22|
+@q 27|6|3|multiple|Chữ ký số|derived
+{SIG:3}
+A) (m = 8481, σ = 1866)
+B) (m = 8966, σ = 1672)
+C) (m = 6022, σ = 1898)
+D) (m = 6549, σ = 1967)
+ans=A,B
+ref=is-lec-b03:71
+why=Chữ ký hợp lệ khi σ³ mod 9797 = m: 1866³ ≡ 8481 và 1672³ ≡ 8966.
+C=1898³ mod 9797 = 7101 ≠ 6022.
+D=1967³ mod 9797 = 2320 ≠ 6549.
+@q 28|6|3|multiple|Chữ ký số|derived
+{SIG:3}
+A) (m = 3310, σ = 1274)
+B) (m = 5078, σ = 1973)
+C) (m = 3134, σ = 1871)
+D) (m = 9207, σ = 1870)
+ans=C,D
+ref=is-lec-b03:71
+why=Chữ ký hợp lệ khi σ³ mod 9797 = m: 1871³ ≡ 3134 và 1870³ ≡ 9207.
+A=1274³ mod 9797 = 4816 ≠ 3310.
+B=1973³ mod 9797 = 5964 ≠ 5078.
+@dup 29|6|is-exam-ck20211:13|
+@q 30|7|4|short|Diffie-Hellman trên đường cong elliptic|derived
+{EC}
+Xét điểm $P = (13,10)$. {ALICE} $aP = (3,16)$ cho Bob;
+{BOB}
+ans=(10,6)
+exp=P = 11G, 11⁻¹ mod 19 = 7. aP = (3,16) = 15G nên a = 15·7 = 105 ≡ 10. bP = 6G, abP = 60 ≡ 3 → 3G = (10,6).
+@q 31|7|3|multiple|Chữ ký số|derived
+{SIG:3}
+A) (m = 4706, σ = 1673)
+B) (m = 1829, σ = 1629)
+C) (m = 2630, σ = 8502)
+D) (m = 2015, σ = 1865)
+ans=A,D
+ref=is-lec-b03:71
+why=Chữ ký hợp lệ khi σ³ mod 9797 = m: 1673³ ≡ 4706 và 1865³ ≡ 2015.
+B=1629³ mod 9797 = 1894 ≠ 1829.
+C=8502³ mod 9797 = 2600 ≠ 2630.
+@q 32|7|4|short|Diffie-Hellman trên đường cong elliptic|derived
+{EC}
+Xét điểm $P = (13,10)$. {ALICE} $aP = (7,6)$ cho Bob;
+{BOB}
+ans=(6,14)
+exp=aP = (7,6) = 9G nên a = 9·7 = 63 ≡ 6 (mod 19). bP = 6G, abP = 36 ≡ 17 → 17G = (6,14).
+@dup 33|8|is-exam-ck20211:10|
+@q 34|8|2|short|Số học đồng dư|derived
+Hãy dùng thuật toán Euclid mở rộng để tính $17^{-1} \bmod 113$.
+ans=20
+exp=113 = 6·17 + 11; 17 = 11 + 6; 11 = 6 + 5; 6 = 5 + 1. Truy ngược được 1 = 20·17 − 3·113. Kiểm tra: 340 = 3·113 + 1.
+@q 35|8|4|short|Diffie-Hellman|derived
+Xét $\mathbb{Z}_{19}^*$ là một nhóm cyclic với 3 là một phần tử sinh. Hãy tính giá trị $\mathrm{DH}_3(7, 17)$ trong nhóm này.
+ans=7
+exp=7 = 3^6 và 17 = 3^16 (mod 19). DH = 3^96; 96 mod 18 = 6 nên kết quả là 3^6 = 7. Bài giảng: is-lec-b04 trang 19–20.
+@dup 36|8|is-exam-ck20222:07|
+@q 37|8|2|short|Số học đồng dư|derived
+Hãy dùng thuật toán Euclid mở rộng để tính $15^{-1} \bmod 113$.
+ans=98
+exp=113 = 7·15 + 8; 15 = 8 + 7; 8 = 7 + 1. Truy ngược được 1 = 2·113 − 15·15 nên 15⁻¹ = −15 ≡ 98. Kiểm tra: 15·98 = 1470 = 13·113 + 1.
+@q 38|9|3|multiple|Chữ ký số|derived
+{SIG:3}
+A) (m = 8287, σ = 1872)
+B) (m = 6906, σ = 1869)
+C) (m = 3934, σ = 1871)
+D) (m = 9007, σ = 1870)
+ans=A,B
+ref=is-lec-b03:71
+why=Chữ ký hợp lệ khi σ³ mod 9797 = m: 1872³ ≡ 8287 và 1869³ ≡ 6906.
+C=1871³ mod 9797 = 3134 ≠ 3934.
+D=1870³ mod 9797 = 9207 ≠ 9007.
+@q 39|9|3|short|Chữ ký số|derived
+{EG:19:35}
+ans=(40,9)
+exp=r = 23^35 mod 97 = 40; 35⁻¹ mod 96 = 11; s = (19 − 67·40)·11 mod 96 = 9.
+@q 40|9|4|short|Diffie-Hellman trên đường cong elliptic|derived
+{EC}
+Xét điểm $P = (13,10)$. {ALICE} $aP = (6,14)$ cho Bob;
+{BOB}
+ans=(13,10)
+exp=aP = (6,14) = 17G nên a = 17·7 = 119 ≡ 5 (mod 19). bP = 6G, abP = 30 ≡ 11 → 11G = (13,10).
+@q 41|9|2|short|Mật mã one-time-pad|derived
+{OTP:111d}
+ans=6c73d5240a948c86981ac394
+exp=c₂ = c₁ ⊕ m₁ ⊕ m₂: 1→1, 0→1 (⊕01), 0→1 (⊕01) nên 98 1b c2 thành 98 1a c3. Bài giảng: is-lec-b02 trang 35.
+@q 42|10|2|short|Số học đồng dư|derived
+Hãy dùng thuật toán Euclid mở rộng để tính $16^{-1} \bmod 113$.
+ans=106
+exp=113 = 7·16 + 1 nên 16·(−7) ≡ 1, 16⁻¹ = −7 ≡ 106. Kiểm tra: 16·106 = 1696 = 15·113 + 1.
+@dup 43|10|is-exam-ck20222:19|
+@q 44|10|2|single|Mật mã khóa công khai|derived
+Trong hệ mật RSA chuẩn, modun $N$ là tích của hai số nguyên tố phân biệt. Giả sử ta chọn modun sao cho nó là tích của ba số nguyên tố, tức là $N = pqr$. Cho số mũ $e$ nguyên tố cùng nhau với $\varphi(N)$ ta có thể tính khoá bí mật $d = e^{-1} \bmod \varphi(N)$. Khoá công khai $(N, e)$ và khoá bí mật $(N, d)$ vẫn giống như trước đây. Giá trị $\varphi(N)$ là gì khi $N$ là tích của ba số nguyên tố?
+A) $\varphi(N) = (p-1)(q-1)(r-1)$
+B) $\varphi(N) = (p-1)(q-1)$
+C) $\varphi(N) = (p-1)(q-1)(r+1)$
+D) $\varphi(N) = (p-1)(q-1)r$
+ans=A
+ref=is-lec-b02:55
+why=Hàm Euler có tính nhân với các thừa số nguyên tố cùng nhau, và φ(p) = p − 1 với p nguyên tố.
+B=Bỏ sót thừa số ứng với r.
+C=φ(r) = r − 1, không phải r + 1.
+D=φ(r) = r − 1, không phải r.
+@q 45|10|2|short|Số học đồng dư|derived
+Hãy dùng thuật toán tính luỹ thừa nhanh để tính $779^{279997} \bmod 11413$ biết rằng $11413 = (101 \times 113)$.
+ans=7434
+exp=φ(11413) = 11200 và 279997 = 25·11200 − 3 nên kết quả là 779⁻³ mod 11413 = 7434.
+note=Dòng điền đáp án của đề lại ghi $770^{279997}$; giá trị đó bằng 2215.
+@doc is-bank-duc
+@dup 1.1|1|is-exam-ck20211:01|
+@dup 1.2|1|is-exam-ck20211:01|
+@q 1.3|1|3|multiple|Hàm băm|derived
+Đầu ra của hàm băm mật mã
+A) có thể dễ dàng tính được bởi kẻ tấn công.
+B) là dãy bit độ dài thay đổi.
+C) là dãy bit độ dài cố định.
+D) không thể tính được bởi kẻ tấn công.
+ans=A,C
+ref=is-lec-b03:38
+why=Hàm băm là hàm công khai, không có khóa, nên ai có đầu vào cũng tính được. Độ dài đầu ra cố định với mọi độ dài đầu vào.
+B=Chỉ đầu vào có độ dài thay đổi.
+D=Kẻ tấn công biết đầu vào thì tính được; điều khó là đi ngược từ giá trị băm.
+@q 1.4|1|3|single|Chữ ký số|derived
+Trong các sơ đồ chữ ký số, giá trị băm của thông điệp thường được mã hoá dùng
+A) khoá công khai của người dùng
+B) mật khẩu của người dùng.
+C) khoá bí mật của người dùng
+D) khoá phiên
+ans=C
+ref=is-lec-b03:70-71
+why=Người ký dùng khóa bí mật của mình trên giá trị băm; người khác kiểm tra bằng khóa công khai tương ứng.
+A=Khóa công khai dùng để kiểm tra chữ ký.
+B=Mật khẩu không dùng trong sơ đồ chữ ký số.
+D=Khóa phiên là khóa đối xứng dùng chung, không chứng minh được ai đã ký.
+@q 2.1|2|2|short|Mật mã one-time-pad|derived
+Giả sử bạn biết mã hóa của thông điệp "attack at vn" dùng one time pad encryption là 6c73d5240a948c86981bc294 (bản rõ ở dạng mã ASCII 8-bit và bản mã được viết ở dạng hexa). Bản mã của thông điệp "attack at us" với cùng khóa OTP là gì?
+Chú ý: bạn chỉ điền mã ASCII 8-bit của bản mã ở dạng hexa.
+ans=6c73d5240a948c86981bc189
+exp=c₂ = c₁ ⊕ m₁ ⊕ m₂. Hai ký tự cuối khác nhau: v (76) ⊕ u (75) = 03, n (6e) ⊕ s (73) = 1d. c2 ⊕ 03 = c1, 94 ⊕ 1d = 89. Bài giảng: is-lec-b02 trang 35.
+@q 3.1|3|2|short|Chế độ mật mã khối|derived
+{BK}
+Bản mã của thông điệp "ANTOAN" dùng ECB mode là gì?
+ans=POVZPO
+exp=Tra bảng từng chữ: A→P, N→O, T→V, O→Z, A→P, N→O. Bài giảng: is-lec-b02 trang 41.
+@q 3.2|3|2|short|Chế độ mật mã khối|derived
+{BK}
+{XOR}
+Bản mã của thông điệp "TT" dùng CBC mode với IV = C là gì? Chú ý: Bạn phải viết cả IV vào bản mã.
+ans=CHP
+exp=T + C = 19 + 2 = 21 = V → H; T + H = 19 + 7 ≡ 0 = A → P. Bản mã: C H P. Bài giảng: is-lec-b02 trang 42.
+@q 4.1|4|2|multiple|Nhóm cyclic|derived
+Những phần tử nào dưới đây là phần tử sinh của $\mathbb{Z}_{13}^*$?
+A) 2
+B) 9
+C) 3
+D) 7
+E) 5
+ans=A,D
+ref=none|Bài giảng không trình bày nhóm cyclic; phần Diffie-Hellman (is-lec-b04 trang 19) chỉ dùng phần tử sinh.
+why=Phần tử sinh phải có cấp 12. 2^6 ≡ 12 và 2^4 ≡ 3, 7^6 ≡ 12 và 7^4 ≡ 9, đều khác 1 nên 2 và 7 có cấp 12.
+B=9^3 = 729 ≡ 1 nên 9 chỉ có cấp 3.
+C=3^3 = 27 ≡ 1 nên 3 chỉ có cấp 3.
+E=5^4 = 625 ≡ 1 nên 5 chỉ có cấp 4.
+@q 4.2|4|2|short|Số học đồng dư|derived
+Hãy dùng thuật toán Euclid mở rộng để tính $15^{-1} \bmod 799$.
+ans=586
+exp=799 = 53·15 + 4; 15 = 3·4 + 3; 4 = 3 + 1. Truy ngược được 1 = 4·799 − 213·15 nên 15⁻¹ = −213 ≡ 586. Kiểm tra: 15·586 = 8790 = 11·799 + 1.
+@dup 4.3|4|is-exam-thu20211:23|
+@dup 4.4|4|is-exam-gk20222:06|
+@dup 4.5|4|is-exam-gk20222:07|
+@dup 5.1|5|is-exam-gk20222:14|
+@dup 5.2|5|is-exam-gk20192:06|
+@dup 5.3|5|is-exam-ck20222:09|
+@q 6.1|6|4|short|Diffie-Hellman|derived
+Xét $\mathbb{Z}_{19}^*$ là một nhóm cyclic với 3 là một phần tử sinh. Hãy tính giá trị $\mathrm{DH}_3(7, 15)$ trong nhóm này.
+ans=11
+exp=7 = 3^6 và 15 = 3^5 (mod 19). DH = 3^30; 30 mod 18 = 12 nên kết quả là 3^12 = 11. Bài giảng: is-lec-b04 trang 19–20.
+@dup 6.2|6|is-exam-ck20222:14|
+@q 7.1|7|2|short|Đường cong elliptic|derived
+{EC}
+Xét điểm $P_1 = (13,10)$ và $P_2 = (6,14)$. Hãy tính điểm $Q = P_1 + P_2$.
+{PQ}
+ans=(7,6)
+exp=P₁ = 11G, P₂ = 17G nên Q = 28G = 9G (vì 19G = O) = (7,6).
+@dup 7.2|7|is-exam-gk20192:05|
+@dup 8.1|8|is-exam-gk20222:17|
+@q 9.1|9|3|multiple|Mã xác thực thông điệp (MAC)|derived
+Xét một hệ MAC an toàn $(S, V)$ trên $(K, M, T)$ với $M = \{0,1\}^n$ và $T = \{0,1\}^{128}$ (cụ thể, không gian khóa là $K$, không gian thông điệp là $\{0,1\}^n$, và không gian tag là $\{0,1\}^{128}$). Những MAC nào dưới đây là MAC an toàn: (ở đây, ta dùng ký hiệu ∥ là ghép xâu).
+A) $S'(k,m) = S(k,m)[0,\ldots,126]$ và $V'(k,m,t) = [V(k,m,t \| 0)$ hoặc $V(k,m,t \| 1)]$ (cụ thể, $V'(k,m,t)$ outputs "1" nếu hoặc $t \| 0$ hoặc $t \| 1$ là tag hợp lệ cho $m$).
+B) $S'(k,m) = S(k, m \| m)$ và $V'(k,m,t) = V(k, m \| m, t)$.
+C) $S'((k_1,k_2),m) = (S(k_1,m), S(k_2,m))$ và $V'((k_1,k_2),m,(t_1,t_2)) = [V(k_1,m,t_1)$ và $V(k_2,m,t_2)]$ (cụ thể, $V'$ outputs "1" nếu cả $t_1$ và $t_2$ đều là tag hợp lệ).
+D) $S'(k,m) = S(k, m[0,\ldots,n-2] \| 0)$ và $V'(k,m,t) = V(k, m[0,\ldots,n-2] \| 0, t)$
+E) $S'(k,m) = S(k,m)$ và $V'(k,m,t) = [V(k,m,t)$ hoặc $V(k, m \oplus 1^n, t)]$ (cụ thể, $V'(k,m,t)$ outputs "1" nếu $t$ là một tag hợp lệ cho hoặc $m$ hoặc $m \oplus 1^n$).
+F) $S'(k,m) = S(k,m)$ và $V'(k,m,t) =$ [if $m \neq 0^n$ return $V(k,m,t)$ else return "1"]
+ans=A,B,C
+ref=is-lec-b03:14-16
+why=Với A, B, C, ai giả mạo được MAC mới thì cũng giả mạo được MAC gốc. A: từ tag 127 bit, đoán thêm một bit là có tag gốc. B: tag cho m chính là tag gốc của m ∥ m, và m khác nhau thì m ∥ m khác nhau. C: phải giả mạo được cả hai tag.
+D=Bit cuối của m bị bỏ qua: tag của m cũng hợp lệ cho thông điệp chỉ khác m ở bit cuối.
+E=Xin tag của m rồi dùng cho m ⊕ 1^n là một giả mạo hợp lệ.
+F=Mọi tag đều được chấp nhận cho thông điệp 0^n.
+note=Ở phương án B, m ∥ m dài 2n bit, vượt không gian thông điệp {0,1}^n nêu trong đề; lời giải giả định S nhận được độ dài này.
+@dup 10.1|10|is-exam-gk20222:18|
+@dup 10.2|10|is-exam-gk20222:19|
+@doc is-note-ontap
+@q 01|1|2|short|Đường cong elliptic|derived
+Cho điểm P(1,3) nằm trên đường cong elliptic $y^2 = x^3 + 3x + 5 \bmod 7$. Tính 2P, 10P.
+ans=2P = (6,6); 10P = 3P = (4,5)
+exp=2P: s = (3·1² + 3)/(2·3) = 6/6 = 1; x = 1 − 2 = −1 ≡ 6; y = 1·(1 − 6) − 3 = −8 ≡ 6. 3P = 2P + P: s = (6 − 3)/(6 − 1) = 3·5⁻¹ = 3·3 ≡ 2; x = 4 − 6 − 1 = −3 ≡ 4; y = 2·(1 − 4) − 3 = −9 ≡ 5. Tính tiếp thấy 7P = O nên 10P = 3P. Lưu ý: rút gọn được theo 7 là vì điểm P có cấp 7, không phải vì đường cong lấy modulo 7.
+note=Kết quả trùng với lời giải trong ghi chú; phần giải thích vì sao 10P = 3P đã được sửa.
+@q 02|1|2|short|Đường cong elliptic|derived
+Tìm điểm P(x,y) trong trường $GF_{11}$ thuộc đường cong Elliptic: $y^2 = x^3 + x + 6 \bmod 11$.
+ans=(2,4), (2,7), (3,5), (3,6), (5,2), (5,9), (7,2), (7,9), (8,3), (8,8), (10,2), (10,9)
+exp=Thử x từ 0 đến 10, tính x³ + x + 6 mod 11 và giữ lại các giá trị là bình phương mod 11 (0, 1, 3, 4, 5, 9). Có 12 điểm, thêm điểm vô cực O là 13.
+@q 03|1|2|short|Số học đồng dư|derived
+Tính $35^{-1} \bmod 96$.
+ans=11
+exp=96 = 2·35 + 26; 35 = 26 + 9; 26 = 2·9 + 8; 9 = 8 + 1. Truy ngược được 1 = 11·35 − 4·96.
+@q 04|1|2|short|Số học đồng dư|derived
+Tính $39^{-1} \bmod 11$.
+ans=2
+exp=39 ≡ 6 (mod 11) và 6·2 = 12 ≡ 1 nên nghịch đảo là 2.
+@q 05|1|2|short|Số học đồng dư|derived
+Tính $3^{222} \bmod 101$.
+ans=49
+exp=Theo định lý Fermat nhỏ 3^100 ≡ 1 (mod 101) nên 3^222 ≡ 3^22. 3^11 ≡ 94 ≡ −7, bình phương được 49.
+@q 06|1|2|short|Số học đồng dư|derived
+Tính $9736^{3533} \bmod 11413$, biết $11413 = 101 \times 113$.
+ans=5180
+exp=Mod 101: 9736 ≡ 40, 3533 ≡ 33 (mod 100), 40^33 ≡ 29. Mod 113: 9736 ≡ 18, 3533 ≡ 61 (mod 112), 18^61 ≡ 95. Giải hệ x ≡ 29 (mod 101), x ≡ 95 (mod 113) bằng định lý Trung Hoa về phần dư được x = 5180.
+@q 07|1|2|short|Cơ bản về mật mã|derived
+Cho hệ mật: M = {0,1}; P(M=0) = 1/2, P(M=1) = 1/2. K = {0,1,2}; P(K=0) = P(K=1) = P(K=2) = 1/3. E(k,m) = (k+m) mod 2. Kiểm tra tính hoàn hảo của hệ mật mã trên.
+ans=Không hoàn hảo.
+exp=P(C=0 | M=0) = P(K=0) + P(K=2) = 2/3, còn P(C=0 | M=1) = P(K=1) = 1/3. Hai xác suất khác nhau nên bản mã để lộ thông tin về bản rõ. Bài giảng: is-lec-b02 trang 15–16.
+@q 08|1|2|short|Cơ bản về mật mã|derived
+Cho hệ mật: M = {a,b}; P(M=a) = 1/4, P(M=b) = 3/4. K = {k1,k2,k3}; P(K=k1) = 1/2, P(K=k2) = P(K=k3) = 1/4. C = {1,2,3,4}. E(k1,a) = 1; E(k1,b) = 2; E(k2,a) = 2; E(k2,b) = 3; E(k3,a) = 3; E(k3,b) = 4. Kiểm tra tính hoàn hảo của hệ mật mã trên.
+ans=Không hoàn hảo.
+exp=P(C=1 | M=a) = P(K=k1) = 1/2 nhưng P(C=1 | M=b) = 0. Thấy bản mã 1 là biết chắc bản rõ là a. Bài giảng: is-lec-b02 trang 15–16.
+@q 09|1|2|short|Trường hữu hạn (AES)|derived
+Tính đa thức $(x^4 + x + 1)/(x^7 + x^6 + x^3 + x^2)$, trong $GF(2^8)$ với đa thức bất khả quy là $P(x) = x^8 + x^4 + x^3 + x + 1$ (đa thức AES).
+ans=$x^7 + x^2 + x$ ({86})
+src=x^7 + x^3 + x^2 + x ({8E})
+exp=Nghịch đảo của x^7 + x^6 + x^3 + x^2 ({CC}) là x^4 + x^3 + x + 1 ({1B}). Nhân: (x^4 + x + 1)(x^4 + x^3 + x + 1) = x^8 + x^7 + x^4 + x^3 + x^2 + 1. Cộng với P(x) để khử x^8, còn x^7 + x^2 + x.
+note=Lời giải trong ghi chú cho {8E} vì bỏ sót số hạng x^3 khi nhân hai đa thức.
+@dup 10|1|is-exam-ck20211:22|(40,1) (hệ thống chấm)
+@dup 11|1|is-exam-ck20211:06|63 (hệ thống chấm)
+@dup 12|1|is-exam-ck20211:31|SAY (hệ thống chấm)
+@dup 13|1|is-exam-ck20211:15|2 (hệ thống chấm)
+@dup 14|1|is-exam-ck20211:36|770
+@dup 15|1|is-exam-ck20211:41|
+@dup 16|1|is-quiz-05:05|bảng ghi trên lớp: 201 byte → đệm 7 byte

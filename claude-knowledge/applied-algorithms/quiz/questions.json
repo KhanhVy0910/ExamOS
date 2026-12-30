@@ -1,0 +1,8826 @@
+[
+ {
+  "id": "q-ttud-quiz-ch01-01",
+  "chapter": "ch01",
+  "topic": "Tràn số và kiểu dữ liệu",
+  "difficulty": "Dễ",
+  "question_text": "Hai số nguyên `a`, `b` thỏa `0 ≤ a, b ≤ 10^19`. Vì sao không thể đọc chúng bằng kiểu `long long`?",
+  "options": [
+   {
+    "key": "A",
+    "text": "`long long` chỉ chứa được tới khoảng 2.1 × 10^9"
+   },
+   {
+    "key": "B",
+    "text": "`long long` không lưu được số 0"
+   },
+   {
+    "key": "C",
+    "text": "`long long` chỉ chứa được tới khoảng 9.22 × 10^18"
+   },
+   {
+    "key": "D",
+    "text": "`cin` không đọc được kiểu `long long`"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "Giới hạn trên của `long long` là 2^63 − 1 ≈ 9.22 × 10^18, nhỏ hơn 10^19.",
+  "why_wrong": {
+   "A": "Đó là giới hạn của `int` 32 bit.",
+   "B": "Kiểu này lưu được cả số âm, số 0 và số dương.",
+   "D": "`cin` đọc `long long` bình thường."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w01",
+    "pages": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch01-02",
+  "chapter": "ch01",
+  "topic": "Tràn số và kiểu dữ liệu",
+  "difficulty": "Trung bình",
+  "question_text": "Với `0 ≤ a, b ≤ 10^19`, slide tách `a = 10·a1 + a2`, `b = 10·b1 + b2` rồi tính `c1 = a1 + b1 + (a2 + b2)/10`, `c2 = (a2 + b2) % 10`. Khi `c1 = 0` cần in gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Chỉ in `c2`"
+   },
+   {
+    "key": "B",
+    "text": "In `c1 + c2`"
+   },
+   {
+    "key": "C",
+    "text": "Chỉ in `c1`"
+   },
+   {
+    "key": "D",
+    "text": "In `c1` rồi in `c2`"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "Nếu in cả `c1` sẽ xuất hiện chữ số 0 thừa ở đầu, ví dụ `07` thay vì `7`.",
+  "why_wrong": {
+   "B": "Bằng `c2` về giá trị khi `c1 = 0`, nhưng không phải quy tắc đúng khi `c1 > 0`; cách ghép đúng là in liền hai phần.",
+   "C": "Như vậy mất chữ số hàng đơn vị, luôn in ra 0.",
+   "D": "Kết quả sẽ có số 0 ở đầu, ví dụ `07`."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w01",
+    "pages": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch01-03",
+  "chapter": "ch01",
+  "topic": "Tràn số và kiểu dữ liệu",
+  "difficulty": "Trung bình",
+  "question_text": "Đoạn mã sau in ra gì?\n```cpp\nunsigned long long x = 0;\nx = x - 1;\ncout << (x > 1000 ? \"lon\" : \"nho\");\n```",
+  "options": [
+   {
+    "key": "A",
+    "text": "Lỗi biên dịch"
+   },
+   {
+    "key": "B",
+    "text": "lon"
+   },
+   {
+    "key": "C",
+    "text": "nho"
+   },
+   {
+    "key": "D",
+    "text": "Lỗi khi chạy"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "Kiểu không dấu quay vòng: `0 − 1` thành 2^64 − 1, là số rất lớn.",
+  "why_wrong": {
+   "A": "Phép trừ trên kiểu không dấu hoàn toàn hợp lệ.",
+   "C": "Chỉ đúng nếu `x` là kiểu có dấu và nhận giá trị −1.",
+   "D": "Tràn số không dấu được định nghĩa là quay vòng, không gây lỗi."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w01",
+    "pages": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   }
+  ],
+  "checked_by": "run"
+ },
+ {
+  "id": "q-ttud-quiz-ch01-04",
+  "chapter": "ch01",
+  "topic": "vector",
+  "difficulty": "Dễ",
+  "question_text": "Thao tác nào trên `vector` có độ phức tạp O(n) trong trường hợp xấu nhất dù chỉ xử lý một phần tử?",
+  "options": [
+   {
+    "key": "A",
+    "text": "`V.pop_back()`"
+   },
+   {
+    "key": "B",
+    "text": "`V.size()`"
+   },
+   {
+    "key": "C",
+    "text": "`V[i]`"
+   },
+   {
+    "key": "D",
+    "text": "`V.erase(V.begin())`"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "Xóa ở đầu buộc phải dịch mọi phần tử còn lại sang trái một ô.",
+  "why_wrong": {
+   "A": "Xóa cuối không phải dịch phần tử nào, O(1).",
+   "B": "Kích thước được lưu sẵn, O(1).",
+   "C": "Truy cập ngẫu nhiên qua chỉ số là O(1)."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w01",
+    "pages": [
+     14
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch01-05",
+  "chapter": "ch01",
+  "topic": "vector",
+  "difficulty": "Trung bình",
+  "question_text": "Đoạn mã sau in ra gì?\n```cpp\nvector<int> V;\nfor (int i = 1; i <= 6; i++) V.push_back(i * 10);\nV.erase(V.begin() + 1, V.begin() + 4);\nfor (int x : V) cout << x << ' ';\n```",
+  "options": [
+   {
+    "key": "A",
+    "text": "10 60"
+   },
+   {
+    "key": "B",
+    "text": "50 60"
+   },
+   {
+    "key": "C",
+    "text": "10 20 60"
+   },
+   {
+    "key": "D",
+    "text": "10 50 60"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "`erase(l, r)` xóa nửa khoảng `[l, r)`, tức các chỉ số 1, 2, 3 (giá trị 20, 30, 40).",
+  "why_wrong": {
+   "A": "Kết quả này ứng với việc xóa cả chỉ số 4, nhưng đầu phải không bị xóa.",
+   "B": "Phần tử chỉ số 0 (giá trị 10) không nằm trong khoảng xóa.",
+   "C": "Chỉ số bắt đầu từ 0 nên `begin() + 1` trỏ tới 20, phần tử này bị xóa."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w01",
+    "pages": [
+     14
+    ]
+   }
+  ],
+  "checked_by": "run"
+ },
+ {
+  "id": "q-ttud-quiz-ch01-06",
+  "chapter": "ch01",
+  "topic": "vector",
+  "difficulty": "Trung bình",
+  "question_text": "Cho `vector<int> V(5); V.push_back(7);`. Sau đó `V.size()` và `V[0]` lần lượt là bao nhiêu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "6 và 0"
+   },
+   {
+    "key": "B",
+    "text": "5 và 7"
+   },
+   {
+    "key": "C",
+    "text": "6 và 7"
+   },
+   {
+    "key": "D",
+    "text": "1 và 7"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "`V(5)` tạo sẵn 5 phần tử bằng 0; `push_back` thêm phần tử thứ sáu ở cuối.",
+  "why_wrong": {
+   "B": "`push_back` không ghi đè phần tử có sẵn mà thêm mới.",
+   "C": "Kích thước đúng nhưng 7 nằm ở cuối (`V[5]`), không phải `V[0]`.",
+   "D": "Sẽ đúng nếu khai báo `vector<int> V;` rỗng."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w01",
+    "pages": [
+     14
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch01-07",
+  "chapter": "ch01",
+  "topic": "list",
+  "difficulty": "Dễ",
+  "question_text": "So với `vector`, ưu điểm chính của `list` là gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Tốn ít bộ nhớ hơn cho mỗi phần tử"
+   },
+   {
+    "key": "B",
+    "text": "Các phần tử luôn được sắp xếp"
+   },
+   {
+    "key": "C",
+    "text": "Chèn, xóa tại vị trí đã có iterator trong O(1)"
+   },
+   {
+    "key": "D",
+    "text": "Truy cập phần tử thứ `i` trong O(1)"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "`list` là danh sách liên kết đôi nên chỉ cần nối lại vài con trỏ.",
+  "why_wrong": {
+   "A": "Mỗi nút `list` tốn thêm hai con trỏ nên nặng hơn.",
+   "B": "`list` giữ thứ tự chèn, không tự sắp xếp.",
+   "D": "Đây là ưu điểm của `vector`; `list` phải đi tuần tự O(n) và không có toán tử `[]`."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w01",
+    "pages": [
+     15,
+     16
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch01-08",
+  "chapter": "ch01",
+  "topic": "list",
+  "difficulty": "Trung bình",
+  "question_text": "Đoạn mã sau in ra gì?\n```cpp\nlist<int> L = {1, 2, 3};\nauto it = L.begin();\n++it;\nL.insert(it, 9);\nfor (int x : L) cout << x << ' ';\n```",
+  "options": [
+   {
+    "key": "A",
+    "text": "9 1 2 3"
+   },
+   {
+    "key": "B",
+    "text": "1 9 2 3"
+   },
+   {
+    "key": "C",
+    "text": "1 9 3"
+   },
+   {
+    "key": "D",
+    "text": "1 2 9 3"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "`insert` chèn vào ngay trước vị trí iterator đang trỏ; `it` đang trỏ tới 2.",
+  "why_wrong": {
+   "A": "Sẽ đúng nếu `it` vẫn ở `L.begin()`.",
+   "C": "`insert` không ghi đè phần tử nào.",
+   "D": "Chèn trước chứ không phải sau phần tử được trỏ tới."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w01",
+    "pages": [
+     15,
+     16
+    ]
+   }
+  ],
+  "checked_by": "run"
+ },
+ {
+  "id": "q-ttud-quiz-ch01-09",
+  "chapter": "ch01",
+  "topic": "list",
+  "difficulty": "Trung bình",
+  "question_text": "Khi vừa duyệt `list` vừa xóa phần tử, cách viết nào đúng?",
+  "options": [
+   {
+    "key": "A",
+    "text": "`L.erase(*it);`"
+   },
+   {
+    "key": "B",
+    "text": "`it = L.erase(it);`"
+   },
+   {
+    "key": "C",
+    "text": "`L.erase(it); ++it;`"
+   },
+   {
+    "key": "D",
+    "text": "`++it; L.erase(it);`"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "`erase` làm `it` cũ mất hiệu lực và trả về iterator của phần tử kế tiếp, cần gán lại.",
+  "why_wrong": {
+   "A": "`erase` nhận iterator, không nhận giá trị.",
+   "C": "Sau `erase`, `it` không còn hợp lệ; tăng nó là hành vi không xác định.",
+   "D": "Xóa nhầm phần tử kế tiếp thay vì phần tử đang xét."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w01",
+    "pages": [
+     15,
+     16
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch01-10",
+  "chapter": "ch01",
+  "topic": "string",
+  "difficulty": "Trung bình",
+  "question_text": "Đoạn mã sau in ra gì?\n```cpp\nstring s = \"thuattoan\";\ncout << s.substr(5, 3) << ' ' << s.length();\n```",
+  "options": [
+   {
+    "key": "A",
+    "text": "to 9"
+   },
+   {
+    "key": "B",
+    "text": "toan 9"
+   },
+   {
+    "key": "C",
+    "text": "toa 9"
+   },
+   {
+    "key": "D",
+    "text": "tto 9"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "`substr(pos, len)` lấy 3 ký tự từ chỉ số 5: `t`, `o`, `a`. Xâu có 9 ký tự.",
+  "why_wrong": {
+   "A": "Tham số thứ hai là độ dài (3), không phải chỉ số kết thúc.",
+   "B": "Độ dài cần lấy là 3 nên không gồm `n`.",
+   "D": "Chỉ số bắt đầu từ 0 nên vị trí 5 là chữ `t` thứ hai liền trước `o`."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w01",
+    "pages": [
+     17
+    ]
+   }
+  ],
+  "checked_by": "run"
+ },
+ {
+  "id": "q-ttud-quiz-ch01-11",
+  "chapter": "ch01",
+  "topic": "string",
+  "difficulty": "Trung bình",
+  "question_text": "Đoạn mã sau in ra gì?\n```cpp\nstring s = \"abcdef\";\ns.replace(1, 3, \"XY\");\ncout << s;\n```",
+  "options": [
+   {
+    "key": "A",
+    "text": "aXYdef"
+   },
+   {
+    "key": "B",
+    "text": "XYdef"
+   },
+   {
+    "key": "C",
+    "text": "abXYf"
+   },
+   {
+    "key": "D",
+    "text": "aXYef"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "`replace(pos, len, w)` bỏ 3 ký tự từ chỉ số 1 (`bcd`) và đặt `XY` vào đó.",
+  "why_wrong": {
+   "A": "Chỉ bỏ 2 ký tự; số ký tự bị bỏ là 3, không phụ thuộc độ dài xâu thay.",
+   "B": "Chỉ số tính từ 0 nên chữ `a` được giữ lại.",
+   "C": "Vị trí bắt đầu là 1, không phải 2."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w01",
+    "pages": [
+     17
+    ]
+   }
+  ],
+  "checked_by": "run"
+ },
+ {
+  "id": "q-ttud-quiz-ch01-12",
+  "chapter": "ch01",
+  "topic": "string",
+  "difficulty": "Trung bình",
+  "question_text": "Đọc `n` bằng `cin >> n;` rồi gọi `getline(cin, s);` thì `s` thường rỗng. Vì sao?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Ký tự xuống dòng sau `n` vẫn còn trong bộ đệm"
+   },
+   {
+    "key": "B",
+    "text": "`s` chưa được cấp phát bộ nhớ"
+   },
+   {
+    "key": "C",
+    "text": "`getline` chỉ đọc tới dấu cách"
+   },
+   {
+    "key": "D",
+    "text": "`getline` không đọc được sau `cin`"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "`cin >> n` dừng trước `\\n`; `getline` gặp ngay `\\n` đó nên trả về xâu rỗng. Cần `cin.ignore()` trước.",
+  "why_wrong": {
+   "B": "`string` tự quản lý bộ nhớ.",
+   "C": "Đó là hành vi của `cin >> s`; `getline` đọc hết dòng.",
+   "D": "Dùng chung được, chỉ cần bỏ ký tự xuống dòng còn sót."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w01",
+    "pages": [
+     17
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch01-13",
+  "chapter": "ch01",
+  "topic": "stack",
+  "difficulty": "Dễ",
+  "question_text": "Bài toán nào hợp nhất với `stack`?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Luôn lấy ra phần tử lớn nhất"
+   },
+   {
+    "key": "B",
+    "text": "Phục vụ khách theo thứ tự đến"
+   },
+   {
+    "key": "C",
+    "text": "Đếm số lần xuất hiện của mỗi từ"
+   },
+   {
+    "key": "D",
+    "text": "Kiểm tra dãy ngoặc có đóng mở đúng hay không"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "Ngoặc mở gần nhất phải được đóng trước: đúng nguyên tắc vào sau ra trước.",
+  "why_wrong": {
+   "A": "Dùng `priority_queue`.",
+   "B": "Vào trước ra trước, dùng `queue`.",
+   "C": "Dùng `map`."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w01",
+    "pages": [
+     18
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch01-14",
+  "chapter": "ch01",
+  "topic": "stack",
+  "difficulty": "Trung bình",
+  "question_text": "Đoạn mã sau in ra gì?\n```cpp\nstack<int> S;\nfor (int i = 1; i <= 4; i++) {\n    S.push(i);\n    if (i % 2 == 0) S.pop();\n}\nwhile (!S.empty()) { cout << S.top() << ' '; S.pop(); }\n```",
+  "options": [
+   {
+    "key": "A",
+    "text": "3 1"
+   },
+   {
+    "key": "B",
+    "text": "4 2"
+   },
+   {
+    "key": "C",
+    "text": "1 3"
+   },
+   {
+    "key": "D",
+    "text": "4 3 2 1"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "2 và 4 bị lấy ra ngay sau khi đưa vào; còn 1, 3 và lấy từ đỉnh xuống.",
+  "why_wrong": {
+   "B": "Các số chẵn chính là những số bị lấy ra trong vòng lặp.",
+   "C": "Đúng tập phần tử nhưng `stack` lấy phần tử vào sau trước.",
+   "D": "Bỏ qua lệnh `pop` trong vòng lặp."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w01",
+    "pages": [
+     18
+    ]
+   }
+  ],
+  "checked_by": "run"
+ },
+ {
+  "id": "q-ttud-quiz-ch01-15",
+  "chapter": "ch01",
+  "topic": "stack",
+  "difficulty": "Trung bình",
+  "question_text": "Lệnh nào phải thực hiện trước khi gọi `S.top()` hoặc `S.pop()` để chương trình an toàn?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Gọi `S.push(0)`"
+   },
+   {
+    "key": "B",
+    "text": "Gọi `S.size()` một lần"
+   },
+   {
+    "key": "C",
+    "text": "Kiểm tra `!S.empty()`"
+   },
+   {
+    "key": "D",
+    "text": "Không cần làm gì"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "Gọi `top` hoặc `pop` trên `stack` rỗng là hành vi không xác định, thường làm chương trình dừng đột ngột.",
+  "why_wrong": {
+   "A": "Làm sai dữ liệu của bài toán.",
+   "B": "Chỉ gọi mà không xét kết quả thì không ngăn được lỗi.",
+   "D": "`stack` không tự ném ngoại lệ khi rỗng."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w01",
+    "pages": [
+     18
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch01-16",
+  "chapter": "ch01",
+  "topic": "queue",
+  "difficulty": "Dễ",
+  "question_text": "Đoạn mã sau in ra gì?\n```cpp\nqueue<int> Q;\nQ.push(5); Q.push(7); Q.push(9);\nQ.pop();\nQ.push(Q.front());\nwhile (!Q.empty()) { cout << Q.front() << ' '; Q.pop(); }\n```",
+  "options": [
+   {
+    "key": "A",
+    "text": "7 9 5"
+   },
+   {
+    "key": "B",
+    "text": "7 9 7"
+   },
+   {
+    "key": "C",
+    "text": "9 7 5"
+   },
+   {
+    "key": "D",
+    "text": "9 7"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "Lấy 5 ra; 7 đang ở đầu được thêm bản sao vào cuối nên hàng đợi là 7, 9, 7.",
+  "why_wrong": {
+   "A": "5 đã bị lấy ra trước đó.",
+   "C": "Đây là thứ tự kiểu ngăn xếp và cũng không khớp các thao tác.",
+   "D": "`front()` chỉ đọc, không lấy phần tử ra; 7 vẫn ở đầu."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w01",
+    "pages": [
+     19
+    ]
+   }
+  ],
+  "checked_by": "run"
+ },
+ {
+  "id": "q-ttud-quiz-ch01-17",
+  "chapter": "ch01",
+  "topic": "queue",
+  "difficulty": "Trung bình",
+  "question_text": "Vì sao BFS dùng `queue` thay vì `stack`?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Vì `queue` tự loại các đỉnh trùng"
+   },
+   {
+    "key": "B",
+    "text": "Vì `queue` truy cập ngẫu nhiên được"
+   },
+   {
+    "key": "C",
+    "text": "Để các đỉnh được xét theo thứ tự khoảng cách tăng dần từ đỉnh nguồn"
+   },
+   {
+    "key": "D",
+    "text": "Vì `stack` không lưu được số đỉnh lớn"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "Vào trước ra trước giúp xử lý xong mọi đỉnh ở mức `d` rồi mới tới mức `d + 1`, nên khoảng cách theo số cạnh là ngắn nhất.",
+  "why_wrong": {
+   "A": "Phải dùng mảng đánh dấu để tránh thăm lại.",
+   "B": "`queue` chỉ truy cập được đầu và cuối.",
+   "D": "Cả hai có khả năng lưu tương đương."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w01",
+    "pages": [
+     19
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch01-18",
+  "chapter": "ch01",
+  "topic": "set",
+  "difficulty": "Dễ",
+  "question_text": "`set<int> S` chứa `{2, 4, 6, 8, 10}`. `S.lower_bound(4)` và `S.upper_bound(4)` lần lượt trỏ tới phần tử nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "4 và 6"
+   },
+   {
+    "key": "B",
+    "text": "6 và 6"
+   },
+   {
+    "key": "C",
+    "text": "2 và 6"
+   },
+   {
+    "key": "D",
+    "text": "4 và 4"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "`lower_bound` tìm phần tử đầu tiên ≥ 4, `upper_bound` tìm phần tử đầu tiên > 4.",
+  "why_wrong": {
+   "B": "4 có trong tập nên `lower_bound(4)` trỏ đúng tới 4.",
+   "C": "`lower_bound` không trả phần tử nhỏ hơn giá trị tìm.",
+   "D": "`upper_bound` yêu cầu lớn hơn chặt nên không thể là 4."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w01",
+    "pages": [
+     20,
+     21,
+     22,
+     23,
+     24
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch01-19",
+  "chapter": "ch01",
+  "topic": "set",
+  "difficulty": "Trung bình",
+  "question_text": "Đoạn mã sau in ra gì?\n```cpp\nset<int> S;\nfor (int x : {5, 1, 5, 3, 1}) S.insert(x);\ncout << S.size() << ' ' << *S.begin() << ' ' << *S.rbegin();\n```",
+  "options": [
+   {
+    "key": "A",
+    "text": "5 1 5"
+   },
+   {
+    "key": "B",
+    "text": "5 5 1"
+   },
+   {
+    "key": "C",
+    "text": "3 5 1"
+   },
+   {
+    "key": "D",
+    "text": "3 1 5"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "`set` bỏ phần tử trùng và giữ thứ tự tăng: {1, 3, 5}.",
+  "why_wrong": {
+   "A": "Kích thước không tính phần tử trùng.",
+   "B": "`set` không giữ thứ tự chèn và không giữ phần tử trùng.",
+   "C": "`begin()` là nhỏ nhất, `rbegin()` là lớn nhất."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w01",
+    "pages": [
+     20,
+     21,
+     22,
+     23,
+     24
+    ]
+   }
+  ],
+  "checked_by": "run"
+ },
+ {
+  "id": "q-ttud-quiz-ch01-20",
+  "chapter": "ch01",
+  "topic": "set",
+  "difficulty": "Trung bình",
+  "question_text": "Muốn tìm phần tử đầu tiên ≥ `x` trong `set<int> S` có 10^5 phần tử, lặp lại 10^5 lần, nên dùng cách nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Duyệt từ `S.begin()`"
+   },
+   {
+    "key": "B",
+    "text": "`S.lower_bound(x)`"
+   },
+   {
+    "key": "C",
+    "text": "`S.find(x)`"
+   },
+   {
+    "key": "D",
+    "text": "`lower_bound(S.begin(), S.end(), x)`"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "Hàm thành viên đi trên cây cân bằng nên mất O(log n).",
+  "why_wrong": {
+   "A": "O(n) mỗi lần, tổng khoảng 10^10 bước.",
+   "C": "Chỉ tìm phần tử bằng đúng `x`, không cho phần tử lớn hơn gần nhất.",
+   "D": "Iterator của `set` không truy cập ngẫu nhiên nên việc nhảy tốn O(n) mỗi lần."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w01",
+    "pages": [
+     20,
+     21,
+     22,
+     23,
+     24
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch01-21",
+  "chapter": "ch01",
+  "topic": "set",
+  "difficulty": "Trung bình",
+  "question_text": "`it = S.upper_bound(x)` có thể bằng `S.end()`. Điều đó nghĩa là gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Mọi phần tử của `S` đều nhỏ hơn hoặc bằng `x`"
+   },
+   {
+    "key": "B",
+    "text": "`S` chắc chắn rỗng"
+   },
+   {
+    "key": "C",
+    "text": "`x` lớn hơn chặt mọi phần tử"
+   },
+   {
+    "key": "D",
+    "text": "`x` không có trong `S`"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "Không có phần tử nào lớn hơn `x`, nên không được đọc `*it`.",
+  "why_wrong": {
+   "B": "Tập rỗng chỉ là một trường hợp riêng.",
+   "C": "Phần tử lớn nhất có thể bằng `x`.",
+   "D": "`x` có thể có trong `S` và là phần tử lớn nhất."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w01",
+    "pages": [
+     20,
+     21,
+     22,
+     23,
+     24
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch01-22",
+  "chapter": "ch01",
+  "topic": "map",
+  "difficulty": "Dễ",
+  "question_text": "`map<string, int>` lưu các khóa theo thứ tự nào khi duyệt từ `begin()` đến `end()`?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Tăng dần theo giá trị"
+   },
+   {
+    "key": "B",
+    "text": "Tăng dần theo khóa"
+   },
+   {
+    "key": "C",
+    "text": "Theo thứ tự thêm vào"
+   },
+   {
+    "key": "D",
+    "text": "Không xác định"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "`map` là cây tìm kiếm cân bằng sắp theo khóa; với `string` là thứ tự từ điển.",
+  "why_wrong": {
+   "A": "Chỉ sắp theo khóa; muốn sắp theo giá trị phải chép ra `vector` rồi sắp xếp.",
+   "C": "`map` không ghi nhớ thứ tự chèn.",
+   "D": "Đó là đặc điểm của `unordered_map`."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w01",
+    "pages": [
+     25
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch01-23",
+  "chapter": "ch01",
+  "topic": "map",
+  "difficulty": "Trung bình",
+  "question_text": "Đoạn mã sau in ra gì?\n```cpp\nmap<string, int> M;\nM[\"an\"]++;\nM[\"binh\"] += 2;\nif (M[\"chi\"] == 0) cout << \"khong co \";\ncout << M.size();\n```",
+  "options": [
+   {
+    "key": "A",
+    "text": "2"
+   },
+   {
+    "key": "B",
+    "text": "khong co 2"
+   },
+   {
+    "key": "C",
+    "text": "khong co 4"
+   },
+   {
+    "key": "D",
+    "text": "khong co 3"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "Đọc `M[\"chi\"]` bằng `[]` tự tạo khóa mới với giá trị 0, nên có 3 khóa.",
+  "why_wrong": {
+   "A": "Điều kiện đúng nên phần chữ được in, và số khóa là 3.",
+   "B": "Sẽ đúng nếu kiểm tra bằng `M.count(\"chi\")` hoặc `M.find(\"chi\")`.",
+   "C": "Chỉ có ba khóa khác nhau được dùng."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w01",
+    "pages": [
+     25
+    ]
+   }
+  ],
+  "checked_by": "run"
+ },
+ {
+  "id": "q-ttud-quiz-ch01-24",
+  "chapter": "ch01",
+  "topic": "map",
+  "difficulty": "Trung bình",
+  "question_text": "Cần đếm tần suất của 10^5 từ. Chi phí khi dùng `map<string, int>` là bao nhiêu (bỏ qua độ dài từ)?",
+  "options": [
+   {
+    "key": "A",
+    "text": "O(log n)"
+   },
+   {
+    "key": "B",
+    "text": "O(n²)"
+   },
+   {
+    "key": "C",
+    "text": "O(n log n)"
+   },
+   {
+    "key": "D",
+    "text": "O(n)"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "Mỗi lần tăng đếm là một lần tìm trên cây cân bằng O(log n).",
+  "why_wrong": {
+   "A": "Đó là chi phí của một thao tác, không phải của n thao tác.",
+   "B": "Chỉ xảy ra khi tìm tuần tự trong mảng.",
+   "D": "Đây là chi phí trung bình của `unordered_map` dùng bảng băm."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w01",
+    "pages": [
+     25
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch01-25",
+  "chapter": "ch01",
+  "topic": "priority_queue",
+  "difficulty": "Dễ",
+  "question_text": "Mặc định `priority_queue<int>` trả về phần tử nào khi gọi `top()`?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Phần tử vào đầu tiên"
+   },
+   {
+    "key": "B",
+    "text": "Phần tử nhỏ nhất"
+   },
+   {
+    "key": "C",
+    "text": "Phần tử vào cuối cùng"
+   },
+   {
+    "key": "D",
+    "text": "Phần tử lớn nhất"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "Mặc định là max-heap.",
+  "why_wrong": {
+   "A": "Đó là `queue`.",
+   "B": "Cần khai báo thêm `vector<int>, greater<int>`.",
+   "C": "Đó là `stack`."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w01",
+    "pages": [
+     26,
+     27,
+     28
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch01-26",
+  "chapter": "ch01",
+  "topic": "priority_queue",
+  "difficulty": "Trung bình",
+  "question_text": "Đoạn mã sau in ra gì?\n```cpp\npriority_queue<int, vector<int>, greater<int>> pq;\nfor (int x : {4, 1, 7, 3}) pq.push(x);\npq.pop();\ncout << pq.top();\n```",
+  "options": [
+   {
+    "key": "A",
+    "text": "7"
+   },
+   {
+    "key": "B",
+    "text": "4"
+   },
+   {
+    "key": "C",
+    "text": "3"
+   },
+   {
+    "key": "D",
+    "text": "1"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "`greater<int>` tạo min-heap: lấy 1 ra, phần tử nhỏ nhất còn lại là 3.",
+  "why_wrong": {
+   "A": "7 là lớn nhất, nằm cuối trong min-heap.",
+   "B": "Là kết quả nếu dùng max-heap (lấy 7 ra còn 4).",
+   "D": "1 đã bị lấy ra bởi `pop()`."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w01",
+    "pages": [
+     26,
+     27,
+     28
+    ]
+   }
+  ],
+  "checked_by": "run"
+ },
+ {
+  "id": "q-ttud-quiz-ch01-27",
+  "chapter": "ch01",
+  "topic": "priority_queue",
+  "difficulty": "Trung bình",
+  "question_text": "Cần thuật toán luôn lấy phần tử nhỏ nhất và liên tục thêm phần tử mới (ví dụ nối dây chi phí nhỏ nhất). Cấu trúc nào phù hợp nhất?",
+  "options": [
+   {
+    "key": "A",
+    "text": "`stack`"
+   },
+   {
+    "key": "B",
+    "text": "`priority_queue` dạng min-heap"
+   },
+   {
+    "key": "C",
+    "text": "`queue`"
+   },
+   {
+    "key": "D",
+    "text": "`vector` sắp xếp lại sau mỗi lần thêm"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "Thêm và lấy phần tử nhỏ nhất đều O(log n).",
+  "why_wrong": {
+   "A": "Chỉ lấy được phần tử vào sau cùng.",
+   "C": "Chỉ lấy được phần tử vào trước, không phải phần tử nhỏ nhất.",
+   "D": "Mỗi lần sắp xếp tốn O(n log n), tổng rất chậm."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w01",
+    "pages": [
+     26,
+     27,
+     28
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch02-01",
+  "chapter": "ch02",
+  "topic": "Mảng cộng dồn 1D",
+  "difficulty": "Dễ",
+  "question_text": "Với `S[0] = 0`, `S[k] = S[k-1] + a[k]`, tổng `a[i] + ... + a[j]` bằng gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "`S[j] - S[i-1]`"
+   },
+   {
+    "key": "B",
+    "text": "`S[j] - S[i]`"
+   },
+   {
+    "key": "C",
+    "text": "`S[j] - S[i+1]`"
+   },
+   {
+    "key": "D",
+    "text": "`S[j+1] - S[i]`"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "Lấy tổng j phần tử đầu trừ tổng i − 1 phần tử đầu.",
+  "why_wrong": {
+   "B": "Bỏ sót phần tử `a[i]`.",
+   "C": "Bỏ sót cả `a[i]` và `a[i+1]`.",
+   "D": "Là tổng từ `a[i+1]` đến `a[j+1]`."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w02",
+    "pages": [
+     5,
+     6
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch02-02",
+  "chapter": "ch02",
+  "topic": "Mảng cộng dồn 1D",
+  "difficulty": "Trung bình",
+  "question_text": "Cho `a = [3, -1, 4, 1, -5]` (chỉ số từ 1). Giá trị `S[4] - S[1]` bằng bao nhiêu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "5"
+   },
+   {
+    "key": "B",
+    "text": "7"
+   },
+   {
+    "key": "C",
+    "text": "1"
+   },
+   {
+    "key": "D",
+    "text": "4"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "S = [0, 3, 2, 6, 7, 2]; S[4] − S[1] = 7 − 3 = 4, đúng bằng −1 + 4 + 1.",
+  "why_wrong": {
+   "A": "Là S[4] − S[2] = 7 − 2.",
+   "B": "Đó là S[4], chưa trừ phần đầu.",
+   "C": "Là a[4], không phải tổng đoạn 2..4."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w02",
+    "pages": [
+     5,
+     6
+    ]
+   }
+  ],
+  "checked_by": "compute"
+ },
+ {
+  "id": "q-ttud-quiz-ch02-03",
+  "chapter": "ch02",
+  "topic": "Mảng cộng dồn 1D",
+  "difficulty": "Trung bình",
+  "question_text": "Khi nào mảng cộng dồn **không** còn phù hợp?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Khi số truy vấn rất lớn"
+   },
+   {
+    "key": "B",
+    "text": "Khi các phần tử bị thay đổi xen kẽ với truy vấn"
+   },
+   {
+    "key": "C",
+    "text": "Khi đoạn cần hỏi chỉ có một phần tử"
+   },
+   {
+    "key": "D",
+    "text": "Khi mảng có số âm"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "Mỗi lần cập nhật phải tính lại O(n) phần tử của S; nên dùng Segment Tree.",
+  "why_wrong": {
+   "A": "Đây chính là lúc nó hữu ích nhất: O(1) mỗi truy vấn.",
+   "C": "Vẫn đúng với i = j.",
+   "D": "Công thức hiệu đúng với mọi số."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w02",
+    "pages": [
+     5,
+     6
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch02-04",
+  "chapter": "ch02",
+  "topic": "Mảng cộng dồn 2D",
+  "difficulty": "Dễ",
+  "question_text": "Công thức xây bảng cộng dồn 2 chiều là gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "`S[i][j] = S[i-1][j] + S[i][j-1] - S[i-1][j-1] + a[i][j]`"
+   },
+   {
+    "key": "B",
+    "text": "`S[i][j] = S[i-1][j-1] + a[i][j]`"
+   },
+   {
+    "key": "C",
+    "text": "`S[i][j] = S[i-1][j] + S[i][j-1] + S[i-1][j-1] + a[i][j]`"
+   },
+   {
+    "key": "D",
+    "text": "`S[i][j] = S[i-1][j] + S[i][j-1] + a[i][j]`"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "Phần góc `S[i-1][j-1]` được cộng hai lần nên phải trừ một lần.",
+  "why_wrong": {
+   "B": "Bỏ sót phần còn lại của hàng i và cột j.",
+   "C": "Phần góc bị cộng ba lần.",
+   "D": "Tính trùng phần góc trên trái."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w02",
+    "pages": [
+     7,
+     8,
+     9
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch02-05",
+  "chapter": "ch02",
+  "topic": "Mảng cộng dồn 2D",
+  "difficulty": "Trung bình",
+  "question_text": "Tổng hình chữ nhật từ `(a, b)` đến `(c, d)` bằng `S[c][d] - S[a-1][d] - S[c][b-1] + X`. `X` là gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "`S[c-1][d-1]`"
+   },
+   {
+    "key": "B",
+    "text": "`a[a][b]`"
+   },
+   {
+    "key": "C",
+    "text": "`S[a-1][b-1]`"
+   },
+   {
+    "key": "D",
+    "text": "`S[a][b]`"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "Vùng này bị trừ hai lần nên phải cộng lại một lần.",
+  "why_wrong": {
+   "A": "Không liên quan tới phần giao của hai vùng bị trừ.",
+   "B": "Cần tổng cả vùng góc, không phải một phần tử.",
+   "D": "Vùng bị trừ hai lần kết thúc ở hàng a − 1, cột b − 1."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w02",
+    "pages": [
+     7,
+     8,
+     9
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch02-06",
+  "chapter": "ch02",
+  "topic": "Mảng cộng dồn 2D",
+  "difficulty": "Trung bình",
+  "question_text": "Ma trận 1000 × 1000 và 10^5 truy vấn tổng hình chữ nhật con. Tổng chi phí khi dùng mảng cộng dồn 2 chiều là khoảng bao nhiêu phép tính?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Khoảng 10^6"
+   },
+   {
+    "key": "B",
+    "text": "Khoảng 10^8"
+   },
+   {
+    "key": "C",
+    "text": "Khoảng 10^5"
+   },
+   {
+    "key": "D",
+    "text": "Khoảng 10^11"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "Dựng bảng O(n·m) = 10^6, cộng O(1) cho mỗi truy vấn trong 10^5 truy vấn.",
+  "why_wrong": {
+   "B": "Là chi phí nếu mỗi truy vấn cộng theo từng hàng (1000 hàng) bằng cộng dồn 1 chiều.",
+   "C": "Chưa tính bước dựng bảng.",
+   "D": "Là chi phí nếu mỗi truy vấn cộng trực tiếp 10^6 ô."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w02",
+    "pages": [
+     7,
+     8,
+     9
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch02-07",
+  "chapter": "ch02",
+  "topic": "Hai con trỏ ngược chiều",
+  "difficulty": "Dễ",
+  "question_text": "Điều kiện nào của mảng `a` là bắt buộc để thuật toán hai con trỏ ngược chiều đếm cặp có `a[i] + a[j] = Q` chạy đúng?",
+  "options": [
+   {
+    "key": "A",
+    "text": "`n` là số chẵn"
+   },
+   {
+    "key": "B",
+    "text": "`Q` lớn hơn mọi phần tử"
+   },
+   {
+    "key": "C",
+    "text": "`a` đã được sắp xếp"
+   },
+   {
+    "key": "D",
+    "text": "Mọi phần tử đều dương"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "Nhờ thứ tự này mới biết nên tăng `i` hay giảm `j` khi tổng khác Q.",
+  "why_wrong": {
+   "A": "Độ dài không ảnh hưởng.",
+   "B": "Q có thể bất kỳ.",
+   "D": "Số âm vẫn được, miễn là mảng đã sắp xếp."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w02",
+    "pages": [
+     10,
+     11,
+     12
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch02-08",
+  "chapter": "ch02",
+  "topic": "Hai con trỏ ngược chiều",
+  "difficulty": "Trung bình",
+  "question_text": "Với `a = [1, 3, 4, 6, 8, 9]`, `Q = 10`, `i = 1`, `j = 6`. Thuật toán slide (tìm thấy thì `i++`, `j--`) cho kết quả bao nhiêu cặp?",
+  "options": [
+   {
+    "key": "A",
+    "text": "3"
+   },
+   {
+    "key": "B",
+    "text": "1"
+   },
+   {
+    "key": "C",
+    "text": "6"
+   },
+   {
+    "key": "D",
+    "text": "2"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "Hai cặp (1, 9) và (4, 6).",
+  "why_wrong": {
+   "A": "3 cần ghép với 7 nhưng 7 không có trong dãy.",
+   "B": "Còn thiếu cặp (4, 6).",
+   "C": "Đó là số phần tử, không phải số cặp."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w02",
+    "pages": [
+     10,
+     11,
+     12
+    ]
+   }
+  ],
+  "checked_by": "compute"
+ },
+ {
+  "id": "q-ttud-quiz-ch02-09",
+  "chapter": "ch02",
+  "topic": "Hai con trỏ ngược chiều",
+  "difficulty": "Trung bình",
+  "question_text": "Nếu `a[i] + a[j] < Q` thì vì sao được phép tăng `i` mà không bỏ sót cặp nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Vì `a[j]` không thuộc cặp nào"
+   },
+   {
+    "key": "B",
+    "text": "Vì `a[i]` ghép với mọi phần tử còn lại đều cho tổng nhỏ hơn Q"
+   },
+   {
+    "key": "C",
+    "text": "Vì mảng không có phần tử trùng nhau"
+   },
+   {
+    "key": "D",
+    "text": "Vì `a[i+1]` chắc chắn ghép được với `a[j]`"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "`a[j]` là phần tử lớn nhất còn xét, nên `a[i]` không thể thuộc cặp nào nữa.",
+  "why_wrong": {
+   "A": "`a[j]` vẫn có thể ghép với phần tử lớn hơn `a[i]`.",
+   "C": "Tính chất này chỉ cần cho bước đếm khi tìm thấy, không giải thích việc tăng `i`.",
+   "D": "Chưa chắc, cần kiểm tra tiếp."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w02",
+    "pages": [
+     10,
+     11,
+     12
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch02-10",
+  "chapter": "ch02",
+  "topic": "Hai con trỏ cùng chiều",
+  "difficulty": "Dễ",
+  "question_text": "Tìm đoạn con dài nhất có tổng ≤ Q bằng cửa sổ trượt cần điều kiện gì của dãy?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Các phần tử không âm"
+   },
+   {
+    "key": "B",
+    "text": "Các phần tử đôi một khác nhau"
+   },
+   {
+    "key": "C",
+    "text": "Q là số dương"
+   },
+   {
+    "key": "D",
+    "text": "Dãy đã sắp xếp"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "Khi đó mở rộng cửa sổ làm tổng không giảm, thu hẹp làm tổng không tăng nên hai con trỏ chỉ đi tới.",
+  "why_wrong": {
+   "B": "Phần tử trùng không ảnh hưởng.",
+   "C": "Q = 0 vẫn chạy đúng.",
+   "D": "Đoạn con phải giữ thứ tự gốc, không cần sắp xếp."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w02",
+    "pages": [
+     13,
+     14
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch02-11",
+  "chapter": "ch02",
+  "topic": "Hai con trỏ cùng chiều",
+  "difficulty": "Trung bình",
+  "question_text": "Đoạn mã sau in ra gì?\n```cpp\nvector<int> a = {2, 1, 3, 1, 1, 4};\nint Q = 5, L = 0, S = 0, res = 0;\nfor (int R = 0; R < (int)a.size(); R++) {\n    S += a[R];\n    while (S > Q) S -= a[L++];\n    res = max(res, R - L + 1);\n}\ncout << res;\n```",
+  "options": [
+   {
+    "key": "A",
+    "text": "5"
+   },
+   {
+    "key": "B",
+    "text": "3"
+   },
+   {
+    "key": "C",
+    "text": "4"
+   },
+   {
+    "key": "D",
+    "text": "2"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "Đoạn [3, 1, 1] hoặc [1, 3, 1] có tổng 5 và dài 3; không có đoạn dài 4 nào có tổng ≤ 5.",
+  "why_wrong": {
+   "A": "Tổng 5 phần tử liên tiếp ít nhất là 8.",
+   "C": "Đoạn dài 4 nhỏ nhất là [1, 3, 1, 1] có tổng 6 > 5.",
+   "D": "Có đoạn dài hơn, ví dụ [3, 1, 1]."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w02",
+    "pages": [
+     13,
+     14
+    ]
+   }
+  ],
+  "checked_by": "run"
+ },
+ {
+  "id": "q-ttud-quiz-ch02-12",
+  "chapter": "ch02",
+  "topic": "Hai con trỏ cùng chiều",
+  "difficulty": "Trung bình",
+  "question_text": "Thuật toán cửa sổ trượt có hai vòng lặp lồng nhau. Vì sao tổng thời gian vẫn là O(n)?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Vì vòng `while` chạy đúng một lần mỗi bước"
+   },
+   {
+    "key": "B",
+    "text": "Vì `R` nhảy cách `L` một hằng số"
+   },
+   {
+    "key": "C",
+    "text": "Vì `L` chỉ tăng, tổng cộng không quá n lần"
+   },
+   {
+    "key": "D",
+    "text": "Vì dãy đã sắp xếp nên thoát sớm"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "Mỗi phần tử vào cửa sổ một lần và ra nhiều nhất một lần, tổng tối đa 2n bước.",
+  "why_wrong": {
+   "A": "Có bước nó chạy nhiều lần, có bước không chạy.",
+   "B": "Độ dài cửa sổ thay đổi, không bị chặn bởi hằng số.",
+   "D": "Thuật toán không yêu cầu dãy đã sắp xếp."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w02",
+    "pages": [
+     13,
+     14
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch02-13",
+  "chapter": "ch02",
+  "topic": "RMQ và Sparse Table",
+  "difficulty": "Dễ",
+  "question_text": "Trong Sparse Table, `M[i][j]` lưu gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Giá trị nhỏ nhất của `i` phần tử đầu"
+   },
+   {
+    "key": "B",
+    "text": "Tổng của đoạn dài `2^i` bắt đầu từ `j`"
+   },
+   {
+    "key": "C",
+    "text": "Chỉ số phần tử nhỏ nhất của đoạn `a[i..j]`"
+   },
+   {
+    "key": "D",
+    "text": "Chỉ số phần tử nhỏ nhất của đoạn dài `2^i` bắt đầu từ `j`"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "Đoạn đó là `a[j .. j + 2^i − 1]`.",
+  "why_wrong": {
+   "A": "Đó là mảng min tiền tố.",
+   "B": "Bài toán RMQ lưu vị trí min, không lưu tổng.",
+   "C": "Như vậy cần O(n²) ô, không phải ý tưởng của Sparse Table."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w03",
+    "pages": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch02-14",
+  "chapter": "ch02",
+  "topic": "RMQ và Sparse Table",
+  "difficulty": "Trung bình",
+  "question_text": "Truy vấn `RMQ(4, 14)` dùng `k = ⌊log2(11)⌋ = 3`. Hai ô nào được so sánh?",
+  "options": [
+   {
+    "key": "A",
+    "text": "`M[3, 4]` và `M[3, 6]`"
+   },
+   {
+    "key": "B",
+    "text": "`M[4, 4]` và `M[4, 14]`"
+   },
+   {
+    "key": "C",
+    "text": "`M[3, 4]` và `M[3, 12]`"
+   },
+   {
+    "key": "D",
+    "text": "`M[3, 4]` và `M[3, 7]`"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "Ô thứ hai bắt đầu ở 14 − 2³ + 1 = 7; hai đoạn [4, 11] và [7, 14] phủ kín đoạn hỏi.",
+  "why_wrong": {
+   "A": "Thiếu +1 trong công thức `j − 2^k + 1`; bỏ sót phần tử 14.",
+   "B": "2⁴ = 16 dài hơn đoạn cần hỏi.",
+   "C": "Đoạn từ 12 dài 8 sẽ vượt ra ngoài chỉ số 14."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w03",
+    "pages": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch02-15",
+  "chapter": "ch02",
+  "topic": "RMQ và Sparse Table",
+  "difficulty": "Trung bình",
+  "question_text": "Hai đoạn dùng trong truy vấn Sparse Table có thể chồng lên nhau. Vì sao kết quả min vẫn đúng?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Vì phần chồng luôn chỉ có một phần tử"
+   },
+   {
+    "key": "B",
+    "text": "Vì hai đoạn thật ra không bao giờ chồng"
+   },
+   {
+    "key": "C",
+    "text": "Vì lấy min hai lần trên cùng một phần tử không đổi kết quả"
+   },
+   {
+    "key": "D",
+    "text": "Vì bảng đã loại phần tử trùng"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "min có tính lũy đẳng: min(x, x) = x.",
+  "why_wrong": {
+   "A": "Phần chồng có thể dài gần bằng cả đoạn.",
+   "B": "Trong RMQ(4, 14), đoạn [7, 11] được phủ hai lần.",
+   "D": "Bảng không loại phần tử nào."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w03",
+    "pages": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch02-16",
+  "chapter": "ch02",
+  "topic": "RMQ và Sparse Table",
+  "difficulty": "Trung bình",
+  "question_text": "Phép toán nào **không** thể truy vấn O(1) bằng cách ghép hai đoạn chồng nhau của Sparse Table?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Giá trị lớn nhất"
+   },
+   {
+    "key": "B",
+    "text": "Tổng"
+   },
+   {
+    "key": "C",
+    "text": "Ước chung lớn nhất"
+   },
+   {
+    "key": "D",
+    "text": "Giá trị nhỏ nhất"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "Phần chồng bị cộng hai lần nên sai; dùng mảng cộng dồn.",
+  "why_wrong": {
+   "A": "max lũy đẳng nên dùng được.",
+   "C": "gcd(x, x) = x nên cũng dùng được.",
+   "D": "min lũy đẳng nên dùng được."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w03",
+    "pages": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch02-17",
+  "chapter": "ch02",
+  "topic": "RMQ và Sparse Table",
+  "difficulty": "Trung bình",
+  "question_text": "Thời gian dựng Sparse Table và thời gian mỗi truy vấn RMQ với mảng N phần tử là bao nhiêu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "O(N log N) và O(1)"
+   },
+   {
+    "key": "B",
+    "text": "O(N²) và O(1)"
+   },
+   {
+    "key": "C",
+    "text": "O(N log N) và O(log N)"
+   },
+   {
+    "key": "D",
+    "text": "O(N) và O(log N)"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "Có khoảng log₂N hàng, mỗi ô tính O(1) từ hàng trước.",
+  "why_wrong": {
+   "B": "Là cách lưu đáp án của mọi đoạn [i, j].",
+   "C": "Truy vấn chỉ so sánh hai ô nên là O(1).",
+   "D": "Đây là chi phí dựng và hỏi của Segment Tree."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w03",
+    "pages": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch02-18",
+  "chapter": "ch02",
+  "topic": "Segment Tree",
+  "difficulty": "Dễ",
+  "question_text": "Trong cây phân đoạn, nút `id` quản lý đoạn `[L, R]` với `L < R`. Hai nút con quản lý những đoạn nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "`[L, m]` và `[m+1, R]` với `m = (L + R) / 2`"
+   },
+   {
+    "key": "B",
+    "text": "`[L, m-1]` và `[m+1, R]`"
+   },
+   {
+    "key": "C",
+    "text": "`[L, m]` và `[m, R]`"
+   },
+   {
+    "key": "D",
+    "text": "`[L+1, m]` và `[m+1, R-1]`"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "Hai đoạn rời nhau và phủ kín [L, R], ứng với nút 2·id và 2·id + 1.",
+  "why_wrong": {
+   "B": "Bỏ sót phần tử m.",
+   "C": "Phần tử m thuộc cả hai con; với đoạn 2 phần tử sẽ đệ quy vô hạn.",
+   "D": "Bỏ sót hai đầu đoạn."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w03",
+    "pages": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch02-19",
+  "chapter": "ch02",
+  "topic": "Segment Tree",
+  "difficulty": "Trung bình",
+  "question_text": "Truy vấn GetMax tại nút quản lý `[L, R]` với đoạn hỏi `[i, j]`. Khi nào được trả ngay giá trị của nút?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Khi hai đoạn có phần chung"
+   },
+   {
+    "key": "B",
+    "text": "Khi `[L, R]` nằm trọn trong `[i, j]`"
+   },
+   {
+    "key": "C",
+    "text": "Khi `[i, j]` nằm trọn trong `[L, R]`"
+   },
+   {
+    "key": "D",
+    "text": "Khi `L = i`"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "Toàn bộ đoạn của nút đều thuộc đoạn hỏi nên max lưu sẵn dùng được luôn.",
+  "why_wrong": {
+   "A": "Phần ngoài đoạn hỏi có thể làm sai kết quả.",
+   "C": "Max của nút có thể nằm ngoài đoạn hỏi, phải đi xuống con.",
+   "D": "Còn phải biết R có vượt quá j hay không."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w03",
+    "pages": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch02-20",
+  "chapter": "ch02",
+  "topic": "Segment Tree",
+  "difficulty": "Trung bình",
+  "question_text": "Truy vấn max trên cây phân đoạn, khi `[L, R]` và `[i, j]` không giao nhau thì nên trả về gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Giá trị của nút đó"
+   },
+   {
+    "key": "B",
+    "text": "0"
+   },
+   {
+    "key": "C",
+    "text": "Một giá trị rất nhỏ (−∞)"
+   },
+   {
+    "key": "D",
+    "text": "−1"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "−∞ là phần tử trung hòa của max nên không ảnh hưởng kết quả.",
+  "why_wrong": {
+   "A": "Đưa phần tử ngoài đoạn hỏi vào kết quả.",
+   "B": "Sai khi mọi phần tử trong đoạn hỏi đều âm.",
+   "D": "Cũng sai khi các phần tử nhỏ hơn −1."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w03",
+    "pages": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch02-21",
+  "chapter": "ch02",
+  "topic": "Segment Tree",
+  "difficulty": "Trung bình",
+  "question_text": "Cây phân đoạn cho mảng `[5, 3, 7, 6, 9, 2, 8, 4]` lưu max, gốc là nút 1. Nút 3 quản lý đoạn `[5, 8]`. Sau khi gán `a[5] = 1`, giá trị của nút 3 là bao nhiêu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "4"
+   },
+   {
+    "key": "B",
+    "text": "7"
+   },
+   {
+    "key": "C",
+    "text": "9"
+   },
+   {
+    "key": "D",
+    "text": "8"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "Đoạn [5, 8] thành 1, 2, 8, 4 nên max là 8.",
+  "why_wrong": {
+   "A": "4 là phần tử cuối, không phải lớn nhất.",
+   "B": "7 thuộc đoạn [1, 4] của nút 2.",
+   "C": "Phần tử 9 đã bị thay bằng 1."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w03",
+    "pages": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   }
+  ],
+  "checked_by": "compute"
+ },
+ {
+  "id": "q-ttud-quiz-ch02-22",
+  "chapter": "ch02",
+  "topic": "Segment Tree",
+  "difficulty": "Trung bình",
+  "question_text": "Vì sao thường khai báo mảng cây phân đoạn với kích thước `4 * N`?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Vì chỉ số nút lớn nhất có thể gần 4N khi N không phải lũy thừa của 2"
+   },
+   {
+    "key": "B",
+    "text": "Vì mỗi nút có 4 con"
+   },
+   {
+    "key": "C",
+    "text": "Vì mỗi nút lưu 4 giá trị"
+   },
+   {
+    "key": "D",
+    "text": "Vì cần 4 bản sao để cập nhật"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "Cây cao ⌈log₂N⌉, chỉ số tối đa nhỏ hơn 2^(⌈log₂N⌉ + 1) < 4N.",
+  "why_wrong": {
+   "B": "Mỗi nút có 2 con.",
+   "C": "Mỗi nút chỉ lưu một giá trị max.",
+   "D": "Cập nhật chỉ sửa tại chỗ."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w03",
+    "pages": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch02-23",
+  "chapter": "ch02",
+  "topic": "Segment Tree",
+  "difficulty": "Trung bình",
+  "question_text": "Mảng 10^5 phần tử, 10^5 thao tác xen kẽ giữa gán một phần tử và hỏi max trên đoạn. Cấu trúc nào phù hợp nhất?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Mảng cộng dồn"
+   },
+   {
+    "key": "B",
+    "text": "Sparse Table"
+   },
+   {
+    "key": "C",
+    "text": "Segment Tree"
+   },
+   {
+    "key": "D",
+    "text": "Duyệt trực tiếp"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "Cả cập nhật và truy vấn đều O(log n).",
+  "why_wrong": {
+   "A": "Không trả lời được max và cập nhật tốn O(n).",
+   "B": "Truy vấn O(1) nhưng mỗi lần gán phải dựng lại O(n log n).",
+   "D": "Mỗi truy vấn O(n), tổng khoảng 10^10."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w03",
+    "pages": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch03-01",
+  "chapter": "ch03",
+  "topic": "Quay lui",
+  "difficulty": "Dễ",
+  "question_text": "Trong hàm `Try(k)`, vì sao phải khôi phục trạng thái sau lời gọi `Try(k + 1)`?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Để tránh lặp vô hạn"
+   },
+   {
+    "key": "B",
+    "text": "Để giá trị thử tiếp theo của `x[k]` bắt đầu từ đúng trạng thái trước đó"
+   },
+   {
+    "key": "C",
+    "text": "Để in được nghiệm"
+   },
+   {
+    "key": "D",
+    "text": "Để giảm độ sâu đệ quy"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "Các biến đánh dấu dùng chung cho mọi nhánh; không hoàn tác thì nhánh sau bị ảnh hưởng bởi nhánh trước.",
+  "why_wrong": {
+   "A": "Vòng lặp trên tập giá trị vẫn hữu hạn; thiếu khôi phục chỉ làm mất nghiệm.",
+   "C": "In nghiệm diễn ra khi `k = n`, trước khi khôi phục.",
+   "D": "Độ sâu do số biến quyết định, không liên quan đến khôi phục."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w04",
+    "pages": [
+     5,
+     6
+    ]
+   },
+   {
+    "source_id": "src-ttud-w05",
+    "pages": [
+     5,
+     6
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch03-02",
+  "chapter": "ch03",
+  "topic": "Quay lui",
+  "difficulty": "Trung bình",
+  "question_text": "Đoạn mã sau in ra gì?\n```cpp\nint n = 4, cnt = 0;\nvector<int> x(n + 1);\nfunction<void(int)> Try = [&](int k) {\n    for (int v = 0; v <= 1; v++) {\n        if (k > 1 && v == 1 && x[k - 1] == 1) continue;\n        x[k] = v;\n        if (k == n) cnt++;\n        else Try(k + 1);\n    }\n};\nTry(1);\ncout << cnt;\n```",
+  "options": [
+   {
+    "key": "A",
+    "text": "5"
+   },
+   {
+    "key": "B",
+    "text": "16"
+   },
+   {
+    "key": "C",
+    "text": "7"
+   },
+   {
+    "key": "D",
+    "text": "8"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "Đếm xâu nhị phân độ dài 4 không có hai số 1 liền nhau: 2, 3, 5, 8.",
+  "why_wrong": {
+   "A": "Là kết quả với n = 3.",
+   "B": "Là tổng số xâu nhị phân khi không có ràng buộc.",
+   "C": "Thiếu một trường hợp; chuỗi đếm là 2, 3, 5, 8."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w04",
+    "pages": [
+     5,
+     6
+    ]
+   },
+   {
+    "source_id": "src-ttud-w05",
+    "pages": [
+     5,
+     6
+    ]
+   }
+  ],
+  "checked_by": "run"
+ },
+ {
+  "id": "q-ttud-quiz-ch03-03",
+  "chapter": "ch03",
+  "topic": "Quay lui",
+  "difficulty": "Trung bình",
+  "question_text": "Liệt kê mọi hoán vị của n phần tử bằng quay lui có số nghiệm và độ sâu đệ quy là bao nhiêu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "2^n nghiệm, độ sâu n"
+   },
+   {
+    "key": "B",
+    "text": "n^n nghiệm, độ sâu n"
+   },
+   {
+    "key": "C",
+    "text": "n! nghiệm, độ sâu n!"
+   },
+   {
+    "key": "D",
+    "text": "n! nghiệm, độ sâu n"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "Mỗi mức chọn một phần tử chưa dùng cho đến khi đủ n phần tử.",
+  "why_wrong": {
+   "A": "Đó là liệt kê tập con (xâu nhị phân).",
+   "B": "Đó là chỉnh hợp lặp, không đánh dấu phần tử đã dùng.",
+   "C": "Độ sâu chỉ bằng số vị trí cần điền."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w04",
+    "pages": [
+     5,
+     6
+    ]
+   },
+   {
+    "source_id": "src-ttud-w05",
+    "pages": [
+     5,
+     6
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch03-04",
+  "chapter": "ch03",
+  "topic": "Nhánh và cận",
+  "difficulty": "Dễ",
+  "question_text": "Bài toán tìm **min**. Nhánh có cận dưới `g` bị cắt khi nào, nếu `fBest` là giá trị tốt nhất đã tìm được?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Khi `g ≥ fBest`"
+   },
+   {
+    "key": "B",
+    "text": "Khi `g` lớn hơn chi phí hiện tại `f`"
+   },
+   {
+    "key": "C",
+    "text": "Khi `g < fBest`"
+   },
+   {
+    "key": "D",
+    "text": "Khi `g > 0`"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "Mọi nghiệm trong nhánh có giá trị ít nhất là g nên không thể tốt hơn kỷ lục.",
+  "why_wrong": {
+   "B": "Cận luôn không nhỏ hơn f; so sánh này không nói gì về kỷ lục.",
+   "C": "Đây là lúc nhánh còn hy vọng, phải đi tiếp.",
+   "D": "Dấu của cận không quyết định việc cắt."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w04",
+    "pages": [
+     7,
+     8
+    ]
+   },
+   {
+    "source_id": "src-ttud-w05",
+    "pages": [
+     7,
+     8
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch03-05",
+  "chapter": "ch03",
+  "topic": "Nhánh và cận",
+  "difficulty": "Trung bình",
+  "question_text": "Điều gì xảy ra nếu \"cận dưới\" dùng để cắt nhánh đôi khi **lớn hơn** chi phí thật của nghiệm tốt nhất trong nhánh?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Thuật toán lặp vô hạn"
+   },
+   {
+    "key": "B",
+    "text": "Có thể cắt mất nghiệm tối ưu"
+   },
+   {
+    "key": "C",
+    "text": "Không ảnh hưởng gì"
+   },
+   {
+    "key": "D",
+    "text": "Thuật toán chạy chậm hơn nhưng vẫn đúng"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "Khi cận bị đánh giá quá cao, nhánh chứa nghiệm tốt nhất có thể bị loại.",
+  "why_wrong": {
+   "A": "Không gian tìm kiếm vẫn hữu hạn.",
+   "C": "Tính đúng đắn phụ thuộc vào việc cận không vượt quá giá trị thật.",
+   "D": "Đó là hậu quả của cận quá thấp (yếu)."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w04",
+    "pages": [
+     7,
+     8
+    ]
+   },
+   {
+    "source_id": "src-ttud-w05",
+    "pages": [
+     7,
+     8
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch03-06",
+  "chapter": "ch03",
+  "topic": "CBUS",
+  "difficulty": "Dễ",
+  "question_text": "Trong bài CBUS với `n` khách, điều kiện để được đi tới điểm trả `v` (`v > n`) là gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "`v` chưa thăm và `v - 1` đã thăm"
+   },
+   {
+    "key": "B",
+    "text": "`v` chưa thăm và xe còn chỗ"
+   },
+   {
+    "key": "C",
+    "text": "`v` chưa thăm và khách `v - n` đã lên xe"
+   },
+   {
+    "key": "D",
+    "text": "`v` chưa thăm và xe đầy"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "Chỉ trả được khách đang ở trên xe.",
+  "why_wrong": {
+   "A": "Không có ràng buộc thứ tự giữa các khách khác nhau.",
+   "B": "Điều kiện còn chỗ áp dụng cho điểm đón (`v ≤ n`).",
+   "D": "Có thể trả khách bất cứ lúc nào."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w04",
+    "pages": [
+     9,
+     10,
+     11,
+     12
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch03-07",
+  "chapter": "ch03",
+  "topic": "CBUS",
+  "difficulty": "Trung bình",
+  "question_text": "Ở bước `k` của CBUS (đã gán `X[k]`, chi phí `f`), cận dưới đúng là gì, với `Cmin` là khoảng cách nhỏ nhất giữa hai điểm khác nhau?",
+  "options": [
+   {
+    "key": "A",
+    "text": "`f + Cmin × k`"
+   },
+   {
+    "key": "B",
+    "text": "`f + Cmin × (2n + 1 − k)`"
+   },
+   {
+    "key": "C",
+    "text": "`f + Cmin × (2n + 1)`"
+   },
+   {
+    "key": "D",
+    "text": "`f + Cmin × (n − k)`"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "Lộ trình có 2n + 1 chặng tính cả chặng quay về; đã đi k chặng nên còn 2n + 1 − k chặng.",
+  "why_wrong": {
+   "A": "k là số chặng đã đi, không phải số chặng còn lại.",
+   "C": "Tính lại cả các chặng đã đi nên cận quá cao, có thể cắt mất nghiệm tối ưu.",
+   "D": "Có 2n điểm đón và trả, không phải n."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w04",
+    "pages": [
+     9,
+     10,
+     11,
+     12
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch03-08",
+  "chapter": "ch03",
+  "topic": "CBUS",
+  "difficulty": "Trung bình",
+  "question_text": "CBUS với `n = 2`, `K = 1`. Có bao nhiêu thứ tự thăm 4 điểm hợp lệ?",
+  "options": [
+   {
+    "key": "A",
+    "text": "24"
+   },
+   {
+    "key": "B",
+    "text": "6"
+   },
+   {
+    "key": "C",
+    "text": "4"
+   },
+   {
+    "key": "D",
+    "text": "2"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "Xe chỉ chở một người nên phải đón rồi trả ngay: 1 3 2 4 hoặc 2 4 1 3.",
+  "why_wrong": {
+   "A": "Là số hoán vị của 4 điểm khi bỏ mọi ràng buộc.",
+   "B": "Là số thứ tự khi K = 2: 4!/(2·2) = 6.",
+   "C": "Đón khách nào trước thì điểm kế tiếp đã bị quyết định, nên chỉ có 2 lựa chọn."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w04",
+    "pages": [
+     9,
+     10,
+     11,
+     12
+    ]
+   }
+  ],
+  "checked_by": "compute"
+ },
+ {
+  "id": "q-ttud-quiz-ch03-09",
+  "chapter": "ch03",
+  "topic": "Cắt vật liệu 2D",
+  "difficulty": "Dễ",
+  "question_text": "Trong bài cắt vật liệu 2D, miếng thứ `k` được thử với những lựa chọn nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Thứ tự cắt các miếng khác"
+   },
+   {
+    "key": "B",
+    "text": "Chỉ tọa độ góc"
+   },
+   {
+    "key": "C",
+    "text": "Hướng xoay (0 hoặc 1) và tọa độ góc `(vx, vy)`"
+   },
+   {
+    "key": "D",
+    "text": "Chỉ hướng xoay"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "Mỗi miếng có hai hướng đặt và mọi vị trí còn nằm trong phôi.",
+  "why_wrong": {
+   "A": "Các miếng được xét theo thứ tự cố định 1..n.",
+   "B": "Bỏ sót trường hợp phải xoay 90 độ mới vừa.",
+   "D": "Không biết đặt ở đâu."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w04",
+    "pages": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch03-10",
+  "chapter": "ch03",
+  "topic": "Cắt vật liệu 2D",
+  "difficulty": "Trung bình",
+  "question_text": "Khi xoay miếng `k` 90 độ (`o[k] = 1`), kích thước dùng để kiểm tra và đánh dấu phải là gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "`wk = h[k]`, `hk = w[k]`"
+   },
+   {
+    "key": "B",
+    "text": "`wk = w[k] / 2`, `hk = h[k] / 2`"
+   },
+   {
+    "key": "C",
+    "text": "`wk = hk = max(w[k], h[k])`"
+   },
+   {
+    "key": "D",
+    "text": "`wk = w[k]`, `hk = h[k]`"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "Hai cạnh đổi vai trò cho nhau; dùng w[k], h[k] ban đầu sẽ đánh dấu sai vùng.",
+  "why_wrong": {
+   "B": "Xoay không làm đổi kích thước.",
+   "C": "Miếng không biến thành hình vuông.",
+   "D": "Đây là hướng chưa xoay."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w04",
+    "pages": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch03-11",
+  "chapter": "ch03",
+  "topic": "CVRP",
+  "difficulty": "Dễ",
+  "question_text": "Trong CVRP, `y[k]` và `x[s]` có ý nghĩa gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "`y[k]` là tải trọng xe `k`, `x[s]` là nhu cầu của `s`"
+   },
+   {
+    "key": "B",
+    "text": "`y[k]` là điểm cuối của xe `k`, `x[s]` là điểm trước `s`"
+   },
+   {
+    "key": "C",
+    "text": "`y[k]` là số điểm của xe `k`, `x[s]` là xe phục vụ `s`"
+   },
+   {
+    "key": "D",
+    "text": "`y[k]` là điểm giao đầu tiên của xe `k`, `x[s]` là điểm kế tiếp của `s`"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "Hai mảng này mô tả đủ lộ trình của mọi xe.",
+  "why_wrong": {
+   "A": "Tải trọng và nhu cầu là `load` và `d`.",
+   "B": "Slide mô hình theo chiều đi tới.",
+   "C": "Cách này chưa cho biết thứ tự thăm."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w05",
+    "pages": [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch03-12",
+  "chapter": "ch03",
+  "topic": "CVRP",
+  "difficulty": "Trung bình",
+  "question_text": "Vì sao khi hai xe đều được dùng, thuật toán chỉ duyệt `y[k] > y[k-1]`?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Vì xe sau phải đi xa hơn xe trước"
+   },
+   {
+    "key": "B",
+    "text": "Vì điểm có chỉ số nhỏ phải giao trước"
+   },
+   {
+    "key": "C",
+    "text": "Vì các xe giống nhau, đổi tên xe không tạo ra phương án mới"
+   },
+   {
+    "key": "D",
+    "text": "Vì xe sau chở nhiều hơn xe trước"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "Bắt điểm đầu tăng dần giúp mỗi phương án chỉ xét một lần (phá đối xứng).",
+  "why_wrong": {
+   "A": "Chỉ số điểm không phải khoảng cách.",
+   "B": "Đề không yêu cầu thứ tự giao.",
+   "D": "Tải trọng các xe như nhau."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w05",
+    "pages": [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch03-13",
+  "chapter": "ch03",
+  "topic": "CVRP",
+  "difficulty": "Trung bình",
+  "question_text": "`N = 3`, `d = [3, 2, 1]`, `Q = 4`, 2 xe. Phân chia nào **không** hợp lệ?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Xe 1 giao điểm 1 và 2, xe 2 giao điểm 3"
+   },
+   {
+    "key": "B",
+    "text": "Xe 1 giao điểm 1, xe 2 giao điểm 2 và 3"
+   },
+   {
+    "key": "C",
+    "text": "Xe 1 giao điểm 3 và 1, xe 2 giao điểm 2"
+   },
+   {
+    "key": "D",
+    "text": "Xe 1 giao điểm 1 và 3, xe 2 giao điểm 2"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "Tổng cầu của điểm 1 và 2 là 3 + 2 = 5, vượt quá Q = 4.",
+  "why_wrong": {
+   "B": "Tổng cầu là 3 và 3, hợp lệ.",
+   "C": "Tổng cầu là 4 và 2, hợp lệ; chỉ khác thứ tự giao.",
+   "D": "Tổng cầu là 4 và 2, đều không quá 4."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w05",
+    "pages": [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch04a-01",
+  "chapter": "ch04a",
+  "topic": "Nguyên lý tham lam",
+  "difficulty": "Dễ",
+  "question_text": "Đặc trưng của thuật toán tham lam là gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Duyệt mọi phương án rồi chọn tốt nhất"
+   },
+   {
+    "key": "B",
+    "text": "Mỗi bước chọn phương án tốt nhất trước mắt và không xét lại"
+   },
+   {
+    "key": "C",
+    "text": "Lưu lời giải bài toán con để dùng lại"
+   },
+   {
+    "key": "D",
+    "text": "Chia bài toán thành các phần độc lập rồi ghép"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "Nhờ vậy thuật toán đơn giản và nhanh, nhưng phải chứng minh mới biết có tối ưu hay không.",
+  "why_wrong": {
+   "A": "Đó là vét cạn.",
+   "C": "Đó là quy hoạch động.",
+   "D": "Đó là chia để trị."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w06",
+    "pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch04a-02",
+  "chapter": "ch04a",
+  "topic": "Nguyên lý tham lam",
+  "difficulty": "Trung bình",
+  "question_text": "\"Lập luận biến đổi\" (exchange argument) chứng minh tham lam tối ưu bằng cách nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Biến đổi dần một lời giải tối ưu thành lời giải tham lam mà không làm nó xấu đi"
+   },
+   {
+    "key": "B",
+    "text": "Chứng minh số phương án là hữu hạn"
+   },
+   {
+    "key": "C",
+    "text": "So sánh độ phức tạp với quy hoạch động"
+   },
+   {
+    "key": "D",
+    "text": "Chạy thử trên nhiều bộ dữ liệu ngẫu nhiên"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "Suy ra lời giải tham lam cũng tốt bằng lời giải tối ưu.",
+  "why_wrong": {
+   "B": "Hữu hạn không kéo theo tham lam đúng.",
+   "C": "Tốc độ không nói lên tính tối ưu.",
+   "D": "Kiểm thử chỉ tìm được phản ví dụ, không chứng minh được."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w06",
+    "pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch04a-03",
+  "chapter": "ch04a",
+  "topic": "Đổi tiền tham lam",
+  "difficulty": "Dễ",
+  "question_text": "Với mệnh giá `{1, 5, 10, 25, 100}`, thuật toán Người Thu Ngân đổi 289 cần bao nhiêu đồng?",
+  "options": [
+   {
+    "key": "A",
+    "text": "8"
+   },
+   {
+    "key": "B",
+    "text": "11"
+   },
+   {
+    "key": "C",
+    "text": "9"
+   },
+   {
+    "key": "D",
+    "text": "10"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "289 = 2×100 + 3×25 + 1×10 + 4×1, tổng 2 + 3 + 1 + 4 = 10 đồng.",
+  "why_wrong": {
+   "A": "Tổng giá trị sẽ không đủ 289.",
+   "B": "Dùng thừa đồng, ví dụ đổi 10 thành hai đồng 5.",
+   "C": "Còn thiếu một đồng; bốn đồng 1 là bắt buộc để có phần dư 4."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w06",
+    "pages": [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   }
+  ],
+  "checked_by": "compute"
+ },
+ {
+  "id": "q-ttud-quiz-ch04a-04",
+  "chapter": "ch04a",
+  "topic": "Đổi tiền tham lam",
+  "difficulty": "Trung bình",
+  "question_text": "Bộ mệnh giá `{1, 5, 7}` và số tiền 10. Tham lam và tối ưu lần lượt dùng bao nhiêu đồng?",
+  "options": [
+   {
+    "key": "A",
+    "text": "3 và 2"
+   },
+   {
+    "key": "B",
+    "text": "4 và 2"
+   },
+   {
+    "key": "C",
+    "text": "2 và 2"
+   },
+   {
+    "key": "D",
+    "text": "4 và 3"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "Tham lam: 7 + 1 + 1 + 1; tối ưu: 5 + 5.",
+  "why_wrong": {
+   "A": "Sau đồng 7 còn 3, phải dùng ba đồng 1.",
+   "C": "Tham lam lấy đồng 7 trước nên không ra 5 + 5.",
+   "D": "Có cách chỉ cần 2 đồng."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w06",
+    "pages": [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch04a-05",
+  "chapter": "ch04a",
+  "topic": "Đổi tiền tham lam",
+  "difficulty": "Trung bình",
+  "question_text": "Với mệnh giá `{7, 8, 9}`, tham lam đổi 15 gặp vấn đề gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Dùng 3 đồng"
+   },
+   {
+    "key": "B",
+    "text": "Lặp vô hạn"
+   },
+   {
+    "key": "C",
+    "text": "Bị kẹt: lấy 9, còn 6 không đổi được, dù 15 = 7 + 8"
+   },
+   {
+    "key": "D",
+    "text": "Cho kết quả tối ưu 2 đồng"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "Bộ mệnh giá không có đồng 1 nên tham lam có thể không tìm ra lời giải nào.",
+  "why_wrong": {
+   "A": "Không có cách đổi 15 bằng ba đồng trong bộ này vì 3 × 7 = 21 > 15.",
+   "B": "Khi không còn đồng nào vừa, thuật toán dừng và báo không đổi được.",
+   "D": "Tham lam lấy 9 trước nên bỏ lỡ 7 + 8."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w06",
+    "pages": [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch04a-06",
+  "chapter": "ch04a",
+  "topic": "Cái túi tham lam",
+  "difficulty": "Dễ",
+  "question_text": "`Greedy3` cho bài toán cái túi sắp xếp đồ vật theo tiêu chí nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Tỉ số giá trị trên trọng lượng `C/W` giảm dần"
+   },
+   {
+    "key": "B",
+    "text": "Trọng lượng `W` tăng dần"
+   },
+   {
+    "key": "C",
+    "text": "Giá trị `C` giảm dần"
+   },
+   {
+    "key": "D",
+    "text": "Trọng lượng `W` giảm dần"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "Ưu tiên vật \"đáng giá\" nhất trên mỗi đơn vị trọng lượng.",
+  "why_wrong": {
+   "B": "Đây là Greedy2.",
+   "C": "Đây là Greedy1.",
+   "D": "Không phải tiêu chí nào trong ba chiến lược của slide."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w06",
+    "pages": [
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch04a-07",
+  "chapter": "ch04a",
+  "topic": "Cái túi tham lam",
+  "difficulty": "Trung bình",
+  "question_text": "Túi có `b = 10`; ba vật `(W, C)`: `(6, 13)`, `(5, 10)`, `(5, 9)`. `Greedy3` và tối ưu lần lượt đạt giá trị bao nhiêu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "19 và 19"
+   },
+   {
+    "key": "B",
+    "text": "10 và 19"
+   },
+   {
+    "key": "C",
+    "text": "13 và 19"
+   },
+   {
+    "key": "D",
+    "text": "13 và 23"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "Tỉ số 2.17, 2, 1.8: Greedy3 lấy vật 1 rồi không còn chỗ; tối ưu lấy vật 2 và 3 được 19.",
+  "why_wrong": {
+   "A": "Greedy3 lấy vật 1 trước vì tỉ số cao nhất.",
+   "B": "Vật có tỉ số cao nhất là vật 1, không phải vật 2.",
+   "D": "Vật 1 và 2 nặng 11, vượt quá túi."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w06",
+    "pages": [
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch04a-08",
+  "chapter": "ch04a",
+  "topic": "Cái túi tham lam",
+  "difficulty": "Trung bình",
+  "question_text": "Slide nêu gì về chất lượng của `Greedy4` (lấy kết quả tốt nhất trong ba chiến lược)?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Luôn đạt đúng giá trị tối ưu"
+   },
+   {
+    "key": "B",
+    "text": "Luôn đạt ít nhất một nửa giá trị tối ưu"
+   },
+   {
+    "key": "C",
+    "text": "Không có bảo đảm nào"
+   },
+   {
+    "key": "D",
+    "text": "Luôn đạt ít nhất 90% giá trị tối ưu"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "Định lý ở s29: tổng giá trị ≥ ½ OPT (khi mọi vật đều vừa túi).",
+  "why_wrong": {
+   "A": "s30 đưa phản ví dụ, cái túi 0/1 không giải được bằng tham lam.",
+   "C": "Có bảo đảm tỉ lệ ½.",
+   "D": "Không có kết quả như vậy."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w06",
+    "pages": [
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch04a-09",
+  "chapter": "ch04a",
+  "topic": "Chọn công việc không giao nhau",
+  "difficulty": "Dễ",
+  "question_text": "Chiến lược tham lam nào cho kết quả tối ưu với bài toán chọn nhiều công việc không giao nhau nhất?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Ngắn hơn xét trước"
+   },
+   {
+    "key": "B",
+    "text": "Bắt đầu sớm xét trước"
+   },
+   {
+    "key": "C",
+    "text": "Ít mâu thuẫn hơn xét trước"
+   },
+   {
+    "key": "D",
+    "text": "Kết thúc sớm xét trước"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "Chừa lại nhiều thời gian nhất cho các việc còn lại; chứng minh bằng lập luận biến đổi.",
+  "why_wrong": {
+   "A": "Một việc ngắn có thể chen giữa và làm hỏng hai việc dài.",
+   "B": "Một việc bắt đầu sớm nhưng rất dài có thể chặn mọi việc khác.",
+   "C": "Slide s34 có phản ví dụ chỉ chọn được 3 thay vì 4."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w06",
+    "pages": [
+     32,
+     33,
+     34,
+     35,
+     36,
+     37
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch04a-10",
+  "chapter": "ch04a",
+  "topic": "Chọn công việc không giao nhau",
+  "difficulty": "Trung bình",
+  "question_text": "Các công việc `[1,4], [3,5], [0,6], [5,7], [3,8], [5,9], [6,10], [8,11]` (chạm đầu mút được phép). Chọn được nhiều nhất bao nhiêu việc?",
+  "options": [
+   {
+    "key": "A",
+    "text": "4"
+   },
+   {
+    "key": "B",
+    "text": "5"
+   },
+   {
+    "key": "C",
+    "text": "3"
+   },
+   {
+    "key": "D",
+    "text": "2"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "Chọn [1,4], [5,7], [8,11] theo thứ tự kết thúc sớm.",
+  "why_wrong": {
+   "A": "Không có bốn việc nào đôi một không giao nhau.",
+   "B": "Nhiều việc chồng lên nhau trong khoảng 3 đến 8.",
+   "D": "Có thể thêm [8,11] sau [5,7]."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w06",
+    "pages": [
+     32,
+     33,
+     34,
+     35,
+     36,
+     37
+    ]
+   }
+  ],
+  "checked_by": "compute"
+ },
+ {
+  "id": "q-ttud-quiz-ch04a-11",
+  "chapter": "ch04a",
+  "topic": "Chọn công việc không giao nhau",
+  "difficulty": "Trung bình",
+  "question_text": "Độ phức tạp của thuật toán \"kết thúc sớm xét trước\" với n công việc là gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "O(2^n)"
+   },
+   {
+    "key": "B",
+    "text": "O(n)"
+   },
+   {
+    "key": "C",
+    "text": "O(n²)"
+   },
+   {
+    "key": "D",
+    "text": "O(n log n)"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "Chủ yếu do sắp xếp; bước duyệt chỉ cần so với thời điểm kết thúc của việc chọn cuối cùng, O(n).",
+  "why_wrong": {
+   "A": "Là chi phí vét cạn mọi tập con.",
+   "B": "Còn bước sắp xếp nếu dữ liệu chưa có thứ tự.",
+   "C": "Chỉ khi so mỗi việc với toàn bộ các việc đã chọn; điều này không cần thiết."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w06",
+    "pages": [
+     32,
+     33,
+     34,
+     35,
+     36,
+     37
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch04b-01",
+  "chapter": "ch04b",
+  "topic": "Chia để trị và định lý thợ",
+  "difficulty": "Dễ",
+  "question_text": "Ba bước của mô hình chia để trị theo thứ tự là gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Chia bài toán, trị bài toán con, kết hợp kết quả"
+   },
+   {
+    "key": "B",
+    "text": "Sắp xếp, tìm kiếm, in kết quả"
+   },
+   {
+    "key": "C",
+    "text": "Kết hợp, chia, trị"
+   },
+   {
+    "key": "D",
+    "text": "Thử, kiểm tra, quay lui"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "Đây là mô hình chung ở s5.",
+  "why_wrong": {
+   "B": "Không phải mô hình tổng quát.",
+   "C": "Không thể kết hợp khi chưa có kết quả con.",
+   "D": "Đó là thuật toán quay lui."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w07",
+    "pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch04b-02",
+  "chapter": "ch04b",
+  "topic": "Chia để trị và định lý thợ",
+  "difficulty": "Trung bình",
+  "question_text": "`T(n) = 2T(n/2) + O(n)` có nghiệm nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "O(n²)"
+   },
+   {
+    "key": "B",
+    "text": "O(n log n)"
+   },
+   {
+    "key": "C",
+    "text": "O(n)"
+   },
+   {
+    "key": "D",
+    "text": "O(log n)"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "a = 2, b = 2, k = 1: a = b^k nên T(n) = O(n^k log n). Đây là công thức của Merge Sort.",
+  "why_wrong": {
+   "A": "Cần phần đệ quy hoặc kết hợp lớn hơn, ví dụ 4T(n/2) + O(n).",
+   "C": "Xảy ra khi phần kết hợp chỉ tốn O(1): T(n) = 2T(n/2) + O(1).",
+   "D": "Ứng với T(n) = T(n/2) + O(1)."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w07",
+    "pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch04b-03",
+  "chapter": "ch04b",
+  "topic": "Chia để trị và định lý thợ",
+  "difficulty": "Trung bình",
+  "question_text": "`T(n) = 4T(n/2) + O(n)` có nghiệm nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "O(n log n)"
+   },
+   {
+    "key": "B",
+    "text": "O(n²)"
+   },
+   {
+    "key": "C",
+    "text": "O(n² log n)"
+   },
+   {
+    "key": "D",
+    "text": "O(n)"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "a = 4 > b^k = 2 nên T(n) = O(n^(log₂4)) = O(n²).",
+  "why_wrong": {
+   "A": "Đúng khi a = b^k, ở đây 4 ≠ 2.",
+   "C": "Hệ số log chỉ xuất hiện khi a = b^k, ví dụ 4T(n/2) + O(n²).",
+   "D": "Đúng khi a < b^k."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w07",
+    "pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch04b-04",
+  "chapter": "ch04b",
+  "topic": "Merge Sort",
+  "difficulty": "Dễ",
+  "question_text": "Trộn hai dãy đã sắp xếp có độ dài `p` và `q` mất bao lâu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "O(p × q)"
+   },
+   {
+    "key": "B",
+    "text": "O(log(p + q))"
+   },
+   {
+    "key": "C",
+    "text": "O((p + q) log(p + q))"
+   },
+   {
+    "key": "D",
+    "text": "O(p + q)"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "Mỗi bước đưa một phần tử vào dãy kết quả.",
+  "why_wrong": {
+   "A": "Không cần so mọi cặp vì hai dãy đã sắp xếp.",
+   "B": "Phải chép tất cả phần tử.",
+   "C": "Là chi phí sắp xếp lại từ đầu, không tận dụng thứ tự sẵn có."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w07",
+    "pages": [
+     12,
+     13,
+     14,
+     15
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch04b-05",
+  "chapter": "ch04b",
+  "topic": "Merge Sort",
+  "difficulty": "Trung bình",
+  "question_text": "Khi trộn nửa trái `[2, 6, 9]` với nửa phải `[1, 5, 7]`, có bao nhiêu cặp nghịch thế giữa hai nửa?",
+  "options": [
+   {
+    "key": "A",
+    "text": "3"
+   },
+   {
+    "key": "B",
+    "text": "5"
+   },
+   {
+    "key": "C",
+    "text": "6"
+   },
+   {
+    "key": "D",
+    "text": "9"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "Phần tử 1 nhỏ hơn cả 3 phần tử trái, 5 nhỏ hơn 6 và 9, 7 nhỏ hơn 9: 3 + 2 + 1 = 6.",
+  "why_wrong": {
+   "A": "Mới tính các cặp với phần tử 1.",
+   "B": "Bỏ sót cặp (9, 7).",
+   "D": "Là tổng số cặp, có cặp không phải nghịch thế như (2, 5)."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w07",
+    "pages": [
+     12,
+     13,
+     14,
+     15
+    ]
+   }
+  ],
+  "checked_by": "compute"
+ },
+ {
+  "id": "q-ttud-quiz-ch04b-06",
+  "chapter": "ch04b",
+  "topic": "Merge Sort",
+  "difficulty": "Trung bình",
+  "question_text": "Trong hàm trộn, dùng `if (A[i] <= A[j])` thay vì `<` có tác dụng gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Giữ tính ổn định: phần tử bằng nhau ở nửa trái được lấy trước"
+   },
+   {
+    "key": "B",
+    "text": "Làm thuật toán nhanh hơn"
+   },
+   {
+    "key": "C",
+    "text": "Tránh vượt chỉ số mảng"
+   },
+   {
+    "key": "D",
+    "text": "Cho phép sắp xếp giảm dần"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "Thứ tự ban đầu của các phần tử bằng nhau không đổi.",
+  "why_wrong": {
+   "B": "Số bước trộn như nhau.",
+   "C": "Biên được kiểm tra bằng điều kiện của vòng lặp.",
+   "D": "Muốn giảm dần phải đảo chiều so sánh."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w07",
+    "pages": [
+     12,
+     13,
+     14,
+     15
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch04b-07",
+  "chapter": "ch04b",
+  "topic": "Đoạn con tổng lớn nhất (chia để trị)",
+  "difficulty": "Dễ",
+  "question_text": "Đoạn con tổng lớn nhất đi qua điểm giữa `m` được tính thế nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Tổng toàn bộ dãy"
+   },
+   {
+    "key": "B",
+    "text": "Giá trị lớn hơn trong hai kết quả đệ quy"
+   },
+   {
+    "key": "C",
+    "text": "Tổng lớn nhất của đoạn kết thúc tại `m` cộng tổng lớn nhất của đoạn bắt đầu tại `m + 1`"
+   },
+   {
+    "key": "D",
+    "text": "Tổng của hai kết quả đệ quy trái và phải"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "Hai phần độc lập nên tối ưu riêng rồi cộng lại, tổng O(n).",
+  "why_wrong": {
+   "A": "Dãy có số âm nên đoạn tốt nhất không nhất thiết là cả dãy.",
+   "B": "Bỏ sót đoạn vắt qua điểm giữa.",
+   "D": "Hai đoạn tối ưu đó có thể không liền nhau."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w07",
+    "pages": [
+     16,
+     17,
+     18,
+     19
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch04b-08",
+  "chapter": "ch04b",
+  "topic": "Đoạn con tổng lớn nhất (chia để trị)",
+  "difficulty": "Trung bình",
+  "question_text": "Dãy `[4, -5, 3, 2 | -1, 6, -8, 1]` chia ở giữa. Tổng lớn nhất của đoạn đi qua điểm giữa là bao nhiêu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "10"
+   },
+   {
+    "key": "B",
+    "text": "5"
+   },
+   {
+    "key": "C",
+    "text": "9"
+   },
+   {
+    "key": "D",
+    "text": "11"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "Bên trái tốt nhất 3 + 2 = 5, bên phải tốt nhất −1 + 6 = 5.",
+  "why_wrong": {
+   "B": "Mới là tổng của một bên.",
+   "C": "Lấy cả 4 và −5 làm tổng bên trái giảm còn 4.",
+   "D": "Không thể bỏ −1 vì đoạn phải liên tiếp."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w07",
+    "pages": [
+     16,
+     17,
+     18,
+     19
+    ]
+   }
+  ],
+  "checked_by": "compute"
+ },
+ {
+  "id": "q-ttud-quiz-ch04b-09",
+  "chapter": "ch04b",
+  "topic": "Tìm kiếm nhị phân",
+  "difficulty": "Dễ",
+  "question_text": "Điều kiện để tìm kiếm nhị phân trên câu trả lời dùng được là gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Dãy đầu vào đã sắp xếp"
+   },
+   {
+    "key": "B",
+    "text": "Chỉ có một nghiệm duy nhất"
+   },
+   {
+    "key": "C",
+    "text": "Miền tìm kiếm là số nguyên"
+   },
+   {
+    "key": "D",
+    "text": "Vị từ `P(x)` đơn điệu: chỉ đổi giá trị đúng/sai một lần"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "Nhờ vậy mỗi lần thử loại được một nửa khoảng.",
+  "why_wrong": {
+   "A": "Chỉ cần vị từ đơn điệu, dữ liệu gốc không cần có thứ tự.",
+   "B": "Có thể có nhiều giá trị thỏa mãn, ta tìm giá trị biên.",
+   "C": "Áp dụng được cả với số thực."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w07",
+    "pages": [
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch04b-10",
+  "chapter": "ch04b",
+  "topic": "Tìm kiếm nhị phân",
+  "difficulty": "Trung bình",
+  "question_text": "Tìm `x` **lớn nhất** thỏa mãn `P(x)` (dạng T…TF…F) bằng `if (P(mid)) lo = mid; else hi = mid - 1;`. Phải tính `mid` thế nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "`mid = hi`"
+   },
+   {
+    "key": "B",
+    "text": "`mid = lo + (hi - lo + 1) / 2`"
+   },
+   {
+    "key": "C",
+    "text": "`mid = (hi - lo) / 2`"
+   },
+   {
+    "key": "D",
+    "text": "`mid = lo + (hi - lo) / 2`"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "Làm tròn lên; nếu làm tròn xuống thì khi `hi = lo + 1`, `mid = lo` và khoảng không thu hẹp.",
+  "why_wrong": {
+   "A": "Mỗi bước chỉ giảm 1, thành tìm tuần tự.",
+   "C": "Quên cộng lo nên mid có thể nằm ngoài khoảng.",
+   "D": "Gây lặp vô hạn khi còn hai phần tử và P(lo) đúng."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w07",
+    "pages": [
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch04b-11",
+  "chapter": "ch04b",
+  "topic": "Tìm kiếm nhị phân",
+  "difficulty": "Trung bình",
+  "question_text": "Đoạn mã sau in ra gì?\n```cpp\nvector<int> a = {1, 3, 3, 3, 5, 8};\nint lo = 0, hi = 6;\nwhile (lo < hi) {\n    int mid = (lo + hi) / 2;\n    if (a[mid] >= 3) hi = mid;\n    else lo = mid + 1;\n}\ncout << lo;\n```",
+  "options": [
+   {
+    "key": "A",
+    "text": "1"
+   },
+   {
+    "key": "B",
+    "text": "2"
+   },
+   {
+    "key": "C",
+    "text": "4"
+   },
+   {
+    "key": "D",
+    "text": "3"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "Tìm vị trí đầu tiên có giá trị ≥ 3, chính là chỉ số 1.",
+  "why_wrong": {
+   "B": "mid có thể rơi vào 2 nhưng thuật toán còn thu hẹp tiếp về bên trái.",
+   "C": "Là vị trí đầu tiên có giá trị lớn hơn 3.",
+   "D": "Là vị trí cuối cùng của giá trị 3."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w07",
+    "pages": [
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30
+    ]
+   }
+  ],
+  "checked_by": "run"
+ },
+ {
+  "id": "q-ttud-quiz-ch04b-12",
+  "chapter": "ch04b",
+  "topic": "Tìm kiếm nhị phân",
+  "difficulty": "Trung bình",
+  "question_text": "Tìm nghiệm thực trên đoạn dài 1000 với sai số 10^−6 bằng chia đôi cần khoảng bao nhiêu bước?",
+  "options": [
+   {
+    "key": "A",
+    "text": "10^9"
+   },
+   {
+    "key": "B",
+    "text": "1000"
+   },
+   {
+    "key": "C",
+    "text": "30"
+   },
+   {
+    "key": "D",
+    "text": "10"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "log₂(1000 / 10⁻⁶) = log₂(10⁹) ≈ 29.9.",
+  "why_wrong": {
+   "A": "Là số bước nếu duyệt tuần tự với bước 10⁻⁶.",
+   "B": "Độ dài giảm một nửa mỗi bước nên cần ít hơn nhiều.",
+   "D": "log₂(1000) ≈ 10 mới chỉ thu đoạn về độ dài 1."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w07",
+    "pages": [
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30
+    ]
+   }
+  ],
+  "checked_by": "compute"
+ },
+ {
+  "id": "q-ttud-quiz-ch04b-13",
+  "chapter": "ch04b",
+  "topic": "Lũy thừa nhị phân",
+  "difficulty": "Dễ",
+  "question_text": "Vì sao `return Pow(x, n/2) * Pow(x, n/2);` không nhanh hơn vòng lặp thông thường?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Vì độ sâu đệ quy là n"
+   },
+   {
+    "key": "B",
+    "text": "Vì n/2 bị làm tròn"
+   },
+   {
+    "key": "C",
+    "text": "Vì phép nhân tốn O(n)"
+   },
+   {
+    "key": "D",
+    "text": "Vì gọi đệ quy hai lần nên T(n) = 2T(n/2) + O(1) = O(n)"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "Phải lưu kết quả vào biến rồi bình phương để chỉ gọi một lần.",
+  "why_wrong": {
+   "A": "Độ sâu chỉ là log₂n; vấn đề là số lời gọi.",
+   "B": "Làm tròn ảnh hưởng tính đúng khi n lẻ, không ảnh hưởng độ phức tạp.",
+   "C": "Phép nhân số nguyên thường là O(1)."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w07",
+    "pages": [
+     33,
+     34,
+     35,
+     36,
+     37
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch04b-14",
+  "chapter": "ch04b",
+  "topic": "Lũy thừa nhị phân",
+  "difficulty": "Trung bình",
+  "question_text": "Đoạn mã sau in ra gì?\n```cpp\nint calls = 0;\nfunction<long long(long long, int)> Pow = [&](long long x, int n) -> long long {\n    calls++;\n    if (n == 0) return 1;\n    long long t = Pow(x, n / 2);\n    return n % 2 ? t * t * x : t * t;\n};\nlong long r = Pow(3, 5);\ncout << r << ' ' << calls;\n```",
+  "options": [
+   {
+    "key": "A",
+    "text": "243 3"
+   },
+   {
+    "key": "B",
+    "text": "243 4"
+   },
+   {
+    "key": "C",
+    "text": "81 4"
+   },
+   {
+    "key": "D",
+    "text": "243 5"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "Các lời gọi với n = 5, 2, 1, 0; 3⁵ = 243.",
+  "why_wrong": {
+   "A": "Còn thiếu lời gọi ở trường hợp cơ sở n = 0.",
+   "C": "Quên nhân thêm x khi n lẻ.",
+   "D": "Số lời gọi là ⌊log₂5⌋ + 2 = 4, không phải n."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w07",
+    "pages": [
+     33,
+     34,
+     35,
+     36,
+     37
+    ]
+   }
+  ],
+  "checked_by": "run"
+ },
+ {
+  "id": "q-ttud-quiz-ch04b-15",
+  "chapter": "ch04b",
+  "topic": "Lũy thừa nhị phân",
+  "difficulty": "Trung bình",
+  "question_text": "Tính số Fibonacci thứ `n = 10^18` theo modulo nên dùng cách nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Quy hoạch động với mảng n phần tử"
+   },
+   {
+    "key": "B",
+    "text": "Vòng lặp cộng dồn hai biến"
+   },
+   {
+    "key": "C",
+    "text": "Đệ quy trực tiếp"
+   },
+   {
+    "key": "D",
+    "text": "Lũy thừa nhị phân trên ma trận 2 × 2"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "Chỉ cần khoảng 60 bước nhân ma trận.",
+  "why_wrong": {
+   "A": "10¹⁸ ô nhớ và bước tính là không thể.",
+   "B": "Vẫn cần 10¹⁸ bước.",
+   "C": "Số lời gọi tăng theo hàm mũ của n."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w07",
+    "pages": [
+     33,
+     34,
+     35,
+     36,
+     37
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch04b-16",
+  "chapter": "ch04b",
+  "topic": "Xâu Fibonacci",
+  "difficulty": "Trung bình",
+  "question_text": "Với `G(1) = A`, `G(2) = B`, `G(n) = G(n-2) + G(n-1)`, xâu `G(6)` là gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "BABAB"
+   },
+   {
+    "key": "B",
+    "text": "ABBABBAB"
+   },
+   {
+    "key": "C",
+    "text": "BABABBAB"
+   },
+   {
+    "key": "D",
+    "text": "ABBAB"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "G(3) = AB, G(4) = BAB, G(5) = ABBAB, G(6) = G(4) + G(5) = BAB + ABBAB.",
+  "why_wrong": {
+   "A": "Độ dài phải là 8, không phải 5.",
+   "B": "Ghép ngược thứ tự thành G(5) + G(4).",
+   "D": "Là G(5)."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w07",
+    "pages": [
+     38,
+     39,
+     40,
+     41
+    ]
+   }
+  ],
+  "checked_by": "compute"
+ },
+ {
+  "id": "q-ttud-quiz-ch04b-17",
+  "chapter": "ch04b",
+  "topic": "Xâu Fibonacci",
+  "difficulty": "Trung bình",
+  "question_text": "Muốn tìm ký tự thứ `i` của `G(n)` khi `i > |G(n-2)|` thì đệ quy tới đâu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Ký tự thứ `i - |G(n-2)|` của `G(n-1)`"
+   },
+   {
+    "key": "B",
+    "text": "Ký tự thứ `i` của `G(n-2)`"
+   },
+   {
+    "key": "C",
+    "text": "Ký tự thứ `i - |G(n-1)|` của `G(n-2)`"
+   },
+   {
+    "key": "D",
+    "text": "Ký tự thứ `i` của `G(n-1)`"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "G(n-2) đứng trước, bỏ qua phần này rồi tìm trong G(n-1).",
+  "why_wrong": {
+   "B": "Đó là trường hợp i ≤ |G(n-2)|.",
+   "C": "Đúng nếu định nghĩa ghép theo thứ tự G(n-1) + G(n-2).",
+   "D": "Quên trừ độ dài phần đứng trước."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w07",
+    "pages": [
+     38,
+     39,
+     40,
+     41
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch04c-01",
+  "chapter": "ch04c",
+  "topic": "Nguyên lý quy hoạch động",
+  "difficulty": "Dễ",
+  "question_text": "Khi nào quy hoạch động có lợi hơn đệ quy thông thường?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Khi dữ liệu đầu vào đã sắp xếp"
+   },
+   {
+    "key": "B",
+    "text": "Khi các bài toán con lặp lại nhiều lần"
+   },
+   {
+    "key": "C",
+    "text": "Khi bài toán không có công thức truy hồi"
+   },
+   {
+    "key": "D",
+    "text": "Khi các bài toán con độc lập, không trùng nhau"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "Lưu kết quả giúp mỗi bài toán con chỉ tính một lần.",
+  "why_wrong": {
+   "A": "Không liên quan.",
+   "C": "Quy hoạch động cần công thức truy hồi.",
+   "D": "Lúc đó chia để trị là đủ, lưu lại không giúp gì."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w08-09",
+    "pages": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch04c-02",
+  "chapter": "ch04c",
+  "topic": "Nguyên lý quy hoạch động",
+  "difficulty": "Trung bình",
+  "question_text": "Hàm đệ quy có nhớ dùng `mem` khởi tạo bằng −1. Điều kiện đúng để dùng lại kết quả đã lưu là gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "`if (mem[n] == 0) return 0;`"
+   },
+   {
+    "key": "B",
+    "text": "`if (mem[n] != -1) return mem[n];`"
+   },
+   {
+    "key": "C",
+    "text": "`if (mem[n] == -1) return mem[n];`"
+   },
+   {
+    "key": "D",
+    "text": "`if (n != -1) return mem[n];`"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "Khác −1 nghĩa là đã tính. Slide s17, s32, s39 viết nhầm thành `== -1`.",
+  "why_wrong": {
+   "A": "Ô chưa tính có giá trị −1, không phải 0.",
+   "C": "Trả ngay −1 khi chưa tính, kết quả sai.",
+   "D": "n luôn khác −1 nên trả về ô chưa tính."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w08-09",
+    "pages": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch04c-03",
+  "chapter": "ch04c",
+  "topic": "Nguyên lý quy hoạch động",
+  "difficulty": "Trung bình",
+  "question_text": "Đoạn mã sau in ra gì?\n```cpp\nint calls = 0;\nfunction<int(int)> F = [&](int n) -> int {\n    calls++;\n    if (n <= 2) return 1;\n    return F(n - 1) + F(n - 2);\n};\nint r = F(6);\ncout << r << ' ' << calls;\n```",
+  "options": [
+   {
+    "key": "A",
+    "text": "8 6"
+   },
+   {
+    "key": "B",
+    "text": "5 9"
+   },
+   {
+    "key": "C",
+    "text": "8 9"
+   },
+   {
+    "key": "D",
+    "text": "8 15"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "F(6) = 8; số lời gọi khi không có nhớ là 2·F(6) − 1 = 15.",
+  "why_wrong": {
+   "A": "Chỉ có thể ít lời gọi như vậy khi lưu kết quả hoặc dùng vòng lặp.",
+   "B": "F(6) là 8, còn 5 là F(5).",
+   "C": "Là số lời gọi 2n − 3 = 9 khi có nhớ."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w08-09",
+    "pages": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   }
+  ],
+  "checked_by": "run"
+ },
+ {
+  "id": "q-ttud-quiz-ch04c-04",
+  "chapter": "ch04c",
+  "topic": "Đoạn con tổng lớn nhất (Kadane)",
+  "difficulty": "Dễ",
+  "question_text": "`MaxSum(i)` là tổng lớn nhất của đoạn con **kết thúc tại** `i`. Công thức truy hồi là gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "`max(a[i], a[i] + MaxSum(i-1))`"
+   },
+   {
+    "key": "B",
+    "text": "`max(MaxSum(i-1), a[i] + MaxSum(i-1))`"
+   },
+   {
+    "key": "C",
+    "text": "`max(0, a[i])`"
+   },
+   {
+    "key": "D",
+    "text": "`a[i] + MaxSum(i-1)`"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "Hoặc bắt đầu đoạn mới tại i, hoặc nối dài đoạn tốt nhất kết thúc tại i − 1.",
+  "why_wrong": {
+   "B": "Vế đầu là đoạn không kết thúc tại i, công thức sai ở s20.",
+   "C": "Bỏ qua khả năng nối với các phần tử phía trước.",
+   "D": "Không cho phép bắt đầu lại khi tổng trước đó âm."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w08-09",
+    "pages": [
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch04c-05",
+  "chapter": "ch04c",
+  "topic": "Đoạn con tổng lớn nhất (Kadane)",
+  "difficulty": "Trung bình",
+  "question_text": "Với `a = [-2, 3, -1, 4, -6, 5]`, dãy giá trị `MaxSum(1..6)` là gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "−2, 1, 0, 4, −2, 3"
+   },
+   {
+    "key": "B",
+    "text": "−2, 3, 3, 6, 6, 6"
+   },
+   {
+    "key": "C",
+    "text": "−2, 3, 2, 6, 0, 5"
+   },
+   {
+    "key": "D",
+    "text": "0, 3, 2, 6, 0, 5"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "Mỗi giá trị là max(a[i], a[i] + giá trị trước): 3, 3−1, 2+4, 6−6, max(5, 0+5).",
+  "why_wrong": {
+   "A": "Đây là mảng cộng dồn.",
+   "B": "Đây là giá trị lớn nhất tính đến i, không phải đoạn kết thúc tại i.",
+   "D": "Đoạn phải khác rỗng nên MaxSum(1) = −2."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w08-09",
+    "pages": [
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch04c-06",
+  "chapter": "ch04c",
+  "topic": "Đoạn con tổng lớn nhất (Kadane)",
+  "difficulty": "Trung bình",
+  "question_text": "Dãy toàn số âm `[-5, -2, -8]`, đoạn phải khác rỗng. Khởi tạo `ans = 0` cho kết quả gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "−5"
+   },
+   {
+    "key": "B",
+    "text": "0, sai vì đáp án đúng là −2"
+   },
+   {
+    "key": "C",
+    "text": "−2, đúng"
+   },
+   {
+    "key": "D",
+    "text": "−15"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "Không có đoạn khác rỗng nào có tổng 0; phải khởi tạo ans = MaxSum(1).",
+  "why_wrong": {
+   "A": "Là phần tử đầu, không phải lớn nhất.",
+   "C": "Mọi MaxSum(i) đều âm nên ans không bao giờ được cập nhật khỏi 0.",
+   "D": "Là tổng cả dãy."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w08-09",
+    "pages": [
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch04c-07",
+  "chapter": "ch04c",
+  "topic": "Đổi tiền quy hoạch động",
+  "difficulty": "Dễ",
+  "question_text": "`MinCoin(i, x)` là số đồng ít nhất để đổi `x` bằng `i` mệnh giá đầu (không giới hạn số lượng). Công thức là gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "`min(1 + MinCoin(i, x - D[i]), MinCoin(i-1, x))`"
+   },
+   {
+    "key": "B",
+    "text": "`min(1 + MinCoin(i-1, x - D[i]), MinCoin(i-1, x))`"
+   },
+   {
+    "key": "C",
+    "text": "`MinCoin(i, x - D[i]) + MinCoin(i-1, x)`"
+   },
+   {
+    "key": "D",
+    "text": "`1 + MinCoin(i, x - D[i])`"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "Hoặc dùng thêm một đồng D[i] và vẫn được dùng tiếp, hoặc bỏ hẳn mệnh giá i.",
+  "why_wrong": {
+   "B": "Chỉ cho dùng mỗi mệnh giá tối đa một lần (kiểu cái túi 0/1).",
+   "C": "Đây là dạng đếm số cách, không phải tìm ít đồng nhất.",
+   "D": "Bắt buộc luôn dùng D[i], bỏ sót phương án không dùng."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w08-09",
+    "pages": [
+     29,
+     30,
+     31,
+     32,
+     33,
+     34
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch04c-08",
+  "chapter": "ch04c",
+  "topic": "Đổi tiền quy hoạch động",
+  "difficulty": "Trung bình",
+  "question_text": "Mệnh giá `{1, 4, 6}`, số tiền 8. Số đồng ít nhất là bao nhiêu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "3"
+   },
+   {
+    "key": "B",
+    "text": "4"
+   },
+   {
+    "key": "C",
+    "text": "2"
+   },
+   {
+    "key": "D",
+    "text": "8"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "4 + 4; tham lam sẽ cho 6 + 1 + 1 (3 đồng).",
+  "why_wrong": {
+   "A": "Là kết quả của tham lam.",
+   "B": "Có nhiều cách ít đồng hơn.",
+   "D": "Toàn đồng 1."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w08-09",
+    "pages": [
+     29,
+     30,
+     31,
+     32,
+     33,
+     34
+    ]
+   }
+  ],
+  "checked_by": "compute"
+ },
+ {
+  "id": "q-ttud-quiz-ch04c-09",
+  "chapter": "ch04c",
+  "topic": "Đổi tiền quy hoạch động",
+  "difficulty": "Trung bình",
+  "question_text": "Đếm số cách đổi tiền **không phân biệt thứ tự**: vòng lặp nào đúng?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Ngoài: số tiền; trong: từng mệnh giá, `f[x] += f[x - d]`"
+   },
+   {
+    "key": "B",
+    "text": "Ngoài: từng mệnh giá; trong: số tiền giảm dần, `f[x] += f[x - d]`"
+   },
+   {
+    "key": "C",
+    "text": "Chỉ một vòng theo số tiền, `f[x] = f[x - 1] + 1`"
+   },
+   {
+    "key": "D",
+    "text": "Ngoài: từng mệnh giá; trong: số tiền tăng dần, `f[x] += f[x - d]`"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "Mỗi tổ hợp được đếm một lần vì các mệnh giá được xét theo thứ tự cố định.",
+  "why_wrong": {
+   "A": "Đếm cả thứ tự: 1 + 2 và 2 + 1 thành hai cách.",
+   "B": "Mỗi mệnh giá chỉ dùng được tối đa một lần.",
+   "C": "Không xét tới các mệnh giá."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w08-09",
+    "pages": [
+     29,
+     30,
+     31,
+     32,
+     33,
+     34
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch04c-10",
+  "chapter": "ch04c",
+  "topic": "Dãy con tăng dài nhất (LIS)",
+  "difficulty": "Dễ",
+  "question_text": "`LIS(i)` trong slide có nghĩa là gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Độ dài dãy con tăng dài nhất trong `i` phần tử đầu"
+   },
+   {
+    "key": "B",
+    "text": "Độ dài dãy con tăng dài nhất **kết thúc tại** phần tử thứ `i`"
+   },
+   {
+    "key": "C",
+    "text": "Độ dài dãy con tăng dài nhất bắt đầu từ `i`"
+   },
+   {
+    "key": "D",
+    "text": "Phần tử cuối của dãy con tăng dài nhất"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "Vì vậy đáp án cuối là max của LIS(i) với mọi i.",
+  "why_wrong": {
+   "A": "Định nghĩa này không biết phần tử cuối nên không viết được truy hồi đơn giản.",
+   "C": "Cũng dùng được nhưng không phải định nghĩa của slide.",
+   "D": "Đó là giá trị, không phải độ dài."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w08-09",
+    "pages": [
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch04c-11",
+  "chapter": "ch04c",
+  "topic": "Dãy con tăng dài nhất (LIS)",
+  "difficulty": "Trung bình",
+  "question_text": "Dãy `[5, 2, 8, 6, 3, 6, 9, 7]` có dãy con tăng chặt dài nhất bao nhiêu phần tử?",
+  "options": [
+   {
+    "key": "A",
+    "text": "5"
+   },
+   {
+    "key": "B",
+    "text": "8"
+   },
+   {
+    "key": "C",
+    "text": "4"
+   },
+   {
+    "key": "D",
+    "text": "3"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "Ví dụ 2, 3, 6, 9 hoặc 2, 3, 6, 7.",
+  "why_wrong": {
+   "A": "Không chọn được cả 9 và 7 vì 9 đứng trước 7.",
+   "B": "Dãy không tăng toàn bộ.",
+   "D": "Có dãy dài hơn, ví dụ 2, 3, 6, 7."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w08-09",
+    "pages": [
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44
+    ]
+   }
+  ],
+  "checked_by": "compute"
+ },
+ {
+  "id": "q-ttud-quiz-ch04c-12",
+  "chapter": "ch04c",
+  "topic": "Dãy con tăng dài nhất (LIS)",
+  "difficulty": "Trung bình",
+  "question_text": "Thuật toán LIS O(n log n) dùng mảng `tails` và `lower_bound`. Đổi `lower_bound` thành `upper_bound` thì kết quả là gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Độ dài dãy con **không giảm** dài nhất"
+   },
+   {
+    "key": "B",
+    "text": "Thuật toán sai hoàn toàn"
+   },
+   {
+    "key": "C",
+    "text": "Không thay đổi"
+   },
+   {
+    "key": "D",
+    "text": "Độ dài dãy con giảm dài nhất"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "Phần tử bằng nhau được nối thêm thay vì thay thế.",
+  "why_wrong": {
+   "B": "Vẫn đúng, nhưng cho bài toán khác.",
+   "C": "Khác nhau khi dãy có phần tử bằng nhau, ví dụ [2, 2].",
+   "D": "Cần đảo dấu hoặc duyệt ngược."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w08-09",
+    "pages": [
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch04c-13",
+  "chapter": "ch04c",
+  "topic": "Dãy con tăng dài nhất (LIS)",
+  "difficulty": "Trung bình",
+  "question_text": "Với dãy `[3, 4, 1, 2, 5]`, nội dung `tails` sau khi xét hết là gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "[1, 4, 5]"
+   },
+   {
+    "key": "B",
+    "text": "[3, 4, 5]"
+   },
+   {
+    "key": "C",
+    "text": "[1, 2, 3, 4, 5]"
+   },
+   {
+    "key": "D",
+    "text": "[1, 2, 5]"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "[3] → [3,4] → [1,4] → [1,2] → [1,2,5].",
+  "why_wrong": {
+   "A": "2 đã thay 4 ở vị trí độ dài 2.",
+   "B": "Là một LIS nhưng tails lưu phần tử cuối nhỏ nhất cho mỗi độ dài.",
+   "C": "Độ dài tails bằng độ dài LIS là 3."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w08-09",
+    "pages": [
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44
+    ]
+   }
+  ],
+  "checked_by": "compute"
+ },
+ {
+  "id": "q-ttud-quiz-ch04c-14",
+  "chapter": "ch04c",
+  "topic": "Dãy con chung dài nhất (LCS)",
+  "difficulty": "Dễ",
+  "question_text": "Khi `X[i] = Y[j]`, công thức LCS có thêm phương án nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "`2 + LCS(i-1, j-1)`"
+   },
+   {
+    "key": "B",
+    "text": "`LCS(i-1, j) + LCS(i, j-1)`"
+   },
+   {
+    "key": "C",
+    "text": "`1 + LCS(i-1, j)`"
+   },
+   {
+    "key": "D",
+    "text": "`1 + LCS(i-1, j-1)`"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "Ghép hai ký tự bằng nhau rồi xét phần còn lại của cả hai xâu.",
+  "why_wrong": {
+   "A": "Mỗi cặp ghép chỉ thêm một ký tự vào dãy chung.",
+   "B": "Đây không phải phép lấy tối ưu.",
+   "C": "Ký tự Y[j] có thể bị dùng lại."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w08-09",
+    "pages": [
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch04c-15",
+  "chapter": "ch04c",
+  "topic": "Dãy con chung dài nhất (LCS)",
+  "difficulty": "Trung bình",
+  "question_text": "LCS của `ABCBDAB` và `BDCABA` có độ dài bao nhiêu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "4"
+   },
+   {
+    "key": "B",
+    "text": "3"
+   },
+   {
+    "key": "C",
+    "text": "5"
+   },
+   {
+    "key": "D",
+    "text": "6"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "Ví dụ BCBA hoặc BDAB.",
+  "why_wrong": {
+   "B": "Có dãy chung dài hơn, ví dụ BCBA.",
+   "C": "Không tồn tại dãy chung dài 5.",
+   "D": "Bằng cả xâu thứ hai, nhưng xâu này không phải dãy con của xâu đầu."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w08-09",
+    "pages": [
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52
+    ]
+   }
+  ],
+  "checked_by": "compute"
+ },
+ {
+  "id": "q-ttud-quiz-ch04c-16",
+  "chapter": "ch04c",
+  "topic": "Dãy con chung dài nhất (LCS)",
+  "difficulty": "Trung bình",
+  "question_text": "Hai xâu dài 10^4 ký tự, mảng `int mem[10005][10005]` tốn khoảng bao nhiêu bộ nhớ?",
+  "options": [
+   {
+    "key": "A",
+    "text": "4 MB"
+   },
+   {
+    "key": "B",
+    "text": "40 MB"
+   },
+   {
+    "key": "C",
+    "text": "400 MB"
+   },
+   {
+    "key": "D",
+    "text": "100 MB"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "10⁸ ô × 4 byte = 4 × 10⁸ byte, vượt giới hạn 256 MB thường gặp.",
+  "why_wrong": {
+   "A": "Ứng với bảng 1000 × 1000.",
+   "B": "Thiếu một chữ số 0: 10⁴ × 10⁴ = 10⁸.",
+   "D": "Mới tính số ô, chưa nhân 4 byte."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w08-09",
+    "pages": [
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch04c-17",
+  "chapter": "ch04c",
+  "topic": "Quy hoạch động bitmask (TSP)",
+  "difficulty": "Dễ",
+  "question_text": "Trong `TSP(i, S)`, `S` biểu diễn điều gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Tổng chi phí đã đi"
+   },
+   {
+    "key": "B",
+    "text": "Tập các đỉnh đã thăm, mỗi bit ứng với một đỉnh"
+   },
+   {
+    "key": "C",
+    "text": "Đỉnh kế tiếp cần đi"
+   },
+   {
+    "key": "D",
+    "text": "Số đỉnh đã thăm"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "Bit j bằng 1 nghĩa là đỉnh j đã thăm.",
+  "why_wrong": {
+   "A": "Chi phí là giá trị của hàm, không phải tham số.",
+   "C": "Đỉnh kế tiếp là biến j trong vòng lặp.",
+   "D": "Chỉ biết số lượng thì không biết còn đỉnh nào."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w08-09",
+    "pages": [
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60,
+     61,
+     62,
+     63
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch04c-18",
+  "chapter": "ch04c",
+  "topic": "Quy hoạch động bitmask (TSP)",
+  "difficulty": "Trung bình",
+  "question_text": "`S = 13` (nhị phân 1101) với các đỉnh đánh số từ 0. Kết luận nào đúng?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Đã thăm các đỉnh 0, 2, 3"
+   },
+   {
+    "key": "B",
+    "text": "Đã thăm các đỉnh 1, 3, 4"
+   },
+   {
+    "key": "C",
+    "text": "Chỉ còn đỉnh 0 chưa thăm"
+   },
+   {
+    "key": "D",
+    "text": "Đã thăm các đỉnh 0, 1, 3"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "Bit 0, 2, 3 bằng 1.",
+  "why_wrong": {
+   "B": "Đánh số từ 1 thay vì từ 0.",
+   "C": "Bit 0 bằng 1 nên đỉnh 0 đã thăm; đỉnh 1 mới chưa thăm.",
+   "D": "Đọc bit từ trái sang; bit 0 ở bên phải."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w08-09",
+    "pages": [
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60,
+     61,
+     62,
+     63
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch04c-19",
+  "chapter": "ch04c",
+  "topic": "Quy hoạch động bitmask (TSP)",
+  "difficulty": "Trung bình",
+  "question_text": "Độ phức tạp thời gian của quy hoạch động bitmask cho TSP là gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "O(n³)"
+   },
+   {
+    "key": "B",
+    "text": "O(n² · 2^n)"
+   },
+   {
+    "key": "C",
+    "text": "O(n · 2^n)"
+   },
+   {
+    "key": "D",
+    "text": "O(n!)"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "Có n · 2ⁿ trạng thái, mỗi trạng thái thử n đỉnh kế tiếp.",
+  "why_wrong": {
+   "A": "TSP là bài NP-khó, chưa biết thuật toán đa thức.",
+   "C": "Mới là số trạng thái, chưa nhân số phép chuyển.",
+   "D": "Là chi phí duyệt mọi hoán vị."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w08-09",
+    "pages": [
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60,
+     61,
+     62,
+     63
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch04c-20",
+  "chapter": "ch04c",
+  "topic": "Quy hoạch động bitmask (TSP)",
+  "difficulty": "Trung bình",
+  "question_text": "Biểu thức nào thêm đỉnh `j` vào tập `S`?",
+  "options": [
+   {
+    "key": "A",
+    "text": "`S | j`"
+   },
+   {
+    "key": "B",
+    "text": "`S & (1 << j)`"
+   },
+   {
+    "key": "C",
+    "text": "`S | (1 << j)`"
+   },
+   {
+    "key": "D",
+    "text": "`S + j`"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "Phép OR bật bit j lên 1, giữ nguyên các bit khác.",
+  "why_wrong": {
+   "A": "j cần được đổi thành 2^j trước.",
+   "B": "Dùng để kiểm tra bit j.",
+   "D": "Cộng j không tương ứng bật bit j."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w08-09",
+    "pages": [
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60,
+     61,
+     62,
+     63
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch05a-01",
+  "chapter": "ch05a",
+  "topic": "DFS và phân loại cạnh",
+  "difficulty": "Dễ",
+  "question_text": "Trong DFS trên đồ thị **vô hướng**, chỉ tồn tại những loại cạnh nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Cả bốn loại"
+   },
+   {
+    "key": "B",
+    "text": "Cạnh cây và cạnh vòng"
+   },
+   {
+    "key": "C",
+    "text": "Chỉ cạnh cây"
+   },
+   {
+    "key": "D",
+    "text": "Cạnh cây và cạnh ngược"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "Cạnh nối tới đỉnh đã thăm luôn nối với tổ tiên hoặc con cháu.",
+  "why_wrong": {
+   "A": "Cạnh xuôi và cạnh vòng chỉ có ở đồ thị có hướng.",
+   "B": "Cạnh vòng cần hai đỉnh không có quan hệ tổ tiên; điều này không xảy ra ở đồ thị vô hướng.",
+   "C": "Đồ thị có chu trình sẽ có cạnh ngược."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w10",
+    "pages": [
+     5,
+     6,
+     34,
+     35,
+     36,
+     37
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch05a-02",
+  "chapter": "ch05a",
+  "topic": "DFS và phân loại cạnh",
+  "difficulty": "Trung bình",
+  "question_text": "Đồ thị có hướng `1→2, 2→3, 1→3, 3→1`. DFS từ 1, xét đỉnh kề tăng dần. Cạnh `1→3` là loại gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Cạnh ngược"
+   },
+   {
+    "key": "B",
+    "text": "Cạnh xuôi"
+   },
+   {
+    "key": "C",
+    "text": "Cạnh cây"
+   },
+   {
+    "key": "D",
+    "text": "Cạnh vòng"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "3 đã được thăm qua 2, và 3 là con cháu của 1.",
+  "why_wrong": {
+   "A": "Cạnh ngược đi từ con cháu lên tổ tiên, ở đây là 3→1.",
+   "C": "3 được thăm lần đầu từ 2, không phải từ 1.",
+   "D": "1 là tổ tiên của 3 nên hai đỉnh có quan hệ."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w10",
+    "pages": [
+     5,
+     6,
+     34,
+     35,
+     36,
+     37
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch05a-03",
+  "chapter": "ch05a",
+  "topic": "DFS và phân loại cạnh",
+  "difficulty": "Trung bình",
+  "question_text": "Dấu hiệu nào cho biết đồ thị có hướng chứa chu trình?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Số cạnh lớn hơn số đỉnh"
+   },
+   {
+    "key": "B",
+    "text": "DFS gặp cạnh xuôi"
+   },
+   {
+    "key": "C",
+    "text": "DFS gặp cạnh vòng"
+   },
+   {
+    "key": "D",
+    "text": "DFS gặp cạnh ngược"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "Cạnh ngược nối con cháu về tổ tiên còn đang mở, khép kín một chu trình.",
+  "why_wrong": {
+   "A": "Đồ thị có hướng không chu trình vẫn có thể có tới n(n−1)/2 cạnh.",
+   "B": "Cạnh xuôi đi cùng chiều với đường trên cây, không tạo chu trình.",
+   "C": "Cạnh vòng nối tới nhánh đã đóng, không khép kín đường đi."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w10",
+    "pages": [
+     5,
+     6,
+     34,
+     35,
+     36,
+     37
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch05a-04",
+  "chapter": "ch05a",
+  "topic": "DFS và phân loại cạnh",
+  "difficulty": "Trung bình",
+  "question_text": "Với danh sách kề, DFS toàn bộ đồ thị tốn bao nhiêu thời gian?",
+  "options": [
+   {
+    "key": "A",
+    "text": "O(|E| log |V|)"
+   },
+   {
+    "key": "B",
+    "text": "O(|V| · |E|)"
+   },
+   {
+    "key": "C",
+    "text": "O(|V| + |E|)"
+   },
+   {
+    "key": "D",
+    "text": "O(|V|²)"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "Mỗi đỉnh thăm một lần, mỗi cạnh xét một hoặc hai lần.",
+  "why_wrong": {
+   "A": "Hệ số log chỉ xuất hiện khi dùng hàng đợi ưu tiên hoặc sắp xếp.",
+   "B": "Không có lý do xét lại toàn bộ cạnh cho mỗi đỉnh.",
+   "D": "Là chi phí khi dùng ma trận kề."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w10",
+    "pages": [
+     5,
+     6,
+     34,
+     35,
+     36,
+     37
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch05a-05",
+  "chapter": "ch05a",
+  "topic": "Cạnh cầu",
+  "difficulty": "Dễ",
+  "question_text": "Cạnh cây `(u, v)` với `u` là cha của `v` là cầu khi nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "`Low[v] > Num[u]`"
+   },
+   {
+    "key": "B",
+    "text": "`Low[v] < Num[u]`"
+   },
+   {
+    "key": "C",
+    "text": "`Low[u] > Num[v]`"
+   },
+   {
+    "key": "D",
+    "text": "`Low[v] >= Num[u]`"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "Từ cây con của v không có đường nào khác quay về u hoặc cao hơn.",
+  "why_wrong": {
+   "B": "Cây con của v còn đi lên được đỉnh cao hơn u nên cạnh này nằm trên một chu trình.",
+   "C": "Đảo vai trò của cha và con.",
+   "D": "Đây là điều kiện của đỉnh khớp; khi bằng nhau vẫn còn đường khác về u."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w10",
+    "pages": [
+     39,
+     40,
+     41,
+     42
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch05a-06",
+  "chapter": "ch05a",
+  "topic": "Cạnh cầu",
+  "difficulty": "Trung bình",
+  "question_text": "Đồ thị có hai cạnh song song nối 1 và 2. Bỏ qua cha bằng `if (v == parent) continue;` sẽ gây lỗi gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Bỏ sót mọi cầu của đồ thị"
+   },
+   {
+    "key": "B",
+    "text": "Không có lỗi"
+   },
+   {
+    "key": "C",
+    "text": "Lặp vô hạn"
+   },
+   {
+    "key": "D",
+    "text": "Báo nhầm (1, 2) là cầu"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "Cả hai cạnh đều bị bỏ qua; đúng ra chỉ được bỏ qua đúng cạnh vừa đi, theo mã cạnh.",
+  "why_wrong": {
+   "A": "Các cầu khác vẫn được tìm đúng.",
+   "B": "Khi còn một cạnh song song, bỏ một cạnh thì đồ thị vẫn liên thông nên không phải cầu.",
+   "C": "Mảng Num ngăn việc thăm lại."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w10",
+    "pages": [
+     39,
+     40,
+     41,
+     42
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch05a-07",
+  "chapter": "ch05a",
+  "topic": "Cạnh cầu",
+  "difficulty": "Trung bình",
+  "question_text": "Đồ thị vô hướng: `1-2, 2-3, 3-1, 3-4, 4-5`. Có bao nhiêu cầu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "0"
+   },
+   {
+    "key": "B",
+    "text": "1"
+   },
+   {
+    "key": "C",
+    "text": "2"
+   },
+   {
+    "key": "D",
+    "text": "5"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "Các cạnh 3-4 và 4-5; ba cạnh còn lại nằm trên chu trình.",
+  "why_wrong": {
+   "A": "Bỏ cạnh 4-5 làm đỉnh 5 bị tách ra.",
+   "B": "Còn thiếu một trong hai cạnh ở nhánh 3-4-5.",
+   "D": "Cạnh nằm trên chu trình 1-2-3 không phải cầu."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w10",
+    "pages": [
+     39,
+     40,
+     41,
+     42
+    ]
+   }
+  ],
+  "checked_by": "compute"
+ },
+ {
+  "id": "q-ttud-quiz-ch05a-08",
+  "chapter": "ch05a",
+  "topic": "Đỉnh khớp",
+  "difficulty": "Dễ",
+  "question_text": "Gốc của cây DFS là đỉnh khớp khi nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Khi có một con `v` với `Low[v] >= Num[gốc]`"
+   },
+   {
+    "key": "B",
+    "text": "Khi có từ hai con trở lên trên cây DFS"
+   },
+   {
+    "key": "C",
+    "text": "Không bao giờ"
+   },
+   {
+    "key": "D",
+    "text": "Khi bậc của gốc từ hai trở lên"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "Hai cây con không có cạnh nối nhau nên bỏ gốc sẽ tách chúng.",
+  "why_wrong": {
+   "A": "Điều kiện này luôn đúng với gốc nên không dùng được.",
+   "C": "Đỉnh giữa của đường đi 1-2-3 nếu chọn làm gốc vẫn là khớp.",
+   "D": "Trên một chu trình, gốc có bậc 2 nhưng chỉ có một con và không phải khớp."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w10",
+    "pages": [
+     43,
+     44,
+     45
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch05a-09",
+  "chapter": "ch05a",
+  "topic": "Đỉnh khớp",
+  "difficulty": "Trung bình",
+  "question_text": "Đồ thị `1-2, 2-3, 3-1, 3-4, 4-5, 5-3`. Đỉnh khớp và cầu của đồ thị là gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Đỉnh khớp là 3, không có cầu"
+   },
+   {
+    "key": "B",
+    "text": "Không có đỉnh khớp, không có cầu"
+   },
+   {
+    "key": "C",
+    "text": "Đỉnh khớp là 3, cầu là 3-4"
+   },
+   {
+    "key": "D",
+    "text": "Đỉnh khớp là 1 và 3, không có cầu"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "Hai tam giác chung đỉnh 3: bỏ 3 thì tách đôi, nhưng mọi cạnh đều nằm trên chu trình.",
+  "why_wrong": {
+   "B": "Bỏ 3 thì {1, 2} và {4, 5} không còn liên thông.",
+   "C": "Bỏ 3-4 thì 4 vẫn nối với 3 qua 5.",
+   "D": "Bỏ 1 thì 2 vẫn nối với 3."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w10",
+    "pages": [
+     43,
+     44,
+     45
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch05a-10",
+  "chapter": "ch05a",
+  "topic": "Đỉnh khớp",
+  "difficulty": "Trung bình",
+  "question_text": "Khi tìm đỉnh khớp, gặp đỉnh `w` đã thăm (cạnh ngược từ `v`), phải cập nhật thế nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "`Low[w] = min(Low[w], Num[v])`"
+   },
+   {
+    "key": "B",
+    "text": "`Low[v] = min(Low[v], Num[w])`"
+   },
+   {
+    "key": "C",
+    "text": "`Num[v] = Num[w]`"
+   },
+   {
+    "key": "D",
+    "text": "`Low[v] = min(Low[v], Low[w])`"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "Low chỉ cho phép đi qua một cạnh ngược.",
+  "why_wrong": {
+   "A": "Cập nhật sai đỉnh.",
+   "C": "Num là thứ tự thăm, không được đổi.",
+   "D": "Đi quá một cạnh ngược, có thể vượt qua đỉnh khớp w và bỏ sót khớp."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w10",
+    "pages": [
+     43,
+     44,
+     45
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch05a-11",
+  "chapter": "ch05a",
+  "topic": "Thành phần liên thông mạnh (Tarjan)",
+  "difficulty": "Dễ",
+  "question_text": "Trong thuật toán Tarjan, đỉnh `u` là gốc của một thành phần liên thông mạnh khi nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "`Num[u] == Low[u]`"
+   },
+   {
+    "key": "B",
+    "text": "`Num[u] == 1`"
+   },
+   {
+    "key": "C",
+    "text": "`Low[u] < Num[u]`"
+   },
+   {
+    "key": "D",
+    "text": "`u` không có cạnh ra"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "Từ cây con của u không thể quay lên đỉnh cao hơn u.",
+  "why_wrong": {
+   "B": "Chỉ là đỉnh thăm đầu tiên.",
+   "C": "u còn đi lên được tổ tiên nên thuộc thành phần của tổ tiên.",
+   "D": "Đỉnh có cạnh ra vẫn có thể là gốc."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w10",
+    "pages": [
+     46,
+     47,
+     48,
+     49
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch05a-12",
+  "chapter": "ch05a",
+  "topic": "Thành phần liên thông mạnh (Tarjan)",
+  "difficulty": "Trung bình",
+  "question_text": "Đồ thị `1→2, 1→3, 3→2`. Nếu quên kiểm tra `v` còn trong ngăn xếp thì kết quả là gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Vẫn đúng: 3 thành phần"
+   },
+   {
+    "key": "B",
+    "text": "Chương trình lặp vô hạn"
+   },
+   {
+    "key": "C",
+    "text": "Gộp cả ba đỉnh thành một thành phần"
+   },
+   {
+    "key": "D",
+    "text": "Gộp nhầm 1 và 3 vào một thành phần"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "Low[3] nhận Num[2] = 2 < Num[3] = 3 nên 3 không được nhận là gốc và bị lấy ra cùng 1.",
+  "why_wrong": {
+   "A": "Đúng chỉ khi có kiểm tra inStack.",
+   "B": "Mỗi đỉnh vẫn chỉ được thăm một lần.",
+   "C": "Đỉnh 2 đã được tách riêng trước khi thăm 3."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w10",
+    "pages": [
+     46,
+     47,
+     48,
+     49
+    ]
+   }
+  ],
+  "checked_by": "compute"
+ },
+ {
+  "id": "q-ttud-quiz-ch05a-13",
+  "chapter": "ch05a",
+  "topic": "Thành phần liên thông mạnh (Tarjan)",
+  "difficulty": "Trung bình",
+  "question_text": "Đồ thị có hướng `1→2, 2→3, 3→1, 3→4, 4→5, 5→4`. Có bao nhiêu thành phần liên thông mạnh?",
+  "options": [
+   {
+    "key": "A",
+    "text": "5"
+   },
+   {
+    "key": "B",
+    "text": "1"
+   },
+   {
+    "key": "C",
+    "text": "2"
+   },
+   {
+    "key": "D",
+    "text": "3"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "{1, 2, 3} và {4, 5}.",
+  "why_wrong": {
+   "A": "Có hai chu trình nên các đỉnh trên chu trình được gộp lại.",
+   "B": "Từ 4 không quay lại được 3.",
+   "D": "4 và 5 đi tới nhau nên cùng một thành phần."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w10",
+    "pages": [
+     46,
+     47,
+     48,
+     49
+    ]
+   }
+  ],
+  "checked_by": "compute"
+ },
+ {
+  "id": "q-ttud-quiz-ch05a-14",
+  "chapter": "ch05a",
+  "topic": "Đường đi dài nhất trên cây",
+  "difficulty": "Dễ",
+  "question_text": "Thuật toán tìm đường đi dài nhất trên cây (trọng số không âm) gồm những bước nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "DFS từ mỗi đỉnh rồi lấy lớn nhất"
+   },
+   {
+    "key": "B",
+    "text": "Tìm hai lá có số thứ tự lớn nhất"
+   },
+   {
+    "key": "C",
+    "text": "DFS từ đỉnh bất kỳ tìm đỉnh xa nhất `x`, rồi DFS từ `x` tìm đỉnh xa nhất `y`"
+   },
+   {
+    "key": "D",
+    "text": "DFS một lần từ gốc rồi lấy khoảng cách lớn nhất"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "Đường x–y là đường dài nhất; tổng O(|V|).",
+  "why_wrong": {
+   "A": "Đúng nhưng tốn O(|V|²).",
+   "B": "Số thứ tự không liên quan khoảng cách.",
+   "D": "Đường dài nhất có thể không đi qua gốc theo kiểu một nhánh."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w11",
+    "pages": [
+     5,
+     6,
+     7
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch05a-15",
+  "chapter": "ch05a",
+  "topic": "Đường đi dài nhất trên cây",
+  "difficulty": "Trung bình",
+  "question_text": "Cây có cạnh `(1,2,3), (2,3,4), (2,4,5), (4,5,1)` dạng (u, v, trọng số). Độ dài đường đi dài nhất là bao nhiêu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "13"
+   },
+   {
+    "key": "B",
+    "text": "8"
+   },
+   {
+    "key": "C",
+    "text": "9"
+   },
+   {
+    "key": "D",
+    "text": "10"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "Đường 3–2–4–5: 4 + 5 + 1 = 10.",
+  "why_wrong": {
+   "A": "Là tổng mọi cạnh, không nằm trên một đường.",
+   "B": "Là đường 1–2–4.",
+   "C": "Là đường 1–2–4–5 (3 + 5 + 1) hoặc 3–2–4 (4 + 5)."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w11",
+    "pages": [
+     5,
+     6,
+     7
+    ]
+   }
+  ],
+  "checked_by": "compute"
+ },
+ {
+  "id": "q-ttud-quiz-ch05a-16",
+  "chapter": "ch05a",
+  "topic": "Tổng đường đi trên cây (đổi gốc)",
+  "difficulty": "Dễ",
+  "question_text": "`DFS1` tính `N(u)` và `d(u)`. Công thức cập nhật từ con `v` với cạnh trọng số `w` là gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "`d(u) = max(d(u), d(v) + w)`"
+   },
+   {
+    "key": "B",
+    "text": "`d(u) += d(v) + N(v) × w`"
+   },
+   {
+    "key": "C",
+    "text": "`d(u) += d(v) × w`"
+   },
+   {
+    "key": "D",
+    "text": "`d(u) += d(v) + w`"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "Mỗi trong N(v) đỉnh của cây con v phải đi thêm cạnh w để tới u.",
+  "why_wrong": {
+   "A": "Đây là tính độ sâu lớn nhất, không phải tổng.",
+   "C": "Không có ý nghĩa khoảng cách.",
+   "D": "Chỉ tính cạnh w một lần thay vì cho mọi đỉnh của cây con."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w11",
+    "pages": [
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch05a-17",
+  "chapter": "ch05a",
+  "topic": "Tổng đường đi trên cây (đổi gốc)",
+  "difficulty": "Trung bình",
+  "question_text": "Khi chuyển gốc từ `u` sang con `v` qua cạnh `w`, với `n` đỉnh, tổng đường đi thay đổi thế nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "`f(v) = f(u) + (n − 2·N(v)) × w`"
+   },
+   {
+    "key": "B",
+    "text": "`f(v) = f(u) − N(v) × w`"
+   },
+   {
+    "key": "C",
+    "text": "`f(v) = f(u) + w`"
+   },
+   {
+    "key": "D",
+    "text": "`f(v) = f(u) + n × w`"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "N(v) đỉnh gần thêm w, còn n − N(v) đỉnh xa thêm w.",
+  "why_wrong": {
+   "B": "Bỏ qua các đỉnh bị xa hơn.",
+   "C": "Chỉ đúng khi chênh lệch số đỉnh hai phía bằng 1.",
+   "D": "Bỏ qua các đỉnh được lại gần hơn."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w11",
+    "pages": [
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch05a-18",
+  "chapter": "ch05a",
+  "topic": "Tổng đường đi trên cây (đổi gốc)",
+  "difficulty": "Trung bình",
+  "question_text": "Cây hình sao gồm tâm 1 nối với 2, 3, 4, 5, mọi cạnh có trọng số 1. `f(1)` và `f(2)` là bao nhiêu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "5 và 7"
+   },
+   {
+    "key": "B",
+    "text": "4 và 7"
+   },
+   {
+    "key": "C",
+    "text": "4 và 8"
+   },
+   {
+    "key": "D",
+    "text": "4 và 4"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "f(1) = 4 × 1; f(2) = 1 + 3 × 2 = 7 (hoặc 4 + (5 − 2) × 1).",
+  "why_wrong": {
+   "A": "Có 4 đỉnh khác tâm nên f(1) = 4.",
+   "C": "Đỉnh 2 cách tâm 1, chỉ ba lá còn lại cách 2.",
+   "D": "Đỉnh 2 phải đi qua tâm để đến các lá khác."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w11",
+    "pages": [
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch05a-19",
+  "chapter": "ch05a",
+  "topic": "BFS, DSU, Kruskal, Dijkstra (bổ trợ)",
+  "difficulty": "Dễ",
+  "question_text": "Cần tìm đường đi ít cạnh nhất từ một đỉnh trên đồ thị không trọng số. Nên dùng gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Kruskal"
+   },
+   {
+    "key": "B",
+    "text": "DFS"
+   },
+   {
+    "key": "C",
+    "text": "BFS"
+   },
+   {
+    "key": "D",
+    "text": "Tarjan"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "Thăm theo từng mức khoảng cách nên lần đầu tới đỉnh là đường ít cạnh nhất.",
+  "why_wrong": {
+   "A": "Dùng để tìm cây khung nhỏ nhất.",
+   "B": "Đường DFS tìm được không chắc ngắn nhất.",
+   "D": "Dùng để tìm thành phần liên thông mạnh."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w01",
+    "pages": [
+     6
+    ]
+   },
+   {
+    "source_id": "src-ttud-w06",
+    "pages": [
+     5
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch05a-20",
+  "chapter": "ch05a",
+  "topic": "BFS, DSU, Kruskal, Dijkstra (bổ trợ)",
+  "difficulty": "Trung bình",
+  "question_text": "Dijkstra có thể sai khi nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Khi đồ thị có hướng"
+   },
+   {
+    "key": "B",
+    "text": "Khi có cạnh trọng số 0"
+   },
+   {
+    "key": "C",
+    "text": "Khi đồ thị có chu trình"
+   },
+   {
+    "key": "D",
+    "text": "Khi có cạnh trọng số âm"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "Đỉnh đã chốt có thể còn được cải thiện qua cạnh âm, trái với giả thiết của thuật toán.",
+  "why_wrong": {
+   "A": "Dùng được cho cả đồ thị có hướng.",
+   "B": "Trọng số 0 vẫn là không âm.",
+   "C": "Chu trình trọng số không âm không ảnh hưởng."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w01",
+    "pages": [
+     6
+    ]
+   },
+   {
+    "source_id": "src-ttud-w06",
+    "pages": [
+     5
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch05a-21",
+  "chapter": "ch05a",
+  "topic": "BFS, DSU, Kruskal, Dijkstra (bổ trợ)",
+  "difficulty": "Trung bình",
+  "question_text": "Kruskal xét các cạnh theo thứ tự nào và bỏ qua cạnh khi nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Trọng số tăng dần; bỏ qua khi hai đầu đã cùng tập trong DSU"
+   },
+   {
+    "key": "B",
+    "text": "Thứ tự bất kỳ; bỏ qua cạnh có trọng số lớn hơn trung bình"
+   },
+   {
+    "key": "C",
+    "text": "Trọng số giảm dần; bỏ qua khi hai đầu đã cùng tập"
+   },
+   {
+    "key": "D",
+    "text": "Trọng số tăng dần; bỏ qua khi hai đầu khác tập"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "Thêm cạnh như vậy sẽ tạo chu trình.",
+  "why_wrong": {
+   "B": "Không có quy tắc như vậy.",
+   "C": "Cách này cho cây khung lớn nhất.",
+   "D": "Ngược lại: khác tập thì phải lấy."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w01",
+    "pages": [
+     6
+    ]
+   },
+   {
+    "source_id": "src-ttud-w06",
+    "pages": [
+     5
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch05a-22",
+  "chapter": "ch05a",
+  "topic": "BFS, DSU, Kruskal, Dijkstra (bổ trợ)",
+  "difficulty": "Trung bình",
+  "question_text": "Đoạn mã sau in ra gì?\n```cpp\nvector<int> p = {0, 1, 2, 3, 4, 5};\nfunction<int(int)> find = [&](int x) { return p[x] == x ? x : p[x] = find(p[x]); };\nauto unite = [&](int a, int b) { p[find(a)] = find(b); };\nunite(1, 2); unite(3, 4); unite(2, 3);\nint c = 0;\nfor (int i = 1; i <= 5; i++) if (find(i) == i) c++;\ncout << c;\n```",
+  "options": [
+   {
+    "key": "A",
+    "text": "1"
+   },
+   {
+    "key": "B",
+    "text": "5"
+   },
+   {
+    "key": "C",
+    "text": "3"
+   },
+   {
+    "key": "D",
+    "text": "2"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "Hai tập: {1, 2, 3, 4} và {5}.",
+  "why_wrong": {
+   "A": "Đỉnh 5 chưa được gộp với ai.",
+   "B": "Ban đầu có 5 tập, mỗi lần gộp hai tập khác nhau giảm 1.",
+   "C": "Sau unite(2, 3), hai tập {1, 2} và {3, 4} đã nhập làm một."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w01",
+    "pages": [
+     6
+    ]
+   },
+   {
+    "source_id": "src-ttud-w06",
+    "pages": [
+     5
+    ]
+   }
+  ],
+  "checked_by": "run"
+ },
+ {
+  "id": "q-ttud-quiz-ch05b-01",
+  "chapter": "ch05b",
+  "topic": "Luồng và lát cắt",
+  "difficulty": "Dễ",
+  "question_text": "Luồng hợp lệ trên mạng phải thỏa mãn những điều kiện nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Không vượt quá khả năng thông qua, và tại đỉnh trung gian luồng vào bằng luồng ra"
+   },
+   {
+    "key": "B",
+    "text": "Luồng trên mọi cung bằng khả năng thông qua"
+   },
+   {
+    "key": "C",
+    "text": "Tại mọi đỉnh, kể cả `s` và `t`, luồng vào bằng luồng ra"
+   },
+   {
+    "key": "D",
+    "text": "Luồng trên mọi cung phải lớn hơn 0"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "Đây là ràng buộc dung lượng và ràng buộc cân bằng luồng.",
+  "why_wrong": {
+   "B": "Cung không bắt buộc bão hòa.",
+   "C": "s phát ra và t thu vào nên không cân bằng (trừ luồng 0).",
+   "D": "Luồng có thể bằng 0."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w12",
+    "pages": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch05b-02",
+  "chapter": "ch05b",
+  "topic": "Luồng và lát cắt",
+  "difficulty": "Dễ",
+  "question_text": "Khả năng thông qua của lát cắt `(S, T)` được tính thế nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Tổng khả năng thông qua mọi cung giữa hai tập"
+   },
+   {
+    "key": "B",
+    "text": "Số cung đi từ `S` sang `T`"
+   },
+   {
+    "key": "C",
+    "text": "Tổng khả năng thông qua các cung đi từ `S` sang `T`"
+   },
+   {
+    "key": "D",
+    "text": "Tổng khả năng thông qua cung `S→T` trừ cung `T→S`"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "Các cung chiều T sang S không được tính.",
+  "why_wrong": {
+   "A": "Tính thừa các cung chiều ngược.",
+   "B": "Cần cộng khả năng thông qua, không phải đếm cung.",
+   "D": "Đó là cách tính giá trị luồng qua lát cắt, không phải khả năng thông qua."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w12",
+    "pages": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch05b-03",
+  "chapter": "ch05b",
+  "topic": "Luồng và lát cắt",
+  "difficulty": "Trung bình",
+  "question_text": "Nếu có luồng giá trị 12 và một lát cắt có khả năng thông qua 12 thì kết luận được gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Mọi lát cắt đều có khả năng thông qua 12"
+   },
+   {
+    "key": "B",
+    "text": "Luồng cực đại và lát cắt cực tiểu đều bằng 12"
+   },
+   {
+    "key": "C",
+    "text": "Chưa kết luận được gì"
+   },
+   {
+    "key": "D",
+    "text": "Luồng cực đại lớn hơn 12"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "Mọi luồng ≤ mọi lát cắt, nên khi bằng nhau thì cả hai đều tối ưu.",
+  "why_wrong": {
+   "A": "Các lát cắt khác có thể lớn hơn.",
+   "C": "Dấu bằng chính là chứng nhận tối ưu.",
+   "D": "Lát cắt 12 chặn trên mọi luồng."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w12",
+    "pages": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch05b-04",
+  "chapter": "ch05b",
+  "topic": "Đồ thị tăng luồng, Ford–Fulkerson",
+  "difficulty": "Dễ",
+  "question_text": "Cung `(u, v)` có khả năng thông qua 10 và đang có luồng 4. Trên đồ thị tăng luồng có những cung nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "`u→v` dung lượng 10 và `v→u` dung lượng 4"
+   },
+   {
+    "key": "B",
+    "text": "`u→v` dung lượng 6 và `v→u` dung lượng 4"
+   },
+   {
+    "key": "C",
+    "text": "`u→v` dung lượng 4 và `v→u` dung lượng 6"
+   },
+   {
+    "key": "D",
+    "text": "Chỉ `u→v` dung lượng 6"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "Còn đẩy thêm được 6, và có thể rút lại tối đa 4.",
+  "why_wrong": {
+   "A": "Phần đã dùng phải trừ khỏi 10.",
+   "C": "Đảo hai giá trị.",
+   "D": "Thiếu cung ngược để hủy luồng đã đẩy."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w12",
+    "pages": [
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch05b-05",
+  "chapter": "ch05b",
+  "topic": "Đồ thị tăng luồng, Ford–Fulkerson",
+  "difficulty": "Trung bình",
+  "question_text": "Đường tăng luồng `s→a→b→t` có dung lượng dư 7, 3, 5. Sau khi tăng luồng, dung lượng dư của ba cung là gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "4, 0, 2"
+   },
+   {
+    "key": "B",
+    "text": "10, 6, 8"
+   },
+   {
+    "key": "C",
+    "text": "7, 0, 5"
+   },
+   {
+    "key": "D",
+    "text": "0, 0, 0"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "Tăng thêm min(7, 3, 5) = 3 trên cả đường.",
+  "why_wrong": {
+   "B": "Dung lượng chiều thuận giảm, chiều ngược mới tăng.",
+   "C": "Phải trừ trên mọi cung của đường.",
+   "D": "Không thể đẩy quá cung hẹp nhất."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w12",
+    "pages": [
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch05b-06",
+  "chapter": "ch05b",
+  "topic": "Đồ thị tăng luồng, Ford–Fulkerson",
+  "difficulty": "Trung bình",
+  "question_text": "Vì sao Ford–Fulkerson có thể rất chậm hoặc không dừng?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Vì phải thử mọi lát cắt"
+   },
+   {
+    "key": "B",
+    "text": "Vì đồ thị tăng luồng luôn lớn dần"
+   },
+   {
+    "key": "C",
+    "text": "Vì mỗi lần tăng luồng tốn thời gian hàm mũ"
+   },
+   {
+    "key": "D",
+    "text": "Vì số lần tăng luồng phụ thuộc độ lớn của khả năng thông qua"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "Với số nguyên có thể cần tới cỡ C lần; với số vô tỉ có thể không dừng (s18, s19).",
+  "why_wrong": {
+   "A": "Thuật toán không duyệt các lát cắt.",
+   "B": "Nó có tối đa 2|E| cung.",
+   "C": "Tìm một đường tăng chỉ tốn O(|E|)."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w12",
+    "pages": [
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch05b-07",
+  "chapter": "ch05b",
+  "topic": "Edmonds–Karp",
+  "difficulty": "Dễ",
+  "question_text": "Edmonds–Karp khác Ford–Fulkerson tổng quát ở điểm nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Luôn chọn đường có dung lượng lớn nhất"
+   },
+   {
+    "key": "B",
+    "text": "Chỉ dùng cho đồ thị hai phía"
+   },
+   {
+    "key": "C",
+    "text": "Luôn chọn đường tăng luồng ít cung nhất bằng BFS"
+   },
+   {
+    "key": "D",
+    "text": "Không dùng đồ thị tăng luồng"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "Nhờ đó số lần tăng luồng là O(|V|·|E|), không phụ thuộc khả năng thông qua.",
+  "why_wrong": {
+   "A": "Đó là một biến thể khác (chọn đường \"rộng\" nhất).",
+   "B": "Dùng cho mọi mạng.",
+   "D": "Vẫn dùng đồ thị tăng luồng."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w12",
+    "pages": [
+     20
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch05b-08",
+  "chapter": "ch05b",
+  "topic": "Edmonds–Karp",
+  "difficulty": "Trung bình",
+  "question_text": "Mạng: `s→a (10), s→b (5), a→b (4), a→t (6), b→t (8)`. Luồng cực đại bằng bao nhiêu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "11"
+   },
+   {
+    "key": "B",
+    "text": "18"
+   },
+   {
+    "key": "C",
+    "text": "15"
+   },
+   {
+    "key": "D",
+    "text": "14"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "Chặn bởi các cung vào t: 6 + 8 = 14, đạt được bằng s→a = 9 (6 tới t, 3 qua b) và s→b = 5.",
+  "why_wrong": {
+   "A": "Bỏ qua phần luồng đi a→b→t.",
+   "B": "Cung a→b không làm tăng lượng vào t quá 14.",
+   "C": "Tổng khả năng ra khỏi s là 15 nhưng vào t chỉ được 14."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w12",
+    "pages": [
+     20
+    ]
+   }
+  ],
+  "checked_by": "compute"
+ },
+ {
+  "id": "q-ttud-quiz-ch05b-09",
+  "chapter": "ch05b",
+  "topic": "Edmonds–Karp",
+  "difficulty": "Trung bình",
+  "question_text": "Khi có nhiều cung song song cùng chiều `u→v`, lưu bằng ma trận `cap` phải làm gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "`cap[u][v] = max(cap[u][v], c)`"
+   },
+   {
+    "key": "B",
+    "text": "`cap[u][v] += c`"
+   },
+   {
+    "key": "C",
+    "text": "`cap[v][u] += c`"
+   },
+   {
+    "key": "D",
+    "text": "`cap[u][v] = c`"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "Tổng khả năng của các cung song song được cộng dồn.",
+  "why_wrong": {
+   "A": "Chỉ giữ một cung lớn nhất.",
+   "C": "Sai chiều cung.",
+   "D": "Cung sau ghi đè cung trước, luồng cực đại bị thiếu."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w12",
+    "pages": [
+     20
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch05b-10",
+  "chapter": "ch05b",
+  "topic": "Cặp ghép hai phía, đường mở",
+  "difficulty": "Dễ",
+  "question_text": "Đường mở (augmenting path) đối với cặp ghép `M` là đường như thế nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Bắt đầu và kết thúc ở đỉnh chưa ghép, các cạnh luân phiên không thuộc và thuộc `M`"
+   },
+   {
+    "key": "B",
+    "text": "Chỉ gồm các cạnh thuộc `M`"
+   },
+   {
+    "key": "C",
+    "text": "Đi qua mọi đỉnh của đồ thị"
+   },
+   {
+    "key": "D",
+    "text": "Bắt đầu ở đỉnh đã ghép và kết thúc ở đỉnh chưa ghép"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "Đổi trạng thái các cạnh trên đường làm |M| tăng đúng 1.",
+  "why_wrong": {
+   "B": "Các cạnh của M không kề nhau nên không tạo đường dài.",
+   "C": "Đó là đường Hamilton.",
+   "D": "Đổi trạng thái không làm tăng số cạnh ghép."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w12",
+    "pages": [
+     22,
+     23,
+     24
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch05b-11",
+  "chapter": "ch05b",
+  "topic": "Cặp ghép hai phía, đường mở",
+  "difficulty": "Trung bình",
+  "question_text": "Đỉnh trái 1, 2, 3; cạnh `1-a, 1-b, 2-a, 3-b, 3-c`. Kích thước cặp ghép cực đại là bao nhiêu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "1"
+   },
+   {
+    "key": "B",
+    "text": "5"
+   },
+   {
+    "key": "C",
+    "text": "3"
+   },
+   {
+    "key": "D",
+    "text": "2"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "1-b, 2-a, 3-c.",
+  "why_wrong": {
+   "A": "Có nhiều cạnh rời nhau.",
+   "B": "Là số cạnh, nhiều cạnh chung đỉnh.",
+   "D": "Ghép 1-a trước thì phải dùng đường mở 2-a-1-b để sửa."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w12",
+    "pages": [
+     22,
+     23,
+     24
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch05b-12",
+  "chapter": "ch05b",
+  "topic": "Cặp ghép hai phía, đường mở",
+  "difficulty": "Trung bình",
+  "question_text": "Có thể tìm cặp ghép cực đại không trọng số bằng luồng cực đại. Khả năng thông qua của các cung nên đặt thế nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Mọi cung bằng vô cùng"
+   },
+   {
+    "key": "B",
+    "text": "Mọi cung bằng 1: `s→trái`, `trái→phải`, `phải→t`"
+   },
+   {
+    "key": "C",
+    "text": "Cung `s→trái` bằng bậc của đỉnh, còn lại bằng 1"
+   },
+   {
+    "key": "D",
+    "text": "Cung `trái→phải` bằng 0"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "Mỗi đỉnh được ghép tối đa một lần.",
+  "why_wrong": {
+   "A": "Không còn ràng buộc mỗi đỉnh một cạnh.",
+   "C": "Một đỉnh trái sẽ được ghép nhiều lần.",
+   "D": "Không có luồng nào đi qua được."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w12",
+    "pages": [
+     22,
+     23,
+     24
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch05b-13",
+  "chapter": "ch05b",
+  "topic": "Thuật toán Hungary",
+  "difficulty": "Dễ",
+  "question_text": "Trong thuật toán Hungary tìm cặp ghép trọng số lớn nhất, nhãn đỉnh ban đầu được đặt thế nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Mọi nhãn bằng 0"
+   },
+   {
+    "key": "B",
+    "text": "`l(x)` bằng trọng số nhỏ nhất của cạnh kề `x`, `l(y) = 0`"
+   },
+   {
+    "key": "C",
+    "text": "`l(x) = l(y) = 1`"
+   },
+   {
+    "key": "D",
+    "text": "`l(x)` bằng trọng số lớn nhất của cạnh kề `x`, `l(y) = 0`"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "Bảo đảm l(x) + l(y) ≥ w(x, y) với mọi cạnh (s26).",
+  "why_wrong": {
+   "A": "Vi phạm điều kiện khi có trọng số dương.",
+   "B": "Tổng nhãn có thể nhỏ hơn trọng số cạnh.",
+   "C": "Không bảo đảm điều kiện với trọng số lớn."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w12",
+    "pages": [
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch05b-14",
+  "chapter": "ch05b",
+  "topic": "Thuật toán Hungary",
+  "difficulty": "Trung bình",
+  "question_text": "Đồ thị bình đẳng gồm những cạnh nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Các cạnh có `l(x) + l(y) = w(x, y)`"
+   },
+   {
+    "key": "B",
+    "text": "Các cạnh có trọng số bằng nhau"
+   },
+   {
+    "key": "C",
+    "text": "Các cạnh có `l(x) + l(y) > w(x, y)`"
+   },
+   {
+    "key": "D",
+    "text": "Các cạnh có `l(x) = l(y)`"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "Cặp ghép hoàn hảo chỉ gồm các cạnh này là cặp ghép có tổng trọng số lớn nhất.",
+  "why_wrong": {
+   "B": "Bình đẳng nói về quan hệ giữa nhãn và trọng số.",
+   "C": "Những cạnh này còn \"dư\", chưa được dùng.",
+   "D": "Không yêu cầu hai nhãn bằng nhau."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w12",
+    "pages": [
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch05b-15",
+  "chapter": "ch05b",
+  "topic": "Thuật toán Hungary",
+  "difficulty": "Trung bình",
+  "question_text": "Khi không tìm được đường mở, với `S` là các đỉnh X và `T` là các đỉnh Y trên cây, nhãn được sửa thế nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Đặt lại mọi nhãn về 0"
+   },
+   {
+    "key": "B",
+    "text": "Giảm `Δ` cho mọi đỉnh"
+   },
+   {
+    "key": "C",
+    "text": "Giảm `Δ` cho đỉnh thuộc `S`, tăng `Δ` cho đỉnh thuộc `T`"
+   },
+   {
+    "key": "D",
+    "text": "Tăng `Δ` cho đỉnh thuộc `S`, giảm `Δ` cho đỉnh thuộc `T`"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "Cạnh trong cây giữ nguyên tổng nhãn, đồng thời ít nhất một cạnh mới xuất hiện (s27).",
+  "why_wrong": {
+   "A": "Mất toàn bộ tiến độ và vi phạm điều kiện nhãn.",
+   "B": "Vi phạm điều kiện tổng nhãn ≥ trọng số.",
+   "D": "Ngược dấu, không tạo thêm cạnh bình đẳng cần tìm."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w12",
+    "pages": [
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch05b-16",
+  "chapter": "ch05b",
+  "topic": "Thuật toán Hungary",
+  "difficulty": "Trung bình",
+  "question_text": "Ma trận trọng số `[[7, 5], [6, 1]]`. Cặp ghép hoàn hảo có tổng trọng số lớn nhất là bao nhiêu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "8"
+   },
+   {
+    "key": "B",
+    "text": "11"
+   },
+   {
+    "key": "C",
+    "text": "12"
+   },
+   {
+    "key": "D",
+    "text": "13"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "Chọn 5 + 6 = 11; chọn cạnh lớn nhất trước chỉ được 7 + 1 = 8.",
+  "why_wrong": {
+   "A": "Là kết quả khi tham lam lấy 7 trước.",
+   "C": "7 và 5 cùng hàng nên không chọn được cả hai.",
+   "D": "7 và 6 cùng cột nên không chọn được cả hai."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w12",
+    "pages": [
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ]
+   }
+  ],
+  "checked_by": "compute"
+ },
+ {
+  "id": "q-ttud-quiz-ch06-01",
+  "chapter": "ch06",
+  "topic": "Khoảng cách và tích vô hướng",
+  "difficulty": "Dễ",
+  "question_text": "Tích vô hướng của hai vectơ khác 0 bằng 0. Hai vectơ đó thế nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Cùng phương"
+   },
+   {
+    "key": "B",
+    "text": "Ngược hướng"
+   },
+   {
+    "key": "C",
+    "text": "Cùng độ dài"
+   },
+   {
+    "key": "D",
+    "text": "Vuông góc"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "Tích vô hướng bằng |a||b|cos α, bằng 0 khi α = 90°.",
+  "why_wrong": {
+   "A": "Khi đó tích có hướng mới bằng 0.",
+   "B": "Khi đó tích vô hướng âm.",
+   "C": "Không suy ra được từ tích vô hướng."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w13",
+    "pages": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch06-02",
+  "chapter": "ch06",
+  "topic": "Khoảng cách và tích vô hướng",
+  "difficulty": "Trung bình",
+  "question_text": "Để so sánh khoảng cách giữa các điểm nguyên, vì sao nên so sánh **bình phương** khoảng cách?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Vì bình phương không bao giờ tràn số"
+   },
+   {
+    "key": "B",
+    "text": "Vì bình phương luôn nhỏ hơn khoảng cách"
+   },
+   {
+    "key": "C",
+    "text": "Tránh sai số số thực của phép căn mà vẫn giữ nguyên thứ tự"
+   },
+   {
+    "key": "D",
+    "text": "Vì `sqrt` không nhận số nguyên"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "Hàm căn đồng biến nên so sánh bình phương cho cùng kết quả.",
+  "why_wrong": {
+   "A": "Vẫn có thể tràn, cần `long long`.",
+   "B": "Với khoảng cách lớn hơn 1 thì bình phương lớn hơn.",
+   "D": "Có thể truyền số nguyên, kết quả là số thực."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w13",
+    "pages": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch06-03",
+  "chapter": "ch06",
+  "topic": "Tích có hướng, hướng quay",
+  "difficulty": "Dễ",
+  "question_text": "`cross(O, A, B) > 0` cho biết gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Đi từ `O` tới `A` rồi tới `B` là rẽ trái (ngược chiều kim đồng hồ)"
+   },
+   {
+    "key": "B",
+    "text": "Rẽ phải"
+   },
+   {
+    "key": "C",
+    "text": "Ba điểm thẳng hàng"
+   },
+   {
+    "key": "D",
+    "text": "Góc AOB nhọn"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "Dấu của tích có hướng cho biết phía của B so với tia OA.",
+  "why_wrong": {
+   "B": "Ứng với giá trị âm.",
+   "C": "Ứng với giá trị 0.",
+   "D": "Góc nhọn hay tù do tích vô hướng quyết định."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w13",
+    "pages": [
+     10,
+     11,
+     12
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch06-04",
+  "chapter": "ch06",
+  "topic": "Tích có hướng, hướng quay",
+  "difficulty": "Trung bình",
+  "question_text": "`O(0, 0)`, `A(4, 1)`, `B(2, 3)`. Diện tích tam giác `OAB` bằng bao nhiêu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "11"
+   },
+   {
+    "key": "B",
+    "text": "10"
+   },
+   {
+    "key": "C",
+    "text": "5"
+   },
+   {
+    "key": "D",
+    "text": "7"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "Tích có hướng 4·3 − 1·2 = 10, diện tích bằng một nửa.",
+  "why_wrong": {
+   "A": "Là tích vô hướng 4·2 + 1·3.",
+   "B": "Quên chia 2.",
+   "D": "Là nửa của 14 = 4·3 + 1·2, sai dấu."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w13",
+    "pages": [
+     10,
+     11,
+     12
+    ]
+   }
+  ],
+  "checked_by": "compute"
+ },
+ {
+  "id": "q-ttud-quiz-ch06-05",
+  "chapter": "ch06",
+  "topic": "Tích có hướng, hướng quay",
+  "difficulty": "Trung bình",
+  "question_text": "Tọa độ có trị tuyệt đối tới 10^9. Tính tích có hướng bằng `int` gây lỗi gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Tràn số, dấu có thể sai"
+   },
+   {
+    "key": "B",
+    "text": "Không lỗi"
+   },
+   {
+    "key": "C",
+    "text": "Lỗi chia cho 0"
+   },
+   {
+    "key": "D",
+    "text": "Sai số làm tròn"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "Hiệu tọa độ tới 2·10⁹ và tích tới 4·10¹⁸, phải dùng `long long`.",
+  "why_wrong": {
+   "B": "`int` chỉ chứa tới khoảng 2.1·10⁹.",
+   "C": "Không có phép chia.",
+   "D": "Số nguyên không làm tròn; vấn đề là tràn."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w13",
+    "pages": [
+     10,
+     11,
+     12
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch06-06",
+  "chapter": "ch06",
+  "topic": "Đường thẳng, giao đoạn thẳng",
+  "difficulty": "Dễ",
+  "question_text": "Đoạn `AB` và `CD` cắt nhau tại điểm trong của cả hai khi nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Hai đường thẳng `AB`, `CD` không song song"
+   },
+   {
+    "key": "B",
+    "text": "`C`, `D` khác phía so với `AB`, và `A`, `B` khác phía so với `CD`"
+   },
+   {
+    "key": "C",
+    "text": "Hai đoạn có độ dài bằng nhau"
+   },
+   {
+    "key": "D",
+    "text": "Chỉ cần `C`, `D` khác phía so với `AB`"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "Cần cả hai điều kiện.",
+  "why_wrong": {
+   "A": "Hai đường cắt nhau nhưng đoạn có thể không chạm nhau.",
+   "C": "Không liên quan.",
+   "D": "Đường thẳng AB bị cắt nhưng có thể ở ngoài đoạn AB."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w13",
+    "pages": [
+     13,
+     14,
+     15,
+     16,
+     17
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch06-07",
+  "chapter": "ch06",
+  "topic": "Đường thẳng, giao đoạn thẳng",
+  "difficulty": "Trung bình",
+  "question_text": "Đoạn `(0,0)-(4,4)` và `(5,0)-(3,2)`. Hai đoạn có cắt nhau không?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Có, tại (3, 2)"
+   },
+   {
+    "key": "B",
+    "text": "Không, vì hai đường thẳng song song"
+   },
+   {
+    "key": "C",
+    "text": "Có, tại (2.5, 2.5)"
+   },
+   {
+    "key": "D",
+    "text": "Không, dù hai đường thẳng chứa chúng cắt nhau"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "Giao điểm của hai đường là (2.5, 2.5), nằm ngoài đoạn thứ hai (x từ 3 đến 5).",
+  "why_wrong": {
+   "A": "(3, 2) không nằm trên đường y = x.",
+   "B": "Hệ số góc là 1 và −1 nên không song song.",
+   "C": "Điểm này không thuộc đoạn thứ hai."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w13",
+    "pages": [
+     13,
+     14,
+     15,
+     16,
+     17
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch06-08",
+  "chapter": "ch06",
+  "topic": "Đường thẳng, giao đoạn thẳng",
+  "difficulty": "Trung bình",
+  "question_text": "Khi bốn tích có hướng đều bằng 0 (hai đoạn thẳng hàng), cần kiểm tra thêm gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Hình chiếu của hai đoạn trên các trục có giao nhau không"
+   },
+   {
+    "key": "B",
+    "text": "Không cần, chắc chắn cắt nhau"
+   },
+   {
+    "key": "C",
+    "text": "Độ dài hai đoạn có bằng nhau không"
+   },
+   {
+    "key": "D",
+    "text": "Không cần, chắc chắn không cắt nhau"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "Hai đoạn thẳng hàng có thể rời nhau, ví dụ [0,1] và [2,3] trên trục x.",
+  "why_wrong": {
+   "B": "Có thể rời nhau.",
+   "C": "Độ dài không quyết định việc giao nhau.",
+   "D": "Có thể chồng lên nhau."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w13",
+    "pages": [
+     13,
+     14,
+     15,
+     16,
+     17
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch06-09",
+  "chapter": "ch06",
+  "topic": "Diện tích đa giác",
+  "difficulty": "Dễ",
+  "question_text": "Diện tích đa giác tính bằng tổng các tích có hướng rồi chia 2. Vì sao phải lấy giá trị tuyệt đối?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Vì tọa độ có thể âm"
+   },
+   {
+    "key": "B",
+    "text": "Vì đa giác có thể lõm"
+   },
+   {
+    "key": "C",
+    "text": "Vì tổng âm khi các đỉnh được liệt kê theo chiều kim đồng hồ"
+   },
+   {
+    "key": "D",
+    "text": "Vì phép chia cho 2 làm mất dấu"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "Dấu chỉ phản ánh chiều liệt kê.",
+  "why_wrong": {
+   "A": "Tọa độ âm không làm sai công thức.",
+   "B": "Với đa giác lõm, các phần âm tự bù trừ đúng.",
+   "D": "Phép chia không đổi dấu."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w13",
+    "pages": [
+     18
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch06-10",
+  "chapter": "ch06",
+  "topic": "Diện tích đa giác",
+  "difficulty": "Trung bình",
+  "question_text": "Đa giác có các đỉnh `(0,0), (6,0), (6,4), (3,1), (0,4)`. Diện tích bằng bao nhiêu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "24"
+   },
+   {
+    "key": "B",
+    "text": "18"
+   },
+   {
+    "key": "C",
+    "text": "30"
+   },
+   {
+    "key": "D",
+    "text": "15"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "Hình chữ nhật 6 × 4 = 24 trừ tam giác lõm đáy 6, cao 3 (diện tích 9).",
+  "why_wrong": {
+   "A": "Là diện tích hình chữ nhật, bỏ qua đỉnh lõm (3, 1).",
+   "B": "Tính sai chiều cao của phần lõm.",
+   "C": "Quên chia 2."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w13",
+    "pages": [
+     18
+    ]
+   }
+  ],
+  "checked_by": "compute"
+ },
+ {
+  "id": "q-ttud-quiz-ch06-11",
+  "chapter": "ch06",
+  "topic": "Bao lồi",
+  "difficulty": "Dễ",
+  "question_text": "Graham Scan chọn điểm gốc nào trước khi sắp xếp?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Điểm gần gốc tọa độ nhất"
+   },
+   {
+    "key": "B",
+    "text": "Điểm có tung độ nhỏ nhất (nếu bằng nhau thì hoành độ nhỏ nhất)"
+   },
+   {
+    "key": "C",
+    "text": "Trọng tâm của các điểm"
+   },
+   {
+    "key": "D",
+    "text": "Điểm đầu tiên trong dữ liệu"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "Điểm này chắc chắn thuộc bao lồi.",
+  "why_wrong": {
+   "A": "Có thể nằm trong bao lồi.",
+   "C": "Trọng tâm nằm trong bao và thường không phải điểm đã cho.",
+   "D": "Có thể nằm trong bao lồi."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w13",
+    "pages": [
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch06-12",
+  "chapter": "ch06",
+  "topic": "Bao lồi",
+  "difficulty": "Trung bình",
+  "question_text": "Trong Graham Scan, khi nào lấy đỉnh trên cùng của ngăn xếp ra?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Khi ngăn xếp có hơn ba điểm"
+   },
+   {
+    "key": "B",
+    "text": "Khi hai điểm trên cùng và điểm mới không tạo thành rẽ trái"
+   },
+   {
+    "key": "C",
+    "text": "Khi điểm mới xa gốc hơn đỉnh trên cùng"
+   },
+   {
+    "key": "D",
+    "text": "Khi hai điểm trên cùng và điểm mới tạo thành rẽ trái"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "Điểm giữa nằm trong hoặc trên cạnh bao, bị loại khi `ccw ≤ 0`.",
+  "why_wrong": {
+   "A": "Bao lồi có thể có nhiều đỉnh.",
+   "C": "Khoảng cách không quyết định tính lồi.",
+   "D": "Rẽ trái là đúng chiều, giữ lại."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w13",
+    "pages": [
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch06-13",
+  "chapter": "ch06",
+  "topic": "Bao lồi",
+  "difficulty": "Trung bình",
+  "question_text": "Các điểm `(0,0), (4,0), (4,4), (0,4), (2,2), (2,0)`. Bao lồi (không giữ điểm nằm trên cạnh) có bao nhiêu đỉnh?",
+  "options": [
+   {
+    "key": "A",
+    "text": "4"
+   },
+   {
+    "key": "B",
+    "text": "5"
+   },
+   {
+    "key": "C",
+    "text": "3"
+   },
+   {
+    "key": "D",
+    "text": "6"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "(2, 2) nằm bên trong, (2, 0) nằm trên cạnh dưới.",
+  "why_wrong": {
+   "B": "Đã tính cả (2, 0) dù điểm này nằm trên cạnh.",
+   "C": "Hình vuông cần đủ bốn đỉnh.",
+   "D": "Tính tất cả các điểm."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w13",
+    "pages": [
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch06-14",
+  "chapter": "ch06",
+  "topic": "Bao lồi",
+  "difficulty": "Trung bình",
+  "question_text": "Độ phức tạp của Graham Scan với n điểm và phần nào chiếm nhiều thời gian nhất?",
+  "options": [
+   {
+    "key": "A",
+    "text": "O(n²), do bước quét ngăn xếp"
+   },
+   {
+    "key": "B",
+    "text": "O(n), do bước tìm điểm thấp nhất"
+   },
+   {
+    "key": "C",
+    "text": "O(n log n), do bước sắp xếp theo góc"
+   },
+   {
+    "key": "D",
+    "text": "O(n log n), do bước quét ngăn xếp"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "Bước quét là O(n) vì mỗi điểm vào và ra ngăn xếp tối đa một lần.",
+  "why_wrong": {
+   "A": "Tổng số lần lấy ra không vượt quá n.",
+   "B": "Bước sắp xếp chi phối tổng thời gian.",
+   "D": "Bước quét chỉ O(n)."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w13",
+    "pages": [
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch06-15",
+  "chapter": "ch06",
+  "topic": "Điểm trong đa giác lồi",
+  "difficulty": "Dễ",
+  "question_text": "Kiểm tra một điểm nằm trong đa giác lồi n đỉnh (đã sắp ngược chiều kim đồng hồ) nhanh nhất theo slide là bao nhiêu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "O(n log n)"
+   },
+   {
+    "key": "B",
+    "text": "O(n)"
+   },
+   {
+    "key": "C",
+    "text": "O(1)"
+   },
+   {
+    "key": "D",
+    "text": "O(log n)"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "Chặt nhị phân tìm \"rẻ quạt\" từ P₀ chứa điểm, rồi kiểm tra một cạnh.",
+  "why_wrong": {
+   "A": "Là chi phí tìm bao lồi.",
+   "B": "Là cách kiểm tra mọi cạnh, đúng nhưng chậm hơn.",
+   "C": "Phải xác định cạnh cần so sánh."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w13",
+    "pages": [
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch06-16",
+  "chapter": "ch06",
+  "topic": "Điểm trong đa giác lồi",
+  "difficulty": "Trung bình",
+  "question_text": "Sau khi tìm được rẻ quạt `(P₀, P_l, P_r)` với `r = l + 1`, bước cuối cần kiểm tra gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "`T` nằm bên trái tia `P₀P_l`"
+   },
+   {
+    "key": "B",
+    "text": "`T` gần `P₀` hơn `P_l`"
+   },
+   {
+    "key": "C",
+    "text": "Điểm `T` và `P₀` cùng phía so với cạnh `P_l P_r`"
+   },
+   {
+    "key": "D",
+    "text": "Diện tích tam giác `P₀P_lP_r` khác 0"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "Nếu khác phía thì T vượt ra ngoài cạnh.",
+  "why_wrong": {
+   "A": "Đã bảo đảm từ bước chặt nhị phân.",
+   "B": "Khoảng cách không quyết định được.",
+   "D": "Đa giác lồi chặt nên luôn khác 0."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w13",
+    "pages": [
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch07-01",
+  "chapter": "ch07",
+  "topic": "Boyer–Moore",
+  "difficulty": "Dễ",
+  "question_text": "Boyer–Moore so khớp các ký tự của mẫu theo chiều nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Mẫu trượt từ trái sang phải, so ký tự từ phải sang trái"
+   },
+   {
+    "key": "B",
+    "text": "Mẫu trượt từ phải sang trái"
+   },
+   {
+    "key": "C",
+    "text": "So ngẫu nhiên các vị trí"
+   },
+   {
+    "key": "D",
+    "text": "Mẫu trượt và so ký tự đều từ trái sang phải"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "Nhờ so từ cuối nên khi lệch có thể nhảy xa.",
+  "why_wrong": {
+   "B": "Mẫu vẫn trượt từ trái sang phải.",
+   "C": "Thứ tự so là cố định.",
+   "D": "Đó là cách của thuật toán thô và KMP."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w14",
+    "pages": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch07-02",
+  "chapter": "ch07",
+  "topic": "Boyer–Moore",
+  "difficulty": "Trung bình",
+  "question_text": "Mẫu `P = abcab` (chỉ số từ 0). Giá trị `Last[a], Last[b], Last[c], Last[d]` là gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "0, 1, 2, −1"
+   },
+   {
+    "key": "B",
+    "text": "3, 4, 2, −1"
+   },
+   {
+    "key": "C",
+    "text": "3, 4, 2, 0"
+   },
+   {
+    "key": "D",
+    "text": "4, 5, 3, 0"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "Lấy vị trí phải nhất; ký tự không có trong mẫu nhận −1.",
+  "why_wrong": {
+   "A": "Đây là vị trí trái nhất.",
+   "C": "Dùng 0 sẽ lẫn với ký tự ở vị trí 0 của mẫu.",
+   "D": "Là giá trị khi đánh chỉ số từ 1 (như s8), không phải từ 0."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w14",
+    "pages": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ]
+   }
+  ],
+  "checked_by": "compute"
+ },
+ {
+  "id": "q-ttud-quiz-ch07-03",
+  "chapter": "ch07",
+  "topic": "Boyer–Moore",
+  "difficulty": "Trung bình",
+  "question_text": "Mẫu dài 5 lệch ở `j = 4`, ký tự của văn bản tại đó không có trong mẫu (`Last = −1`). Mẫu dịch bao nhiêu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "6"
+   },
+   {
+    "key": "B",
+    "text": "1"
+   },
+   {
+    "key": "C",
+    "text": "4"
+   },
+   {
+    "key": "D",
+    "text": "5"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "j − Last = 4 − (−1) = 5: nhảy qua hẳn ký tự đó.",
+  "why_wrong": {
+   "A": "Dịch quá xa, có thể bỏ sót vị trí khớp.",
+   "B": "Chỉ dịch 1 khi j − Last ≤ 1.",
+   "C": "Là kết quả sai khi dùng Last = 0 cho ký tự không xuất hiện."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w14",
+    "pages": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch07-04",
+  "chapter": "ch07",
+  "topic": "Boyer–Moore",
+  "difficulty": "Trung bình",
+  "question_text": "Vì sao công thức dịch là `max(j − Last[x], 1)` chứ không chỉ `j − Last[x]`?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Vì `Last[x]` có thể bằng −1"
+   },
+   {
+    "key": "B",
+    "text": "Để tránh vượt quá cuối văn bản"
+   },
+   {
+    "key": "C",
+    "text": "Vì `Last[x]` có thể lớn hơn `j`, làm độ dịch âm hoặc bằng 0"
+   },
+   {
+    "key": "D",
+    "text": "Để tăng tốc độ"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "Lấy tối thiểu 1 để mẫu luôn tiến lên.",
+  "why_wrong": {
+   "A": "Khi đó độ dịch là j + 1, vẫn dương.",
+   "B": "Điều kiện `s ≤ N − M` lo việc này.",
+   "D": "Lấy max với 1 là để đúng, không phải để nhanh."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w14",
+    "pages": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch07-05",
+  "chapter": "ch07",
+  "topic": "Rabin–Karp",
+  "difficulty": "Dễ",
+  "question_text": "Khi mã băm của cửa sổ bằng mã băm của mẫu thì phải làm gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Bỏ qua cửa sổ"
+   },
+   {
+    "key": "B",
+    "text": "So sánh từng ký tự để xác nhận"
+   },
+   {
+    "key": "C",
+    "text": "Kết luận ngay là khớp"
+   },
+   {
+    "key": "D",
+    "text": "Đổi modulo rồi băm lại toàn bộ"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "Hai xâu khác nhau có thể trùng mã (va chạm).",
+  "why_wrong": {
+   "A": "Sẽ bỏ sót vị trí khớp thật.",
+   "C": "Có thể sai do va chạm.",
+   "D": "Không cần thiết và rất chậm."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w14",
+    "pages": [
+     16,
+     17,
+     18
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch07-06",
+  "chapter": "ch07",
+  "topic": "Rabin–Karp",
+  "difficulty": "Trung bình",
+  "question_text": "Cơ số `d = 10`, `Q = 13`, mẫu dài 3. Cửa sổ `314` có mã 2. Trượt sang `141` (thêm ký tự `1`), mã mới là bao nhiêu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "8"
+   },
+   {
+    "key": "B",
+    "text": "1"
+   },
+   {
+    "key": "C",
+    "text": "2"
+   },
+   {
+    "key": "D",
+    "text": "11"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "141 mod 13 = 11. Theo công thức: e = 100 mod 13 = 9; (2 − 3·9)·10 + 1 = −249, lấy dư theo 13 được 11.",
+  "why_wrong": {
+   "A": "Tính sai khi quên bỏ ký tự đầu: (2·10 + 1) mod 13 = 8.",
+   "B": "Chỉ là ký tự mới thêm.",
+   "C": "Mã phải thay đổi theo nội dung cửa sổ."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w14",
+    "pages": [
+     16,
+     17,
+     18
+    ]
+   }
+  ],
+  "checked_by": "compute"
+ },
+ {
+  "id": "q-ttud-quiz-ch07-07",
+  "chapter": "ch07",
+  "topic": "Rabin–Karp",
+  "difficulty": "Trung bình",
+  "question_text": "Trong C++, `(codeT - x) % Q` có thể cho giá trị âm. Cách sửa thông dụng là gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "`((codeT - x) % Q + Q) % Q`"
+   },
+   {
+    "key": "B",
+    "text": "Không cần sửa"
+   },
+   {
+    "key": "C",
+    "text": "`(codeT - x) / Q`"
+   },
+   {
+    "key": "D",
+    "text": "`abs((codeT - x) % Q)`"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "Cộng thêm Q rồi lấy dư để đưa về đoạn [0, Q − 1].",
+  "why_wrong": {
+   "B": "Mã âm sẽ không bằng mã của mẫu dù nội dung khớp.",
+   "C": "Phép chia không cho số dư.",
+   "D": "Đổi dấu cho ra số dư khác, ví dụ −3 theo mod 13 là 10 chứ không phải 3."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w14",
+    "pages": [
+     16,
+     17,
+     18
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch07-08",
+  "chapter": "ch07",
+  "topic": "Rabin–Karp",
+  "difficulty": "Trung bình",
+  "question_text": "Trường hợp xấu nhất của Rabin–Karp tốn bao nhiêu thời gian?",
+  "options": [
+   {
+    "key": "A",
+    "text": "O(N log M)"
+   },
+   {
+    "key": "B",
+    "text": "O(M²)"
+   },
+   {
+    "key": "C",
+    "text": "O(N·M)"
+   },
+   {
+    "key": "D",
+    "text": "O(N + M)"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "Khi mọi cửa sổ đều trùng mã, ví dụ T = aaaa…a, P = aa…a, phải so từng ký tự.",
+  "why_wrong": {
+   "A": "Thuật toán không có bước tìm kiếm nhị phân.",
+   "B": "Phải trượt qua toàn bộ văn bản dài N.",
+   "D": "Là thời gian trung bình khi ít va chạm."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w14",
+    "pages": [
+     16,
+     17,
+     18
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch07-09",
+  "chapter": "ch07",
+  "topic": "KMP",
+  "difficulty": "Dễ",
+  "question_text": "`π[q]` trong KMP có nghĩa là gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Số lần `P[1..q]` xuất hiện trong văn bản"
+   },
+   {
+    "key": "B",
+    "text": "Vị trí xuất hiện đầu tiên của `P[q]`"
+   },
+   {
+    "key": "C",
+    "text": "Độ dài xâu đối xứng dài nhất kết thúc tại `q`"
+   },
+   {
+    "key": "D",
+    "text": "Độ dài tiền tố dài nhất của `P` đồng thời là hậu tố **ngặt** của `P[1..q]`"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "Khi lệch, chỉ cần tiếp tục từ độ dài này mà không đọc lại văn bản.",
+  "why_wrong": {
+   "A": "π chỉ phụ thuộc vào mẫu.",
+   "B": "Không liên quan đến vị trí một ký tự.",
+   "C": "Tiền tố bằng hậu tố khác với đối xứng."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w14",
+    "pages": [
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch07-10",
+  "chapter": "ch07",
+  "topic": "KMP",
+  "difficulty": "Trung bình",
+  "question_text": "Mẫu `P = ababaca`. Mảng `π` là gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "0 1 0 1 0 0 1"
+   },
+   {
+    "key": "B",
+    "text": "0 0 1 2 3 0 1"
+   },
+   {
+    "key": "C",
+    "text": "1 2 3 4 5 0 1"
+   },
+   {
+    "key": "D",
+    "text": "0 0 1 2 3 4 5"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "Ví dụ q = 5 (ababa): tiền tố \"aba\" là hậu tố ngặt dài nhất.",
+  "why_wrong": {
+   "A": "Không khớp định nghĩa: π[2] = 0 vì a ≠ b.",
+   "C": "Hậu tố phải ngặt nên không lấy cả xâu.",
+   "D": "Ký tự c làm π trở về 0."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w14",
+    "pages": [
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47
+    ]
+   }
+  ],
+  "checked_by": "compute"
+ },
+ {
+  "id": "q-ttud-quiz-ch07-11",
+  "chapter": "ch07",
+  "topic": "KMP",
+  "difficulty": "Trung bình",
+  "question_text": "Đang khớp `q = 5` ký tự của `P = ababaca` thì gặp ký tự `b` (cần `c`). KMP làm gì tiếp?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Đặt `q = π[5] = 3`, so tiếp `P[4] = b` với ký tự đó và khớp, `q = 4`"
+   },
+   {
+    "key": "B",
+    "text": "Đặt `q = 0` rồi đọc lại văn bản từ đầu cửa sổ + 1"
+   },
+   {
+    "key": "C",
+    "text": "Đặt `q = 0` và bỏ qua ký tự `b`"
+   },
+   {
+    "key": "D",
+    "text": "Đặt `q = 4` không cần so sánh"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "Phần \"aba\" đã khớp được tái sử dụng, không lùi con trỏ văn bản.",
+  "why_wrong": {
+   "B": "Đây là cách của thuật toán thô.",
+   "C": "Bỏ sót khả năng khớp nối tiếp.",
+   "D": "Phải so ký tự trước khi tăng q."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w14",
+    "pages": [
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch07-12",
+  "chapter": "ch07",
+  "topic": "KMP",
+  "difficulty": "Trung bình",
+  "question_text": "Sau khi tìm thấy một lần khớp hoàn toàn (`q = M`), phải gán `q` bằng gì để không bỏ sót các lần xuất hiện chồng lấn?",
+  "options": [
+   {
+    "key": "A",
+    "text": "`M − 1`"
+   },
+   {
+    "key": "B",
+    "text": "`π[M]`"
+   },
+   {
+    "key": "C",
+    "text": "`1`"
+   },
+   {
+    "key": "D",
+    "text": "`0`"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "Phần hậu tố trùng tiền tố có thể là khởi đầu của lần khớp kế tiếp, ví dụ P = aa trong aaa.",
+  "why_wrong": {
+   "A": "Không bảo đảm M − 1 ký tự cuối khớp với tiền tố.",
+   "C": "Chỉ đúng trong vài trường hợp riêng.",
+   "D": "Bỏ sót lần khớp chồng lấn."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w14",
+    "pages": [
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch07-13",
+  "chapter": "ch07",
+  "topic": "KMP",
+  "difficulty": "Trung bình",
+  "question_text": "Tổng thời gian của KMP với văn bản dài N và mẫu dài M là bao nhiêu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "O(N + M)"
+   },
+   {
+    "key": "B",
+    "text": "O(N/M)"
+   },
+   {
+    "key": "C",
+    "text": "O(N log M)"
+   },
+   {
+    "key": "D",
+    "text": "O(N·M)"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "Tính π mất O(M); khi quét, tổng số lần giảm q không vượt quá số lần tăng q ≤ N.",
+  "why_wrong": {
+   "B": "Là trường hợp tốt của Boyer–Moore; KMP luôn đọc mọi ký tự văn bản.",
+   "C": "Không có bước nào mang hệ số log.",
+   "D": "Là trường hợp xấu nhất của thuật toán thô."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w14",
+    "pages": [
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch08-01",
+  "chapter": "ch08",
+  "topic": "Lớp P, NP, NPC",
+  "difficulty": "Dễ",
+  "question_text": "Một bài toán quyết định thuộc lớp NP khi nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Khi giải được trong thời gian đa thức"
+   },
+   {
+    "key": "B",
+    "text": "Khi mọi thuật toán đều chạy thời gian hàm mũ"
+   },
+   {
+    "key": "C",
+    "text": "Khi có thể kiểm chứng một lời giải ứng viên trong thời gian đa thức"
+   },
+   {
+    "key": "D",
+    "text": "Khi không thể giải trong thời gian đa thức"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "Đây là định nghĩa qua bộ kiểm chứng.",
+  "why_wrong": {
+   "A": "Đó là lớp P, một phần của NP.",
+   "B": "Chưa ai chứng minh được điều này cho NP.",
+   "D": "NP không có nghĩa là \"không đa thức\"."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w15",
+    "pages": [
+     8,
+     9,
+     10,
+     11
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch08-02",
+  "chapter": "ch08",
+  "topic": "Lớp P, NP, NPC",
+  "difficulty": "Trung bình",
+  "question_text": "Nếu tìm được thuật toán đa thức cho **một** bài toán NP-đầy đủ thì suy ra điều gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Mọi bài toán đều giải được trong đa thức"
+   },
+   {
+    "key": "B",
+    "text": "P ≠ NP"
+   },
+   {
+    "key": "C",
+    "text": "Chỉ bài toán đó thuộc P"
+   },
+   {
+    "key": "D",
+    "text": "P = NP"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "Mọi bài toán NP quy dẫn được về bài toán đó trong thời gian đa thức.",
+  "why_wrong": {
+   "A": "Có bài toán nằm ngoài NP, thậm chí không giải được bằng máy tính.",
+   "B": "Ngược lại.",
+   "C": "Tính đầy đủ kéo theo mọi bài toán NP."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w15",
+    "pages": [
+     8,
+     9,
+     10,
+     11
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch08-03",
+  "chapter": "ch08",
+  "topic": "Lớp P, NP, NPC",
+  "difficulty": "Trung bình",
+  "question_text": "Khẳng định nào hiện **chưa** được chứng minh?",
+  "options": [
+   {
+    "key": "A",
+    "text": "P ≠ NP"
+   },
+   {
+    "key": "B",
+    "text": "NPC ⊆ NP"
+   },
+   {
+    "key": "C",
+    "text": "CIRCUIT-SAT là NP-đầy đủ"
+   },
+   {
+    "key": "D",
+    "text": "P ⊆ NP"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "Đây là câu hỏi mở; đa số chỉ tin là đúng.",
+  "why_wrong": {
+   "B": "Có ngay từ định nghĩa NP-đầy đủ.",
+   "C": "Đã được chứng minh (Cook–Levin).",
+   "D": "Giải được trong đa thức thì kiểm chứng được trong đa thức."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w15",
+    "pages": [
+     8,
+     9,
+     10,
+     11
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch08-04",
+  "chapter": "ch08",
+  "topic": "Bài toán quyết định và tối ưu",
+  "difficulty": "Dễ",
+  "question_text": "Dạng quyết định của bài toán tập độc lập cực đại là gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Liệt kê mọi tập độc lập có `k` đỉnh"
+   },
+   {
+    "key": "B",
+    "text": "Tìm tập độc lập lớn nhất của `G`"
+   },
+   {
+    "key": "C",
+    "text": "Đếm số tập độc lập của `G`"
+   },
+   {
+    "key": "D",
+    "text": "Cho đồ thị `G` và số `k`: có tập độc lập gồm ít nhất `k` đỉnh không?"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "Thêm ngưỡng k để câu trả lời là có hoặc không.",
+  "why_wrong": {
+   "A": "Đây là bài toán liệt kê.",
+   "B": "Đây là bài toán tối ưu.",
+   "C": "Đây là bài toán đếm."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w15",
+    "pages": [
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch08-05",
+  "chapter": "ch08",
+  "topic": "Bài toán quyết định và tối ưu",
+  "difficulty": "Trung bình",
+  "question_text": "Có thuật toán giải bài toán quyết định \"có chu trình TSP dài ≤ k?\" (độ dài nguyên không âm). Tìm **độ dài** tối ưu bằng cách nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Không thể suy ra từ bài toán quyết định"
+   },
+   {
+    "key": "B",
+    "text": "Tìm kiếm nhị phân theo `k`"
+   },
+   {
+    "key": "C",
+    "text": "Gọi một lần với `k = 0`"
+   },
+   {
+    "key": "D",
+    "text": "Thử mọi hoán vị"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "Câu trả lời đơn điệu theo k, chỉ cần O(log tổng độ dài) lần gọi.",
+  "why_wrong": {
+   "A": "Hai dạng liên hệ chặt với nhau.",
+   "C": "Chỉ biết có chu trình dài 0 hay không.",
+   "D": "Không tận dụng thuật toán quyết định."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w15",
+    "pages": [
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch08-06",
+  "chapter": "ch08",
+  "topic": "Phép quy dẫn, chứng minh NP-đầy đủ",
+  "difficulty": "Dễ",
+  "question_text": "`A ≺ B` (A quy dẫn đa thức về B) cho biết gì về độ khó?",
+  "options": [
+   {
+    "key": "A",
+    "text": "A và B khó như nhau"
+   },
+   {
+    "key": "B",
+    "text": "A khó ít nhất bằng B"
+   },
+   {
+    "key": "C",
+    "text": "B khó ít nhất bằng A"
+   },
+   {
+    "key": "D",
+    "text": "B thuộc lớp P"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "Giải được B trong đa thức thì cũng giải được A.",
+  "why_wrong": {
+   "A": "Cần quy dẫn theo cả hai chiều.",
+   "B": "Ngược chiều.",
+   "D": "Quy dẫn không nói B dễ."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w15",
+    "pages": [
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch08-07",
+  "chapter": "ch08",
+  "topic": "Phép quy dẫn, chứng minh NP-đầy đủ",
+  "difficulty": "Trung bình",
+  "question_text": "Để chứng minh bài toán mới `L` là NP-đầy đủ, cần làm những gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Chỉ quy dẫn một bài toán NP-đầy đủ về `L`"
+   },
+   {
+    "key": "B",
+    "text": "Chỉ ra mọi thuật toán giải `L` đều chậm"
+   },
+   {
+    "key": "C",
+    "text": "Chỉ ra `L ∈ NP` và quy dẫn một bài toán NP-đầy đủ đã biết **về** `L`"
+   },
+   {
+    "key": "D",
+    "text": "Chỉ ra `L ∈ NP` và quy dẫn `L` về một bài toán NP-đầy đủ"
+   }
+  ],
+  "answer": "C",
+  "why_correct": "Theo sơ đồ chứng minh ở s26.",
+  "why_wrong": {
+   "A": "Mới suy ra L là NP-khó, còn thiếu L ∈ NP.",
+   "B": "Không cần và chưa ai làm được.",
+   "D": "Sai chiều: điều này đúng với mọi bài toán NP."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w15",
+    "pages": [
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch08-08",
+  "chapter": "ch08",
+  "topic": "Phép quy dẫn, chứng minh NP-đầy đủ",
+  "difficulty": "Trung bình",
+  "question_text": "Trong phép quy dẫn HAM-CYCLE ≺ TSP với ngưỡng `k = 0`, chi phí được đặt thế nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "0 cho mọi cạnh"
+   },
+   {
+    "key": "B",
+    "text": "Chi phí ngẫu nhiên"
+   },
+   {
+    "key": "C",
+    "text": "1 cho cạnh có trong `G`, 0 cho cạnh không có trong `G`"
+   },
+   {
+    "key": "D",
+    "text": "0 cho cạnh có trong `G`, 1 cho cạnh không có trong `G`"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "Chu trình TSP có tổng 0 khi và chỉ khi chỉ dùng các cạnh của G.",
+  "why_wrong": {
+   "A": "Mọi chu trình đều có tổng 0, không phân biệt được.",
+   "B": "Phép quy dẫn phải bảo toàn câu trả lời.",
+   "C": "Khi đó tổng 0 ứng với chu trình của đồ thị bù."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w15",
+    "pages": [
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch08-09",
+  "chapter": "ch08",
+  "topic": "Phép quy dẫn, chứng minh NP-đầy đủ",
+  "difficulty": "Trung bình",
+  "question_text": "Dạng tối ưu của TSP được xếp vào lớp nào là chính xác nhất?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Không giải được bằng máy tính"
+   },
+   {
+    "key": "B",
+    "text": "NP-khó"
+   },
+   {
+    "key": "C",
+    "text": "P"
+   },
+   {
+    "key": "D",
+    "text": "NP-đầy đủ"
+   }
+  ],
+  "answer": "B",
+  "why_correct": "Khó ít nhất bằng bài toán quyết định TSP (NP-đầy đủ), nhưng bản thân nó không phải bài toán quyết định.",
+  "why_wrong": {
+   "A": "Giải được bằng vét cạn hoặc quy hoạch động, chỉ là chậm.",
+   "C": "Chưa biết thuật toán đa thức.",
+   "D": "Định nghĩa NP-đầy đủ chỉ dành cho bài toán quyết định thuộc NP."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w15",
+    "pages": [
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch08-10",
+  "chapter": "ch08",
+  "topic": "Tiếp cận bài toán NP-khó",
+  "difficulty": "Dễ",
+  "question_text": "Gặp bài toán NP-khó với `n ≤ 18`, cách nào thường khả thi để có lời giải **chính xác**?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Quy hoạch động bitmask hoặc nhánh cận"
+   },
+   {
+    "key": "B",
+    "text": "Tham lam"
+   },
+   {
+    "key": "C",
+    "text": "Duyệt mọi hoán vị"
+   },
+   {
+    "key": "D",
+    "text": "Không có cách nào"
+   }
+  ],
+  "answer": "A",
+  "why_correct": "2¹⁸ · 18² ≈ 8.5 × 10⁷ phép tính, chạy được trong khoảng một giây.",
+  "why_wrong": {
+   "B": "Nhanh nhưng không bảo đảm chính xác.",
+   "C": "18! ≈ 6.4 × 10¹⁵, quá lớn.",
+   "D": "Kích thước nhỏ vẫn giải chính xác được."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w15",
+    "pages": [
+     34,
+     35
+    ]
+   }
+  ],
+  "checked_by": "review"
+ },
+ {
+  "id": "q-ttud-quiz-ch08-11",
+  "chapter": "ch08",
+  "topic": "Tiếp cận bài toán NP-khó",
+  "difficulty": "Trung bình",
+  "question_text": "Thuật toán xấp xỉ khác heuristic ở điểm nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Luôn chạy chậm hơn"
+   },
+   {
+    "key": "B",
+    "text": "Chỉ dùng cho bài toán thuộc P"
+   },
+   {
+    "key": "C",
+    "text": "Luôn cho lời giải tối ưu"
+   },
+   {
+    "key": "D",
+    "text": "Có chứng minh về mức sai lệch so với tối ưu"
+   }
+  ],
+  "answer": "D",
+  "why_correct": "Ví dụ Greedy4 cho cái túi luôn đạt ít nhất ½ OPT.",
+  "why_wrong": {
+   "A": "Thuật toán xấp xỉ thường chạy đa thức và nhanh.",
+   "B": "Chủ yếu dùng cho bài toán NP-khó.",
+   "C": "Đó là thuật toán chính xác."
+  },
+  "lecture_refs": [
+   {
+    "source_id": "src-ttud-w15",
+    "pages": [
+     34,
+     35
+    ]
+   }
+  ],
+  "checked_by": "review"
+ }
+]

@@ -1,0 +1,143 @@
+{
+ "doc": "cn-exam-gk20202",
+ "source": "computer-networks/past-exams/Midterm-20202-online.pdf",
+ "questions": [
+  {
+   "id": "cn-exam-gk20202:c01",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Kiến trúc phân tầng",
+   "type": "short",
+   "stem": "Map following protocols, mechanisms to corresponding layers of TCP/IP model: CSMA, Manchester, Ethernet, HTTP, UDP, IP, ICMP, OSPF",
+   "options": [],
+   "answer": "CSMA: data link; Manchester: physical; Ethernet: data link (và physical); HTTP: application; UDP: transport; IP: network; ICMP: network; OSPF: network",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-gk20202",
+     "pages": [
+      1
+     ],
+     "no": "c01"
+    }
+   ],
+   "note": "Đề in \"UCP\", hiểu là UDP. Tài liệu nguồn không có đáp án."
+  },
+  {
+   "id": "cn-exam-gk20202:c02",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Địa chỉ IP",
+   "type": "short",
+   "stem": "Let's generate an IP address from your student ID by inserting a \"dot\" after each two digits. For example, if your student ID is 12345678 then the IP address is 12.34.56.78.\na) What is IP address generated?\nb) If netmask of this IP address is 27, what is the address of the network this address belongs to? Explain how did you find it.",
+   "options": [],
+   "answer": "Với ví dụ trong đề: a) 12.34.56.78. b) 12.34.56.64/27.",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-gk20202",
+     "pages": [
+      1
+     ],
+     "no": "c02"
+    }
+   ],
+   "explanation": "/27: khối 32 địa chỉ; 78 = 010|01110 → giữ 3 bit đầu 010|00000 = 64. Làm tương tự với mã số của mình: octet cuối chia lấy phần nguyên cho 32 rồi nhân 32."
+  },
+  {
+   "id": "cn-exam-gk20202:c03",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Kiểm soát luồng và lỗi ARQ",
+   "type": "short",
+   "stem": "Data packets of length L=100 bytes each are sent over a channel of 100kbps. The propagation delay from the source to the destination (or in the reversed direction) is 20ms. Data are transmitted using Sliding windows flow control mechanism.\na) The channel utilization efficiency is defined as the ratio between time spent for transmitting data at the source and the channel occupation time. What is the channel utilization efficiency function? Explain how you arrive to this function.\nb) What should be the window size so that the channel utilization efficiency is 50%?",
+   "options": [],
+   "answer": "a) $\\eta=\\frac{W\\,t_F}{t_F+2t_P}$ khi $W t_F< t_F+2t_P$, ngược lại $\\eta=1$ (bỏ qua thời gian phát ACK). b) W = 3.",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-gk20202",
+     "pages": [
+      1
+     ],
+     "no": "c03"
+    }
+   ],
+   "explanation": "$t_F$ = 800/100000 = 8 ms, $2t_P$ = 40 ms → η = 8W/48 = W/6 = 0,5 → W = 3."
+  },
+  {
+   "id": "cn-exam-gk20202:c04",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Chia mạng con",
+   "type": "short",
+   "stem": "An administrator is given a space of IP addresses corresponding to the network 192.168.4.0 /24, he has to form N subnetworks from this space. N = the last digit of your student number mod 5 + 2. Explain how to form subnetworks and: a. value of N. b. Network address of each subnet? The netmask for each subnet? c. The maximum number of hosts allowable in each subnetwork?",
+   "options": [],
+   "answer": "Với N = 3 (ví dụ trong đề): mượn 2 bit (2^2 = 4 ≥ 3) → mặt nạ /26 = 255.255.255.192; các mạng con 192.168.4.0, 192.168.4.64, 192.168.4.128 (dư 192.168.4.192); tối đa 2^6 − 2 = 62 máy mỗi mạng.",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-gk20202",
+     "pages": [
+      1
+     ],
+     "no": "c04"
+    }
+   ],
+   "explanation": "Tổng quát: N = 2 → mượn 1 bit, /25, 126 máy; N = 3–4 → /26, 62 máy; N = 5–6 → 3 bit, /27, 30 máy."
+  },
+  {
+   "id": "cn-exam-gk20202:c05",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Định tuyến",
+   "type": "short",
+   "stem": "A company has three LANs for its three branches in Saigon, Da Nang and Hanoi, see figure. The three LANs are connected to each other by routers named Hanoi router, Saigon router and Danang router (Hanoi router nối Internet qua 4.7.10.10).\na) Assign IP addresses and network masks for all interfaces (Hn/Sg/Dn-workstation Eth0; Eth0, Eth1, Eth2 của ba router). Interfaces of the same link should be assigned IP addresses belonging to the same subnetwork.\nb) What is the network address of Hanoi LAN? Saigon LAN? and Danang LAN?\nc) What should be the routing table of routers Hanoi, Saigon and Danang so that computers in all LAN can communicate with each other and with the Internet.",
+   "options": [],
+   "answer": "Một lời giải mẫu: a) chọn 3 mạng LAN 192.168.1.0/24 (Hanoi), 192.168.2.0/24 (Saigon), 192.168.3.0/24 (Danang), mỗi liên kết router–router dùng một mạng /30 riêng (vd 10.0.0.0/30, 10.0.0.4/30, 10.0.0.8/30); giao diện router phía LAN lấy .1, máy trạm lấy .10. b) Chính là ba địa chỉ mạng LAN đã chọn. c) Mỗi router: các mạng nối trực tiếp; một dòng tĩnh cho mỗi LAN xa qua địa chỉ next hop ở đầu kia liên kết; router không nối Internet đặt tuyến mặc định 0.0.0.0/0 trỏ về router nối Internet, còn router nối Internet đặt 0.0.0.0/0 qua next hop phía ISP.",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-gk20202",
+     "pages": [
+      1,
+      2
+     ],
+     "no": "c05"
+    }
+   ],
+   "note": "Bài thiết kế mở, có nhiều đáp án đúng; tài liệu nguồn không có đáp án.",
+   "images": [
+    "assets/questions/cn-exam-gk20202_c05-1.webp"
+   ]
+  },
+  {
+   "id": "cn-exam-gk20202:c06",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "UDP",
+   "type": "short",
+   "stem": "Why does UDP exist? Would it not have been enough to just let user processes encapsulate data directly in IP packets?",
+   "options": [],
+   "answer": "Không đủ. IP chỉ đưa gói tới đúng máy; UDP bổ sung số hiệu cổng để dồn/phân kênh tới đúng tiến trình, và checksum kiểm tra cả phần dữ liệu. UDP vẫn giữ được sự đơn giản, không liên kết, ít phụ phí cho các ứng dụng không cần độ tin cậy của TCP.",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-gk20202",
+     "pages": [
+      2
+     ],
+     "no": "c06"
+    }
+   ],
+   "note": "Tài liệu nguồn không có đáp án."
+  }
+ ],
+ "shared_question_refs": []
+}

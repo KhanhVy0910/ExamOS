@@ -1,0 +1,620 @@
+[
+ {
+  "id": "is-quiz-01",
+  "kind": "mooc-quiz",
+  "source": "input-materials/information-security/exercises/Quiz 1 - Các khái niệm cơ bản về ATTT _ Quiz 1 - Các khái niệm cơ bản về ATTT _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+  "status": "PROCESSED",
+  "pages": 3,
+  "unprocessed": [],
+  "questions": 7,
+  "note": "",
+  "outputs": [
+   "sources/is-quiz-01.md",
+   "questions/is-quiz-01.json"
+  ]
+ },
+ {
+  "id": "is-quiz-10",
+  "kind": "mooc-quiz",
+  "source": "input-materials/information-security/exercises/Quiz 10. Các giao thức phân phối khóa công khai _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+  "status": "PROCESSED",
+  "pages": 2,
+  "unprocessed": [],
+  "questions": 6,
+  "note": "",
+  "outputs": [
+   "sources/is-quiz-10.md",
+   "questions/is-quiz-10.json"
+  ]
+ },
+ {
+  "id": "is-quiz-11",
+  "kind": "mooc-quiz",
+  "source": "input-materials/information-security/exercises/Quiz 11 - Xác thực danh tính _ Quiz 11 - Xác thực danh tính _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+  "status": "PROCESSED",
+  "pages": 3,
+  "unprocessed": [],
+  "questions": 10,
+  "note": "",
+  "outputs": [
+   "sources/is-quiz-11.md",
+   "questions/is-quiz-11.json"
+  ]
+ },
+ {
+  "id": "is-quiz-12",
+  "kind": "mooc-quiz",
+  "source": "input-materials/information-security/exercises/Quiz 12 - Phân quyền _ Quiz 12 - Phân quyền _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+  "status": "PROCESSED",
+  "pages": 3,
+  "unprocessed": [],
+  "questions": 9,
+  "note": "",
+  "outputs": [
+   "sources/is-quiz-12.md",
+   "questions/is-quiz-12.json"
+  ]
+ },
+ {
+  "id": "is-quiz-13",
+  "kind": "mooc-quiz",
+  "source": "input-materials/information-security/exercises/Quiz 13 - Lỗ hổng truy cập bộ nhớ _ Quiz 13 - Lỗ hổng truy cập bộ nhớ (1) _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+  "status": "PROCESSED",
+  "pages": 3,
+  "unprocessed": [],
+  "questions": 10,
+  "note": "",
+  "outputs": [
+   "sources/is-quiz-13.md",
+   "questions/is-quiz-13.json"
+  ]
+ },
+ {
+  "id": "is-quiz-14",
+  "kind": "mooc-quiz",
+  "source": "input-materials/information-security/exercises/Quiz 14 - Lỗ hổng truy cập bộ nhớ (2) _ Quiz 14 - Lỗ hổng truy cập bộ nhớ (2) _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+  "status": "PROCESSED",
+  "pages": 2,
+  "unprocessed": [],
+  "questions": 5,
+  "note": "",
+  "outputs": [
+   "sources/is-quiz-14.md",
+   "questions/is-quiz-14.json"
+  ]
+ },
+ {
+  "id": "is-quiz-15a",
+  "kind": "mooc-quiz",
+  "source": "input-materials/information-security/exercises/Quiz 15 - An toàn an ninh mạng _ Quiz 15 - An toàn an ninh mạng _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+  "status": "PROCESSED",
+  "pages": 3,
+  "unprocessed": [],
+  "questions": 8,
+  "note": "",
+  "outputs": [
+   "sources/is-quiz-15a.md",
+   "questions/is-quiz-15a.json"
+  ]
+ },
+ {
+  "id": "is-quiz-15b",
+  "kind": "mooc-quiz",
+  "source": "input-materials/information-security/exercises/Quiz 15 - Phần mềm độc hại _ Quiz 15 - Phần mềm độc hại _ Chương trình học của IT4015 _ MOOC daotao.ai_removed.pdf",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 4,
+  "note": "",
+  "outputs": [
+   "sources/is-quiz-15b.md",
+   "questions/is-quiz-15b.json"
+  ]
+ },
+ {
+  "id": "is-quiz-02",
+  "kind": "mooc-quiz",
+  "source": "input-materials/information-security/exercises/Quiz 2 - Các nguyên tắc ATBM _ Quiz 2 - Các nguyên tắc ATBM _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+  "status": "PROCESSED",
+  "pages": 2,
+  "unprocessed": [],
+  "questions": 6,
+  "note": "",
+  "outputs": [
+   "sources/is-quiz-02.md",
+   "questions/is-quiz-02.json"
+  ]
+ },
+ {
+  "id": "is-quiz-03",
+  "kind": "mooc-quiz",
+  "source": "input-materials/information-security/exercises/Quiz 3- Cơ bản về mật mã _ Quiz 3- Cơ bản về mật mã _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+  "status": "PROCESSED",
+  "pages": 2,
+  "unprocessed": [],
+  "questions": 7,
+  "note": "",
+  "outputs": [
+   "sources/is-quiz-03.md",
+   "questions/is-quiz-03.json"
+  ]
+ },
+ {
+  "id": "is-quiz-04",
+  "kind": "mooc-quiz",
+  "source": "input-materials/information-security/exercises/Quiz 4 - Mật mã khóa đối xứng _ Quiz 4 - Mật mã khóa đối xứng _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+  "status": "PROCESSED",
+  "pages": 4,
+  "unprocessed": [],
+  "questions": 12,
+  "note": "",
+  "outputs": [
+   "sources/is-quiz-04.md",
+   "questions/is-quiz-04.json"
+  ]
+ },
+ {
+  "id": "is-quiz-05",
+  "kind": "mooc-quiz",
+  "source": "input-materials/information-security/exercises/Quiz 5 - Các chế độ của mật mã khóa đối xứng _ Quiz 5 - Các chế độ của mật mã khóa đối xứng _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+  "status": "PROCESSED",
+  "pages": 2,
+  "unprocessed": [],
+  "questions": 8,
+  "note": "",
+  "outputs": [
+   "sources/is-quiz-05.md",
+   "questions/is-quiz-05.json"
+  ]
+ },
+ {
+  "id": "is-quiz-06",
+  "kind": "mooc-quiz",
+  "source": "input-materials/information-security/exercises/Quiz 6 - Mật mã khóa công khai _ Quiz 6 - Mật mã khóa công khai _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+  "status": "PROCESSED",
+  "pages": 2,
+  "unprocessed": [],
+  "questions": 7,
+  "note": "",
+  "outputs": [
+   "sources/is-quiz-06.md",
+   "questions/is-quiz-06.json"
+  ]
+ },
+ {
+  "id": "is-quiz-07",
+  "kind": "mooc-quiz",
+  "source": "input-materials/information-security/exercises/Quiz 7 - Mã xác thực thông điệp (MAC) _ Quiz 7 - Mã xác thực thông điệp (MAC) _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+  "status": "PROCESSED",
+  "pages": 2,
+  "unprocessed": [],
+  "questions": 6,
+  "note": "",
+  "outputs": [
+   "sources/is-quiz-07.md",
+   "questions/is-quiz-07.json"
+  ]
+ },
+ {
+  "id": "is-quiz-08",
+  "kind": "mooc-quiz",
+  "source": "input-materials/information-security/exercises/Quiz 8 - Hàm băm và ứng dụng _ Quiz 8 - Hàm băm và ứng dụng _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+  "status": "PROCESSED",
+  "pages": 3,
+  "unprocessed": [],
+  "questions": 10,
+  "note": "",
+  "outputs": [
+   "sources/is-quiz-08.md",
+   "questions/is-quiz-08.json"
+  ]
+ },
+ {
+  "id": "is-quiz-09",
+  "kind": "mooc-quiz",
+  "source": "input-materials/information-security/exercises/Quiz 9. Các giao thức phân phối khóa _ Quiz 9. Các giao thức phân phối khóa _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+  "status": "PROCESSED",
+  "pages": 4,
+  "unprocessed": [],
+  "questions": 12,
+  "note": "",
+  "outputs": [
+   "sources/is-quiz-09.md",
+   "questions/is-quiz-09.json"
+  ]
+ },
+ {
+  "id": "is-lec-b00",
+  "kind": "slides",
+  "source": "input-materials/information-security/lectures/Bai00.Gioi_thieu_IT4015.pdf",
+  "status": "PROCESSED",
+  "pages": 23,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/is-lec-b00.md"
+  ]
+ },
+ {
+  "id": "is-lec-b01",
+  "kind": "slides",
+  "source": "input-materials/information-security/lectures/Bai01.TongQuanATANTT.pdf",
+  "status": "PROCESSED",
+  "pages": 67,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/is-lec-b01.md"
+  ]
+ },
+ {
+  "id": "is-lec-b01x",
+  "kind": "slides",
+  "source": "input-materials/information-security/lectures/Bai01.pdf",
+  "status": "PROCESSED",
+  "pages": 37,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "Bản khác của is-lec-b01",
+  "outputs": [
+   "sources/is-lec-b01x.md"
+  ]
+ },
+ {
+  "id": "is-lec-b02",
+  "kind": "slides",
+  "source": "input-materials/information-security/lectures/Bai02.Cac_he_mat_ma.pdf",
+  "status": "PROCESSED",
+  "pages": 61,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/is-lec-b02.md"
+  ]
+ },
+ {
+  "id": "is-lec-b03",
+  "kind": "slides",
+  "source": "input-materials/information-security/lectures/Bai03.Xac_thuc_thong_diep.pdf",
+  "status": "PROCESSED",
+  "pages": 83,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/is-lec-b03.md"
+  ]
+ },
+ {
+  "id": "is-lec-b04",
+  "kind": "slides",
+  "source": "input-materials/information-security/lectures/Bai04.Giao_thuc_mat_ma.pdf",
+  "status": "PROCESSED",
+  "pages": 61,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/is-lec-b04.md"
+  ]
+ },
+ {
+  "id": "is-lec-b05",
+  "kind": "slides",
+  "source": "input-materials/information-security/lectures/Bai05.Xac_thuc_danh_tinh.pdf",
+  "status": "PROCESSED",
+  "pages": 36,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/is-lec-b05.md"
+  ]
+ },
+ {
+  "id": "is-lec-b06",
+  "kind": "slides",
+  "source": "input-materials/information-security/lectures/Bai06.Phan_quyen.pdf",
+  "status": "PROCESSED",
+  "pages": 21,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/is-lec-b06.md"
+  ]
+ },
+ {
+  "id": "is-lec-b07",
+  "kind": "slides",
+  "source": "input-materials/information-security/lectures/Bai07.An_toan_tien_trinh.pdf",
+  "status": "PROCESSED",
+  "pages": 54,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/is-lec-b07.md"
+  ]
+ },
+ {
+  "id": "is-lec-b08",
+  "kind": "slides",
+  "source": "input-materials/information-security/lectures/Bai08.Phan_mem_ma_doc.pdf",
+  "status": "PROCESSED",
+  "pages": 23,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/is-lec-b08.md"
+  ]
+ },
+ {
+  "id": "is-lec-b09",
+  "kind": "slides",
+  "source": "input-materials/information-security/lectures/Bai09.An_toan_an_ninh_mang.pdf",
+  "status": "PROCESSED",
+  "pages": 43,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/is-lec-b09.md"
+  ]
+ },
+ {
+  "id": "is-exam-gk20221",
+  "kind": "exam",
+  "source": "input-materials/information-security/past-exams/An toàn thông tin - giữa kì 20221.pdf",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 3,
+  "note": "",
+  "outputs": [
+   "sources/is-exam-gk20221.md",
+   "questions/is-exam-gk20221.json"
+  ]
+ },
+ {
+  "id": "is-exam-gk20192",
+  "kind": "exam",
+  "source": "input-materials/information-security/past-exams/An-toàn-thông-tin-giữa-kì-20192.pdf",
+  "status": "PROCESSED",
+  "pages": 4,
+  "unprocessed": [],
+  "questions": 9,
+  "note": "",
+  "outputs": [
+   "sources/is-exam-gk20192.md",
+   "questions/is-exam-gk20192.json"
+  ]
+ },
+ {
+  "id": "is-exam-gk20212",
+  "kind": "exam",
+  "source": "input-materials/information-security/past-exams/An-toàn-thông-tin-giữa-kì-20212.pdf",
+  "status": "PROCESSED",
+  "pages": 3,
+  "unprocessed": [],
+  "questions": 5,
+  "note": "",
+  "outputs": [
+   "sources/is-exam-gk20212.md",
+   "questions/is-exam-gk20212.json"
+  ]
+ },
+ {
+  "id": "is-exam-gk20222",
+  "kind": "exam",
+  "source": "input-materials/information-security/past-exams/An-toàn-thông-tin-giữa-kì-20222.pdf",
+  "status": "PROCESSED",
+  "pages": 6,
+  "unprocessed": [],
+  "questions": 20,
+  "note": "",
+  "outputs": [
+   "sources/is-exam-gk20222.md",
+   "questions/is-exam-gk20222.json"
+  ]
+ },
+ {
+  "id": "is-exam-gk20231",
+  "kind": "exam",
+  "source": "input-materials/information-security/past-exams/An-toàn-thông-tin-giữa-kì-20231.pdf",
+  "status": "PROCESSED",
+  "pages": 6,
+  "unprocessed": [],
+  "questions": 6,
+  "note": "",
+  "outputs": [
+   "sources/is-exam-gk20231.md",
+   "questions/is-exam-gk20231.json"
+  ]
+ },
+ {
+  "id": "is-exam-gk20242-p1",
+  "kind": "exam",
+  "source": "input-materials/information-security/past-exams/Thi-giữa-kỳ-20242-page-1-of-5-_-SoICT.pdf",
+  "status": "PROCESSED",
+  "pages": 13,
+  "unprocessed": [],
+  "questions": 38,
+  "note": "",
+  "outputs": [
+   "sources/is-exam-gk20242-p1.md",
+   "questions/is-exam-gk20242-p1.json"
+  ]
+ },
+ {
+  "id": "is-exam-gk20242-p3",
+  "kind": "exam",
+  "source": "input-materials/information-security/past-exams/Thi-giữa-kỳ-20242-page-3-of-5-_-SoICT.pdf",
+  "status": "PROCESSED",
+  "pages": 2,
+  "unprocessed": [],
+  "questions": 1,
+  "note": "",
+  "outputs": [
+   "sources/is-exam-gk20242-p3.md",
+   "questions/is-exam-gk20242-p3.json"
+  ]
+ },
+ {
+  "id": "is-exam-gk20242-p5",
+  "kind": "exam",
+  "source": "input-materials/information-security/past-exams/Thi-giữa-kỳ-20242-page-5-of-5-_-SoICT.pdf",
+  "status": "PROCESSED",
+  "pages": 2,
+  "unprocessed": [],
+  "questions": 1,
+  "note": "",
+  "outputs": [
+   "sources/is-exam-gk20242-p5.md",
+   "questions/is-exam-gk20242-p5.json"
+  ]
+ },
+ {
+  "id": "is-textbook",
+  "kind": "textbook",
+  "source": "input-materials/information-security/textbooks/Giáo trình cơ sở an toàn thông tin - thầy Nguyễn Khanh Văn.pdf",
+  "status": "PROCESSED",
+  "pages": 226,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/is-textbook.md"
+  ]
+ },
+ {
+  "id": "is-exam-ck20211",
+  "kind": "exam",
+  "source": "input-materials/information-security/past-exams/cuối kì/An toàn thông tin - cuối kì 20211.pdf",
+  "status": "PROCESSED",
+  "pages": 13,
+  "unprocessed": [],
+  "questions": 41,
+  "note": "Bản có kết quả chấm; quiz_ATTT.pdf là bản trùng",
+  "outputs": [
+   "sources/is-exam-ck20211.md",
+   "questions/is-exam-ck20211.json"
+  ]
+ },
+ {
+  "id": "is-exam-ck20212",
+  "kind": "exam",
+  "source": "input-materials/information-security/past-exams/cuối kì/An toàn thông tin - cuối kì 20212.pdf",
+  "status": "PROCESSED",
+  "pages": 4,
+  "unprocessed": [],
+  "questions": 23,
+  "note": "Kèm đáp án vắn tắt của giảng viên",
+  "outputs": [
+   "sources/is-exam-ck20212.md",
+   "questions/is-exam-ck20212.json"
+  ]
+ },
+ {
+  "id": "is-exam-ck20221",
+  "kind": "exam",
+  "source": "input-materials/information-security/past-exams/cuối kì/An toàn thông tin - cuối kì 20221.pdf",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 3,
+  "note": "Đề không kèm đáp án",
+  "outputs": [
+   "sources/is-exam-ck20221.md",
+   "questions/is-exam-ck20221.json"
+  ]
+ },
+ {
+  "id": "is-exam-ck20222",
+  "kind": "exam",
+  "source": "input-materials/information-security/past-exams/cuối kì/An toàn thông tin - cuối kì 20222.pdf",
+  "status": "PROCESSED",
+  "pages": 9,
+  "unprocessed": [],
+  "questions": 25,
+  "note": "Đáp án bút đỏ của người làm bài; exam_20222_cki.pdf là bản trùng",
+  "outputs": [
+   "sources/is-exam-ck20222.md",
+   "questions/is-exam-ck20222.json"
+  ]
+ },
+ {
+  "id": "is-exam-ck20241",
+  "kind": "exam",
+  "source": "input-materials/information-security/past-exams/cuối kì/An toàn thông tin - cuối kì 20241.pdf",
+  "status": "PROCESSED",
+  "pages": 36,
+  "unprocessed": [],
+  "questions": 33,
+  "note": "Ảnh chụp màn hình thi, đã che cột có thông tin cá nhân; lựa chọn trong ảnh là của người làm bài",
+  "outputs": [
+   "sources/is-exam-ck20241.md",
+   "questions/is-exam-ck20241.json"
+  ]
+ },
+ {
+  "id": "is-exam-thu20211",
+  "kind": "exam",
+  "source": "input-materials/information-security/past-exams/cuối kì/An toàn thông tin - thi thử kì 20211.pdf",
+  "status": "PROCESSED",
+  "pages": 10,
+  "unprocessed": [],
+  "questions": 43,
+  "note": "Đề thi thử, chưa có đáp án",
+  "outputs": [
+   "sources/is-exam-thu20211.md",
+   "questions/is-exam-thu20211.json"
+  ]
+ },
+ {
+  "id": "is-bank-duc",
+  "kind": "question-bank",
+  "source": "input-materials/information-security/past-exams/cuối kì/An toàn thông tin - ôn tập thầy Đức.pdf",
+  "status": "PROCESSED",
+  "pages": 10,
+  "unprocessed": [],
+  "questions": 22,
+  "note": "Câu hỏi ôn tập theo chủ đề, chưa có đáp án",
+  "outputs": [
+   "sources/is-bank-duc.md",
+   "questions/is-bank-duc.json"
+  ]
+ },
+ {
+  "id": "is-exam-gk20211",
+  "kind": "exam",
+  "source": "input-materials/information-security/past-exams/cuối kì/De-thi_ATTT_2021.pdf",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 3,
+  "note": "Đề giữa kỳ nằm trong thư mục cuối kì; 3 câu trùng is-exam-gk20221",
+  "outputs": [
+   "sources/is-exam-gk20211.md",
+   "questions/is-exam-gk20211.json"
+  ]
+ },
+ {
+  "id": "is-note-ontap",
+  "kind": "notes",
+  "source": "input-materials/information-security/past-exams/cuối kì/attt_gki_ontap_TS.docx",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 16,
+  "note": "Ghi chú ôn giữa kỳ của sinh viên, có thể có lỗi",
+  "outputs": [
+   "sources/is-note-ontap.md",
+   "questions/is-note-ontap.json"
+  ]
+ }
+]

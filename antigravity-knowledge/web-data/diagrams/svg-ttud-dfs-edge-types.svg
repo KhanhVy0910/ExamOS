@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" width="880" height="460" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arr-tree" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#0f172a"/>
+    </marker>
+    <marker id="arr-back" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-fwd" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-cross" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#059669"/>
+    </marker>
+  </defs>
+
+  <rect width="880" height="460" fill="#f8fafc" rx="12"/>
+  <rect x="0" y="0" width="880" height="58" fill="#0f172a" rx="12"/>
+  <rect x="0" y="38" width="880" height="20" fill="#0f172a"/>
+  <text x="440" y="28" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="700">Phân loại 4 loại cạnh trong DFS (Đồ thị có hướng)</text>
+  <text x="440" y="48" text-anchor="middle" fill="#cbd5e1" font-size="12">Xác định dựa trên khoảng thời gian thăm [tin[u], tout[u]] của đỉnh u và v</text>
+
+  <!-- Tree Edges -->
+  <line x1="250" y1="126" x2="150" y2="210" stroke="#0f172a" stroke-width="2.6" marker-end="url(#arr-tree)"/>
+  <line x1="130" y1="248" x2="90" y2="334" stroke="#0f172a" stroke-width="2.6" marker-end="url(#arr-tree)"/>
+  <line x1="154" y1="248" x2="210" y2="334" stroke="#0f172a" stroke-width="2.6" marker-end="url(#arr-tree)"/>
+  <line x1="286" y1="126" x2="386" y2="210" stroke="#0f172a" stroke-width="2.6" marker-end="url(#arr-tree)"/>
+  <line x1="406" y1="248" x2="406" y2="330" stroke="#0f172a" stroke-width="2.6" marker-end="url(#arr-tree)"/>
+
+  <!-- Back Edge: C -> A (ancestor) -->
+  <path d="M70,336 C30,260 60,120 242,108" fill="none" stroke="#dc2626" stroke-width="2.4" stroke-dasharray="7,4" marker-end="url(#arr-back)"/>
+  <rect x="44" y="182" width="68" height="20" rx="4" fill="#fee2e2"/>
+  <text x="78" y="196" text-anchor="middle" fill="#b91c1c" font-size="11" font-weight="700">Back (B)</text>
+
+  <!-- Forward Edge: A -> D (descendant) -->
+  <path d="M268,132 C272,210 264,280 232,332" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-dasharray="7,4" marker-end="url(#arr-fwd)"/>
+  <rect x="242" y="232" width="82" height="20" rx="4" fill="#dbeafe"/>
+  <text x="283" y="246" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="700">Forward (F)</text>
+
+  <!-- Cross Edge: E -> D -->
+  <path d="M380,236 L246,342" fill="none" stroke="#059669" stroke-width="2.4" stroke-dasharray="7,4" marker-end="url(#arr-cross)"/>
+  <rect x="288" y="286" width="72" height="20" rx="4" fill="#d1fae5"/>
+  <text x="324" y="300" text-anchor="middle" fill="#047857" font-size="11" font-weight="700">Cross (C)</text>
+
+  <!-- Nodes -->
+  <circle cx="268" cy="110" r="24" fill="#ffffff" stroke="#0f172a" stroke-width="2.5"/>
+  <text x="268" y="114" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">A</text>
+  <text x="268" y="80" text-anchor="middle" fill="#475569" font-size="11">[1, 12]</text>
+
+  <circle cx="140" cy="226" r="24" fill="#ffffff" stroke="#0f172a" stroke-width="2.5"/>
+  <text x="140" y="230" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">B</text>
+  <text x="184" y="216" text-anchor="middle" fill="#475569" font-size="11">[2, 7]</text>
+
+  <circle cx="80" cy="356" r="24" fill="#ffffff" stroke="#0f172a" stroke-width="2.5"/>
+  <text x="80" y="360" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">C</text>
+  <text x="80" y="396" text-anchor="middle" fill="#475569" font-size="11">[3, 4]</text>
+
+  <circle cx="222" cy="356" r="24" fill="#ffffff" stroke="#0f172a" stroke-width="2.5"/>
+  <text x="222" y="360" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">D</text>
+  <text x="222" y="396" text-anchor="middle" fill="#475569" font-size="11">[5, 6]</text>
+
+  <circle cx="406" cy="226" r="24" fill="#ffffff" stroke="#0f172a" stroke-width="2.5"/>
+  <text x="406" y="230" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">E</text>
+  <text x="452" y="228" text-anchor="middle" fill="#475569" font-size="11">[8, 11]</text>
+
+  <circle cx="406" cy="356" r="24" fill="#ffffff" stroke="#0f172a" stroke-width="2.5"/>
+  <text x="406" y="360" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">F</text>
+  <text x="406" y="396" text-anchor="middle" fill="#475569" font-size="11">[9, 10]</text>
+
+  <!-- Legend Panel -->
+  <rect x="498" y="84" width="356" height="332" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="520" y="114" fill="#0f172a" font-size="15" font-weight="700">Điều kiện nhận diện cạnh u → v</text>
+
+  <!-- Tree -->
+  <rect x="518" y="130" width="316" height="58" rx="6" fill="#f1f5f9" stroke="#94a3b8"/>
+  <line x1="532" y1="149" x2="572" y2="149" stroke="#0f172a" stroke-width="2.6" marker-end="url(#arr-tree)"/>
+  <text x="582" y="153" fill="#0f172a" font-size="13" font-weight="700">Tree Edge (Cạnh cây)</text>
+  <text x="532" y="174" fill="#475569" font-size="11">v chưa thăm (color = WHITE) khi duyệt u.</text>
+
+  <!-- Back -->
+  <rect x="518" y="198" width="316" height="62" rx="6" fill="#fef2f2" stroke="#fca5a5"/>
+  <line x1="532" y1="217" x2="572" y2="217" stroke="#dc2626" stroke-width="2.4" stroke-dasharray="6,4" marker-end="url(#arr-back)"/>
+  <text x="582" y="221" fill="#b91c1c" font-size="13" font-weight="700">Back Edge (Cạnh ngược)</text>
+  <text x="532" y="242" fill="#7f1d1d" font-size="11">v đang thăm (GRAY) → v là tổ tiên của u.</text>
+  <text x="532" y="255" fill="#991b1b" font-size="10.5">Tồn tại Back Edge ⇔ Đồ thị có chu trình!</text>
+
+  <!-- Forward -->
+  <rect x="518" y="270" width="316" height="58" rx="6" fill="#eff6ff" stroke="#93c5fd"/>
+  <line x1="532" y1="289" x2="572" y2="289" stroke="#2563eb" stroke-width="2.4" stroke-dasharray="6,4" marker-end="url(#arr-fwd)"/>
+  <text x="582" y="293" fill="#1d4ed8" font-size="13" font-weight="700">Forward Edge (Cạnh xuôi)</text>
+  <text x="532" y="314" fill="#1e3a8a" font-size="11">v đã xong (BLACK) và tin[u] &lt; tin[v].</text>
+
+  <!-- Cross -->
+  <rect x="518" y="338" width="316" height="58" rx="6" fill="#ecfdf5" stroke="#6ee7b7"/>
+  <line x1="532" y1="357" x2="572" y2="357" stroke="#059669" stroke-width="2.4" stroke-dasharray="6,4" marker-end="url(#arr-cross)"/>
+  <text x="582" y="361" fill="#047857" font-size="13" font-weight="700">Cross Edge (Cạnh chéo)</text>
+  <text x="532" y="382" fill="#064e3b" font-size="11">v đã xong (BLACK) và tin[u] &gt; tin[v].</text>
+
+  <text x="440" y="442" text-anchor="middle" fill="#64748b" font-size="11">Lưu ý: Với đồ thị vô hướng, DFS chỉ tồn tại 2 loại cạnh: Tree Edge và Back Edge.</text>
+</svg>

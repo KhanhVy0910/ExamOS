@@ -1,0 +1,359 @@
+{
+ "doc": "cn-quiz-05",
+ "source": "computer-networks/exercises/quizzz hằng tuần/Quiz 5 - Tầng liên kết dữ liệu (2) _ Quiz 5 - Tầng liên kết dữ liệu (2) _ Chương trình học của IT3080 _ MOOC daotao.ai.pdf",
+ "questions": [
+  {
+   "id": "cn-quiz-05:01",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Tầng liên kết dữ liệu (2)",
+   "type": "multiple",
+   "stem": "Switch hoạt động ở chế độ chuyển tiếp ”store and forward” thực hiện chuyển tiếp như thế nào khi nhận được khung tin có địa chỉ MAC đích là FF- FF-FF-FF-FF- FF?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tìm cổng tương ứng trong bảng MAC Table và chuyển khung tin ra cổng đó nếu tìm thấy."
+    },
+    {
+     "key": "B",
+     "text": "Chuyển khung tin ra tất cả các cổng trừ cổng nhận khung tin."
+    },
+    {
+     "key": "C",
+     "text": "Hủy khung tin và báo lỗi vì địa chỉ này không hợp lệ."
+    },
+    {
+     "key": "D",
+     "text": "Bổ sung địa chỉ này vào bảng MAC Table nếu trong bảng chưa có."
+    },
+    {
+     "key": "E",
+     "text": "Kiểm tra lỗi trên khung tin."
+    }
+   ],
+   "answer": [
+    "B",
+    "E"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-05",
+     "pages": [
+      1
+     ],
+     "no": 1,
+     "platform_id": "#da6962"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-05:02",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Tầng liên kết dữ liệu (2)",
+   "type": "single",
+   "stem": "Switch xây dựng bảng MAC Table như thế nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nếu chưa biết địa chỉ đích trên khung tin, thêm vào bảng MAC Table."
+    },
+    {
+     "key": "B",
+     "text": "Nếu chưa biết địa chỉ nguồn trên khung tin, thêm vào bảng MAC Table."
+    },
+    {
+     "key": "C",
+     "text": "Sử dụng bảng MAC Table từ các switch khác gửi tới."
+    },
+    {
+     "key": "D",
+     "text": "Quảng bá một thông điệp tìm kiếm địa chỉ các nút mạng, bổ sung thông tin từ thông điệp trả lời vào bảng MAC Table."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-05",
+     "pages": [
+      1
+     ],
+     "no": 2,
+     "platform_id": "#c4487d"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-05:03",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Tầng liên kết dữ liệu (2)",
+   "type": "multiple",
+   "stem": "Khi nhận được một khung tin, switch có thể thực hiện những thao tác xử lý nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Phân mảnh khung tin"
+    },
+    {
+     "key": "B",
+     "text": "Tìm kiếm cổng ra trên bảng chuyển tiếp theo địa chỉ đích"
+    },
+    {
+     "key": "C",
+     "text": "Bổ sung địa chỉ nguồn vào bảng MAC nếu chưa biết"
+    },
+    {
+     "key": "D",
+     "text": "Quảng bá khung tin nếu chưa biết địa chỉ đích"
+    }
+   ],
+   "answer": [
+    "B",
+    "C",
+    "D"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-05",
+     "pages": [
+      1,
+      2
+     ],
+     "no": 3,
+     "platform_id": "#cd5d9b"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-05:04",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Tầng liên kết dữ liệu (2)",
+   "type": "multiple",
+   "stem": "Mạng nào sau đây thực hiện lan truyền tín hiệu theo phương thức điểm-đa điểm?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mạng hình sao (star) sử dụng switch"
+    },
+    {
+     "key": "B",
+     "text": "Mạng hình sao (star) sử dụng hub"
+    },
+    {
+     "key": "C",
+     "text": "Mạng hình trục (bus)"
+    },
+    {
+     "key": "D",
+     "text": "Mạng hình sao (star) sử dụng router"
+    },
+    {
+     "key": "E",
+     "text": "Mạng LAN không dây sử dụng chuẩn IEEE802.11"
+    }
+   ],
+   "answer": [
+    "B",
+    "C",
+    "E"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-05",
+     "pages": [
+      2
+     ],
+     "no": 4,
+     "platform_id": "#34ea7b"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-05:05",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Tầng liên kết dữ liệu (2)",
+   "type": "single",
+   "stem": "Phát biểu nào sau đây là SAI về chuẩn Ethernet 1000BASE-T?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sử dụng cáp xoắn đôi"
+    },
+    {
+     "key": "B",
+     "text": "Khoảng cách kết nối tối đa là 1000 mét"
+    },
+    {
+     "key": "C",
+     "text": "Điều khiển truy nhập đường truyền bằng phương pháp CSMA/CD"
+    },
+    {
+     "key": "D",
+     "text": "Tốc độ truyền tối đa là 1 Gbps"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-05",
+     "pages": [
+      2
+     ],
+     "no": 5,
+     "platform_id": "#030170"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-05:06",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Tầng liên kết dữ liệu (2)",
+   "type": "multiple",
+   "stem": "Chuẩn nào sau đây là chuẩn Fast Ethernet?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1000BASE-CX"
+    },
+    {
+     "key": "B",
+     "text": "100BASE-FX"
+    },
+    {
+     "key": "C",
+     "text": "10BASE-5"
+    },
+    {
+     "key": "D",
+     "text": "10BASE-2"
+    },
+    {
+     "key": "E",
+     "text": "1000BASE-T"
+    },
+    {
+     "key": "F",
+     "text": "100BASE-T"
+    }
+   ],
+   "answer": [
+    "B",
+    "F"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-05",
+     "pages": [
+      2
+     ],
+     "no": 6,
+     "platform_id": "#fa32e3"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-05:07",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Tầng liên kết dữ liệu (2)",
+   "type": "single",
+   "stem": "Cáp xoắn đôi được sử dụng trong các chuẩn mạng nào dưới đây?",
+   "options": [
+    {
+     "key": "A",
+     "text": "10BASE2"
+    },
+    {
+     "key": "B",
+     "text": "10BASE5"
+    },
+    {
+     "key": "C",
+     "text": "100BASE-T"
+    },
+    {
+     "key": "D",
+     "text": "1000BASE-FX"
+    },
+    {
+     "key": "E",
+     "text": "IEEE 802.11n"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-05",
+     "pages": [
+      2,
+      3
+     ],
+     "no": 7,
+     "platform_id": "#42b82f"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-05:08",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Tầng liên kết dữ liệu (2)",
+   "type": "multiple",
+   "stem": "Trường Preamble trong khung tin Ethernet được sử dụng như thế nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Phát hiện lỗi trên khung tin"
+    },
+    {
+     "key": "B",
+     "text": "Điều khiển luồng"
+    },
+    {
+     "key": "C",
+     "text": "Báo hiệu bắt đầu một khung tin"
+    }
+   ],
+   "answer": [
+    "B",
+    "C"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-05",
+     "pages": [
+      3
+     ],
+     "no": 8,
+     "platform_id": "#bdf46f"
+    }
+   ]
+  }
+ ]
+}

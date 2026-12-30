@@ -1,0 +1,457 @@
+@q cn-bank-c:s01
+ref=cn-lec-ch05:63-65
+why=Cửa sổ nhận cho biết chỗ trống còn lại trong bộ đệm của bên nhận.
+A=Phần đã báo nhận được chỉ ra bởi ACK Number.
+C=B đúng.
+D=Dữ liệu đã nhận nằm trong bộ đệm, không thuộc cửa sổ nhận.
+@q cn-bank-c:s02
+ref=cn-lec-ch04:28
+why=Ba địa chỉ này thuộc các dải riêng 172.16.0.0/12, 192.168.0.0/16 và 10.0.0.0/8.
+A=11.22.10.1 là địa chỉ công cộng.
+C=202.191.10.1 là địa chỉ công cộng.
+@q cn-bank-c:s03
+ref=cn-lec-ch03:10;cn-lec-ch03:15-20
+why=CRC là mã phát hiện lỗi thêm vào cuối khung tin.
+A=Đây là việc của mã đường truyền.
+C=Báo lỗi cho bên gửi là việc của cơ chế báo nhận.
+D=CRC không dùng khóa nên không bảo mật.
+@q cn-bank-c:s04
+ref=cn-lec-ch01:100-101
+why=Tầng ứng dụng của TCP/IP gộp ba tầng trên của OSI: ứng dụng, trình diễn, phiên.
+A=Tầng liên kết dữ liệu là tầng riêng.
+D=Tầng mạng là tầng riêng.
+E=Tầng vật lý là tầng riêng.
+G=Tầng giao vận là tầng riêng.
+@q cn-bank-c:s05
+ref=cn-lec-ch03:4-7;cn-lec-ch05:63
+why=Kiểm soát luồng bảo vệ nút nhận khỏi bị quá tải.
+A=Hai nút không cần cùng tốc độ.
+C=Tránh xung đột là việc của điều khiển đa truy nhập.
+D=Thứ tự truyền do giao thức quy định, không phải mục tiêu của kiểm soát luồng.
+@q cn-bank-c:s06
+ref=cn-lec-ch04:42-48;cn-lec-ch04:73-75
+why=Mỗi router có một bảng định tuyến riêng: 5 router, 5 bảng.
+A=Không cộng số mạng với số router.
+C=Không có bảng dùng chung cho mọi router.
+D=Số bảng không tính theo số mạng.
+@q cn-bank-c:s08
+ref=cn-lec-ch03:39
+why=Chỉ nút đang giữ thẻ bài được truyền, thẻ chuyển lần lượt qua các nút.
+A=Đây là TDMA.
+B=Đây là CSMA.
+C=Đây là FDMA.
+@q cn-bank-c:s09
+ref=cn-lec-ch03:43-44
+why=Địa chỉ đích có trong bảng ở cổng e1 nên gửi ra e1; địa chỉ nguồn chưa có nên thêm vào bảng với cổng nhận e2.
+A=Đích ở cổng khác cổng nhận nên không hủy.
+C=Không gửi ngược ra cổng nhận.
+D=Switch không gửi báo lỗi.
+E=Chỉ quảng bá khi chưa biết địa chỉ đích.
+@q cn-bank-c:s10
+ref=cn-lec-ch05:63-65
+why=Bên gửi không được gửi quá chỗ trống trong bộ đệm bên nhận.
+A=Bộ đệm có thể đang chứa dữ liệu chưa đọc.
+C=Cửa sổ phát phải điều chỉnh theo cửa sổ nhận.
+D=Gửi từng gói một là Stop-and-wait.
+@q cn-bank-c:s11
+ref=cn-lec-ch05:4-5
+why=Tầng giao vận truyền dữ liệu giữa các ứng dụng.
+A=Đây là định tuyến ở tầng mạng.
+C=Đây là việc của tầng liên kết dữ liệu.
+D=Đây là việc của tầng vật lý.
+E=Đây là việc của tầng mạng.
+@q cn-bank-c:s12
+ref=cn-lec-ch05:39;cn-lec-ch05:43-44
+why=Checksum chỉ phát hiện lỗi; gói lỗi bị hủy và bên gửi phát lại.
+A=Có thực hiện: lưu gói đến sai thứ tự vào bộ đệm.
+B=Có thực hiện bằng checksum.
+D=Có thực hiện.
+E=Có thực hiện dựa vào số hiệu cổng.
+@q cn-bank-c:s13
+ref=cn-lec-ch01:92-95
+why=Bên nhận bóc tiêu đề ở mỗi tầng rồi chuyển phần thân lên trên.
+A=Đây là việc của bên gửi.
+B=Tiêu đề được bỏ đi, không bị thay.
+D=Phân nhỏ gói tin là việc của bên gửi hoặc router.
+@q cn-bank-c:s14
+ref=cn-lec-ch03:50-52
+why=Trong hình trục, mọi nút nối vào một đường truyền chung.
+A=Hình lưới có liên kết riêng giữa các nút.
+C=Hình vòng nối từng nút với nút kề bên.
+D=Hình sao nối mỗi nút tới thiết bị trung tâm bằng dây riêng.
+@q cn-bank-c:s15
+ref=cn-lec-ch01:100-102;cn-lec-ch04:4-9
+why=Định tuyến là chức năng của tầng mạng.
+A=Tầng vật lý chỉ truyền tín hiệu.
+B=Tầng giao vận truyền giữa hai ứng dụng.
+D=Tầng liên kết dữ liệu chỉ truyền trên một liên kết.
+E=Tầng ứng dụng cung cấp dịch vụ cho người dùng.
+@q cn-bank-c:s18
+ref=cn-lec-ch06:23-26
+why=Máy chủ gốc biết địa chỉ các máy chủ cấp 1 và được đặt ở nhiều nơi trên thế giới.
+B=Mỗi máy chủ chỉ quản lý phần của mình, không có nơi nào giữ toàn bộ tên miền.
+C=Máy chủ gốc có trả lời, bằng cách chỉ tới máy chủ cấp 1.
+@q cn-bank-c:s19
+ref=cn-lec-ch02:22-24;cn-lec-ch02:34
+why=NRZ-L dùng một xung cho mỗi bit nên tốc độ là 2^20 bit/s, khoảng 1 Mbps.
+A=10 Mbps cần 10 bit mỗi xung.
+C=0,5 Mbps là của mã cần 2 xung cho mỗi bit, như Manchester.
+D=100 Mbps không khớp số xung.
+@q cn-bank-c:s21
+ref=cn-lec-ch02:21-30
+why=Đây là các mã đường truyền, biến bit thành tín hiệu.
+A=Kiểm soát luồng dùng cửa sổ trượt.
+B=Kiểm soát lỗi dùng parity, checksum, CRC.
+D=Bảo mật dùng mã hóa mật mã.
+@q cn-bank-c:s22
+ref=cn-lec-ch04:42-48
+why=Mỗi router gói tin đi qua 2 cạc mạng (vào và ra), cộng cạc của A và của B: 13 x 2 + 2 = 28.
+A=13 chỉ là số router.
+B=1 chỉ là cạc của máy gửi.
+C=24 không khớp công thức 2n + 2.
+@q cn-bank-c:s23
+ref=cn-lec-ch04:73-79
+why=Định tuyến tìm đường giữa các router; mỗi router đại diện cho các mạng nối vào nó.
+A=Switch không tham gia định tuyến.
+B=Router mặc định được cấu hình sẵn hoặc do DHCP cấp.
+C=Trong cùng mạng, dữ liệu được gửi thẳng, không cần định tuyến.
+@q cn-bank-c:s24
+ref=cn-lec-ch04:142-144
+why=ICMP mang thông điệp báo lỗi của IP.
+A=DHCP cấp phát địa chỉ IP.
+B=ARP tìm địa chỉ MAC.
+C=OSPF là giao thức định tuyến.
+@q cn-bank-c:s25
+ref=cn-lec-ch06:25;cn-lec-ch06:32-33
+why=Chưa có thông tin gì thì phải hỏi từ gốc, rồi mới xuống .vn, .edu.vn, hust.edu.vn.
+A=Máy chủ .vn được hỏi sau khi máy chủ gốc chỉ tới.
+C=Máy chủ .edu.vn được hỏi sau máy chủ .vn.
+D=Máy chủ của Bách khoa được hỏi cuối cùng.
+@q cn-bank-c:s28
+ref=cn-lec-ch05:9-10;cn-lec-ch01:126
+why=Phát biểu D sai: đường đi được chọn theo địa chỉ IP đích.
+A=Phát biểu đúng: cổng dài 16 bit.
+B=Phát biểu đúng: hai ứng dụng trùng cổng thì không phân biệt được.
+C=Phát biểu đúng: cổng dùng để phân kênh.
+@q cn-bank-c:s29
+ref=cn-lec-ch01:54;cn-lec-ch01:58;cn-lec-ch01:67
+why=Tài nguyên dành riêng nên chất lượng ổn định và gần như không phải chờ ở nút trung gian.
+C=Kênh dành riêng bị lãng phí khi không truyền.
+D=Chuyển mạch kênh có chi phí cao hơn.
+@q cn-bank-c:s31
+ref=cn-lec-ch05:46
+why=Mỗi bên gửi FIN và nhận lại ACK.
+A=SYN dùng để thiết lập liên kết.
+D=SYN/ACK dùng ở bước hai của bắt tay.
+@q cn-bank-c:s33
+ref=cn-lec-ch06:4-5;cn-lec-ch05:5
+why=Ứng dụng chạy trên hệ thống đầu cuối và dùng socket để trao đổi dữ liệu.
+C=Truyền tin cậy có thể để TCP lo.
+D=Chọn đường là việc của tầng mạng.
+@q cn-bank-c:s34
+ref=cn-lec-ch03:43-44;cn-lec-ch03:51
+why=Switch học địa chỉ MAC trên từng cổng để chuyển khung trong mạng LAN có liên kết điểm-điểm.
+A=Chuyển giữa các mạng là việc của router.
+B=Trong mạng trục, mọi nút đều nhận tín hiệu, không cần switch.
+C=Mạng không dây dùng đường truyền chung, theo CSMA/CA.
+@q cn-bank-c:s36
+ref=cn-lec-ch04:103-109
+why=Mỗi router gửi thông tin liên kết của mình tới mọi router khác nên ai cũng dựng được toàn bộ topology.
+A=Trao đổi khoảng cách là cách của vec-tơ khoảng cách.
+D=Mỗi router tự tính đường đi, không cần hợp tác.
+@q cn-bank-c:s37
+ref=cn-lec-ch04:133-140
+why=Nhận Discover, máy chủ trả lời bằng Offer.
+A=ACK gửi sau khi nhận Request.
+B=Discover do máy trạm gửi.
+C=Request do máy trạm gửi.
+@q cn-bank-c:s38
+ref=cn-lec-ch03:21-23
+why=Điều khiển đa truy nhập phân chia quyền dùng đường truyền chung khi nhiều nút cùng muốn gửi.
+A=Thứ tự truyền do giao thức quy định.
+C=Đây là kiểm soát luồng.
+D=Nút nối qua switch dùng liên kết điểm-điểm, đây là việc chuyển tiếp.
+@q cn-bank-c:s39
+ref=cn-lec-ch02:21-30
+why=Đây là các mã đường truyền, biến bit thành tín hiệu.
+A=Kiểm soát luồng dùng cửa sổ trượt.
+B=Kiểm soát lỗi dùng parity, checksum, CRC.
+D=Bảo mật dùng mã hóa mật mã.
+@q cn-bank-c:s40
+ref=cn-lec-ch05:9-10;cn-lec-ch01:126
+why=Phát biểu A sai: đường đi được chọn theo địa chỉ IP đích.
+B=Phát biểu đúng: cổng dài 16 bit.
+C=Phát biểu đúng: hai ứng dụng trùng cổng thì không phân biệt được.
+D=Phát biểu đúng: cổng dùng để phân kênh.
+@q cn-bank-c:s41
+ref=cn-lec-ch02:22-24;cn-lec-ch02:34
+why=NRZ-L dùng một xung cho mỗi bit nên tốc độ là 2^20 bit/s, khoảng 1 Mbps.
+A=10 Mbps cần 10 bit mỗi xung.
+B=100 Mbps không khớp số xung.
+D=0,5 Mbps là của mã cần 2 xung cho mỗi bit, như Manchester.
+@q cn-bank-c:s42
+ref=cn-lec-ch05:46
+why=Mỗi bên gửi FIN và nhận lại ACK.
+A=SYN dùng để thiết lập liên kết.
+D=SYN/ACK dùng ở bước hai của bắt tay.
+@q cn-bank-c:s43
+ref=cn-lec-ch05:39-44
+why=TCP bắt tay trước khi gửi, chờ ACK, và phát lại khi có lỗi.
+D=TCP điều chỉnh tốc độ theo cửa sổ nhận và cửa sổ tắc nghẽn.
+@q cn-bank-c:s45
+ref=cn-lec-ch04:92-100
+why=Router gửi vec-tơ khoảng cách cho hàng xóm và chỉ nhận từ hàng xóm.
+B=Trao đổi thông tin liên kết là cách của trạng thái liên kết.
+C=Kết quả của mỗi router phụ thuộc kết quả của hàng xóm.
+@q cn-bank-c:s47
+ref=cn-lec-ch03:21-23;cn-lec-ch03:50;cn-lec-ch03:56
+why=Sóng vô tuyến và trục là đường truyền chung nên có thể xảy ra đụng độ.
+B=Switch tạo liên kết điểm-điểm trên từng cổng.
+D=Router tạo liên kết điểm-điểm trên từng cổng.
+@q cn-bank-c:s48
+ref=cn-lec-ch03:42-43
+why=Bảng MAC của switch ghi địa chỉ MAC và cổng ra tương ứng.
+A=Switch không làm việc với địa chỉ IP.
+C=Đây là bảng của router.
+D=Đây là bảng NAT.
+@q cn-bank-c:s49
+ref=cn-lec-ch03:31
+why=CSMA là truy nhập ngẫu nhiên, nghe sóng mang trước khi truyền.
+C=Đây là CDMA.
+D=A và B đúng.
+@q cn-bank-c:s50
+ref=cn-lec-ch05:12
+why=UDP không bắt tay, không báo nhận, tiêu đề nhỏ nên nhanh và đơn giản.
+C=UDP không tin cậy.
+D=UDP không kiểm soát tắc nghẽn nên dễ gây tắc nghẽn hơn.
+@q cn-bank-c:s52
+ref=cn-lec-ch01:16-19
+why=Mạng trong một quán cà phê có phạm vi nhỏ, là mạng cục bộ.
+A=WAN phủ phạm vi quốc gia, châu lục.
+C=PAN chỉ quanh một người, vài mét.
+D=MAN phủ một thành phố.
+@q cn-bank-c:s53
+ref=cn-lec-ch06:23-25
+why=Máy chủ cấp 1 biết các máy chủ có thẩm quyền của những tên miền bên dưới.
+A=Chi tiết từng tên miền do máy chủ có thẩm quyền giữ.
+C=Máy chủ cấp 1 trả lời máy chủ phân giải, không phải máy chủ gốc.
+D=Nó nằm ngay dưới gốc trong cây phân cấp.
+@q cn-bank-c:s54
+ref=cn-lec-ch01:98;cn-lec-ch05:39-40
+why=Bắt tay đảm bảo bên nhận sẵn sàng, và trạng thái liên kết giúp kiểm soát luồng để không quá tải.
+A=Dữ liệu vẫn có thể mất, nhưng sẽ được phát lại.
+D=Các gói vẫn có thể đi đường khác nhau.
+@q cn-bank-c:s55
+ref=cn-lec-ch02:22-34
+why=NRZ-L và AMI dùng 1 xung mỗi bit, Manchester cần 2 xung mỗi bit nên chỉ đạt một nửa tốc độ.
+A=Manchester chậm hơn.
+B=Manchester chậm hơn NRZ-L; AMI chỉ bằng NRZ-L.
+D=Manchester chậm hơn AMI.
+@q cn-bank-c:s56
+ref=cn-lec-ch05:63-65
+why=Lượng gửi bị giới hạn bởi chỗ còn trống trong bộ đệm bên nhận.
+A=Giới hạn theo bên nhận, không theo bộ đệm bên gửi.
+B=Bộ đệm có thể đang chứa dữ liệu chưa đọc.
+C=Hai bên có thể truyền cùng lúc.
+@q cn-bank-c:s57
+ref=cn-lec-ch05:27-29
+why=Trong một chu kỳ chờ, Stop-and-wait gửi 1 gói còn cửa sổ trượt gửi N gói, nên hiệu suất gấp N lần (khi đường truyền chưa bị lấp đầy).
+B=Hiệu suất tăng theo N, không theo N bình phương.
+C=Cửa sổ trượt tận dụng được thời gian chờ.
+D=Không có hệ số 2.
+@q cn-bank-c:s58
+ref=cn-lec-ch01:14
+why=Cả ba nội dung kia đều được giao thức quy định, nên không có phương án nào đúng.
+A=Có quy định: thủ tục truyền và nhận.
+C=Có quy định: cách xử lý.
+D=Có quy định: khuôn dạng gói tin.
+@q cn-bank-c:s59
+ref=cn-lec-ch01:91-97;cn-lec-ch01:103-105
+why=Nút trung gian nhận từ tầng vật lý, đưa lên tới tầng mạng để chọn đường, rồi đưa xuống để gửi tiếp.
+A=Nút trung gian không cần lên tới tầng ứng dụng.
+B=Đây là xử lý ở nút nguồn.
+C=Thứ tự bị ngược.
+@q cn-bank-c:s60
+ref=cn-lec-ch03:10-20
+why=CRC-12 mạnh nhất, tới checksum 8 bit, parity 1 bit yếu nhất.
+A=Đây là thứ tự tăng dần.
+C=Parity yếu hơn checksum.
+D=CRC-12 mạnh hơn checksum.
+@q cn-bank-c:s61
+ref=cn-lec-ch04:46-47
+why=Quy tắc khớp dài nhất: chọn dòng có mặt nạ dài nhất.
+A=C đúng.
+B=Khớp nhiều dòng là bình thường, không phải lỗi.
+D=Số thứ tự cổng không ảnh hưởng.
+@q cn-bank-c:s62
+ref=cn-lec-ch06:11-19
+why=Không cần máy chủ trung tâm, và mỗi nút tham gia đều góp thêm tài nguyên.
+A=Các nút có thể vào ra tùy ý.
+D=Điểm nghẽn là nhược điểm của mô hình client/server.
+@q cn-bank-c:s63
+ref=cn-lec-ch04:118-123
+why=BGP chọn đường theo chính sách trước, và là giao thức path-vector.
+B=BGP tránh vòng lặp nhờ danh sách AS trong đường đi.
+D=Tiêu chí chính là chính sách, không phải băng thông.
+@q cn-bank-c:s64
+ref=cn-lec-ch05:68-71
+why=A sai vì ssthresh chỉ đổi khi có tắc nghẽn. C, F sai vì 3 ACK trùng làm cwnd giảm một nửa rồi vào tránh tắc nghẽn, không về 1 MSS.
+B=Phát biểu đúng: ssthresh = cwnd/2 khi có tắc nghẽn.
+D=Phát biểu đúng: time-out đưa cwnd về 1 MSS.
+E=Phát biểu đúng: đạt ngưỡng thì chuyển sang tránh tắc nghẽn.
+@q cn-bank-c:s65
+ref=cn-lec-ch01:13
+why=BER càng nhỏ càng ít lỗi; 10^-6 nhỏ hơn 5.10^-6.
+A=Đường này lỗi nhiều gấp 5 lần.
+C=Hai BER khác nhau.
+D=BER chính là thông số để so sánh chất lượng.
+@q cn-bank-c:s66
+ref=cn-lec-ch03:22;cn-lec-ch03:50-52
+why=Liên kết điểm-điểm chỉ có 2 nút; điểm-đa điểm có nhiều nút dùng chung đường truyền.
+A=Nối vào một nút chung là hình sao, không phải đặc điểm bắt buộc của điểm-điểm.
+C=Đường truyền chung không nhất thiết là trục, có thể là sóng vô tuyến hoặc hub.
+@q cn-bank-c:s67
+ref=cn-lec-ch03:23-40;cn-lec-ch03:50
+why=Trục là đường truyền chung nên cần đa truy nhập: CSMA, FDMA hoặc Token bus.
+B=Tự học là cơ chế của switch, dùng cho mạng hình sao.
+@q cn-bank-c:s68
+ref=cn-lec-ch04:58-59
+why=PAT dùng chung một địa chỉ công cộng và phân biệt các ứng dụng bằng số hiệu cổng.
+A=Đây là NAT tĩnh.
+B=Đây là NAT động.
+E=C và D đúng.
+@q cn-bank-c:s69
+ref=cn-lec-ch06:49-52
+why=Cookie giúp ghi nhớ trạng thái phiên mà HTTP không giữ, nên dùng cho đăng nhập, giỏ hàng.
+B=Tăng tốc truy cập là việc của bộ đệm (cache).
+D=Cookie được lưu ở trình duyệt.
+@q cn-bank-c:s70
+ref=cn-lec-ch05:34-35
+why=A sai vì bên nhận loại pk3, pk4 nên chỉ lặp lại ack1. C sai vì phải gửi lại từ pk2 trở đi.
+B=Phát biểu đúng: ack1 được lặp lại.
+D=Phát biểu đúng: gửi lại pk2, pk3, pk4.
+@q cn-bank-c:s71
+ref=cn-lec-ch04:147-150
+why=traceroute liệt kê các router trên đường đi và đo thời gian tới từng router.
+C=traceroute dùng gói UDP hoặc ICMP, không dùng TCP.
+D=Time Exceeded là trả lời của router khi TTL hết; không có trả lời thì in dấu * và đi tiếp.
+E=Dùng được cả địa chỉ IP.
+@q cn-bank-c:s72
+ref=cn-lec-ch04:133-140
+why=ACK là lời chấp nhận cho Request, gửi khi đăng ký địa chỉ sau Offer hoặc khi gia hạn.
+A=Lần đầu hỏi xin địa chỉ, máy chủ trả lời bằng Offer.
+D=DHCP không dùng ACK để báo dữ liệu không lỗi.
+E=B và C đúng.
+@q cn-bank-c:s73
+ref=cn-lec-ch05:6-7;cn-lec-ch05:12
+why=Video chịu được mất gói; UDP có tiêu đề nhỏ và không bị hạn chế tốc độ nên dùng được nhiều băng thông hơn. (Đề 20241 lại không nhận ý "băng thông lớn hơn", vì băng thông là đặc tính của đường truyền.)
+A=TCP phức tạp hơn nhưng không gây lỗi nhiều hơn.
+@q cn-bank-c:s74
+ref=cn-lec-ch03:8;cn-lec-ch03:42-44
+why=Địa chỉ MAC dùng để chuyển khung trong cùng một mạng, giữa các nút nối qua switch.
+A=Nối trực tiếp chỉ là trường hợp riêng, chưa phải phạm vi đầy đủ.
+B=Giữa hai mạng LAN phải qua router và dùng địa chỉ IP.
+D=Trên Internet dùng địa chỉ IP.
+@q cn-exam-ck20221:bb96cc
+ref=cn-lec-ch05:12
+why=UDP không bắt tay, không báo nhận, tiêu đề nhỏ nên nhanh và đơn giản.
+C=UDP không tin cậy.
+D=UDP không kiểm soát tắc nghẽn nên dễ gây tắc nghẽn hơn.
+@q cn-exam-ck20221:6e9746
+ref=cn-lec-ch04:18-21
+why=AND địa chỉ IP với mặt nạ rồi so với địa chỉ mạng.
+A=RARP dùng để tìm IP từ địa chỉ MAC.
+B=C đúng.
+D=Gửi tới Default Gateway là việc làm sau khi biết đích ở mạng khác.
+@q cn-exam-ck20221:5bac6f
+ref=cn-lec-ch06:7-19
+why=Trong P2P, mỗi nút vừa là khách vừa là chủ, có thể vào ra tùy ý, không cần quản lý tập trung.
+D=Điểm nghẽn là nhược điểm của mô hình client/server.
+@q cn-exam-ck20221:b28fa7
+ref=cn-lec-ch03:31
+why=CSMA là truy nhập ngẫu nhiên, nghe sóng mang trước khi truyền.
+C=Đây là CDMA.
+D=A và B đúng.
+@q cn-exam-ck20221:c78edc
+ref=cn-lec-ch03:10-14
+why=Checksum là mã phát hiện lỗi.
+A=Checksum không sửa được lỗi.
+C=Báo lỗi cho bên gửi là việc của cơ chế báo nhận.
+D=Checksum không dùng khóa nên không bảo mật.
+@q cn-exam-ck20221:2a9a51
+ref=cn-lec-ch01:79-83
+why=RTT gồm trễ xử lý, trễ hàng đợi, trễ truyền tin và trễ lan truyền, nên mọi yếu tố nêu ra đều ảnh hưởng.
+A=Đúng nhưng chưa đủ: chỉ là trễ xử lý.
+C=Đúng nhưng chưa đủ: chỉ là trễ hàng đợi.
+D=Đúng nhưng chưa đủ: chỉ là thời gian xử lý ở nút nhận.
+E=Đúng nhưng chưa đủ: chỉ là trễ truyền tin.
+@q cn-exam-ck20221:eb63d5
+ref=cn-lec-ch04:32-35
+why=Trường Protocol cho biết phần dữ liệu thuộc giao thức nào: TCP là 6, UDP là 17, ICMP là 1.
+A=Type of service nêu mức ưu tiên phục vụ.
+B=Checksum để kiểm tra lỗi tiêu đề.
+C=Identification để nhận biết các mảnh của cùng một gói.
+@q cn-exam-ck20221:d70fe9
+ref=cn-lec-ch05:22-27;cn-lec-ch05:34-35
+why=Stop-and-wait và Go-back-N là hai kỹ thuật phát lại khi có lỗi.
+C=Checksum chỉ phát hiện lỗi.
+D=Slow start là giai đoạn kiểm soát tắc nghẽn.
+@q cn-exam-ck20221:9f05ad
+ref=cn-lec-ch04:133-140
+why=Máy trạm mới vào mạng quảng bá Discover để tìm máy chủ.
+A=Request gửi sau khi đã nhận Offer.
+B=Offer do máy chủ gửi.
+D=ACK do máy chủ gửi.
+@q cn-exam-ck20221:73a13a
+ref=cn-lec-ch05:39-44
+why=TCP bắt tay trước khi gửi, chờ ACK, và phát lại khi có lỗi.
+D=TCP điều chỉnh tốc độ theo cửa sổ nhận và cửa sổ tắc nghẽn.
+@q cn-exam-ck20221:d58713
+ref=cn-lec-ch01:106-107
+why=TCP và UDP là hai giao thức của tầng giao vận.
+A=IP thuộc tầng mạng.
+D=HTTP thuộc tầng ứng dụng.
+@q cn-exam-ck20221:af0509
+ref=cn-lec-ch03:21-23
+why=Điều khiển đa truy nhập phân chia quyền dùng đường truyền chung khi nhiều nút cùng muốn gửi.
+A=Nút nối qua switch dùng liên kết điểm-điểm, đây là việc chuyển tiếp.
+C=Thứ tự truyền do giao thức quy định.
+D=Đây là kiểm soát luồng.
+@q cn-exam-ck20221:24
+ref=cn-lec-ch05:12-14
+why=Bên nhận kiểm tra checksum rồi chuyển dữ liệu theo cổng đích.
+C=UDP không quan tâm thứ tự.
+D=UDP không báo nhận.
+@q cn-exam-ck20221:532dc5
+ref=cn-lec-ch01:54;cn-lec-ch01:58;cn-lec-ch01:67
+why=Kênh được thiết lập trước, có tài nguyên riêng và tuyến đường cố định.
+B=Phải chờ thiết lập kênh.
+C=Đi cùng tuyến nên dữ liệu đến đúng thứ tự.
+@q cn-exam-ck20221:ea80b1
+ref=cn-lec-ch04:142-150
+why=TTL về 0 thì nút hủy gói và gửi ICMP Time Exceeded.
+B=Thông điệp này báo không biết mạng đích.
+C=Echo Request do lệnh ping gửi.
+D=Echo Reply là trả lời lệnh ping.
+@q cn-exam-ck20221:f15f2e
+ref=cn-lec-ch02:3
+why=Tầng vật lý biến bit thành tín hiệu và ngược lại.
+A=Đánh số là việc của các tầng trên.
+C=Đóng gói là việc của các tầng trên.
+D=Kiểm tra lỗi là việc của tầng liên kết dữ liệu trở lên.
+@q cn-exam-ck20221:af51fb
+ref=cn-lec-ch06:41;cn-lec-ch06:45-48
+why=HTTP/1.1 giữ kết nối TCP, cho phép pipeline, và thêm các phương thức mới như PUT, DELETE.
+D=Truyền tin cậy do TCP đảm nhận, ở cả hai phiên bản.
+@q cn-exam-ck20221:48b20c
+ref=cn-lec-ch01:76-78
+why=Thông lượng cả đường bị giới hạn bởi đoạn chậm nhất (nút thắt cổ chai): 5 Mbps.
+B=10 Mbps lớn hơn băng thông đoạn đầu.
+C=Đề cho đủ dữ kiện.
+D=15 Mbps lớn hơn băng thông đoạn đầu.
+@q cn-exam-ck20222:dd1f51
+ref=cn-lec-ch04:133-140
+why=Máy trạm mới vào mạng quảng bá Discover để tìm máy chủ.
+A=Request gửi sau khi đã nhận Offer.
+C=Offer do máy chủ gửi.
+D=ACK do máy chủ gửi.

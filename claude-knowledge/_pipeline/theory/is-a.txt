@@ -1,0 +1,805 @@
+@@ch 1 Tổng quan về an toàn an ninh thông tin
+@@src is-lec-b01
+## 1. An toàn thông tin là gì (tr. 8–10)
+- Bảo vệ tài nguyên hệ thống (phần cứng, phần mềm, dữ liệu, người dùng) trước các hành vi gây tổn hại (tr. 8).
+- Ba khía cạnh: **chính sách**, **mô hình đe dọa**, **cơ chế** (tr. 18).
+- **Chính sách** nêu mục tiêu, yêu cầu: chủ thể nào phải, được, không được làm gì trên tài nguyên nào (tr. 18).
+
+## 2. Mục tiêu: CIA và AAA (tr. 19–20)
+| CIA | Nghĩa |
+|---|---|
+| Confidentiality – Bí mật | chỉ bên được ủy quyền **tiếp cận** được |
+| Integrity – Toàn vẹn | chỉ bên được ủy quyền **sửa đổi** được |
+| Availability – Sẵn sàng | tài nguyên đáp ứng khi có yêu cầu |
+
+AAA (tr. 20): **Assurance** (đảm bảo), **Authenticity** (xác thực), **Anonymity** (ẩn danh).
+
+## 3. Cơ chế an toàn (tr. 21–22)
+- **Ngăn chặn**, **phát hiện**, **ứng phó**. Đánh giá phát hiện bằng false positive (cảnh báo sai) và false negative (bỏ sót) (tr. 21).
+- Ví dụ: bảo vệ vật lý, mật mã, xác thực, ủy quyền, nhật ký, kiểm toán, sao lưu, dự phòng, ngụy trang (tr. 22).
+
+## 4. Mô hình đe dọa và phân loại tấn công (tr. 23–34)
+- Mô hình đe dọa trả lời: bảo vệ cái gì, ai có thể tấn công, tấn công thế nào (tr. 23).
+- **Lỗ hổng** là điểm yếu có thể bị khai thác; **rủi ro** gồm khả năng xảy ra và thiệt hại (tr. 23).
+
+| Cách phân loại (tr. 34) | Các loại |
+|---|---|
+| Có can thiệp hoạt động hệ thống không | **thụ động** (nghe lén) / **chủ động** (sửa, chèn, giả mạo) |
+| Mục tiêu | **có chủ đích** (APT) / không chủ đích |
+| Vị trí | bên trong / bên ngoài |
+
+- Luôn giả định bi quan: kẻ tấn công kiên trì, tự động hóa được, phối hợp được, có tài nguyên lớn (tr. 32–33).
+
+## 5. Quy trình xây dựng (tr. 36–41)
+Phân tích yêu cầu → thiết kế → triển khai → kiểm thử và bảo trì; giai đoạn sau phản hồi cho giai đoạn trước (tr. 36). Bốn cách xử lý nguy cơ: ngăn chặn, giảm thiểu, chấp nhận, chuyển nhượng (tr. 41).
+
+## 6. Các nguyên tắc (tr. 42–60)
+| Nguyên tắc | Ý chính |
+|---|---|
+| Bài toán kinh tế | chi phí bảo vệ phải tương xứng giá trị tài nguyên (tr. 42) |
+| Tối thiểu hóa quyền | chỉ cấp quyền cần cho nhiệm vụ (tr. 44) |
+| Phân chia quyền | chia hệ thống để mỗi phần cần ít quyền nhất (tr. 47) |
+| Chia sẻ trách nhiệm | cần nhiều bên cùng yêu cầu mới thực thi (tr. 48) |
+| Chia sẻ tối thiểu | ít bên dùng chung tài nguyên nhất có thể (tr. 49) |
+| Dễ dùng | khó dùng thì người dùng sẽ tìm cách bỏ qua (tr. 49) |
+| Mặc định an toàn | danh sách trắng, mặc định từ chối (tr. 55) |
+| Kiểm soát tất cả truy cập | mọi truy cập đều được kiểm tra; coi chừng **TOCTTOU** (tr. 56–57) |
+| Bảo vệ theo chiều sâu | nhiều lớp khác nhau (tr. 58) |
+| Mắt xích yếu nhất | độ an toàn do điểm yếu nhất quyết định (tr. 59) |
+| Thiết kế mở | không dựa vào việc giấu thiết kế (tr. 59) |
+| Là quá trình | tính tới an toàn ngay từ đầu (tr. 60) |
+
+## 7. Cơ sở tính toán được tin cậy – TCB (tr. 62–66)
+- Phần của hệ thống mà ta **phải tin cậy** để đạt mục tiêu an toàn (tr. 62).
+- Yêu cầu: **không thể vòng tránh, chống sửa đổi, có thể thẩm tra**; càng nhỏ càng tốt (tr. 65).
+- Ví dụ: TPM, Secure Enclave (tr. 66).
+@@tips
+- AAA ở chương này (Assurance, Authenticity, Anonymity) khác AAA của điều khiển truy cập ở chương 6 (Authentication, Authorization, Auditing).
+- "Phân chia quyền" là chia thành phần để mỗi phần ít quyền; "chia sẻ trách nhiệm" là cần nhiều người cùng đồng ý. Hai nguyên tắc này hay bị hỏi lẫn.
+- Nghe lén phá tính bí mật; sửa đổi phá tính toàn vẹn; từ chối dịch vụ phá tính sẵn sàng.
+@@terms
+Confidentiality (bí mật) :: Tài nguyên chỉ được tiếp cận bởi các bên được ủy quyền :: 19
+Integrity (toàn vẹn) :: Tài nguyên chỉ được sửa đổi bởi các bên được ủy quyền :: 19
+Availability (sẵn sàng) :: Tài nguyên sẵn sàng khi có yêu cầu :: 19
+Chính sách an toàn (security policy) :: Tuyên bố về các mục tiêu, yêu cầu an toàn của hệ thống :: 18
+Cơ chế an toàn :: Kỹ thuật, thủ tục để thi hành và đảm bảo chính sách được thực hiện :: 21
+Mô hình đe dọa (threat model) :: Mô tả những mối đe dọa kẻ tấn công có thể gây ra và hậu quả :: 23
+Lỗ hổng (vulnerability) :: Điểm yếu trong hệ thống có thể bị khai thác, lợi dụng :: 23
+Tấn công thụ động :: Tấn công không can thiệp, không làm thay đổi hoạt động của hệ thống :: 34
+Tấn công chủ động :: Tấn công can thiệp, làm thay đổi hoạt động của hệ thống :: 34
+Tối thiểu hóa quyền (least privilege) :: Không cấp nhiều quyền hơn mức cần để hoàn thành nhiệm vụ :: 44
+TOCTTOU :: Lỗ hổng do trạng thái thay đổi giữa lúc kiểm tra và lúc sử dụng :: 57
+TCB :: Tập con phần cứng, phần mềm mà hệ thống dựa vào để đạt mục tiêu an toàn :: 62
+Trusted path :: Kênh truyền thông mà các thành phần trên đó có thể tin cậy lẫn nhau :: 62
+@@formulas
+Tỉ lệ cảnh báo sai và bỏ sót :: FPR=\frac{FP}{FP+TN},\quad FNR=\frac{FN}{FN+TP} :: Slide chỉ nêu định nghĩa bằng lời; công thức là dạng chuẩn do Claude viết :: FP: báo sai; FN: bỏ sót; TP: phát hiện đúng; TN: bình thường, không báo :: 21
+@@cards
+Ba yêu cầu với TCB? :: Không thể vòng tránh, chống sửa đổi, có thể thẩm tra. :: 65
+Phân biệt lỗ hổng, mối đe dọa và rủi ro. :: Lỗ hổng là điểm yếu; mối đe dọa là điều kẻ tấn công có thể gây ra; rủi ro là khả năng xảy ra cùng thiệt hại. :: 23
+Bốn cách xử lý nguy cơ khi thiết kế? :: Ngăn chặn, giảm thiểu, chấp nhận, chuyển nhượng rủi ro. :: 41
+Mặc định an toàn được thực hiện thế nào? :: Dùng danh sách trắng, mặc định từ chối, quyền ban đầu là rỗng. :: 55
+Vì sao không nên dựa vào "giấu thiết kế"? :: Phải giả định đối phương biết hệ thống (Shannon's Maxim). :: 59
+
+@@ch 2 Các hệ mật mã
+@@src is-lec-b02
+## 1. Khái niệm (tr. 3–15)
+- Hệ mật gồm {KeyGen, E, D}; tính đúng đắn: $D(k,E(k,m))=m$ (tr. 15, 22).
+- **Nguyên lý Kerckhoffs**: hệ mật phải an toàn dù đối phương biết mọi thứ **trừ khóa bí mật** (tr. 15).
+
+## 2. Lý thuyết Shannon (tr. 15–19)
+- **Hệ mật hoàn hảo**: bản mã không cho thêm thông tin nào về bản rõ (tr. 15).
+- Khi $|M|=|K|=|C|$, hệ hoàn hảo khi và chỉ khi khóa phân bố **đều** và với mỗi cặp (m, c) có **đúng một** khóa (tr. 16). Hệ quả: khóa dài bằng bản tin và chỉ dùng một lần.
+- **An toàn theo tính toán**: chỉ cần chống được trong thời gian t với xác suất thành công $\varepsilon$ không đáng kể (tr. 17). Thực tế: $\varepsilon\le2^{-80}$ là không đáng kể, $\ge2^{-30}$ là đáng kể (tr. 18).
+- **Khoảng cách unicity**: số ký tự bản mã tối thiểu để vét cạn tìm ra đúng khóa; càng lớn càng an toàn (tr. 18–19).
+
+## 3. Các mức thám mã (tr. 23–27)
+| Tấn công | Kẻ tấn công có |
+|---|---|
+| COA | chỉ bản mã |
+| KPA | một số cặp (bản rõ, bản mã) |
+| CPA | tự chọn bản rõ để được mã hóa |
+| CCA | thêm quyền tự chọn bản mã để được giải mã |
+
+Sức mạnh tăng dần: COA < KPA < CPA < CCA (tr. 27).
+
+## 4. Mật mã cổ điển (tr. 28–34)
+- **Dịch vòng** (Caesar, k = 3): $c=(m+k)\bmod26$; chỉ 25 khóa. **Vigenère**: nhiều bảng thế theo từ khóa. **Rotor**: Enigma.
+- Phá bằng **thống kê tần suất**: e nhiều nhất; cụm the, th, he (tr. 30–34).
+
+## 5. OTP và mật mã dòng (tr. 35–38)
+- **One-time-pad**: $c=m\oplus k$, khóa ngẫu nhiên dài bằng bản tin, **dùng một lần**; hoàn hảo (tr. 35).
+- Dùng lại khóa: $c_1\oplus c_2=m_1\oplus m_2$, lộ thông tin (tr. 35). OTP **không** bảo vệ toàn vẹn: XOR p vào bản mã thì bản rõ cũng bị XOR p (tr. 36).
+- **Mật mã dòng** thay khóa ngẫu nhiên bằng PRG(k): RC4 (không còn an toàn), Salsa20 (tr. 37–38).
+
+## 6. Mật mã khối (tr. 38–40)
+| | Khóa (bit) | Khối (bit) | Số vòng | Ghi chú |
+|---|---|---|---|---|
+| DES | 56 | 64 | 16 (Feistel) | không còn an toàn |
+| 2DES | 112 | 64 | | bị **meet-in-the-middle**, không hơn DES đáng kể |
+| 3DES | 112 hoặc 168 | 64 | | E–D–E |
+| AES | 128 / 192 / 256 | 128 | 10 / 12 / 14 | ByteSub, ShiftRow, MixColumn, cộng khóa |
+
+{fig:39|DES và các cải tiến}
+
+## 7. Chế độ mã khối (tr. 41–46)
+| Chế độ | Mã hóa | An toàn CPA | Ghi chú |
+|---|---|---|---|
+| **ECB** | $c_i=E(k,m_i)$ | không | khối giống nhau cho bản mã giống nhau |
+| **CBC** | $c_i=E(k,m_i\oplus c_{i-1})$, $c_0=IV$ | có, nếu IV **ngẫu nhiên, không đoán được** | cần padding |
+| **CTR** | $c_i=m_i\oplus E(k,IV+i)$ | có, nếu IV không lặp | không cần padding, song song được |
+| **OFB** | mã hóa lặp IV làm dòng khóa | | như mật mã dòng |
+
+- **PKCS#7**: thiếu n byte thì thêm n byte, mỗi byte có giá trị n; nếu đã đủ khối thì thêm **nguyên một khối** (tr. 44).
+- Tất cả các chế độ trên **không chống được CCA** (tr. 45).
+- Phải đổi khóa sau một lượng dữ liệu: AES-CBC tối đa $2^{24}$ khối, tức 256 MB, để xác suất $\le2^{-80}$ (tr. 45).
+
+{fig:42|Chế độ CBC và so sánh với ECB}
+
+## 8. Tấn công mã khối và số ngẫu nhiên (tr. 46–51)
+- Vét cạn; tuyến tính; kênh bên (thời gian, điện năng); gây lỗi (tr. 46–47). Máy lượng tử giảm vét cạn còn căn bậc hai, nên dùng AES-256.
+- Khóa từ mật khẩu có entropy thấp: dùng **PBKDF2** (tr. 48).
+- **PRNG** có tính xác định; an toàn khi không biết seed thì không phân biệt được với ngẫu nhiên thật (tr. 50).
+
+## 9. Mật mã khóa công khai và RSA (tr. 52–58)
+- Hạn chế của khóa đối xứng: cần kênh mật để chia sẻ khóa; n bên cần $n(n-1)/2$ khóa (tr. 52).
+- Khóa công khai $k_U$ công bố, khóa cá nhân $k_R$ giữ kín. **Mã mật bằng khóa công khai của người nhận** (tr. 53–54).
+- **RSA** (tr. 54): chọn p, q nguyên tố; $n=pq$; $\Phi(n)=(p-1)(q-1)$; e nguyên tố cùng nhau với $\Phi(n)$; $ed\equiv1\pmod{\Phi(n)}$. Khóa công khai (e, n), khóa riêng (d, n).
+- Ví dụ (tr. 55): p = 5, q = 11, n = 55, Φ = 40, e = 7, d = 23; m = 6 cho c = 41.
+- RSA nguyên bản có tính xác định nên không an toàn; dùng **RSA-OAEP** (tr. 56).
+- **Sơ đồ lai**: mã dữ liệu bằng khóa đối xứng, mã khóa đó bằng khóa công khai (tr. 58).
+
+{fig:58|Sơ đồ lai khóa công khai và khóa đối xứng}
+@@tips
+- Slide trang 56 viết "OEAP"; tên chuẩn là **OAEP** (Optimal Asymmetric Encryption Padding).
+- Vì RSA nguyên bản ai cũng mã được bằng khóa công khai, kẻ tấn công mã thử hai bản rõ rồi so sánh, nên nó thua ngay ở CPA.
+- Tìm d: dùng thuật toán Euclid mở rộng, hoặc thử $d=(1+k\Phi)/e$ với k = 1, 2, … tới khi chia hết.
+- Tính $m^e\bmod n$: bình phương liên tiếp và lấy dư sau mỗi bước.
+- CTR và mật mã dòng lặp lại IV với cùng khóa thì hỏng như two-time-pad.
+- Các chủ đề có trong đề nhưng bài giảng này không trình bày (đường cong elliptic, nhóm cyclic, trường hữu hạn): xem lời giải của câu tương ứng trong ngân hàng câu hỏi.
+@@terms
+Nguyên lý Kerckhoffs :: Hệ mật mã cần an toàn ngay cả khi đối phương biết mọi thông tin về hệ, trừ khóa bí mật :: 15
+Hệ mật hoàn hảo :: Hệ mà biết bản mã không làm thay đổi xác suất của bản rõ :: 15
+An toàn theo tính toán :: Kẻ tấn công chỉ thành công với xác suất không đáng kể trong thời gian giới hạn :: 17-18
+KPA (tấn công biết trước bản rõ) :: Kẻ tấn công có các cặp bản rõ, bản mã được mã bằng cùng khóa :: 24
+CPA (tấn công chọn trước bản rõ) :: Kẻ tấn công được mã hóa các bản rõ tùy ý chọn :: 25
+CCA (tấn công chọn trước bản mã) :: Kẻ tấn công được cả mã hóa và giải mã tùy ý, trừ bản mã thử thách :: 26
+One-time-pad :: XOR bản tin với khóa ngẫu nhiên cùng độ dài, khóa chỉ dùng một lần :: 35
+Mật mã dòng (stream cipher) :: Mã hóa bằng XOR bản rõ với dòng khóa giả ngẫu nhiên :: 37
+Mật mã khối (block cipher) :: Mã hóa từng khối dữ liệu có kích thước cố định bằng khóa có kích thước cố định :: 38
+Meet-in-the-middle :: Tấn công gặp nhau ở giữa, làm 2DES không an toàn hơn DES đáng kể :: 39
+IV (vector khởi tạo) :: Giá trị đầu vào thêm để cùng bản rõ, cùng khóa cho bản mã khác nhau :: 42-44
+Padding PKCS#7 :: Phần đệm n byte, mỗi byte mang giá trị n; luôn có ít nhất một byte :: 44
+Tấn công kênh bên :: Suy ra khóa từ thời gian, điện năng, bức xạ khi thiết bị mã hóa hoặc giải mã :: 47
+Entropy :: Độ đo tính bất định của thông tin, đơn vị bit :: 48
+PBKDF2 :: Hàm dẫn xuất khóa từ mật khẩu, thêm giá trị ngẫu nhiên và lặp nhiều vòng :: 48
+PRNG :: Bộ sinh số giả ngẫu nhiên, kéo dài seed ngắn thành chuỗi trông như ngẫu nhiên :: 50
+Mật mã khóa công khai :: Hệ dùng cặp khóa: khóa công khai và khóa cá nhân, mã bằng khóa này thì giải bằng khóa kia :: 53
+Sơ đồ lai :: Kết hợp: khóa công khai bảo vệ khóa phiên, khóa phiên đối xứng bảo vệ dữ liệu :: 58
+@@formulas
+Mã dịch vòng :: c=(m+k)\bmod26,\quad m=(c-k)\bmod26 :: 1 ≤ k ≤ 25, ký tự đánh số 0–25 :: m: ký tự rõ; c: ký tự mã; k: khóa :: 28
+Điều kiện hệ mật hoàn hảo :: \Pr(M=m\mid C=c)=\Pr(M=m) :: Với mọi m và mọi c có Pr(C = c) > 0 :: M: bản rõ; C: bản mã :: 15
+Khoảng cách unicity :: u=\frac{l_K\log_2N}{\log_2N-H(m)} :: Khóa và bản mã ngẫu nhiên, chung bảng chữ cái N ký tự :: l_K: độ dài khóa; H(m): entropy mỗi ký tự bản rõ :: 19
+Entropy của ký tự bản rõ :: H(m)=-\sum_ip(m_i)\log_2p(m_i) :: Biết phân bố xác suất của các ký tự :: p(m_i): xác suất ký tự m_i :: 19
+Dùng lại khóa OTP :: c_1\oplus c_2=m_1\oplus m_2 :: Hai bản tin mã cùng khóa k :: c_i = m_i ⊕ k :: 35
+Mã hóa và giải mã CBC :: c_i=E(k,m_i\oplus c_{i-1}),\quad m_i=D(k,c_i)\oplus c_{i-1} :: c_0 = IV ngẫu nhiên, bản tin đã padding :: i: số thứ tự khối :: 42-43
+Mã hóa CTR :: c_i=m_i\oplus E(k,IV+i) :: IV không lặp lại với cùng khóa :: IV: nonce ghép bộ đếm :: 44
+Giới hạn an toàn CBC :: \frac{q^2L^2}{X}\le2^{-80} :: Chống CPA, IV ngẫu nhiên :: q: số bản tin cùng khóa; L: số khối dài nhất; X = 2^n với n là số bit của khối :: 45 :: AES: qL ≤ 2^24 khối, tức 256 MB
+Số khóa của hệ khóa đối xứng :: \frac{n(n-1)}2 :: Mỗi cặp trong n bên có một khóa riêng :: n: số bên :: 52
+Tham số khóa RSA :: n=pq,\quad\Phi(n)=(p-1)(q-1),\quad ed\equiv1\pmod{\Phi(n)} :: p, q nguyên tố ngẫu nhiên; UCLN(e, Φ(n)) = 1 :: e: số mũ công khai; d: số mũ riêng :: 54 :: p = 5, q = 11, e = 7 cho d = 23
+Mã hóa và giải mã RSA :: c=m^e\bmod n,\quad m=c^d\bmod n :: m < n :: (e, n): khóa công khai người nhận; (d, n): khóa riêng :: 54-55 :: 6^7 mod 55 = 41
+@@cards
+Hai yêu cầu của Shannon với khóa trong hệ mật hoàn hảo? :: Khóa dài bằng bản tin và chỉ dùng một lần. :: 16
+Vì sao ECB không an toàn? :: Khối bản rõ giống nhau cho khối bản mã giống nhau nên lộ cấu trúc dữ liệu. :: 41-42
+Điều kiện để CBC chống được CPA? :: IV phải ngẫu nhiên, đối phương không đoán được. :: 42-43
+Bản tin đã đủ khối thì padding PKCS#7 làm gì? :: Thêm hẳn một khối đệm. :: 44
+Kích thước khóa, khối và số vòng của AES? :: Khóa 128/192/256 bit, khối 128 bit, 10/12/14 vòng. :: 40
+Vì sao không dùng 2DES? :: Bị tấn công meet-in-the-middle nên độ an toàn không hơn DES đáng kể. :: 39
+Gửi bí mật cho B thì dùng khóa nào? :: Mã bằng khóa công khai của B, B giải bằng khóa cá nhân. :: 53-54
+Vì sao kết hợp khóa công khai với khóa đối xứng? :: Khóa công khai chậm nhưng tiện trao đổi khóa; khóa đối xứng nhanh để mã dữ liệu. :: 57-58
+OTP có bảo vệ tính toàn vẹn không? :: Không, kẻ tấn công XOR vào bản mã sẽ làm bản rõ đổi theo ý muốn. :: 36
+
+@@ch 3 Xác thực thông điệp
+@@src is-lec-b03
+## 1. Bài toán (tr. 4–8)
+Bản tin cần: **nội dung toàn vẹn, nguồn gốc tin cậy, đúng thời điểm** (tr. 5). Tấn công điển hình: thay thế, giả danh, phát lại, phủ nhận.
+
+## 2. MAC (tr. 10–17)
+- Hai bên chung khóa k. Sinh $t=S(k,m)$; xác minh bằng cách tính lại và so sánh (tr. 10).
+- An toàn: không biết k thì không tạo được cặp (m, t) mới hợp lệ, kể cả khi đã xem nhiều cặp (tr. 14).
+- Cung cấp: toàn vẹn, xác thực nguồn. **Không** cung cấp: chống từ chối, bí mật (tr. 17).
+- **CBC-MAC**: dùng hai khóa (k1, k2). **rawCBC** không an toàn vì giả mạo được bản tin dài hơn (tr. 18–19). Padding bắt đầu bằng bit 1, luôn thêm khối nếu đã đủ (tr. 21).
+- **Tấn công phát lại**: MAC không tự chống được; thêm **nonce** hoặc **tem thời gian** vào bản tin (tr. 25).
+
+{fig:18|Cấu trúc CBC-MAC}
+
+## 3. Kết hợp mật mã và MAC (tr. 28–35)
+| Sơ đồ | Ví dụ | Toàn vẹn bản mã | An toàn CCA |
+|---|---|---|---|
+| MAC-then-Encrypt | SSL | không | chỉ khi dùng rand-CBC hoặc rand-CTR |
+| Encrypt-and-MAC | SSH | không | không bảo đảm; MAC có thể lộ thông tin bản rõ |
+| **Encrypt-then-MAC** | IPSec | **có** | **luôn bảo đảm** |
+
+- Khóa mã mật và khóa MAC phải **khác nhau** (tr. 34).
+- **AEAD**: mã hóa có xác thực kèm dữ liệu bổ sung; chuẩn GCM, CCM, EAX (tr. 35).
+
+{fig:29|Encrypt-and-MAC và Encrypt-then-MAC}
+
+## 4. Hàm băm (tr. 38–51)
+- Đầu vào bất kỳ, đầu ra cố định n bit. Đặc tính: xác định, hiệu quả, **một chiều**, **chống đụng độ** (tr. 38). Đụng độ luôn tồn tại vì không gian đầu vào lớn hơn đầu ra (tr. 39).
+
+| Hàm (tr. 44) | Kích thước (bit) | Tình trạng |
+|---|---|---|
+| MD5 | 128 | đã bị phá (2005) |
+| SHA-1 | 160 | đã bị phá (2017) |
+| SHA-2, SHA-3 | 224 / 256 / 384 / 512 | còn dùng |
+
+- Băm không khóa chỉ phát hiện **lỗi ngẫu nhiên**; kẻ tấn công chủ động sẽ băm lại (tr. 51).
+
+## 5. HMAC (tr. 52–55)
+- $H(k\,\|\,m)$ bị **length extension** với MD5, SHA-1, SHA-2 (tr. 52).
+- **HMAC** băm hai lần với hai khóa dẫn xuất (ipad, opad) nên chống được (tr. 53–54).
+
+{fig:53|Cấu trúc HMAC}
+
+## 6. Nghịch lý ngày sinh (tr. 57–59)
+- Chỉ cần **23 người** để xác suất trùng ngày sinh vượt 0,5.
+- Tìm đụng độ hàm băm n bit cần khoảng $2^{n/2}$ bản tin, không phải $2^n$.
+
+## 7. Chữ ký số (tr. 61–83)
+- Ký bằng **khóa cá nhân của người gửi**, kiểm tra bằng **khóa công khai của người gửi** (tr. 62, 70).
+- Các bước: băm bản tin → mã giá trị băm bằng khóa cá nhân → gắn chữ ký; bên nhận băm lại, giải mã chữ ký và so sánh (tr. 70).
+
+| | MAC | Chữ ký số |
+|---|---|---|
+| Khóa | chung, bí mật | cặp khóa của người ký |
+| Toàn vẹn, xác thực | có | có |
+| **Chống từ chối** | **không** | **có** |
+| Bí mật | không | không |
+
+- **Chữ ký mù** (tr. 75–76): người ký không biết nội dung; dùng cho bầu cử, tiền điện tử.
+- Bảo vệ khóa cá nhân, an toàn tăng dần: file có mật khẩu → smart card → USB token (tr. 78–83).
+
+{fig:70|Tạo và kiểm tra chữ ký số}
+@@tips
+- Vì sao S'(k, m1‖m2) = S(k, m1)‖S(k, m2) không an toàn (tr. 16): xin MAC của m1‖m2 rồi đảo hai nửa là có cặp hợp lệ mới.
+- Bài tập trang 24: $2q^2/2^{128}\le2^{-80}$ cho $q\le2^{23{,}5}$, khoảng 11,8 triệu bản tin (Claude tính).
+- Bài tập trang 43: X = $10^6$ × 100 năm ≈ $2^{51{,}5}$ nên cần n ≥ 132 bit để $X/2^n\le2^{-80}$ (Claude tính).
+- Tìm bản tin khác có **cùng băm với bản tin cho trước** cần khoảng $2^n$; tìm **hai bản tin bất kỳ** đụng độ chỉ cần $2^{n/2}$.
+- "Mã hóa bằng khóa cá nhân" chỉ là cách nói cho RSA; chữ ký số không giữ bí mật bản tin.
+@@terms
+Xác thực thông điệp :: Xác minh nội dung toàn vẹn, nguồn gốc tin cậy và đúng thời điểm của bản tin :: 5
+MAC :: Mã tính từ bản tin và khóa bí mật chung để kiểm tra toàn vẹn và nguồn gốc :: 10
+CBC-MAC :: MAC xây dựng từ mật mã khối theo kiểu móc xích :: 18
+Tấn công phát lại (replay attack) :: Gửi lại bản tin hợp lệ đã được chứng thực trong phiên trước đó :: 25
+Nonce :: Giá trị chỉ dùng một lần, thêm vào để chống phát lại :: 25
+Encrypt-then-MAC :: Mã hóa trước rồi tính MAC trên bản mã; luôn bảo đảm an toàn CCA :: 29-30
+AEAD :: Mật mã có xác thực kèm dữ liệu bổ sung, gộp bí mật và toàn vẹn trong một thuật toán :: 35
+Hàm băm mật mã :: Hàm một chiều, chống đụng độ, cho đầu ra kích thước cố định :: 38
+Đụng độ (collision) :: Hai bản tin khác nhau có cùng giá trị băm :: 39
+Length extension attack :: Tính được băm của bản tin nối thêm mà không cần biết khóa đứng trước :: 52
+HMAC :: MAC dựa trên hàm băm, băm hai lần với ipad và opad :: 53
+Chữ ký số :: Dữ liệu gắn vào văn bản để chứng thực nguồn gốc và nội dung, tạo bằng khóa cá nhân :: 61
+Chữ ký mù :: Chữ ký mà người ký không biết nội dung văn bản :: 75
+Chống từ chối (non-repudiation) :: Người gửi không thể phủ nhận hành động đã ký :: 61,74
+@@formulas
+Xác minh MAC :: V(k,m,t)=\text{true}\iff S(k,m)=t :: Hai bên cùng khóa k :: S: hàm sinh mã; t: tag :: 10
+Chống phát lại :: t=S(k,m\,\|\,nonce)\ \text{hoặc}\ S(k,m\,\|\,timestamp) :: Bên nhận phải kiểm tra nonce chưa dùng hoặc thời gian còn hiệu lực :: - :: 25
+Giới hạn an toàn CBC-MAC :: P\le\frac{2q^2}{X} :: Cùng khóa cho q bản tin :: q: số bản tin; X: số giá trị có thể của tag :: 24
+HMAC :: H\big((k\oplus opad)\,\|\,H((k\oplus ipad)\,\|\,m)\big) :: H là hàm băm mật mã :: ipad, opad: hằng số cố định :: 53-54
+Nghịch lý ngày sinh :: P=1-\frac{365\cdot364\cdots(365-n+1)}{365^n} :: Ngày sinh phân bố đều, độc lập :: n: số người :: 57 :: n = 23 cho P > 0,5
+Số bản tin để tìm đụng độ :: 2^{n/2} :: Xác suất thành công khoảng 0,5 :: n: số bit của mã băm :: 59 :: 128 bit cần khoảng 2^64
+Chữ ký RSA :: sig=H(m)^d\bmod n,\quad H(m)\stackrel?=sig^e\bmod n :: (d, n) của người ký; (e, n) dùng để thẩm tra :: H: hàm băm :: 71
+Chữ ký mù RSA :: m'=H(x)\,r^e\bmod n,\quad s'=(m')^d\bmod n,\quad s=s'\,r^{-1}\bmod n :: r ngẫu nhiên, nguyên tố cùng nhau với n :: x: văn bản; s: chữ ký thật :: 76
+@@cards
+MAC không cung cấp dịch vụ nào? :: Chống từ chối và giữ bí mật. :: 17
+Vì sao MAC không chống từ chối? :: Hai bên cùng khóa nên không chứng minh được với bên thứ ba ai đã tạo bản tin. :: 17
+Trong ba sơ đồ kết hợp, sơ đồ nào tốt nhất và vì sao? :: Encrypt-then-MAC: phát hiện bản mã bị sửa trước khi giải mã, luôn an toàn CCA. :: 30
+Băm rồi gửi kèm bản tin có chống được kẻ tấn công chủ động không? :: Không, kẻ tấn công sửa bản tin rồi tính lại băm; phải có khóa bí mật (HMAC). :: 51
+Hàm băm 160 bit cần khoảng bao nhiêu phép thử để tìm đụng độ? :: Khoảng 2^80 theo nghịch lý ngày sinh. :: 59
+Ký và kiểm tra chữ ký dùng khóa nào? :: Ký bằng khóa cá nhân người gửi, kiểm tra bằng khóa công khai người gửi. :: 70
+Vì sao ký trên giá trị băm thay vì bản tin? :: Giá trị băm ngắn, kích thước cố định, chỉ cần một phép mã khóa công khai. :: 70
+Vì sao không dùng chung khóa cho mã mật và MAC? :: Lộ khóa là mất cả bí mật lẫn toàn vẹn, và có thể làm yếu sơ đồ như CBC với CBC-MAC. :: 34
+
+@@ch 4 Quản lý và phân phối khóa
+@@src is-lec-b04
+## 1. Giao thức mật mã (tr. 4–13)
+- Chuỗi các bước các bên phải thực hiện để hoàn thành một tác vụ (tr. 4). Yêu cầu riêng: không bên nào thu lợi hơn so với thiết kế (tr. 5).
+
+| Loại | Bên thứ ba | Nhận xét |
+|---|---|---|
+| Có trọng tài (tr. 7–10) | tham gia mọi lần | tăng chi phí, trễ; là nút cổ chai |
+| Có người phân xử (tr. 11) | chỉ khi tranh chấp | rẻ hơn |
+| Tự phân xử (tr. 12) | không cần | phức tạp; không phải lúc nào cũng có, ví dụ Bitcoin |
+
+- **Perfect forward secrecy**: lộ khóa dài hạn sau này thì khóa phiên cũ vẫn an toàn (tr. 6).
+- Tấn công chủ động vào giao thức: chèn, thay thế, phát lại, giả mạo (tr. 13).
+
+## 2. Phân phối khóa bí mật không tập trung (tr. 16–18)
+- Có sẵn khóa chính $k_M$, dùng nó để trao đổi khóa phiên $k_S$.
+- Giao thức 1.1 bị **phát lại** khóa phiên cũ (tr. 17). Giao thức 1.2 thêm nonce $N_1,N_2$ để chống (tr. 18).
+
+## 3. Diffie–Hellman (tr. 19–21)
+- Công khai (p, g). A gửi $Y_A=g^{X_A}\bmod p$, B gửi $Y_B=g^{X_B}\bmod p$; khóa chung $g^{X_AX_B}\bmod p$.
+- Ví dụ (tr. 20): p = 71, g = 7, $X_A$ = 5, $X_B$ = 12 ⇒ $Y_A$ = 51, $Y_B$ = 4, khóa = 30.
+- An toàn trước nghe lén nhờ bài toán logarit rời rạc, nhưng **không xác thực** nên bị **man-in-the-middle** (tr. 21).
+
+{fig:19|Trao đổi khóa Diffie–Hellman}
+
+## 4. Phân phối tập trung qua KDC (tr. 22–29)
+KDC có sẵn khóa chung với A ($k_A$) và B ($k_B$), sinh khóa phiên $k_S$.
+
+| Giao thức | Chống phát lại bằng | Điểm yếu còn lại |
+|---|---|---|
+| 2.1 (tr. 23) | không có | bị phát lại |
+| 2.2 **Needham–Schroeder** (tr. 24–25) | nonce | nếu $k_S$ cũ bị lộ, kẻ tấn công phát lại bước (4) |
+| 2.3 **Denning** (tr. 26) | nhãn thời gian T của KDC | cần **đồng bộ đồng hồ** |
+| 2.4 **Kehne** (tr. 28) | nonce và nhãn thời gian $T_B$ của **chính B** | không cần đồng bộ đồng hồ |
+
+Needham–Schroeder (tr. 24):
+1. A → KDC: $ID_A\,\|\,ID_B\,\|\,N_1$
+2. KDC → A: $E(k_A,\,k_S\,\|\,ID_A\,\|\,ID_B\,\|\,N_1\,\|\,E(k_B,ID_A\,\|\,k_S))$
+3. A giải mã, kiểm tra $N_1$
+4. A → B: $E(k_B,ID_A\,\|\,k_S)$
+5. B → A: $E(k_S,N_2)$
+6. A → B: $E(k_S,f(N_2))$
+
+## 5. Phân phối khóa công khai (tr. 31–42)
+- Khóa công khai không cần giữ bí mật nhưng phải **xác thực** được chủ sở hữu (tr. 31).
+- Trao đổi trực tiếp (giao thức 3.1) bị **man-in-the-middle** (tr. 33).
+
+| Cách | Đặc điểm |
+|---|---|
+| Danh sách tin cậy (tr. 35) | người quen giới thiệu khóa |
+| **PKA** (tr. 36–39) | hỏi PKA mỗi lần cần khóa; thêm nhãn thời gian để chống phát lại; PKA thành nút cổ chai |
+| **CA** (tr. 40–42) | cấp **chứng thư số** một lần, các bên tự trao đổi |
+
+## 6. PKI và chứng thư số X.509 (tr. 43–57)
+- Chứng thư gắn **danh tính** với **khóa công khai**, do CA ký bằng khóa cá nhân của CA (tr. 40, 43).
+- Thành phần PKI: RA (duyệt đăng ký), CA (phát hành), CR (lưu trữ), EE (người dùng) (tr. 43).
+- **Kiểm tra chứng thư** (tr. 48): tên khớp · còn hạn · CA tin cậy · chưa bị thu hồi · chữ ký đúng.
+
+| Kiểm tra thu hồi | Đặc điểm |
+|---|---|
+| **CRL** (tr. 50) | tải danh sách; kích thước lớn, không cập nhật liên tục |
+| **OCSP** (tr. 51) | hỏi trực tuyến từng chứng thư |
+
+- Kiến trúc: đơn CA; phân cấp với Root CA tự ký và phải giữ an toàn tuyệt đối; lai (tr. 52–54). **Chuỗi xác thực** hỏng một bước là từ chối (tr. 56–57).
+
+{fig:56|Chuỗi xác thực chứng thư số}
+
+## 7. Lưu ý khi thiết kế (tr. 58–60)
+Dùng giao thức chuẩn (TLS, IPSec, Kerberos); khóa khác nhau cho mỗi chiều và mỗi mục đích; thông báo lỗi không nêu nguyên nhân cụ thể.
+@@tips
+- Trang 6 định nghĩa forward secrecy và backward secrecy gần như ngược với nhiều tài liệu khác. Nếu đề hỏi theo bài giảng thì theo trang 6; khái niệm thống nhất và hay thi là **perfect forward secrecy**.
+- Khi phân tích giao thức, xét lần lượt: nghe lén, thay thế, giả mạo, phát lại; tự hỏi mỗi bên có biết bản tin là **mới** không và **do ai** tạo.
+- Chứng thư số là công khai, không chứa khóa cá nhân.
+- Kehne tốt hơn Denning vì $T_B$ do B tạo và cũng do B kiểm tra, chỉ cần một đồng hồ.
+@@terms
+Giao thức mật mã :: Chuỗi các bước các bên phải thực hiện, có dùng mật mã, để hoàn thành một tác vụ :: 4
+Perfect forward secrecy :: Khóa ngắn hạn vẫn an toàn dù trong tương lai khóa dài hạn không còn an toàn :: 6
+Khóa phiên (session key) :: Khóa ngắn hạn dùng để mã hóa dữ liệu trao đổi trong một phiên :: 16
+Khóa chính (master key) :: Khóa dài hạn đã chia sẻ an toàn, dùng để trao đổi khóa phiên :: 16
+Man-in-the-middle :: Kẻ tấn công đứng giữa, tráo khóa và giả làm mỗi bên với bên còn lại :: 21,33
+KDC :: Trung tâm phân phối khóa, bên thứ ba tin cậy sinh và chuyển khóa phiên :: 22
+Nhãn thời gian (timestamp) :: Thời điểm tạo bản tin, dùng để phát hiện bản tin cũ bị phát lại :: 26
+PKA :: Bên thứ ba tin cậy trả lời yêu cầu về khóa công khai của các bên :: 36
+CA :: Tổ chức phát hành và quản lý chứng thư số :: 40,43
+Chứng thư số :: Văn bản điện tử chứng thực khóa công khai của một thực thể, có chữ ký của CA :: 40,43
+PKI :: Phần cứng, phần mềm, chính sách và thủ tục để tạo, quản lý, phân phối và thu hồi chứng thư số :: 43
+CRL :: Danh sách chứng thư số bị thu hồi, được CA ký và công bố :: 50
+OCSP :: Dịch vụ kiểm tra trực tuyến trạng thái chứng thư số :: 51
+@@formulas
+Khóa công khai Diffie–Hellman :: Y_A=g^{X_A}\bmod p,\quad Y_B=g^{X_B}\bmod p :: p nguyên tố; g là căn nguyên thủy của p; X < p giữ bí mật :: X: khóa riêng; Y: khóa công khai :: 19 :: 7^5 mod 71 = 51
+Khóa chung Diffie–Hellman :: k_S=Y_B^{X_A}=Y_A^{X_B}=g^{X_AX_B}\bmod p :: Kênh đã được xác thực, nếu không sẽ bị man-in-the-middle :: k_S: khóa phiên :: 19-20 :: 4^5 mod 71 = 30
+Chứng thư số :: Cert_A=E(k_{RCA},\,ID_A\,\|\,k_{UA}\,\|\,Time_A) :: Bên kiểm tra có khóa công khai của CA một cách tin cậy :: k_RCA: khóa cá nhân của CA; k_UA: khóa công khai của A; Time: thời hạn :: 40-41
+@@cards
+Diffie–Hellman bị tấn công nào và vì sao? :: Man-in-the-middle, vì các giá trị Y trao đổi không được xác thực. :: 21
+Điểm yếu của Needham–Schroeder? :: Khóa phiên cũ bị lộ thì kẻ tấn công phát lại bước (4), B không biết khóa đó cũ. :: 24-25
+Denning khắc phục điểm yếu đó thế nào, đổi lại phải có gì? :: Thêm nhãn thời gian T; đổi lại các bên phải đồng bộ đồng hồ. :: 26
+Vì sao nhãn thời gian T_B trong Kehne tốt hơn T của KDC? :: B tự tạo và tự kiểm tra nên không cần đồng bộ đồng hồ với bên khác. :: 28
+Khóa công khai cần bảo đảm tính chất nào khi phân phối? :: Tính xác thực và toàn vẹn, không cần bí mật. :: 31,59
+Năm việc phải kiểm tra với một chứng thư số? :: Tên thực thể, hạn dùng, CA tin cậy, trạng thái thu hồi, chữ ký. :: 48
+CRL và OCSP khác nhau thế nào? :: CRL tải cả danh sách, không cập nhật liên tục; OCSP hỏi trực tuyến từng chứng thư. :: 50-51
+CA có ưu điểm gì so với PKA? :: Chứng thư cấp một lần rồi các bên tự trao đổi, không phải hỏi bên thứ ba mỗi lần. :: 36-41
+
+@@ch 5 Xác thực danh tính
+@@src is-lec-b05
+## 1. Khái niệm (tr. 2)
+| Yếu tố | Ví dụ |
+|---|---|
+| Cái chủ thể **biết** | mật khẩu, PIN |
+| Cái chủ thể **có** | thẻ, điện thoại, token |
+| Chủ thể **là gì** | vân tay, khuôn mặt, mống mắt |
+| **Vị trí** của chủ thể | địa chỉ, tọa độ |
+
+**Xác thực đa yếu tố**: dùng nhiều hơn một yếu tố **khác loại**.
+
+## 2. Mật khẩu và cách lưu trữ (tr. 3–12)
+| Cách lưu | Nhận xét |
+|---|---|
+| Bản rõ | lộ CSDL là mất hết |
+| Bản mã (tr. 7) | lộ khóa là lộ tất cả |
+| Băm (tr. 7) | bị tấn công **từ điển / cầu vồng** (tr. 8) |
+| Băm kèm **salt** (tr. 8–9) | mỗi tài khoản một salt; bảng tính sẵn vô dụng, phải băm lại cho từng tài khoản |
+| Băm nhiều lần, thêm **pepper** (tr. 10) | làm chậm dò; pepper là giá trị bí mật, không lưu trong CSDL |
+
+- Dò trực tuyến: xác suất thành công $P\ge TG/N$ (tr. 6). Chống bằng giới hạn số lần thử và tăng thời gian chờ (tr. 12).
+- Khôi phục mật khẩu không được dễ vượt qua hơn cơ chế xác thực chính (tr. 11).
+
+{fig:9|Tấn công từ điển khi có và không có salt}
+
+## 3. Giao thức xác thực bằng mật khẩu (tr. 13–16)
+- **PAP**: gửi thẳng ID và mật khẩu; không an toàn (tr. 13).
+- **CHAP**: server gửi **challenge** ngẫu nhiên, client trả băm của ID, băm mật khẩu và challenge; chống nghe lén và phát lại (tr. 13).
+- Khóa công khai: ký lên nonce của bên kia để chứng minh sở hữu khóa cá nhân (tr. 14, 16). **EAP** là khung có nhiều biến thể (tr. 14).
+
+## 4. Zero-knowledge (tr. 16–19)
+Chứng minh mình biết bí mật mà **không lộ** bí mật. Feige–Fiat–Shamir (tr. 17): Peggy gửi $x=r^2$; Victor chọn bit b; Peggy trả $y=rs^b$; Victor kiểm tra $y^2\equiv xv^b\pmod n$. Mỗi vòng kẻ giả mạo đoán trúng với xác suất 1/2, sau n vòng là $2^{-n}$ (tr. 18). Phải đổi r mỗi vòng (tr. 19).
+
+## 5. OTP (tr. 21–29)
+| Loại | Dựa trên | Vấn đề |
+|---|---|---|
+| **S/Key** (tr. 21–22) | chuỗi băm, dùng **ngược** từ $H_{n-1}$ về $H_1$ | số lần dùng hữu hạn |
+| **HOTP** (tr. 22–24) | HMAC-SHA-1(K, bộ đếm C) | lệch bộ đếm |
+| **TOTP** (tr. 24–25) | như HOTP, C là số bước thời gian | lệch đồng hồ |
+| **SMS OTP** (tr. 25–27) | server sinh và gửi tin nhắn | nghe lén, BTS giả, lỗ hổng SS7 |
+
+- Đa yếu tố vẫn bị **tấn công chuyển tiếp**: web giả chuyển ngay mật khẩu và OTP sang web thật (tr. 33–34).
+
+{fig:34|Tấn công chuyển tiếp vượt qua xác thực hai yếu tố}
+
+## 6. Sinh trắc và SSO (tr. 29–36)
+- Sinh trắc: vân tay, lòng bàn tay, khuôn mặt, mống mắt, vành tai, mạch máu.
+- **SSO**: đăng nhập một lần, dùng nhiều ứng dụng trong phiên; ví dụ OpenID Connect, SAML (tr. 35–36).
+@@tips
+- Hai mật khẩu, hay mật khẩu cộng câu hỏi bí mật, **không** phải là đa yếu tố vì cùng thuộc loại "biết".
+- Salt không cần giữ bí mật, chỉ cần khác nhau cho mỗi tài khoản; pepper thì phải bí mật.
+- CHAP bắt server lưu băm mật khẩu; ai lấy được giá trị băm này thì trả lời được challenge.
+- Phân tích giao thức hỏi – đáp: kiểm tra xem kẻ tấn công có thể mở phiên khác để nhờ nạn nhân trả lời hộ (tấn công phản chiếu) không.
+@@terms
+Xác thực danh tính :: Xác minh liên kết giữa chủ thể thật và danh tính đang truy cập :: 2
+Xác thực đa yếu tố (MFA) :: Dùng nhiều hơn một yếu tố xác thực :: 2,20
+Tấn công từ điển :: So sánh giá trị băm lấy được với bảng băm của các mật khẩu phổ biến :: 8
+Salt :: Giá trị ngẫu nhiên băm cùng mật khẩu và lưu kèm, khác nhau cho từng tài khoản :: 8-9
+Pepper :: Giá trị bí mật băm cùng mật khẩu, ngăn kẻ tấn công tự tạo từ điển :: 10
+PAP :: Giao thức gửi trực tiếp mật khẩu, không an toàn :: 13
+CHAP :: Giao thức thách đố – trả lời, mật khẩu không truyền trên kênh :: 13
+Giao thức zero-knowledge :: Chứng minh mình nắm một thông tin mà không làm lộ nội dung thông tin đó :: 17
+OTP :: Mật khẩu chỉ dùng cho một phiên hoặc một giao dịch :: 21
+HOTP :: OTP tính từ khóa chung và bộ đếm bằng HMAC-SHA-1 :: 22
+TOTP :: OTP như HOTP nhưng thay bộ đếm bằng giá trị thời gian :: 24
+Tấn công chuyển tiếp (relay attack) :: Lấy các yếu tố xác thực qua trang giả rồi dùng ngay trên hệ thống thật :: 33
+SSO :: Đăng nhập một lần để truy cập nhiều ứng dụng trong một phiên làm việc :: 35
+@@formulas
+Xác suất dò mật khẩu thành công :: P\ge\frac{T\times G}{N} :: Dò trực tuyến, mật khẩu chọn trong N khả năng :: T: thời gian dò; G: số lần thử mỗi đơn vị thời gian; N: số mật khẩu có thể có :: 6
+Lưu mật khẩu có salt :: [salt,\ Hash(password\,\|\,salt)] :: Salt ngẫu nhiên, riêng cho mỗi tài khoản :: - :: 8
+Trả lời thách đố CHAP :: Hash(ID\,\|\,Hash(password)\,\|\,challenge) :: Challenge ngẫu nhiên, mới cho mỗi lần :: Hash: MD5 :: 13
+Kiểm tra Feige–Fiat–Shamir :: y^2\equiv x\,v^b\pmod n :: v = s² mod n; x = r² mod n; y = r·s^b mod n :: s: bí mật; r: ngẫu nhiên mỗi vòng; b: bit thử thách :: 17
+Xác suất giả mạo sau n vòng ZKP :: 2^{-n} :: Mỗi vòng bit b chọn ngẫu nhiên độc lập :: n: số vòng :: 18
+Xác minh S/Key :: Hash(H_{i-1})=H_i :: Server đang lưu H_i, client gửi H_{i−1} :: H_i: băm i lần giá trị bí mật W :: 21-22
+Mã HOTP :: HOTP=DT(HMAC(K,C))\bmod10^k :: K đã chia sẻ trước, C đồng bộ :: DT: trích 4 byte; k: số chữ số :: 22-23
+Bộ đếm TOTP :: C=\left\lfloor\frac{UnixTime-T_0}{X}\right\rfloor :: Đồng hồ hai bên lệch trong khoảng cho phép :: T_0: mốc thời gian; X: bước thời gian :: 24
+@@cards
+Salt chống được gì và không chống được gì? :: Chống bảng băm tính sẵn và dò nhiều tài khoản cùng lúc; không chống dò riêng một tài khoản có mật khẩu yếu. :: 9
+Vì sao CHAP an toàn hơn PAP? :: Mật khẩu không truyền trên kênh và challenge ngẫu nhiên chống phát lại. :: 13
+Vì sao S/Key dùng chuỗi băm theo thứ tự ngược? :: Biết H_{n−1} không suy ra được H_{n−2} vì hàm băm một chiều. :: 21-22
+HOTP và TOTP mất đồng bộ do đâu? :: HOTP do lệch bộ đếm; TOTP do lệch đồng hồ hoặc trễ qua chu kỳ khác. :: 24-25
+Vì sao SMS OTP kém an toàn? :: Điện thoại bị nghe lén, trạm BTS giả, lỗ hổng SS7. :: 25
+Trong ZKP, vì sao phải đổi r mỗi vòng? :: Dùng lại r cho cả b = 0 và b = 1 sẽ lộ s. :: 19
+
+@@ch 6 Phân quyền truy cập
+@@src is-lec-b06
+## 1. Khái niệm (tr. 2–3)
+- AAA của điều khiển truy cập: **Authentication** (ai), **Authorization** (được làm gì), **Auditing** (đã làm gì) (tr. 2).
+- **Reference monitor** kiểm tra mọi truy cập: không thể vòng tránh, chống sửa đổi, có thể thẩm tra (tr. 3).
+
+## 2. Ma trận điều khiển truy cập (tr. 5–7)
+Hàng là chủ thể, cột là tài nguyên, ô là quyền. Quá lớn nên phân rã:
+
+| | ACL | Capability list |
+|---|---|---|
+| Phân rã ma trận theo | **cột** (tài nguyên) | **hàng** (chủ thể) |
+| Lưu ở | tài nguyên | chủ thể, dạng thẻ |
+| Xác thực chủ thể | cần | không cần |
+| Phải chống | giả mạo danh tính | giả mạo thẻ, dùng lại trái phép |
+
+## 3. DAC (tr. 8–9)
+- **Chủ sở hữu** tài nguyên quyết định quyền. Phổ biến trong hệ điều hành; nhược: không kiểm soát được **lan truyền quyền** (tr. 8).
+- SQL: `GRANT … WITH GRANT OPTION` cho phép cấp tiếp; `REVOKE` thu hồi cả các quyền đã lan truyền (tr. 9).
+
+## 4. MAC (tr. 10–13)
+Quyền theo chính sách chung, dựa trên **nhãn** của chủ thể và tài nguyên.
+
+| | Bell–LaPadula (tr. 10) | Biba (tr. 11) |
+|---|---|---|
+| Bảo vệ | **bí mật** | **toàn vẹn** |
+| Đọc | không đọc lên (**no read up**) | không đọc xuống (**no read down**) |
+| Ghi | không ghi xuống (**no write down**) | không ghi lên (**no write up**) |
+
+- **Chinese Wall** (tr. 12): đã truy cập một đối tượng trong nhóm tranh chấp thì không được truy cập đối tượng khác trong nhóm đó.
+- Ưu: quản trị tập trung, bảo mật cao. Nhược: phải phân loại rõ, phạm vi hẹp (tr. 13).
+
+{fig:11|Bài tập Bell–LaPadula và mô hình Biba}
+
+## 5. RBAC (tr. 13–15)
+- Gán quyền cho **vai trò**, gán vai trò cho người dùng. **RBAC0**: người dùng, vai trò, quyền, phiên. **RBAC1**: thêm phân cấp vai trò, vai trò cao kế thừa quyền vai trò thấp.
+
+{fig:14|Mô hình RBAC0}
+
+## 6. Unix (tr. 16–21)
+- 10 ký tự: 1 loại + 3 × `rwx` cho chủ sở hữu, nhóm, người khác (tr. 17). r = 4, w = 2, x = 1. Ví dụ 640 = `rw-r-----`.
+- Lệnh `chown` đổi chủ, `chmod` đổi quyền (tr. 18).
+- **Sticky bit** trên thư mục: chỉ chủ file, chủ thư mục hoặc root mới xóa, đổi tên được (tr. 18).
+- Tiến trình có **Real, Effective, Saved UID**; quyền xét theo **Effective UID** (tr. 19).
+- **setuid**: chạy file với quyền của **chủ sở hữu file**, ví dụ `passwd` (tr. 19).
+- **SELinux** thêm MAC; ba chế độ Enforcing, Permissive, Disabled (tr. 20).
+@@tips
+- Mẹo nhớ: Bell–LaPadula giữ bí mật nên thông tin chỉ chảy **lên**; Biba giữ sạch dữ liệu nên thông tin chỉ chảy **xuống**.
+- Bài tập trang 11: người mức SECRET đọc được Electronic Mail, Activity Log, Telephone List; ghi được vào Personnel Files và Electronic Mail.
+- Muốn mở file cần quyền `x` trên **mọi thư mục** trong đường dẫn.
+- MAC ở chương này là Mandatory Access Control, khác Message Authentication Code ở chương 3.
+- Chương trình setuid của root có lỗi tràn bộ đệm thì kẻ tấn công chiếm được quyền root.
+@@terms
+Điều khiển truy cập :: Chức năng cho phép chủ thể truy cập tài nguyên ở một mức quyền nhất định :: 2
+Reference monitor :: Module kiểm tra quyền của mọi truy cập, không thể vòng tránh :: 3
+Ma trận điều khiển truy cập (ACM) :: Bảng thể hiện quyền của từng chủ thể trên từng tài nguyên :: 5
+ACL :: Danh sách gắn với tài nguyên, ghi các chủ thể và quyền của họ :: 6
+Capability list :: Danh sách gắn với chủ thể, ghi tài nguyên và quyền trên tài nguyên đó :: 7
+DAC :: Điều khiển truy cập tùy nghi, chủ sở hữu tài nguyên quyết định quyền :: 8
+MAC (Mandatory Access Control) :: Điều khiển truy cập cưỡng bức theo chính sách chung dựa trên phân loại chủ thể và tài nguyên :: 10
+Bell–LaPadula :: Mô hình bảo vệ tính bí mật: không đọc lên, không ghi xuống :: 10
+Biba :: Mô hình bảo vệ tính toàn vẹn: không ghi lên, không đọc xuống :: 11
+Chinese Wall :: Mô hình ngăn một chủ thể truy cập nhiều đối tượng trong cùng nhóm tranh chấp :: 12
+RBAC :: Điều khiển truy cập theo vai trò, quyền gán cho vai trò thay vì từng người :: 13
+Sticky bit :: Bit trên thư mục, chỉ cho chủ file, chủ thư mục hoặc root xóa và đổi tên file :: 18
+setuid :: Bit cho phép tiến trình nhận Effective UID của chủ sở hữu file khi thực thi :: 19
+@@formulas
+Điều kiện đọc, ghi Bell–LaPadula :: \text{đọc}: L(s)\ge L(o);\quad\text{ghi}: L(s)\le L(o) :: Mô hình bí mật nhiều mức :: L: mức bí mật; s: chủ thể; o: đối tượng :: 10
+Điều kiện đọc, ghi Biba :: \text{đọc}: I(s)\le I(o);\quad\text{ghi}: I(s)\ge I(o) :: Mô hình toàn vẹn nhiều mức :: I: mức toàn vẹn :: 11
+Quyền Unix dạng số :: 4r+2w+x :: Tính riêng cho chủ sở hữu, nhóm và người khác :: r, w, x: bằng 1 nếu có quyền :: 17 :: rw-r----- là 640
+@@cards
+ACL và capability list phân rã ma trận theo chiều nào? :: ACL theo cột (tài nguyên), capability theo hàng (chủ thể). :: 5-7
+Vì sao Bell–LaPadula cấm ghi xuống? :: Để người mức cao không làm rò thông tin mật vào tài liệu mức thấp. :: 10
+Nhược điểm chính của DAC? :: Không kiểm soát được sự lan truyền quyền và dòng thông tin. :: 8-9
+Chuỗi rwxr-x--- viết dạng số là gì? :: 750. :: 17
+Vì sao người thường đổi được mật khẩu dù không có quyền ghi file mật khẩu? :: Lệnh passwd có setuid nên chạy với quyền root. :: 19
+Permissive khác Enforcing trong SELinux thế nào? :: Permissive chỉ cảnh báo và ghi log, không chặn. :: 20
+
+@@ch 7 An toàn cho tiến trình
+@@src is-lec-b07
+## 1. Bộ nhớ tiến trình và stack (tr. 4–16)
+- Từ địa chỉ thấp đến cao: Text, Data, **Heap** (lớn dần lên), …, **Stack** (lớn dần xuống), Kernel (tr. 4).
+- x86 lưu **little-endian**. ESP trỏ đỉnh stack, EBP trỏ đáy stack frame, EIP trỏ lệnh kế tiếp (tr. 5–6).
+
+| Stack frame, từ địa chỉ cao xuống thấp |
+|---|
+| tham số (đẩy theo thứ tự ngược) |
+| **RIP** – địa chỉ trả về |
+| **SFP** – EBP cũ |
+| biến cục bộ, bộ đệm |
+
+- Vào hàm: `push %ebp; mov %esp,%ebp; sub N,%esp`. Ra hàm: khôi phục ESP, EBP rồi `ret` lấy RIP nạp vào EIP (tr. 9–16).
+
+{fig:13|Stack frame sau khi cấp biến cục bộ}
+
+## 2. Tràn bộ đệm (tr. 17–31)
+- Ghi vào bộ đệm nhiều hơn sức chứa; dữ liệu tràn từ địa chỉ **thấp lên cao** nên đè được biến kế bên, SFP và **RIP** (tr. 17–21).
+- **Chèn mã**: ghi shellcode vào bộ nhớ, đè RIP bằng địa chỉ shellcode; khi hàm trả về thì shellcode chạy (tr. 22).
+- Ví dụ `char name[20]; gets(name)` (tr. 23–25): 20 byte bộ đệm + 4 byte SFP = **24 byte** rồi đến 4 byte RIP.
+- Trên heap (tr. 29–31): **heap overflow**, **use-after-free**, ghi đè con trỏ **vtable** của C++.
+
+## 3. Phòng chống và cách bị vượt qua (tr. 31–41)
+| Kỹ thuật | Ý tưởng | Hạn chế |
+|---|---|---|
+| Lập trình an toàn | `fgets`, `strlcpy` | phụ thuộc lập trình viên |
+| **Canary** (Stack Guard) (tr. 32) | giá trị ngẫu nhiên trước SFP/RIP, kiểm tra khi trả về | lộ canary; ghi vòng qua canary |
+| **Non-executable pages** (tr. 33) | stack, heap không được thực thi | **return-to-libc**, **ROP** |
+| **PAC** (tr. 38) | mã xác thực trong các bit thừa của con trỏ 64 bit | cần phần cứng hỗ trợ |
+| **ASLR** (tr. 39–40) | đặt ngẫu nhiên địa chỉ các vùng nhớ | lộ địa chỉ; hệ 32 bit chỉ phải đoán 20 bit |
+
+- **ROP** ghép các **gadget** (đoạn mã ngắn kết thúc bằng `ret`) đã có trong bộ nhớ (tr. 35).
+- Kết hợp nhiều kỹ thuật để kẻ tấn công phải tìm nhiều lỗ hổng (tr. 40).
+
+## 4. Các lỗ hổng khác (tr. 42–46)
+| Lỗ hổng | Nguyên nhân | Hậu quả |
+|---|---|---|
+| **Xâu định dạng** (tr. 42–44) | `printf(buf)` thay vì `printf("%s", buf)` | `%d`, `%s`, `%x` đọc stack; **`%n` ghi** bộ nhớ |
+| **Tràn số nguyên** (tr. 44–45) | giá trị vượt dải; ép kiểu có dấu sang không dấu | `len = -1` qua được kiểm tra rồi thành số rất lớn |
+| **Deserialization** (tr. 46) | không kiểm soát dữ liệu khi khôi phục đối tượng | thực thi mã độc, ví dụ Log4j |
+
+## 5. Lập trình an toàn (tr. 47–54)
+- Ngôn ngữ an toàn bộ nhớ: Java, C#, Python, Go, Rust (tr. 47).
+- **An toàn không gian**: chỉ truy cập trong vùng cho phép, $b\le p\le e-s$ (tr. 49). **An toàn thời gian**: chỉ truy cập vùng đã cấp phát và khởi tạo (tr. 50).
+- Không tin dữ liệu đầu vào; dùng hàm xử lý xâu an toàn; đặt con trỏ về NULL sau `free` (tr. 52–53).
+@@tips
+- Trong môn này RIP là *return instruction pointer* (địa chỉ trả về lưu trên stack), không phải thanh ghi RIP của x86-64.
+- Tính số byte cần ghi: khoảng cách từ đầu bộ đệm tới RIP = kích thước bộ đệm và biến nằm phía trên nó + 4 byte SFP. Có canary thì cộng thêm 4 byte.
+- Địa chỉ ghi trong dữ liệu tấn công phải đảo byte: 0xbfffcd40 viết là `\x40\xcd\xff\xbf`.
+- `strncpy` và `strncat` vẫn có thể thiếu ký tự kết thúc `\0`, nên slide khuyên `strlcpy`, `strlcat`.
+- Tràn bộ đệm chỉ đè được những gì nằm ở địa chỉ cao hơn bộ đệm.
+@@terms
+Stack frame :: Vùng nhớ trên stack lưu dữ liệu của một lời gọi hàm: tham số, địa chỉ trả về, biến cục bộ :: 6
+RIP (return instruction pointer) :: Giá trị EIP được lưu trên stack, là địa chỉ lệnh sẽ thực hiện khi hàm trả về :: 11
+SFP (saved frame pointer) :: Giá trị EBP của hàm gọi được cất trên stack :: 12
+Tràn bộ đệm (buffer overflow) :: Đưa vào bộ đệm nhiều dữ liệu hơn khả năng chứa của nó :: 17
+Shellcode :: Mã độc chèn vào bộ nhớ để khai thác lỗ hổng, thường mở shell của hệ điều hành :: 23
+Use-after-free :: Dùng vùng nhớ đã giải phóng, có thể đã được cấp cho kẻ tấn công :: 29
+Canary (giá trị canh giữ) :: Giá trị ngẫu nhiên đặt trên stack để phát hiện việc ghi đè trước khi hàm trả về :: 31-32
+Return-to-libc :: Ghi đè địa chỉ trả về để nhảy tới hàm có sẵn trong thư viện C :: 33
+ROP :: Ghép các gadget có sẵn trong bộ nhớ thành chuỗi lệnh tấn công :: 33,35
+Gadget :: Đoạn mã nhỏ đã nạp sẵn trong bộ nhớ, thường kết thúc bằng ret :: 35
+ASLR :: Đặt mỗi vùng nhớ ở địa chỉ khác nhau mỗi lần chạy chương trình :: 39
+PAC :: Mã xác thực đặt trong các bit không dùng của con trỏ 64 bit :: 38
+Lỗ hổng xâu định dạng :: Xâu định dạng do người dùng kiểm soát hoặc không khớp danh sách tham số :: 42
+Tràn số nguyên :: Biến số nguyên nhận giá trị nằm ngoài dải biểu diễn :: 44
+@@formulas
+Khoảng cách tới địa chỉ trả về :: \Delta=S_{buf}+4 :: x86 32 bit, bộ đệm nằm sát SFP, không có canary hay byte căn lề :: S_buf: kích thước bộ đệm; 4: kích thước SFP :: 23-25 :: name[20] cần 24 byte
+Điều kiện an toàn không gian :: b\le p\le e-s :: Mọi thao tác đọc, ghi qua con trỏ :: b, e: đầu và cuối vùng nhớ; p: con trỏ; s: số byte truy cập :: 49
+Số bit phải đoán khi có ASLR :: n-12 :: Trang 4 KB nên 12 bit cuối không đổi :: n: số bit địa chỉ :: 40 :: 32 bit còn 20; 48 bit còn 36
+Dải số nguyên n bit :: [-2^{n-1},\,2^{n-1}-1]\quad\text{và}\quad[0,\,2^n-1] :: Có dấu (bù 2) và không dấu :: n: số bit :: 44
+@@cards
+Trong tấn công chèn mã, kẻ tấn công cần ghi đè giá trị nào? :: Địa chỉ trả về RIP, trỏ tới shellcode. :: 22
+Vì sao non-executable stack không đủ? :: Vẫn dùng được mã có sẵn qua return-to-libc hoặc ROP. :: 33
+Canary bị vượt qua bằng cách nào? :: Làm lộ giá trị canary, đoán, hoặc ghi vòng qua nó (xâu định dạng, heap, vtable). :: 32
+Ký tự định dạng nào cho phép ghi vào bộ nhớ? :: %n. :: 44
+len = −1 nguy hiểm thế nào khi gọi memcpy? :: Qua được phép so sánh có dấu len > 1024 nhưng thành 0xffffffff khi ép sang không dấu. :: 45
+Vì sao đặt con trỏ về NULL sau free? :: Để truy cập nhầm sau đó lỗi ngay thay vì ghi vào vùng nhớ đã cấp cho đối tượng khác. :: 53
+ASLR và non-executable pages kết hợp thì kẻ tấn công cần gì? :: Vừa phải làm lộ địa chỉ vùng nhớ, vừa phải ghi được chuỗi địa chỉ ROP. :: 40
+
+@@ch 8 Phần mềm độc hại
+@@src is-lec-b08
+## 1. Phân loại (tr. 2–3)
+| Loại | Cần người dùng kích hoạt | Tự lây nhiễm |
+|---|---|---|
+| **Virus** | có | có, bám vào file khác |
+| **Worm** | **không** | có, qua mạng và lỗ hổng |
+| **Trojan** | có | **không**, giả làm phần mềm vô hại |
+
+- Hành vi (tr. 3): keylogger, spyware, **ransomware**, coinminer, backdoor, **rootkit** (che giấu), botnet. Kích hoạt theo điều kiện: time bomb, logic bomb.
+
+## 2. Virus (tr. 5–6)
+- Ba đoạn mã: **lây nhiễm, kích hoạt, hoạt động** (tr. 5).
+- Tiêm vào file .exe: thay lệnh đầu bằng JUMP tới mã virus, cuối mã virus JUMP về chương trình gốc (tr. 6).
+
+{fig:6|Cơ chế tiêm nhiễm của virus}
+
+## 3. Phát hiện và lẩn tránh (tr. 7–15)
+| Loại virus | Cách lẩn tránh | Cách phát hiện |
+|---|---|---|
+| Thường | vị trí chèn khác nhau (tr. 7) | **đặc trưng** (signature) |
+| **Đa hình** – polymorphic (tr. 8–9) | mã hóa thân virus, đổi khóa mỗi lần lây | đặc trưng của bộ giải mã; chạy cho giải mã rồi so |
+| **Siêu đa hình** – metamorphic (tr. 10–12) | tự viết lại mã, giữ nguyên chức năng | **hành vi** |
+| **Rootkit** (tr. 14–15) | hook vào thư viện, nhân, máy ảo | hành vi hook, kiểm tra toàn vẹn, so với hệ thống tham chiếu |
+
+| Phân tích (tr. 12) | Ưu | Nhược |
+|---|---|---|
+| **Động** (chạy trong sandbox) | nhanh, thấy ngay hoạt động | cần môi trường cách ly; không thấy hết hành vi |
+| **Tĩnh** (dịch ngược) | không cần chạy; thấy mọi cơ chế | phức tạp, tốn thời gian |
+
+## 4. Sâu máy tính (tr. 16–22)
+- Quét tìm nạn nhân → khai thác lỗ hổng → tự nhân bản. Tốc độ phụ thuộc kích thước mạng, tỉ lệ nút có lỗ hổng, tốc độ quét (tr. 16).
+
+| Sâu | Năm | Đáng nhớ |
+|---|---|---|
+| Morris | 1988 | sâu đầu tiên; tràn bộ đệm, dò mật khẩu yếu (tr. 17) |
+| SQL Slammer | 2003 | một gói UDP; gấp đôi sau 8,5 giây (tr. 18) |
+| Sasser | 2004 | cổng 445 (tr. 19) |
+| Conficker | 2008 | nhiều biến thể, tạo botnet (tr. 19) |
+| Stuxnet | 2010 | SCADA, máy ly tâm Iran; 4 lỗ hổng zero-day; lây qua USB (tr. 20) |
+| WannaCry | 2017 | ransomware, EternalBlue; 230.000 máy (tr. 22) |
+
+## 5. Phòng chống (tr. 23)
+Cập nhật bản vá, chặn cổng thừa, không mở tệp lạ, quét USB, phân quyền người dùng, cài phần mềm diệt virus, đào tạo người dùng.
+@@tips
+- Từ khóa phân biệt nhanh: "bám vào chương trình khác" là virus; "tự lan qua mạng" là worm; "giả dạng phần mềm hữu ích" là trojan.
+- Đa hình đổi **lớp vỏ mã hóa**, siêu đa hình đổi **chính mã lệnh**.
+- Trang 21 ghi NotPetya năm 2016; đợt phát tán lớn được biết rộng rãi là tháng 6/2017. Đề ra theo slide thì theo slide.
+@@terms
+Phần mềm độc hại (malware) :: Chương trình khi thực thi gây tổn hại tài nguyên hoặc chiếm quyền điều khiển hệ thống :: 2
+Virus :: Mã độc cần hành động của người dùng để kích hoạt và lây nhiễm :: 2
+Worm (sâu máy tính) :: Mã độc tự lây nhiễm, không cần hành động của người dùng :: 2,16
+Trojan :: Mã độc ẩn trong tệp có vẻ vô hại, không tự lây nhiễm :: 2
+Ransomware :: Mã độc mã hóa dữ liệu của nạn nhân để đòi tiền :: 3
+Botnet :: Mạng các máy bị nhiễm, bị điều khiển để thực hiện tấn công :: 3
+Rootkit :: Mã độc che giấu sự có mặt bằng cách hook vào thư viện, nhân hoặc tầng ảo hóa :: 14
+Virus đa hình :: Virus mã hóa thân của nó bằng khóa khác nhau sau mỗi lần lây nhiễm :: 8
+Virus siêu đa hình :: Virus tự biến đổi mã nguồn nhưng giữ nguyên chức năng :: 10
+Phát hiện dựa trên đặc trưng :: So sánh nội dung file với cơ sở dữ liệu mẫu mã độc đã biết :: 7
+Phát hiện dựa trên hành vi :: Quan sát hoạt động của chương trình để nhận ra mã độc :: 12
+Sandbox :: Môi trường cách ly để chạy và quan sát mã độc :: 12
+@@cards
+Virus, worm, trojan khác nhau cốt lõi ở đâu? :: Virus cần người dùng kích hoạt; worm tự lây; trojan không tự lây, giả dạng vô hại. :: 2
+Ba đoạn mã của virus? :: Lây nhiễm, kích hoạt, hoạt động. :: 5
+Vì sao phát hiện theo đặc trưng thất bại với virus siêu đa hình? :: Mã thay đổi mỗi lần lây nên không còn mẫu cố định; phải dựa vào hành vi. :: 10-12
+Rootkit mức nào dễ phát hiện nhất? :: Mức người dùng; mức nhân khó hơn, dựa trên ảo hóa gần như không phát hiện được. :: 14
+Phân tích tĩnh hơn phân tích động ở điểm nào? :: Không phải kích hoạt mã độc và xác định được tất cả cơ chế hoạt động. :: 12
+
+@@ch 9 An toàn an ninh mạng
+@@src is-lec-b09
+## 1. Vì sao TCP/IP kém an toàn (tr. 18–19)
+IP **không mã hóa** (nghe lén), **không xác thực toàn vẹn** (sửa đổi), **không xác thực địa chỉ nguồn** (giả mạo) (tr. 18). Phần lớn giao thức khác cũng vậy.
+
+## 2. Tấn công định tuyến (tr. 19–21)
+- RIPv1 không xác thực; RIPv2, OSPF, BGP dùng khóa chia sẻ trước (tr. 19).
+- **BGP hijacking**: loan báo tiền tố **dài hơn** để hút lưu lượng theo quy tắc longest matching. Ví dụ Pakistan Telecom loan báo 208.65.153.0/24 làm mất YouTube trong 2 giờ (tr. 20).
+
+## 3. Tấn công TCP (tr. 21–24)
+| Tấn công | Cần biết | Hậu quả |
+|---|---|---|
+| **RST injection** (tr. 21–22) | IP, cổng, số Seq phù hợp | ngắt kết nối |
+| **Data injection** (tr. 22) | như trên | chèn dữ liệu giả |
+| **TCP spoofing** (tr. 23) | đoán số Seq của server mà không thấy SYN/ACK (**blind**) | giả mạo client |
+
+- **Mitnick** (tr. 24): làm tê liệt máy được tin cậy bằng SYN flood để nó không gửi RST, đoán số Seq, giành quyền truy cập.
+
+## 4. Tấn công DNS (tr. 24)
+- **DNS cache poisoning**: gửi hàng loạt trả lời giả, trúng **QID** và đến trước trả lời thật thì bản ghi giả nằm trong cache.
+
+{fig:24|Kịch bản Mitnick và DNS cache poisoning}
+
+## 5. Giao thức bảo mật (tr. 25–28)
+| | IPSec | SSL/TLS |
+|---|---|---|
+| Tầng | mạng | giữa giao vận và ứng dụng |
+| Thành phần | **AH** xác thực; **ESP** mã mật | **handshake** (trao đổi khóa); **record** (bảo vệ dữ liệu) |
+
+- Cổng: HTTPS 443, IMAPS 993, POP3S 995, SMTPS 465 (tr. 27).
+- HTTPS: trình duyệt kiểm tra chứng thư (đúng tên miền, CA tin cậy, còn hạn, chưa thu hồi, không giả) rồi mới trao đổi dữ liệu (tr. 28).
+
+## 6. Do thám (tr. 29–31)
+Chủ động (có tương tác) / bị động. Công cụ: tìm kiếm, WHOIS, DNS, traceroute, ping sweep, **TCP SYN scan** (tr. 30–31).
+
+## 7. Từ chối dịch vụ (tr. 32–38)
+| Loại (tr. 32) | Ví dụ |
+|---|---|
+| Vật lý | phá nguồn điện, đường truyền |
+| **Băng thông** | UDP flood, Smurf, **DNS amplification** |
+| **Tài nguyên hệ thống** | **SYN flood**, HTTP flood |
+
+- **SYN flood** (tr. 36): gửi nhiều SYN, không gửi ACK cuối; server giữ tài nguyên chờ đến hết time-out.
+- **DDoS**: nhiều nguồn, thường là botnet (tr. 33). **DRDoS** (tr. 34–35): giả địa chỉ nguồn là nạn nhân, nhờ máy phản xạ trả lời gói **lớn hơn nhiều** yêu cầu. DNS: hỏi 60 byte, trả 3000 byte (tr. 37).
+- Khó chống vì khó phân biệt lưu lượng thật, dễ giả nguồn, thiếu phối hợp giữa ISP (tr. 35).
+- Phòng chống: vá lỗi, firewall/IDPS, CAPTCHA, tăng băng thông, cân bằng tải, chống từ nguồn (tr. 38).
+
+{fig:35|DRDoS qua các máy phản xạ}
+
+## 8. Tường lửa và IDPS (tr. 39–43)
+| Tường lửa | Ưu | Nhược |
+|---|---|---|
+| Network-based (tr. 41) | phạm vi rộng | không thấy lưu lượng trong cùng phân vùng, dữ liệu mã hóa |
+| Host-based (tr. 41) | thấy lưu lượng trong phân vùng | chỉ bảo vệ một máy |
+| Application (tr. 42) | thấy cả dữ liệu đã mã hóa tới dịch vụ | luật phức tạp, mỗi dịch vụ một bộ |
+
+- Tường lửa **không** chống được nguy cơ từ bên trong, lưu lượng không đi qua nó, tấn công chưa biết (tr. 40).
+- **IDPS** xét **chuỗi** gói tin và hành vi, còn tường lửa xét từng gói (tr. 42).
+- Phát hiện (tr. 43): **lạm dụng** (dấu hiệu đã biết) hoặc **bất thường** (lệch khỏi mô hình bình thường: ngưỡng, thống kê, học máy).
+@@tips
+- Phát hiện theo dấu hiệu ít báo sai nhưng bỏ sót tấn công mới; phát hiện bất thường bắt được tấn công mới nhưng hay báo sai.
+- RST giả chỉ cần Seq nằm trong cửa sổ nhận; mở kết nối giả thì phải đoán đúng số khởi tạo của server.
+- Trang 26 dừng ở TLS 1.0; các phiên bản đang dùng hiện nay là TLS 1.2 và 1.3.
+- Kiến thức nền về TCP, IP, DNS, HTTP (tr. 2–17) xem phần lý thuyết môn Mạng máy tính.
+@@terms
+BGP hijacking :: Loan báo thông tin định tuyến giả để điều hướng lưu lượng của mạng khác :: 19-20
+RST injection :: Chèn gói tin RST giả mạo để ngắt kết nối TCP của người dùng :: 21-22
+Blind spoofing :: Giả mạo khi kẻ tấn công không quan sát được gói tin trao đổi, phải đoán số Sequence :: 22-23
+DNS cache poisoning :: Làm máy chủ DNS lưu bản ghi giả nhờ trả lời giả khớp QID đến trước trả lời thật :: 24
+IPSec :: Bộ giao thức bảo mật mở rộng cho IPv4 và IPv6, gồm AH và ESP :: 25
+SSL/TLS :: Giao thức mã mật và xác thực nằm giữa tầng giao vận và tầng ứng dụng :: 26
+Do thám (reconnaissance) :: Hành vi thu thập thông tin về tổ chức và hệ thống trước khi tấn công :: 29
+DoS :: Tấn công ngăn cản dịch vụ cung cấp tới người dùng :: 32
+DDoS :: Tấn công từ chối dịch vụ thực hiện từ nhiều nguồn, thường dùng botnet :: 33
+DRDoS :: Tấn công từ chối dịch vụ phản xạ: gửi yêu cầu giả nguồn là nạn nhân tới các máy phản xạ :: 34
+SYN flood :: Gửi hàng loạt SYN mà không hoàn thành bắt tay ba bước để làm cạn tài nguyên máy chủ :: 36
+Tường lửa :: Hệ thống ngăn chặn truy cập không hợp lệ đã biết giữa bên ngoài và vùng cần bảo vệ :: 39
+IDPS :: Hệ thống giám sát, phát hiện và ngăn chặn hành vi tấn công dựa trên chuỗi gói tin và hành vi :: 42
+Phát hiện dựa trên bất thường :: Xây dựng mô hình hành vi bình thường và đánh dấu hành vi nằm ngoài mô hình :: 43
+@@formulas
+Hệ số khuếch đại :: A=\frac{\text{kích thước trả lời}}{\text{kích thước yêu cầu}} :: Giao thức có phản hồi, không xác thực địa chỉ nguồn, thường trên UDP :: A: hệ số khuếch đại :: 34,37 :: DNS: 3000/60 = 50 lần
+@@cards
+Vì sao tiền tố /24 giả "thắng" /22 thật trong BGP hijacking? :: Router chọn đường theo longest matching nên ưu tiên tiền tố dài hơn. :: 20
+SYN flood khai thác điểm nào của TCP? :: Server phải giữ tài nguyên chờ ACK cuối của bắt tay ba bước. :: 36
+Vì sao DRDoS nguy hiểm? :: Che giấu nguồn, khuếch đại lưu lượng, không cần nhiều bot. :: 34
+AH và ESP khác nhau thế nào? :: AH xác thực thông điệp; ESP bảo mật thông điệp, có thể kèm xác thực (ICV). :: 25
+Hai giao thức con của TLS làm gì? :: Handshake dùng khóa công khai để trao đổi khóa; record dùng khóa đối xứng để bảo vệ dữ liệu. :: 26
+Tường lửa không làm được gì? :: Không chống nguy cơ bên trong, lưu lượng không đi qua nó, dữ liệu mã hóa và tấn công chưa biết. :: 40
+IDPS khác tường lửa ở điểm nào? :: IDPS theo dõi chuỗi gói tin và hành vi, tường lửa xử lý từng gói tin. :: 42

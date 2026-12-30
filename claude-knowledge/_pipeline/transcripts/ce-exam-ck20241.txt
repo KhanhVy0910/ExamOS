@@ -1,0 +1,221 @@
+@doc ce-exam-ck20241
+Q|fc3285|1|4|Không gian tín hiệu
+Cho chòm sao điều chế $M=\{s_1(t)=AP_T(t)\sin(2\pi f_0t),\ s_2(t)=-AP_T(t)\cos(2\pi f_0t),\ s_3(t)=AP_T(t)\cos(2\pi f_0t+\frac{\pi}{2})\}$.
+a) Xây dựng cơ sở trực chuẩn cho chòm sao điều chế M
+b) Biểu diễn chòm sao điều chế dưới dạng véc-tơ
+c) Vẽ chòm sao điều chế dạng véc-tơ lên không gian Euclid
+d) Định nghĩa không gian tín hiệu S
+e) Tính năng lượng của mỗi ký tự $E_s$ và năng lượng của mỗi bit $E_b$
+src=derived
+exp=Chọn $b_1(t)=\sqrt{2/T}\,P_T(t)\cos(2\pi f_0t)$, $b_2(t)=\sqrt{2/T}\,P_T(t)\sin(2\pi f_0t)$ (trực chuẩn khi $f_0T$ nguyên hoặc $f_0\gg1/T$). Vì $\cos(x+\pi/2)=-\sin x$: $s_1=(0,\,A\sqrt{T/2})$, $s_2=(-A\sqrt{T/2},\,0)$, $s_3=(0,\,-A\sqrt{T/2})$. $S=\{a_1b_1(t)+a_2b_2(t)\mid a_1,a_2\in\mathbb R\}$. $E_s=A^2T/2$ (ba điểm cùng năng lượng, đồng xác suất); $E_b=E_s/\log_2 3$.
+note=Phần tự luận, làm ra giấy. Biên độ/pha đọc từ ảnh nghiêng.
+Q|9fcc80|2,10,11,12,13|10|Điều chế PAM
+Điều chế biên độ xung (PAM) sẽ làm
+A) Thay đổi biên độ của tín hiệu điều chế với tần số dao động $f_0=0$
+B) Cố định biên độ của tín hiệu điều chế $f_0\neq0$
+C) Thay đổi biên độ của tín hiệu điều chế với tần số dao động $f_0\neq0$
+D) Cố định biên độ của tín hiệu điều chế $f_0=0$
+ans=A|src=derived|sel=A
+exp=PAM là điều chế băng cơ sở: thông tin nằm ở biên độ xung, không có sóng mang ($f_0=0$).
+Q|8f7d5a|3,4,5,6,7,8,9|10|Biểu đồ mắt
+Biểu đồ mắt (eye diagram) cho biết thông tin
+A) Tỉ số tín hiệu trên nhiễu
+B) Phương pháp điều chế thông tin
+C) Tất cả các phương án đều đúng
+D) Clock jitter (Sai khác về thời gian giữa các tín hiệu)
+ans=C|src=derived|sel=C
+exp=Độ mở mắt theo chiều dọc phản ánh nhiễu/SNR, số mức phản ánh kiểu điều chế, độ nhoè theo chiều ngang phản ánh jitter.
+Q|x-spectral-unit|3,5|7|Hiệu suất sử dụng phổ
+(Câu bị khuất phần đề) Phát biểu đúng về đơn vị của hiệu suất sử dụng phổ
+A) Hiệu suất sử dụng phổ là một đơn vị không thứ nguyên
+B) Hiệu suất sử dụng phổ có đơn vị là bps/Hz (số bit mỗi giây trên một đơn vị tần số)
+C) Hiệu suất sử dụng phổ có đơn vị bps/symbol (số bit mỗi giây trên một ký hiệu)
+D) Hiệu suất sử dụng phổ có đơn vị bps/W (số bit mỗi giây trên một đơn vị công suất)
+ans=B|src=derived|sel=B|partial=1
+exp=$\eta=R_b/B$ có đơn vị bit/s/Hz.
+note=Đề bài và chữ của các phương án được phục dựng từ ảnh mờ.
+Q|c8ae9b|7,8,9|5|Tiêu chuẩn ML
+Câu nào sau đây đúng về phương pháp cực đại hóa tương đồng (ML criterion)
+A) Phương pháp ML có thể cho nghiệm tối ưu hóa cục bộ nếu hệ thống truyền thông quá phức tạp
+B) Phương pháp ML chỉ áp dụng được trong trường hợp kênh truyền AWGN
+C) Phương pháp ML xác định xác suất lỗi bit nhỏ nhất mà một hệ thống có thể đạt được
+D) Tùy vào hệ thống thực tế và điều kiện kênh truyền, có thể tồn tại phương pháp cho kết quả tốt hơn phương pháp ML
+ans=D|src=derived
+exp=Khi xác suất tiên nghiệm không đều, tiêu chuẩn MAP cho xác suất lỗi nhỏ hơn ML; ML chỉ tương đương MAP khi các ký hiệu đồng xác suất.
+Q|413836|11,12,13,47,48|2|Công suất nhiễu
+Nhiễu trắng có mật độ phổ công suất nhiễu là $2.5\times10^{-3}$ Watt per Hz và băng thông của hệ thống là $B=4$ kHz. Công suất của nhiễu là
+A) 10 Watt
+B) 5 Watt
+C) 10 mW
+D) 5 mW
+ans=A|src=derived
+exp=$N=N_0B=2.5\cdot10^{-3}\cdot4\cdot10^3=10$ W. (Nếu số mũ là $10^{-6}$ thì kết quả là 10 mW.)
+note=Số mũ của mật độ phổ rất mờ trong ảnh; cần đối chiếu trang 48. Các phương án lấy từ trang 11–13 (cùng vị trí câu liền trước #9fcc80).
+Q|872d18|14|9|Nhiễu liên ký hiệu
+Một hệ thống thu sử dụng bộ lọc kết hợp (matched filter) để giải mã tín hiệu. Giả sử bộ lọc phối hợp bị trễ và hệ thống là không nhân quả. Phát biểu nào sau đây đúng
+A) Tiêu chuẩn Nyquist để triệt tiêu nhiễu liên ký tự trong miền tần số luôn thỏa mãn
+B) Tiêu chuẩn Nyquist để triệt tiêu nhiễu liên ký tự trong miền thời gian luôn thỏa mãn
+C) Hệ thống bị ảnh hưởng bởi nhiễu liên ký tự
+D) Hệ thống không bị ảnh hưởng bởi nhiễu liên ký tự vì thời gian lấy mẫu có thể được chọn
+ans=D|src=derived
+exp=Độ trễ của bộ lọc phối hợp có thể bù bằng cách dời thời điểm lấy mẫu, nên không tự nó sinh ra ISI.
+note=Độ tin cậy trung bình: nguồn không có đáp án.
+Q|16029a|14,17|10|Điều chế PAM
+Điều chế PAM (Pulse-amplitude modulation) có tần số dao động của các tín hiệu
+A) $f_0=0$
+B) $f_0=5$ Hz
+C) $f_0=10$ Hz
+D) $f_0=50$ Hz
+ans=A|src=derived|sel=A
+exp=PAM là điều chế băng cơ sở, không dùng sóng mang.
+note=Giá trị phương án B mờ.
+Q|fc4853|15,16,20|8|Gán nhãn Gray
+Mã Gray được sử dụng ở đâu
+A) Gán nhãn nhị phân (binary labelling)
+B) Ánh xạ các ký hiệu trong quá trình giải mã tín hiệu
+C) Ánh xạ các ký hiệu lên chòm sao điều chế
+D) Xác định khoảng cách Hamming
+ans=A|src=derived
+exp=Gray labeling là một cách gán nhãn nhị phân sao cho hai ký hiệu lân cận chỉ khác nhau 1 bit.
+Q|88c018|17|6|Bộ lọc phối hợp
+Nhận xét nào sau đây đúng về hệ thống truyền thông $r(t)=s(t)+n(t)$ sử dụng bộ lọc kết hợp (matched filter)
+A) Không có đáp án đúng
+B) Bộ lọc kết hợp không phải là bộ lọc tối ưu cho hệ thống truyền thông trên
+C) Bộ lọc kết hợp cực đại hóa tỉ số tín hiệu trên nhiễu
+D) Bộ lọc kết hợp cực tiểu hóa công suất của nhiễu
+ans=C|src=derived
+exp=Bộ lọc phối hợp là bộ lọc tuyến tính cực đại hoá SNR tại thời điểm lấy mẫu trên kênh AWGN.
+Q|2827c6|18,19,21,22,23,24,25|7|Hiệu suất sử dụng phổ
+Hiệu suất sử dụng phổ dùng để đánh giá
+A) Số bit thông tin truyền đi ở một đơn vị thời gian trên một đơn vị tần số ứng với một phương pháp điều chế tín hiệu cho trước
+B) Số bit thông tin truyền đi ở một đơn vị thời gian
+C) Số bit thông tin truyền đi trên một đơn vị tần số
+D) Số bit thông tin truyền đi ở một đơn vị thời gian trên một đơn vị tần số
+ans=A|src=derived|sel=A
+exp=$\eta=R_b/B$ [bps/Hz], gắn với một chòm sao điều chế cụ thể.
+note=A và D gần tương đương; A đầy đủ hơn.
+Q|e3b14e|18,19,21,22,23,24,25|10|Băng tần cơ sở
+Điều chế tín hiệu tại băng tần cơ sở có tần số sóng mang (tần số của bộ giao động)
+A) $f_0=0$ Hz
+B) $f_0\neq0$ Hz
+C) $f_0=10$ Hz
+D) $f_0=50$ Hz
+ans=A|src=derived
+exp=Băng cơ sở nghĩa là không dời phổ lên sóng mang, $f_0=0$.
+note=Giá trị phương án C, D mờ.
+Q|x-rise-time|20|10|Dạng sóng / mã đường truyền
+(Đề bài không chụp được) Nhận định về thời gian chuyển giao mức điện áp trong thực tế
+A) Thời gian chuyển giao mức điện áp là lý tưởng và có thể dễ dàng triển khai trong thực tế
+B) Thời gian chuyển giao mức điện áp ở sườn dương và sườn âm là như nhau và khác 0
+C) Thời gian chuyển giao mức điện áp bằng 0
+D) Thời gian chuyển giao mức điện áp khác 0
+partial=1
+note=Ảnh chỉ có các phương án; không đủ căn cứ để chọn đáp án.
+Q|1ae01b|26,54|2|Tín hiệu năng lượng và công suất
+Câu nào sau đây đúng về tín hiệu công suất và tín hiệu năng lượng
+A) Một tín hiệu chỉ có thể là tín hiệu công suất hoặc tín hiệu năng lượng
+B) Một tín hiệu năng lượng có thể có năng lượng bằng 0
+C) Một tín hiệu năng lượng có thể là một tín hiệu công suất
+D) Một tín hiệu có thể không là tín hiệu công suất và không là tín hiệu năng lượng
+ans=D|src=derived|sel=A
+exp=Có tín hiệu như $g(t)=t$ có cả năng lượng và công suất vô hạn nên không thuộc loại nào; tín hiệu năng lượng có $0<E<\infty$ và $P=0$.
+note=Thí sinh trong ảnh chọn A; theo định nghĩa chuẩn D mới đúng.
+Q|7daab|26,54|2|Biến ngẫu nhiên Gaussian
+Cho biến ngẫu nhiên $X$ tuân theo phân phối Gaussian, $X\sim\mathcal N(\mu,\sigma^2)$. Đặt $Z=3X$. Kỳ vọng và phương sai của $Z$ là
+A) Kỳ vọng $3\mu$ và phương sai $9\sigma^2$
+B) Kỳ vọng $3\mu$ và phương sai $3\sigma^2$
+C) Kỳ vọng $\mu$ và phương sai $3\sigma^2$
+D) Kỳ vọng $\mu$ và phương sai $9\sigma^2$
+ans=A|src=derived
+exp=$E[aX]=aE[X]$, $\mathrm{Var}(aX)=a^2\mathrm{Var}(X)$ với $a=3$.
+note=Các hệ số trong phương án mờ, phục dựng theo mẫu đáp án.
+Q|b08d|27,37,39,40|9|Bộ lọc cos nâng
+Nhận xét nào sau đây đúng về bộ lọc cos nâng
+A) Bộ lọc cos nâng có hiệu suất sử dụng phổ luôn tốt hơn bộ lọc thông thấp lý tưởng
+B) Bộ lọc cos nâng có hiệu suất sử dụng phổ tương đương bộ lọc thông thấp lý tưởng khi $\alpha=0$
+C) Bộ lọc cos nâng có hiệu suất sử dụng phổ tương đương bộ lọc thông thấp lý tưởng khi $\alpha=1$
+D) Bộ lọc cos nâng có hiệu suất sử dụng phổ tương đương bộ lọc thông thấp lý tưởng khi $\alpha=1/2$
+ans=B|src=derived
+exp=Băng thông cos nâng $B=\frac{R_s}{2}(1+\alpha)$; $\alpha=0$ trùng với bộ lọc thông thấp lý tưởng.
+Q|39e|28,29,30,35,36,37,38,39,40,41|2|Công suất nhiễu
+Cho mật độ công suất của nhiễu Gaussian là $N_0$ và hệ thống hoạt động trong dải tần từ $f_1$ Hz đến $f_2$ Hz với $f_2\ge f_1$. Công suất nhiễu $N$ được xác định như sau
+A) $N=2(f_2-f_1)N_0$
+B) $N=(f_2-f_1)N_0/2$
+C) $N=(f_2-f_1)/N_0$
+D) $N=(f_2-f_1)N_0$
+ans=D|src=derived
+exp=Mật độ phổ công suất một phía $N_0$ không đổi theo tần số nên $N=N_0\cdot B$ với $B=f_2-f_1$.
+Q|4f|29,30,36,37,38,39,40,41,42|5|Khôi phục dữ liệu tại bộ thu
+Cho một bộ thu lý tưởng về phần cứng. Quá trình khôi phục dữ liệu tại bộ thu xảy ra lỗi ở đâu?
+A) Quá trình xảy ra lỗi khi khôi phục lại tín hiệu điều chế đã gửi đi
+B) Quá trình xảy ra lỗi khi sử dụng ánh xạ ngược của không gian Hamming
+C) Quá trình xảy ra lỗi khi khôi phục lại tín hiệu điều chế đã gửi đi và khi sử dụng ánh xạ ngược của không gian Hamming
+D) Do bộ thu lý tưởng về phần cứng nên hệ thống không có lỗi
+ans=A|src=derived|sel=C
+exp=Lỗi phát sinh ở bước quyết định ký hiệu do nhiễu kênh; ánh xạ ngược nhãn nhị phân là song ánh nên tự nó không sinh lỗi (cùng lập luận với câu "quá trình gán nhãn nhị phân không xảy ra lỗi").
+note=Thí sinh trong ảnh chọn C.
+Q|f-gs|41,42|4|Gram-Schmidt
+Câu nào sau đây đúng về thuật toán Gram-Schmidt (các phương án bị che; đọc được: "… các véc-tơ khác trực chuẩn, S là độc lập tuyến tính")
+partial=1
+note=Chỉ chụp được phần đầu câu hỏi.
+Q|cedc7d|31,32,33,34|7|Xác suất lỗi
+Cho hệ thống truyền thông $r=hs+n$ với $h$ là đặc trưng kênh truyền, $n$ là kênh AWGN $n\sim\mathcal N(0,N_0/2)$, và $s$ là tín hiệu có mức năng lượng mỗi bit $E_b$. Gọi $|h|^2$ là độ suy giảm của kênh truyền. Xác suất lỗi của hệ thống khi sử dụng phương pháp ML (maximum likelihood)
+A) $P_e=\frac12\mathrm{erfc}\left(\sqrt{\frac{E_b}{N_0|h|^2}}\right)$
+B) $P_e=\frac12\mathrm{erfc}\left(\sqrt{\frac{E_b|h|^2}{N_0}}\right)$
+C) $P_e=\frac{|h|^2}{2}\mathrm{erfc}\left(\sqrt{\frac{E_b}{N_0}}\right)$
+D) $P_e=\frac12\mathrm{erfc}\left(|h|^2\sqrt{\frac{E_b}{N_0}}\right)$
+ans=B|src=derived
+exp=Năng lượng bit thu được là $|h|^2E_b$, thay vào công thức đối cực $P_e=\frac12\mathrm{erfc}(\sqrt{E_b/N_0})$.
+Q|9d7bc8|31,32,33,34|2|Biến ngẫu nhiên Gaussian
+Cho $X$ là một biến ngẫu nhiên tuân theo phân phối Gaussian, $X\sim\mathcal N(\mu,\sigma^2)$. Đặt $Y=X+c$. Hàm mật độ xác suất của $Y$ là (các phương án bị che, chỉ thấy phần đuôi $\exp\left(-\frac{(y-\mu\,\ldots)^2}{2\sigma^2}\right)$)
+ans=$f_Y(y)=\frac{1}{\sqrt{2\pi\sigma^2}}\exp\left(-\frac{(y-\mu-c)^2}{2\sigma^2}\right)$|src=derived|partial=1
+exp=Cộng hằng số chỉ dời kỳ vọng: $Y\sim\mathcal N(\mu+c,\sigma^2)$.
+Q|35f7c0|43,44,45,46,53|11|Băng thông PAM và PSK
+Mối quan hệ về băng thông của điều chế PAM và PSK
+A) Băng thông sử dụng cho PAM bằng một phần ba của PSK
+B) Băng thông sử dụng cho PAM gấp đôi PSK
+C) Băng thông sử dụng cho PAM bằng một nửa của PSK
+D) Băng thông sử dụng cho PAM gấp ba PSK
+ans=C|src=derived
+exp=Cùng tốc độ ký hiệu: PAM băng cơ sở cần $B\ge R_s/2$, PSK thông dải cần $B\ge R_s$.
+Q|x-white-noise|47,49|2|Nhiễu trắng
+Nhiễu trắng
+A) Tín hiệu năng lượng với năng lượng của tín hiệu bằng nhau ở mọi tần số
+B) Tín hiệu công suất với công suất của tín hiệu được tính bằng $N=N_0B$
+C) Tín hiệu năng lượng với năng lượng của tín hiệu phụ thuộc vào tần số
+D) Tín hiệu công suất với công suất của tín hiệu phụ thuộc vào khoảng băng tần đang xem xét
+ans=D|src=derived|sel=A
+exp=Nhiễu trắng tồn tại vô hạn theo thời gian nên là tín hiệu công suất; công suất đo được tỉ lệ với băng thông xét.
+note=B cũng mô tả đúng công thức với PSD một phía; ảnh p47 và p49 cho thấy phương án được chọn khác nhau.
+Q|0cd592|47,48,49|7|Xác suất lỗi
+Cho hệ thống sử dụng mã nhị phân hai mức $r=s+n$ với $s\in\{\pm E_b\}$. Nếu $E_b\to0$, xác suất lỗi của hệ thống là
+A) $P_e=1$
+B) $P_e=1/2$
+C) $P_e=1/4$
+D) $P_e=1/8$
+ans=B|src=derived
+exp=$P_e=\frac12\mathrm{erfc}(0)=\frac12$: khi không còn năng lượng tín hiệu, bộ thu chỉ đoán ngẫu nhiên.
+Q|x-labeling-error|50|3|Gán nhãn nhị phân
+Quá trình gán nhãn nhị phân là quá trình
+A) Không xảy ra lỗi (error-free)
+B) Xảy ra lỗi với xác suất nhỏ hơn xác suất lỗi của phương pháp ML (Maximum likelihood)
+C) Xảy ra lỗi với xác suất lớn hơn xác suất lỗi của phương pháp ML (Maximum likelihood)
+D) Xảy ra lỗi với xác suất tương đương xác suất lỗi của phương pháp ML (Maximum likelihood)
+ans=A|src=derived
+exp=Gán nhãn nhị phân là một song ánh giữa từ bit và ký hiệu nên không sinh lỗi.
+Q|f7909c|50|7|Hiệu suất sử dụng phổ
+Nhận định nào sau đây là đúng về hiệu suất sử dụng phổ (spectral efficiency)
+A) Hiệu suất xác định số bit truyền trong một giây qua một đơn vị băng thông (bps/Hz)
+B) Hiệu suất sử dụng phổ định nghĩa độ hao phí băng thông của hệ thống khi dữ liệu truyền qua kênh truyền
+C) Hiệu suất sử dụng phổ là một đại lượng không có thứ nguyên
+D) Đáp án khác
+ans=A|src=derived|sel=A
+exp=Định nghĩa $\eta=R_b/B$.
+Q|557841|52|2|Biến ngẫu nhiên Gaussian
+Cho hai biến ngẫu nhiên độc lập $X,Y$ tuân theo phân phối Gaussian, $X,Y\sim\mathcal N(\mu,1)$. Đặt $Z=0.5(X+iY)$ với $i^2=-1$. Phương sai của $Z$ là
+A) 0.25
+B) 0.5
+C) 1
+D) 2
+ans=B|src=derived
+exp=$\mathrm{Var}(Z)=|0.5|^2(\mathrm{Var}X+\mathrm{Var}Y)=0.25\cdot2=0.5$.

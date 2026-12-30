@@ -1,0 +1,600 @@
+@q os-bank-326:227
+ref=os-lec-ch02:146
+why=Thứ tự chạy: P1 0-2, P2 2-3, P3 3-5. P1 đến lúc 0, xong lúc 2, dùng CPU 2 nên chờ 2 - 2 = 0.
+A=2 là thời gian hoàn thành của P1, chưa trừ 2 đơn vị chạy CPU.
+C=1 là thời gian chờ của P1 theo SJF.
+D=3 là thời gian chờ của P3.
+@q os-bank-326:228
+ref=os-lec-ch02:147
+why=Thứ tự chạy: P1 0-3, P2 3-7, P3 7-14. P2 đến lúc 0, xong lúc 7, dùng CPU 4 nên chờ 7 - 4 = 3.
+A=4 là thời gian dùng CPU của P2, không phải thời gian chờ.
+B=10 lệch 7 so với kết quả đúng 3, không ứng với mốc nào trong lịch chạy.
+D=7 là thời gian hoàn thành của P2, chưa trừ 4 đơn vị chạy CPU.
+@q os-bank-326:229
+ref=os-lec-ch02:146
+why=Thứ tự chạy: P1 0-4, P2 4-11, P3 11-14. P3 đến lúc 0, xong lúc 14, dùng CPU 3 nên chờ 14 - 3 = 11.
+A=12 lệch 1 so với kết quả đúng 11, không ứng với mốc nào trong lịch chạy.
+C=14 là thời gian hoàn thành của P3, chưa trừ 3 đơn vị chạy CPU.
+D=18 lớn hơn cả tổng thời gian CPU của ba tiến trình (14).
+@q os-bank-326:230
+ref=os-lec-ch02:147
+why=Thứ tự chạy: P2 0-3, P1 3-8, P3 8-16. P1 đến lúc 0, xong lúc 8, dùng CPU 5 nên chờ 8 - 5 = 3.
+A=11 lệch 8 so với kết quả đúng 3, không ứng với mốc nào trong lịch chạy.
+C=8 là thời gian hoàn thành của P1, chưa trừ 5 đơn vị chạy CPU.
+D=4 lệch 1 so với kết quả đúng 3, không ứng với mốc nào trong lịch chạy.
+@q os-bank-326:231
+ref=os-lec-ch02:146
+why=Thứ tự chạy: P1 0-6, P2 6-12, P3 12-16. P2 đến lúc 0, xong lúc 12, dùng CPU 6 nên chờ 12 - 6 = 6.
+A=12 là thời gian hoàn thành của P2, chưa trừ 6 đơn vị chạy CPU.
+B=7 lệch 1 so với kết quả đúng 6, không ứng với mốc nào trong lịch chạy.
+D=8 lệch 2 so với kết quả đúng 6, không ứng với mốc nào trong lịch chạy.
+@q os-bank-326:232
+ref=os-lec-ch02:147
+why=Thứ tự chạy: P2 0-2, P1 2-9, P3 9-18. P3 đến lúc 0, xong lúc 18, dùng CPU 9 nên chờ 18 - 9 = 9.
+A=11 lệch 2 so với kết quả đúng 9, không ứng với mốc nào trong lịch chạy.
+B=18 là thời gian hoàn thành của P3, chưa trừ 9 đơn vị chạy CPU.
+D=10 lệch 1 so với kết quả đúng 9, không ứng với mốc nào trong lịch chạy.
+@q os-bank-326:233
+ref=os-lec-ch02:146
+why=Thứ tự chạy: P1 0-8, P2 8-13, P3 13-18. P1 đến lúc 0, xong lúc 8, dùng CPU 8 nên chờ 8 - 8 = 0.
+A=2 lệch 2 so với kết quả đúng 0, không ứng với mốc nào trong lịch chạy.
+B=8 là thời gian hoàn thành của P1, chưa trừ 8 đơn vị chạy CPU.
+C=1 lệch 1 so với kết quả đúng 0, không ứng với mốc nào trong lịch chạy.
+@q os-bank-326:234
+ref=os-lec-ch02:147
+why=Thứ tự chạy: P2 0-1, P1 1-10, P3 10-20. P2 đến lúc 0, xong lúc 1, dùng CPU 1 nên chờ 1 - 1 = 0.
+A=10 là thời gian chờ của P3.
+C=2 lệch 2 so với kết quả đúng 0, không ứng với mốc nào trong lịch chạy.
+D=1 là thời gian hoàn thành của P2, chưa trừ 1 đơn vị chạy CPU.
+@q os-bank-326:235
+ref=os-lec-ch02:146
+why=Thứ tự chạy: P1 0-2, P2 2-6, P3 6-12. P3 đến lúc 0, xong lúc 12, dùng CPU 6 nên chờ 12 - 6 = 6.
+A=12 là thời gian hoàn thành của P3, chưa trừ 6 đơn vị chạy CPU.
+B=8 lệch 2 so với kết quả đúng 6, không ứng với mốc nào trong lịch chạy.
+C=7 lệch 1 so với kết quả đúng 6, không ứng với mốc nào trong lịch chạy.
+@q os-bank-326:236
+ref=os-lec-ch02:147
+why=Thứ tự chạy: P3 0-2, P1 2-5, P2 5-12. P1 đến lúc 0, xong lúc 5, dùng CPU 3 nên chờ 5 - 3 = 2.
+B=5 là thời gian hoàn thành của P1, chưa trừ 3 đơn vị chạy CPU.
+C=3 là thời gian dùng CPU của P1, không phải thời gian chờ.
+D=9 lệch 7 so với kết quả đúng 2, không ứng với mốc nào trong lịch chạy.
+@q os-bank-326:237
+ref=os-lec-ch02:146
+why=Thứ tự chạy: P1 0-4, P2 4-7, P3 7-14. P2 đến lúc 0, xong lúc 7, dùng CPU 3 nên chờ 7 - 3 = 4.
+A=7 là thời gian hoàn thành của P2, chưa trừ 3 đơn vị chạy CPU.
+C=11 lệch 7 so với kết quả đúng 4, không ứng với mốc nào trong lịch chạy.
+D=5 lệch 1 so với kết quả đúng 4, không ứng với mốc nào trong lịch chạy.
+@q os-bank-326:238
+ref=os-lec-ch02:147
+why=Thứ tự chạy: P3 0-3, P1 3-8, P2 8-14. P3 đến lúc 0, xong lúc 3, dùng CPU 3 nên chờ 3 - 3 = 0.
+A=6 lệch 6 so với kết quả đúng 0, không ứng với mốc nào trong lịch chạy.
+B=1 lệch 1 so với kết quả đúng 0, không ứng với mốc nào trong lịch chạy.
+C=3 là thời gian hoàn thành của P3, chưa trừ 3 đơn vị chạy CPU.
+@q os-bank-326:239
+ref=os-lec-ch02:146
+why=Thứ tự chạy: P1 0-6, P2 6-8, P3 8-16. P1 đến lúc 0, xong lúc 6, dùng CPU 6 nên chờ 6 - 6 = 0.
+A=1 lệch 1 so với kết quả đúng 0, không ứng với mốc nào trong lịch chạy.
+B=8 là thời gian chờ của P3.
+C=6 là thời gian hoàn thành của P1, chưa trừ 6 đơn vị chạy CPU.
+@q os-bank-326:240
+ref=os-lec-ch02:147
+why=Thứ tự chạy: P3 0-4, P2 4-9, P1 9-16. P2 đến lúc 0, xong lúc 9, dùng CPU 5 nên chờ 9 - 5 = 4.
+B=9 là thời gian hoàn thành của P2, chưa trừ 5 đơn vị chạy CPU.
+C=5 là thời gian dùng CPU của P2, không phải thời gian chờ.
+D=11 lệch 7 so với kết quả đúng 4, không ứng với mốc nào trong lịch chạy.
+@q os-bank-326:241
+ref=os-lec-ch02:146
+why=Thứ tự chạy: P1 0-8, P2 8-9, P3 9-18. P3 đến lúc 0, xong lúc 18, dùng CPU 9 nên chờ 18 - 9 = 9.
+A=18 là thời gian hoàn thành của P3, chưa trừ 9 đơn vị chạy CPU.
+B=10 lệch 1 so với kết quả đúng 9, không ứng với mốc nào trong lịch chạy.
+C=11 lệch 2 so với kết quả đúng 9, không ứng với mốc nào trong lịch chạy.
+@q os-bank-326:242
+ref=os-lec-ch02:147
+why=Thứ tự chạy: P2 0-4, P3 4-9, P1 9-18. P1 đến lúc 0, xong lúc 18, dùng CPU 9 nên chờ 18 - 9 = 9.
+A=10 lệch 1 so với kết quả đúng 9, không ứng với mốc nào trong lịch chạy.
+B=11 lệch 2 so với kết quả đúng 9, không ứng với mốc nào trong lịch chạy.
+C=18 là thời gian hoàn thành của P1, chưa trừ 9 đơn vị chạy CPU.
+@q os-bank-326:243
+ref=os-lec-ch02:146
+why=Thứ tự chạy: P1 0-2, P2 2-9, P3 9-19. P2 đến lúc 0, xong lúc 9, dùng CPU 7 nên chờ 9 - 7 = 2.
+A=9 là thời gian hoàn thành của P2, chưa trừ 7 đơn vị chạy CPU.
+B=12 lệch 10 so với kết quả đúng 2, không ứng với mốc nào trong lịch chạy.
+D=3 lệch 1 so với kết quả đúng 2, không ứng với mốc nào trong lịch chạy.
+@q os-bank-326:244
+ref=os-lec-ch02:147
+why=Thứ tự chạy: P1 0-3, P2 3-6, P3 6-12. P3 đến lúc 0, xong lúc 12, dùng CPU 6 nên chờ 12 - 6 = 6.
+A=12 là thời gian hoàn thành của P3, chưa trừ 6 đơn vị chạy CPU.
+B=8 lệch 2 so với kết quả đúng 6, không ứng với mốc nào trong lịch chạy.
+D=7 lệch 1 so với kết quả đúng 6, không ứng với mốc nào trong lịch chạy.
+@q os-bank-326:245
+ref=os-lec-ch02:146
+why=Thứ tự chạy: P1 0-4, P2 4-10, P3 10-12. P1 đến lúc 0, xong lúc 4, dùng CPU 4 nên chờ 4 - 4 = 0.
+B=6 lệch 6 so với kết quả đúng 0, không ứng với mốc nào trong lịch chạy.
+C=1 lệch 1 so với kết quả đúng 0, không ứng với mốc nào trong lịch chạy.
+D=4 là thời gian hoàn thành của P1, chưa trừ 4 đơn vị chạy CPU.
+@q os-bank-326:246
+ref=os-lec-ch02:147
+why=Thứ tự chạy: P2 0-2, P1 2-7, P3 7-14. P2 đến lúc 0, xong lúc 2, dùng CPU 2 nên chờ 2 - 2 = 0.
+B=2 là thời gian hoàn thành của P2, chưa trừ 2 đơn vị chạy CPU.
+C=1 lệch 1 so với kết quả đúng 0, không ứng với mốc nào trong lịch chạy.
+D=7 là thời gian chờ của P3.
+@q os-bank-326:247
+ref=os-lec-ch02:146
+why=Thứ tự chạy: P1 0-6, P2 6-11, P3 11-14. P3 đến lúc 0, xong lúc 14, dùng CPU 3 nên chờ 14 - 3 = 11.
+B=14 là thời gian hoàn thành của P3, chưa trừ 3 đơn vị chạy CPU.
+C=17 lớn hơn cả tổng thời gian CPU của ba tiến trình (14).
+D=12 lệch 1 so với kết quả đúng 11, không ứng với mốc nào trong lịch chạy.
+@q os-bank-326:248
+ref=os-lec-ch02:147
+why=Thứ tự chạy: P2 0-1, P1 1-8, P3 8-16. P1 đến lúc 0, xong lúc 8, dùng CPU 7 nên chờ 8 - 7 = 1.
+A=8 là thời gian hoàn thành của P1, chưa trừ 7 đơn vị chạy CPU.
+B=9 lệch 8 so với kết quả đúng 1, không ứng với mốc nào trong lịch chạy.
+C=2 lệch 1 so với kết quả đúng 1, không ứng với mốc nào trong lịch chạy.
+@q os-bank-326:249
+ref=os-lec-ch02:146
+why=Thứ tự chạy: P1 0-8, P2 8-12, P3 12-16. P2 đến lúc 0, xong lúc 12, dùng CPU 4 nên chờ 12 - 4 = 8.
+A=16 là thời gian hoàn thành của P3.
+B=12 là thời gian hoàn thành của P2, chưa trừ 4 đơn vị chạy CPU.
+D=9 lệch 1 so với kết quả đúng 8, không ứng với mốc nào trong lịch chạy.
+@q os-bank-326:250
+ref=os-lec-ch02:147
+why=Thứ tự chạy: P2 0-7, P1 7-16, P3 16-25. P3 đến lúc 0, xong lúc 25, dùng CPU 9 nên chờ 25 - 9 = 16.
+A=17 lệch 1 so với kết quả đúng 16, không ứng với mốc nào trong lịch chạy.
+B=25 là thời gian hoàn thành của P3, chưa trừ 9 đơn vị chạy CPU.
+D=18 lệch 2 so với kết quả đúng 16, không ứng với mốc nào trong lịch chạy.
+@q os-bank-326:251
+ref=os-lec-ch02:146
+why=Thứ tự chạy: P1 0-2, P2 2-5, P3 5-10. P1 đến lúc 0, xong lúc 2, dùng CPU 2 nên chờ 2 - 2 = 0.
+B=2 là thời gian hoàn thành của P1, chưa trừ 2 đơn vị chạy CPU.
+C=5 là thời gian chờ của P3.
+D=1 lệch 1 so với kết quả đúng 0, không ứng với mốc nào trong lịch chạy.
+@q os-bank-326:252
+ref=os-lec-ch02:147
+why=Thứ tự chạy: P1 0-3, P2 3-9, P3 9-19. P2 đến lúc 0, xong lúc 9, dùng CPU 6 nên chờ 9 - 6 = 3.
+A=4 lệch 1 so với kết quả đúng 3, không ứng với mốc nào trong lịch chạy.
+B=13 lệch 10 so với kết quả đúng 3, không ứng với mốc nào trong lịch chạy.
+D=9 là thời gian hoàn thành của P2, chưa trừ 6 đơn vị chạy CPU.
+@q os-bank-326:253
+ref=os-lec-ch02:146
+why=Thứ tự chạy: P1 0-4, P2 4-6, P3 6-12. P3 đến lúc 0, xong lúc 12, dùng CPU 6 nên chờ 12 - 6 = 6.
+A=8 lệch 2 so với kết quả đúng 6, không ứng với mốc nào trong lịch chạy.
+B=7 lệch 1 so với kết quả đúng 6, không ứng với mốc nào trong lịch chạy.
+D=12 là thời gian hoàn thành của P3, chưa trừ 6 đơn vị chạy CPU.
+@q os-bank-326:254
+ref=os-lec-ch02:147
+why=Thứ tự chạy: P3 0-2, P1 2-7, P2 7-12. P1 đến lúc 0, xong lúc 7, dùng CPU 5 nên chờ 7 - 5 = 2.
+B=3 lệch 1 so với kết quả đúng 2, không ứng với mốc nào trong lịch chạy.
+C=7 là thời gian hoàn thành của P1, chưa trừ 5 đơn vị chạy CPU.
+D=4 lệch 2 so với kết quả đúng 2, không ứng với mốc nào trong lịch chạy.
+@q os-bank-326:255
+ref=os-lec-ch02:146
+why=Thứ tự chạy: P1 0-6, P2 6-7, P3 7-14. P2 đến lúc 0, xong lúc 7, dùng CPU 1 nên chờ 7 - 1 = 6.
+A=13 lệch 7 so với kết quả đúng 6, không ứng với mốc nào trong lịch chạy.
+B=7 là thời gian hoàn thành của P2, chưa trừ 1 đơn vị chạy CPU.
+C=8 lệch 2 so với kết quả đúng 6, không ứng với mốc nào trong lịch chạy.
+@q os-bank-326:256
+ref=os-lec-ch02:147
+why=Thứ tự chạy: P3 0-3, P2 3-7, P1 7-14. P3 đến lúc 0, xong lúc 3, dùng CPU 3 nên chờ 3 - 3 = 0.
+A=1 lệch 1 so với kết quả đúng 0, không ứng với mốc nào trong lịch chạy.
+B=3 là thời gian hoàn thành của P3, chưa trừ 3 đơn vị chạy CPU.
+D=7 là thời gian chờ của P1.
+@q os-bank-326:257
+ref=os-lec-ch02:146
+why=Thứ tự chạy: P1 0-8, P2 8-15, P3 15-23. P1 đến lúc 0, xong lúc 8, dùng CPU 8 nên chờ 8 - 8 = 0.
+A=2 lệch 2 so với kết quả đúng 0, không ứng với mốc nào trong lịch chạy.
+B=1 lệch 1 so với kết quả đúng 0, không ứng với mốc nào trong lịch chạy.
+D=8 là thời gian hoàn thành của P1, chưa trừ 8 đơn vị chạy CPU.
+@q os-bank-326:258
+ref=os-lec-ch02:147
+why=Thứ tự chạy: P2 0-3, P3 3-7, P1 7-16. P2 đến lúc 0, xong lúc 3, dùng CPU 3 nên chờ 3 - 3 = 0.
+A=9 là thời gian chờ của P2 theo FCFS.
+B=3 là thời gian hoàn thành của P2, chưa trừ 3 đơn vị chạy CPU.
+D=1 lệch 1 so với kết quả đúng 0, không ứng với mốc nào trong lịch chạy.
+@q os-bank-326:259
+ref=os-lec-ch02:146
+why=Thứ tự chạy: P1 0-2, P2 2-8, P3 8-17. P3 đến lúc 0, xong lúc 17, dùng CPU 9 nên chờ 17 - 9 = 8.
+A=9 là thời gian dùng CPU của P3, không phải thời gian chờ.
+B=10 lệch 2 so với kết quả đúng 8, không ứng với mốc nào trong lịch chạy.
+C=17 là thời gian hoàn thành của P3, chưa trừ 9 đơn vị chạy CPU.
+@q os-bank-326:260
+ref=os-lec-ch02:147
+why=Thứ tự chạy: P2 0-2, P1 2-5, P3 5-10. P1 đến lúc 0, xong lúc 5, dùng CPU 3 nên chờ 5 - 3 = 2.
+A=7 lệch 5 so với kết quả đúng 2, không ứng với mốc nào trong lịch chạy.
+B=3 là thời gian dùng CPU của P1, không phải thời gian chờ.
+C=5 là thời gian hoàn thành của P1, chưa trừ 3 đơn vị chạy CPU.
+@q os-bank-326:261
+ref=os-lec-ch02:146
+why=Thứ tự chạy: P1 0-4, P2 4-9, P3 9-19. P2 đến lúc 0, xong lúc 9, dùng CPU 5 nên chờ 9 - 5 = 4.
+A=5 là thời gian dùng CPU của P2, không phải thời gian chờ.
+B=9 là thời gian hoàn thành của P2, chưa trừ 5 đơn vị chạy CPU.
+D=14 lệch 10 so với kết quả đúng 4, không ứng với mốc nào trong lịch chạy.
+@q os-bank-326:262
+ref=os-lec-ch02:149
+why=Thứ tự chạy: P1 0-2, P2 2-4, P3 4-5. P1 đến lúc 0, xong lúc 2, dùng CPU 2 nên chờ 2 - 2 = 0.
+A=2 là thời gian hoàn thành của P1, chưa trừ 2 đơn vị chạy CPU.
+B=1 lệch 1 so với kết quả đúng 0, không ứng với mốc nào trong lịch chạy.
+C=3 lệch 3 so với kết quả đúng 0, không ứng với mốc nào trong lịch chạy.
+@q os-bank-326:263
+ref=os-lec-ch02:149
+why=Thứ tự chạy: P1 0-3, P2 3-6, P3 6-9, P2 9-10, P3 10-11. P2 đến lúc 0, xong lúc 10, dùng CPU 4 nên chờ 10 - 4 = 6.
+A=9 lệch 3 so với kết quả đúng 6, không ứng với mốc nào trong lịch chạy.
+B=10 là thời gian hoàn thành của P2, chưa trừ 4 đơn vị chạy CPU.
+D=3 là thời gian hoàn thành của P1.
+@q os-bank-326:264
+ref=os-lec-ch02:149
+why=Thứ tự chạy: P1 0-4, P2 4-8, P3 8-12, P2 12-14, P3 14-17. P3 đến lúc 0, xong lúc 17, dùng CPU 7 nên chờ 17 - 7 = 10.
+A=8 là thời gian chờ của P2.
+B=17 là thời gian hoàn thành của P3, chưa trừ 7 đơn vị chạy CPU.
+D=14 là thời gian hoàn thành của P2.
+@q os-bank-326:265
+ref=os-lec-ch02:149
+why=Thứ tự chạy: P1 0-2, P2 2-4, P3 4-6, P1 6-8, P2 8-10, P1 10-11, P2 11-15. P1 đến lúc 0, xong lúc 11, dùng CPU 5 nên chờ 11 - 5 = 6.
+A=0 là thời gian chờ của P1 theo FCFS.
+B=11 là thời gian hoàn thành của P1, chưa trừ 5 đơn vị chạy CPU.
+C=8 lệch 2 so với kết quả đúng 6, không ứng với mốc nào trong lịch chạy.
+@q os-bank-326:266
+ref=os-lec-ch02:149
+why=Thứ tự chạy: P1 0-3, P2 3-6, P3 6-9, P1 9-12, P3 12-14. P2 đến lúc 0, xong lúc 6, dùng CPU 3 nên chờ 6 - 3 = 3.
+B=5 lệch 2 so với kết quả đúng 3, không ứng với mốc nào trong lịch chạy.
+C=6 là thời gian hoàn thành của P2, chưa trừ 3 đơn vị chạy CPU.
+D=4 lệch 1 so với kết quả đúng 3, không ứng với mốc nào trong lịch chạy.
+@q os-bank-326:267
+ref=os-lec-ch02:149
+why=Thứ tự chạy: P1 0-4, P2 4-8, P3 8-12, P1 12-15, P2 15-16, P3 16-20. P3 đến lúc 0, xong lúc 20, dùng CPU 8 nên chờ 20 - 8 = 12.
+B=8 là thời gian dùng CPU của P3, không phải thời gian chờ.
+C=16 là thời gian hoàn thành của P2.
+D=20 là thời gian hoàn thành của P3, chưa trừ 8 đơn vị chạy CPU.
+@q os-bank-326:268
+ref=os-lec-ch02:149
+why=Thứ tự chạy: P1 0-2, P2 2-4, P3 4-6, P1 6-8, P2 8-10, P3 10-11, P1 11-13, P2 13-15, P1 15-17, P2 17-18. P1 đến lúc 0, xong lúc 17, dùng CPU 8 nên chờ 17 - 8 = 9.
+A=17 là thời gian hoàn thành của P1, chưa trừ 8 đơn vị chạy CPU.
+B=0 là thời gian chờ của P1 theo FCFS.
+D=11 là thời gian chờ của P2.
+@q os-bank-326:269
+ref=os-lec-ch02:149
+why=Thứ tự chạy: P1 0-2, P2 2-4, P3 4-10. P2 đến lúc 0, xong lúc 4, dùng CPU 2 nên chờ 4 - 2 = 2.
+A=3 lệch 1 so với kết quả đúng 2, không ứng với mốc nào trong lịch chạy.
+C=4 là thời gian hoàn thành của P2, chưa trừ 2 đơn vị chạy CPU.
+D=5 lệch 3 so với kết quả đúng 2, không ứng với mốc nào trong lịch chạy.
+@q os-bank-326:270
+ref=os-lec-ch02:149
+why=Thứ tự chạy: P1 0-3, P2 3-7, P3 7-8. P3 đến lúc 0, xong lúc 8, dùng CPU 1 nên chờ 8 - 1 = 7.
+A=11 lớn hơn cả tổng thời gian CPU của ba tiến trình (8).
+B=9 lớn hơn cả tổng thời gian CPU của ba tiến trình (8).
+D=8 là thời gian hoàn thành của P3, chưa trừ 1 đơn vị chạy CPU.
+@q os-bank-326:271
+ref=os-lec-ch02:149
+why=Thứ tự chạy: P1 0-2, P2 2-4, P3 4-6, P1 6-8, P2 8-10, P3 10-12, P2 12-14. P1 đến lúc 0, xong lúc 8, dùng CPU 4 nên chờ 8 - 4 = 4.
+B=6 lệch 2 so với kết quả đúng 4, không ứng với mốc nào trong lịch chạy.
+C=0 là thời gian chờ của P1 theo FCFS.
+D=8 là thời gian hoàn thành của P1, chưa trừ 4 đơn vị chạy CPU.
+@q os-bank-326:272
+ref=os-lec-ch02:149
+why=Thứ tự chạy: P1 0-3, P2 3-6, P3 6-9, P1 9-11, P2 11-14, P3 14-17, P2 17-19, P3 19-20. P2 đến lúc 0, xong lúc 19, dùng CPU 8 nên chờ 19 - 8 = 11.
+A=14 lệch 3 so với kết quả đúng 11, không ứng với mốc nào trong lịch chạy.
+C=3 lệch 8 so với kết quả đúng 11, không ứng với mốc nào trong lịch chạy.
+D=19 là thời gian hoàn thành của P2, chưa trừ 8 đơn vị chạy CPU.
+@q os-bank-326:273
+ref=os-lec-ch02:149
+why=Thứ tự chạy: P1 0-4, P2 4-7, P3 7-9, P1 9-11. P3 đến lúc 0, xong lúc 9, dùng CPU 2 nên chờ 9 - 2 = 7.
+B=9 là thời gian hoàn thành của P3, chưa trừ 2 đơn vị chạy CPU.
+C=11 là thời gian hoàn thành của P1.
+D=8 lệch 1 so với kết quả đúng 7, không ứng với mốc nào trong lịch chạy.
+@q os-bank-326:274
+ref=os-lec-ch02:149
+why=Thứ tự chạy: P1 0-2, P2 2-4, P3 4-6, P1 6-8, P2 8-10, P3 10-12, P1 12-14, P2 14-15, P3 15-16, P1 16-17. P1 đến lúc 0, xong lúc 17, dùng CPU 7 nên chờ 17 - 7 = 10.
+A=17 là thời gian hoàn thành của P1, chưa trừ 7 đơn vị chạy CPU.
+B=12 lệch 2 so với kết quả đúng 10, không ứng với mốc nào trong lịch chạy.
+D=0 là thời gian chờ của P1 theo FCFS.
+@q os-bank-326:275
+ref=os-lec-ch02:149
+why=Thứ tự chạy: P1 0-3, P2 3-6, P3 6-9, P1 9-12, P2 12-15, P3 15-18, P1 18-20, P2 20-21, P3 21-23. P2 đến lúc 0, xong lúc 21, dùng CPU 7 nên chờ 21 - 7 = 14.
+B=3 lệch 11 so với kết quả đúng 14, không ứng với mốc nào trong lịch chạy.
+C=17 lệch 3 so với kết quả đúng 14, không ứng với mốc nào trong lịch chạy.
+D=21 là thời gian hoàn thành của P2, chưa trừ 7 đơn vị chạy CPU.
+@q os-bank-326:276
+ref=os-lec-ch02:149
+why=Thứ tự chạy: P1 0-2, P2 2-4, P3 4-7. P3 đến lúc 0, xong lúc 7, dùng CPU 3 nên chờ 7 - 3 = 4.
+B=7 là thời gian hoàn thành của P3, chưa trừ 3 đơn vị chạy CPU.
+C=5 lệch 1 so với kết quả đúng 4, không ứng với mốc nào trong lịch chạy.
+D=8 lớn hơn cả tổng thời gian CPU của ba tiến trình (7).
+@q os-bank-326:277
+ref=os-lec-ch02:149
+why=Thứ tự chạy: P1 0-2, P2 2-4, P3 4-6, P1 6-7, P2 7-9, P3 9-13. P1 đến lúc 0, xong lúc 7, dùng CPU 3 nên chờ 7 - 3 = 4.
+A=6 lệch 2 so với kết quả đúng 4, không ứng với mốc nào trong lịch chạy.
+B=7 là thời gian hoàn thành của P1, chưa trừ 3 đơn vị chạy CPU.
+D=0 là thời gian chờ của P1 theo FCFS.
+@q os-bank-326:278
+ref=os-lec-ch02:149
+why=Thứ tự chạy: P1 0-3, P2 3-6, P3 6-7, P1 7-8, P2 8-11. P2 đến lúc 0, xong lúc 11, dùng CPU 6 nên chờ 11 - 6 = 5.
+B=3 lệch 2 so với kết quả đúng 5, không ứng với mốc nào trong lịch chạy.
+C=8 là thời gian hoàn thành của P1.
+D=11 là thời gian hoàn thành của P2, chưa trừ 6 đơn vị chạy CPU.
+@q os-bank-326:279
+ref=os-lec-ch02:149
+why=Thứ tự chạy: P1 0-4, P2 4-8, P3 8-12, P1 12-13, P2 13-17. P3 đến lúc 0, xong lúc 12, dùng CPU 4 nên chờ 12 - 4 = 8.
+A=9 là thời gian chờ của P2.
+C=10 lệch 2 so với kết quả đúng 8, không ứng với mốc nào trong lịch chạy.
+D=12 là thời gian hoàn thành của P3, chưa trừ 4 đơn vị chạy CPU.
+@q os-bank-326:280
+ref=os-lec-ch02:149
+why=Thứ tự chạy: P1 0-2, P2 2-4, P3 4-6, P1 6-8, P2 8-9, P3 9-11, P1 11-13, P3 13-16. P1 đến lúc 0, xong lúc 13, dùng CPU 6 nên chờ 13 - 6 = 7.
+B=0 là thời gian chờ của P1 theo FCFS.
+C=9 là thời gian chờ của P3.
+D=13 là thời gian hoàn thành của P1, chưa trừ 6 đơn vị chạy CPU.
+@q os-bank-326:281
+ref=os-lec-ch02:149
+why=Thứ tự chạy: P1 0-3, P2 3-6, P3 6-8, P1 8-11, P2 11-13, P1 13-14. P2 đến lúc 0, xong lúc 13, dùng CPU 5 nên chờ 13 - 5 = 8.
+B=13 là thời gian hoàn thành của P2, chưa trừ 5 đơn vị chạy CPU.
+C=3 lệch 5 so với kết quả đúng 8, không ứng với mốc nào trong lịch chạy.
+D=11 lệch 3 so với kết quả đúng 8, không ứng với mốc nào trong lịch chạy.
+@q os-bank-326:282
+ref=os-lec-ch02:149
+why=Thứ tự chạy: P1 0-4, P2 4-8, P3 8-12, P1 12-16, P2 16-19, P3 19-20. P3 đến lúc 0, xong lúc 20, dùng CPU 5 nên chờ 20 - 5 = 15.
+A=19 là thời gian hoàn thành của P2.
+B=8 là thời gian chờ của P1.
+C=20 là thời gian hoàn thành của P3, chưa trừ 5 đơn vị chạy CPU.
+@q os-bank-326:283
+ref=os-lec-ch02:149
+why=Thứ tự chạy: P1 0-2, P2 2-4, P3 4-12. P1 đến lúc 0, xong lúc 2, dùng CPU 2 nên chờ 2 - 2 = 0.
+B=2 là thời gian hoàn thành của P1, chưa trừ 2 đơn vị chạy CPU.
+C=1 lệch 1 so với kết quả đúng 0, không ứng với mốc nào trong lịch chạy.
+D=3 lệch 3 so với kết quả đúng 0, không ứng với mốc nào trong lịch chạy.
+@q os-bank-326:284
+ref=os-lec-ch02:149
+why=Thứ tự chạy: P1 0-3, P2 3-6, P3 6-9, P2 9-10. P2 đến lúc 0, xong lúc 10, dùng CPU 4 nên chờ 10 - 4 = 6.
+B=3 là thời gian hoàn thành của P1.
+C=9 là thời gian hoàn thành của P3.
+D=10 là thời gian hoàn thành của P2, chưa trừ 4 đơn vị chạy CPU.
+@q os-bank-326:285
+ref=os-lec-ch02:149
+why=Thứ tự chạy: P1 0-4, P2 4-8, P3 8-12, P2 12-14, P3 14-16. P3 đến lúc 0, xong lúc 16, dùng CPU 6 nên chờ 16 - 6 = 10.
+A=14 là thời gian hoàn thành của P2.
+B=16 là thời gian hoàn thành của P3, chưa trừ 6 đơn vị chạy CPU.
+D=8 là thời gian chờ của P2.
+@q os-bank-326:286
+ref=os-lec-ch02:149
+why=Thứ tự chạy: P1 0-2, P2 2-4, P3 4-5, P1 5-7, P2 7-9, P1 9-10, P2 10-14. P1 đến lúc 0, xong lúc 10, dùng CPU 5 nên chờ 10 - 5 = 5.
+B=10 là thời gian hoàn thành của P1, chưa trừ 5 đơn vị chạy CPU.
+C=7 lệch 2 so với kết quả đúng 5, không ứng với mốc nào trong lịch chạy.
+D=0 là thời gian chờ của P1 theo FCFS.
+@q os-bank-326:287
+ref=os-lec-ch03:201-215;os-lec-ch03:236-250
+why=Có dãy an toàn: P1 (cần 1 ≤ 1, xong còn 2) → P2 (cần 2 ≤ 2, xong còn 3) → P3 (cần 3 ≤ 3, xong còn 4).
+A=Đã chỉ ra được một dãy an toàn cho cả ba tiến trình.
+B=Trạng thái an toàn thì không có bế tắc.
+D=Available, Allocation và Need đã đủ để chạy thuật toán kiểm tra an toàn.
+@q os-bank-326:288
+ref=os-lec-ch03:201-215;os-lec-ch03:236-250
+why=Có dãy an toàn: P1 (cần 2 ≤ 2, xong còn 4) → P2 (cần 3 ≤ 4, xong còn 7) → P3 (cần 4 ≤ 7, xong còn 8).
+A=Đã chỉ ra được một dãy an toàn cho cả ba tiến trình.
+B=Trạng thái an toàn thì không có bế tắc.
+D=Available, Allocation và Need đã đủ để chạy thuật toán kiểm tra an toàn.
+@q os-bank-326:289
+ref=os-lec-ch03:201-215;os-lec-ch03:236-250
+why=Có dãy an toàn: P1 (cần 3 ≤ 3, xong còn 6) → P2 (cần 4 ≤ 6, xong còn 8) → P3 (cần 1 ≤ 8, xong còn 9).
+A=Đã chỉ ra được một dãy an toàn cho cả ba tiến trình.
+C=Available, Allocation và Need đã đủ để chạy thuật toán kiểm tra an toàn.
+D=Trạng thái an toàn thì không có bế tắc.
+@q os-bank-326:290
+ref=os-lec-ch03:201-215;os-lec-ch03:236-250
+why=Có dãy an toàn: P1 (cần 4 ≤ 4, xong còn 5) → P2 (cần 1 ≤ 5, xong còn 6) → P3 (cần 2 ≤ 6, xong còn 7).
+A=Available, Allocation và Need đã đủ để chạy thuật toán kiểm tra an toàn.
+B=Trạng thái an toàn thì không có bế tắc.
+D=Đã chỉ ra được một dãy an toàn cho cả ba tiến trình.
+@q os-bank-326:291
+ref=os-lec-ch03:201-215;os-lec-ch03:236-250
+why=Có dãy an toàn: P1 (cần 1 ≤ 5, xong còn 7) → P2 (cần 2 ≤ 7, xong còn 10) → P3 (cần 3 ≤ 10, xong còn 11).
+A=Available, Allocation và Need đã đủ để chạy thuật toán kiểm tra an toàn.
+B=Trạng thái an toàn thì không có bế tắc.
+D=Đã chỉ ra được một dãy an toàn cho cả ba tiến trình.
+@q os-bank-326:292
+ref=os-lec-ch03:201-215;os-lec-ch03:236-250
+why=Còn 1 nhưng P1 cần 2, P2 cần 3, P3 cần 4, không ai chạy tiếp được nên không có dãy an toàn.
+A=Không an toàn chỉ là có nguy cơ; tiến trình có thể không xin tới mức tối đa nên chưa chắc bế tắc.
+C=Available, Allocation và Need đã đủ để chạy thuật toán kiểm tra an toàn.
+D=Không tìm được thứ tự nào cho cả ba tiến trình hoàn thành.
+@q os-bank-326:293
+ref=os-lec-ch03:201-215;os-lec-ch03:236-250
+why=Có dãy an toàn: P3 (cần 1 ≤ 2, xong còn 3) → P1 (cần 3 ≤ 3, xong còn 4) → P2 (cần 4 ≤ 4, xong còn 5).
+A=Đã chỉ ra được một dãy an toàn cho cả ba tiến trình.
+B=Trạng thái an toàn thì không có bế tắc.
+C=Available, Allocation và Need đã đủ để chạy thuật toán kiểm tra an toàn.
+@q os-bank-326:294
+ref=os-lec-ch03:201-215;os-lec-ch03:236-250
+why=Có dãy an toàn: P2 (cần 1 ≤ 3, xong còn 6) → P1 (cần 4 ≤ 6, xong còn 8) → P3 (cần 2 ≤ 8, xong còn 9).
+A=Available, Allocation và Need đã đủ để chạy thuật toán kiểm tra an toàn.
+B=Trạng thái an toàn thì không có bế tắc.
+D=Đã chỉ ra được một dãy an toàn cho cả ba tiến trình.
+@q os-bank-326:295
+ref=os-lec-ch03:201-215;os-lec-ch03:236-250
+why=Có dãy an toàn: P1 (cần 1 ≤ 4, xong còn 7) → P2 (cần 2 ≤ 7, xong còn 9) → P3 (cần 3 ≤ 9, xong còn 10).
+A=Available, Allocation và Need đã đủ để chạy thuật toán kiểm tra an toàn.
+B=Đã chỉ ra được một dãy an toàn cho cả ba tiến trình.
+D=Trạng thái an toàn thì không có bế tắc.
+@q os-bank-326:296
+ref=os-lec-ch03:201-215;os-lec-ch03:236-250
+why=Có dãy an toàn: P1 (cần 2 ≤ 5, xong còn 6) → P2 (cần 3 ≤ 6, xong còn 7) → P3 (cần 4 ≤ 7, xong còn 8).
+A=Đã chỉ ra được một dãy an toàn cho cả ba tiến trình.
+B=Trạng thái an toàn thì không có bế tắc.
+D=Available, Allocation và Need đã đủ để chạy thuật toán kiểm tra an toàn.
+@q os-bank-326:297
+ref=os-lec-ch03:201-215;os-lec-ch03:236-250
+why=P3 (cần 1 ≤ 1, xong còn 2); sau đó còn 2 nhưng P1 cần 3, P2 cần 4, không ai chạy tiếp được nên không có dãy an toàn.
+A=Available, Allocation và Need đã đủ để chạy thuật toán kiểm tra an toàn.
+B=Không tìm được thứ tự nào cho cả ba tiến trình hoàn thành.
+C=Không an toàn chỉ là có nguy cơ; tiến trình có thể không xin tới mức tối đa nên chưa chắc bế tắc.
+@q os-bank-326:298
+ref=os-lec-ch03:201-215;os-lec-ch03:236-250
+why=Có dãy an toàn: P2 (cần 1 ≤ 2, xong còn 4) → P1 (cần 4 ≤ 4, xong còn 7) → P3 (cần 2 ≤ 7, xong còn 8).
+A=Available, Allocation và Need đã đủ để chạy thuật toán kiểm tra an toàn.
+B=Đã chỉ ra được một dãy an toàn cho cả ba tiến trình.
+D=Trạng thái an toàn thì không có bế tắc.
+@q os-bank-326:299
+ref=os-lec-ch03:201-215;os-lec-ch03:236-250
+why=Có dãy an toàn: P1 (cần 1 ≤ 3, xong còn 4) → P2 (cần 2 ≤ 4, xong còn 5) → P3 (cần 3 ≤ 5, xong còn 6).
+A=Available, Allocation và Need đã đủ để chạy thuật toán kiểm tra an toàn.
+B=Trạng thái an toàn thì không có bế tắc.
+C=Đã chỉ ra được một dãy an toàn cho cả ba tiến trình.
+@q os-bank-326:300
+ref=os-lec-ch03:201-215;os-lec-ch03:236-250
+why=Có dãy an toàn: P1 (cần 2 ≤ 4, xong còn 6) → P2 (cần 3 ≤ 6, xong còn 9) → P3 (cần 4 ≤ 9, xong còn 10).
+A=Available, Allocation và Need đã đủ để chạy thuật toán kiểm tra an toàn.
+B=Trạng thái an toàn thì không có bế tắc.
+C=Đã chỉ ra được một dãy an toàn cho cả ba tiến trình.
+@q os-bank-326:301
+ref=os-lec-ch03:201-215;os-lec-ch03:236-250
+why=Có dãy an toàn: P1 (cần 3 ≤ 5, xong còn 8) → P2 (cần 4 ≤ 8, xong còn 10) → P3 (cần 1 ≤ 10, xong còn 11).
+B=Available, Allocation và Need đã đủ để chạy thuật toán kiểm tra an toàn.
+C=Đã chỉ ra được một dãy an toàn cho cả ba tiến trình.
+D=Trạng thái an toàn thì không có bế tắc.
+@q os-bank-326:302
+ref=os-lec-ch03:201-215;os-lec-ch03:236-250
+why=P2 (cần 1 ≤ 1, xong còn 2) → P3 (cần 2 ≤ 2, xong còn 3); sau đó còn 3 nhưng P1 cần 4, không ai chạy tiếp được nên không có dãy an toàn.
+A=Không an toàn chỉ là có nguy cơ; tiến trình có thể không xin tới mức tối đa nên chưa chắc bế tắc.
+B=Available, Allocation và Need đã đủ để chạy thuật toán kiểm tra an toàn.
+D=Không tìm được thứ tự nào cho cả ba tiến trình hoàn thành.
+@q os-bank-326:303
+ref=os-lec-ch03:201-215;os-lec-ch03:236-250
+why=Có dãy an toàn: P1 (cần 1 ≤ 2, xong còn 4) → P2 (cần 2 ≤ 4, xong còn 7) → P3 (cần 3 ≤ 7, xong còn 8).
+A=Đã chỉ ra được một dãy an toàn cho cả ba tiến trình.
+B=Available, Allocation và Need đã đủ để chạy thuật toán kiểm tra an toàn.
+C=Trạng thái an toàn thì không có bế tắc.
+@q os-bank-326:304
+ref=os-lec-ch03:201-215;os-lec-ch03:236-250
+why=Có dãy an toàn: P1 (cần 2 ≤ 3, xong còn 6) → P2 (cần 3 ≤ 6, xong còn 8) → P3 (cần 4 ≤ 8, xong còn 9).
+A=Trạng thái an toàn thì không có bế tắc.
+B=Available, Allocation và Need đã đủ để chạy thuật toán kiểm tra an toàn.
+D=Đã chỉ ra được một dãy an toàn cho cả ba tiến trình.
+@q os-bank-326:305
+ref=os-lec-ch03:201-215;os-lec-ch03:236-250
+why=Có dãy an toàn: P1 (cần 3 ≤ 4, xong còn 5) → P2 (cần 4 ≤ 5, xong còn 6) → P3 (cần 1 ≤ 6, xong còn 7).
+B=Đã chỉ ra được một dãy an toàn cho cả ba tiến trình.
+C=Trạng thái an toàn thì không có bế tắc.
+D=Available, Allocation và Need đã đủ để chạy thuật toán kiểm tra an toàn.
+@q os-bank-326:306
+ref=os-lec-ch03:201-215;os-lec-ch03:236-250
+why=Có dãy an toàn: P1 (cần 4 ≤ 5, xong còn 7) → P2 (cần 1 ≤ 7, xong còn 10) → P3 (cần 2 ≤ 10, xong còn 11).
+B=Đã chỉ ra được một dãy an toàn cho cả ba tiến trình.
+C=Available, Allocation và Need đã đủ để chạy thuật toán kiểm tra an toàn.
+D=Trạng thái an toàn thì không có bế tắc.
+@q os-bank-326:307
+ref=os-lec-ch03:75-97
+why=empty đếm số ô trống: 3 - 0 = 3.
+A=0 là giá trị của full (số sản phẩm).
+C=1 không khớp: bộ đệm có 0 sản phẩm và 3 ô trống.
+D=2 không khớp: bộ đệm có 0 sản phẩm và 3 ô trống.
+@q os-bank-326:308
+ref=os-lec-ch03:75-97
+why=full đếm số sản phẩm đang có trong bộ đệm: 1.
+A=5 là 4 + 1, vượt quá số ô của bộ đệm.
+B=4 là tổng số ô của bộ đệm.
+D=3 là giá trị của empty (số ô trống).
+@q os-bank-326:309
+ref=os-lec-ch03:75-97
+why=empty đếm số ô trống: 5 - 2 = 3.
+A=5 là tổng số ô của bộ đệm.
+C=7 là 5 + 2, vượt quá số ô của bộ đệm.
+D=2 là giá trị của full (số sản phẩm).
+@q os-bank-326:310
+ref=os-lec-ch03:75-97
+why=full đếm số sản phẩm đang có trong bộ đệm: 3.
+A=6 là tổng số ô của bộ đệm.
+C=0 không khớp: bộ đệm có 3 sản phẩm và 3 ô trống.
+D=9 là 6 + 3, vượt quá số ô của bộ đệm.
+@q os-bank-326:311
+ref=os-lec-ch03:75-97
+why=empty đếm số ô trống: 7 - 4 = 3.
+A=11 là 7 + 4, vượt quá số ô của bộ đệm.
+C=7 là tổng số ô của bộ đệm.
+D=4 là giá trị của full (số sản phẩm).
+@q os-bank-326:312
+ref=os-lec-ch03:75-97
+why=full đếm số sản phẩm đang có trong bộ đệm: 5.
+B=3 là giá trị của empty (số ô trống).
+C=8 là tổng số ô của bộ đệm.
+D=13 là 8 + 5, vượt quá số ô của bộ đệm.
+@q os-bank-326:313
+ref=os-lec-ch03:75-97
+why=empty đếm số ô trống: 9 - 6 = 3.
+A=6 là giá trị của full (số sản phẩm).
+B=9 là tổng số ô của bộ đệm.
+C=15 là 9 + 6, vượt quá số ô của bộ đệm.
+@q os-bank-326:314
+ref=os-lec-ch03:75-97
+why=full đếm số sản phẩm đang có trong bộ đệm: 7.
+A=17 là 10 + 7, vượt quá số ô của bộ đệm.
+C=3 là giá trị của empty (số ô trống).
+D=10 là tổng số ô của bộ đệm.
+@q os-bank-326:315
+ref=os-lec-ch03:75-97
+why=empty đếm số ô trống: 3 - 0 = 3.
+A=2 không khớp: bộ đệm có 0 sản phẩm và 3 ô trống.
+B=1 không khớp: bộ đệm có 0 sản phẩm và 3 ô trống.
+C=0 là giá trị của full (số sản phẩm).
+@q os-bank-326:316
+ref=os-lec-ch03:75-97
+why=full đếm số sản phẩm đang có trong bộ đệm: 4.
+B=0 là giá trị của empty (số ô trống).
+C=1 không khớp: bộ đệm có 4 sản phẩm và 0 ô trống.
+D=8 là 4 + 4, vượt quá số ô của bộ đệm.
+@q os-bank-326:317
+ref=os-lec-ch03:75-97
+why=empty đếm số ô trống: 5 - 4 = 1.
+B=4 là giá trị của full (số sản phẩm).
+C=5 là tổng số ô của bộ đệm.
+D=9 là 5 + 4, vượt quá số ô của bộ đệm.
+@q os-bank-326:318
+ref=os-lec-ch03:75-97
+why=full đếm số sản phẩm đang có trong bộ đệm: 4.
+A=6 là tổng số ô của bộ đệm.
+B=10 là 6 + 4, vượt quá số ô của bộ đệm.
+C=2 là giá trị của empty (số ô trống).
+@q os-bank-326:319
+ref=os-lec-ch03:75-97
+why=empty đếm số ô trống: 7 - 4 = 3.
+A=4 là giá trị của full (số sản phẩm).
+B=11 là 7 + 4, vượt quá số ô của bộ đệm.
+C=7 là tổng số ô của bộ đệm.
+@q os-bank-326:320
+ref=os-lec-ch03:75-97
+why=full đếm số sản phẩm đang có trong bộ đệm: 4.
+B=0 không khớp: bộ đệm có 4 sản phẩm và 4 ô trống.
+C=12 là 8 + 4, vượt quá số ô của bộ đệm.
+D=8 là tổng số ô của bộ đệm.
+@q os-bank-326:321
+ref=os-lec-ch03:75-97
+why=empty đếm số ô trống: 9 - 4 = 5.
+A=13 là 9 + 4, vượt quá số ô của bộ đệm.
+C=4 là giá trị của full (số sản phẩm).
+D=9 là tổng số ô của bộ đệm.
+@q os-bank-326:322
+ref=os-lec-ch03:75-97
+why=full đếm số sản phẩm đang có trong bộ đệm: 4.
+A=14 là 10 + 4, vượt quá số ô của bộ đệm.
+B=6 là giá trị của empty (số ô trống).
+C=10 là tổng số ô của bộ đệm.
+@q os-bank-326:323
+ref=os-lec-ch03:75-97
+why=empty đếm số ô trống: 3 - 0 = 3.
+A=2 không khớp: bộ đệm có 0 sản phẩm và 3 ô trống.
+C=0 là giá trị của full (số sản phẩm).
+D=1 không khớp: bộ đệm có 0 sản phẩm và 3 ô trống.
+@q os-bank-326:324
+ref=os-lec-ch03:75-97
+why=full đếm số sản phẩm đang có trong bộ đệm: 2.
+B=6 là 4 + 2, vượt quá số ô của bộ đệm.
+C=0 không khớp: bộ đệm có 2 sản phẩm và 2 ô trống.
+D=4 là tổng số ô của bộ đệm.
+@q os-bank-326:325
+ref=os-lec-ch03:75-97
+why=empty đếm số ô trống: 5 - 0 = 5.
+B=0 là giá trị của full (số sản phẩm).
+C=1 không khớp: bộ đệm có 0 sản phẩm và 5 ô trống.
+D=2 không khớp: bộ đệm có 0 sản phẩm và 5 ô trống.
+@q os-bank-326:326
+ref=os-lec-ch03:75-97
+why=full đếm số sản phẩm đang có trong bộ đệm: 5.
+A=11 là 6 + 5, vượt quá số ô của bộ đệm.
+B=1 là giá trị của empty (số ô trống).
+C=6 là tổng số ô của bộ đệm.
