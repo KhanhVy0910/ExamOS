@@ -59,7 +59,7 @@
 .fig .b { font: 600 16px var(--font-mono); } .fig .g { stroke: var(--line); stroke-dasharray: 3 3; } .fig .z { stroke: var(--line); } .fig .w { fill: none; stroke: var(--main); stroke-width: 2.5; stroke-linejoin: round; }
 .fig .cap { font-size: 14px; fill: var(--soft); } .fig .i { font: 400 12px var(--font-mono); fill: var(--faint); } .fig .v { font: 600 15px var(--font-mono); } .fig text.dim { font: 500 15px var(--font-mono); fill: var(--faint); }
 .fig :is(rect,circle,ellipse,polygon).c { fill: var(--panel); stroke: var(--faint); } .fig :is(rect,circle,ellipse,polygon).on { fill: var(--warn-soft); stroke: var(--warn); stroke-width: 2; } .fig :is(rect,circle,ellipse,polygon).ok { fill: var(--ok-soft); stroke: var(--ok); } .fig :is(rect,circle,ellipse,polygon).dim { fill: var(--sunk); stroke: var(--line); }
-.fig .l { fill: none; stroke: var(--soft); stroke-width: 1.8; } .fig .lm { fill: none; stroke: var(--main); stroke-width: 2.6; } .fig .lr { fill: none; stroke: var(--red); stroke-width: 2.2; } .fig .area { fill: var(--main-soft); stroke: var(--main); } .fig .pt { fill: var(--main); } .fig .ptr { fill: var(--red); }
+.fig .l { fill: none; stroke: var(--soft); stroke-width: 1.8; } .fig .lm { fill: none; stroke: var(--main); stroke-width: 2.6; } .fig .lr { fill: none; stroke: var(--red); stroke-width: 2.2; } .fig .area { fill: var(--main-soft); stroke: var(--main); } .fig .pt { fill: var(--main); } .fig .ptr { fill: var(--red); } .fig .halo { paint-order: stroke; stroke: var(--panel); stroke-width: 4px; stroke-linejoin: round; }
 .md.inline-md, .md.inline-md p { display: inline; margin: 0; }
 @keyframes fade { from { opacity: 0; } } @keyframes pop { from { opacity: 0; scale: .97; } }
 /* Lịch bloc: mép răng cưa phía trên */

@@ -42,3 +42,15 @@ export function makeRelated(concepts, formulas) {
     return { cs, fs }
   }
 }
+
+/** Sửa cách hiện đề mà không đụng dữ liệu nguồn: mỗi mục "## <id câu>", dòng tùy chọn "@ẩn tệp1, tệp2" bỏ hình lộ đáp án khỏi đề, phần còn lại (nếu có) thay cho chữ của đề. */
+export function readFixes(file) {
+  const out = new Map(), err = []
+  for (const part of readFileSync(file, 'utf8').replace(/\r/g, '').split(/^(?=## q-)/m)) {
+    const id = /^## (q-\S+)\n/.exec(part)?.[1]; if (!id) continue
+    if (out.has(id)) err.push(`sửa đề trùng ${id}`)
+    let t = part.slice(part.indexOf('\n') + 1).trim(); const m = /^@ẩn (.+)\n?/.exec(t); if (m) t = t.slice(m[0].length).trim()
+    out.set(id, { hide: m ? m[1].split(',').map(x => x.trim()) : [], text: t || null })
+  }
+  return { out, err, mtime: statSync(file).mtimeMs }
+}

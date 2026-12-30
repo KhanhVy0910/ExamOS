@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest'
-import { cells, levels, wave } from '../src/lib/figures'
+import { cells, levels, wave, usecase } from '../src/lib/figures'
 const s = (n: string, b: string) => levels(n, b).map(([a, c]) => `${a}${c}`.replace(/-1/g, 'L').replace(/1/g, 'H')).join(' ')
 test('dạng sóng khớp hình trong đáp án và quiz', () => {
   expect(s('Manchester', '01001110')).toBe('HL LH HL HL LH LH LH HL') // đáp án đề 2 – 20181
@@ -8,3 +8,6 @@ test('dạng sóng khớp hình trong đáp án và quiz', () => {
   expect(s('AMI', '11100011')).toBe('HH LL HH 00 00 00 LL HH')
 })
 test('mảng bỏ tiền tố đánh dấu', () => { const o = cells('i | 0 1\na | *5 _'); expect(o).toContain('class="on"'); expect(o).not.toContain('*5'); expect(wave('01\nManchester')).not.toContain('NaN') })
+const UC = 'hệ thống | Bán hàng\ntrái | Khách\nphải | Ngân hàng\ncột | Đặt hàng\ncột | Thanh toán\nKhách -- Đặt hàng\nĐặt hàng include Thanh toán\nThanh toán -- Ngân hàng'
+test('use case vẽ đủ hình và quan hệ', () => { const o = usecase(UC); expect(o.match(/<ellipse/g)).toHaveLength(2); expect(o).toContain('«include»'); expect(o).not.toContain('NaN') })
+test('use case báo lỗi khi quan hệ nhắc tới tên không có', () => { expect(() => usecase(UC + '\nKhách -- Không có')).toThrow() })

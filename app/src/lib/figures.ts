@@ -44,5 +44,29 @@ export function cells(code: string): string {
   }
   return `<svg viewBox="0 0 ${W} ${y}" width="${W}" height="${y}" role="img" aria-label="${esc(L.filter(x => !x.includes('|')).join('. ') || 'Hình minh hoạ dãy ô')}">${o}</svg>`
 }
-export const figure = (lang: string, code: string) => lang === 'song' ? wave(code) : lang === 'mang' ? cells(code) : lang === 'svg' ? code : null
-figure.langs = ['song', 'mang', 'svg']
+/** Biểu đồ use case. "hệ thống | tên", "trái | tác nhân; …", "phải | …", mỗi dòng "cột | uc; uc" là một cột; các dòng còn lại là quan hệ: "A -- B", "A include B", "A extend B", "A kế thừa B". Ô "_" để trống một chỗ. */
+export function usecase(code: string): string {
+  const L = code.trim().split('\n').map(x => x.trim()).filter(Boolean), get = (k: string) => L.filter(x => x.startsWith(k + ' |')).map(x => x.slice(k.length + 2).split(';').map(y => y.trim()))
+  const cols = get('cột'), left = get('trái')[0] || [], right = get('phải')[0] || [], sys = get('hệ thống')[0]?.[0] || '', rx = 72, ry = 25, cg = 206, ax = 104
+  const n = Math.max(...cols.map(c => c.length), Math.ceil(left.length * 1.35), Math.ceil(right.length * 1.35)), H = 46 + n * 72, bx = left.length ? ax + 18 : 4, bw = cols.length * cg, W = bx + bw + (right.length ? ax + 18 : 4)
+  const P = new Map<string, { x: number; y: number; a?: boolean }>(), put = (v: string[], x: number, a?: boolean) => v.forEach((t, i) => { if (t !== '_') P.set(t, { x, y: 38 + (H - 46) * (i + .5) / v.length, a }) })
+  put(left, ax / 2, true); put(right, W - ax / 2, true); cols.forEach((c, i) => put(c, bx + cg * (i + .5)))
+  const wrap = (t: string, m: number) => t.split(' ').reduce<string[]>((r, w) => { const l = r.at(-1); if (l !== undefined && (l + ' ' + w).length <= m) r[r.length - 1] = l + ' ' + w; else r.push(w); return r }, [])
+  const label = (t: string, x: number, y: number, m: number, mid = true) => wrap(t, m).map((w, i, r) => `<text x="${x}" y="${y + 5 + (mid ? i - (r.length - 1) / 2 : i) * 16}" text-anchor="middle"${mid ? '' : ' class="halo"'}>${esc(w)}</text>`).join('')
+  const edge = (p: { x: number; y: number; a?: boolean }, q: { x: number; y: number }) => { const dx = q.x - p.x, dy = q.y - p.y, k = p.a ? 1 / Math.max(Math.abs(dx) / 22, Math.abs(dy) / 34) : 1 / Math.hypot(dx / rx, dy / ry); return [p.x + dx * k, p.y + dy * k] }
+  let e = ''
+  for (const x of L) {
+    if (x.includes(' |')) continue
+    const m = /^(.+?) (--|include|extend|kế thừa) (.+)$/.exec(x), p = m && P.get(m[1]), q = m && P.get(m[3])
+    if (!m || !p || !q) throw new Error(`Biểu đồ use case: không hiểu dòng "${x}"`)
+    const [x1, y1] = edge(p, q), [x2, y2] = edge(q, p), d = Math.hypot(x2 - x1, y2 - y1), u = (x2 - x1) / d, v = (y2 - y1) / d, f = (a: number) => a.toFixed(1)
+    if (m[2] === '--') e += `<path class="l" d="M${f(x1)} ${f(y1)}L${f(x2)} ${f(y2)}"/>`
+    else if (m[2] === 'kế thừa') e += `<path class="l" d="M${f(x1)} ${f(y1)}L${f(x2 - u * 13)} ${f(y2 - v * 13)}"/><polygon class="c" points="${f(x2)},${f(y2)} ${f(x2 - u * 13 + v * 7)},${f(y2 - v * 13 - u * 7)} ${f(x2 - u * 13 - v * 7)},${f(y2 - v * 13 + u * 7)}"/>`
+    else { const up = Math.abs(u) < .3; e += `<path class="l" stroke-dasharray="5 4" d="M${f(x1)} ${f(y1)}L${f(x2)} ${f(y2)}"/><path class="l" d="M${f(x2 - u * 10 + v * 5)} ${f(y2 - v * 10 - u * 5)}L${f(x2)} ${f(y2)}L${f(x2 - u * 10 - v * 5)} ${f(y2 - v * 10 + u * 5)}"/><text class="i" x="${f((x1 + x2) / 2 + (up ? 6 : 0))}" y="${f((y1 + y2) / 2 + (up ? 4 : -7))}" text-anchor="${up ? 'start' : 'middle'}">«${m[2]}»</text>` }
+  }
+  let o = `<rect class="dim" x="${bx}" y="4" width="${bw}" height="${H - 8}" rx="6"/><text class="cap" x="${bx + bw / 2}" y="24" text-anchor="middle">${esc(sys)}</text>` + e
+  for (const [t, p] of P) o += p.a ? `<circle class="c" cx="${p.x}" cy="${p.y - 25}" r="7"/><path class="l" d="M${p.x} ${p.y - 18}V${p.y}M${p.x - 13} ${p.y - 11}H${p.x + 13}M${p.x - 10} ${p.y + 14}L${p.x} ${p.y}L${p.x + 10} ${p.y + 14}"/>` + label(t, p.x, p.y + 26, 13, false) : `<ellipse class="c" cx="${p.x}" cy="${p.y}" rx="${rx}" ry="${ry}"/>` + label(t, p.x, p.y, 15)
+  return `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Biểu đồ use case ${esc(sys)}">${o}</svg>`
+}
+export const figure = (lang: string, code: string) => lang === 'song' ? wave(code) : lang === 'mang' ? cells(code) : lang === 'uc' ? usecase(code) : lang === 'svg' ? code : null
+figure.langs = ['song', 'mang', 'uc', 'svg']

@@ -2,7 +2,7 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync, statSync, readdirSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { makeRelated, readSolutions, splitSteps } from './solutions.mjs'
+import { makeRelated, readFixes, readSolutions, splitSteps } from './solutions.mjs'
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..'), KB = join(ROOT, '../knowledge-base'), OUT = join(ROOT, '.generated/kb')
 const TYPES = new Set(['mcq', 'multi_select', 'true_false', 'short_answer', 'essay', 'coding_problem'])
 
@@ -10,7 +10,8 @@ export function buildData({ force = false, quiet = false } = {}) {
   const src = join(KB, 'data'), stamp = join(OUT, 'core.json')
   if (!existsSync(src)) throw new Error('Không tìm thấy ' + src)
   const sol = readSolutions(join(ROOT, 'content/loi-giai'))
-  const newest = Math.max(sol.mtime, statSync(fileURLToPath(new URL('./solutions.mjs', import.meta.url))).mtimeMs, statSync(fileURLToPath(import.meta.url)).mtimeMs, ...readdirSync(src).map(f => statSync(join(src, f)).mtimeMs))
+  const fix = readFixes(join(ROOT, 'content/sua-de.md'))
+  const newest = Math.max(sol.mtime, fix.mtime, statSync(fileURLToPath(new URL('./solutions.mjs', import.meta.url))).mtimeMs, statSync(fileURLToPath(import.meta.url)).mtimeMs, ...readdirSync(src).map(f => statSync(join(src, f)).mtimeMs))
   if (!force && existsSync(stamp) && statSync(stamp).mtimeMs > newest) return false
   const J = f => JSON.parse(readFileSync(join(src, f + '.json'), 'utf8'))
   const subjects = J('subjects').filter(s => s.kind === 'course'), chapters = J('chapters'), lessons = J('lessons'), concepts = J('concepts'), formulas = J('formulas'), flashcards = J('flashcards'), questions = J('questions'), exams = J('exams'), assets = J('assets'), sources = J('sources'), schedule = J('schedule')
@@ -31,6 +32,8 @@ export function buildData({ force = false, quiet = false } = {}) {
   for (const e of exams) for (const i of e.question_ids) if (!qid.has(i)) err.push(`${e.id}: thiếu câu ${i}`)
   for (const a of assets) if (!existsSync(join(KB, a.path))) err.push(`${a.id}: thiếu tệp ${a.path}`)
   err.push(...sol.err); for (const i of sol.out.keys()) if (!qid.has(i)) err.push(`lời giải cho câu không tồn tại: ${i}`)
+  const byId = new Map(questions.map(q => [q.id, q])), shown = q => { const h = fix.out.get(q.id)?.hide || []; return [...q.source_images, ...q.diagrams].filter(i => !h.includes(i)) }
+  err.push(...fix.err); for (const [i, x] of fix.out) { const q = byId.get(i); if (!q) err.push(`sửa đề không tồn tại: ${i}`); else for (const h of x.hide) if (![...q.source_images, ...q.diagrams].includes(h)) err.push(`${i}: không có hình ${h} để ẩn`) }
   if (err.length) throw new Error(`Knowledge Base có ${err.length} lỗi:\n` + err.slice(0, 20).join('\n'))
 
   const img = i => { const a = aid.get(i); return { src: '/kb-assets/' + a.path.replace(/^assets\//, ''), caption: a.caption || '' } }
@@ -45,12 +48,12 @@ export function buildData({ force = false, quiet = false } = {}) {
     const f = L => L.filter(x => x.subject_id === s.id), related = makeRelated(f(concepts), f(formulas)), own = q => { const x = sol.out.get(q.id); return x?.pages ? [{ s: q.source_id || q.occurrences?.[0]?.source_id || sources.find(z => z.subject_id === s.id)?.id, p: x.pages }] : null }
     const cById = new Map(f(concepts).map(c => [c.id, c])), fById = new Map(f(formulas).map(c => [c.id, c])), know = q => { const r = related(q); return [...r.cs.map(i => { const c = cById.get(i); return { t: c.term, md: c.definition } }), ...r.fs.map(i => { const c = fById.get(i); return { t: c.name, md: '$$\n' + c.latex + '\n$$' + (c.variables?.length ? '\n\n' + c.variables.map(v => '- ' + v).join('\n') : '') } })] }
     W('q-' + s.id, f(questions).map(q => ({
-      id: q.id, sid: q.subject_id, cid: q.chapter_id, topic: q.topic, type: q.type, no: q.question_number, text: mdImg(q.question_text),
+      id: q.id, sid: q.subject_id, cid: q.chapter_id, topic: q.topic, type: q.type, no: q.question_number, text: mdImg(fix.out.get(q.id)?.text ?? q.question_text),
       options: q.options.map(o => ({ key: o.key, text: o.text, img: o.image_id ? img(o.image_id) : undefined })),
-      answer: q.correct_answer == null ? [] : [].concat(q.correct_answer), answerText: splitSteps(q.correct_answer_text), any: q.accept_any || undefined, status: q.answer_status,
+      answer: q.correct_answer == null ? [] : [].concat(q.correct_answer), answerText: sol.out.has(q.id) && /^(Có hướng dẫn lời giải|Xem hình)/.test(q.correct_answer_text || '') ? null : splitSteps(q.correct_answer_text), any: q.accept_any || undefined, status: q.answer_status === 'not_provided' && !q.options.length && sol.out.has(q.id) && !/^\*\*Đề bị cắt/.test(sol.out.get(q.id).md) ? 'inferred' : q.answer_status,
       why: splitSteps(q.explanation), whyBy: q.explanation_origin, whyNot: q.option_explanations || {}, refs: own(q) || refs(q.lecture_refs), sol: sol.out.get(q.id)?.md, know: s.id === 'tthcm' ? [] : know(q), refNote: q.ref_note, srcWhy: q.source_explanation && q.source_explanation !== q.explanation ? q.source_explanation : null,
       conflict: q.conflict_with_source || undefined, srcAnswer: q.conflict_with_source ? q.source_answer : undefined, note: q.provenance?.notes || null, noteUser: s.data_origin === 'claude-knowledge' || undefined,
-      imgs: [...q.source_images, ...q.diagrams].map(img), alt: (q.alt_answers || []).map(a => a.text ?? String(a)), generated: q.content_origin === 'generated' || undefined,
+      imgs: shown(q).map(img), alt: (q.alt_answers || []).map(a => a.text ?? String(a)), generated: q.content_origin === 'generated' || undefined,
       diff: q.difficulty, practice: q.practice, past: inPast.get(q.id) || 0, seen: (q.occurrences || []).filter(o => srcId.has(o.source_id)).map(o => ({ s: o.source_id, p: o.pages || [], no: o.no })),
     })))
     W('s-' + s.id, {
