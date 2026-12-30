@@ -73,3 +73,5 @@
 .fc .fc-event { border-radius: 6px; cursor: pointer; overflow: hidden; } .fc .fc-event.ghost { opacity: .55; } .fc .fc-daygrid-day-number { padding: .35rem .5rem; } .fc .fc-more-link { color: var(--main); font-weight: 500; }
 .fc .fc-event.note { background: transparent; border: 1px dashed var(--line); } .fc .fc-popover { background: var(--panel); border-radius: 10px; overflow: hidden; z-index: 30; }
 .fc-event.drag-mirror { max-width: 15rem; }
+/* Lời giải viết lại */
+.md.sol h3 { margin-top: 1.6em; padding-top: 1.1em; border-top: 1px solid var(--line); } .md.sol h3:first-child { border: 0; padding-top: 0; margin-top: 0; } .md.sol li { margin: .4em 0; } .md.sol th, .md.sol td { min-width: 6rem; }

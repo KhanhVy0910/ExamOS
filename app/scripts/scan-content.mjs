@@ -18,7 +18,7 @@ function md(id, t) {
 }
 for (const f of readdirSync(KB)) {
   const d = JSON.parse(readFileSync(join(KB, f), 'utf8'))
-  if (f.startsWith('q-')) for (const q of d) { md(q.id, q.text); q.options.forEach(o => { md(q.id + '/' + o.key, o.text); if (o.img) image(q.id, o.img.src) }); for (const x of [q.why, q.answerText, q.srcWhy, q.note, ...q.alt, ...Object.values(q.whyNot)]) md(q.id + '/gt', x); q.imgs.forEach(i => image(q.id, i.src)); if (q.practice) for (const k of ['input_format', 'output_format', 'constraints']) md(q.id + '/' + k, q.practice[k]) }
+  if (f.startsWith('q-')) for (const q of d) { md(q.id, q.text); q.options.forEach(o => { md(q.id + '/' + o.key, o.text); if (o.img) image(q.id, o.img.src) }); for (const k of q.know || []) md(q.id + '/know', k.md); for (const x of [q.sol, q.why, q.answerText, q.srcWhy, q.note, ...q.alt, ...Object.values(q.whyNot)]) md(q.id + '/gt', x); q.imgs.forEach(i => image(q.id, i.src)); if (q.practice) for (const k of ['input_format', 'output_format', 'constraints']) md(q.id + '/' + k, q.practice[k]) }
   if (f.startsWith('s-')) { for (const l of d.lessons) { md(l.id, l.md); l.keyPoints.forEach(k => md(l.id + '/kp', k)) } for (const c of d.cards) { md(c.id, c.front); md(c.id, c.back) } for (const c of d.concepts) md(c.id, c.def); for (const c of d.formulas) { tex(c.id, c.latex, true); c.vars.forEach(v => md(c.id, v)); md(c.id, c.cond); md(c.id, c.ex) } }
 }
 console.log(`Đã quét ${n} đoạn, ${m} công thức. Vấn đề: ${bad.length}`)

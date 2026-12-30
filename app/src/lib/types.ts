@@ -9,6 +9,7 @@ export type Question = {
   answer: string[]; answerText: string | null; any?: boolean; status: AnswerStatus
   why: string | null; whyBy: string | null; whyNot: Record<string, string>; refs: Ref[]; refNote: string | null; srcWhy: string | null
   conflict?: boolean; srcAnswer?: unknown; note: string | null; noteUser?: boolean; imgs: Img[]; alt: string[]; generated?: boolean
+  /** Lời giải ExamOS viết lại */ sol?: string; /** Khái niệm, công thức liên quan */ know?: { t: string; md: string }[]
   diff: Difficulty | null
   practice: { title: string; input_format: string; output_format: string; constraints: string; tests: { test: number; input: string; output: string }[] } | null
   past: number; seen: (Ref & { no: string | number | null })[]
