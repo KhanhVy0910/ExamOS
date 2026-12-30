@@ -128,9 +128,9 @@ int main() {
     ios::sync_with_stdio(false); cin.tie(nullptr);
     int n, m, s;
     cin >> n >> m >> s;
-    vector<vector<pair<int, int>>> g(n + 1);
+    vector<vector<pair<int, long long>>> g(n + 1);
     for (int i = 0; i < m; i++) {
-        int u, v, w; cin >> u >> v >> w;
+        int u, v; long long w; cin >> u >> v >> w;
         g[u].push_back({v, w});
     }
     const long long INF = LLONG_MAX;
@@ -151,6 +151,8 @@ int main() {
 **Độ phức tạp:** O((n + m) log n).
 
 > **Dễ nhầm:** `priority_queue` mặc định lấy **lớn nhất**, phải có `greater<>`. Khoảng cách tới $10^{14}$ nên dùng `long long`. Có cạnh âm thì Dijkstra sai, phải dùng Bellman-Ford.
+
+**Lưu ý về bộ test:** đề ghi $w\le10^9$ nhưng test 5 có cạnh nặng 2.900.000.000, vượt giới hạn `int`. Vì vậy mã đọc trọng số bằng `long long`.
 
 ## q-ttud-lc-ch05a-04
 

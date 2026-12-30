@@ -1,7 +1,7 @@
 // Lời giải viết lại của ExamOS (content/loi-giai/*.md) và kiến thức liên quan của từng câu.
 import { readFileSync, readdirSync, existsSync, statSync } from 'node:fs'
 import { join } from 'node:path'
-/** Tệp gồm các mục "## <id câu>", dòng tùy chọn "@trang 1,2" (trang trong tài liệu gốc của câu), còn lại là Markdown. */
+/** Tệp gồm các mục "## <id câu>", dòng tùy chọn "@trang 1,2" (trang trong tài liệu gốc của câu) hoặc "@như <id câu>", còn lại là Markdown. */
 export function readSolutions(dir) {
   const out = new Map(), err = []
   if (!existsSync(dir)) return { out, err, mtime: 0 }
@@ -12,6 +12,8 @@ export function readSolutions(dir) {
     if (out.has(id)) err.push(`${f}: lời giải trùng ${id}`); if (!md) err.push(`${f}: lời giải trống ${id}`)
     out.set(id, { md, pages })
   }
+  // "@như <id>": bài giống hệt một bài đã giải thì dùng lại lời giải đó, phần viết sau dòng này được nối thêm ở cuối
+  for (const [id, s] of out) { const m = /^@như (\S+)\n?/.exec(s.md); if (!m) continue; const src = out.get(m[1]); if (!src || src.md.startsWith('@như')) { err.push(`${id}: không có lời giải ${m[1]} để dùng lại`); continue } s.md = [src.md, s.md.slice(m[0].length).trim()].filter(Boolean).join('\n\n') }
   return { out, err, mtime: Math.max(statSync(dir).mtimeMs, ...files.map(f => statSync(join(dir, f)).mtimeMs)) }
 }
 /** Tách "1) … 2) …" hoặc "a) … b) …" viết liền thành từng đoạn. Chỉ tách khi đủ từ 2 ý đúng thứ tự, không đụng công thức, mã và bảng. */
