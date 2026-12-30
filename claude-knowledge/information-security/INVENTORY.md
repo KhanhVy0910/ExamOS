@@ -1,6 +1,6 @@
 # Kiểm kê: An toàn thông tin
 
-36 tài liệu (kể cả tệp trong zip), PROCESSED 36, NOT_PROCESSED 0. Tệp trong thư mục gốc chưa có trong bảng: 0.
+45 tài liệu (kể cả tệp trong zip), PROCESSED 45, NOT_PROCESSED 0. Tệp trong thư mục gốc chưa có trong bảng: 0.
 
 | ID | Trạng thái | Trang | Chưa xử lý | Câu hỏi (kể cả câu dùng chung) | Tệp gốc | Ghi chú |
 |---|---|---|---|---|---|---|
@@ -40,7 +40,18 @@
 | `is-exam-gk20242-p3` | PROCESSED | 2 | — | 1 | past-exams/Thi-giữa-kỳ-20242-page-3-of-5-_-SoICT.pdf |  |
 | `is-exam-gk20242-p5` | PROCESSED | 2 | — | 1 | past-exams/Thi-giữa-kỳ-20242-page-5-of-5-_-SoICT.pdf |  |
 | `is-textbook` | PROCESSED | 226 | — | — | textbooks/Giáo trình cơ sở an toàn thông tin - thầy Nguyễn Khanh Văn.pdf |  |
+| `is-exam-ck20211` | PROCESSED | 13 | — | 41 | past-exams/cuối kì/An toàn thông tin - cuối kì 20211.pdf | Bản có kết quả chấm; quiz_ATTT.pdf là bản trùng |
+| `is-exam-ck20212` | PROCESSED | 4 | — | 23 | past-exams/cuối kì/An toàn thông tin - cuối kì 20212.pdf | Kèm đáp án vắn tắt của giảng viên |
+| `is-exam-ck20221` | PROCESSED | 1 | — | 3 | past-exams/cuối kì/An toàn thông tin - cuối kì 20221.pdf | Đề không kèm đáp án |
+| `is-exam-ck20222` | PROCESSED | 9 | — | 25 | past-exams/cuối kì/An toàn thông tin - cuối kì 20222.pdf | Đáp án bút đỏ của người làm bài; exam_20222_cki.pdf là bản trùng |
+| `is-exam-ck20241` | PROCESSED | 36 | — | 33 | past-exams/cuối kì/An toàn thông tin - cuối kì 20241.pdf | Ảnh chụp màn hình thi, đã che cột có thông tin cá nhân; lựa chọn trong ảnh là của người làm bài |
+| `is-exam-thu20211` | PROCESSED | 10 | — | 43 | past-exams/cuối kì/An toàn thông tin - thi thử kì 20211.pdf | Đề thi thử, chưa có đáp án |
+| `is-bank-duc` | PROCESSED | 10 | — | 22 | past-exams/cuối kì/An toàn thông tin - ôn tập thầy Đức.pdf | Câu hỏi ôn tập theo chủ đề, chưa có đáp án |
+| `is-exam-gk20211` | PROCESSED | 1 | — | 3 | past-exams/cuối kì/De-thi_ATTT_2021.pdf | Đề giữa kỳ nằm trong thư mục cuối kì; 3 câu trùng is-exam-gk20221 |
+| `is-note-ontap` | PROCESSED | 1 | — | 16 | past-exams/cuối kì/attt_gki_ontap_TS.docx | Ghi chú ôn giữa kỳ của sinh viên, có thể có lỗi |
 
-## Tệp trùng nội dung (cùng MD5), không xử lý lại
+## Tệp trùng nội dung, không xử lý lại
 
 - past-exams/An-toàn-thông-tin-giữa-kì-20221.pdf = `is-exam-gk20221`
+- past-exams/cuối kì/exam_20222_cki.pdf = `is-exam-ck20222`
+- past-exams/cuối kì/quiz_ATTT.pdf = `is-exam-ck20211`

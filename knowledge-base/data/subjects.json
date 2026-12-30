@@ -43,18 +43,18 @@
   "slug": "information-security",
   "name": "Nhập môn an toàn thông tin",
   "short_name": "An toàn thông tin",
-  "description": "9 chương lý thuyết, 208 câu hỏi từ 36 tài liệu; mọi câu trắc nghiệm có giải thích.",
+  "description": "9 chương lý thuyết, 369 câu hỏi từ 45 tài liệu; mọi câu trắc nghiệm có giải thích.",
   "kind": "course",
-  "source_file_count": 36,
+  "source_file_count": 45,
   "data_origin": "claude-knowledge",
   "chapter_count": 9,
   "lesson_count": 9,
-  "question_count": 208,
+  "question_count": 369,
   "concept_count": 124,
   "formula_count": 39,
   "flashcard_count": 224,
-  "exam_count": 24,
-  "answered_question_count": 205
+  "exam_count": 33,
+  "answered_question_count": 365
  },
  {
   "id": "os",

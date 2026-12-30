@@ -141,7 +141,7 @@
    "answer": [
     "A"
    ],
-   "answer_source": "derived",
+   "answer_source": "graded",
    "origin": "transcribed",
    "occurrences": [
     {
@@ -159,7 +159,7 @@
      "no": "11"
     }
    ],
-   "note": "Phương án trong đề đánh số 1–4. Ý 3 (y = 8 cố định): giả thiết RSA chỉ nói về y ngẫu nhiên nên không suy ra được ý này khó; với e = 3 nó dễ (x = 2). Với e lớn hơn, bài toán được tin là khó nhưng không có chứng minh từ giả thiết RSA."
+   "note": "Phương án trong đề đánh số 1–4. Ý 3 (y = 8 cố định): giả thiết RSA chỉ nói về y ngẫu nhiên nên không suy ra được ý này khó; với e = 3 nó dễ (x = 2). Với e lớn hơn, bài toán được tin là khó nhưng không có chứng minh từ giả thiết RSA. Đáp án khớp với hệ thống chấm của đề cuối kỳ 20211, câu 09."
   },
   {
    "id": "is-exam-gk20192:07",

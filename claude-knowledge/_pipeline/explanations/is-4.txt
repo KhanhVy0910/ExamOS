@@ -1,0 +1,516 @@
+# Đề cuối kỳ và tài liệu ôn tập An toàn thông tin. Sinh bởi is_final/build.py, sửa ở is_final/*.txt
+
+@q is-exam-ck20211:01
+ref=is-lec-b02:21-22
+why=Mật mã khóa đối xứng dùng chung một khóa bí mật cho cả mã hóa và giải mã.
+B=Đây là cách mã hóa của mật mã khóa công khai.
+C=Hai khóa khác nhau là đặc điểm của mật mã khóa bất đối xứng.
+D=Hệ đối xứng không có khóa công khai.
+
+@q is-exam-ck20211:02
+ref=is-lec-b02:22;is-lec-b02:53
+why=Chỉ hai loại hệ mật mã có phép mã hóa và giải mã, nên chỉ chúng che được nội dung thông điệp.
+B=Hàm băm tạo giá trị tóm lược, dùng để kiểm tra toàn vẹn.
+C=Chữ ký số cho tính xác thực, toàn vẹn và chống từ chối; thông điệp vẫn đọc được.
+E=MAC cho tính xác thực và toàn vẹn, không che nội dung.
+
+@q is-exam-ck20211:03
+ref=is-lec-b02:15;is-lec-b02:23
+why=Theo nguyên lý Kerckhoffs, độ an toàn phải dựa vào khóa bí mật; mục tiêu của hệ là giữ kín thông điệp rõ.
+A=Độ ổn định của đường truyền không liên quan đến độ an toàn của hệ mật.
+B=Trái nguyên lý Kerckhoffs: hệ phải an toàn ngay cả khi thuật toán bị biết.
+
+@q is-exam-ck20211:04
+ref=is-lec-b02:35
+why=Khóa k ngẫu nhiên đều và độc lập với x nên x ⊕ k cũng phân bố đều, với mọi x.
+A=Nếu x toàn bit 0 thì y = k, vẫn là dãy ngẫu nhiên.
+C=Ngược lại: y luôn phân bố đều.
+D=XOR với khóa ngẫu nhiên không làm mất tính ngẫu nhiên.
+
+@q is-exam-ck20211:05
+ref=is-lec-b03:70-71
+why=Chỉ người ký có khóa bí mật (khóa riêng), nên chỉ họ tạo được chữ ký; ai cũng kiểm tra được bằng khóa công khai.
+A=Mật khẩu dùng để xác thực danh tính, không dùng để ký.
+C=Khóa phiên do hai bên cùng giữ nên không chứng minh được ai đã ký.
+D=Khóa công khai ai cũng có; nó dùng để kiểm tra chữ ký.
+
+@q is-exam-ck20211:13
+ref=is-lec-b04:19
+why=Y_i = X_i^b = g^(a_i·b). Lũy thừa với 1/a_i (nghịch đảo của a_i mod q) khử a_i, còn lại g^b.
+A=Cho g^(a_i²·b), không phải g^b.
+C=Cho g^(−b), là nghịch đảo của khóa.
+D=Cho g^(−a_i²·b).
+
+@q is-exam-ck20211:23
+ans=C
+ref=is-lec-b03:71
+why=Chữ ký hợp lệ khi σ^e mod n = m. Tính với e = 7, n = 9797 chỉ có 7912^7 mod 9797 = 2600 khớp.
+A=1683^7 mod 9797 = 5581 ≠ 4706.
+B=7102^7 mod 9797 = 1756 ≠ 2015.
+D=1629^7 mod 9797 = 651 ≠ 1894.
+
+@q is-exam-ck20211:24
+ans=B
+ref=is-lec-b03:71
+why=Chữ ký hợp lệ khi σ^e mod n = m. Chỉ có 7103^7 mod 9797 = 2015 khớp.
+A=8502^7 mod 9797 = 7320 ≠ 2600.
+C=1629^7 mod 9797 = 651 ≠ 1894.
+D=1683^7 mod 9797 = 5581 ≠ 4706.
+
+@q is-exam-ck20212:01
+ref=is-lec-b02:41-46;is-textbook:67-69
+why=ECB mã hóa từng khối độc lập; CTR mã hóa các giá trị đếm độc lập. Cả hai đều tính được nhiều khối cùng lúc.
+A=CBC mã hóa tuần tự: mỗi khối cần bản mã của khối trước.
+B=OFB (đề in "OFG") sinh dòng khóa tuần tự nên không song song được.
+C=Trùng nội dung phương án A: CBC mã hóa tuần tự.
+
+@q is-exam-ck20212:02
+ref=is-textbook:42
+why=IC càng lớn khi số bảng thế khác nhau càng ít. Khóa này chỉ có 3 chữ cái khác nhau (a, b, c) nên chỉ dùng 3 bảng thế.
+A=Có 6 chữ cái khác nhau (h, e, l, o, b, i).
+B=Có 5 chữ cái khác nhau (l, o, v, e, y).
+C=Có 6 chữ cái khác nhau.
+D=Có 4 chữ cái khác nhau (m, i, s, p), vẫn nhiều hơn 3.
+
+@q is-exam-ck20212:03
+ref=none|Bài giảng không trình bày mật mã affine.
+why=k phải nguyên tố cùng nhau với 26 để giải mã được: có φ(26) = 12 giá trị. l tùy ý: 26 giá trị. Tổng 12·26 = 312.
+A=260 = 10·26, thiếu hai giá trị k.
+B=300 = 12·25, bỏ sót một giá trị của l.
+D=360 không phải bội của 26 nên không thể là số cặp khóa.
+E=338 = 13·26, tính cả k = 13, nhưng 13 không nguyên tố cùng nhau với 26.
+F=Đáp án đúng đã có trong danh sách.
+
+@q is-exam-ck20212:04
+ref=is-lec-b04:54-57
+why=Số phép kiểm tra bằng độ dài đường đi giữa CA của A và CA của B. Đường dài nhất đi từ lá lên gốc rồi xuống lá khác: khoảng 2·5 = 10 bước, hoặc 9 tùy cách tính bước cuối. Đáp án của giảng viên chấp nhận cả hai.
+A=5 chỉ là quãng đường từ lá lên gốc, chưa tính chiều đi xuống.
+B=Số nút lá không quyết định độ dài chuỗi chứng thực.
+C=Không cần kiểm tra mọi CA trong cây.
+F=Đáp án đã có trong danh sách.
+
+@q is-exam-ck20212:05
+ref=is-lec-b09:23
+why=TCP ra đời khi mạng còn nhỏ và các bên tin nhau, nên không tính đến kẻ tấn công. Bắt tay không kiểm tra danh tính bên gửi SYN, vì vậy có thể giả mạo địa chỉ và gây ngập SYN.
+D=Chữ ký số chỉ là một cách xác thực; thiếu nó không phải nguyên nhân, và ký mỗi gói SYN còn làm máy chủ tốn tài nguyên hơn.
+E=Gói SYN rất nhỏ.
+F=Như D: chứng chỉ số là một công cụ cụ thể, vấn đề gốc là thiếu xác thực.
+
+@q is-exam-ck20212:08
+ref=is-lec-b03:10-17
+why=MAC dùng khóa bí mật nên kẻ tấn công không tạo lại được. CRC-32 chỉ phát hiện lỗi ngẫu nhiên. Mục đích vì thế khác nhau, nhưng cả hai đều dùng để phát hiện dữ liệu bị thay đổi.
+B=CRC-32 không có khóa và là phép tuyến tính, ai cũng tính lại được sau khi sửa dữ liệu.
+C=MAC không liên quan đến quản lý tài nguyên.
+
+@q is-exam-ck20212:09
+ref=is-lec-b09:40-42
+why=Tường lửa đặt ở ranh giới giữa mạng nội bộ và mạng ngoài để kiểm soát lưu lượng qua lại.
+A=Liên kết trong nội bộ không đi qua ranh giới với mạng ngoài.
+B=Chống virus là việc của phần mềm chống mã độc.
+D=Mô hình điều khiển truy cập của hệ điều hành không quyết định việc đặt tường lửa.
+
+@q is-exam-ck20212:10
+ref=is-lec-b09:40-42
+why=Bộ lọc gói xét các thuộc tính ở phần tiêu đề (địa chỉ, cổng, giao thức) để cho qua hoặc chặn.
+B=Tường lửa lọc gói không đọc được nội dung đã mã hóa.
+
+@q is-exam-ck20212:11
+ref=is-lec-b02:58
+why=Phong bì số mã hóa dữ liệu bằng khóa đối xứng, rồi mã hóa chính khóa đó bằng khóa công khai của người nhận.
+A=Thuật toán đối xứng dùng để mã hóa phần dữ liệu; nếu dùng cho khóa thì hai bên lại phải có sẵn một khóa chung.
+
+@q is-exam-ck20212:12
+ref=is-textbook:175-176
+why=VPN tạo đường hầm được mã hóa và xác thực giữa các điểm trên nền mạng công cộng.
+A=Đây là chức năng của tường lửa.
+
+@q is-exam-ck20212:13
+ref=none|Bài giảng không trình bày giao thức SET.
+why=SET (Secure Electronic Transaction) được thiết kế riêng cho thanh toán bằng thẻ qua mạng.
+A=S/MIME bảo vệ thư điện tử.
+C=IPsec bảo vệ gói tin ở tầng mạng.
+D=TLS bảo vệ kênh truyền nói chung, không riêng cho giao dịch thẻ.
+
+@q is-exam-ck20212:14
+ref=is-lec-b04:49-50
+why=CRL cho biết chứng thư đã bị thu hồi trước hạn hay chưa.
+A=Không cho biết trạng thái của một chứng thư cụ thể.
+B=Chính sách chứng thư quy định cách cấp và dùng, không cho biết chứng thư còn hiệu lực hay không.
+D=Tên miền hết hạn không phải cơ chế kiểm tra chứng thư.
+
+@q is-exam-ck20212:15
+ref=is-lec-b04:54-55
+why=Trong mô hình phân cấp, mỗi CA chứng thực cho các CA cấp dưới của nó.
+A=Chứng thực chéo là giữa các CA ngang hàng.
+C=CA bắc cầu nối các hệ thống PKI độc lập.
+D=Mô hình liên kết là giữa các tổ chức khác nhau, không phải quan hệ cấp trên và cấp dưới.
+
+@q is-exam-ck20212:16
+ref=is-lec-b02:52-54
+why=ElGamal là hệ mật mã khóa công khai, dựa trên bài toán logarit rời rạc.
+A=DES là mã khối đối xứng.
+C=RC5 là mã khối đối xứng.
+D=IDEA là mã khối đối xứng.
+
+@q is-exam-ck20212:17
+ref=is-lec-b06:10
+why=Không đọc lên và không ghi xuống để thông tin mật không chảy xuống mức thấp hơn.
+B=Đây là hai luật của mô hình Biba, bảo vệ tính toàn vẹn.
+C=Đây chính là hai hành vi mà mô hình cấm.
+
+@q is-exam-ck20212:18
+ref=is-textbook:65;is-lec-b02:39
+why=DES gồm 16 vòng Feistel: mỗi vòng biến đổi một nửa khối rồi đổi chỗ hai nửa.
+B=DES là mã khối 64 bit.
+C=SQUARE là tiền thân của AES (Rijndael).
+
+@q is-exam-ck20212:19
+ref=is-lec-b06:14;is-textbook:148
+why=Vai trò phản ánh trực tiếp công việc trong tổ chức; mỗi vai trò chỉ được gán các quyền cần thiết.
+B=RBAC là mô hình riêng, không phải bản thừa kế từ DAC và MAC.
+C=RBAC1 và RBAC2 cùng mở rộng trực tiếp từ RBAC0, còn RBAC3 kết hợp cả hai; đây không phải chuỗi nối tiếp theo thời gian.
+
+@q is-exam-ck20212:20
+ref=is-lec-b02:17-18;is-textbook:31-32
+why=RSA dựa trên một bài toán được tin là khó (phân tích thừa số, căn bậc e) nên có thể xếp vào an toàn chứng minh được theo nghĩa quy về bài toán khó, hoặc an toàn thực tiễn vì chưa ai phá được với khóa đủ dài. Đáp án của giảng viên chấp nhận cả hai.
+A=Kẻ tấn công có đủ năng lực tính toán sẽ phân tích được n, nên RSA không an toàn vô điều kiện.
+
+@q is-exam-ck20222:02
+ref=is-lec-b03:10;is-lec-b03:17
+why=MAC dùng đúng khóa chung sẵn có để tạo và kiểm tra mã xác thực; kẻ tấn công không có khóa nên không sửa được thông điệp.
+B=Hàm băm không có khóa: kẻ tấn công sửa thông điệp rồi tính lại giá trị băm.
+C=Mã hóa giữ bí mật, không bảo đảm toàn vẹn.
+D=Mã hóa khóa công khai cũng chỉ giữ bí mật; ai cũng tạo được bản mã mới.
+E=Mã khối là khối xây dựng, tự nó không xác thực thông điệp.
+F=Chữ ký số cũng bảo đảm toàn vẹn nhưng chậm hơn và cần cặp khóa, không tận dụng khóa chung đã có.
+
+@q is-exam-ck20222:04
+ref=none|Bài giảng không trình bày việc kết hợp nén với mã hóa.
+why=Nén dựa vào quy luật lặp trong bản rõ. Bản mã trông như ngẫu nhiên nên nén sau khi mã hóa gần như không giảm được dung lượng.
+B=Bản mã không còn quy luật để nén.
+C=Nén bản rõ trước khi mã hóa vẫn có tác dụng.
+D=Mã hóa trước rồi nén thì không nén được.
+
+@q is-exam-ck20222:07
+ref=is-lec-b02:52-54
+why=Mỗi người dùng có một cặp khóa khác nhau: khóa công khai để người khác mã hóa, khóa bí mật để mình giải mã.
+A=Đây là đặc điểm của mật mã khóa đối xứng.
+C=Nếu giải mã bằng khóa công khai thì ai cũng đọc được; thao tác với khóa bí mật trước là ký, không phải mã hóa.
+
+@q is-exam-ck20222:09
+ref=is-lec-b02:55
+why=Khi N = p nguyên tố thì φ(N) = p − 1, ai cũng tính được. Vì vậy d = e⁻¹ mod (p − 1) tìm được ngay bằng thuật toán Euclid mở rộng.
+A=−e không phải nghịch đảo của e.
+B=e² không phải nghịch đảo của e.
+C=Số mũ phải lấy theo modulo φ(N) = p − 1, không phải p.
+
+@q is-exam-ck20222:10
+ref=is-lec-b04:19
+why=A chính là bài toán logarit rời rạc. E tương đương với A: nếu tìm được x thì x + 1 là logarit của y.
+B=Dễ: lũy thừa nhanh rồi nhân với g.
+C=Dễ: chỉ cần lũy thừa nhanh.
+D=Dễ: tự chọn x rồi tính y.
+
+@q is-exam-ck20222:13
+ref=is-lec-b03:71
+why=Chữ ký hợp lệ khi σ^e mod n = m: 7496^7 mod 9797 = 2601.
+B=8667^7 mod 9797 = 1895 ≠ 1894.
+C=4976^7 mod 9797 = 2171 ≠ 4707.
+D=8159^7 mod 9797 = 1035 ≠ 2016.
+
+@q is-exam-ck20222:14
+ref=is-lec-b04:19
+why=Alice: B^a = (g^(1/b))^a = g^(a/b). Bob: A^(1/b) = (g^a)^(1/b) = g^(a/b). Hai giá trị bằng nhau.
+B=B^a = g^(a/b) còn A^b = g^(ab), không bằng nhau.
+C=Alice không biết b và Bob không biết a nên không tính được.
+D=B^(1/a) = g^(1/(ab)), khác A^b = g^(ab).
+
+@q is-exam-ck20222:19
+ref=none|Bài giảng không trình bày hệ mật mã ElGamal.
+why=c0·c2 = g^(r+r') và c1·c3 = m0·m1·h^(r+r'), đúng dạng một bản mã của m0·m1 với số ngẫu nhiên r + r'.
+A=Ghép chéo thành phần g^r với thành phần chứa thông điệp nên không giải mã ra m0·m1.
+C=Vừa ghép chéo vừa chia, không cho đúng dạng bản mã.
+D=Nhóm G chỉ có phép nhân; phép cộng không giữ cấu trúc này.
+
+@q is-exam-ck20222:22
+ans=D
+ref=is-lec-b03:18
+why=Theo sơ đồ trong đề: giải mã tag của m một lần để có đầu vào của lần mã hóa cuối, đảo bit cuối, rồi mã hóa lại một lần. Tổng cộng 2 lần gọi AES.
+A=4 là đáp án khi CBC-MAC có thêm bước mã hóa cuối bằng khóa thứ hai: hai lần giải mã, hai lần mã hóa. Sơ đồ trong đề không có bước này.
+B=Không cần đến 5 lần gọi.
+C=Không phải tính lại từ đầu, vì chỉ khối cuối thay đổi.
+
+@q is-exam-ck20222:23
+ref=is-lec-b03:12
+why=MAC chỉ tính trên nội dung, không gồm tên file. Đổi chỗ hai file kèm tag của chúng thì mỗi cặp nội dung và tag vẫn hợp lệ.
+B=Tag được tạo bằng khóa khác nên kiểm tra sẽ thất bại.
+C=Nội dung ghép là thông điệp mới, kẻ tấn công không tạo được tag cho nó.
+D=Nội dung thay đổi nên tag cũ không còn hợp lệ.
+
+@q is-exam-ck20241:02
+ans=A,B
+ref=is-lec-b02:55;is-lec-b02:57
+why=RSA an toàn khi không ai phân tích được n = p·q, và điều đó đòi hỏi p, q đủ lớn, gần cùng kích thước.
+C=Đây là cách tính d khi đã biết φ(n). Nó giúp tạo khóa dễ dàng, không phải lý do RSA an toàn.
+
+@q is-exam-ck20241:03
+ans=D
+ref=is-lec-b02:52-54
+why=Phát biểu sai là D: khóa riêng chỉ chủ sở hữu giữ, không chia sẻ với bất kỳ ai, kể cả bên đang trao đổi.
+A=Phát biểu này đúng: đó là điều kiện để công bố khóa công khai mà vẫn an toàn.
+B=Phát biểu này đúng: chỉ người có khóa riêng mới giải mã được.
+C=Phát biểu này đúng: hai khóa trong cặp có vai trò ngược nhau.
+
+@q is-exam-ck20241:04
+ref=is-lec-b05:20-21
+why=Hai lớp buộc kẻ tấn công lấy được cả hai yếu tố. OTP chỉ dùng cho một phiên nên lộ ra cũng không dùng lại được.
+B=OTP thường chỉ có 6 chữ số, dễ đoán hơn một mật khẩu dài; nó an toàn nhờ thời hạn ngắn.
+D=Cách lưu giá trị đối chứng không phải lý do OTP tăng độ an toàn.
+
+@q is-exam-ck20241:05
+ref=is-lec-b05:18-19
+why=Đây là dấu hiệu của lừa đảo giả mạo. Kiểm tra người gửi, đường dẫn và xác minh qua kênh khác đều cần thiết.
+A=Nên làm nhưng chưa đủ.
+B=Nên làm, nhưng địa chỉ gửi có thể bị giả mạo.
+C=Nên làm nhưng chưa đủ nếu chỉ dựa vào đường dẫn.
+
+@q is-exam-ck20241:06
+ref=is-lec-b02:41-46
+why=Khi khóa và IV cố định, cả ba chế độ đều là hàm xác định: cùng bản rõ luôn cho cùng bản mã.
+A=ECB không dùng IV nên luôn cho cùng bản mã.
+B=CBC chỉ cho bản mã khác nhau khi IV thay đổi.
+C=CTR lặp IV còn nguy hiểm hơn vì lặp cả dòng khóa.
+
+@q is-exam-ck20241:08
+ref=is-lec-b03:27-28;is-lec-b02:45
+why=Các phương pháp này chỉ giữ bí mật. Muốn có toàn vẹn phải dùng thêm MAC hoặc mã hóa có xác thực (ví dụ GCM).
+A=Đảo một bit của bản mã sẽ đảo đúng bit đó của bản rõ mà không bị phát hiện.
+B=Có thể đổi chỗ, xóa hoặc lặp khối mà vẫn giải mã được.
+C=Sửa IV hoặc khối bản mã làm thay đổi bản rõ mà không có cơ chế phát hiện.
+D=Giống one-time-pad: đảo bit bản mã là đảo bit bản rõ.
+
+@q is-exam-ck20241:09
+ref=is-lec-b06:14
+why=Vai trò là tập quyền gắn với công việc; phiên là một lần người dùng kích hoạt một số vai trò của mình. Đây là hai khái niệm khác nhau.
+B=Mệnh đề này đúng: quyền của phiên là hợp các quyền của những vai trò đang kích hoạt.
+C=Mệnh đề này đúng: nhiều phiên có thể cùng kích hoạt một vai trò.
+D=Mệnh đề này đúng: trong một phiên có thể dùng đồng thời nhiều vai trò.
+
+@q is-exam-ck20241:10
+ref=is-lec-b05:5-6;is-lec-b05:12
+why=Mật khẩu dài và nhiều loại ký tự làm tăng số khả năng phải thử; khóa tài khoản làm chậm tốc độ thử.
+A=Đúng nhưng chưa đủ, hai cách còn lại cũng có tác dụng.
+B=Đúng nhưng chưa đủ.
+C=Đúng nhưng chưa đủ.
+
+@q is-exam-ck20241:11
+ans=A
+ref=is-lec-b03:10;is-lec-b03:17
+why=Chỉ có hai người, dễ chia sẻ một khóa bí mật. MAC bảo đảm toàn vẹn và tính nhanh hơn chữ ký số nhiều lần.
+B=Ai trong công ty cũng có khóa nên đều giả mạo được thông điệp.
+C=Mã hóa giữ bí mật, không bảo đảm toàn vẹn.
+D=Vẫn bảo đảm toàn vẹn nhưng chậm hơn; chữ ký số cần thiết khi nhiều người phải kiểm tra hoặc cần chống từ chối.
+
+@q is-exam-ck20241:12
+ref=is-lec-b06:10-11
+why=Người dùng đọc được khi mức của họ cao hơn hoặc bằng mức của dữ liệu (no read up). Top Secret và Secret đều thỏa mãn với file mức Secret.
+A=Alice ở mức Confidential, thấp hơn Secret.
+C=Charlie ở mức Confidential, thấp hơn Secret.
+
+@q is-exam-ck20241:14
+ans=D
+ref=is-lec-b03:57-59
+why=Tấn công ngày sinh cần khoảng 2^(n/2) bước. Muốn chịu được 2^192 bước thì n phải ít nhất 384 bit.
+A=MD5 có 128 bit nên chỉ cần 2^64 bước; thực tế đã bị phá.
+B=SHA-1 có 160 bit nên chỉ cần 2^80 bước; đã có đụng độ.
+C=192 bit chỉ chịu được 2^96 bước.
+
+@q is-exam-ck20241:15
+ref=is-lec-b02:53-54
+why=Bản tin mã hóa bằng khóa công khai của Bob chỉ giải mã được bằng khóa riêng tương ứng của Bob.
+A=Không cùng cặp với khóa đã dùng để mã hóa.
+C=Khóa công khai chỉ dùng để mã hóa, không giải mã được.
+D=Không cùng cặp với khóa đã dùng để mã hóa.
+
+@q is-exam-ck20241:16
+ans=A,C,D
+ref=is-lec-b04:45-48
+why=Chứng chỉ gắn danh tính với khóa công khai, được CA ký và chỉ có hiệu lực trong khoảng thời gian ghi trong trường Validity.
+B=Chữ ký trên chứng chỉ là của CA phát hành, không phải của chủ thể.
+E=Sửa bất kỳ thông tin nào cũng làm chữ ký của CA không còn hợp lệ.
+
+@q is-exam-ck20241:17
+ref=is-lec-b02:55
+why=p và q phải là số nguyên tố. 21 = 3·7 và 39 = 3·13 là hợp số.
+B=11 là số nguyên tố.
+C=19 là số nguyên tố.
+
+@q is-exam-ck20241:18
+ref=is-lec-b03:74
+why=Dữ liệu bị sửa thì kiểm tra chữ ký sẽ thất bại. Chữ ký số còn cho tính xác thực và chống từ chối.
+A=Dữ liệu được ký vẫn đọc được.
+B=Chữ ký số không giúp dữ liệu luôn truy cập được.
+D=Phương án C đúng.
+
+@q is-exam-ck20241:20
+ref=is-lec-b02:39-40
+why=AES có khóa 128, 192 hoặc 256 bit, khối 128 bit và chưa có tấn công thực tế nào phá được.
+A=3DES chỉ có độ an toàn hiệu dụng khoảng 112 bit và khối 64 bit, đã bị khuyến cáo ngừng dùng.
+C=DES có khóa 56 bit, vét cạn được.
+D=Kích thước khóa và khối của chúng khác nhau.
+
+@q is-exam-ck20241:21
+ref=is-lec-b03:39
+why=Kháng xung đột nghĩa là khó tìm hai bản tin khác nhau có cùng giá trị băm.
+B=Một chiều là khó tìm bản tin từ một giá trị băm cho trước.
+C=Tất định là cùng đầu vào luôn cho cùng đầu ra.
+D=Không phải tính chất được mô tả.
+
+@q is-exam-ck20241:22
+ans=C
+ref=is-lec-b02:52;is-lec-b02:39-40
+why=RSA là mật mã khóa công khai; ba phương pháp còn lại là mã khối khóa đối xứng.
+A=AES là mã khối khóa đối xứng, cùng nhóm với DES và 3DES.
+B=3DES là mã khối khóa đối xứng.
+D=DES là mã khối khóa đối xứng.
+
+@q is-exam-ck20241:23
+ans=A
+ref=is-lec-b02:55
+why=Φ(21) = 2·6 = 12. Φ(12) = Φ(4)·Φ(3) = 2·2 = 4.
+B=Φ(105) = 2·4·6 = 48 đúng, nhưng Φ(21) = 12, không phải 16.
+C=Φ(36) = 12 đúng, nhưng Φ(12) = 4, không phải 6.
+D=Φ(p²q²) = p(p−1)·q(q−1), không phải (p−1)²(q−1)².
+
+@q is-exam-ck20241:24
+ref=is-lec-b06:6
+why=Danh sách gắn với tài nguyên (phòng thi) và liệt kê những ai được vào, đúng dạng ACL.
+A=Ma trận gồm mọi chủ thể và mọi tài nguyên; ở đây chỉ có một phòng thi.
+B=Danh sách năng lực gắn với người dùng, giống như vé mà họ mang theo.
+
+@q is-exam-ck20241:25
+ref=is-lec-b04:19-20
+why=Hai bên tạo ra một giá trị bí mật chung qua kênh công khai, rồi dùng làm khóa cho mật mã đối xứng.
+A=Khóa nhóm (p, g) là công khai.
+B=Kết quả là khóa bí mật chung, không phải khóa công khai.
+D=Diffie-Hellman dựa trên bài toán logarit rời rạc, không dùng RSA.
+
+@q is-exam-ck20241:26
+ref=is-lec-b03:39
+why=XOR không bảo đảm kháng xung đột: nếu H' = H thì H''(x) = 0 với mọi x.
+A=Đụng độ của H'' là đụng độ của cả H và H', nên vẫn kháng xung đột.
+B=Phần 0...0 cố định nên đụng độ của H'' là đụng độ của H.
+D=Đụng độ của H'' cho đụng độ của H' hoặc của H.
+
+@q is-exam-ck20241:28
+ref=is-lec-b02:39
+why=DES là mã khối 64 bit, dùng chung một khóa 56 bit và đã bị vét cạn được.
+A=DES là mã khối.
+B=DES là mật mã đối xứng nên dùng chung khóa.
+C=Khóa 56 bit quá ngắn so với năng lực tính toán hiện nay.
+
+@q is-exam-ck20241:29
+ans=A
+ref=is-lec-b02:58
+why=Mật mã khóa công khai chậm hơn nhiều so với mật mã đối xứng, không kịp cho luồng video. Thực tế dùng khóa công khai để trao đổi khóa phiên rồi mã hóa video bằng khóa đối xứng.
+B=Trao đổi khóa chỉ làm một lần lúc bắt đầu, không phải trở ngại chính.
+C=Độ an toàn phụ thuộc vào kích thước khóa và cách dùng, không phải lý do ở đây.
+D=Mật mã khóa công khai còn dùng để mã hóa và trao đổi khóa.
+
+@q is-exam-ck20241:30
+ans=A
+ref=is-lec-b05:15;is-lec-b03:10
+why=Người dùng tính tag trên giá trị thách thức bằng khóa k; tag đúng chứng tỏ họ biết k.
+B=Khóa k dùng lâu dài; thứ thay đổi mỗi lần là giá trị thách thức.
+C=Khóa k được giữ bí mật ở cả hai bên, không công khai.
+D=MAC không mã hóa thông điệp.
+
+@q is-exam-ck20241:31
+ref=is-lec-b02:35
+why=XOR từng bit của m và k: 0011 ⊕ 0000 = 0011, 0110 ⊕ 1111 = 1001, 1100 ⊕ 0011 = 1111, 0111 ⊕ 1100 = 1011.
+A=Đây là phép đảo bit của m, không dùng khóa.
+C=Đây là phép AND của m và k.
+D=Đây là phép OR của m và k.
+
+@q is-exam-ck20241:32
+ref=is-lec-b05:9-10
+why=Salt buộc kẻ tấn công dò riêng từng tài khoản. Secret (pepper) giữ kín nên lộ cơ sở dữ liệu cũng chưa đủ để dò mật khẩu.
+A=Có salt nhưng thiếu giá trị bí mật: lộ cơ sở dữ liệu thì vẫn dò được từng mật khẩu.
+B=Không có salt, và SHA-1 đã lỗi thời.
+D=Không có salt nên dùng được bảng tính sẵn cho mọi tài khoản.
+
+@q is-exam-thu20211:09
+ref=is-lec-b03:71
+why=Chữ ký hợp lệ khi σ³ mod 9797 = m: 1629³ ≡ 1894 và 8502³ ≡ 2600.
+A=1695³ mod 9797 = 2179 ≠ 2015.
+B=1683³ mod 9797 = 5742 ≠ 4706.
+
+@q is-exam-thu20211:17
+ref=is-lec-b03:71
+why=Chữ ký hợp lệ khi σ³ mod 9797 = m: 1874³ ≡ 3310 và 1873³ ≡ 5078.
+B=1871³ mod 9797 = 3134 ≠ 3964.
+C=1870³ mod 9797 = 9207 ≠ 9067.
+
+@q is-exam-thu20211:20
+ref=is-lec-b03:71
+why=Chữ ký hợp lệ khi σ³ mod 9797 = m: 1868³ ≡ 6022 và 1867³ ≡ 6549.
+A=1869³ mod 9797 = 6906 ≠ 6006.
+B=1872³ mod 9797 = 8287 ≠ 8987.
+
+@q is-exam-thu20211:27
+ref=is-lec-b03:71
+why=Chữ ký hợp lệ khi σ³ mod 9797 = m: 1866³ ≡ 8481 và 1672³ ≡ 8966.
+C=1898³ mod 9797 = 7101 ≠ 6022.
+D=1967³ mod 9797 = 2320 ≠ 6549.
+
+@q is-exam-thu20211:28
+ref=is-lec-b03:71
+why=Chữ ký hợp lệ khi σ³ mod 9797 = m: 1871³ ≡ 3134 và 1870³ ≡ 9207.
+A=1274³ mod 9797 = 4816 ≠ 3310.
+B=1973³ mod 9797 = 5964 ≠ 5078.
+
+@q is-exam-thu20211:31
+ref=is-lec-b03:71
+why=Chữ ký hợp lệ khi σ³ mod 9797 = m: 1673³ ≡ 4706 và 1865³ ≡ 2015.
+B=1629³ mod 9797 = 1894 ≠ 1829.
+C=8502³ mod 9797 = 2600 ≠ 2630.
+
+@q is-exam-thu20211:38
+ref=is-lec-b03:71
+why=Chữ ký hợp lệ khi σ³ mod 9797 = m: 1872³ ≡ 8287 và 1869³ ≡ 6906.
+C=1871³ mod 9797 = 3134 ≠ 3934.
+D=1870³ mod 9797 = 9207 ≠ 9007.
+
+@q is-exam-thu20211:44
+ref=is-lec-b02:55
+why=Hàm Euler có tính nhân với các thừa số nguyên tố cùng nhau, và φ(p) = p − 1 với p nguyên tố.
+B=Bỏ sót thừa số ứng với r.
+C=φ(r) = r − 1, không phải r + 1.
+D=φ(r) = r − 1, không phải r.
+
+@q is-bank-duc:1.3
+ref=is-lec-b03:38
+why=Hàm băm là hàm công khai, không có khóa, nên ai có đầu vào cũng tính được. Độ dài đầu ra cố định với mọi độ dài đầu vào.
+B=Chỉ đầu vào có độ dài thay đổi.
+D=Kẻ tấn công biết đầu vào thì tính được; điều khó là đi ngược từ giá trị băm.
+
+@q is-bank-duc:1.4
+ref=is-lec-b03:70-71
+why=Người ký dùng khóa bí mật của mình trên giá trị băm; người khác kiểm tra bằng khóa công khai tương ứng.
+A=Khóa công khai dùng để kiểm tra chữ ký.
+B=Mật khẩu không dùng trong sơ đồ chữ ký số.
+D=Khóa phiên là khóa đối xứng dùng chung, không chứng minh được ai đã ký.
+
+@q is-bank-duc:4.1
+ref=none|Bài giảng không trình bày nhóm cyclic; phần Diffie-Hellman (is-lec-b04 trang 19) chỉ dùng phần tử sinh.
+why=Phần tử sinh phải có cấp 12. 2^6 ≡ 12 và 2^4 ≡ 3, 7^6 ≡ 12 và 7^4 ≡ 9, đều khác 1 nên 2 và 7 có cấp 12.
+B=9^3 = 729 ≡ 1 nên 9 chỉ có cấp 3.
+C=3^3 = 27 ≡ 1 nên 3 chỉ có cấp 3.
+E=5^4 = 625 ≡ 1 nên 5 chỉ có cấp 4.
+
+@q is-bank-duc:9.1
+ref=is-lec-b03:14-16
+why=Với A, B, C, ai giả mạo được MAC mới thì cũng giả mạo được MAC gốc. A: từ tag 127 bit, đoán thêm một bit là có tag gốc. B: tag cho m chính là tag gốc của m ∥ m, và m khác nhau thì m ∥ m khác nhau. C: phải giả mạo được cả hai tag.
+D=Bit cuối của m bị bỏ qua: tag của m cũng hợp lệ cho thông điệp chỉ khác m ở bit cuối.
+E=Xin tag của m rồi dùng cho m ⊕ 1^n là một giả mạo hợp lệ.
+F=Mọi tag đều được chấp nhận cho thông điệp 0^n.

@@ -8,7 +8,7 @@ Sinh tự động bởi `_pipeline/build_progress.py`, 2026-12-30.
 |---|---|---|---|---|---|---|---|
 | Kỹ thuật truyền thông | 504 | 313 | 313 | 303 | 10 | 1 | 2 |
 | Mạng máy tính | 899 | 650 | 650 | 585 | 65 | 43 | 30 |
-| An toàn thông tin | 208 | 147 | 147 | 140 | 7 | 8 | 0 |
+| An toàn thông tin | 369 | 222 | 222 | 210 | 12 | 20 | 0 |
 | Hệ điều hành | 1269 | 1157 | 1157 | 1152 | 5 | 31 | 35 |
 
 - Giải thích do Claude viết (`origin: claude`), tách khỏi nội dung trích từ tài liệu; đáp án gốc trong `questions/` giữ nguyên.

@@ -1590,5 +1590,83 @@
   "source": "operating-systems/past-exams/drive-download-20261229T133743Z-1-001.zip!/OS-ôn-tập-tự-luận.pdf",
   "md5": "30c808908d935ea8ce4fb0cf1ce80562",
   "local": "C:/Users/trieu/AppData/Local/Temp/claude/9519414f725d5b3e/e5eace8c-2f46-4d2b-9d9e-8c57ebc5cd55/scratchpad/zip-exam/OS-ôn-tập-tự-luận.pdf"
+ },
+ {
+  "id": "is-exam-ck20211",
+  "subject": "information-security",
+  "kind": "exam",
+  "source": "information-security/past-exams/cuối kì/An toàn thông tin - cuối kì 20211.pdf",
+  "md5": "b903cd01a25e4df1df59b26ee334bd0b",
+  "local": "E:/ExamOS/input-materials/information-security/past-exams/cuối kì/An toàn thông tin - cuối kì 20211.pdf",
+  "duplicates": [
+   "information-security/past-exams/cuối kì/quiz_ATTT.pdf"
+  ]
+ },
+ {
+  "id": "is-exam-ck20212",
+  "subject": "information-security",
+  "kind": "exam",
+  "source": "information-security/past-exams/cuối kì/An toàn thông tin - cuối kì 20212.pdf",
+  "md5": "74cd7b54d7040dc63e80593e113c2748",
+  "local": "E:/ExamOS/input-materials/information-security/past-exams/cuối kì/An toàn thông tin - cuối kì 20212.pdf"
+ },
+ {
+  "id": "is-exam-ck20221",
+  "subject": "information-security",
+  "kind": "exam",
+  "source": "information-security/past-exams/cuối kì/An toàn thông tin - cuối kì 20221.pdf",
+  "md5": "3fde9173129000fa1c2c5f7a933ce3c7",
+  "local": "E:/ExamOS/input-materials/information-security/past-exams/cuối kì/An toàn thông tin - cuối kì 20221.pdf"
+ },
+ {
+  "id": "is-exam-ck20222",
+  "subject": "information-security",
+  "kind": "exam",
+  "source": "information-security/past-exams/cuối kì/An toàn thông tin - cuối kì 20222.pdf",
+  "md5": "764a17f8220672b3f32ccba531214974",
+  "local": "E:/ExamOS/input-materials/information-security/past-exams/cuối kì/An toàn thông tin - cuối kì 20222.pdf",
+  "duplicates": [
+   "information-security/past-exams/cuối kì/exam_20222_cki.pdf"
+  ]
+ },
+ {
+  "id": "is-exam-ck20241",
+  "subject": "information-security",
+  "kind": "exam",
+  "source": "information-security/past-exams/cuối kì/An toàn thông tin - cuối kì 20241.pdf",
+  "md5": "7ca6e32c2de0723a8c37208ddfb0f96a",
+  "local": "E:/ExamOS/input-materials/information-security/past-exams/cuối kì/An toàn thông tin - cuối kì 20241.pdf"
+ },
+ {
+  "id": "is-exam-thu20211",
+  "subject": "information-security",
+  "kind": "exam",
+  "source": "information-security/past-exams/cuối kì/An toàn thông tin - thi thử kì 20211.pdf",
+  "md5": "301c921b652f34660e1ec447c896d53a",
+  "local": "E:/ExamOS/input-materials/information-security/past-exams/cuối kì/An toàn thông tin - thi thử kì 20211.pdf"
+ },
+ {
+  "id": "is-bank-duc",
+  "subject": "information-security",
+  "kind": "question-bank",
+  "source": "information-security/past-exams/cuối kì/An toàn thông tin - ôn tập thầy Đức.pdf",
+  "md5": "6e621684f189e0a362f9e8dbccf3b50d",
+  "local": "E:/ExamOS/input-materials/information-security/past-exams/cuối kì/An toàn thông tin - ôn tập thầy Đức.pdf"
+ },
+ {
+  "id": "is-exam-gk20211",
+  "subject": "information-security",
+  "kind": "exam",
+  "source": "information-security/past-exams/cuối kì/De-thi_ATTT_2021.pdf",
+  "md5": "1684e2d33d3395b29c9fad4e6fe73e10",
+  "local": "E:/ExamOS/input-materials/information-security/past-exams/cuối kì/De-thi_ATTT_2021.pdf"
+ },
+ {
+  "id": "is-note-ontap",
+  "subject": "information-security",
+  "kind": "notes",
+  "source": "information-security/past-exams/cuối kì/attt_gki_ontap_TS.docx",
+  "md5": "09199c39daaf02dfdb73d34145e3a56b",
+  "local": "E:/ExamOS/input-materials/information-security/past-exams/cuối kì/attt_gki_ontap_TS.docx"
  }
 ]

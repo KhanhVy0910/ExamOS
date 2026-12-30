@@ -1936,6 +1936,17 @@
   "replaces_or_illustrates": []
  },
  {
+  "id": "img-is-is-exam-ck20222-p0008",
+  "subject_id": "is",
+  "kind": "source_figure",
+  "origin": "source_original",
+  "path": "assets/is/is-exam-ck20222/p0008.webp",
+  "mime_type": "image/webp",
+  "caption": "",
+  "repo_source": "claude-knowledge/information-security/assets/is-exam-ck20222/p0008.webp",
+  "replaces_or_illustrates": []
+ },
+ {
   "id": "img-is-questions-is-exam-gk20212_02b-1",
   "subject_id": "is",
   "kind": "source_figure",

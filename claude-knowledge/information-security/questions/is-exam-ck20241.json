@@ -1,0 +1,1177 @@
+{
+ "doc": "is-exam-ck20241",
+ "source": "information-security/past-exams/cuối kì/An toàn thông tin - cuối kì 20241.pdf",
+ "questions": [
+  {
+   "id": "is-exam-ck20241:02",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa công khai",
+   "type": "multiple",
+   "stem": "Với trình độ CNTT hiện tại, chưa có sự ra đời của máy tính lượng tử, sự an toàn của thuật toán mã hóa khóa công khai RSA dựa vào các yếu tố nào? (Chọn 2 đáp án)",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bài toán phân tích thừa số nguyên tố là bất khả thi tính toán khi đầu vào có kích thước đủ lớn"
+    },
+    {
+     "key": "B",
+     "text": "Hai thừa số nguyên tố sử dụng để sinh modulo n phải đủ lớn và có kích thước tương đương"
+    },
+    {
+     "key": "C",
+     "text": "Tính nghịch đảo đồng dư có thể thực hiện trên cơ sở ứng dụng thuật toán GCD mở rộng"
+    }
+   ],
+   "answer": [
+    "B",
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20241",
+     "pages": [
+      2
+     ],
+     "no": "02"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20241:03",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa công khai",
+   "type": "single",
+   "stem": "Phát biểu nào sau đây là SAI về mật mã khóa công khai?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nếu kích thước khóa đủ lớn, rất khó để tính được khóa bí mật (khóa riêng) từ khóa công khai"
+    },
+    {
+     "key": "B",
+     "text": "Mã hóa bản tin bằng khóa công khai để đảm bảo tính bí mật"
+    },
+    {
+     "key": "C",
+     "text": "Khi dùng một khóa để mã hóa thì khóa còn lại được dùng để giải mã"
+    },
+    {
+     "key": "D",
+     "text": "Trong hệ thống truyền tin, khóa công khai được công bố cho tất cả; còn khóa bí mật (khóa riêng) chỉ chia sẻ giữa hai bên"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20241",
+     "pages": [
+      3
+     ],
+     "no": "03"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20241:04",
+   "subject": "information-security",
+   "chapter": 5,
+   "topic": "Xác thực danh tính",
+   "type": "multiple",
+   "stem": "Tại sao việc thêm một bước xác thực bằng mật khẩu OTP, sau khi xác thực bằng mật khẩu thông thường, khiến cho hệ thống kiểm soát truy cập trở nên an toàn hơn? (Chọn 2 đáp án)",
+   "options": [
+    {
+     "key": "A",
+     "text": "Để giành được quyền truy cập, kẻ tấn công phải chiếm đoạt được cả mật khẩu OTP và mật khẩu thông thường"
+    },
+    {
+     "key": "B",
+     "text": "Mật khẩu OTP thường khó đoán ra hơn mật khẩu thông thường bất kể mật khẩu thông thường có độ dài là bao nhiêu"
+    },
+    {
+     "key": "C",
+     "text": "Cho dù đã biết mật khẩu thông thường và OTP, kẻ tấn công chỉ chiếm phiên truy cập được tối đa 1 lần"
+    },
+    {
+     "key": "D",
+     "text": "Có nhiều cách thức an toàn hơn để lưu trữ giá trị dùng để đối chứng mật khẩu OTP"
+    }
+   ],
+   "answer": [
+    "A",
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20241",
+     "pages": [
+      4,
+      12
+     ],
+     "no": "04"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20241:05",
+   "subject": "information-security",
+   "chapter": 5,
+   "topic": "Xác thực danh tính",
+   "type": "single",
+   "stem": "Khi nhận được một email thông báo từ ngân hàng và yêu cầu đăng nhập vào một Website bằng tài khoản giao dịch trực tuyến, chúng ta nên làm gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Liên hệ với ngân hàng qua số điện thoại đã công bố trên website của ngân hàng để kiểm chứng"
+    },
+    {
+     "key": "B",
+     "text": "Kiểm tra địa chỉ gửi email"
+    },
+    {
+     "key": "C",
+     "text": "Kiểm tra đường dẫn (link) tới Website"
+    },
+    {
+     "key": "D",
+     "text": "Tất cả các hành động trên"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20241",
+     "pages": [
+      5
+     ],
+     "no": "05"
+    }
+   ],
+   "note": "Chữ \"giao dịch\" ở mép ảnh bị cắt, được đọc theo ngữ cảnh."
+  },
+  {
+   "id": "is-exam-ck20241:06",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Chế độ mật mã khối",
+   "type": "single",
+   "stem": "Nếu khóa và IV được giữ nguyên trong tất cả các lần mã hóa, chế độ mã nào sau đây tạo ra các bản mã khác nhau nếu các bản rõ là giống nhau?",
+   "options": [
+    {
+     "key": "A",
+     "text": "ECB"
+    },
+    {
+     "key": "B",
+     "text": "CBC"
+    },
+    {
+     "key": "C",
+     "text": "CTR"
+    },
+    {
+     "key": "D",
+     "text": "Không chế độ nào đã liệt kê"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20241",
+     "pages": [
+      6
+     ],
+     "no": "06"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20241:07",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Cơ bản về mật mã",
+   "type": "short",
+   "stem": "Trong một hệ thống sử dụng mật mã khóa đối xứng, để xác suất tấn công vét cạn thành công giảm đi 1000 lần trong khi thời gian tấn công không đổi, cần phải tăng kích thước khóa lên tối thiểu bao nhiêu bit? (Chỉ điền đáp án là số, không kèm đơn vị)",
+   "options": [],
+   "answer": "10",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20241",
+     "pages": [
+      7
+     ],
+     "no": "07"
+    }
+   ],
+   "explanation": "Thêm n bit thì không gian khóa lớn gấp 2^n lần và xác suất thành công giảm 2^n lần. 2^9 = 512 < 1000 ≤ 2^10 = 1024 nên cần thêm 10 bit. Bài giảng: is-lec-b02 trang 18, 20.",
+   "note": "Sinh viên trong ảnh điền 20, không đúng."
+  },
+  {
+   "id": "is-exam-ck20241:08",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Xác thực thông điệp",
+   "type": "single",
+   "stem": "Mã hóa thông điệp bằng phương pháp nào có thể đạt được cả yêu cầu về tính toàn vẹn?",
+   "options": [
+    {
+     "key": "A",
+     "text": "One-time-pad"
+    },
+    {
+     "key": "B",
+     "text": "Mã hóa AES với chế độ ECB"
+    },
+    {
+     "key": "C",
+     "text": "Mã hóa AES với chế độ CBC"
+    },
+    {
+     "key": "D",
+     "text": "Mã hóa AES với chế độ CTR"
+    },
+    {
+     "key": "E",
+     "text": "Không phải các phương pháp đã liệt kê"
+    }
+   ],
+   "answer": [
+    "E"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20241",
+     "pages": [
+      8,
+      33
+     ],
+     "no": "08"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20241:09",
+   "subject": "information-security",
+   "chapter": 6,
+   "topic": "Phân quyền",
+   "type": "single",
+   "stem": "Với các khái niệm Vai trò và Phiên trong mô hình điều khiển truy nhập RBAC, những mệnh đề nào dưới đây là SAI?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hai khái niệm có thể thay thế cho nhau"
+    },
+    {
+     "key": "B",
+     "text": "Tập quyền truy nhập (permission) ứng với một mã phiên cho trước được xác định thông qua các vai trò liên kết"
+    },
+    {
+     "key": "C",
+     "text": "Một vai trò có thể dùng trong nhiều phiên"
+    },
+    {
+     "key": "D",
+     "text": "Một phiên có thể có nhiều vai trò"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20241",
+     "pages": [
+      9
+     ],
+     "no": "09"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20241:10",
+   "subject": "information-security",
+   "chapter": 5,
+   "topic": "Xác thực danh tính",
+   "type": "single",
+   "stem": "Những phương pháp nào sau đây khiến cho kẻ tấn công mất nhiều thời gian hơn để đoán thử mật khẩu của người dùng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tăng độ dài của mật khẩu"
+    },
+    {
+     "key": "B",
+     "text": "Khóa tài khoản nếu đăng nhập sai nhiều lần"
+    },
+    {
+     "key": "C",
+     "text": "Sử dụng nhiều loại ký tự khác nhau"
+    },
+    {
+     "key": "D",
+     "text": "Tất cả các đáp án trên đều đúng"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20241",
+     "pages": [
+      10
+     ],
+     "no": "10"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20241:11",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Mã xác thực thông điệp (MAC)",
+   "type": "single",
+   "stem": "Ngài chủ tịch và phó chủ tịch của một công ty muốn trao đổi thông tin với nhau theo cách đảm bảo tính toàn vẹn thông tin. Phương pháp mật mã nào dưới đây hiệu quả nhất để giải quyết vấn đề này?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Dùng mã xác thực thông điệp, với khoá chia sẻ giữa hai người, và sinh tag cho mỗi thông điệp họ gửi."
+    },
+    {
+     "key": "B",
+     "text": "Dùng mã xác thực thông điệp, với khoá dùng chung cho mọi người trong công ty, và sinh tag cho mỗi thông điệp họ gửi."
+    },
+    {
+     "key": "C",
+     "text": "Dùng một sơ đồ mã hoá khoá đối xứng, với khoá chia sẻ giữa họ, và mã hoá mỗi thông điệp họ gửi."
+    },
+    {
+     "key": "D",
+     "text": "Dùng sơ đồ chữ ký số, với khoá công khai mọi người trong công ty đều biết, và ký mỗi thông điệp họ gửi."
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20241",
+     "pages": [
+      11,
+      22
+     ],
+     "no": "11"
+    }
+   ],
+   "note": "Sinh viên trong ảnh chọn D. Đề hỏi \"hiệu quả nhất\" nên MAC phù hợp hơn; đề không nêu đáp án chính thức."
+  },
+  {
+   "id": "is-exam-ck20241:12",
+   "subject": "information-security",
+   "chapter": 6,
+   "topic": "Phân quyền",
+   "type": "multiple",
+   "stem": "Trong mô hình Bell-La Padula, nhãn bảo mật cho người dùng là (Top Secret, {Bob}), (Secret, {David}), (Confidential, {Alice, Charlie}), nhãn bảo mật cho dữ liệu là (Secret, {X}). Những người dùng nào có quyền đọc file X? (Chọn 2 đáp án)",
+   "options": [
+    {
+     "key": "A",
+     "text": "Alice"
+    },
+    {
+     "key": "B",
+     "text": "Bob"
+    },
+    {
+     "key": "C",
+     "text": "Charlie"
+    },
+    {
+     "key": "D",
+     "text": "David"
+    }
+   ],
+   "answer": [
+    "B",
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20241",
+     "pages": [
+      13
+     ],
+     "no": "12"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20241:14",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Hàm băm",
+   "type": "single",
+   "stem": "Giả sử chúng ta muốn sử dụng một hàm băm với kích thước đầu ra càng nhỏ càng tốt, và có khả năng kháng xung đột trước kiểu tấn công dùng nghịch lý ngày sinh nhật với thời gian chạy trong $2^{192}$ bước. Hàm băm nào sẽ là lựa chọn tốt nhất?",
+   "options": [
+    {
+     "key": "A",
+     "text": "MD5"
+    },
+    {
+     "key": "B",
+     "text": "SHA-1"
+    },
+    {
+     "key": "C",
+     "text": "SHA-2, với đầu ra được cắt đi còn 192 bits đầu tiên"
+    },
+    {
+     "key": "D",
+     "text": "SHA-3 với kích thước đầu ra 384-bit"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20241",
+     "pages": [
+      15
+     ],
+     "no": "14"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20241:15",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa công khai",
+   "type": "single",
+   "stem": "Khi sử dụng mật mã khóa công khai, nếu Alice mã hóa bản tin bằng khóa công khai của Bob thì khóa nào có thể sử dụng để giải mã?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Khóa công khai của Alice"
+    },
+    {
+     "key": "B",
+     "text": "Khóa bí mật (khóa riêng) của Bob"
+    },
+    {
+     "key": "C",
+     "text": "Khóa công khai của Bob"
+    },
+    {
+     "key": "D",
+     "text": "Khóa bí mật (khóa riêng) của Alice"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20241",
+     "pages": [
+      16
+     ],
+     "no": "15"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20241:16",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "PKI và chứng thư số",
+   "type": "multiple",
+   "stem": "Phát biểu nào sau đây là đúng về chứng chỉ số X.509 trong hệ thống PKI? (Chọn 3 đáp án)",
+   "options": [
+    {
+     "key": "A",
+     "text": "Dùng để chứng thực khóa công khai của một thực thể"
+    },
+    {
+     "key": "B",
+     "text": "Có chữ ký số của thực thể sở hữu khóa công khai"
+    },
+    {
+     "key": "C",
+     "text": "Có chữ ký số của CA phát hành chứng chỉ số"
+    },
+    {
+     "key": "D",
+     "text": "Có thời hạn sử dụng"
+    },
+    {
+     "key": "E",
+     "text": "Thực thể sở hữu khóa công khai có thể tự mình thay đổi thông tin trên chứng chỉ số khi cần"
+    }
+   ],
+   "answer": [
+    "C",
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20241",
+     "pages": [
+      17
+     ],
+     "no": "16"
+    }
+   ],
+   "note": "Sinh viên trong ảnh chỉ chọn C và D dù đề yêu cầu 3 đáp án."
+  },
+  {
+   "id": "is-exam-ck20241:17",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa công khai",
+   "type": "multiple",
+   "stem": "Những số nào dưới đây KHÔNG thể dùng để làm số p hoặc q trong quá trình sinh khoá trong hệ mật mã RSA? (Chọn 2 đáp án)",
+   "options": [
+    {
+     "key": "A",
+     "text": "21"
+    },
+    {
+     "key": "B",
+     "text": "11"
+    },
+    {
+     "key": "C",
+     "text": "19"
+    },
+    {
+     "key": "D",
+     "text": "39"
+    }
+   ],
+   "answer": [
+    "A",
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20241",
+     "pages": [
+      18
+     ],
+     "no": "17"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20241:18",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Chữ ký số",
+   "type": "single",
+   "stem": "Sử dụng chữ ký số giúp đảm bảo sự an toàn nào cho dữ liệu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tính bí mật"
+    },
+    {
+     "key": "B",
+     "text": "Tính sẵn sàng"
+    },
+    {
+     "key": "C",
+     "text": "Tính toàn vẹn"
+    },
+    {
+     "key": "D",
+     "text": "Tất cả đáp án trên đều sai"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20241",
+     "pages": [
+      19
+     ],
+     "no": "18"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20241:20",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa đối xứng",
+   "type": "single",
+   "stem": "Phương pháp mật mã nào sau đây là an toàn nhất?",
+   "options": [
+    {
+     "key": "A",
+     "text": "3DES"
+    },
+    {
+     "key": "B",
+     "text": "AES"
+    },
+    {
+     "key": "C",
+     "text": "DES"
+    },
+    {
+     "key": "D",
+     "text": "Các phương pháp trên có độ an toàn giống nhau"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20241",
+     "pages": [
+      21
+     ],
+     "no": "20"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20241:21",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Hàm băm",
+   "type": "single",
+   "stem": "Khi sử dụng hàm băm H, rất khó tìm thấy hai bản tin m và m' có H(m) = H(m'). Đây là tính chất nào của hàm băm?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tính kháng xung đột (phi đụng độ)"
+    },
+    {
+     "key": "B",
+     "text": "Tính một chiều"
+    },
+    {
+     "key": "C",
+     "text": "Tính tất định"
+    },
+    {
+     "key": "D",
+     "text": "Tính ngẫu nhiên"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20241",
+     "pages": [
+      23
+     ],
+     "no": "21"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20241:22",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Cơ bản về mật mã",
+   "type": "single",
+   "stem": "Phương pháp mật mã nào sau đây không nằm cùng nhóm với các phương pháp mật mã còn lại?",
+   "options": [
+    {
+     "key": "A",
+     "text": "AES"
+    },
+    {
+     "key": "B",
+     "text": "3DES"
+    },
+    {
+     "key": "C",
+     "text": "RSA"
+    },
+    {
+     "key": "D",
+     "text": "DES"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20241",
+     "pages": [
+      24
+     ],
+     "no": "22"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20241:23",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Số học đồng dư",
+   "type": "single",
+   "stem": "Hãy chỉ ra phát biểu đúng dưới đây (Φ là hàm số Euler dùng trong hệ mật mã công khai RSA)",
+   "options": [
+    {
+     "key": "A",
+     "text": "Φ(21) = 12 và Φ(12) = 4"
+    },
+    {
+     "key": "B",
+     "text": "Φ(105) = 48 và Φ(21) = 16"
+    },
+    {
+     "key": "C",
+     "text": "Φ(12) = 6 và Φ(36) = 12"
+    },
+    {
+     "key": "D",
+     "text": "$Φ(p^2 \\cdot q^2) = (p-1)^2 \\cdot (q-1)^2$ nếu p, q là số nguyên tố"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20241",
+     "pages": [
+      25
+     ],
+     "no": "23"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20241:24",
+   "subject": "information-security",
+   "chapter": 6,
+   "topic": "Phân quyền",
+   "type": "single",
+   "stem": "Giám thị sử dụng danh sách thi để gọi sinh viên vào phòng thi và kiểm tra thẻ của sinh viên đó. Danh sách này là ví dụ của ________?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ma trận điều khiển truy cập (Access Control Matrix)"
+    },
+    {
+     "key": "B",
+     "text": "Danh sách năng lực (Capability List)"
+    },
+    {
+     "key": "C",
+     "text": "Danh sách điều khiển truy cập (Access Control List)"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20241",
+     "pages": [
+      26
+     ],
+     "no": "24"
+    }
+   ],
+   "note": "Chữ ở mép ảnh (\"này là\") bị cắt, được đọc theo ngữ cảnh."
+  },
+  {
+   "id": "is-exam-ck20241:25",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "Diffie-Hellman",
+   "type": "single",
+   "stem": "Phát biểu nào sau đây là đúng về giao thức trao đổi khóa Diffie-Hellman?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Yêu cầu hai bên phải chia sẻ khóa nhóm một cách bí mật"
+    },
+    {
+     "key": "B",
+     "text": "Được sử dụng để trao chuyển khóa công khai của hệ mật mã khóa bất đối xứng"
+    },
+    {
+     "key": "C",
+     "text": "Được sử dụng để trao chuyển khóa bí mật của hệ mật mã khóa đối xứng"
+    },
+    {
+     "key": "D",
+     "text": "Sử dụng hệ mật mã RSA"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20241",
+     "pages": [
+      27
+     ],
+     "no": "25"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20241:26",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Hàm băm",
+   "type": "single",
+   "stem": "Giả sử H và H' là các hàm băm kháng xung đột (phi đụng độ). Hàm băm H'' nào dưới đây KHÔNG có khả năng kháng xung đột (phi đụng độ)?",
+   "options": [
+    {
+     "key": "A",
+     "text": "H''(x) = H(x) || H'(x)"
+    },
+    {
+     "key": "B",
+     "text": "H''(x) = H(x) || 0...0"
+    },
+    {
+     "key": "C",
+     "text": "H''(x) = H(x) ⊕ H'(x)"
+    },
+    {
+     "key": "D",
+     "text": "H''(x) = H(H'(x))"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20241",
+     "pages": [
+      7,
+      28
+     ],
+     "no": "26"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20241:28",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa đối xứng",
+   "type": "single",
+   "stem": "Phát biểu nào sau đây là đúng về mật mã DES?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Là phương pháp mã dòng (stream cipher)"
+    },
+    {
+     "key": "B",
+     "text": "Khóa mã hóa và khóa giải mã khác nhau"
+    },
+    {
+     "key": "C",
+     "text": "Rất khó để phá mã với hệ thống tính toán hiện đại ngày nay"
+    },
+    {
+     "key": "D",
+     "text": "Tất cả đáp án trên đều sai"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20241",
+     "pages": [
+      30
+     ],
+     "no": "28"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20241:29",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa công khai",
+   "type": "single",
+   "stem": "Trong các hệ thống học trực tuyến như Microsoft Teams, tại sao không sử dụng hệ mật mã khóa công khai để mã hóa các luồng video được truyền đi?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hệ mật mã khóa công khai có tốc độ tính toán chậm nên không phù hợp với yêu cầu truyền thời gian thực"
+    },
+    {
+     "key": "B",
+     "text": "Các giao thức trao chuyển khóa công khai rất phức tạp"
+    },
+    {
+     "key": "C",
+     "text": "Hệ mật mã khóa công khai kém an toàn hơn so với hệ mật mã khóa đối xứng"
+    },
+    {
+     "key": "D",
+     "text": "Hệ mật mã khóa công khai chỉ sử dụng cho sơ đồ chữ ký số nhằm xác thực thông điệp"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20241",
+     "pages": [
+      31
+     ],
+     "no": "29"
+    }
+   ],
+   "note": "Hai chỗ ở mép ảnh bị cắt (\"khóa công khai để mã\", \"truyền\") được đọc theo ngữ cảnh."
+  },
+  {
+   "id": "is-exam-ck20241:30",
+   "subject": "information-security",
+   "chapter": 5,
+   "topic": "Giao thức xác thực",
+   "type": "single",
+   "stem": "Trong giao thức thách thức - phản hồi dựa trên MAC (Message Authentication Code), vai trò chính của khóa bí mật k là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Để tạo một thẻ (tag) xác minh tính xác thực của thông điệp và danh tính của người dùng."
+    },
+    {
+     "key": "B",
+     "text": "Để được sử dụng như một mật khẩu dùng một lần (One Time Password)."
+    },
+    {
+     "key": "C",
+     "text": "Để đóng vai trò như một khóa xác minh công khai."
+    },
+    {
+     "key": "D",
+     "text": "Để mã hóa thông điệp được gửi."
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20241",
+     "pages": [
+      32
+     ],
+     "no": "30"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20241:31",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã one-time-pad",
+   "type": "single",
+   "stem": "Kết quả mã hóa bằng mật mã one-time-pad cho chuỗi bit m = 0011 0110 1100 0111 với giá trị khóa k = 0000 1111 0011 1100 là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1100 1001 0011 1000"
+    },
+    {
+     "key": "B",
+     "text": "0011 1001 1111 1011"
+    },
+    {
+     "key": "C",
+     "text": "0000 0110 0000 0100"
+    },
+    {
+     "key": "D",
+     "text": "0011 1111 1111 1111"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20241",
+     "pages": [
+      34
+     ],
+     "no": "31"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20241:32",
+   "subject": "information-security",
+   "chapter": 5,
+   "topic": "Xác thực danh tính",
+   "type": "single",
+   "stem": "(Phần đầu của đề không có trong ảnh) Trong các cách tính giá trị lưu trữ mật khẩu dưới đây, cách nào an toàn nhất? Giá trị salt không giữ bí mật, còn secret được giữ bí mật; các giá trị có kích thước 128 bit.",
+   "options": [
+    {
+     "key": "A",
+     "text": "SHA-256(password || salt)"
+    },
+    {
+     "key": "B",
+     "text": "SHA-1(password)"
+    },
+    {
+     "key": "C",
+     "text": "SHA-256(password || salt || secret)"
+    },
+    {
+     "key": "D",
+     "text": "SHA-256(password)"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20241",
+     "pages": [
+      35
+     ],
+     "no": "32"
+    }
+   ],
+   "note": "Ảnh chỉ còn phần cuối của đề: \"… salt không giữ bí mật, còn secret được giữ bí mật. Tất … có kích thước 128 bit.\" Câu hỏi phía trên do Claude dựng lại từ các phương án."
+  },
+  {
+   "id": "is-exam-ck20241:33",
+   "subject": "information-security",
+   "chapter": 7,
+   "topic": "Lỗ hổng truy cập bộ nhớ",
+   "type": "essay",
+   "stem": "(2 điểm) Một chương trình được viết bằng ngôn ngữ C như sau.\nHàm appendArr() thêm một phần tử vào cuối mảng:\n```c\nint * appendArr(int *dst, int item, unsigned int n)\n{\n    if(dst == 0)\n        return 0;\n\n    dst[n] = item;\n\n    return dst;\n}\n```\na) Lỗi truy cập bộ nhớ có thể xuất hiện trong hàm appendArr() như thế nào? (0.25 điểm)\nb) Viết điều kiện để hàm này được thực thi đúng đắn. (0.25 điểm)\nHàm main():\n```c\nint main()\n{\n    int arr[16], item, n_items;\n    printf(\"Enter number of items: \");\n    scanf(\"%d\", &n_items);\n    for(int i = 0; i < n_items; i++){\n        printf(\"Enter value of arr[%i]: \", i);\n        scanf(\"%d\", &item);\n        appendArr(arr, item, i);\n    }\n    return 0;\n}\n```\nc) Lỗ hổng bảo mật nào có trong hàm main()? Hãy giải thích và mô tả về lỗ hổng trong tình huống này. (0.5 điểm)\nd) Mô tả và vẽ hình minh họa một cách thức khai thác lỗ hổng mà kẻ tấn công có thể thực hiện để thực thi mã nguồn của hắn. Điều kiện để tấn công thành công là gì? (0.75 điểm)\ne) Viết lại mã nguồn để vá lỗ hổng đã chỉ ra. (0.25 điểm)",
+   "options": [],
+   "answer": "a) Hàm không biết kích thước của mảng dst. Khi n lớn hơn hoặc bằng số phần tử, lệnh `dst[n] = item` ghi ra ngoài mảng (truy cập không an toàn về không gian).\nb) Tiền điều kiện: dst != NULL, dst trỏ tới mảng đã cấp phát và còn tồn tại, n < số phần tử của dst.\nc) Tràn bộ đệm trên stack: n_items do người dùng nhập và không được kiểm tra. Khi n_items > 16, vòng lặp ghi tiếp qua arr[15], lần lượt đè lên các biến khác, EBP đã lưu và địa chỉ trả về của main(). Giá trị ghi vào cũng do người dùng nhập, nên kẻ tấn công kiểm soát từng 4 byte.\nd) Chèn mã (code injection):\n```text\nđịa chỉ cao  | địa chỉ trả về  | <- bị ghi đè bằng địa chỉ của arr\n             | EBP đã lưu      | <- bị ghi đè\n             | các biến khác   | <- bị ghi đè\n             | arr[15]         |\n             | ...             |\nđịa chỉ thấp | arr[0]          | <- shellcode, nhập dưới dạng các số nguyên\n```\nKẻ tấn công nhập shellcode thành các số nguyên 4 byte vào arr, nhập tiếp cho đến ô chứa địa chỉ trả về và ghi vào đó địa chỉ của arr. Khi main() kết thúc, chương trình nhảy tới shellcode. Điều kiện: n_items đủ lớn để tới được địa chỉ trả về; đoán được địa chỉ của arr (không có ASLR hoặc bị lộ địa chỉ); stack cho phép thực thi; không có giá trị canh giữ; shellcode vừa vùng nhớ ghi được. Nếu stack không cho thực thi, có thể chuyển sang return-to-libc hoặc ROP.\ne) Ví dụ sửa:\n```c\n#define MAX 16\nint *appendArr(int *dst, unsigned int size, int item, unsigned int n)\n{\n    if (dst == 0 || n >= size)\n        return 0;\n    dst[n] = item;\n    return dst;\n}\n/* trong main() */\nif (scanf(\"%d\", &n_items) != 1 || n_items < 0 || n_items > MAX)\n    return 1;\nfor (int i = 0; i < n_items; i++) {\n    if (scanf(\"%d\", &item) != 1) return 1;\n    if (appendArr(arr, MAX, item, i) == 0) return 1;\n}\n```",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20241",
+     "pages": [
+      36
+     ],
+     "no": "33"
+    }
+   ],
+   "explanation": "Lời giải do Claude soạn dựa trên bài giảng is-lec-b07 trang 19–25 (tràn bộ đệm, chèn mã), 32–40 (phòng chống) và 49–52 (điều kiện truy cập bộ nhớ); đề không kèm đáp án.",
+   "note": "Câu tự luận chụp từ tờ đề giấy; các ý a–e do Claude đánh dấu."
+  }
+ ],
+ "shared_question_refs": [
+  {
+   "id": "is-exam-ck20211:03",
+   "pages": [
+    1
+   ],
+   "no": "01"
+  },
+  {
+   "id": "is-exam-ck20222:17",
+   "pages": [
+    14
+   ],
+   "no": "13"
+  },
+  {
+   "id": "is-exam-ck20222:18",
+   "pages": [
+    20
+   ],
+   "no": "19"
+  },
+  {
+   "id": "is-exam-ck20211:02",
+   "pages": [
+    29
+   ],
+   "no": "27"
+  }
+ ]
+}

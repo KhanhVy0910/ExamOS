@@ -57,7 +57,7 @@ def mine(s,c):
             st='not_provided' if not ct else 'inferred' if q['answer_source'] in('derived','student',None) else 'verified_from_source'
         occ=q['occurrences'];p=occ[0]['doc'] if occ else q['id'].split(':')[0];n=q['chapter'];cid,lid=ch.get(n,(None,None))
         ty=T[q['type']]
-        if ty=='mcq' and len(ans)>1: ty='multi_select'
+        if ty=='mcq' and len(ans)>1 and not q.get('accept_any'): ty='multi_select'
         y={'id':ids,'subject_id':c,'chapter_id':cid,'lesson_id':lid,'chapter_source':'keyword_classified' if q.get('chapter_source')=='auto' else 'manual','chapter_confidence':'medium' if q.get('chapter_source')=='auto' else 'high','topic':q['topic'],'type':ty,'collection':p,'exam_id':f'exam-{p}','question_number':occ[0].get('no') if occ else None,'question_text':((q['context']+'\n\n') if q.get('context') else '')+q['stem'],
         'options':[{'key':z['key'],'text':z['text'],'is_correct':(z['key'] in ans) if ans else (False if st=='no_correct_option' else None),'image_id':None} for z in o],'correct_answer':ca,'correct_answer_text':ct,'answer_status':st,
         'explanation':e['why_correct'] if e else q.get('explanation'),'explanation_origin':'claude' if e else ('claude' if q.get('explanation') and q['answer_source'] in('derived',None) else 'source' if q.get('explanation') else None),
@@ -66,6 +66,7 @@ def mine(s,c):
         'diagrams':[],'source_images':[asset(c,f'claude-knowledge/{s}/{i}') for i in q.get('images') or []],'tags':[c,cid or 'ngoai-chuong-trinh',p],
         'provenance':{'source_id':p,'source_path':INV[p]['source'],'pages':(occ[0].get('pages') or []) if occ else [],'extraction_method':q['origin'],'confidence':None,'notes':q.get('note')},
         'occurrences':[{'source_id':z['doc'],'pages':z.get('pages') or [],'no':z.get('no')} for z in occ]}
+        if q.get('accept_any'): y['accept_any']=True
         D['questions'].append(y)
         for z in occ: ex[z['doc']].append((ids,z))
     nat=lambda v:[int(t) if t.isdigit() else t for t in re.split(r'(\d+)',str(v)) if t]

@@ -20,7 +20,8 @@ def load(s):
     for doc,r in shared:
         k=r if isinstance(r,str) else r.get('id') or r.get('question');q=I.get(k)
         if not q: bad.append((doc,r));continue
-        if not any(o['doc']==doc for o in q['occurrences']): q['occurrences'].append({'doc':doc,'pages':r.get('pages',[]) if isinstance(r,dict) else [],'no':r.get('no') if isinstance(r,dict) else None})
+        n=r.get('no') if isinstance(r,dict) else None
+        if not any(o['doc']==doc and (n is None or o.get('no') in(None,n)) for o in q['occurrences']): q['occurrences'].append({'doc':doc,'pages':r.get('pages',[]) if isinstance(r,dict) else [],'no':r.get('no') if isinstance(r,dict) else None})
     for q in Q:
         S=set();L=[]
         for o in q['occurrences']:

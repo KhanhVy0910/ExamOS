@@ -36,6 +36,7 @@ Trong `_pipeline/`, dùng `python -X utf8 <script>`:
 | `compile_explanations.py`, `check_refs.py` | dựng và kiểm giải thích |
 | `build_inventory.py`, `build_progress.py` | kiểm kê, tiến độ |
 | `merge_kb.py`, `check_kb.py` | hợp nhất vào `../knowledge-base/` và kiểm toàn vẹn |
+| `is_final/build.py` | nhập đề cuối kỳ An toàn thông tin từ `is_final/*.txt`, tính lại các câu có số; sau đó chạy `compile_explanations.py`, `build_inventory.py`, `build_progress.py`, `merge_kb.py`, `check_kb.py` |
 | `ktpm/a*.txt`, `compile_ktpm.py` | lời giải câu trắc nghiệm KTPM, biên dịch thành `ktpm/explanations.json` |
 | `ttud/build_lessons.py`, `check_lessons.py`, `check_lesson_run.py` | dựng bài học `ttud` đã hiệu đính, biên dịch và chạy thử mã C++ |
 | `ttud/build_problems.py`, `check_ag_tests.py` | sinh và kiểm test của bài luyện code (cần `g++`) |
@@ -46,4 +47,4 @@ Trong `_pipeline/`, dùng `python -X utf8 <script>`:
 
 - `cn-link-quiz` chỉ là liên kết Google Drive ngoài nên chưa xử lý. `os-exam-gk-hai` còn trang 33–34.
 - Số trang, công thức và hình đã được kiểm tự động; chỉ một phần trang được đối chiếu bằng mắt với bản gốc.
-- Câu kém chắc: `os-bank-ontap` 036, 180, 181, 199, 235; `os-bank-tn` 042, 161; `cn-bank-crypto` 057, 063, 072; `ce-lec` 1.8, 6.14; `ce-ontap` I.5, I.8.
+- Câu kém chắc: `os-bank-ontap` 036, 180, 181, 199, 235; `os-bank-tn` 042, 161; `cn-bank-crypto` 057, 063, 072; `ce-lec` 1.8, 6.14; `ce-ontap` I.5, I.8; `is-exam-ck20222` 22; `is-exam-ck20241` 11, 32.

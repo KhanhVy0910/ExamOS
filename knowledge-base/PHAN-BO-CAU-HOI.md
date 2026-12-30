@@ -37,14 +37,14 @@ Ngoài chương trình: 70 câu (đề K53 của ngành viễn thông).
 | Chương | Số câu | Trong đề thi | Chủ đề nhiều câu nhất |
 |---|---|---|---|
 | Chương 1: Tổng quan về an toàn an ninh thông tin | 18 | 5 | Khái niệm cơ bản về ATTT (9); Nguyên tắc ATBM (8); Khác (1) |
-| Chương 2: Các hệ mật mã | 84 | 50 | Mật mã cổ điển (16); Mật mã khóa đối xứng (16); Mật mã khóa công khai (15) |
-| Chương 3: Xác thực thông điệp | 30 | 14 | Hàm băm (14); Mã xác thực thông điệp (MAC) (11); Chữ ký số (4) |
-| Chương 4: Quản lý và phân phối khóa | 30 | 12 | Giao thức phân phối khóa (15); Phân phối khóa công khai (8); PKI và chứng thư số (3) |
-| Chương 5: Xác thực danh tính | 10 | 0 | Xác thực danh tính (10) |
-| Chương 6: Phân quyền truy cập | 9 | 0 | Phân quyền (9) |
-| Chương 7: An toàn cho tiến trình | 15 | 0 | Lỗ hổng truy cập bộ nhớ (1) (10); Lỗ hổng truy cập bộ nhớ (2) (5) |
+| Chương 2: Các hệ mật mã | 170 | 121 | Mật mã khóa công khai (35); Chế độ mật mã khối (26); Số học đồng dư (24) |
+| Chương 3: Xác thực thông điệp | 60 | 41 | Chữ ký số (23); Hàm băm (18); Mã xác thực thông điệp (MAC) (17) |
+| Chương 4: Quản lý và phân phối khóa | 55 | 36 | Giao thức phân phối khóa (17); Diffie-Hellman (14); Phân phối khóa công khai (9) |
+| Chương 5: Xác thực danh tính | 17 | 7 | Xác thực danh tính (14); Giao thức xác thực (3) |
+| Chương 6: Phân quyền truy cập | 15 | 6 | Phân quyền (15) |
+| Chương 7: An toàn cho tiến trình | 16 | 1 | Lỗ hổng truy cập bộ nhớ (1) (10); Lỗ hổng truy cập bộ nhớ (2) (5); Lỗ hổng truy cập bộ nhớ (1) |
 | Chương 8: Phần mềm độc hại | 4 | 0 | Phần mềm độc hại (4) |
-| Chương 9: An toàn an ninh mạng | 8 | 0 | An toàn an ninh mạng (8) |
+| Chương 9: An toàn an ninh mạng | 14 | 6 | An toàn an ninh mạng (12); Tường lửa (2) |
 
 ## Nguyên lý hệ điều hành
 

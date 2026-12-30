@@ -1,0 +1,592 @@
+@doc is-exam-ck20222
+@dup 01|1|is-exam-ck20211:03|giữ bí mật khoá; phải giữ bí mật thông điệp cần mã hoá (bút đỏ)
+@q 02|1|3|single|Mã xác thực thông điệp (MAC)|student
+Thành phần mật mã nào dưới đây là thích hợp nhất để đạt được tính toàn vẹn thông điệp giữa hai người dùng đã có chung một khóa chia sẻ?
+A) Mã xác thực thông điệp.
+B) Hàm băm kháng xung đột.
+C) Sơ đồ mã khoá đối xứng.
+D) Sơ đồ mã khoá công khai.
+E) Mã khối.
+F) Sơ đồ chữ ký số.
+ans=A
+ref=is-lec-b03:10;is-lec-b03:17
+why=MAC dùng đúng khóa chung sẵn có để tạo và kiểm tra mã xác thực; kẻ tấn công không có khóa nên không sửa được thông điệp.
+B=Hàm băm không có khóa: kẻ tấn công sửa thông điệp rồi tính lại giá trị băm.
+C=Mã hóa giữ bí mật, không bảo đảm toàn vẹn.
+D=Mã hóa khóa công khai cũng chỉ giữ bí mật; ai cũng tạo được bản mã mới.
+E=Mã khối là khối xây dựng, tự nó không xác thực thông điệp.
+F=Chữ ký số cũng bảo đảm toàn vẹn nhưng chậm hơn và cần cặp khóa, không tận dụng khóa chung đã có.
+@dup 03|2|is-exam-ck20211:02|hệ khoá công khai; hệ khoá đối xứng (bút đỏ)
+@q 04|2|2|single|Cơ bản về mật mã|student
+Nén dữ liệu thường sử dụng trong lưu trữ và truyền dữ liệu. Giả sử bạn muốn dùng nén dữ liệu kết hợp với mã hóa. Lựa chọn nào dưới đây có ý nghĩa nhất:
+A) Nén sau đó mã hóa.
+B) Mã hóa sau đó nén.
+C) Thứ tự không quan trọng – không trường hợp nào nén được dữ liệu.
+D) Thứ tự không quan trọng – cả hai đều tốt.
+ans=A
+ref=none|Bài giảng không trình bày việc kết hợp nén với mã hóa.
+why=Nén dựa vào quy luật lặp trong bản rõ. Bản mã trông như ngẫu nhiên nên nén sau khi mã hóa gần như không giảm được dung lượng.
+B=Bản mã không còn quy luật để nén.
+C=Nén bản rõ trước khi mã hóa vẫn có tác dụng.
+D=Mã hóa trước rồi nén thì không nén được.
+@dup 05|2|is-exam-ck20211:05|khoá bí mật của người dùng (bút đỏ)
+@dup 06|2-3|is-exam-ck20211:01|khoá mã hoá và khoá giải mã giống nhau (bút đỏ)
+@q 07|3|2|multiple|Mật mã khóa công khai|student
+Hệ mật mã khóa công khai có
+A) khoá mã hoá và khoá giải mã giống nhau.
+B) khoá công khai để mã hoá và khoá bí mật để giải mã.
+C) khoá bí mật để mã hoá và khoá công khai để giải mã.
+D) hai khoá khác nhau.
+ans=B,D
+ref=is-lec-b02:52-54
+why=Mỗi người dùng có một cặp khóa khác nhau: khóa công khai để người khác mã hóa, khóa bí mật để mình giải mã.
+A=Đây là đặc điểm của mật mã khóa đối xứng.
+C=Nếu giải mã bằng khóa công khai thì ai cũng đọc được; thao tác với khóa bí mật trước là ký, không phải mã hóa.
+@dup 08|3|is-exam-gk20192:06|lấy ngẫu nhiên y, tìm x (bút đỏ)
+@q 09|3-4|2|single|Mật mã khóa công khai|student
+Nhắc lại rằng hoán vị cửa sập RSA được định nghĩa trong nhóm $\mathbb{Z}_N^*$ với $N$ là tích của hai số nguyên tố lớn. Khóa công khai là $(N, e)$ và khóa bí mật là $(N, d)$ trong đó $d$ là nghịch đảo của $e$ trong $\mathbb{Z}_{\varphi(N)}^*$.
+Giả sử trong thuật toán RSA, thay vì dùng hợp số $N$ bạn lại dùng số nguyên tố $p$. Trong trường hợp này, bằng những cách nào dưới đây người ta có thể tính được khóa bí mật $(N, d)$ từ khóa công khai $(N, e)$.
+A) $d \leftarrow -e \pmod p$.
+B) $d \leftarrow e^2 \pmod p$.
+C) $d \leftarrow e^{-1} \pmod p$.
+D) $d \leftarrow e^{-1} \pmod{p-1}$.
+ans=D
+ref=is-lec-b02:55
+why=Khi N = p nguyên tố thì φ(N) = p − 1, ai cũng tính được. Vì vậy d = e⁻¹ mod (p − 1) tìm được ngay bằng thuật toán Euclid mở rộng.
+A=−e không phải nghịch đảo của e.
+B=e² không phải nghịch đảo của e.
+C=Số mũ phải lấy theo modulo φ(N) = p − 1, không phải p.
+@q 10|4|2|multiple|Logarit rời rạc|student
+Xét $G$ là một nhóm cyclic cấp $q$ và $g$ là một phần tử sinh. Giả sử rằng bài toán logarit rời rạc là khó trong $G$. Những bài toán nào dưới đây cũng là khó trong $G$? (đề có năm phương án)
+A) Lấy ngẫu nhiên $y \in G$, tìm $x$ sao cho $g^x = y$
+B) Lấy ngẫu nhiên hai giá trị $x \in \mathbb{Z}_q$ và $y \in G$, tính $y^x \cdot g$
+C) Lấy ngẫu nhiên $x \in \mathbb{Z}_q$, tìm $y$ sao cho $g^x = y$
+D) Tìm $x$ và $y$ sao cho $g^x = y$.
+E) Lấy ngẫu nhiên $y \in G$, tìm $x$ sao cho $g^{x+1} = y$
+ans=A,E
+ref=is-lec-b04:19
+why=A chính là bài toán logarit rời rạc. E tương đương với A: nếu tìm được x thì x + 1 là logarit của y.
+B=Dễ: lũy thừa nhanh rồi nhân với g.
+C=Dễ: chỉ cần lũy thừa nhanh.
+D=Dễ: tự chọn x rồi tính y.
+note=Cụm "(đề có năm phương án)" do Claude thêm để phân biệt với bản bốn phương án của đề khác.
+@dup 11|4|is-exam-ck20211:20|(9,1) (bút đỏ)
+@q 12|5|3|short|Chữ ký số|derived
+Ta xem xét sơ đồ chữ ký ElGamal. Bạn có khoá bí mật của Bob $sk = d = (12)$ và khoá công khai tương ứng $pk = (p, g, g^d) = (29, 2, 7)$. Hãy tính chữ ký Elgamal $(r, s)$ cho thông điệp $m = 20$ và khoá tạm thời $k_E = 5$.
+Chú ý: Hãy viết chữ ký dưới dạng (r,s) không có dấu cách ở giữa.
+ans=(3,8)
+exp=r = 2^5 mod 29 = 3. k_E⁻¹ mod 28: 5·17 = 85 ≡ 1 nên bằng 17. s = (20 − 12·3)·17 mod 28 = (−16)·17 mod 28 = 8.
+@q 13|5|3|single|Chữ ký số|student
+{SIG:7}
+A) (m = 2601, σ = 7496)
+B) (m = 1894, σ = 8667)
+C) (m = 4707, σ = 4976)
+D) (m = 2016, σ = 8159)
+ans=A
+ref=is-lec-b03:71
+why=Chữ ký hợp lệ khi σ^e mod n = m: 7496^7 mod 9797 = 2601.
+B=8667^7 mod 9797 = 1895 ≠ 1894.
+C=4976^7 mod 9797 = 2171 ≠ 4707.
+D=8159^7 mod 9797 = 1035 ≠ 2016.
+@q 14|5|4|single|Diffie-Hellman|student
+Giả sử ta sửa đổi giao thức Diffie-Hellman như sau. Alice vẫn tương tác như thông thường, tức là chọn số ngẫu nhiên $a$ trong $\{1,\ldots,p-1\}$ và gửi cho Bob $A \leftarrow g^a$. Bob, tuy vậy, chọn số ngẫu nhiên $b$ trong $\{1,\ldots,p-1\}$ và gửi cho Alice $B \leftarrow g^{1/b}$. Giá trị chia sẻ bí mật secret nào dưới đây họ có thể sinh và làm thế nào họ sinh được?
+A) secret = $g^{a/b}$. Alice tính giá trị secret bằng $B^a$ và Bob tính bằng $A^{1/b}$.
+B) secret = $g^{ab}$. Alice tính giá trị secret bằng $B^a$ và Bob tính bằng $A^b$.
+C) secret = $g^{a/b}$. Alice tính giá trị secret bằng $B^{1/b}$ và Bob tính bằng $A^a$.
+D) secret = $g^{ab}$. Alice tính giá trị secret bằng $B^{1/a}$ và Bob tính bằng $A^b$.
+ans=A
+ref=is-lec-b04:19
+why=Alice: B^a = (g^(1/b))^a = g^(a/b). Bob: A^(1/b) = (g^a)^(1/b) = g^(a/b). Hai giá trị bằng nhau.
+B=B^a = g^(a/b) còn A^b = g^(ab), không bằng nhau.
+C=Alice không biết b và Bob không biết a nên không tính được.
+D=B^(1/a) = g^(1/(ab)), khác A^b = g^(ab).
+@q 15|5-6|4|short|Diffie-Hellman|student
+Xét $\mathbb{Z}_{19}^*$ là một nhóm cyclic với 3 là một phần tử sinh. Hãy tính giá trị $\mathrm{DH}_3(15, 18)$ trong nhóm này.
+ans=18
+exp=3^5 = 15 và 18 ≡ −1 = 3^9 (mod 19). DH = 18^5 = (−1)^5 = −1 ≡ 18. Bài giảng: is-lec-b04 trang 19–20.
+@dup 16|6|is-exam-gk20222:09|(13,7) (bút đỏ, sai; đáp án đúng là (10,6))
+@q 17|6|2|short|Số học đồng dư|student
+Hãy dùng thuật toán Euclid mở rộng để tính $30^{-1} \bmod 113$.
+ans=49
+exp=113 = 3·30 + 23; 30 = 23 + 7; 23 = 3·7 + 2; 7 = 3·2 + 1. Truy ngược được 1 = 49·30 − 13·113. Kiểm tra: 49·30 = 1470 = 13·113 + 1.
+@q 18|6|2|short|Mật mã khóa công khai|student
+Xét sơ đồ mã hoá RSA được cài đặt các tham số $p = 13$ và $q = 19$. Khoá công khai là $e = 17$. Ta cần giải mã bản mã $y = 12$. Ta giải mã được bản rõ $x$ bằng bao nhiêu?
+ans=103
+exp=n = 247, φ(n) = 12·18 = 216, d = 17⁻¹ mod 216 = 89 (17·89 = 1513 = 7·216 + 1). x = 12^89 mod 247 = 103. Kiểm tra: 103^17 mod 247 = 12. Bài giảng: is-lec-b02 trang 55.
+@q 19|6-7|2|single|Mật mã khóa công khai|student
+Xét $G$ là một nhóm cyclic (còn gọi là nhóm vòng) cấp $n$ và xét một biến thể sau đây của hệ mật mã ElGamal trong $G$:
+- Hàm sinh khoá: chọn một phần tử sinh ngẫu nhiên $g$ trong $G$ và một số ngẫu nhiên $x$ trong $\mathbb{Z}_n$. Output $pk = (g, h = g^x)$ và $sk = (g, x)$.
+- Hàm mã hoá $E(pk, m \in G)$: chọn một số ngẫu nhiên $r$ trong $\mathbb{Z}_n$ và output $(g^r, m \cdot h^r)$.
+- Hàm giải mã $D(sk, (c_0, c_1))$: output $c_1 / c_0^x$.
+Biến thể ElGamal này không an toàn trước tấn công chọn bản mã vì ta có thể dễ dàng tính toán trên bản mã. Có nghĩa rằng, xét $(c_0, c_1)$ là output của $E(pk, m_0)$ và xét $(c_2, c_3)$ là output của $E(pk, m_1)$. Khi đó, cho hai bản mã này, ta có thể dễ dàng xây dựng được bản mã của $m_0 \cdot m_1$ như sau:
+A) $(c_0 \cdot c_3, c_1 \cdot c_2)$ là mã hoá của $m_0 \cdot m_1$.
+B) $(c_0 \cdot c_2, c_1 \cdot c_3)$ là mã hoá của $m_0 \cdot m_1$.
+C) $(c_0 / c_3, c_1 / c_2)$ là mã hoá của $m_0 \cdot m_1$.
+D) $(c_0 + c_2, c_1 + c_3)$ là mã hoá của $m_0 \cdot m_1$.
+ans=B
+ref=none|Bài giảng không trình bày hệ mật mã ElGamal.
+why=c0·c2 = g^(r+r') và c1·c3 = m0·m1·h^(r+r'), đúng dạng một bản mã của m0·m1 với số ngẫu nhiên r + r'.
+A=Ghép chéo thành phần g^r với thành phần chứa thông điệp nên không giải mã ra m0·m1.
+C=Vừa ghép chéo vừa chia, không cho đúng dạng bản mã.
+D=Nhóm G chỉ có phép nhân; phép cộng không giữ cấu trúc này.
+@q 20|7|2|short|Logarit rời rạc|student
+Hãy tính logarit rời rạc của 4 với cơ sở 3 trong $\mathbb{Z}_{17}^*$.
+ans=12
+exp=Lũy thừa của 3 mod 17: 3, 9, 10, 13, 5, 15, 11, 16, 14, 8, 7, 4 nên 3^12 = 4.
+@q 21|7|2|short|Số học đồng dư|derived
+Hãy dùng thuật toán tính luỹ thừa nhanh để tính $779^{201602} \bmod 11413$ biết rằng $11413 = (101 \times 113)$.
+ans=1952
+exp=φ(11413) = 11200 và 201602 = 18·11200 + 2 nên kết quả là 779² mod 11413 = 606841 − 53·11413 = 1952.
+@q 22|7-8|3|single|Mã xác thực thông điệp (MAC)|student
+Xét CBC MAC với hàm mã hóa dựa trên AES (sơ đồ trong đề: mỗi khối được XOR với đầu ra trước đó rồi mã hóa bằng khóa k, khối đầu XOR với 0, kết quả là đầu ra của lần mã hóa cuối).
+Giả sử rằng ta tính tag cho một thông điệp $m$ bao gồm $x$ khối AES. Xét $m'$ là thông điệp dài $x$-block sinh từ $m$ bằng cách đảo bit cuối của $m$ (cụ thể, nếu bit cuối của $m$ là $b$ thì bit cuối của $m'$ là $b \oplus 1$). Cần bao nhiêu lần gọi AES để có thể tính tag cho $m'$ từ tag của $m$ và khóa MAC? (trong câu hỏi này, ta có thể bỏ qua việc padding mà đơn giản giả sử rằng độ dài thông điệp là chia hết cho kích thước khối của AES)
+A) 4
+B) 5
+C) x
+D) 2
+ans=D
+key=A
+ref=is-lec-b03:18
+img=assets/is-exam-ck20222/p0008.webp
+why=Theo sơ đồ trong đề: giải mã tag của m một lần để có đầu vào của lần mã hóa cuối, đảo bit cuối, rồi mã hóa lại một lần. Tổng cộng 2 lần gọi AES.
+A=4 là đáp án khi CBC-MAC có thêm bước mã hóa cuối bằng khóa thứ hai: hai lần giải mã, hai lần mã hóa. Sơ đồ trong đề không có bước này.
+B=Không cần đến 5 lần gọi.
+C=Không phải tính lại từ đầu, vì chỉ khối cuối thay đổi.
+note=Bút đỏ trong đề chọn 4. Nếu giảng viên dùng CBC-MAC có bước mã hóa cuối với khóa thứ hai (is-lec-b03 trang 20) thì đáp án là 4; theo đúng sơ đồ in trong đề thì là 2.
+@q 23|8|3|single|Mã xác thực thông điệp (MAC)|student
+Giả sử một hệ MAC $(S, V)$ được dùng để bảo vệ các file trong hệ thống bằng cách thêm một MAC tag vào mỗi file. Thuật toán ký MAC $S$ được áp dụng trên nội dung của file và không có gì khác. Kiểu tấn công giả mạo nào dưới đây mà hệ thống này không thể chống được?
+A) Hoán đổi hai file trong hệ thống file.
+B) Thay thế tag và nội dung của một file bằng tag và nội dung của file đặt trên máy tính khác cũng được bảo vệ bởi cùng hệ MAC, nhưng với khóa khác.
+C) Thay thế nội dung của một file với việc ghép hai file trên hệ thống.
+D) Xóa byte cuối của nội dung file.
+ans=A
+ref=is-lec-b03:12
+why=MAC chỉ tính trên nội dung, không gồm tên file. Đổi chỗ hai file kèm tag của chúng thì mỗi cặp nội dung và tag vẫn hợp lệ.
+B=Tag được tạo bằng khóa khác nên kiểm tra sẽ thất bại.
+C=Nội dung ghép là thông điệp mới, kẻ tấn công không tạo được tag cho nó.
+D=Nội dung thay đổi nên tag cũ không còn hợp lệ.
+@q 24|8-9|2|short|Chế độ mật mã khối|student
+{BK}
+{XOR}
+Bản mã của thông điệp "TETA" dùng CBC mode với IV = H là gì? Chú ý: Bạn phải viết cả IV vào bản mã.
+ans=HPVZQ
+exp=T + H = 19 + 7 ≡ 0 = A → P; E + P = 19 = T → V; T + V = 40 ≡ 14 = O → Z; A + Z = 25 = Z → Q. Bản mã: H P V Z Q. Bài giảng: is-lec-b02 trang 42.
+@q 25|9|2|short|Mật mã one-time-pad|none
+Giả sử bạn biết mã hóa của thông điệp "gui duc 100d" dùng one time pad encryption là 5c73d5340a948c86981bc294 (đề trong tài liệu nguồn bị cắt tại đây, thiếu thông điệp thứ hai).
+ans=
+note=Bản in thiếu phần còn lại của câu hỏi nên không có đáp án. Dạng đầy đủ xem câu 26–30 của đề cuối kỳ 20211.
+@doc is-exam-ck20241
+@dup 01|1|is-exam-ck20211:03|giữ bí mật khoá; phải giữ bí mật thông điệp cần mã hoá (sinh viên chọn)
+@q 02|2|2|multiple|Mật mã khóa công khai|student
+Với trình độ CNTT hiện tại, chưa có sự ra đời của máy tính lượng tử, sự an toàn của thuật toán mã hóa khóa công khai RSA dựa vào các yếu tố nào? (Chọn 2 đáp án)
+A) Bài toán phân tích thừa số nguyên tố là bất khả thi tính toán khi đầu vào có kích thước đủ lớn
+B) Hai thừa số nguyên tố sử dụng để sinh modulo n phải đủ lớn và có kích thước tương đương
+C) Tính nghịch đảo đồng dư có thể thực hiện trên cơ sở ứng dụng thuật toán GCD mở rộng
+ans=A,B
+key=B,C
+ref=is-lec-b02:55;is-lec-b02:57
+why=RSA an toàn khi không ai phân tích được n = p·q, và điều đó đòi hỏi p, q đủ lớn, gần cùng kích thước.
+C=Đây là cách tính d khi đã biết φ(n). Nó giúp tạo khóa dễ dàng, không phải lý do RSA an toàn.
+@q 03|3|2|single|Mật mã khóa công khai|student
+Phát biểu nào sau đây là SAI về mật mã khóa công khai?
+A) Nếu kích thước khóa đủ lớn, rất khó để tính được khóa bí mật (khóa riêng) từ khóa công khai
+B) Mã hóa bản tin bằng khóa công khai để đảm bảo tính bí mật
+C) Khi dùng một khóa để mã hóa thì khóa còn lại được dùng để giải mã
+D) Trong hệ thống truyền tin, khóa công khai được công bố cho tất cả; còn khóa bí mật (khóa riêng) chỉ chia sẻ giữa hai bên
+ans=D
+key=A
+ref=is-lec-b02:52-54
+why=Phát biểu sai là D: khóa riêng chỉ chủ sở hữu giữ, không chia sẻ với bất kỳ ai, kể cả bên đang trao đổi.
+A=Phát biểu này đúng: đó là điều kiện để công bố khóa công khai mà vẫn an toàn.
+B=Phát biểu này đúng: chỉ người có khóa riêng mới giải mã được.
+C=Phát biểu này đúng: hai khóa trong cặp có vai trò ngược nhau.
+@q 04|4,12|5|multiple|Xác thực danh tính|student
+Tại sao việc thêm một bước xác thực bằng mật khẩu OTP, sau khi xác thực bằng mật khẩu thông thường, khiến cho hệ thống kiểm soát truy cập trở nên an toàn hơn? (Chọn 2 đáp án)
+A) Để giành được quyền truy cập, kẻ tấn công phải chiếm đoạt được cả mật khẩu OTP và mật khẩu thông thường
+B) Mật khẩu OTP thường khó đoán ra hơn mật khẩu thông thường bất kể mật khẩu thông thường có độ dài là bao nhiêu
+C) Cho dù đã biết mật khẩu thông thường và OTP, kẻ tấn công chỉ chiếm phiên truy cập được tối đa 1 lần
+D) Có nhiều cách thức an toàn hơn để lưu trữ giá trị dùng để đối chứng mật khẩu OTP
+ans=A,C
+ref=is-lec-b05:20-21
+why=Hai lớp buộc kẻ tấn công lấy được cả hai yếu tố. OTP chỉ dùng cho một phiên nên lộ ra cũng không dùng lại được.
+B=OTP thường chỉ có 6 chữ số, dễ đoán hơn một mật khẩu dài; nó an toàn nhờ thời hạn ngắn.
+D=Cách lưu giá trị đối chứng không phải lý do OTP tăng độ an toàn.
+@q 05|5|5|single|Xác thực danh tính|student
+Khi nhận được một email thông báo từ ngân hàng và yêu cầu đăng nhập vào một Website bằng tài khoản giao dịch trực tuyến, chúng ta nên làm gì?
+A) Liên hệ với ngân hàng qua số điện thoại đã công bố trên website của ngân hàng để kiểm chứng
+B) Kiểm tra địa chỉ gửi email
+C) Kiểm tra đường dẫn (link) tới Website
+D) Tất cả các hành động trên
+ans=D
+ref=is-lec-b05:18-19
+why=Đây là dấu hiệu của lừa đảo giả mạo. Kiểm tra người gửi, đường dẫn và xác minh qua kênh khác đều cần thiết.
+A=Nên làm nhưng chưa đủ.
+B=Nên làm, nhưng địa chỉ gửi có thể bị giả mạo.
+C=Nên làm nhưng chưa đủ nếu chỉ dựa vào đường dẫn.
+note=Chữ "giao dịch" ở mép ảnh bị cắt, được đọc theo ngữ cảnh.
+@q 06|6|2|single|Chế độ mật mã khối|student
+Nếu khóa và IV được giữ nguyên trong tất cả các lần mã hóa, chế độ mã nào sau đây tạo ra các bản mã khác nhau nếu các bản rõ là giống nhau?
+A) ECB
+B) CBC
+C) CTR
+D) Không chế độ nào đã liệt kê
+ans=D
+ref=is-lec-b02:41-46
+why=Khi khóa và IV cố định, cả ba chế độ đều là hàm xác định: cùng bản rõ luôn cho cùng bản mã.
+A=ECB không dùng IV nên luôn cho cùng bản mã.
+B=CBC chỉ cho bản mã khác nhau khi IV thay đổi.
+C=CTR lặp IV còn nguy hiểm hơn vì lặp cả dòng khóa.
+@q 07|7|2|short|Cơ bản về mật mã|derived
+Trong một hệ thống sử dụng mật mã khóa đối xứng, để xác suất tấn công vét cạn thành công giảm đi 1000 lần trong khi thời gian tấn công không đổi, cần phải tăng kích thước khóa lên tối thiểu bao nhiêu bit? (Chỉ điền đáp án là số, không kèm đơn vị)
+ans=10
+src=20
+exp=Thêm n bit thì không gian khóa lớn gấp 2^n lần và xác suất thành công giảm 2^n lần. 2^9 = 512 < 1000 ≤ 2^10 = 1024 nên cần thêm 10 bit. Bài giảng: is-lec-b02 trang 18, 20.
+note=Sinh viên trong ảnh điền 20, không đúng.
+@q 08|8,33|3|single|Xác thực thông điệp|student
+Mã hóa thông điệp bằng phương pháp nào có thể đạt được cả yêu cầu về tính toàn vẹn?
+A) One-time-pad
+B) Mã hóa AES với chế độ ECB
+C) Mã hóa AES với chế độ CBC
+D) Mã hóa AES với chế độ CTR
+E) Không phải các phương pháp đã liệt kê
+ans=E
+ref=is-lec-b03:27-28;is-lec-b02:45
+why=Các phương pháp này chỉ giữ bí mật. Muốn có toàn vẹn phải dùng thêm MAC hoặc mã hóa có xác thực (ví dụ GCM).
+A=Đảo một bit của bản mã sẽ đảo đúng bit đó của bản rõ mà không bị phát hiện.
+B=Có thể đổi chỗ, xóa hoặc lặp khối mà vẫn giải mã được.
+C=Sửa IV hoặc khối bản mã làm thay đổi bản rõ mà không có cơ chế phát hiện.
+D=Giống one-time-pad: đảo bit bản mã là đảo bit bản rõ.
+@q 09|9|6|single|Phân quyền|student
+Với các khái niệm Vai trò và Phiên trong mô hình điều khiển truy nhập RBAC, những mệnh đề nào dưới đây là SAI?
+A) Hai khái niệm có thể thay thế cho nhau
+B) Tập quyền truy nhập (permission) ứng với một mã phiên cho trước được xác định thông qua các vai trò liên kết
+C) Một vai trò có thể dùng trong nhiều phiên
+D) Một phiên có thể có nhiều vai trò
+ans=A
+ref=is-lec-b06:14
+why=Vai trò là tập quyền gắn với công việc; phiên là một lần người dùng kích hoạt một số vai trò của mình. Đây là hai khái niệm khác nhau.
+B=Mệnh đề này đúng: quyền của phiên là hợp các quyền của những vai trò đang kích hoạt.
+C=Mệnh đề này đúng: nhiều phiên có thể cùng kích hoạt một vai trò.
+D=Mệnh đề này đúng: trong một phiên có thể dùng đồng thời nhiều vai trò.
+@q 10|10|5|single|Xác thực danh tính|student
+Những phương pháp nào sau đây khiến cho kẻ tấn công mất nhiều thời gian hơn để đoán thử mật khẩu của người dùng?
+A) Tăng độ dài của mật khẩu
+B) Khóa tài khoản nếu đăng nhập sai nhiều lần
+C) Sử dụng nhiều loại ký tự khác nhau
+D) Tất cả các đáp án trên đều đúng
+ans=D
+ref=is-lec-b05:5-6;is-lec-b05:12
+why=Mật khẩu dài và nhiều loại ký tự làm tăng số khả năng phải thử; khóa tài khoản làm chậm tốc độ thử.
+A=Đúng nhưng chưa đủ, hai cách còn lại cũng có tác dụng.
+B=Đúng nhưng chưa đủ.
+C=Đúng nhưng chưa đủ.
+@q 11|11,22|3|single|Mã xác thực thông điệp (MAC)|student
+Ngài chủ tịch và phó chủ tịch của một công ty muốn trao đổi thông tin với nhau theo cách đảm bảo tính toàn vẹn thông tin. Phương pháp mật mã nào dưới đây hiệu quả nhất để giải quyết vấn đề này?
+A) Dùng mã xác thực thông điệp, với khoá chia sẻ giữa hai người, và sinh tag cho mỗi thông điệp họ gửi.
+B) Dùng mã xác thực thông điệp, với khoá dùng chung cho mọi người trong công ty, và sinh tag cho mỗi thông điệp họ gửi.
+C) Dùng một sơ đồ mã hoá khoá đối xứng, với khoá chia sẻ giữa họ, và mã hoá mỗi thông điệp họ gửi.
+D) Dùng sơ đồ chữ ký số, với khoá công khai mọi người trong công ty đều biết, và ký mỗi thông điệp họ gửi.
+ans=A
+key=D
+ref=is-lec-b03:10;is-lec-b03:17
+why=Chỉ có hai người, dễ chia sẻ một khóa bí mật. MAC bảo đảm toàn vẹn và tính nhanh hơn chữ ký số nhiều lần.
+B=Ai trong công ty cũng có khóa nên đều giả mạo được thông điệp.
+C=Mã hóa giữ bí mật, không bảo đảm toàn vẹn.
+D=Vẫn bảo đảm toàn vẹn nhưng chậm hơn; chữ ký số cần thiết khi nhiều người phải kiểm tra hoặc cần chống từ chối.
+note=Sinh viên trong ảnh chọn D. Đề hỏi "hiệu quả nhất" nên MAC phù hợp hơn; đề không nêu đáp án chính thức.
+@q 12|13|6|multiple|Phân quyền|student
+Trong mô hình Bell-La Padula, nhãn bảo mật cho người dùng là (Top Secret, {Bob}), (Secret, {David}), (Confidential, {Alice, Charlie}), nhãn bảo mật cho dữ liệu là (Secret, {X}). Những người dùng nào có quyền đọc file X? (Chọn 2 đáp án)
+A) Alice
+B) Bob
+C) Charlie
+D) David
+ans=B,D
+ref=is-lec-b06:10-11
+why=Người dùng đọc được khi mức của họ cao hơn hoặc bằng mức của dữ liệu (no read up). Top Secret và Secret đều thỏa mãn với file mức Secret.
+A=Alice ở mức Confidential, thấp hơn Secret.
+C=Charlie ở mức Confidential, thấp hơn Secret.
+@dup 13|14|is-exam-ck20222:17|60 (sinh viên điền, sai; đáp án đúng là 49)
+@q 14|15|3|single|Hàm băm|student
+Giả sử chúng ta muốn sử dụng một hàm băm với kích thước đầu ra càng nhỏ càng tốt, và có khả năng kháng xung đột trước kiểu tấn công dùng nghịch lý ngày sinh nhật với thời gian chạy trong $2^{192}$ bước. Hàm băm nào sẽ là lựa chọn tốt nhất?
+A) MD5
+B) SHA-1
+C) SHA-2, với đầu ra được cắt đi còn 192 bits đầu tiên
+D) SHA-3 với kích thước đầu ra 384-bit
+ans=D
+key=A
+ref=is-lec-b03:57-59
+why=Tấn công ngày sinh cần khoảng 2^(n/2) bước. Muốn chịu được 2^192 bước thì n phải ít nhất 384 bit.
+A=MD5 có 128 bit nên chỉ cần 2^64 bước; thực tế đã bị phá.
+B=SHA-1 có 160 bit nên chỉ cần 2^80 bước; đã có đụng độ.
+C=192 bit chỉ chịu được 2^96 bước.
+@q 15|16|2|single|Mật mã khóa công khai|student
+Khi sử dụng mật mã khóa công khai, nếu Alice mã hóa bản tin bằng khóa công khai của Bob thì khóa nào có thể sử dụng để giải mã?
+A) Khóa công khai của Alice
+B) Khóa bí mật (khóa riêng) của Bob
+C) Khóa công khai của Bob
+D) Khóa bí mật (khóa riêng) của Alice
+ans=B
+ref=is-lec-b02:53-54
+why=Bản tin mã hóa bằng khóa công khai của Bob chỉ giải mã được bằng khóa riêng tương ứng của Bob.
+A=Không cùng cặp với khóa đã dùng để mã hóa.
+C=Khóa công khai chỉ dùng để mã hóa, không giải mã được.
+D=Không cùng cặp với khóa đã dùng để mã hóa.
+@q 16|17|4|multiple|PKI và chứng thư số|student
+Phát biểu nào sau đây là đúng về chứng chỉ số X.509 trong hệ thống PKI? (Chọn 3 đáp án)
+A) Dùng để chứng thực khóa công khai của một thực thể
+B) Có chữ ký số của thực thể sở hữu khóa công khai
+C) Có chữ ký số của CA phát hành chứng chỉ số
+D) Có thời hạn sử dụng
+E) Thực thể sở hữu khóa công khai có thể tự mình thay đổi thông tin trên chứng chỉ số khi cần
+ans=A,C,D
+key=C,D
+ref=is-lec-b04:45-48
+why=Chứng chỉ gắn danh tính với khóa công khai, được CA ký và chỉ có hiệu lực trong khoảng thời gian ghi trong trường Validity.
+B=Chữ ký trên chứng chỉ là của CA phát hành, không phải của chủ thể.
+E=Sửa bất kỳ thông tin nào cũng làm chữ ký của CA không còn hợp lệ.
+note=Sinh viên trong ảnh chỉ chọn C và D dù đề yêu cầu 3 đáp án.
+@q 17|18|2|multiple|Mật mã khóa công khai|student
+Những số nào dưới đây KHÔNG thể dùng để làm số p hoặc q trong quá trình sinh khoá trong hệ mật mã RSA? (Chọn 2 đáp án)
+A) 21
+B) 11
+C) 19
+D) 39
+ans=A,D
+ref=is-lec-b02:55
+why=p và q phải là số nguyên tố. 21 = 3·7 và 39 = 3·13 là hợp số.
+B=11 là số nguyên tố.
+C=19 là số nguyên tố.
+@q 18|19|3|single|Chữ ký số|student
+Sử dụng chữ ký số giúp đảm bảo sự an toàn nào cho dữ liệu?
+A) Tính bí mật
+B) Tính sẵn sàng
+C) Tính toàn vẹn
+D) Tất cả đáp án trên đều sai
+ans=C
+ref=is-lec-b03:74
+why=Dữ liệu bị sửa thì kiểm tra chữ ký sẽ thất bại. Chữ ký số còn cho tính xác thực và chống từ chối.
+A=Dữ liệu được ký vẫn đọc được.
+B=Chữ ký số không giúp dữ liệu luôn truy cập được.
+D=Phương án C đúng.
+@dup 19|20|is-exam-ck20222:18|69 (sinh viên điền, sai; đáp án đúng là 103)
+@q 20|21|2|single|Mật mã khóa đối xứng|student
+Phương pháp mật mã nào sau đây là an toàn nhất?
+A) 3DES
+B) AES
+C) DES
+D) Các phương pháp trên có độ an toàn giống nhau
+ans=B
+ref=is-lec-b02:39-40
+why=AES có khóa 128, 192 hoặc 256 bit, khối 128 bit và chưa có tấn công thực tế nào phá được.
+A=3DES chỉ có độ an toàn hiệu dụng khoảng 112 bit và khối 64 bit, đã bị khuyến cáo ngừng dùng.
+C=DES có khóa 56 bit, vét cạn được.
+D=Kích thước khóa và khối của chúng khác nhau.
+@q 21|23|3|single|Hàm băm|student
+Khi sử dụng hàm băm H, rất khó tìm thấy hai bản tin m và m' có H(m) = H(m'). Đây là tính chất nào của hàm băm?
+A) Tính kháng xung đột (phi đụng độ)
+B) Tính một chiều
+C) Tính tất định
+D) Tính ngẫu nhiên
+ans=A
+ref=is-lec-b03:39
+why=Kháng xung đột nghĩa là khó tìm hai bản tin khác nhau có cùng giá trị băm.
+B=Một chiều là khó tìm bản tin từ một giá trị băm cho trước.
+C=Tất định là cùng đầu vào luôn cho cùng đầu ra.
+D=Không phải tính chất được mô tả.
+@q 22|24|2|single|Cơ bản về mật mã|student
+Phương pháp mật mã nào sau đây không nằm cùng nhóm với các phương pháp mật mã còn lại?
+A) AES
+B) 3DES
+C) RSA
+D) DES
+ans=C
+key=A
+ref=is-lec-b02:52;is-lec-b02:39-40
+why=RSA là mật mã khóa công khai; ba phương pháp còn lại là mã khối khóa đối xứng.
+A=AES là mã khối khóa đối xứng, cùng nhóm với DES và 3DES.
+B=3DES là mã khối khóa đối xứng.
+D=DES là mã khối khóa đối xứng.
+@q 23|25|2|single|Số học đồng dư|student
+Hãy chỉ ra phát biểu đúng dưới đây (Φ là hàm số Euler dùng trong hệ mật mã công khai RSA)
+A) Φ(21) = 12 và Φ(12) = 4
+B) Φ(105) = 48 và Φ(21) = 16
+C) Φ(12) = 6 và Φ(36) = 12
+D) $Φ(p^2 \cdot q^2) = (p-1)^2 \cdot (q-1)^2$ nếu p, q là số nguyên tố
+ans=A
+key=D
+ref=is-lec-b02:55
+why=Φ(21) = 2·6 = 12. Φ(12) = Φ(4)·Φ(3) = 2·2 = 4.
+B=Φ(105) = 2·4·6 = 48 đúng, nhưng Φ(21) = 12, không phải 16.
+C=Φ(36) = 12 đúng, nhưng Φ(12) = 4, không phải 6.
+D=Φ(p²q²) = p(p−1)·q(q−1), không phải (p−1)²(q−1)².
+@q 24|26|6|single|Phân quyền|student
+Giám thị sử dụng danh sách thi để gọi sinh viên vào phòng thi và kiểm tra thẻ của sinh viên đó. Danh sách này là ví dụ của ________?
+A) Ma trận điều khiển truy cập (Access Control Matrix)
+B) Danh sách năng lực (Capability List)
+C) Danh sách điều khiển truy cập (Access Control List)
+ans=C
+ref=is-lec-b06:6
+why=Danh sách gắn với tài nguyên (phòng thi) và liệt kê những ai được vào, đúng dạng ACL.
+A=Ma trận gồm mọi chủ thể và mọi tài nguyên; ở đây chỉ có một phòng thi.
+B=Danh sách năng lực gắn với người dùng, giống như vé mà họ mang theo.
+note=Chữ ở mép ảnh ("này là") bị cắt, được đọc theo ngữ cảnh.
+@q 25|27|4|single|Diffie-Hellman|student
+Phát biểu nào sau đây là đúng về giao thức trao đổi khóa Diffie-Hellman?
+A) Yêu cầu hai bên phải chia sẻ khóa nhóm một cách bí mật
+B) Được sử dụng để trao chuyển khóa công khai của hệ mật mã khóa bất đối xứng
+C) Được sử dụng để trao chuyển khóa bí mật của hệ mật mã khóa đối xứng
+D) Sử dụng hệ mật mã RSA
+ans=C
+ref=is-lec-b04:19-20
+why=Hai bên tạo ra một giá trị bí mật chung qua kênh công khai, rồi dùng làm khóa cho mật mã đối xứng.
+A=Khóa nhóm (p, g) là công khai.
+B=Kết quả là khóa bí mật chung, không phải khóa công khai.
+D=Diffie-Hellman dựa trên bài toán logarit rời rạc, không dùng RSA.
+@q 26|7,28|3|single|Hàm băm|student
+Giả sử H và H' là các hàm băm kháng xung đột (phi đụng độ). Hàm băm H'' nào dưới đây KHÔNG có khả năng kháng xung đột (phi đụng độ)?
+A) H''(x) = H(x) || H'(x)
+B) H''(x) = H(x) || 0...0
+C) H''(x) = H(x) ⊕ H'(x)
+D) H''(x) = H(H'(x))
+ans=C
+ref=is-lec-b03:39
+why=XOR không bảo đảm kháng xung đột: nếu H' = H thì H''(x) = 0 với mọi x.
+A=Đụng độ của H'' là đụng độ của cả H và H', nên vẫn kháng xung đột.
+B=Phần 0...0 cố định nên đụng độ của H'' là đụng độ của H.
+D=Đụng độ của H'' cho đụng độ của H' hoặc của H.
+@dup 27|29|is-exam-ck20211:02|hệ khoá công khai; hệ khoá đối xứng (sinh viên chọn)
+@q 28|30|2|single|Mật mã khóa đối xứng|student
+Phát biểu nào sau đây là đúng về mật mã DES?
+A) Là phương pháp mã dòng (stream cipher)
+B) Khóa mã hóa và khóa giải mã khác nhau
+C) Rất khó để phá mã với hệ thống tính toán hiện đại ngày nay
+D) Tất cả đáp án trên đều sai
+ans=D
+ref=is-lec-b02:39
+why=DES là mã khối 64 bit, dùng chung một khóa 56 bit và đã bị vét cạn được.
+A=DES là mã khối.
+B=DES là mật mã đối xứng nên dùng chung khóa.
+C=Khóa 56 bit quá ngắn so với năng lực tính toán hiện nay.
+@q 29|31|2|single|Mật mã khóa công khai|student
+Trong các hệ thống học trực tuyến như Microsoft Teams, tại sao không sử dụng hệ mật mã khóa công khai để mã hóa các luồng video được truyền đi?
+A) Hệ mật mã khóa công khai có tốc độ tính toán chậm nên không phù hợp với yêu cầu truyền thời gian thực
+B) Các giao thức trao chuyển khóa công khai rất phức tạp
+C) Hệ mật mã khóa công khai kém an toàn hơn so với hệ mật mã khóa đối xứng
+D) Hệ mật mã khóa công khai chỉ sử dụng cho sơ đồ chữ ký số nhằm xác thực thông điệp
+ans=A
+key=D
+ref=is-lec-b02:58
+why=Mật mã khóa công khai chậm hơn nhiều so với mật mã đối xứng, không kịp cho luồng video. Thực tế dùng khóa công khai để trao đổi khóa phiên rồi mã hóa video bằng khóa đối xứng.
+B=Trao đổi khóa chỉ làm một lần lúc bắt đầu, không phải trở ngại chính.
+C=Độ an toàn phụ thuộc vào kích thước khóa và cách dùng, không phải lý do ở đây.
+D=Mật mã khóa công khai còn dùng để mã hóa và trao đổi khóa.
+note=Hai chỗ ở mép ảnh bị cắt ("khóa công khai để mã", "truyền") được đọc theo ngữ cảnh.
+@q 30|32|5|single|Giao thức xác thực|student
+Trong giao thức thách thức - phản hồi dựa trên MAC (Message Authentication Code), vai trò chính của khóa bí mật k là gì?
+A) Để tạo một thẻ (tag) xác minh tính xác thực của thông điệp và danh tính của người dùng.
+B) Để được sử dụng như một mật khẩu dùng một lần (One Time Password).
+C) Để đóng vai trò như một khóa xác minh công khai.
+D) Để mã hóa thông điệp được gửi.
+ans=A
+key=D
+ref=is-lec-b05:15;is-lec-b03:10
+why=Người dùng tính tag trên giá trị thách thức bằng khóa k; tag đúng chứng tỏ họ biết k.
+B=Khóa k dùng lâu dài; thứ thay đổi mỗi lần là giá trị thách thức.
+C=Khóa k được giữ bí mật ở cả hai bên, không công khai.
+D=MAC không mã hóa thông điệp.
+@q 31|34|2|single|Mật mã one-time-pad|student
+Kết quả mã hóa bằng mật mã one-time-pad cho chuỗi bit m = 0011 0110 1100 0111 với giá trị khóa k = 0000 1111 0011 1100 là bao nhiêu?
+A) 1100 1001 0011 1000
+B) 0011 1001 1111 1011
+C) 0000 0110 0000 0100
+D) 0011 1111 1111 1111
+ans=B
+ref=is-lec-b02:35
+why=XOR từng bit của m và k: 0011 ⊕ 0000 = 0011, 0110 ⊕ 1111 = 1001, 1100 ⊕ 0011 = 1111, 0111 ⊕ 1100 = 1011.
+A=Đây là phép đảo bit của m, không dùng khóa.
+C=Đây là phép AND của m và k.
+D=Đây là phép OR của m và k.
+@q 32|35|5|single|Xác thực danh tính|student
+(Phần đầu của đề không có trong ảnh) Trong các cách tính giá trị lưu trữ mật khẩu dưới đây, cách nào an toàn nhất? Giá trị salt không giữ bí mật, còn secret được giữ bí mật; các giá trị có kích thước 128 bit.
+A) SHA-256(password || salt)
+B) SHA-1(password)
+C) SHA-256(password || salt || secret)
+D) SHA-256(password)
+ans=C
+ref=is-lec-b05:9-10
+why=Salt buộc kẻ tấn công dò riêng từng tài khoản. Secret (pepper) giữ kín nên lộ cơ sở dữ liệu cũng chưa đủ để dò mật khẩu.
+A=Có salt nhưng thiếu giá trị bí mật: lộ cơ sở dữ liệu thì vẫn dò được từng mật khẩu.
+B=Không có salt, và SHA-1 đã lỗi thời.
+D=Không có salt nên dùng được bảng tính sẵn cho mọi tài khoản.
+note=Ảnh chỉ còn phần cuối của đề: "… salt không giữ bí mật, còn secret được giữ bí mật. Tất … có kích thước 128 bit." Câu hỏi phía trên do Claude dựng lại từ các phương án.
+@q 33|36|7|essay|Lỗ hổng truy cập bộ nhớ|derived
+(2 điểm) Một chương trình được viết bằng ngôn ngữ C như sau.
+Hàm appendArr() thêm một phần tử vào cuối mảng:
+```c
+int * appendArr(int *dst, int item, unsigned int n)
+{
+    if(dst == 0)
+        return 0;
+
+    dst[n] = item;
+
+    return dst;
+}
+```
+a) Lỗi truy cập bộ nhớ có thể xuất hiện trong hàm appendArr() như thế nào? (0.25 điểm)
+b) Viết điều kiện để hàm này được thực thi đúng đắn. (0.25 điểm)
+Hàm main():
+```c
+int main()
+{
+    int arr[16], item, n_items;
+    printf("Enter number of items: ");
+    scanf("%d", &n_items);
+    for(int i = 0; i < n_items; i++){
+        printf("Enter value of arr[%i]: ", i);
+        scanf("%d", &item);
+        appendArr(arr, item, i);
+    }
+    return 0;
+}
+```
+c) Lỗ hổng bảo mật nào có trong hàm main()? Hãy giải thích và mô tả về lỗ hổng trong tình huống này. (0.5 điểm)
+d) Mô tả và vẽ hình minh họa một cách thức khai thác lỗ hổng mà kẻ tấn công có thể thực hiện để thực thi mã nguồn của hắn. Điều kiện để tấn công thành công là gì? (0.75 điểm)
+e) Viết lại mã nguồn để vá lỗ hổng đã chỉ ra. (0.25 điểm)
+ans=a) Hàm không biết kích thước của mảng dst. Khi n lớn hơn hoặc bằng số phần tử, lệnh `dst[n] = item` ghi ra ngoài mảng (truy cập không an toàn về không gian).
+b) Tiền điều kiện: dst != NULL, dst trỏ tới mảng đã cấp phát và còn tồn tại, n < số phần tử của dst.
+c) Tràn bộ đệm trên stack: n_items do người dùng nhập và không được kiểm tra. Khi n_items > 16, vòng lặp ghi tiếp qua arr[15], lần lượt đè lên các biến khác, EBP đã lưu và địa chỉ trả về của main(). Giá trị ghi vào cũng do người dùng nhập, nên kẻ tấn công kiểm soát từng 4 byte.
+d) Chèn mã (code injection):
+```text
+địa chỉ cao  | địa chỉ trả về  | <- bị ghi đè bằng địa chỉ của arr
+             | EBP đã lưu      | <- bị ghi đè
+             | các biến khác   | <- bị ghi đè
+             | arr[15]         |
+             | ...             |
+địa chỉ thấp | arr[0]          | <- shellcode, nhập dưới dạng các số nguyên
+```
+Kẻ tấn công nhập shellcode thành các số nguyên 4 byte vào arr, nhập tiếp cho đến ô chứa địa chỉ trả về và ghi vào đó địa chỉ của arr. Khi main() kết thúc, chương trình nhảy tới shellcode. Điều kiện: n_items đủ lớn để tới được địa chỉ trả về; đoán được địa chỉ của arr (không có ASLR hoặc bị lộ địa chỉ); stack cho phép thực thi; không có giá trị canh giữ; shellcode vừa vùng nhớ ghi được. Nếu stack không cho thực thi, có thể chuyển sang return-to-libc hoặc ROP.
+e) Ví dụ sửa:
+```c
+#define MAX 16
+int *appendArr(int *dst, unsigned int size, int item, unsigned int n)
+{
+    if (dst == 0 || n >= size)
+        return 0;
+    dst[n] = item;
+    return dst;
+}
+/* trong main() */
+if (scanf("%d", &n_items) != 1 || n_items < 0 || n_items > MAX)
+    return 1;
+for (int i = 0; i < n_items; i++) {
+    if (scanf("%d", &item) != 1) return 1;
+    if (appendArr(arr, MAX, item, i) == 0) return 1;
+}
+```
+exp=Lời giải do Claude soạn dựa trên bài giảng is-lec-b07 trang 19–25 (tràn bộ đệm, chèn mã), 32–40 (phòng chống) và 49–52 (điều kiện truy cập bộ nhớ); đề không kèm đáp án.
+note=Câu tự luận chụp từ tờ đề giấy; các ý a–e do Claude đánh dấu.
+@doc is-exam-gk20211
+@dup 01|1|is-exam-gk20221:01|
+@dup 02|1|is-exam-gk20221:02|
+@dup 03|1|is-exam-gk20221:03|

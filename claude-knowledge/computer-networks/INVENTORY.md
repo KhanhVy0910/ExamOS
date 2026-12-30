@@ -95,7 +95,7 @@
 | `cn-photo-mmt9` | PROCESSED | 1 | — | 1 | past-exams/đề chụp/MMT9.jpg |  |
 | `cn-textbook-it3180` | PROCESSED | 246 | — | — | textbooks/03.-Tai-Lieu-Doc-IT3180.pdf | Giáo trình IT3180 (Công nghệ phần mềm), nằm nhầm thư mục; giữ nguyên văn để tra cứu |
 
-## Tệp trùng nội dung (cùng MD5), không xử lý lại
+## Tệp trùng nội dung, không xử lý lại
 
 - past-exams/Giải đề GK 20211.pdf = `cn-exam-gk20211-giai`
 - past-exams/đề chụp/Hình ảnh837.jpg = `cn-photo-r837`

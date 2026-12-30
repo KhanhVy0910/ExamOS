@@ -1262,162 +1262,169 @@
  {
   "subject_id": "is",
   "chapter_id": "is-ch02",
-  "question_count": 84,
-  "in_past_exams": 50,
+  "question_count": 170,
+  "in_past_exams": 121,
   "by_type": {
-   "short_answer": 39,
-   "mcq": 37,
-   "multi_select": 8
+   "short_answer": 96,
+   "multi_select": 15,
+   "mcq": 59
   },
   "topics": [
    {
-    "topic": "Mật mã cổ điển",
-    "count": 16
-   },
-   {
-    "topic": "Mật mã khóa đối xứng",
-    "count": 16
-   },
-   {
     "topic": "Mật mã khóa công khai",
-    "count": 15
+    "count": 35
    },
    {
     "topic": "Chế độ mật mã khối",
-    "count": 15
-   },
-   {
-    "topic": "Cơ bản về mật mã",
-    "count": 9
+    "count": 26
    },
    {
     "topic": "Số học đồng dư",
-    "count": 6
+    "count": 24
    },
    {
-    "topic": "Trường hữu hạn (AES)",
-    "count": 2
+    "topic": "Mật mã khóa đối xứng",
+    "count": 20
    },
    {
-    "topic": "Logarit rời rạc",
-    "count": 2
+    "topic": "Mật mã cổ điển",
+    "count": 18
    },
    {
-    "topic": "Nhóm cyclic",
-    "count": 1
-   },
-   {
-    "topic": "Đường cong elliptic",
-    "count": 1
+    "topic": "Cơ bản về mật mã",
+    "count": 16
    },
    {
     "topic": "Mật mã one-time-pad",
-    "count": 1
+    "count": 11
+   },
+   {
+    "topic": "Logarit rời rạc",
+    "count": 8
+   },
+   {
+    "topic": "Đường cong elliptic",
+    "count": 7
+   },
+   {
+    "topic": "Trường hữu hạn (AES)",
+    "count": 3
+   },
+   {
+    "topic": "Nhóm cyclic",
+    "count": 2
    }
   ]
  },
  {
   "subject_id": "is",
   "chapter_id": "is-ch03",
-  "question_count": 30,
-  "in_past_exams": 14,
+  "question_count": 60,
+  "in_past_exams": 41,
   "by_type": {
-   "short_answer": 10,
-   "multi_select": 6,
-   "mcq": 13,
+   "multi_select": 16,
+   "mcq": 27,
+   "short_answer": 16,
    "essay": 1
   },
   "topics": [
    {
+    "topic": "Chữ ký số",
+    "count": 23
+   },
+   {
     "topic": "Hàm băm",
-    "count": 14
+    "count": 18
    },
    {
     "topic": "Mã xác thực thông điệp (MAC)",
-    "count": 11
-   },
-   {
-    "topic": "Chữ ký số",
-    "count": 4
+    "count": 17
    },
    {
     "topic": "Xác thực thông điệp",
-    "count": 1
+    "count": 2
    }
   ]
  },
  {
   "subject_id": "is",
   "chapter_id": "is-ch04",
-  "question_count": 30,
-  "in_past_exams": 12,
+  "question_count": 55,
+  "in_past_exams": 36,
   "by_type": {
-   "short_answer": 8,
-   "mcq": 17,
-   "multi_select": 5
+   "short_answer": 23,
+   "mcq": 23,
+   "essay": 3,
+   "multi_select": 6
   },
   "topics": [
    {
     "topic": "Giao thức phân phối khóa",
-    "count": 15
+    "count": 17
+   },
+   {
+    "topic": "Diffie-Hellman",
+    "count": 14
    },
    {
     "topic": "Phân phối khóa công khai",
+    "count": 9
+   },
+   {
+    "topic": "Diffie-Hellman trên đường cong elliptic",
     "count": 8
    },
    {
     "topic": "PKI và chứng thư số",
-    "count": 3
-   },
-   {
-    "topic": "Diffie-Hellman",
-    "count": 2
-   },
-   {
-    "topic": "Diffie-Hellman trên đường cong elliptic",
-    "count": 2
+    "count": 7
    }
   ]
  },
  {
   "subject_id": "is",
   "chapter_id": "is-ch05",
-  "question_count": 10,
-  "in_past_exams": 0,
+  "question_count": 17,
+  "in_past_exams": 7,
   "by_type": {
-   "multi_select": 3,
-   "mcq": 7
+   "essay": 2,
+   "multi_select": 4,
+   "mcq": 11
   },
   "topics": [
    {
     "topic": "Xác thực danh tính",
-    "count": 10
+    "count": 14
+   },
+   {
+    "topic": "Giao thức xác thực",
+    "count": 3
    }
   ]
  },
  {
   "subject_id": "is",
   "chapter_id": "is-ch06",
-  "question_count": 9,
-  "in_past_exams": 0,
+  "question_count": 15,
+  "in_past_exams": 6,
   "by_type": {
-   "multi_select": 3,
-   "mcq": 4,
-   "short_answer": 2
+   "short_answer": 3,
+   "mcq": 8,
+   "multi_select": 4
   },
   "topics": [
    {
     "topic": "Phân quyền",
-    "count": 9
+    "count": 15
    }
   ]
  },
  {
   "subject_id": "is",
   "chapter_id": "is-ch07",
-  "question_count": 15,
-  "in_past_exams": 0,
+  "question_count": 16,
+  "in_past_exams": 1,
   "by_type": {
+   "essay": 1,
    "multi_select": 8,
    "mcq": 7
   },
@@ -1429,6 +1436,10 @@
    {
     "topic": "Lỗ hổng truy cập bộ nhớ (2)",
     "count": 5
+   },
+   {
+    "topic": "Lỗ hổng truy cập bộ nhớ",
+    "count": 1
    }
   ]
  },
@@ -1451,16 +1462,21 @@
  {
   "subject_id": "is",
   "chapter_id": "is-ch09",
-  "question_count": 8,
-  "in_past_exams": 0,
+  "question_count": 14,
+  "in_past_exams": 6,
   "by_type": {
-   "multi_select": 7,
-   "mcq": 1
+   "multi_select": 8,
+   "mcq": 5,
+   "essay": 1
   },
   "topics": [
    {
     "topic": "An toàn an ninh mạng",
-    "count": 8
+    "count": 12
+   },
+   {
+    "topic": "Tường lửa",
+    "count": 2
    }
   ]
  },

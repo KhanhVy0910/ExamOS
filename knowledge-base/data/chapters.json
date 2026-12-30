@@ -274,7 +274,7 @@
   "summary": "- Hệ mật gồm {KeyGen, E, D}; tính đúng đắn: $D(k,E(k,m))=m$ (tr. 15, 22).",
   "lesson_id": "lesson-is-ch02",
   "diagrams": [],
-  "question_count": 84,
+  "question_count": 170,
   "concept_count": 18,
   "formula_count": 11,
   "flashcard_count": 38
@@ -288,7 +288,7 @@
   "summary": "Bản tin cần: **nội dung toàn vẹn, nguồn gốc tin cậy, đúng thời điểm** (tr. 5). Tấn công điển hình: thay thế, giả danh, phát lại, phủ nhận.",
   "lesson_id": "lesson-is-ch03",
   "diagrams": [],
-  "question_count": 30,
+  "question_count": 60,
   "concept_count": 14,
   "formula_count": 8,
   "flashcard_count": 30
@@ -302,7 +302,7 @@
   "summary": "- Chuỗi các bước các bên phải thực hiện để hoàn thành một tác vụ (tr. 4). Yêu cầu riêng: không bên nào thu lợi hơn so với thiết kế (tr. 5).",
   "lesson_id": "lesson-is-ch04",
   "diagrams": [],
-  "question_count": 30,
+  "question_count": 55,
   "concept_count": 13,
   "formula_count": 3,
   "flashcard_count": 24
@@ -316,7 +316,7 @@
   "summary": "**Xác thực đa yếu tố**: dùng nhiều hơn một yếu tố **khác loại**.",
   "lesson_id": "lesson-is-ch05",
   "diagrams": [],
-  "question_count": 10,
+  "question_count": 17,
   "concept_count": 13,
   "formula_count": 8,
   "flashcard_count": 27
@@ -330,7 +330,7 @@
   "summary": "- AAA của điều khiển truy cập: **Authentication** (ai), **Authorization** (được làm gì), **Auditing** (đã làm gì) (tr. 2).",
   "lesson_id": "lesson-is-ch06",
   "diagrams": [],
-  "question_count": 9,
+  "question_count": 15,
   "concept_count": 13,
   "formula_count": 3,
   "flashcard_count": 22
@@ -344,7 +344,7 @@
   "summary": "- Từ địa chỉ thấp đến cao: Text, Data, **Heap** (lớn dần lên), …, **Stack** (lớn dần xuống), Kernel (tr. 4).",
   "lesson_id": "lesson-is-ch07",
   "diagrams": [],
-  "question_count": 15,
+  "question_count": 16,
   "concept_count": 14,
   "formula_count": 4,
   "flashcard_count": 25
@@ -372,7 +372,7 @@
   "summary": "IP **không mã hóa** (nghe lén), **không xác thực toàn vẹn** (sửa đổi), **không xác thực địa chỉ nguồn** (giả mạo) (tr. 18). Phần lớn giao thức khác cũng vậy.",
   "lesson_id": "lesson-is-ch09",
   "diagrams": [],
-  "question_count": 8,
+  "question_count": 14,
   "concept_count": 14,
   "formula_count": 1,
   "flashcard_count": 22

@@ -6,7 +6,7 @@ Bản hợp nhất của `claude-knowledge/` (4 môn) và `antigravity-knowledge
 |---|---|---|---|---|
 | Nhập môn kỹ thuật truyền thông | `ce` | 12 | 504 | 470 |
 | Mạng máy tính | `cn` | 6 | 899 | 882 |
-| Nhập môn an toàn thông tin | `is` | 9 | 208 | 205 |
+| Nhập môn an toàn thông tin | `is` | 9 | 369 | 365 |
 | Nguyên lý hệ điều hành | `os` | 6 | 1269 | 1267 |
 | Nhập môn Kỹ thuật phần mềm | `ktpm` | 9 | 861 | 854 |
 | Thuật toán ứng dụng | `ttud` | 11 | 285 | 205 |
@@ -47,6 +47,12 @@ Chỉ áp dụng trong bản hợp nhất, `antigravity-knowledge/` giữ nguyê
 ## Giải thích câu trắc nghiệm
 
 Câu trắc nghiệm của 5 môn `ce`, `cn`, `is`, `os`, `ktpm` có `explanation` và `option_explanations` do Claude viết (`explanation_origin: "claude"`), kèm `lecture_refs`. Với `ktpm`, `lecture_refs` là số trang của giáo trình IT3180; 12 câu giáo trình không có mục tương ứng thì `lecture_refs` rỗng và `ref_note` ghi rõ. 174 câu trắc nghiệm `ktpm` có đáp án `inferred`, cần giảng viên hoặc người học đối chiếu.
+
+## Đề cuối kỳ An toàn thông tin
+
+- Đáp án của đề 20211 (hệ thống chấm) và 20212 (giảng viên) lấy từ nguồn. Đề 20222 và 20241 chỉ có lựa chọn của người làm bài; đề 20221, đề thi thử 20211 và bộ ôn tập thầy Đức không có đáp án, nên đáp án là `inferred`.
+- Các câu có tính toán đã được tính lại bằng máy. Ba câu của đề 20211 (08, 23, 24) dùng đáp án khác hệ thống chấm; lý do ở `provenance.notes`.
+- Hai câu của đề 20212 (04, 20) có `accept_any: true`: chọn một trong hai đáp án đều được.
 
 ## Thuật toán ứng dụng
 

@@ -1,0 +1,846 @@
+{
+ "doc": "is-exam-ck20212",
+ "source": "information-security/past-exams/cuối kì/An toàn thông tin - cuối kì 20212.pdf",
+ "questions": [
+  {
+   "id": "is-exam-ck20212:01",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Chế độ mật mã khối",
+   "type": "single",
+   "stem": "Hai chế độ mật mã nào có khả năng đáp ứng tính toán song song:",
+   "options": [
+    {
+     "key": "A",
+     "text": "CBC và CTR"
+    },
+    {
+     "key": "B",
+     "text": "ECB và OFG"
+    },
+    {
+     "key": "C",
+     "text": "CBC và CTR"
+    },
+    {
+     "key": "D",
+     "text": "ECB và CTR"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20212",
+     "pages": [
+      1
+     ],
+     "no": "01"
+    }
+   ],
+   "note": "Phương án a và c trong đề in giống nhau; \"OFG\" có thể là lỗi in của OFB."
+  },
+  {
+   "id": "is-exam-ck20212:02",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã cổ điển",
+   "type": "single",
+   "stem": "Từ cùng một bản rõ, hệ số trùng khớp (IC) tính theo khóa nào sẽ là lớn nhất:",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"HelloBill\""
+    },
+    {
+     "key": "B",
+     "text": "\"Lovely\""
+    },
+    {
+     "key": "C",
+     "text": "\"abcdef\""
+    },
+    {
+     "key": "D",
+     "text": "\"Mississippii\""
+    },
+    {
+     "key": "E",
+     "text": "\"aaaaaaaaabbbbbbccccc\""
+    }
+   ],
+   "answer": [
+    "E"
+   ],
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20212",
+     "pages": [
+      1
+     ],
+     "no": "02"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20212:03",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã cổ điển",
+   "type": "single",
+   "stem": "Cho hệ mật mã dạng affine xác định thông qua công thức: y = x * k + l mod 26; trong đó x, y là vị trí ký tự trong bảng chữ cái tiếng Anh (A ở vị trí 0, B vị trí 1…, Z vị trí 25); khóa là cặp số (k, l). Số lượng giá trị khóa (k, l) thực sự phân biệt là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "260"
+    },
+    {
+     "key": "B",
+     "text": "300"
+    },
+    {
+     "key": "C",
+     "text": "312"
+    },
+    {
+     "key": "D",
+     "text": "360"
+    },
+    {
+     "key": "E",
+     "text": "338"
+    },
+    {
+     "key": "F",
+     "text": "Khác"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20212",
+     "pages": [
+      1
+     ],
+     "no": "03"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20212:04",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "PKI và chứng thư số",
+   "type": "single",
+   "stem": "Giả sử hệ thống phân cấp các cơ quan CA ở một nước X được tổ chức dạng như một đồ thị cây (có CA trung ương ở gốc của cây này) có chiều cao tối đa là 5, và cây này có 100 nút lá. Cho biết khi 2 bên A và B đăng ký vào 2 CA khác nhau trong cây này thì số lượng tối đa (X) các phép kiểm tra xác thực certificate phải làm để A có thể xác thực khóa công khai của B là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "5"
+    },
+    {
+     "key": "B",
+     "text": "100"
+    },
+    {
+     "key": "C",
+     "text": "101"
+    },
+    {
+     "key": "D",
+     "text": "10"
+    },
+    {
+     "key": "E",
+     "text": "9"
+    },
+    {
+     "key": "F",
+     "text": "Khác"
+    }
+   ],
+   "answer": [
+    "D",
+    "E"
+   ],
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20212",
+     "pages": [
+      1
+     ],
+     "no": "04"
+    }
+   ],
+   "note": "Đáp án của giảng viên: \"e hoặc d đều chấp nhận được\".",
+   "accept_any": true
+  },
+  {
+   "id": "is-exam-ck20212:05",
+   "subject": "information-security",
+   "chapter": 9,
+   "topic": "An toàn an ninh mạng",
+   "type": "multiple",
+   "stem": "Tại sao nói thủ tục bắt tay ba bước trong giao thức TCP là điểm yếu dễ tấn công? Nêu các nguyên nhân đúng (đa lựa chọn)",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thiết kế \"ngây thơ\" về ATTT"
+    },
+    {
+     "key": "B",
+     "text": "Thiết kế lúc Internet chưa tồn tại"
+    },
+    {
+     "key": "C",
+     "text": "Pha bắt tay thiếu xác thực"
+    },
+    {
+     "key": "D",
+     "text": "Pha bắt tay không làm chữ ký số"
+    },
+    {
+     "key": "E",
+     "text": "Các gói SYN quá to"
+    },
+    {
+     "key": "F",
+     "text": "Thiếu chứng chỉ số"
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20212",
+     "pages": [
+      1
+     ],
+     "no": "05"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20212:06",
+   "subject": "information-security",
+   "chapter": 6,
+   "topic": "Phân quyền",
+   "type": "short",
+   "stem": "Phân tích điểm yếu của việc xây dựng hệ điều khiển truy nhập dựa trên khái niệm ma trận điều khiển ACM bằng đúng 3 câu.",
+   "options": [],
+   "answer": "ACM là lớn nên tốn kém tài nguyên nhớ, chưa kể rất nhiều trường rỗng; việc lưu toàn bộ là không cần thiết mà có thể phân rã để tiết kiệm bộ nhớ và xử lý hiệu quả hơn; phân theo dòng hay theo cột là phổ biến nhất.",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20212",
+     "pages": [
+      1
+     ],
+     "no": "06"
+    }
+   ],
+   "explanation": "Phân theo cột cho danh sách điều khiển truy cập (ACL), phân theo hàng cho danh sách năng lực (C-List). Bài giảng: is-lec-b06 trang 5–7."
+  },
+  {
+   "id": "is-exam-ck20212:07",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa công khai",
+   "type": "short",
+   "stem": "Alice xây dựng hệ RSA cho mình dựa trên 2 số nguyên tố (p & q) có kích thước là 50 và 100 chữ số còn Cathy xây dựng với 2 số có độ dài 60 và 70 chữ số. Hãy so sánh có phân tích về tính an toàn giữa 2 trường hợp này. Bên nào tốt hơn, cho 1-2 câu phân tích.",
+   "options": [],
+   "answer": "Dường như với giải pháp của Alice thì tốt hơn vì n lớn hơn, tuy nhiên khi kẻ địch tiến hành thử phân tích thừa số nguyên tố thì sẽ sớm tìm ra p (số nhỏ) trước ➔ giải pháp của Cathy tốt hơn.",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20212",
+     "pages": [
+      1
+     ],
+     "no": "07"
+    }
+   ],
+   "explanation": "Có thuật toán phân tích mà thời gian phụ thuộc vào thừa số nhỏ nhất (ví dụ phương pháp đường cong elliptic), nên hai thừa số cần lớn và có kích thước gần nhau. Bài giảng: is-lec-b02 trang 55, 57."
+  },
+  {
+   "id": "is-exam-ck20212:08",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Mã xác thực thông điệp (MAC)",
+   "type": "multiple",
+   "stem": "Những nhận định nào về mã xác thực thông điệp MAC và mã CRC-32 là đúng (đa lựa chọn)",
+   "options": [
+    {
+     "key": "A",
+     "text": "MAC an toàn hơn"
+    },
+    {
+     "key": "B",
+     "text": "CRC-32 an toàn hơn"
+    },
+    {
+     "key": "C",
+     "text": "MAC cho phép quản lý tài nguyên"
+    },
+    {
+     "key": "D",
+     "text": "Mục đích khác nhau"
+    },
+    {
+     "key": "E",
+     "text": "Mục đích có nhiều điểm chung"
+    }
+   ],
+   "answer": [
+    "A",
+    "D",
+    "E"
+   ],
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20212",
+     "pages": [
+      1
+     ],
+     "no": "08"
+    }
+   ],
+   "note": "D và E có vẻ trái nhau nhưng đáp án của giảng viên chọn cả hai."
+  },
+  {
+   "id": "is-exam-ck20212:09",
+   "subject": "information-security",
+   "chapter": 9,
+   "topic": "Tường lửa",
+   "type": "single",
+   "stem": "Khi nào cần đặt tường lửa bảo vệ liên mạng:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Khi liên kết tài nguyên của cơ quan trong mạng nội bộ"
+    },
+    {
+     "key": "B",
+     "text": "Khi cần hệ thống phòng chống virus"
+    },
+    {
+     "key": "C",
+     "text": "Khi thường xuyên kết nối từ mạng nội bộ ra mạng Internet"
+    },
+    {
+     "key": "D",
+     "text": "Khi hệ điều hành theo DAC thay vì MAC"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20212",
+     "pages": [
+      1,
+      2
+     ],
+     "no": "09"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20212:10",
+   "subject": "information-security",
+   "chapter": 9,
+   "topic": "Tường lửa",
+   "type": "single",
+   "stem": "Bộ lọc gói trong bảo vệ có chức năng:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lọc các luồng dữ liệu với những thuộc tính lựa chọn để cho đi qua hệ thống bảo vệ."
+    },
+    {
+     "key": "B",
+     "text": "Lọc những thông tin có trong dữ liệu được mã hóa cho đi qua tường lửa."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20212",
+     "pages": [
+      2
+     ],
+     "no": "10"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20212:11",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa công khai",
+   "type": "single",
+   "stem": "Phương pháp mã hóa nào được sử dụng để mã hóa khóa bí mật khi thiết kế \"phong bì điện tử\"?",
+   "options": [
+    {
+     "key": "A",
+     "text": "thuật toán mã hoá đối xứng"
+    },
+    {
+     "key": "B",
+     "text": "thuật toán mã hóa không đối xứng"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20212",
+     "pages": [
+      2
+     ],
+     "no": "11"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20212:12",
+   "subject": "information-security",
+   "chapter": 9,
+   "topic": "An toàn an ninh mạng",
+   "type": "single",
+   "stem": "Mạng riêng ảo (VPN) dùng để:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bảo vệ việc kết nối của mạng nội bộ và các máy tính cá nhân tới mạng Internet khỏi các tác động trái phép từ bên ngoài."
+    },
+    {
+     "key": "B",
+     "text": "Bảo vệ dữ liệu trong quá trình truyền qua mạng mở."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20212",
+     "pages": [
+      2
+     ],
+     "no": "12"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20212:13",
+   "subject": "information-security",
+   "chapter": 9,
+   "topic": "An toàn an ninh mạng",
+   "type": "single",
+   "stem": "Giao thức nào được xây dựng để hỗ trợ cho hệ thống giao dịch điện tử của ngân hàng dùng thẻ?",
+   "options": [
+    {
+     "key": "A",
+     "text": "S/MIME"
+    },
+    {
+     "key": "B",
+     "text": "SET"
+    },
+    {
+     "key": "C",
+     "text": "IPSEC"
+    },
+    {
+     "key": "D",
+     "text": "TLS 1.0"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20212",
+     "pages": [
+      2
+     ],
+     "no": "13"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20212:14",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "PKI và chứng thư số",
+   "type": "single",
+   "stem": "Để xác định tính hiệu lực của chứng thư số, ta phải sử dụng những cơ chế nào dưới đây?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chính sách an ninh tích hợp"
+    },
+    {
+     "key": "B",
+     "text": "Chính sách chứng thư số"
+    },
+    {
+     "key": "C",
+     "text": "Danh sách chứng thư bị thu hồi"
+    },
+    {
+     "key": "D",
+     "text": "Các tên miền hết hiệu lực"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20212",
+     "pages": [
+      2
+     ],
+     "no": "14"
+    }
+   ],
+   "note": "Đề ghi câu này là đa lựa chọn nhưng đáp án chỉ có c."
+  },
+  {
+   "id": "is-exam-ck20212:15",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "PKI và chứng thư số",
+   "type": "single",
+   "stem": "Mô hình tin cậy PKI nào có thể được sử dụng giữa CA và các CA cấp dưới:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mô hình chứng thực chéo"
+    },
+    {
+     "key": "B",
+     "text": "Mô hình phân cấp"
+    },
+    {
+     "key": "C",
+     "text": "Mô hình bắc cầu"
+    },
+    {
+     "key": "D",
+     "text": "Mô hình liên kết"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20212",
+     "pages": [
+      2
+     ],
+     "no": "15"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20212:16",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa công khai",
+   "type": "single",
+   "stem": "Phương pháp mã hóa nào không phải là mã hóa đối xứng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "DES"
+    },
+    {
+     "key": "B",
+     "text": "El-Gamal"
+    },
+    {
+     "key": "C",
+     "text": "RC5"
+    },
+    {
+     "key": "D",
+     "text": "IDEA"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20212",
+     "pages": [
+      2
+     ],
+     "no": "16"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20212:17",
+   "subject": "information-security",
+   "chapter": 6,
+   "topic": "Phân quyền",
+   "type": "single",
+   "stem": "Mô hình Bell-LaPadulla có 2 luật viết tắt là?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"No Read Up\" & \"No Write Down\""
+    },
+    {
+     "key": "B",
+     "text": "\"No Read Down\" & \"No Write Up\""
+    },
+    {
+     "key": "C",
+     "text": "\"Read Up\" & \"Write Down\""
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20212",
+     "pages": [
+      2
+     ],
+     "no": "17"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20212:18",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa đối xứng",
+   "type": "single",
+   "stem": "Thuật toán DES dựa trên cấu trúc nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "cấu trúc Feistel"
+    },
+    {
+     "key": "B",
+     "text": "mã hóa dòng"
+    },
+    {
+     "key": "C",
+     "text": "kiến trúc SQUARE"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20212",
+     "pages": [
+      2
+     ],
+     "no": "18"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20212:19",
+   "subject": "information-security",
+   "chapter": 6,
+   "topic": "Phân quyền",
+   "type": "single",
+   "stem": "Nhận định nào về RBAC là đúng:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mô hình có tính trực giác cao, tính đại biểu, hỗ trợ cái gọi là \"đặc quyền tối thiểu\""
+    },
+    {
+     "key": "B",
+     "text": "Là thừa kế có chọn lọc từ mô hình DAC và MAC, trong đó khái niệm vai trò khái quát hóa khái niệm nhóm"
+    },
+    {
+     "key": "C",
+     "text": "Thể hiện quan hệ thừa kế giữa các phiên bản mô hình theo thời gian: RBAC0→ RBAC1→ RBAC2→ RBAC3"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20212",
+     "pages": [
+      3
+     ],
+     "no": "19"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20212:20",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa công khai",
+   "type": "single",
+   "stem": "Thuật toán RSA thuộc dạng nào của thuật mã hóa (xét trên phương diện an toàn)?",
+   "options": [
+    {
+     "key": "A",
+     "text": "An toàn vô điều kiện"
+    },
+    {
+     "key": "B",
+     "text": "An toàn chứng minh được"
+    },
+    {
+     "key": "C",
+     "text": "An toàn thực tiễn"
+    }
+   ],
+   "answer": [
+    "B",
+    "C"
+   ],
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20212",
+     "pages": [
+      3
+     ],
+     "no": "20"
+    }
+   ],
+   "note": "Đáp án của giảng viên: \"b hoặc c\".",
+   "accept_any": true
+  },
+  {
+   "id": "is-exam-ck20212:21",
+   "subject": "information-security",
+   "chapter": 5,
+   "topic": "Giao thức xác thực",
+   "type": "essay",
+   "stem": "(Tự luận, câu 1) Sinh viên xác định X = MSSV mod 2 và Y = <hàng chục của MSSV> mod 2.\nThầy Lâm giới thiệu giao thức PRT_AU và bốn sinh viên An, Bình, Chi, Dũng đưa ra các phiên bản mới:\nPRT_AU (thầy Lâm): 1) A→S: ID_A; 2) S→A: Password Request; 3) A→S: H(PW_A) || T\nPROT_00 (An): 1) A→S: ID_A; 2) S→A: R; 3) A→S: H(PW_A || R)\nPROT_10 (Bình): 1) A→S: ID_A; 2) S→A: R; 3) A→S: H(PW_A || R); 4) S→A: {ks} p_A\nPROT_01 (Chi): A→S: ID_A || H(PW_A || T) || T\nPROT_11 (Dũng): 1) A→S: ID_A; 2) S→A: R; 3) A→S: {R+1} p_A; 4) S→A: {ks} p_A, trong đó p_A = H(PW_A)\nKý hiệu: ID_A là danh tính của A; R là một số ngẫu nhiên; T là nhãn thời gian tại thời điểm hiện thời; PW_A là chuỗi ký tự mật khẩu của A; p_A là giá trị băm của mật khẩu của A, H là hàm băm xác định công bố trước.\nPhân tích rõ mục đích của PRT_AU và từ đó so sánh với PROT_0X để thấy rõ ưu nhược điểm.",
+   "options": [],
+   "answer": "Mục đích của giao thức PRT_AU là xác thực danh tính (trong đăng nhập) bằng mật khẩu. Hệ thống (S) chỉ cần lưu giá trị băm của mật khẩu.\nSo với giải pháp của An hay Chi, PRT_AU yếu hơn: có vẻ dùng timestamp để chống tấn công phát lại nhưng không thành công, vì kẻ địch hoàn toàn có thể tạo T giả kết hợp với H(PW_A) đã nghe trộm. Giải pháp của An và Chi đều chống được replay attack: An dùng cơ chế thách thức-đáp ứng với số ngẫu nhiên R, còn Chi đưa T vào trong băm nên không thể can thiệp. Ở cả 2 giải pháp này S phải lưu chính mật khẩu của A (chứ không phải chỉ giá trị băm).",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20212",
+     "pages": [
+      3,
+      4
+     ],
+     "no": "21"
+    }
+   ],
+   "explanation": "Bài giảng: is-lec-b05 trang 13–16 (PAP, CHAP, xác thực bằng khóa chung)."
+  },
+  {
+   "id": "is-exam-ck20212:22",
+   "subject": "information-security",
+   "chapter": 5,
+   "topic": "Giao thức xác thực",
+   "type": "essay",
+   "stem": "(Tự luận, câu 2) Cho các giao thức:\nPRT_AU (thầy Lâm): 1) A→S: ID_A; 2) S→A: Password Request; 3) A→S: H(PW_A) || T\nPROT_00 (An): 1) A→S: ID_A; 2) S→A: R; 3) A→S: H(PW_A || R)\nPROT_10 (Bình): 1) A→S: ID_A; 2) S→A: R; 3) A→S: H(PW_A || R); 4) S→A: {ks} p_A\nPROT_01 (Chi): A→S: ID_A || H(PW_A || T) || T\nPROT_11 (Dũng): 1) A→S: ID_A; 2) S→A: R; 3) A→S: {R+1} p_A; 4) S→A: {ks} p_A, trong đó p_A = H(PW_A)\nKý hiệu: ID_A là danh tính của A; R là một số ngẫu nhiên; T là nhãn thời gian tại thời điểm hiện thời; PW_A là chuỗi ký tự mật khẩu của A; p_A là giá trị băm của mật khẩu của A, H là hàm băm xác định công bố trước.\nPhân tích chỉ rõ sự khác biệt và tính năng mới của PROT_1Y so với hai giao thức ở câu trên (PRT_AU và PROT_0X).",
+   "options": [],
+   "answer": "Điểm mới chung so với PRT_AU là xác thực với cơ chế thách thức-đáp ứng dùng giá trị ngẫu nhiên R, luôn thay đổi qua các phiên, vì thế kẻ địch không thể phát lại bản ghi cũ một cách tầm thường. Giải pháp của Bình vẫn cần S lưu mật khẩu gốc của người sử dụng, còn giải pháp của Dũng thì S chỉ cần lưu giá trị băm của mật khẩu.\nTính năng mới (và cũng là điểm khác biệt chính với PROT_0X) là PROT_1Y tạo ra khóa phiên mới cho người dùng A, có thể dùng luôn để kết nối bằng mật mã với hệ thống trong phần trao đổi dữ liệu tiếp theo.",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20212",
+     "pages": [
+      3,
+      4
+     ],
+     "no": "22"
+    }
+   ],
+   "explanation": "Bài giảng: is-lec-b05 trang 13–16; is-lec-b04 trang 16–18."
+  },
+  {
+   "id": "is-exam-ck20212:23",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "Giao thức phân phối khóa",
+   "type": "essay",
+   "stem": "(Tự luận, câu 3) Thầy Lâm sau đó trình bày một phiên bản nâng cao khác và thách thức lớp phân tích và tìm ra vấn đề còn tồn tại.\n1) A→S: ID_A || ID_B || r1\n2) S→A: {ID_A || ID_B || r1 || ks || {ID_A || ks || r1} p_B } p_A\n3) A→B: {ID_A || ks || r1} p_B\n4) B→A: {r2} ks\n5) A→B: {r1 + r2} ks\nSinh viên Đạt đã phân tích đúng vấn đề tồn tại và tìm ra giải pháp khắc phục thành công, chỉ cần thực hiện 1 sửa đổi ở bước 5. Em hãy phân tích mục đích của giao thức và thử đoán xem vấn đề tồn tại mà Đạt chỉ ra. Nếu có thể hãy chỉ ra giải pháp khắc phục cũng như ý tưởng giải quyết của Đạt.",
+   "options": [],
+   "answer": "Giao thức tạo khóa phiên cho A và B thông qua hỗ trợ của S (bao hàm sự xác thực của S đối với A) và hy vọng chống được kẻ địch biết khóa phiên cũ. Ý tưởng của người thiết kế là kẻ địch có khóa phiên cũ cũng không thể đáp ứng thành công ở bước 5 do không biết r1.\nTuy nhiên kẻ địch có thể đã ghi chép toàn bộ các thông điệp trong quá khứ, nên truy được các thông điệp đã dùng với khóa phiên cũ và từ đó tìm ra r1. Đây là điểm yếu Đạt đã phát hiện. Giải pháp khắc phục là che giấu r1, chẳng hạn dùng băm trong bước 5.",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20212",
+     "pages": [
+      4
+     ],
+     "no": "23"
+    }
+   ],
+   "explanation": "Vì sao tìm được r1: có ks cũ, kẻ địch giải mã bước 4 cũ được r2, giải mã bước 5 cũ được r1 + r2, rồi trừ ra r1. Sau đó phát lại bước 3 cũ và trả lời đúng bước 5. Nếu bước 5 gửi {H(r1 || r2)} ks thì không tính ngược ra r1 được. Ngoài ra r1 đã gửi rõ ở bước 1, nên muốn che giấu r1 thật sự thì bước 1 cũng không được để lộ r1. Bài giảng: is-lec-b04 trang 24–27.",
+   "note": "Phần đáp án là của giảng viên (bản \"đáp án vắn tắt\"), đã biên tập câu chữ. Lưu ý r1 bị gửi rõ ở bước 1 là nhận xét của Claude, không có trong đáp án."
+  }
+ ],
+ "shared_question_refs": []
+}

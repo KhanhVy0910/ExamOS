@@ -1952,6 +1952,123 @@
   ]
  },
  {
+  "id": "is-exam-ck20211",
+  "subject_id": "is",
+  "kind": "exam",
+  "source_path": "input-materials/information-security/past-exams/cuối kì/An toàn thông tin - cuối kì 20211.pdf",
+  "pages": 13,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Bản có kết quả chấm; quiz_ATTT.pdf là bản trùng",
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-exam-ck20211.md"
+  ]
+ },
+ {
+  "id": "is-exam-ck20212",
+  "subject_id": "is",
+  "kind": "exam",
+  "source_path": "input-materials/information-security/past-exams/cuối kì/An toàn thông tin - cuối kì 20212.pdf",
+  "pages": 4,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Kèm đáp án vắn tắt của giảng viên",
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-exam-ck20212.md"
+  ]
+ },
+ {
+  "id": "is-exam-ck20221",
+  "subject_id": "is",
+  "kind": "exam",
+  "source_path": "input-materials/information-security/past-exams/cuối kì/An toàn thông tin - cuối kì 20221.pdf",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Đề không kèm đáp án",
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-exam-ck20221.md"
+  ]
+ },
+ {
+  "id": "is-exam-ck20222",
+  "subject_id": "is",
+  "kind": "exam",
+  "source_path": "input-materials/information-security/past-exams/cuối kì/An toàn thông tin - cuối kì 20222.pdf",
+  "pages": 9,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Đáp án bút đỏ của người làm bài; exam_20222_cki.pdf là bản trùng",
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-exam-ck20222.md"
+  ]
+ },
+ {
+  "id": "is-exam-ck20241",
+  "subject_id": "is",
+  "kind": "exam",
+  "source_path": "input-materials/information-security/past-exams/cuối kì/An toàn thông tin - cuối kì 20241.pdf",
+  "pages": 36,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Ảnh chụp màn hình thi, đã che cột có thông tin cá nhân; lựa chọn trong ảnh là của người làm bài",
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-exam-ck20241.md"
+  ]
+ },
+ {
+  "id": "is-exam-thu20211",
+  "subject_id": "is",
+  "kind": "exam",
+  "source_path": "input-materials/information-security/past-exams/cuối kì/An toàn thông tin - thi thử kì 20211.pdf",
+  "pages": 10,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Đề thi thử, chưa có đáp án",
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-exam-thu20211.md"
+  ]
+ },
+ {
+  "id": "is-bank-duc",
+  "subject_id": "is",
+  "kind": "question-bank",
+  "source_path": "input-materials/information-security/past-exams/cuối kì/An toàn thông tin - ôn tập thầy Đức.pdf",
+  "pages": 10,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Câu hỏi ôn tập theo chủ đề, chưa có đáp án",
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-bank-duc.md"
+  ]
+ },
+ {
+  "id": "is-exam-gk20211",
+  "subject_id": "is",
+  "kind": "exam",
+  "source_path": "input-materials/information-security/past-exams/cuối kì/De-thi_ATTT_2021.pdf",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Đề giữa kỳ nằm trong thư mục cuối kì; 3 câu trùng is-exam-gk20221",
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-exam-gk20211.md"
+  ]
+ },
+ {
+  "id": "is-note-ontap",
+  "subject_id": "is",
+  "kind": "notes",
+  "source_path": "input-materials/information-security/past-exams/cuối kì/attt_gki_ontap_TS.docx",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Ghi chú ôn giữa kỳ của sinh viên, có thể có lỗi",
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-note-ontap.md"
+  ]
+ },
+ {
   "id": "os-bank-300",
   "subject_id": "os",
   "kind": "question-bank",

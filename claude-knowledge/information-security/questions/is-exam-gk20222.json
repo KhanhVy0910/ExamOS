@@ -147,7 +147,7 @@
    "stem": "Hãy tính logarit rời rạc của 5 cơ sở 2 trong $\\mathbb{Z}_{13}^*$.",
    "options": [],
    "answer": "9",
-   "answer_source": "derived",
+   "answer_source": "graded",
    "origin": "transcribed",
    "occurrences": [
     {
@@ -158,7 +158,8 @@
      "no": "06"
     }
    ],
-   "explanation": "Luỹ thừa của 2 mod 13: 2, 4, 8, 3, 6, 12, 11, 9, 5 nên $2^9 = 512 \\equiv 5$."
+   "explanation": "Luỹ thừa của 2 mod 13: 2, 4, 8, 3, 6, 12, 11, 9, 5 nên $2^9 = 512 \\equiv 5$.",
+   "note": "Đáp án khớp với hệ thống chấm của đề cuối kỳ 20211, câu 35."
   },
   {
    "id": "is-exam-gk20222:07",
@@ -188,7 +189,7 @@
    "answer": [
     "A"
    ],
-   "answer_source": "derived",
+   "answer_source": "graded",
    "origin": "transcribed",
    "occurrences": [
     {
@@ -198,7 +199,8 @@
      ],
      "no": "07"
     }
-   ]
+   ],
+   "note": "Đáp án khớp với hệ thống chấm của đề cuối kỳ 20211, câu 39."
   },
   {
    "id": "is-exam-gk20222:08",
@@ -275,7 +277,7 @@
    "stem": "Giả sử bạn biết mã hóa của thông điệp \"gui duc 100d\" dùng one time pad encryption là 6c73d5240a948c86981bc294 (bản rõ ở dạng mã ASCII 8-bit và bản mã được viết ở dạng hexa). Bản mã của thông điệp \"gui duc 321d\" với cùng khóa OTP là gì?\nChú ý: bạn chỉ điền mã ASCII 8-bit của bản mã ở dạng hexa.",
    "options": [],
    "answer": "6c73d5240a948c869a19c394",
-   "answer_source": "derived",
+   "answer_source": "graded",
    "origin": "transcribed",
    "occurrences": [
     {
@@ -286,7 +288,8 @@
      "no": "12"
     }
    ],
-   "explanation": "Cùng khoá nên $c_2 = c_1 \\oplus m_1 \\oplus m_2$. Hai thông điệp chỉ khác ở byte 9–11: '1'⊕'3' = 02, '0'⊕'2' = 02, '0'⊕'1' = 01. Do đó 98→9a, 1b→19, c2→c3, các byte khác giữ nguyên. Bài giảng: is-lec-b02 trang 35."
+   "explanation": "Cùng khoá nên $c_2 = c_1 \\oplus m_1 \\oplus m_2$. Hai thông điệp chỉ khác ở byte 9–11: '1'⊕'3' = 02, '0'⊕'2' = 02, '0'⊕'1' = 01. Do đó 98→9a, 1b→19, c2→c3, các byte khác giữ nguyên. Bài giảng: is-lec-b02 trang 35.",
+   "note": "Đáp án khớp với hệ thống chấm của đề cuối kỳ 20211, câu 27."
   },
   {
    "id": "is-exam-gk20222:13",

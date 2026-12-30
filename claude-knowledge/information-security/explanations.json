@@ -3717,5 +3717,1835 @@
   "origin": "claude",
   "conflict_with_source": false,
   "answer_added": false
+ },
+ "is-exam-ck20211:01": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Mật mã khóa đối xứng dùng chung một khóa bí mật cho cả mã hóa và giải mã.",
+  "why_wrong": {
+   "B": "Đây là cách mã hóa của mật mã khóa công khai.",
+   "C": "Hai khóa khác nhau là đặc điểm của mật mã khóa bất đối xứng.",
+   "D": "Hệ đối xứng không có khóa công khai."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     21,
+     22
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20211:02": {
+  "answer": [
+   "A",
+   "D"
+  ],
+  "why_correct": "Chỉ hai loại hệ mật mã có phép mã hóa và giải mã, nên chỉ chúng che được nội dung thông điệp.",
+  "why_wrong": {
+   "B": "Hàm băm tạo giá trị tóm lược, dùng để kiểm tra toàn vẹn.",
+   "C": "Chữ ký số cho tính xác thực, toàn vẹn và chống từ chối; thông điệp vẫn đọc được.",
+   "E": "MAC cho tính xác thực và toàn vẹn, không che nội dung."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     22
+    ]
+   },
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     53
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20211:03": {
+  "answer": [
+   "C",
+   "D"
+  ],
+  "why_correct": "Theo nguyên lý Kerckhoffs, độ an toàn phải dựa vào khóa bí mật; mục tiêu của hệ là giữ kín thông điệp rõ.",
+  "why_wrong": {
+   "A": "Độ ổn định của đường truyền không liên quan đến độ an toàn của hệ mật.",
+   "B": "Trái nguyên lý Kerckhoffs: hệ phải an toàn ngay cả khi thuật toán bị biết."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     15
+    ]
+   },
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     23
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20211:04": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Khóa k ngẫu nhiên đều và độc lập với x nên x ⊕ k cũng phân bố đều, với mọi x.",
+  "why_wrong": {
+   "A": "Nếu x toàn bit 0 thì y = k, vẫn là dãy ngẫu nhiên.",
+   "C": "Ngược lại: y luôn phân bố đều.",
+   "D": "XOR với khóa ngẫu nhiên không làm mất tính ngẫu nhiên."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     35
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20211:05": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Chỉ người ký có khóa bí mật (khóa riêng), nên chỉ họ tạo được chữ ký; ai cũng kiểm tra được bằng khóa công khai.",
+  "why_wrong": {
+   "A": "Mật khẩu dùng để xác thực danh tính, không dùng để ký.",
+   "C": "Khóa phiên do hai bên cùng giữ nên không chứng minh được ai đã ký.",
+   "D": "Khóa công khai ai cũng có; nó dùng để kiểm tra chữ ký."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     70,
+     71
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20211:13": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Y_i = X_i^b = g^(a_i·b). Lũy thừa với 1/a_i (nghịch đảo của a_i mod q) khử a_i, còn lại g^b.",
+  "why_wrong": {
+   "A": "Cho g^(a_i²·b), không phải g^b.",
+   "C": "Cho g^(−b), là nghịch đảo của khóa.",
+   "D": "Cho g^(−a_i²·b)."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     19
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20211:23": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Chữ ký hợp lệ khi σ^e mod n = m. Tính với e = 7, n = 9797 chỉ có 7912^7 mod 9797 = 2600 khớp.",
+  "why_wrong": {
+   "A": "1683^7 mod 9797 = 5581 ≠ 4706.",
+   "B": "7102^7 mod 9797 = 1756 ≠ 2015.",
+   "D": "1629^7 mod 9797 = 651 ≠ 1894."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     71
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": true,
+  "answer_added": false
+ },
+ "is-exam-ck20211:24": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Chữ ký hợp lệ khi σ^e mod n = m. Chỉ có 7103^7 mod 9797 = 2015 khớp.",
+  "why_wrong": {
+   "A": "8502^7 mod 9797 = 7320 ≠ 2600.",
+   "C": "1629^7 mod 9797 = 651 ≠ 1894.",
+   "D": "1683^7 mod 9797 = 5581 ≠ 4706."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     71
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": true,
+  "answer_added": false
+ },
+ "is-exam-ck20212:01": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "ECB mã hóa từng khối độc lập; CTR mã hóa các giá trị đếm độc lập. Cả hai đều tính được nhiều khối cùng lúc.",
+  "why_wrong": {
+   "A": "CBC mã hóa tuần tự: mỗi khối cần bản mã của khối trước.",
+   "B": "OFB (đề in \"OFG\") sinh dòng khóa tuần tự nên không song song được.",
+   "C": "Trùng nội dung phương án A: CBC mã hóa tuần tự."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     41,
+     42,
+     43,
+     44,
+     45,
+     46
+    ]
+   },
+   {
+    "doc": "is-textbook",
+    "pages": [
+     67,
+     68,
+     69
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20212:02": {
+  "answer": [
+   "E"
+  ],
+  "why_correct": "IC càng lớn khi số bảng thế khác nhau càng ít. Khóa này chỉ có 3 chữ cái khác nhau (a, b, c) nên chỉ dùng 3 bảng thế.",
+  "why_wrong": {
+   "A": "Có 6 chữ cái khác nhau (h, e, l, o, b, i).",
+   "B": "Có 5 chữ cái khác nhau (l, o, v, e, y).",
+   "C": "Có 6 chữ cái khác nhau.",
+   "D": "Có 4 chữ cái khác nhau (m, i, s, p), vẫn nhiều hơn 3."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-textbook",
+    "pages": [
+     42
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20212:03": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "k phải nguyên tố cùng nhau với 26 để giải mã được: có φ(26) = 12 giá trị. l tùy ý: 26 giá trị. Tổng 12·26 = 312.",
+  "why_wrong": {
+   "A": "260 = 10·26, thiếu hai giá trị k.",
+   "B": "300 = 12·25, bỏ sót một giá trị của l.",
+   "D": "360 không phải bội của 26 nên không thể là số cặp khóa.",
+   "E": "338 = 13·26, tính cả k = 13, nhưng 13 không nguyên tố cùng nhau với 26.",
+   "F": "Đáp án đúng đã có trong danh sách."
+  },
+  "lecture_refs": [],
+  "ref_note": "Bài giảng không trình bày mật mã affine.",
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20212:04": {
+  "answer": [
+   "D",
+   "E"
+  ],
+  "why_correct": "Số phép kiểm tra bằng độ dài đường đi giữa CA của A và CA của B. Đường dài nhất đi từ lá lên gốc rồi xuống lá khác: khoảng 2·5 = 10 bước, hoặc 9 tùy cách tính bước cuối. Đáp án của giảng viên chấp nhận cả hai.",
+  "why_wrong": {
+   "A": "5 chỉ là quãng đường từ lá lên gốc, chưa tính chiều đi xuống.",
+   "B": "Số nút lá không quyết định độ dài chuỗi chứng thực.",
+   "C": "Không cần kiểm tra mọi CA trong cây.",
+   "F": "Đáp án đã có trong danh sách."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     54,
+     55,
+     56,
+     57
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20212:05": {
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "why_correct": "TCP ra đời khi mạng còn nhỏ và các bên tin nhau, nên không tính đến kẻ tấn công. Bắt tay không kiểm tra danh tính bên gửi SYN, vì vậy có thể giả mạo địa chỉ và gây ngập SYN.",
+  "why_wrong": {
+   "D": "Chữ ký số chỉ là một cách xác thực; thiếu nó không phải nguyên nhân, và ký mỗi gói SYN còn làm máy chủ tốn tài nguyên hơn.",
+   "E": "Gói SYN rất nhỏ.",
+   "F": "Như D: chứng chỉ số là một công cụ cụ thể, vấn đề gốc là thiếu xác thực."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     23
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20212:08": {
+  "answer": [
+   "A",
+   "D",
+   "E"
+  ],
+  "why_correct": "MAC dùng khóa bí mật nên kẻ tấn công không tạo lại được. CRC-32 chỉ phát hiện lỗi ngẫu nhiên. Mục đích vì thế khác nhau, nhưng cả hai đều dùng để phát hiện dữ liệu bị thay đổi.",
+  "why_wrong": {
+   "B": "CRC-32 không có khóa và là phép tuyến tính, ai cũng tính lại được sau khi sửa dữ liệu.",
+   "C": "MAC không liên quan đến quản lý tài nguyên."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20212:09": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Tường lửa đặt ở ranh giới giữa mạng nội bộ và mạng ngoài để kiểm soát lưu lượng qua lại.",
+  "why_wrong": {
+   "A": "Liên kết trong nội bộ không đi qua ranh giới với mạng ngoài.",
+   "B": "Chống virus là việc của phần mềm chống mã độc.",
+   "D": "Mô hình điều khiển truy cập của hệ điều hành không quyết định việc đặt tường lửa."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     40,
+     41,
+     42
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20212:10": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Bộ lọc gói xét các thuộc tính ở phần tiêu đề (địa chỉ, cổng, giao thức) để cho qua hoặc chặn.",
+  "why_wrong": {
+   "B": "Tường lửa lọc gói không đọc được nội dung đã mã hóa."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     40,
+     41,
+     42
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20212:11": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Phong bì số mã hóa dữ liệu bằng khóa đối xứng, rồi mã hóa chính khóa đó bằng khóa công khai của người nhận.",
+  "why_wrong": {
+   "A": "Thuật toán đối xứng dùng để mã hóa phần dữ liệu; nếu dùng cho khóa thì hai bên lại phải có sẵn một khóa chung."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     58
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20212:12": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "VPN tạo đường hầm được mã hóa và xác thực giữa các điểm trên nền mạng công cộng.",
+  "why_wrong": {
+   "A": "Đây là chức năng của tường lửa."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-textbook",
+    "pages": [
+     175,
+     176
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20212:13": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "SET (Secure Electronic Transaction) được thiết kế riêng cho thanh toán bằng thẻ qua mạng.",
+  "why_wrong": {
+   "A": "S/MIME bảo vệ thư điện tử.",
+   "C": "IPsec bảo vệ gói tin ở tầng mạng.",
+   "D": "TLS bảo vệ kênh truyền nói chung, không riêng cho giao dịch thẻ."
+  },
+  "lecture_refs": [],
+  "ref_note": "Bài giảng không trình bày giao thức SET.",
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20212:14": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "CRL cho biết chứng thư đã bị thu hồi trước hạn hay chưa.",
+  "why_wrong": {
+   "A": "Không cho biết trạng thái của một chứng thư cụ thể.",
+   "B": "Chính sách chứng thư quy định cách cấp và dùng, không cho biết chứng thư còn hiệu lực hay không.",
+   "D": "Tên miền hết hạn không phải cơ chế kiểm tra chứng thư."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     49,
+     50
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20212:15": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Trong mô hình phân cấp, mỗi CA chứng thực cho các CA cấp dưới của nó.",
+  "why_wrong": {
+   "A": "Chứng thực chéo là giữa các CA ngang hàng.",
+   "C": "CA bắc cầu nối các hệ thống PKI độc lập.",
+   "D": "Mô hình liên kết là giữa các tổ chức khác nhau, không phải quan hệ cấp trên và cấp dưới."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     54,
+     55
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20212:16": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "ElGamal là hệ mật mã khóa công khai, dựa trên bài toán logarit rời rạc.",
+  "why_wrong": {
+   "A": "DES là mã khối đối xứng.",
+   "C": "RC5 là mã khối đối xứng.",
+   "D": "IDEA là mã khối đối xứng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     52,
+     53,
+     54
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20212:17": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Không đọc lên và không ghi xuống để thông tin mật không chảy xuống mức thấp hơn.",
+  "why_wrong": {
+   "B": "Đây là hai luật của mô hình Biba, bảo vệ tính toàn vẹn.",
+   "C": "Đây chính là hai hành vi mà mô hình cấm."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     10
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20212:18": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "DES gồm 16 vòng Feistel: mỗi vòng biến đổi một nửa khối rồi đổi chỗ hai nửa.",
+  "why_wrong": {
+   "B": "DES là mã khối 64 bit.",
+   "C": "SQUARE là tiền thân của AES (Rijndael)."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-textbook",
+    "pages": [
+     65
+    ]
+   },
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     39
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20212:19": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Vai trò phản ánh trực tiếp công việc trong tổ chức; mỗi vai trò chỉ được gán các quyền cần thiết.",
+  "why_wrong": {
+   "B": "RBAC là mô hình riêng, không phải bản thừa kế từ DAC và MAC.",
+   "C": "RBAC1 và RBAC2 cùng mở rộng trực tiếp từ RBAC0, còn RBAC3 kết hợp cả hai; đây không phải chuỗi nối tiếp theo thời gian."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     14
+    ]
+   },
+   {
+    "doc": "is-textbook",
+    "pages": [
+     148
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20212:20": {
+  "answer": [
+   "B",
+   "C"
+  ],
+  "why_correct": "RSA dựa trên một bài toán được tin là khó (phân tích thừa số, căn bậc e) nên có thể xếp vào an toàn chứng minh được theo nghĩa quy về bài toán khó, hoặc an toàn thực tiễn vì chưa ai phá được với khóa đủ dài. Đáp án của giảng viên chấp nhận cả hai.",
+  "why_wrong": {
+   "A": "Kẻ tấn công có đủ năng lực tính toán sẽ phân tích được n, nên RSA không an toàn vô điều kiện."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     17,
+     18
+    ]
+   },
+   {
+    "doc": "is-textbook",
+    "pages": [
+     31,
+     32
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20222:02": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "MAC dùng đúng khóa chung sẵn có để tạo và kiểm tra mã xác thực; kẻ tấn công không có khóa nên không sửa được thông điệp.",
+  "why_wrong": {
+   "B": "Hàm băm không có khóa: kẻ tấn công sửa thông điệp rồi tính lại giá trị băm.",
+   "C": "Mã hóa giữ bí mật, không bảo đảm toàn vẹn.",
+   "D": "Mã hóa khóa công khai cũng chỉ giữ bí mật; ai cũng tạo được bản mã mới.",
+   "E": "Mã khối là khối xây dựng, tự nó không xác thực thông điệp.",
+   "F": "Chữ ký số cũng bảo đảm toàn vẹn nhưng chậm hơn và cần cặp khóa, không tận dụng khóa chung đã có."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     10
+    ]
+   },
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     17
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20222:04": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Nén dựa vào quy luật lặp trong bản rõ. Bản mã trông như ngẫu nhiên nên nén sau khi mã hóa gần như không giảm được dung lượng.",
+  "why_wrong": {
+   "B": "Bản mã không còn quy luật để nén.",
+   "C": "Nén bản rõ trước khi mã hóa vẫn có tác dụng.",
+   "D": "Mã hóa trước rồi nén thì không nén được."
+  },
+  "lecture_refs": [],
+  "ref_note": "Bài giảng không trình bày việc kết hợp nén với mã hóa.",
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20222:07": {
+  "answer": [
+   "B",
+   "D"
+  ],
+  "why_correct": "Mỗi người dùng có một cặp khóa khác nhau: khóa công khai để người khác mã hóa, khóa bí mật để mình giải mã.",
+  "why_wrong": {
+   "A": "Đây là đặc điểm của mật mã khóa đối xứng.",
+   "C": "Nếu giải mã bằng khóa công khai thì ai cũng đọc được; thao tác với khóa bí mật trước là ký, không phải mã hóa."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     52,
+     53,
+     54
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20222:09": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "Khi N = p nguyên tố thì φ(N) = p − 1, ai cũng tính được. Vì vậy d = e⁻¹ mod (p − 1) tìm được ngay bằng thuật toán Euclid mở rộng.",
+  "why_wrong": {
+   "A": "−e không phải nghịch đảo của e.",
+   "B": "e² không phải nghịch đảo của e.",
+   "C": "Số mũ phải lấy theo modulo φ(N) = p − 1, không phải p."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     55
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20222:10": {
+  "answer": [
+   "A",
+   "E"
+  ],
+  "why_correct": "A chính là bài toán logarit rời rạc. E tương đương với A: nếu tìm được x thì x + 1 là logarit của y.",
+  "why_wrong": {
+   "B": "Dễ: lũy thừa nhanh rồi nhân với g.",
+   "C": "Dễ: chỉ cần lũy thừa nhanh.",
+   "D": "Dễ: tự chọn x rồi tính y."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     19
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20222:13": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Chữ ký hợp lệ khi σ^e mod n = m: 7496^7 mod 9797 = 2601.",
+  "why_wrong": {
+   "B": "8667^7 mod 9797 = 1895 ≠ 1894.",
+   "C": "4976^7 mod 9797 = 2171 ≠ 4707.",
+   "D": "8159^7 mod 9797 = 1035 ≠ 2016."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     71
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20222:14": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Alice: B^a = (g^(1/b))^a = g^(a/b). Bob: A^(1/b) = (g^a)^(1/b) = g^(a/b). Hai giá trị bằng nhau.",
+  "why_wrong": {
+   "B": "B^a = g^(a/b) còn A^b = g^(ab), không bằng nhau.",
+   "C": "Alice không biết b và Bob không biết a nên không tính được.",
+   "D": "B^(1/a) = g^(1/(ab)), khác A^b = g^(ab)."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     19
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20222:19": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "c0·c2 = g^(r+r') và c1·c3 = m0·m1·h^(r+r'), đúng dạng một bản mã của m0·m1 với số ngẫu nhiên r + r'.",
+  "why_wrong": {
+   "A": "Ghép chéo thành phần g^r với thành phần chứa thông điệp nên không giải mã ra m0·m1.",
+   "C": "Vừa ghép chéo vừa chia, không cho đúng dạng bản mã.",
+   "D": "Nhóm G chỉ có phép nhân; phép cộng không giữ cấu trúc này."
+  },
+  "lecture_refs": [],
+  "ref_note": "Bài giảng không trình bày hệ mật mã ElGamal.",
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20222:22": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "Theo sơ đồ trong đề: giải mã tag của m một lần để có đầu vào của lần mã hóa cuối, đảo bit cuối, rồi mã hóa lại một lần. Tổng cộng 2 lần gọi AES.",
+  "why_wrong": {
+   "A": "4 là đáp án khi CBC-MAC có thêm bước mã hóa cuối bằng khóa thứ hai: hai lần giải mã, hai lần mã hóa. Sơ đồ trong đề không có bước này.",
+   "B": "Không cần đến 5 lần gọi.",
+   "C": "Không phải tính lại từ đầu, vì chỉ khối cuối thay đổi."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     18
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": true,
+  "answer_added": false
+ },
+ "is-exam-ck20222:23": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "MAC chỉ tính trên nội dung, không gồm tên file. Đổi chỗ hai file kèm tag của chúng thì mỗi cặp nội dung và tag vẫn hợp lệ.",
+  "why_wrong": {
+   "B": "Tag được tạo bằng khóa khác nên kiểm tra sẽ thất bại.",
+   "C": "Nội dung ghép là thông điệp mới, kẻ tấn công không tạo được tag cho nó.",
+   "D": "Nội dung thay đổi nên tag cũ không còn hợp lệ."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     12
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20241:02": {
+  "answer": [
+   "A",
+   "B"
+  ],
+  "why_correct": "RSA an toàn khi không ai phân tích được n = p·q, và điều đó đòi hỏi p, q đủ lớn, gần cùng kích thước.",
+  "why_wrong": {
+   "C": "Đây là cách tính d khi đã biết φ(n). Nó giúp tạo khóa dễ dàng, không phải lý do RSA an toàn."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     55
+    ]
+   },
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     57
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": true,
+  "answer_added": false
+ },
+ "is-exam-ck20241:03": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "Phát biểu sai là D: khóa riêng chỉ chủ sở hữu giữ, không chia sẻ với bất kỳ ai, kể cả bên đang trao đổi.",
+  "why_wrong": {
+   "A": "Phát biểu này đúng: đó là điều kiện để công bố khóa công khai mà vẫn an toàn.",
+   "B": "Phát biểu này đúng: chỉ người có khóa riêng mới giải mã được.",
+   "C": "Phát biểu này đúng: hai khóa trong cặp có vai trò ngược nhau."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     52,
+     53,
+     54
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": true,
+  "answer_added": false
+ },
+ "is-exam-ck20241:04": {
+  "answer": [
+   "A",
+   "C"
+  ],
+  "why_correct": "Hai lớp buộc kẻ tấn công lấy được cả hai yếu tố. OTP chỉ dùng cho một phiên nên lộ ra cũng không dùng lại được.",
+  "why_wrong": {
+   "B": "OTP thường chỉ có 6 chữ số, dễ đoán hơn một mật khẩu dài; nó an toàn nhờ thời hạn ngắn.",
+   "D": "Cách lưu giá trị đối chứng không phải lý do OTP tăng độ an toàn."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     20,
+     21
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20241:05": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "Đây là dấu hiệu của lừa đảo giả mạo. Kiểm tra người gửi, đường dẫn và xác minh qua kênh khác đều cần thiết.",
+  "why_wrong": {
+   "A": "Nên làm nhưng chưa đủ.",
+   "B": "Nên làm, nhưng địa chỉ gửi có thể bị giả mạo.",
+   "C": "Nên làm nhưng chưa đủ nếu chỉ dựa vào đường dẫn."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     18,
+     19
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20241:06": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "Khi khóa và IV cố định, cả ba chế độ đều là hàm xác định: cùng bản rõ luôn cho cùng bản mã.",
+  "why_wrong": {
+   "A": "ECB không dùng IV nên luôn cho cùng bản mã.",
+   "B": "CBC chỉ cho bản mã khác nhau khi IV thay đổi.",
+   "C": "CTR lặp IV còn nguy hiểm hơn vì lặp cả dòng khóa."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     41,
+     42,
+     43,
+     44,
+     45,
+     46
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20241:08": {
+  "answer": [
+   "E"
+  ],
+  "why_correct": "Các phương pháp này chỉ giữ bí mật. Muốn có toàn vẹn phải dùng thêm MAC hoặc mã hóa có xác thực (ví dụ GCM).",
+  "why_wrong": {
+   "A": "Đảo một bit của bản mã sẽ đảo đúng bit đó của bản rõ mà không bị phát hiện.",
+   "B": "Có thể đổi chỗ, xóa hoặc lặp khối mà vẫn giải mã được.",
+   "C": "Sửa IV hoặc khối bản mã làm thay đổi bản rõ mà không có cơ chế phát hiện.",
+   "D": "Giống one-time-pad: đảo bit bản mã là đảo bit bản rõ."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     27,
+     28
+    ]
+   },
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     45
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20241:09": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Vai trò là tập quyền gắn với công việc; phiên là một lần người dùng kích hoạt một số vai trò của mình. Đây là hai khái niệm khác nhau.",
+  "why_wrong": {
+   "B": "Mệnh đề này đúng: quyền của phiên là hợp các quyền của những vai trò đang kích hoạt.",
+   "C": "Mệnh đề này đúng: nhiều phiên có thể cùng kích hoạt một vai trò.",
+   "D": "Mệnh đề này đúng: trong một phiên có thể dùng đồng thời nhiều vai trò."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     14
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20241:10": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "Mật khẩu dài và nhiều loại ký tự làm tăng số khả năng phải thử; khóa tài khoản làm chậm tốc độ thử.",
+  "why_wrong": {
+   "A": "Đúng nhưng chưa đủ, hai cách còn lại cũng có tác dụng.",
+   "B": "Đúng nhưng chưa đủ.",
+   "C": "Đúng nhưng chưa đủ."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     5,
+     6
+    ]
+   },
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     12
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20241:11": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Chỉ có hai người, dễ chia sẻ một khóa bí mật. MAC bảo đảm toàn vẹn và tính nhanh hơn chữ ký số nhiều lần.",
+  "why_wrong": {
+   "B": "Ai trong công ty cũng có khóa nên đều giả mạo được thông điệp.",
+   "C": "Mã hóa giữ bí mật, không bảo đảm toàn vẹn.",
+   "D": "Vẫn bảo đảm toàn vẹn nhưng chậm hơn; chữ ký số cần thiết khi nhiều người phải kiểm tra hoặc cần chống từ chối."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     10
+    ]
+   },
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     17
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": true,
+  "answer_added": false
+ },
+ "is-exam-ck20241:12": {
+  "answer": [
+   "B",
+   "D"
+  ],
+  "why_correct": "Người dùng đọc được khi mức của họ cao hơn hoặc bằng mức của dữ liệu (no read up). Top Secret và Secret đều thỏa mãn với file mức Secret.",
+  "why_wrong": {
+   "A": "Alice ở mức Confidential, thấp hơn Secret.",
+   "C": "Charlie ở mức Confidential, thấp hơn Secret."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     10,
+     11
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20241:14": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "Tấn công ngày sinh cần khoảng 2^(n/2) bước. Muốn chịu được 2^192 bước thì n phải ít nhất 384 bit.",
+  "why_wrong": {
+   "A": "MD5 có 128 bit nên chỉ cần 2^64 bước; thực tế đã bị phá.",
+   "B": "SHA-1 có 160 bit nên chỉ cần 2^80 bước; đã có đụng độ.",
+   "C": "192 bit chỉ chịu được 2^96 bước."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     57,
+     58,
+     59
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": true,
+  "answer_added": false
+ },
+ "is-exam-ck20241:15": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "Bản tin mã hóa bằng khóa công khai của Bob chỉ giải mã được bằng khóa riêng tương ứng của Bob.",
+  "why_wrong": {
+   "A": "Không cùng cặp với khóa đã dùng để mã hóa.",
+   "C": "Khóa công khai chỉ dùng để mã hóa, không giải mã được.",
+   "D": "Không cùng cặp với khóa đã dùng để mã hóa."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     53,
+     54
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20241:16": {
+  "answer": [
+   "A",
+   "C",
+   "D"
+  ],
+  "why_correct": "Chứng chỉ gắn danh tính với khóa công khai, được CA ký và chỉ có hiệu lực trong khoảng thời gian ghi trong trường Validity.",
+  "why_wrong": {
+   "B": "Chữ ký trên chứng chỉ là của CA phát hành, không phải của chủ thể.",
+   "E": "Sửa bất kỳ thông tin nào cũng làm chữ ký của CA không còn hợp lệ."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     45,
+     46,
+     47,
+     48
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": true,
+  "answer_added": false
+ },
+ "is-exam-ck20241:17": {
+  "answer": [
+   "A",
+   "D"
+  ],
+  "why_correct": "p và q phải là số nguyên tố. 21 = 3·7 và 39 = 3·13 là hợp số.",
+  "why_wrong": {
+   "B": "11 là số nguyên tố.",
+   "C": "19 là số nguyên tố."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     55
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20241:18": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Dữ liệu bị sửa thì kiểm tra chữ ký sẽ thất bại. Chữ ký số còn cho tính xác thực và chống từ chối.",
+  "why_wrong": {
+   "A": "Dữ liệu được ký vẫn đọc được.",
+   "B": "Chữ ký số không giúp dữ liệu luôn truy cập được.",
+   "D": "Phương án C đúng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     74
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20241:20": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "AES có khóa 128, 192 hoặc 256 bit, khối 128 bit và chưa có tấn công thực tế nào phá được.",
+  "why_wrong": {
+   "A": "3DES chỉ có độ an toàn hiệu dụng khoảng 112 bit và khối 64 bit, đã bị khuyến cáo ngừng dùng.",
+   "C": "DES có khóa 56 bit, vét cạn được.",
+   "D": "Kích thước khóa và khối của chúng khác nhau."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     39,
+     40
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20241:21": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Kháng xung đột nghĩa là khó tìm hai bản tin khác nhau có cùng giá trị băm.",
+  "why_wrong": {
+   "B": "Một chiều là khó tìm bản tin từ một giá trị băm cho trước.",
+   "C": "Tất định là cùng đầu vào luôn cho cùng đầu ra.",
+   "D": "Không phải tính chất được mô tả."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     39
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20241:22": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "RSA là mật mã khóa công khai; ba phương pháp còn lại là mã khối khóa đối xứng.",
+  "why_wrong": {
+   "A": "AES là mã khối khóa đối xứng, cùng nhóm với DES và 3DES.",
+   "B": "3DES là mã khối khóa đối xứng.",
+   "D": "DES là mã khối khóa đối xứng."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     52
+    ]
+   },
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     39,
+     40
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": true,
+  "answer_added": false
+ },
+ "is-exam-ck20241:23": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Φ(21) = 2·6 = 12. Φ(12) = Φ(4)·Φ(3) = 2·2 = 4.",
+  "why_wrong": {
+   "B": "Φ(105) = 2·4·6 = 48 đúng, nhưng Φ(21) = 12, không phải 16.",
+   "C": "Φ(36) = 12 đúng, nhưng Φ(12) = 4, không phải 6.",
+   "D": "Φ(p²q²) = p(p−1)·q(q−1), không phải (p−1)²(q−1)²."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     55
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": true,
+  "answer_added": false
+ },
+ "is-exam-ck20241:24": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Danh sách gắn với tài nguyên (phòng thi) và liệt kê những ai được vào, đúng dạng ACL.",
+  "why_wrong": {
+   "A": "Ma trận gồm mọi chủ thể và mọi tài nguyên; ở đây chỉ có một phòng thi.",
+   "B": "Danh sách năng lực gắn với người dùng, giống như vé mà họ mang theo."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     6
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20241:25": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Hai bên tạo ra một giá trị bí mật chung qua kênh công khai, rồi dùng làm khóa cho mật mã đối xứng.",
+  "why_wrong": {
+   "A": "Khóa nhóm (p, g) là công khai.",
+   "B": "Kết quả là khóa bí mật chung, không phải khóa công khai.",
+   "D": "Diffie-Hellman dựa trên bài toán logarit rời rạc, không dùng RSA."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     19,
+     20
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20241:26": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "XOR không bảo đảm kháng xung đột: nếu H' = H thì H''(x) = 0 với mọi x.",
+  "why_wrong": {
+   "A": "Đụng độ của H'' là đụng độ của cả H và H', nên vẫn kháng xung đột.",
+   "B": "Phần 0...0 cố định nên đụng độ của H'' là đụng độ của H.",
+   "D": "Đụng độ của H'' cho đụng độ của H' hoặc của H."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     39
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20241:28": {
+  "answer": [
+   "D"
+  ],
+  "why_correct": "DES là mã khối 64 bit, dùng chung một khóa 56 bit và đã bị vét cạn được.",
+  "why_wrong": {
+   "A": "DES là mã khối.",
+   "B": "DES là mật mã đối xứng nên dùng chung khóa.",
+   "C": "Khóa 56 bit quá ngắn so với năng lực tính toán hiện nay."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     39
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20241:29": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Mật mã khóa công khai chậm hơn nhiều so với mật mã đối xứng, không kịp cho luồng video. Thực tế dùng khóa công khai để trao đổi khóa phiên rồi mã hóa video bằng khóa đối xứng.",
+  "why_wrong": {
+   "B": "Trao đổi khóa chỉ làm một lần lúc bắt đầu, không phải trở ngại chính.",
+   "C": "Độ an toàn phụ thuộc vào kích thước khóa và cách dùng, không phải lý do ở đây.",
+   "D": "Mật mã khóa công khai còn dùng để mã hóa và trao đổi khóa."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     58
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": true,
+  "answer_added": false
+ },
+ "is-exam-ck20241:30": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Người dùng tính tag trên giá trị thách thức bằng khóa k; tag đúng chứng tỏ họ biết k.",
+  "why_wrong": {
+   "B": "Khóa k dùng lâu dài; thứ thay đổi mỗi lần là giá trị thách thức.",
+   "C": "Khóa k được giữ bí mật ở cả hai bên, không công khai.",
+   "D": "MAC không mã hóa thông điệp."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     15
+    ]
+   },
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     10
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": true,
+  "answer_added": false
+ },
+ "is-exam-ck20241:31": {
+  "answer": [
+   "B"
+  ],
+  "why_correct": "XOR từng bit của m và k: 0011 ⊕ 0000 = 0011, 0110 ⊕ 1111 = 1001, 1100 ⊕ 0011 = 1111, 0111 ⊕ 1100 = 1011.",
+  "why_wrong": {
+   "A": "Đây là phép đảo bit của m, không dùng khóa.",
+   "C": "Đây là phép AND của m và k.",
+   "D": "Đây là phép OR của m và k."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     35
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-ck20241:32": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Salt buộc kẻ tấn công dò riêng từng tài khoản. Secret (pepper) giữ kín nên lộ cơ sở dữ liệu cũng chưa đủ để dò mật khẩu.",
+  "why_wrong": {
+   "A": "Có salt nhưng thiếu giá trị bí mật: lộ cơ sở dữ liệu thì vẫn dò được từng mật khẩu.",
+   "B": "Không có salt, và SHA-1 đã lỗi thời.",
+   "D": "Không có salt nên dùng được bảng tính sẵn cho mọi tài khoản."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     9,
+     10
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-thu20211:09": {
+  "answer": [
+   "C",
+   "D"
+  ],
+  "why_correct": "Chữ ký hợp lệ khi σ³ mod 9797 = m: 1629³ ≡ 1894 và 8502³ ≡ 2600.",
+  "why_wrong": {
+   "A": "1695³ mod 9797 = 2179 ≠ 2015.",
+   "B": "1683³ mod 9797 = 5742 ≠ 4706."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     71
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-thu20211:17": {
+  "answer": [
+   "A",
+   "D"
+  ],
+  "why_correct": "Chữ ký hợp lệ khi σ³ mod 9797 = m: 1874³ ≡ 3310 và 1873³ ≡ 5078.",
+  "why_wrong": {
+   "B": "1871³ mod 9797 = 3134 ≠ 3964.",
+   "C": "1870³ mod 9797 = 9207 ≠ 9067."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     71
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-thu20211:20": {
+  "answer": [
+   "C",
+   "D"
+  ],
+  "why_correct": "Chữ ký hợp lệ khi σ³ mod 9797 = m: 1868³ ≡ 6022 và 1867³ ≡ 6549.",
+  "why_wrong": {
+   "A": "1869³ mod 9797 = 6906 ≠ 6006.",
+   "B": "1872³ mod 9797 = 8287 ≠ 8987."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     71
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-thu20211:27": {
+  "answer": [
+   "A",
+   "B"
+  ],
+  "why_correct": "Chữ ký hợp lệ khi σ³ mod 9797 = m: 1866³ ≡ 8481 và 1672³ ≡ 8966.",
+  "why_wrong": {
+   "C": "1898³ mod 9797 = 7101 ≠ 6022.",
+   "D": "1967³ mod 9797 = 2320 ≠ 6549."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     71
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-thu20211:28": {
+  "answer": [
+   "C",
+   "D"
+  ],
+  "why_correct": "Chữ ký hợp lệ khi σ³ mod 9797 = m: 1871³ ≡ 3134 và 1870³ ≡ 9207.",
+  "why_wrong": {
+   "A": "1274³ mod 9797 = 4816 ≠ 3310.",
+   "B": "1973³ mod 9797 = 5964 ≠ 5078."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     71
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-thu20211:31": {
+  "answer": [
+   "A",
+   "D"
+  ],
+  "why_correct": "Chữ ký hợp lệ khi σ³ mod 9797 = m: 1673³ ≡ 4706 và 1865³ ≡ 2015.",
+  "why_wrong": {
+   "B": "1629³ mod 9797 = 1894 ≠ 1829.",
+   "C": "8502³ mod 9797 = 2600 ≠ 2630."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     71
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-thu20211:38": {
+  "answer": [
+   "A",
+   "B"
+  ],
+  "why_correct": "Chữ ký hợp lệ khi σ³ mod 9797 = m: 1872³ ≡ 8287 và 1869³ ≡ 6906.",
+  "why_wrong": {
+   "C": "1871³ mod 9797 = 3134 ≠ 3934.",
+   "D": "1870³ mod 9797 = 9207 ≠ 9007."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     71
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-exam-thu20211:44": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "Hàm Euler có tính nhân với các thừa số nguyên tố cùng nhau, và φ(p) = p − 1 với p nguyên tố.",
+  "why_wrong": {
+   "B": "Bỏ sót thừa số ứng với r.",
+   "C": "φ(r) = r − 1, không phải r + 1.",
+   "D": "φ(r) = r − 1, không phải r."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     55
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-bank-duc:1.3": {
+  "answer": [
+   "A",
+   "C"
+  ],
+  "why_correct": "Hàm băm là hàm công khai, không có khóa, nên ai có đầu vào cũng tính được. Độ dài đầu ra cố định với mọi độ dài đầu vào.",
+  "why_wrong": {
+   "B": "Chỉ đầu vào có độ dài thay đổi.",
+   "D": "Kẻ tấn công biết đầu vào thì tính được; điều khó là đi ngược từ giá trị băm."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     38
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-bank-duc:1.4": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Người ký dùng khóa bí mật của mình trên giá trị băm; người khác kiểm tra bằng khóa công khai tương ứng.",
+  "why_wrong": {
+   "A": "Khóa công khai dùng để kiểm tra chữ ký.",
+   "B": "Mật khẩu không dùng trong sơ đồ chữ ký số.",
+   "D": "Khóa phiên là khóa đối xứng dùng chung, không chứng minh được ai đã ký."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     70,
+     71
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-bank-duc:4.1": {
+  "answer": [
+   "A",
+   "D"
+  ],
+  "why_correct": "Phần tử sinh phải có cấp 12. 2^6 ≡ 12 và 2^4 ≡ 3, 7^6 ≡ 12 và 7^4 ≡ 9, đều khác 1 nên 2 và 7 có cấp 12.",
+  "why_wrong": {
+   "B": "9^3 = 729 ≡ 1 nên 9 chỉ có cấp 3.",
+   "C": "3^3 = 27 ≡ 1 nên 3 chỉ có cấp 3.",
+   "E": "5^4 = 625 ≡ 1 nên 5 chỉ có cấp 4."
+  },
+  "lecture_refs": [],
+  "ref_note": "Bài giảng không trình bày nhóm cyclic; phần Diffie-Hellman (is-lec-b04 trang 19) chỉ dùng phần tử sinh.",
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "is-bank-duc:9.1": {
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "why_correct": "Với A, B, C, ai giả mạo được MAC mới thì cũng giả mạo được MAC gốc. A: từ tag 127 bit, đoán thêm một bit là có tag gốc. B: tag cho m chính là tag gốc của m ∥ m, và m khác nhau thì m ∥ m khác nhau. C: phải giả mạo được cả hai tag.",
+  "why_wrong": {
+   "D": "Bit cuối của m bị bỏ qua: tag của m cũng hợp lệ cho thông điệp chỉ khác m ở bit cuối.",
+   "E": "Xin tag của m rồi dùng cho m ⊕ 1^n là một giả mạo hợp lệ.",
+   "F": "Mọi tag đều được chấp nhận cho thông điệp 0^n."
+  },
+  "lecture_refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     14,
+     15,
+     16
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
  }
 }

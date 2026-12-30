@@ -1,0 +1,1010 @@
+{
+ "doc": "is-exam-ck20211",
+ "source": "information-security/past-exams/cuối kì/An toàn thông tin - cuối kì 20211.pdf",
+ "questions": [
+  {
+   "id": "is-exam-ck20211:01",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa đối xứng",
+   "type": "single",
+   "stem": "Hệ mật mã khoá đối xứng có",
+   "options": [
+    {
+     "key": "A",
+     "text": "khoá mã hoá và khoá giải mã giống nhau."
+    },
+    {
+     "key": "B",
+     "text": "khoá công khai để mã hoá và khoá bí mật để giải mã."
+    },
+    {
+     "key": "C",
+     "text": "hai khoá khác nhau."
+    },
+    {
+     "key": "D",
+     "text": "khoá bí mật để mã hoá và khoá công khai để giải mã."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "graded",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20211",
+     "pages": [
+      1
+     ],
+     "no": "01"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20211:02",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Cơ bản về mật mã",
+   "type": "multiple",
+   "stem": "Những thành phần mật mã nào dưới đây nhằm giữ bí mật cho thông điệp?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hệ mật mã khoá công khai"
+    },
+    {
+     "key": "B",
+     "text": "Hàm băm"
+    },
+    {
+     "key": "C",
+     "text": "Sơ đồ chữ ký số"
+    },
+    {
+     "key": "D",
+     "text": "Hệ mật mã khoá đối xứng"
+    },
+    {
+     "key": "E",
+     "text": "Mã xác thực thông điệp"
+    }
+   ],
+   "answer": [
+    "A",
+    "D"
+   ],
+   "answer_source": "graded",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20211",
+     "pages": [
+      1
+     ],
+     "no": "02"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20211:03",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Cơ bản về mật mã",
+   "type": "multiple",
+   "stem": "Những tiêu chí nào sau đây là cần thiết cho hệ mật mã đối xứng an toàn",
+   "options": [
+    {
+     "key": "A",
+     "text": "Đường truyền phải ổn định."
+    },
+    {
+     "key": "B",
+     "text": "Hàm mã hoá và giải mã phải giữ bí mật."
+    },
+    {
+     "key": "C",
+     "text": "Giữ bí mật khoá."
+    },
+    {
+     "key": "D",
+     "text": "Phải giữ bí mật thông điệp cần mã hoá."
+    }
+   ],
+   "answer": [
+    "C",
+    "D"
+   ],
+   "answer_source": "graded",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20211",
+     "pages": [
+      1
+     ],
+     "no": "03"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20211:04",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã one-time-pad",
+   "type": "single",
+   "stem": "Xét $k$ là một khoá được sinh ngẫu nhiên. Người dùng mã hoá bản rõ $x$ thành bản mã $y$ theo thuật toán $y = x \\oplus k$. Những tính chất nào dưới đây là đúng:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nếu $x$ nhìn không giống ngẫu nhiên, ví dụ $x$ toàn bit 0, thì $y$ cũng nhìn không giống ngẫu nhiên."
+    },
+    {
+     "key": "B",
+     "text": "Bản mã $y$ nhìn như dãy bit ngẫu nhiên."
+    },
+    {
+     "key": "C",
+     "text": "Bản mã $y$ không thể nhìn như dãy bit ngẫu nhiên dù $x$ có thế nào đi nữa."
+    },
+    {
+     "key": "D",
+     "text": "Nếu $x$ nhìn như dãy bit ngẫu nhiên, thì $y$ nhìn không giống ngẫu nhiên."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "graded",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20211",
+     "pages": [
+      2
+     ],
+     "no": "04"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20211:05",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Chữ ký số",
+   "type": "single",
+   "stem": "Trong các sơ đồ chữ ký số, người ta ký thông điệp bằng",
+   "options": [
+    {
+     "key": "A",
+     "text": "mật khẩu của người dùng."
+    },
+    {
+     "key": "B",
+     "text": "khoá bí mật của người dùng"
+    },
+    {
+     "key": "C",
+     "text": "khoá phiên"
+    },
+    {
+     "key": "D",
+     "text": "khoá công khai của người dùng"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "graded",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20211",
+     "pages": [
+      2
+     ],
+     "no": "05"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20211:06",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa công khai",
+   "type": "short",
+   "stem": "Xét sơ đồ mã hoá RSA được cài đặt các tham số $p = 11$ và $q = 13$. Khoá công khai là $e = 7$. Ta cần giải mã bản mã $y = 2$. Ta giải mã được bản rõ $x$ bằng bao nhiêu?",
+   "options": [],
+   "answer": "63",
+   "answer_source": "graded",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20211",
+     "pages": [
+      2
+     ],
+     "no": "06"
+    }
+   ],
+   "explanation": "n = 143, φ(n) = 10·12 = 120, d = 7⁻¹ mod 120 = 103 (7·103 = 721 = 6·120 + 1). x = 2^103 mod 143 = 63. Bài giảng: is-lec-b02 trang 55."
+  },
+  {
+   "id": "is-exam-ck20211:07",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa công khai",
+   "type": "short",
+   "stem": "Xét sơ đồ mã hoá RSA được cài đặt các tham số $p = 13$ và $q = 11$. Khoá công khai là $e = 7$. Ta cần giải mã bản mã $y = 6$. Ta giải mã được bản rõ $x$ bằng bao nhiêu?",
+   "options": [],
+   "answer": "7",
+   "answer_source": "graded",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20211",
+     "pages": [
+      2
+     ],
+     "no": "07"
+    }
+   ],
+   "explanation": "n = 143, φ(n) = 120, d = 103. x = 6^103 mod 143 = 7. Kiểm tra: 7^7 mod 143 = 6. Bài giảng: is-lec-b02 trang 55."
+  },
+  {
+   "id": "is-exam-ck20211:08",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa công khai",
+   "type": "short",
+   "stem": "Xét sơ đồ mã hoá RSA được cài đặt các tham số $p = 13$ và $q = 11$. Khoá công khai là $e = 7$. Ta cần giải mã bản mã $y = 7$. Ta giải mã được bản rõ $x$ bằng bao nhiêu?",
+   "options": [],
+   "answer": "123",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20211",
+     "pages": [
+      3
+     ],
+     "no": "08"
+    }
+   ],
+   "explanation": "n = 143, φ(n) = 120, d = 103. x = 7^103 mod 143 = 123. Kiểm tra: 123^7 mod 143 = 7, đúng bằng bản mã. Bài giảng: is-lec-b02 trang 55.",
+   "note": "Hệ thống chấm ghi đáp án là 7 và chấm sai câu trả lời 123. Đáp án 7 không đúng: 7^7 mod 143 = 6, là bản mã của câu 7."
+  },
+  {
+   "id": "is-exam-ck20211:10",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa công khai",
+   "type": "short",
+   "stem": "Xét sơ đồ mã hoá RSA được cài đặt các tham số $p = 13$ và $q = 11$. Khoá công khai là $e = 7$. Ta cần giải mã bản mã $y = 3$. Ta giải mã được bản rõ $x$ bằng bao nhiêu?",
+   "options": [],
+   "answer": "16",
+   "answer_source": "graded",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20211",
+     "pages": [
+      3
+     ],
+     "no": "10"
+    }
+   ],
+   "explanation": "n = 143, φ(n) = 120, d = 103. x = 3^103 mod 143 = 16. Kiểm tra: 16^7 mod 143 = 3. Bài giảng: is-lec-b02 trang 55."
+  },
+  {
+   "id": "is-exam-ck20211:11",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "Diffie-Hellman",
+   "type": "short",
+   "stem": "Xét $\\mathbb{Z}_{19}^*$ là một nhóm cyclic với 3 là một phần tử sinh. Hãy tính giá trị $\\mathrm{DH}_3(11, 14)$ trong nhóm này.",
+   "options": [],
+   "answer": "11",
+   "answer_source": "graded",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20211",
+     "pages": [
+      3
+     ],
+     "no": "11"
+    }
+   ],
+   "explanation": "3^12 = 11 và 3^13 = 14 (mod 19). DH = 3^(12·13) = 3^156; 156 mod 18 = 12 nên kết quả là 3^12 = 11. Bài giảng: is-lec-b04 trang 19–20."
+  },
+  {
+   "id": "is-exam-ck20211:12",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "Diffie-Hellman",
+   "type": "short",
+   "stem": "Xét $\\mathbb{Z}_{19}^*$ là một nhóm cyclic với 3 là một phần tử sinh. Hãy tính giá trị $\\mathrm{DH}_3(8, 11)$ trong nhóm này.",
+   "options": [],
+   "answer": "1",
+   "answer_source": "graded",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20211",
+     "pages": [
+      4
+     ],
+     "no": "12"
+    }
+   ],
+   "explanation": "3^3 = 8 và 3^12 = 11 (mod 19). DH = 3^(3·12) = 3^36 = (3^18)^2 = 1. Bài giảng: is-lec-b04 trang 19–20."
+  },
+  {
+   "id": "is-exam-ck20211:13",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "Diffie-Hellman",
+   "type": "single",
+   "stem": "Giả sử có $n+1$ bên, gọi là $B, A_1, \\ldots, A_n$, muốn có một khóa chung cho cả nhóm. Họ muốn có một giao thức sao cho mọi người đều có chung một khóa bí mật, nhưng kẻ nghe lén dù thấy được toàn bộ quá trình trao đổi vẫn không xác định được $k$.\nCác bên thống nhất một nhóm $G$ có cấp nguyên tố $q$ với phần tử sinh $g$ và dùng giao thức sau đây:\n- Mỗi bên $A_i$ chọn một số ngẫu nhiên $a_i$ thuộc $\\{1,\\ldots,q\\}$ và gửi cho Bên $B$ giá trị $X_i \\leftarrow g^{a_i}$.\n- Bên $B$ sinh một số ngẫu nhiên $b$ thuộc $\\{1,\\ldots,q\\}$ và trả lại bên $A_i$ thông điệp $Y_i \\leftarrow X_i^b$.\nKhóa cuối cùng của nhóm là $g^b$. Rõ ràng Bên $B$ có thể tính được khóa này. Các bên $A_i$ tính khóa này như thế nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bên $A_i$ tính $g^b$ bằng $Y_i^{a_i}$"
+    },
+    {
+     "key": "B",
+     "text": "Bên $A_i$ tính $g^b$ bằng $Y_i^{1/a_i}$"
+    },
+    {
+     "key": "C",
+     "text": "Bên $A_i$ tính $g^b$ bằng $Y_i^{-1/a_i}$"
+    },
+    {
+     "key": "D",
+     "text": "Bên $A_i$ tính $g^b$ bằng $Y_i^{-a_i}$"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "graded",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20211",
+     "pages": [
+      4
+     ],
+     "no": "13"
+    }
+   ]
+  },
+  {
+   "id": "is-exam-ck20211:14",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "Diffie-Hellman",
+   "type": "short",
+   "stem": "Xét $\\mathbb{Z}_{19}^*$ là một nhóm cyclic với 3 là một phần tử sinh. Hãy tính giá trị $\\mathrm{DH}_3(9, 12)$ trong nhóm này.",
+   "options": [],
+   "answer": "11",
+   "answer_source": "graded",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20211",
+     "pages": [
+      4
+     ],
+     "no": "14"
+    }
+   ],
+   "explanation": "9 = 3^2 nên DH = 12^2 = 144 mod 19 = 11. Bài giảng: is-lec-b04 trang 19–20."
+  },
+  {
+   "id": "is-exam-ck20211:15",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "Diffie-Hellman",
+   "type": "short",
+   "stem": "Xét $\\mathbb{Z}_{19}^*$ là một nhóm cyclic với 3 là một phần tử sinh. Hãy tính giá trị $\\mathrm{DH}_3(10, 13)$ trong nhóm này.",
+   "options": [],
+   "answer": "2",
+   "answer_source": "graded",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20211",
+     "pages": [
+      4
+     ],
+     "no": "15"
+    }
+   ],
+   "explanation": "3^11 = 10 và 3^17 = 13 (mod 19). DH = 3^(11·17) = 3^187; 187 mod 18 = 7 nên kết quả là 3^7 = 2. Bài giảng: is-lec-b04 trang 19–20."
+  },
+  {
+   "id": "is-exam-ck20211:16",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "Diffie-Hellman trên đường cong elliptic",
+   "type": "short",
+   "stem": "Xét đường cong Elliptic $E: y^2 = x^3 + 2x + 2 \\bmod 17$. Để tiện cho việc tính toán, các điểm là bội của phần tử sinh (5,1) được liệt kê trong Bảng dưới đây.\n| k | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| k·G | (5,1) | (6,3) | (10,6) | (3,1) | (9,16) | (16,13) | (0,6) | (13,7) | (7,6) | (7,11) |\n| k | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 |\n|---|---|---|---|---|---|---|---|---|---|\n| k·G | (13,10) | (0,11) | (16,4) | (9,1) | (3,16) | (10,11) | (6,14) | (5,16) | O |\nXét điểm $P = (13,10)$. Alice và Bob sẽ thiết lập khoá chia sẻ dùng giao thức Diffie-Hellman trên đường cong $E$. Cụ thể, Alice sẽ thực hiện:\n- Chọn giá trị $a$ và tính điểm $aP = (16,3)$ cho Bob;\n- Nhận được điểm $bP = (16,13)$ từ Bob.\nHãy tính khoá chia sẻ $abP$ giữa Alice và Bob.\nChú ý: Hãy viết đáp án dưới dạng (p,q), không có dấu cách ở giữa.",
+   "options": [],
+   "answer": "(9,16)",
+   "answer_source": "graded",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20211",
+     "pages": [
+      5
+     ],
+     "no": "16"
+    }
+   ],
+   "explanation": "Tra bảng: P = 11G, bP = (16,13) = 6G. Đáp án (9,16) = 5G ứng với 6a ≡ 5 (mod 19), tức a = 4 và aP = 44G = 6G = (16,13). Bài giảng: is-lec-b04 trang 19 (Diffie-Hellman).",
+   "note": "Đề in aP = (16,3), nhưng điểm này không nằm trên đường cong. Đáp án của hệ thống chỉ khớp khi aP = (16,13); nếu aP = (16,4) thì khóa là (9,1) như câu 20."
+  },
+  {
+   "id": "is-exam-ck20211:17",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Đường cong elliptic",
+   "type": "short",
+   "stem": "Xét đường cong Elliptic $E: y^2 = x^3 + 2x + 2 \\bmod 17$. Để tiện cho việc tính toán, các điểm là bội của phần tử sinh (5,1) được liệt kê trong Bảng dưới đây.\n| k | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| k·G | (5,1) | (6,3) | (10,6) | (3,1) | (9,16) | (16,13) | (0,6) | (13,7) | (7,6) | (7,11) |\n| k | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 |\n|---|---|---|---|---|---|---|---|---|---|\n| k·G | (13,10) | (0,11) | (16,4) | (9,1) | (3,16) | (10,11) | (6,14) | (5,16) | O |\nXét điểm $P = (13,10)$. Hãy tính điểm $Q = 91 \\cdot P$.\nChú ý: Hãy viết đáp án dưới dạng (p,q), không có dấu cách ở giữa.",
+   "options": [],
+   "answer": "(16,4)",
+   "answer_source": "graded",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20211",
+     "pages": [
+      5
+     ],
+     "no": "17"
+    }
+   ],
+   "explanation": "P = 11G và nhóm có cấp 19. 91·11 = 1001 ≡ 13 (mod 19) nên Q = 13G = (16,4)."
+  },
+  {
+   "id": "is-exam-ck20211:18",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Đường cong elliptic",
+   "type": "short",
+   "stem": "Xét đường cong Elliptic $E: y^2 = x^3 + 2x + 2 \\bmod 17$. Để tiện cho việc tính toán, các điểm là bội của phần tử sinh (5,1) được liệt kê trong Bảng dưới đây.\n| k | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| k·G | (5,1) | (6,3) | (10,6) | (3,1) | (9,16) | (16,13) | (0,6) | (13,7) | (7,6) | (7,11) |\n| k | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 |\n|---|---|---|---|---|---|---|---|---|---|\n| k·G | (13,10) | (0,11) | (16,4) | (9,1) | (3,16) | (10,11) | (6,14) | (5,16) | O |\nXét điểm $P = (13,10)$. Hãy tính điểm $Q = 70 \\cdot P$.\nChú ý: Hãy viết đáp án dưới dạng (p,q), không có dấu cách ở giữa.",
+   "options": [],
+   "answer": "(7,11)",
+   "answer_source": "graded",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20211",
+     "pages": [
+      6
+     ],
+     "no": "18"
+    }
+   ],
+   "explanation": "P = 11G. 70·11 = 770 ≡ 10 (mod 19) nên Q = 10G = (7,11)."
+  },
+  {
+   "id": "is-exam-ck20211:19",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "Diffie-Hellman trên đường cong elliptic",
+   "type": "short",
+   "stem": "Xét đường cong Elliptic $E: y^2 = x^3 + 2x + 2 \\bmod 17$. Để tiện cho việc tính toán, các điểm là bội của phần tử sinh (5,1) được liệt kê trong Bảng dưới đây.\n| k | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| k·G | (5,1) | (6,3) | (10,6) | (3,1) | (9,16) | (16,13) | (0,6) | (13,7) | (7,6) | (7,11) |\n| k | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 |\n|---|---|---|---|---|---|---|---|---|---|\n| k·G | (13,10) | (0,11) | (16,4) | (9,1) | (3,16) | (10,11) | (6,14) | (5,16) | O |\nXét điểm $P = (13,10)$. Alice và Bob sẽ thiết lập khoá chia sẻ dùng giao thức Diffie-Hellman trên đường cong $E$. Cụ thể, Alice sẽ thực hiện:\n- Chọn giá trị $a$ và tính điểm $aP = (0,11)$ cho Bob;\n- Nhận được điểm $bP = (16,13)$ từ Bob.\nHãy tính khoá chia sẻ $abP$ giữa Alice và Bob.\nChú ý: Hãy viết đáp án dưới dạng (p,q), không có dấu cách ở giữa.",
+   "options": [],
+   "answer": "(7,11)",
+   "answer_source": "graded",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20211",
+     "pages": [
+      6
+     ],
+     "no": "19"
+    }
+   ],
+   "explanation": "P = 11G, 11⁻¹ mod 19 = 7. aP = (0,11) = 12G nên a = 12·7 = 84 ≡ 8. bP = 6G, abP = 8·6 = 48 ≡ 10 → 10G = (7,11)."
+  },
+  {
+   "id": "is-exam-ck20211:20",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "Diffie-Hellman trên đường cong elliptic",
+   "type": "short",
+   "stem": "Xét đường cong Elliptic $E: y^2 = x^3 + 2x + 2 \\bmod 17$. Để tiện cho việc tính toán, các điểm là bội của phần tử sinh (5,1) được liệt kê trong Bảng dưới đây.\n| k | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| k·G | (5,1) | (6,3) | (10,6) | (3,1) | (9,16) | (16,13) | (0,6) | (13,7) | (7,6) | (7,11) |\n| k | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 |\n|---|---|---|---|---|---|---|---|---|---|\n| k·G | (13,10) | (0,11) | (16,4) | (9,1) | (3,16) | (10,11) | (6,14) | (5,16) | O |\nXét điểm $P = (13,10)$. Alice và Bob sẽ thiết lập khoá chia sẻ dùng giao thức Diffie-Hellman trên đường cong $E$. Cụ thể, Alice sẽ thực hiện:\n- Chọn giá trị $a$ và tính điểm $aP = (16,4)$ cho Bob;\n- Nhận được điểm $bP = (16,13)$ từ Bob.\nHãy tính khoá chia sẻ $abP$ giữa Alice và Bob.\nChú ý: Hãy viết đáp án dưới dạng (p,q), không có dấu cách ở giữa.",
+   "options": [],
+   "answer": "(9,1)",
+   "answer_source": "graded",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20211",
+     "pages": [
+      7
+     ],
+     "no": "20"
+    }
+   ],
+   "explanation": "aP = (16,4) = 13G nên a = 13·7 = 91 ≡ 15 (mod 19). bP = 6G, abP = 15·6 = 90 ≡ 14 → 14G = (9,1)."
+  },
+  {
+   "id": "is-exam-ck20211:21",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Chữ ký số",
+   "type": "short",
+   "stem": "Ta xem xét sơ đồ chữ ký ElGamal. Bạn có khoá bí mật của Bob $sk = d = (67)$ và khoá công khai tương ứng $pk = (p, g, g^d) = (97, 23, 15)$. Hãy tính chữ ký Elgamal $(r, s)$ cho thông điệp $m = 18$ và khoá tạm thời $k_E = 35$.\nChú ý: Hãy viết chữ ký dưới dạng (r,s) không có dấu cách ở giữa.",
+   "options": [],
+   "answer": "(40,94)",
+   "answer_source": "graded",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20211",
+     "pages": [
+      7
+     ],
+     "no": "21"
+    }
+   ],
+   "explanation": "r = 23^35 mod 97 = 40. s = (m − d·r)·k_E⁻¹ mod 96 với 35⁻¹ mod 96 = 11: (18 − 67·40)·11 mod 96 = 94."
+  },
+  {
+   "id": "is-exam-ck20211:22",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Chữ ký số",
+   "type": "short",
+   "stem": "Ta xem xét sơ đồ chữ ký ElGamal. Bạn có khoá bí mật của Bob $sk = d = (67)$ và khoá công khai tương ứng $pk = (p, g, g^d) = (97, 23, 15)$. Hãy tính chữ ký Elgamal $(r, s)$ cho thông điệp $m = 27$ và khoá tạm thời $k_E = 35$.\nChú ý: Hãy viết chữ ký dưới dạng (r,s) không có dấu cách ở giữa.",
+   "options": [],
+   "answer": "(40,1)",
+   "answer_source": "graded",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20211",
+     "pages": [
+      7
+     ],
+     "no": "22"
+    }
+   ],
+   "explanation": "r = 23^35 mod 97 = 40; s = (27 − 67·40)·11 mod 96 = 1."
+  },
+  {
+   "id": "is-exam-ck20211:23",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Chữ ký số",
+   "type": "single",
+   "stem": "Cho sơ đồ chữ ký RSA (không kết hợp với hàm băm) với khoá công khai $(n = 9797, e = 7)$, những chữ ký nào dưới đây là hợp lệ?",
+   "options": [
+    {
+     "key": "A",
+     "text": "(m = 4706, σ = 1683)"
+    },
+    {
+     "key": "B",
+     "text": "(m = 2015, σ = 7102)"
+    },
+    {
+     "key": "C",
+     "text": "(m = 2600, σ = 7912)"
+    },
+    {
+     "key": "D",
+     "text": "(m = 1894, σ = 1629)"
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer_source": "graded",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20211",
+     "pages": [
+      8
+     ],
+     "no": "23"
+    }
+   ],
+   "note": "Hệ thống chấm coi cả bốn chữ ký là hợp lệ, nhưng tính lại chỉ có C đúng. Khả năng cao đáp án được đặt cho e = 3 (với e = 3 thì D đúng)."
+  },
+  {
+   "id": "is-exam-ck20211:24",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Chữ ký số",
+   "type": "single",
+   "stem": "Cho sơ đồ chữ ký RSA (không kết hợp với hàm băm) với khoá công khai $(n = 9797, e = 7)$, những chữ ký nào dưới đây là hợp lệ?",
+   "options": [
+    {
+     "key": "A",
+     "text": "(m = 2600, σ = 8502)"
+    },
+    {
+     "key": "B",
+     "text": "(m = 2015, σ = 7103)"
+    },
+    {
+     "key": "C",
+     "text": "(m = 1894, σ = 1629)"
+    },
+    {
+     "key": "D",
+     "text": "(m = 4706, σ = 1683)"
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer_source": "graded",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20211",
+     "pages": [
+      8
+     ],
+     "no": "24"
+    }
+   ],
+   "note": "Hệ thống chấm coi cả bốn chữ ký là hợp lệ, nhưng tính lại chỉ có B đúng. A và C chỉ hợp lệ khi e = 3."
+  },
+  {
+   "id": "is-exam-ck20211:25",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Chữ ký số",
+   "type": "short",
+   "stem": "Ta xem xét sơ đồ chữ ký ElGamal. Bạn có khoá bí mật của Bob $sk = d = (67)$ và khoá công khai tương ứng $pk = (p, g, g^d) = (97, 23, 15)$. Hãy tính chữ ký Elgamal $(r, s)$ cho thông điệp $m = 20$ và khoá tạm thời $k_E = 35$.\nChú ý: Hãy viết chữ ký dưới dạng (r,s) không có dấu cách ở giữa.",
+   "options": [],
+   "answer": "(40,20)",
+   "answer_source": "graded",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20211",
+     "pages": [
+      8
+     ],
+     "no": "25"
+    }
+   ],
+   "explanation": "r = 23^35 mod 97 = 40; s = (20 − 67·40)·11 mod 96 = 20."
+  },
+  {
+   "id": "is-exam-ck20211:26",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã one-time-pad",
+   "type": "short",
+   "stem": "Giả sử bạn biết mã hóa của thông điệp \"gui duc 100d\" dùng one time pad encryption là 6c73d5240a948c86981bc294 (bản rõ ở dạng mã ASCII 8-bit và bản mã được viết ở dạng hexa). Bản mã của thông điệp \"gui duc 221d\" với cùng khóa OTP là gì?\nChú ý: bạn chỉ điền mã ASCII 8-bit của bản mã ở dạng hexa.",
+   "options": [],
+   "answer": "6c73d5240a948c869b19c394",
+   "answer_source": "graded",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20211",
+     "pages": [
+      9
+     ],
+     "no": "26"
+    }
+   ],
+   "explanation": "c₂ = c₁ ⊕ m₁ ⊕ m₂. Chỉ ba ký tự cuối trước \"d\" khác nhau: 1→2 (⊕03), 0→2 (⊕02), 0→1 (⊕01) nên 98 1b c2 thành 9b 19 c3. Bài giảng: is-lec-b02 trang 35."
+  },
+  {
+   "id": "is-exam-ck20211:28",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã one-time-pad",
+   "type": "short",
+   "stem": "Giả sử bạn biết mã hóa của thông điệp \"gui duc 100d\" dùng one time pad encryption là 6c73d5240a948c86981bc294 (bản rõ ở dạng mã ASCII 8-bit và bản mã được viết ở dạng hexa). Bản mã của thông điệp \"gui duc 323d\" với cùng khóa OTP là gì?\nChú ý: bạn chỉ điền mã ASCII 8-bit của bản mã ở dạng hexa.",
+   "options": [],
+   "answer": "6c73d5240a948c869a19c194",
+   "answer_source": "graded",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20211",
+     "pages": [
+      9
+     ],
+     "no": "28"
+    }
+   ],
+   "explanation": "c₂ = c₁ ⊕ m₁ ⊕ m₂: 1→3 (⊕02), 0→2 (⊕02), 0→3 (⊕03) nên 98 1b c2 thành 9a 19 c1. Bài giảng: is-lec-b02 trang 35."
+  },
+  {
+   "id": "is-exam-ck20211:29",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã one-time-pad",
+   "type": "short",
+   "stem": "Giả sử bạn biết mã hóa của thông điệp \"gui duc 100d\" dùng one time pad encryption là 6c73d5240a948c86981bc294 (bản rõ ở dạng mã ASCII 8-bit và bản mã được viết ở dạng hexa). Bản mã của thông điệp \"gui duc 211d\" với cùng khóa OTP là gì?\nChú ý: bạn chỉ điền mã ASCII 8-bit của bản mã ở dạng hexa.",
+   "options": [],
+   "answer": "6c73d5240a948c869b1ac394",
+   "answer_source": "graded",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20211",
+     "pages": [
+      9
+     ],
+     "no": "29"
+    }
+   ],
+   "explanation": "c₂ = c₁ ⊕ m₁ ⊕ m₂: 1→2 (⊕03), 0→1 (⊕01), 0→1 (⊕01) nên 98 1b c2 thành 9b 1a c3. Bài giảng: is-lec-b02 trang 35."
+  },
+  {
+   "id": "is-exam-ck20211:30",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã one-time-pad",
+   "type": "short",
+   "stem": "Giả sử bạn biết mã hóa của thông điệp \"gui duc 100d\" dùng one time pad encryption là 6c73d5240a948c86981bc294 (bản rõ ở dạng mã ASCII 8-bit và bản mã được viết ở dạng hexa). Bản mã của thông điệp \"gui duc 333d\" với cùng khóa OTP là gì?\nChú ý: bạn chỉ điền mã ASCII 8-bit của bản mã ở dạng hexa.",
+   "options": [],
+   "answer": "6c73d5240a948c869a18c194",
+   "answer_source": "graded",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20211",
+     "pages": [
+      10
+     ],
+     "no": "30"
+    }
+   ],
+   "explanation": "c₂ = c₁ ⊕ m₁ ⊕ m₂: 1→3 (⊕02), 0→3 (⊕03), 0→3 (⊕03) nên 98 1b c2 thành 9a 18 c1. Bài giảng: is-lec-b02 trang 35."
+  },
+  {
+   "id": "is-exam-ck20211:31",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Chế độ mật mã khối",
+   "type": "short",
+   "stem": "Xét hệ mã khối BkExam chuyên dùng cho việc thi học kỳ. BkExam sử dụng các chữ cái để mã hoá. Hàm mã hoá BkExam với khoá cụ thể $K$ được cho bởi bảng sau (A ứng với 0, …, Z ứng với 25):\n| m | A | B | C | D | E | F | G | H | I | J | K | L | M |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| $E_K(m)$ | P | K | X | C | Y | W | R | S | E | J | U | D | G |\n| m | N | O | P | Q | R | S | T | U | V | W | X | Y | Z |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| $E_K(m)$ | O | Z | A | T | N | M | V | F | H | L | I | B | Q |\nDo phép toán $\\oplus$ không định nghĩa trên tập $\\{A,\\ldots,Z\\}$, ta thay thế nó với phép cộng theo modun 26 (ví dụ, $C \\oplus D = F$ và $Y \\oplus C = A$).\nBản mã của thông điệp \"XE\" dùng CBC mode với IV = S là gì? Chú ý: Bạn phải viết cả IV vào bản mã.",
+   "options": [],
+   "answer": "SAY",
+   "answer_source": "graded",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20211",
+     "pages": [
+      10
+     ],
+     "no": "31"
+    }
+   ],
+   "explanation": "X + S = 23 + 18 ≡ 15 = P, E(P) = A. E + A = 4 = E, E(E) = Y. Bản mã: S A Y. Bài giảng: is-lec-b02 trang 42."
+  },
+  {
+   "id": "is-exam-ck20211:32",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Chế độ mật mã khối",
+   "type": "short",
+   "stem": "Xét hệ mã khối BkExam chuyên dùng cho việc thi học kỳ. BkExam sử dụng các chữ cái để mã hoá. Hàm mã hoá BkExam với khoá cụ thể $K$ được cho bởi bảng sau (A ứng với 0, …, Z ứng với 25):\n| m | A | B | C | D | E | F | G | H | I | J | K | L | M |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| $E_K(m)$ | P | K | X | C | Y | W | R | S | E | J | U | D | G |\n| m | N | O | P | Q | R | S | T | U | V | W | X | Y | Z |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| $E_K(m)$ | O | Z | A | T | N | M | V | F | H | L | I | B | Q |\nBản rõ tương ứng với bản mã \"VZE\" dùng ECB mode là gì?",
+   "options": [],
+   "answer": "TOI",
+   "answer_source": "graded",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20211",
+     "pages": [
+      10
+     ],
+     "no": "32"
+    }
+   ],
+   "explanation": "Tra ngược bảng: V ← T, Z ← O, E ← I. Bài giảng: is-lec-b02 trang 41."
+  },
+  {
+   "id": "is-exam-ck20211:33",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Chế độ mật mã khối",
+   "type": "short",
+   "stem": "Xét hệ mã khối BkExam chuyên dùng cho việc thi học kỳ. BkExam sử dụng các chữ cái để mã hoá. Hàm mã hoá BkExam với khoá cụ thể $K$ được cho bởi bảng sau (A ứng với 0, …, Z ứng với 25):\n| m | A | B | C | D | E | F | G | H | I | J | K | L | M |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| $E_K(m)$ | P | K | X | C | Y | W | R | S | E | J | U | D | G |\n| m | N | O | P | Q | R | S | T | U | V | W | X | Y | Z |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| $E_K(m)$ | O | Z | A | T | N | M | V | F | H | L | I | B | Q |\nDo phép toán $\\oplus$ không định nghĩa trên tập $\\{A,\\ldots,Z\\}$, ta thay thế nó với phép cộng theo modun 26 (ví dụ, $C \\oplus D = F$ và $Y \\oplus C = A$).\nBản rõ tương ứng với bản mã \"SAI\" dùng CBC mode là gì? Chú ý: Ký tự đầu tiên của bản mã (ký tự S) là IV.",
+   "options": [],
+   "answer": "XX",
+   "answer_source": "graded",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20211",
+     "pages": [
+      11
+     ],
+     "no": "33"
+    }
+   ],
+   "explanation": "D(A) = P, P − S = 15 − 18 ≡ 23 = X. D(I) = X, X − A = X. Bản rõ: XX. Bài giảng: is-lec-b02 trang 42."
+  },
+  {
+   "id": "is-exam-ck20211:34",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Chế độ mật mã khối",
+   "type": "short",
+   "stem": "Xét hệ mã khối BkExam chuyên dùng cho việc thi học kỳ. BkExam sử dụng các chữ cái để mã hoá. Hàm mã hoá BkExam với khoá cụ thể $K$ được cho bởi bảng sau (A ứng với 0, …, Z ứng với 25):\n| m | A | B | C | D | E | F | G | H | I | J | K | L | M |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| $E_K(m)$ | P | K | X | C | Y | W | R | S | E | J | U | D | G |\n| m | N | O | P | Q | R | S | T | U | V | W | X | Y | Z |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| $E_K(m)$ | O | Z | A | T | N | M | V | F | H | L | I | B | Q |\nBản mã của thông điệp \"DVKDQVXQNX\" dùng ECB mode là gì?",
+   "options": [],
+   "answer": "CHUCTHITOI",
+   "answer_source": "graded",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20211",
+     "pages": [
+      11
+     ],
+     "no": "34"
+    }
+   ],
+   "explanation": "Tra bảng từng chữ: D→C, V→H, K→U, D→C, Q→T, V→H, X→I, Q→T, N→O, X→I. Bài giảng: is-lec-b02 trang 41."
+  },
+  {
+   "id": "is-exam-ck20211:36",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Số học đồng dư",
+   "type": "short",
+   "stem": "Hãy dùng thuật toán tính luỹ thừa nhanh để tính $770^{190401} \\bmod 11413$ biết rằng $11413 = (101 \\times 113)$.",
+   "options": [],
+   "answer": "770",
+   "answer_source": "graded",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20211",
+     "pages": [
+      11
+     ],
+     "no": "36"
+    }
+   ],
+   "explanation": "φ(11413) = 100·112 = 11200. 190401 = 17·11200 + 1 nên theo định lý Euler kết quả là 770^1 = 770."
+  },
+  {
+   "id": "is-exam-ck20211:37",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Số học đồng dư",
+   "type": "short",
+   "stem": "Hãy dùng thuật toán tính luỹ thừa nhanh để tính $779^{168001} \\bmod 11413$ biết rằng $11413 = (101 \\times 113)$.",
+   "options": [],
+   "answer": "779",
+   "answer_source": "graded",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20211",
+     "pages": [
+      12
+     ],
+     "no": "37"
+    }
+   ],
+   "explanation": "φ(11413) = 11200 và 168001 = 15·11200 + 1 nên kết quả là 779."
+  },
+  {
+   "id": "is-exam-ck20211:38",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Số học đồng dư",
+   "type": "short",
+   "stem": "Hãy dùng thuật toán tính luỹ thừa nhanh để tính $779^{179201} \\bmod 11413$ biết rằng $11413 = (101 \\times 113)$.",
+   "options": [],
+   "answer": "779",
+   "answer_source": "graded",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20211",
+     "pages": [
+      12
+     ],
+     "no": "38"
+    }
+   ],
+   "explanation": "φ(11413) = 11200 và 179201 = 16·11200 + 1 nên kết quả là 779."
+  },
+  {
+   "id": "is-exam-ck20211:40",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Logarit rời rạc",
+   "type": "short",
+   "stem": "Hãy tính logarit rời rạc của 7 với cơ sở 2 trong $\\mathbb{Z}_{13}^*$.",
+   "options": [],
+   "answer": "11",
+   "answer_source": "graded",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20211",
+     "pages": [
+      12
+     ],
+     "no": "40"
+    }
+   ],
+   "explanation": "Lũy thừa của 2 mod 13: 2, 4, 8, 3, 6, 12, 11, 9, 5, 10, 7 nên 2^11 = 7."
+  },
+  {
+   "id": "is-exam-ck20211:41",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Số học đồng dư",
+   "type": "short",
+   "stem": "Hãy dùng thuật toán Euclid mở rộng để tính $22^{-1} \\bmod 113$.",
+   "options": [],
+   "answer": "36",
+   "answer_source": "graded",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-ck20211",
+     "pages": [
+      13
+     ],
+     "no": "41"
+    }
+   ],
+   "explanation": "113 = 5·22 + 3; 22 = 7·3 + 1. Suy ra 1 = 22 − 7·(113 − 5·22) = 36·22 − 7·113, vậy 22⁻¹ = 36."
+  }
+ ],
+ "shared_question_refs": [
+  {
+   "id": "is-exam-gk20192:06",
+   "pages": [
+    3
+   ],
+   "no": "09"
+  },
+  {
+   "id": "is-exam-gk20222:12",
+   "pages": [
+    9
+   ],
+   "no": "27"
+  },
+  {
+   "id": "is-exam-gk20222:06",
+   "pages": [
+    11
+   ],
+   "no": "35"
+  },
+  {
+   "id": "is-exam-gk20222:07",
+   "pages": [
+    12
+   ],
+   "no": "39"
+  }
+ ]
+}

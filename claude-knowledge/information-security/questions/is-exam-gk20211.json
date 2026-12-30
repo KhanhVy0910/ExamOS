@@ -1,0 +1,28 @@
+{
+ "doc": "is-exam-gk20211",
+ "source": "information-security/past-exams/cuối kì/De-thi_ATTT_2021.pdf",
+ "questions": [],
+ "shared_question_refs": [
+  {
+   "id": "is-exam-gk20221:01",
+   "pages": [
+    1
+   ],
+   "no": "01"
+  },
+  {
+   "id": "is-exam-gk20221:02",
+   "pages": [
+    1
+   ],
+   "no": "02"
+  },
+  {
+   "id": "is-exam-gk20221:03",
+   "pages": [
+    1
+   ],
+   "no": "03"
+  }
+ ]
+}
