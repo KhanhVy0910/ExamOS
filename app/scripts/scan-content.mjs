@@ -7,13 +7,14 @@ import parse from 'remark-parse'
 import gfm from 'remark-gfm'
 import math from 'remark-math'
 import katex from 'katex'
+import { figure } from '../src/lib/figures.ts'
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..'), KB = join(ROOT, '.generated/kb'), P = unified().use(parse).use(gfm).use(math), bad = []
 let n = 0, m = 0
 const tex = (id, t, d) => { m++; try { katex.renderToString(t, { displayMode: d, strict: false, throwOnError: true }) } catch (e) { bad.push([id, 'công thức', t.slice(0, 90), e.message.slice(0, 80)]) } }
 const image = (id, s) => { if (!s.startsWith('/kb-assets/') || !existsSync(join(ROOT, '../knowledge-base/assets', decodeURIComponent(s.slice(11))))) bad.push([id, 'ảnh', s]) }
 function md(id, t) {
   if (!t) return; n++
-  const walk = x => { if (x.type === 'math' || x.type === 'inlineMath') tex(id, x.value, x.type === 'math'); else if (x.type === 'image') image(id, x.url); else if (x.type === 'html') bad.push([id, 'html', x.value.slice(0, 80)]); x.children?.forEach(walk) }
+  const walk = x => { if (x.type === 'math' || x.type === 'inlineMath') tex(id, x.value, x.type === 'math'); else if (x.type === 'image') image(id, x.url); else if (x.type === 'code' && figure.langs.includes(x.lang)) { try { const s = figure(x.lang, x.value); if (/NaN|undefined/.test(s) || !/^<svg[\s\S]*<\/svg>\s*$/.test(s)) bad.push([id, 'hình', x.lang]) } catch (e) { bad.push([id, 'hình', e.message]) } } else if (x.type === 'html') bad.push([id, 'html', x.value.slice(0, 80)]); x.children?.forEach(walk) }
   walk(P.parse(t))
 }
 for (const f of readdirSync(KB)) {

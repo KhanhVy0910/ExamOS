@@ -55,6 +55,11 @@
 .md .tbl { overflow-x: auto; margin: .8em 0; } .md table { border-collapse: collapse; font-size: .92em; margin: 0; font-variant-numeric: tabular-nums; } .md th, .md td { border: 1px solid var(--line); padding: .42em .7em; text-align: left; vertical-align: top; overflow-wrap: normal; min-width: 4.5rem; } .md th { background: var(--sunk); font-weight: 600; }
 .md .katex-display { overflow-x: auto; overflow-y: hidden; padding: .3em 0; } .md .katex { font-size: 1.08em; } .md .katex-error { color: var(--red) !important; }
 .md .hljs-keyword, .md .hljs-type, .md .hljs-built_in { color: var(--s-cn); } .md .hljs-string { color: var(--s-ttud); } .md .hljs-comment { color: var(--faint); font-style: italic; } .md .hljs-number, .md .hljs-literal { color: var(--s-ce); } .md .hljs-meta { color: var(--s-is); } .md .hljs-title { color: var(--s-os); }
+.fig { margin: 1em 0; overflow-x: auto; } .fig svg { display: block; margin: 0 auto; max-width: none; } .fig text { fill: var(--ink); font: 500 14px var(--font-sans); }
+.fig .b { font: 600 16px var(--font-mono); } .fig .g { stroke: var(--line); stroke-dasharray: 3 3; } .fig .z { stroke: var(--line); } .fig .w { fill: none; stroke: var(--main); stroke-width: 2.5; stroke-linejoin: round; }
+.fig .cap { font-size: 14px; fill: var(--soft); } .fig .i { font: 400 12px var(--font-mono); fill: var(--faint); } .fig .v { font: 600 15px var(--font-mono); } .fig text.dim { font: 500 15px var(--font-mono); fill: var(--faint); }
+.fig rect.c { fill: var(--panel); stroke: var(--faint); } .fig rect.on { fill: var(--warn-soft); stroke: var(--warn); stroke-width: 2; } .fig rect.ok { fill: var(--ok-soft); stroke: var(--ok); } .fig rect.dim { fill: var(--sunk); stroke: var(--line); }
+.fig .l { fill: none; stroke: var(--soft); stroke-width: 1.8; } .fig .lm { fill: none; stroke: var(--main); stroke-width: 2.6; } .fig .lr { fill: none; stroke: var(--red); stroke-width: 2.2; } .fig .area { fill: var(--main-soft); stroke: var(--main); } .fig .pt { fill: var(--main); } .fig .ptr { fill: var(--red); }
 .md.inline-md, .md.inline-md p { display: inline; margin: 0; }
 @keyframes fade { from { opacity: 0; } } @keyframes pop { from { opacity: 0; scale: .97; } }
 /* Lịch bloc: mép răng cưa phía trên */
