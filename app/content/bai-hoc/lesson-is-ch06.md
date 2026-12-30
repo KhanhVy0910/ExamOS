@@ -1,3 +1,9 @@
+@nhớ **Bell–LaPadula** giữ bí mật: thông tin chỉ chảy **lên**.
+@nhớ **Biba** giữ toàn vẹn: thông tin chỉ chảy **xuống**.
+@nhớ ACL là một **cột** của ma trận, gắn với tài nguyên. C-List là một **hàng**, gắn với người dùng.
+@nhớ Muốn mở file cần quyền `x` trên **mọi thư mục** trong đường dẫn.
+@nhớ Chương trình setuid của root mà bị tràn bộ đệm thì kẻ tấn công có quyền root.
+
 ## Bài tập: quy tắc cần nhớ
 
 | Mô hình | Bảo vệ | Được đọc | Được ghi |

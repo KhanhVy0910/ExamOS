@@ -1,3 +1,9 @@
+@nhớ Số máy của một mạng là $2^h-2$, với $h$ là số bit phần máy.
+@nhớ Chia mạng con cỡ khác nhau: **mạng lớn xếp trước**.
+@nhớ **Phân mảnh:** lấy MTU trừ 20 byte tiêu đề, làm tròn **xuống** bội của 8. Offset tính theo đơn vị 8 byte.
+@nhớ Nhiều dòng cùng khớp trong bảng định tuyến thì chọn **tiền tố dài nhất**.
+@nhớ Qua mỗi router, địa chỉ MAC thay đổi còn địa chỉ IP giữ nguyên, trừ khi có NAT.
+
 ## Bài tập: công thức cần dùng
 
 | Việc | Công thức |

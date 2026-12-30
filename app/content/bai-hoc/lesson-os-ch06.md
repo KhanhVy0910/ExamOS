@@ -1,3 +1,10 @@
+@nhớ Tổng quãng đường là tổng **trị tuyệt đối** của hiệu hai vị trí liền nhau.
+@nhớ **SSTF** chọn yêu cầu gần nhất, có thể gây đói.
+@nhớ **SCAN** đi tới tận biên, **LOOK** chỉ đi tới yêu cầu xa nhất.
+@nhớ C-SCAN và C-LOOK chỉ phục vụ một chiều. Đọc kỹ đề xem có tính quãng quay về không.
+@nhớ **Ngắt** xảy ra bất ngờ, còn gọi chương trình con là do chương trình chủ động.
+@nhớ **SPOOL** ghi tạm ra đĩa, nhờ đó thiết bị tuần tự như máy in dùng chung được.
+
 ## Bài tập: điều phối đầu đọc đĩa
 
 **Cần tính:** tổng quãng đường, tức tổng **trị tuyệt đối** của hiệu hai vị trí liền nhau.

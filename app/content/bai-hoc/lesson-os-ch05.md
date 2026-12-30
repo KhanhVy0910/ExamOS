@@ -1,3 +1,8 @@
+@nhớ Số trên đĩa lưu theo **little-endian**: đọc `56 7C` là 7C56h.
+@nhớ Đổi cluster ra sector phải **trừ 2**, vì cluster dữ liệu đầu tiên mang số 2.
+@nhớ Trường giây lưu theo đơn vị 2 giây, nên đọc ra phải nhân 2.
+@nhớ Xóa file trong FAT chỉ đổi byte đầu của tên thành E5h và trả cluster về 0, dữ liệu vẫn còn.
+
 ## Bài tập: công thức cần dùng
 
 | Cần | Công thức |

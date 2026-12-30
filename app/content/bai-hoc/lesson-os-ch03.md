@@ -1,3 +1,8 @@
+@nhớ Producer–Consumer phải gọi `P(empty)` hoặc `P(full)` **trước** `P(mutex)`, đảo lại có thể bế tắc.
+@nhớ **Phòng ngừa** làm một điều kiện cần không xảy ra được, **phòng tránh** xét từng yêu cầu, **nhận biết** để bế tắc xảy ra rồi xử lý.
+@nhớ Dãy an toàn có thể **không duy nhất**: trắc nghiệm thì thử từng phương án.
+@nhớ $n$ tiến trình, mỗi cái cần tối đa $k$ đơn vị: chắc chắn không bế tắc khi $m\ge n(k-1)+1$.
+
 ## Bài tập: công thức cần dùng
 
 | Cần | Công thức |

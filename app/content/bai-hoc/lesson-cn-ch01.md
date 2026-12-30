@@ -1,3 +1,8 @@
+@nhớ **Trễ truyền tin** phụ thuộc cỡ gói và băng thông, **trễ lan truyền** chỉ phụ thuộc khoảng cách và môi trường.
+@nhớ Qua nhiều liên kết, trễ truyền tin **lặp lại ở mỗi liên kết**.
+@nhớ Thông lượng của cả đường đi bằng thông lượng của **liên kết chậm nhất**.
+@nhớ Đổi đơn vị trước khi tính: 1 byte = 8 bit, 1 Mbps = $10^6$ bps.
+
 ## Bài tập: công thức cần dùng
 
 | Đại lượng | Công thức | Phụ thuộc vào |

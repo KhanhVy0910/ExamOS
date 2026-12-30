@@ -1,3 +1,8 @@
+@nhớ Phân tích giao thức theo bốn hướng: nghe lén, thay thế, giả mạo, phát lại.
+@nhớ Ở mỗi bước tự hỏi: bên nhận có biết bản tin là **mới** và **do ai** tạo không?
+@nhớ Diffie–Hellman nguyên bản không xác thực hai bên nên bị **tấn công người đứng giữa**.
+@nhớ Chứng thư số là công khai, **không chứa khóa cá nhân**.
+
 ## Bài tập: công thức cần dùng
 
 | Việc | Công thức |

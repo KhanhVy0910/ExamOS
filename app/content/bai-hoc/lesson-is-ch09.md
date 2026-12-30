@@ -1,3 +1,7 @@
+@nhớ Phát hiện theo **dấu hiệu** ít báo sai nhưng bỏ sót tấn công mới.
+@nhớ Phát hiện **bất thường** bắt được tấn công mới nhưng hay báo sai.
+@nhớ Gói RST giả chỉ cần số thứ tự nằm trong cửa sổ nhận. Mở kết nối giả thì phải đoán đúng số khởi tạo của server.
+
 ## Bài tập: bảng tra tấn công
 
 | Tấn công | Tầng | Lợi dụng | Phòng |

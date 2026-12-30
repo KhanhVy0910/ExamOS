@@ -1,3 +1,9 @@
+@nhớ Bài điều phối làm theo thứ tự: vẽ Gantt, tìm thời điểm hoàn thành, tính thời gian lưu lại rồi thời gian chờ.
+@nhớ **Thời gian chờ** = thời gian lưu lại − thời gian dùng CPU.
+@nhớ SRTF tối ưu **thời gian chờ trung bình**, không phải thời gian đáp ứng.
+@nhớ Điều phối ưu tiên: đọc kỹ đề xem số nhỏ hay số lớn là ưu tiên cao.
+@nhớ Round Robin: tiến trình mới đến đúng lúc hết lượng tử thường xếp trước tiến trình vừa bị thu hồi CPU.
+
 ## Bài tập: công thức cần dùng
 
 | Cần tính | Công thức |

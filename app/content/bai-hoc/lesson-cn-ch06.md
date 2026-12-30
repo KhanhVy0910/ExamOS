@@ -1,3 +1,7 @@
+@nhớ HTTP/1.0 tốn **2 RTT cho mỗi đối tượng**, HTTP/1.1 chỉ bắt tay TCP một lần.
+@nhớ Gửi thư dùng **SMTP**, lấy thư về dùng **POP hoặc IMAP**. Webmail dùng HTTP.
+@nhớ HEAD giống GET nhưng phản hồi **không kèm** phần thân.
+
 ## Bài tập: công thức cần dùng
 
 Trang web gồm 1 tệp HTML và $n$ đối tượng nhúng, tất cả trên một máy chủ, bỏ qua thời gian phát.

@@ -1,3 +1,8 @@
+@nhớ **RSA:** $d$ là nghịch đảo của $e$ theo modulo $\Phi(n)$, tìm bằng Euclid mở rộng.
+@nhớ Tính $m^e\bmod n$ bằng bình phương liên tiếp, **lấy dư sau mỗi bước**.
+@nhớ RSA nguyên bản không chống được CPA: ai cũng mã thử được bằng khóa công khai. Vì vậy phải thêm phần đệm OAEP.
+@nhớ CTR và mã dòng mà **lặp IV với cùng khóa** thì lộ XOR của hai bản rõ, như one-time pad dùng lại khóa.
+
 ## Bài tập: công thức cần dùng
 
 *Phần logarit rời rạc, đường cong elliptic và trường hữu hạn không có trong bài giảng nhưng có trong đề thi, nên được bổ sung ở đây.*

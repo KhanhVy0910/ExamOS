@@ -1,3 +1,8 @@
+@nhớ Tìm bản tin có **cùng băm với bản tin cho trước** cần khoảng $2^n$ lần thử.
+@nhớ Tìm **hai bản tin bất kỳ** đụng độ chỉ cần khoảng $2^{n/2}$ lần, theo nghịch lý ngày sinh.
+@nhớ Ghép MAC từng nửa bản tin là không an toàn: đảo hai nửa sẽ được cặp hợp lệ mới.
+@nhớ Chữ ký số cho tính xác thực, toàn vẹn, chống từ chối, **không giữ bí mật** bản tin.
+
 ## Bài tập: công thức cần dùng
 
 | Việc | Công thức |

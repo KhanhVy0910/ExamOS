@@ -1,3 +1,6 @@
+@nhớ **Virus** bám vào chương trình khác, **worm** tự lan qua mạng, **trojan** giả dạng phần mềm hữu ích.
+@nhớ **Đa hình** đổi lớp vỏ mã hóa, **siêu đa hình** đổi chính mã lệnh.
+
 ## Bài tập: cây quyết định
 
 ```mermaid

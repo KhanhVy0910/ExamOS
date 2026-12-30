@@ -1,3 +1,9 @@
+@nhớ **Phân trang:** địa chỉ chia cho cỡ trang, thương là số trang, dư là độ lệch.
+@nhớ **Phân đoạn:** độ lệch phải nhỏ hơn độ dài đoạn, nếu không là lỗi truy nhập.
+@nhớ Những lần nạp trang đầu tiên vào khung còn trống **cũng tính** là lỗi trang.
+@nhớ FIFO có thể lỗi nhiều hơn khi thêm khung trang, LRU và OPT thì không.
+@nhớ Có TLB, thời gian truy nhập trung bình là $\alpha(t_{TLB}+t_m)+(1-\alpha)(t_{TLB}+2t_m)$.
+
 ## Bài tập: công thức cần dùng
 
 | Cần | Công thức |

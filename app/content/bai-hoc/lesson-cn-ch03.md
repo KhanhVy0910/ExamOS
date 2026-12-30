@@ -1,3 +1,9 @@
+@nhớ Số bit CRC bằng **bậc** của đa thức sinh, ít hơn chuỗi chia một bit.
+@nhớ **Miền đụng độ:** mỗi cổng switch hoặc router là một miền, hub gộp mọi cổng làm một.
+@nhớ **Miền quảng bá:** đếm theo cổng router và VLAN.
+@nhớ Go-back-N phát lại từ gói lỗi trở đi, Selective Repeat chỉ phát lại gói lỗi.
+@nhớ Kiểm tra không thấy lỗi chưa chắc là không có lỗi.
+
 ## Bài tập: công thức cần dùng
 
 Ký hiệu: $t_F=\dfrac LR$ là thời gian phát một khung, $t_P$ là trễ lan truyền **một chiều**, $RTT=2t_P$.
