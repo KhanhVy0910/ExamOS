@@ -12,7 +12,7 @@
 /* Bảng màu lấy từ lịch bloc: giấy xám lạnh, mực xanh đen, xanh lá ngày thường, đỏ ngày thi. */
 :root {
   color-scheme: light;
-  --bg: #eef1f3; --panel: #ffffff; --sunk: #e6eaed; --line: #d5dce1; --ink: #17242e; --soft: #51616e; --faint: #687783;
+  --bg: #eef1f3; --panel: #ffffff; --sunk: #e6eaed; --line: #d5dce1; --ink: #17242e; --soft: #51616e; --faint: #586773;
   --main: #0b6b5b; --main-ink: #ffffff; --main-soft: #d9ece7; --red: #bf2c37; --red-soft: #f9e2e2; --ok: #18794e; --ok-soft: #dcf1e5; --warn: #8f5a00; --warn-soft: #fbeccb;
   --s-ce: #c2571a; --s-cn: #2467c4; --s-is: #8a3fb0; --s-os: #0f7f86; --s-ktpm: #b8345f; --s-ttud: #4b7d1f; --s-tthcm: #a67200; --s-other: #64748b;
   --shadow: 0 1px 2px rgb(20 40 55 / .06), 0 6px 20px -12px rgb(20 40 55 / .22);
@@ -36,6 +36,7 @@
   html { font-size: calc(16px * var(--zoom, 1)); scrollbar-gutter: stable; }
   body { background: var(--bg); color: var(--ink); font-family: var(--font-sans); line-height: 1.55; -webkit-font-smoothing: antialiased; }
   h1, h2, h3 { text-wrap: balance; }
+  .grid > * { min-width: 0; }
   button:not(:disabled), [role='button'], summary, select { cursor: pointer; }
   :focus-visible { outline: 2px solid var(--main); outline-offset: 2px; }
   ::selection { background: color-mix(in srgb, var(--main) 28%, transparent); }
