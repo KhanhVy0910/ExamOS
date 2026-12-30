@@ -19,8 +19,8 @@ git clone -c core.longpaths=true -b knowledge-base-data https://github.com/Khanh
 ```
 
 - Chạy ở thư mục có đường dẫn ngắn, ví dụ ổ `E:\`. Một số tệp PDF có tên rất dài, thiếu `core.longpaths=true` thì Windows có thể báo `Filename too long` và tải thiếu tệp.
-- `-b knowledge-base-data` là nhánh chứa ứng dụng.
-- Kho nặng vài trăm MB do có tài liệu gốc.
+- `-b knowledge-base-data` là nhánh đầy đủ, nặng vài trăm MB do có tài liệu gốc.
+- Chỉ cần chạy web thì tải nhánh `main` cho nhẹ: `git clone --single-branch https://github.com/KhanhVy0910/ExamOS.git`. Bản đó không mở được PDF gốc từ lời giải.
 
 ### 3. Mở ứng dụng
 
