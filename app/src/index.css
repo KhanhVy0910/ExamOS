@@ -1,0 +1,82 @@
+@import 'tailwindcss';
+@import '@fontsource/be-vietnam-pro/400.css';
+@import '@fontsource/be-vietnam-pro/500.css';
+@import '@fontsource/be-vietnam-pro/600.css';
+@import '@fontsource/be-vietnam-pro/700.css';
+@import '@fontsource/be-vietnam-pro/400-italic.css';
+@import '@fontsource-variable/big-shoulders-display';
+@import '@fontsource-variable/jetbrains-mono';
+@import 'katex/dist/katex.min.css';
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Bảng màu lấy từ lịch bloc: giấy xám lạnh, mực xanh đen, xanh lá ngày thường, đỏ ngày thi. */
+:root {
+  color-scheme: light;
+  --bg: #eef1f3; --panel: #ffffff; --sunk: #e6eaed; --line: #d5dce1; --ink: #17242e; --soft: #51616e; --faint: #586773;
+  --main: #0b6b5b; --main-ink: #ffffff; --main-soft: #d9ece7; --red: #bf2c37; --red-soft: #f9e2e2; --ok: #18794e; --ok-soft: #dcf1e5; --warn: #8f5a00; --warn-soft: #fbeccb;
+  --s-ce: #c2571a; --s-cn: #2467c4; --s-is: #8a3fb0; --s-os: #0f7f86; --s-ktpm: #b8345f; --s-ttud: #4b7d1f; --s-tthcm: #a67200; --s-other: #64748b;
+  --shadow: 0 1px 2px rgb(20 40 55 / .06), 0 6px 20px -12px rgb(20 40 55 / .22);
+}
+.dark {
+  color-scheme: dark;
+  --bg: #0f171e; --panel: #17222b; --sunk: #111b23; --line: #2a3843; --ink: #e6edf1; --soft: #a5b4bf; --faint: #8898a5;
+  --main: #4fc4a9; --main-ink: #06251f; --main-soft: #17392f; --red: #f27c80; --red-soft: #43222a; --ok: #62cf98; --ok-soft: #173a2a; --warn: #efb64f; --warn-soft: #3c2f14;
+  --s-ce: #f0915a; --s-cn: #74a8f5; --s-is: #c890ea; --s-os: #55c4cb; --s-ktpm: #f083a6; --s-ttud: #9aca68; --s-tthcm: #e2b552; --s-other: #94a3b8;
+  --shadow: 0 1px 2px rgb(0 0 0 / .3), 0 8px 24px -12px rgb(0 0 0 / .6);
+}
+@theme inline {
+  --color-bg: var(--bg); --color-panel: var(--panel); --color-sunk: var(--sunk); --color-line: var(--line); --color-ink: var(--ink); --color-soft: var(--soft); --color-faint: var(--faint);
+  --color-main: var(--main); --color-main-ink: var(--main-ink); --color-main-soft: var(--main-soft); --color-red: var(--red); --color-red-soft: var(--red-soft);
+  --color-ok: var(--ok); --color-ok-soft: var(--ok-soft); --color-warn: var(--warn); --color-warn-soft: var(--warn-soft);
+  --font-sans: 'Be Vietnam Pro', system-ui, sans-serif; --font-num: 'Big Shoulders Display Variable', 'Be Vietnam Pro', sans-serif; --font-mono: 'JetBrains Mono Variable', ui-monospace, monospace;
+  --shadow-card: var(--shadow);
+}
+@layer base {
+  * { border-color: var(--line); }
+  html { font-size: calc(16px * var(--zoom, 1)); scrollbar-gutter: stable; }
+  body { background: var(--bg); color: var(--ink); font-family: var(--font-sans); line-height: 1.55; -webkit-font-smoothing: antialiased; }
+  h1, h2, h3 { text-wrap: balance; }
+  .grid > * { min-width: 0; }
+  button:not(:disabled), [role='button'], summary, select { cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--main); outline-offset: 2px; }
+  ::selection { background: color-mix(in srgb, var(--main) 28%, transparent); }
+}
+/* Nội dung bài học, câu hỏi */
+.md { overflow-wrap: anywhere; }
+.md > :first-child { margin-top: 0; } .md > :last-child { margin-bottom: 0; }
+.md p, .md ul, .md ol, .md table, .md pre, .md blockquote { margin: .7em 0; }
+.md ul { list-style: disc; padding-left: 1.35em; } .md ol { list-style: decimal; padding-left: 1.5em; } .md li { margin: .28em 0; } .md li::marker { color: var(--faint); }
+.md h1 { font-size: 1.6em; font-weight: 700; margin: 0 0 .6em; } .md h2 { font-size: 1.28em; font-weight: 700; margin: 1.9em 0 .5em; scroll-margin-top: 5rem; } .md h3 { font-size: 1.08em; font-weight: 600; margin: 1.4em 0 .4em; scroll-margin-top: 5rem; } .md h4 { font-weight: 600; margin: 1.1em 0 .3em; }
+.md a { color: var(--main); text-decoration: underline; text-underline-offset: 3px; } .md strong { font-weight: 650; }
+.md code { font-family: var(--font-mono); font-size: .87em; font-variant-ligatures: none; background: var(--sunk); padding: .12em .36em; border-radius: 4px; }
+.md pre { background: var(--sunk); border: 1px solid var(--line); border-radius: 8px; padding: .9em 1em; overflow-x: auto; line-height: 1.5; } .md pre code { background: none; padding: 0; font-size: .84em; }
+.md blockquote { background: var(--main-soft); border-radius: 8px; padding: .7em 1em; } .md blockquote > * { margin: .25em 0; }
+.md hr { margin: 1.6em 0; border-color: var(--line); }
+.md .tbl { overflow-x: auto; margin: .8em 0; } .md table { border-collapse: collapse; font-size: .92em; margin: 0; font-variant-numeric: tabular-nums; } .md th, .md td { border: 1px solid var(--line); padding: .42em .7em; text-align: left; vertical-align: top; overflow-wrap: normal; min-width: 4.5rem; } .md th { background: var(--sunk); font-weight: 600; }
+.md .katex-display { overflow-x: auto; overflow-y: hidden; padding: .3em 0; } .md .katex { font-size: 1.08em; } .md .katex-error { color: var(--red) !important; }
+.md .hljs-keyword, .md .hljs-type, .md .hljs-built_in { color: var(--s-cn); } .md .hljs-string { color: var(--s-ttud); } .md .hljs-comment { color: var(--faint); font-style: italic; } .md .hljs-number, .md .hljs-literal { color: var(--s-ce); } .md .hljs-meta { color: var(--s-is); } .md .hljs-title { color: var(--s-os); }
+.fig { margin: 1em 0; overflow-x: auto; } .fig svg { display: block; margin: 0 auto; max-width: none; } .fig text { fill: var(--ink); font: 500 14px var(--font-sans); }
+.fig .b { font: 600 16px var(--font-mono); } .fig .g { stroke: var(--line); stroke-dasharray: 3 3; } .fig .z { stroke: var(--line); } .fig .w { fill: none; stroke: var(--main); stroke-width: 2.5; stroke-linejoin: round; }
+.fig .cap { font-size: 14px; fill: var(--soft); } .fig .i { font: 400 12px var(--font-mono); fill: var(--faint); } .fig .v { font: 600 15px var(--font-mono); } .fig text.dim { font: 500 15px var(--font-mono); fill: var(--faint); }
+.fig :is(rect,circle,ellipse,polygon).c { fill: var(--panel); stroke: var(--faint); } .fig :is(rect,circle,ellipse,polygon).on { fill: var(--warn-soft); stroke: var(--warn); stroke-width: 2; } .fig :is(rect,circle,ellipse,polygon).ok { fill: var(--ok-soft); stroke: var(--ok); } .fig :is(rect,circle,ellipse,polygon).dim { fill: var(--sunk); stroke: var(--line); }
+.fig .l { fill: none; stroke: var(--soft); stroke-width: 1.8; } .fig .lm { fill: none; stroke: var(--main); stroke-width: 2.6; } .fig .lr { fill: none; stroke: var(--red); stroke-width: 2.2; } .fig .area { fill: var(--main-soft); stroke: var(--main); } .fig .pt { fill: var(--main); } .fig .ptr { fill: var(--red); } .fig .halo { paint-order: stroke; stroke: var(--panel); stroke-width: 4px; stroke-linejoin: round; }
+.md.inline-md, .md.inline-md p { display: inline; margin: 0; }
+@keyframes fade { from { opacity: 0; } } @keyframes pop { from { opacity: 0; scale: .97; } }
+/* Lịch bloc: mép răng cưa phía trên */
+.bloc { position: relative; } .bloc::before { content: ''; position: absolute; inset: 0 0 auto; height: 5px; background: radial-gradient(circle at 6px 0, var(--bg) 3px, transparent 3.5px) 0 0 / 12px 5px; }
+.skeleton { background: linear-gradient(100deg, var(--sunk) 40%, var(--line) 50%, var(--sunk) 60%) 0 0 / 220% 100%; animation: sk 1.4s linear infinite; border-radius: 8px; } @keyframes sk { to { background-position: -220% 0; } }
+@media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; } }
+@media print { aside, header.top { display: none !important; } }
+/* Lịch */
+.fc { --fc-border-color: var(--line); --fc-today-bg-color: color-mix(in srgb, var(--main) 7%, transparent); --fc-now-indicator-color: var(--main); --fc-highlight-color: color-mix(in srgb, var(--main) 16%, transparent); --fc-page-bg-color: var(--panel); --fc-neutral-bg-color: var(--sunk); --fc-small-font-size: .8rem; font-size: .88rem; }
+.fc .fc-toolbar.fc-header-toolbar { margin-bottom: .9rem; flex-wrap: wrap; gap: .5rem; } .fc .fc-toolbar-title { font-size: 1.15rem; font-weight: 600; }
+.fc .fc-toolbar-title::first-letter { text-transform: uppercase; }
+.fc .fc-button-primary { background: var(--panel); color: var(--soft); border-color: var(--line); box-shadow: none !important; font-weight: 500; font-size: .88rem; padding: .4rem .8rem; text-transform: none; }
+.fc .fc-button-primary:hover { background: var(--sunk); color: var(--ink); border-color: var(--line); } .fc .fc-button-primary:not(:disabled).fc-button-active { background: var(--main-soft); color: var(--main); border-color: var(--main); } .fc .fc-button-primary:disabled { background: var(--panel); color: var(--faint); border-color: var(--line); }
+.fc .fc-button:focus-visible { outline: 2px solid var(--main); outline-offset: 2px; }
+.fc .fc-col-header-cell-cushion { padding: .5rem .25rem; font-weight: 600; } .fc .fc-timegrid-slot { height: 1.7rem; } .fc .fc-timegrid-slot-label { color: var(--faint); font-variant-numeric: tabular-nums; }
+.fc .fc-event { border-radius: 6px; cursor: pointer; overflow: hidden; } .fc .fc-event.ghost { opacity: .55; } .fc .fc-daygrid-day-number { padding: .35rem .5rem; } .fc .fc-more-link { color: var(--main); font-weight: 500; }
+.fc .fc-event.note { background: transparent; border: 1px dashed var(--line); } .fc .fc-popover { background: var(--panel); border-radius: 10px; overflow: hidden; z-index: 30; }
+.fc-event.drag-mirror { max-width: 15rem; }
+/* Lời giải viết lại */
+.md.sol h3 { margin-top: 1.6em; padding-top: 1.1em; border-top: 1px solid var(--line); } .md.sol h3:first-child { border: 0; padding-top: 0; margin-top: 0; } .md.sol li { margin: .4em 0; } .md.sol th, .md.sol td { min-width: 6rem; }

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" width="920" height="500" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arr-right" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#64748b"/>
+    </marker>
+    <marker id="arr-left" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+      <path d="M10,0 L0,4 L10,8 Z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <rect width="920" height="500" fill="#f8fafc" rx="12"/>
+  <rect x="0" y="0" width="920" height="58" fill="#0f172a" rx="12"/>
+  <rect x="0" y="38" width="920" height="20" fill="#0f172a"/>
+  <text x="460" y="28" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="700">Mô hình chữ V (V-Model) — Kiểm chứng &amp; Thẩm định</text>
+  <text x="460" y="48" text-anchor="middle" fill="#cbd5e1" font-size="12">Nhánh trái: Verification (Xây dựng đúng đặc tả)  |  Nhánh phải: Validation (Xây dựng đúng sản phẩm khách hàng cần)</text>
+
+  <!-- Branch Labels -->
+  <text x="195" y="90" text-anchor="middle" fill="#1d4ed8" font-size="14" font-weight="700">PHÁT TRIỂN (Verification)</text>
+  <text x="725" y="90" text-anchor="middle" fill="#047857" font-size="14" font-weight="700">KIỂM THỬ (Validation)</text>
+
+  <!-- Level arrows connecting left to right -->
+  <line x1="278" y1="132" x2="640" y2="132" stroke="#64748b" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#arr-right)"/>
+  <text x="460" y="125" text-anchor="middle" fill="#475569" font-size="11">Đặc tả yêu cầu làm chuẩn cho kiểm thử chấp nhận</text>
+
+  <line x1="322" y1="204" x2="596" y2="204" stroke="#64748b" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#arr-right)"/>
+  <text x="460" y="197" text-anchor="middle" fill="#475569" font-size="11">Phân tích/kiến trúc làm chuẩn cho kiểm thử hệ thống</text>
+
+  <line x1="366" y1="276" x2="552" y2="276" stroke="#64748b" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#arr-right)"/>
+  <text x="460" y="269" text-anchor="middle" fill="#475569" font-size="11">Thiết kế tổng thể làm chuẩn cho kiểm thử tích hợp</text>
+
+  <line x1="410" y1="348" x2="508" y2="348" stroke="#64748b" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#arr-right)"/>
+  <text x="460" y="341" text-anchor="middle" fill="#475569" font-size="11">Thiết kế chi tiết → Unit Test</text>
+
+  <!-- Diagonal connecting lines -->
+  <line x1="170" y1="158" x2="215" y2="178" stroke="#1d4ed8" stroke-width="3"/>
+  <line x1="215" y1="230" x2="260" y2="250" stroke="#1d4ed8" stroke-width="3"/>
+  <line x1="260" y1="302" x2="305" y2="322" stroke="#1d4ed8" stroke-width="3"/>
+  <line x1="305" y1="374" x2="415" y2="410" stroke="#1e293b" stroke-width="3"/>
+
+  <line x1="505" y1="410" x2="615" y2="374" stroke="#1e293b" stroke-width="3"/>
+  <line x1="615" y1="322" x2="660" y2="302" stroke="#047857" stroke-width="3"/>
+  <line x1="660" y1="250" x2="705" y2="230" stroke="#047857" stroke-width="3"/>
+  <line x1="705" y1="178" x2="750" y2="158" stroke="#047857" stroke-width="3"/>
+
+  <!-- Left Boxes -->
+  <rect x="74" y="106" width="204" height="52" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="176" y="129" text-anchor="middle" fill="#1e3a8a" font-size="13" font-weight="700">1. Phân tích yêu cầu</text>
+  <text x="176" y="147" text-anchor="middle" fill="#1e40af" font-size="11">Business &amp; User Requirements</text>
+
+  <rect x="118" y="178" width="204" height="52" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="220" y="201" text-anchor="middle" fill="#1e3a8a" font-size="13" font-weight="700">2. Thiết kế hệ thống</text>
+  <text x="220" y="219" text-anchor="middle" fill="#1e40af" font-size="11">System Architecture Design</text>
+
+  <rect x="162" y="250" width="204" height="52" rx="8" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+  <text x="264" y="273" text-anchor="middle" fill="#1e3a8a" font-size="13" font-weight="700">3. Thiết kế kiến trúc / Module</text>
+  <text x="264" y="291" text-anchor="middle" fill="#1e40af" font-size="11">High-Level Design (HLD)</text>
+
+  <rect x="206" y="322" width="204" height="52" rx="8" fill="#eff6ff" stroke="#60a5fa" stroke-width="2"/>
+  <text x="308" y="345" text-anchor="middle" fill="#1e3a8a" font-size="13" font-weight="700">4. Thiết kế chi tiết</text>
+  <text x="308" y="363" text-anchor="middle" fill="#1e40af" font-size="11">Low-Level Design (LLD)</text>
+
+  <!-- Bottom Box: Coding -->
+  <rect x="355" y="400" width="210" height="54" rx="10" fill="#0f172a"/>
+  <text x="460" y="424" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">LẬP TRÌNH (Coding)</text>
+  <text x="460" y="442" text-anchor="middle" fill="#cbd5e1" font-size="11">Triển khai mã nguồn theo thiết kế</text>
+
+  <!-- Right Boxes -->
+  <rect x="642" y="106" width="204" height="52" rx="8" fill="#d1fae5" stroke="#047857" stroke-width="2"/>
+  <text x="744" y="129" text-anchor="middle" fill="#064e3b" font-size="13" font-weight="700">Kiểm thử chấp nhận</text>
+  <text x="744" y="147" text-anchor="middle" fill="#065f46" font-size="11">Acceptance Testing (UAT)</text>
+
+  <rect x="598" y="178" width="204" height="52" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+  <text x="700" y="201" text-anchor="middle" fill="#064e3b" font-size="13" font-weight="700">Kiểm thử hệ thống</text>
+  <text x="700" y="219" text-anchor="middle" fill="#065f46" font-size="11">System Testing (Black-box)</text>
+
+  <rect x="554" y="250" width="204" height="52" rx="8" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="656" y="273" text-anchor="middle" fill="#064e3b" font-size="13" font-weight="700">Kiểm thử tích hợp</text>
+  <text x="656" y="291" text-anchor="middle" fill="#065f46" font-size="11">Integration Testing (Interface)</text>
+
+  <rect x="510" y="322" width="204" height="52" rx="8" fill="#ecfdf5" stroke="#34d399" stroke-width="2"/>
+  <text x="612" y="345" text-anchor="middle" fill="#064e3b" font-size="13" font-weight="700">Kiểm thử đơn vị</text>
+  <text x="612" y="363" text-anchor="middle" fill="#065f46" font-size="11">Unit Testing (White-box)</text>
+
+  <!-- Footer Note -->
+  <text x="460" y="482" text-anchor="middle" fill="#64748b" font-size="11">Mỗi mức kiểm thử tương ứng 1-1 với một pha phân tích/thiết kế → giúp lập kế hoạch test sớm và giảm chi phí sửa lỗi muộn.</text>
+</svg>
