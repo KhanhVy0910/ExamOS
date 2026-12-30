@@ -55,6 +55,22 @@ export function readFixes(file) {
   return { out, err, mtime: statSync(file).mtimeMs }
 }
 
+/** Dòng "@mã 3.2" chèn mọi khối C++ của mục 3.2 trong bài gốc; "@mã 3.2: hàmA hàmB" chỉ lấy các hàm đó. Bỏ chú thích dẫn slide. */
+export function insertCode(md, base) {
+  return md.replace(/^@mã ([\d.]+?)(?:: (.+))?$/gm, (_, no, names) => {
+    const sec = base.split(/^(?=#{2,3} )/m).find(x => x.startsWith(`### ${no} `) || x.startsWith(`### ${no}. `))
+    const code = [...(sec || '').matchAll(/```cpp\n([\s\S]*?)```/g)].map(m => m[1].trim()).join('\n\n')
+    if (!code) throw new Error(`Không thấy mã ở mục ${no}`)
+    const part = names ? names.trim().split(/\s+/).map(n => {
+      const L = code.split('\n'), i = L.findIndex(x => /^\S/.test(x) && !x.startsWith('//') && new RegExp(`\\b${n}\\b`).test(x) && /[({]/.test(x))
+      if (i < 0) throw new Error(`Không thấy hàm ${n} ở mục ${no}`)
+      let e = i; while (!/^\};?/.test(L[e]) && !(e === i && /\}\s*$/.test(L[e]))) e++
+      return L.slice(i, e + 1).join('\n')
+    }).join('\n\n') : code
+    return '```cpp\n' + part.replace(/ *\/\/[^\n]*(?:[Ss]lide|\bW\d+\b)[^\n]*/g, '').replace(/\n{3,}/g, '\n\n') + '\n```'
+  })
+}
+
 /** Phần bổ sung cho bài học: content/bai-hoc/<id bài>.md được nối vào cuối bài; dòng đầu "@thay" thì thay hẳn bài gốc. */
 export function readLessons(dir) {
   const out = new Map(); let mtime = 0
@@ -64,7 +80,7 @@ export function readLessons(dir) {
 const PAGES = / ?\((?:[\w-]+ )?(?:tr\.|trang) ?[\d][\d–\-, ]*\)/g
 /** Bỏ số trang chen giữa câu cho dễ đọc, gom số trang theo mục về bảng tra ở cuối bài. */
 export function composeLesson(base, extra) {
-  if (extra?.startsWith('@thay')) return extra.slice(5).trim()
+  if (extra?.startsWith('@thay')) return insertCode(extra.slice(5).trim(), base) + '\n'
   const idx = [...base.matchAll(/^## (.+?) \(tr\. ([\d–\-, ]+)\)\s*$/gm)].map(m => `| ${m[1].replace(/^\d+\. /, '')} | ${m[2]} |`)
   const body = base.replace(PAGES, '').replace(/^## Lưu ý khi làm bài \([^)]*\)/m, '## Lưu ý khi làm bài\n\n*Ghi chú bổ sung, không lấy từ bài giảng.*\n').trim()
   return body + (extra ? '\n\n' + extra : '') + (idx.length ? '\n\n## Tra trong bài giảng\n\n| Mục | Trang |\n|---|---|\n' + idx.join('\n') : '') + '\n'
