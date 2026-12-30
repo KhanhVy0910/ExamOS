@@ -27,6 +27,12 @@ export function useExamDates() {
   for (const o of own) { const b = m.get(o.id); if (o.hidden) m.delete(o.id); else m.set(o.id, { priority: null, plan: null, ...b, ...o, own: !b, changed: !!b }) }
   return [...m.values()].sort((a, b) => a.date.localeCompare(b.date) || (a.time || '').localeCompare(b.time || ''))
 }
+/** Giờ hiện tại, cập nhật mỗi 30 giây. */
+export function useNow() {
+  const [n, set] = useState(Date.now)
+  useEffect(() => { const t = setInterval(() => set(Date.now()), 30_000); return () => clearInterval(t) }, [])
+  return n
+}
 export function useToday() {
   const [d, set] = useState(() => isoDate(new Date()))
   useEffect(() => { const t = setInterval(() => set(isoDate(new Date())), 30_000); return () => clearInterval(t) }, [])

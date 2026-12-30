@@ -54,10 +54,21 @@
 .md .tbl { overflow-x: auto; margin: .8em 0; } .md table { border-collapse: collapse; font-size: .92em; margin: 0; font-variant-numeric: tabular-nums; } .md th, .md td { border: 1px solid var(--line); padding: .42em .7em; text-align: left; vertical-align: top; overflow-wrap: normal; min-width: 4.5rem; } .md th { background: var(--sunk); font-weight: 600; }
 .md .katex-display { overflow-x: auto; overflow-y: hidden; padding: .3em 0; } .md .katex { font-size: 1.08em; } .md .katex-error { color: var(--red) !important; }
 .md .hljs-keyword, .md .hljs-type, .md .hljs-built_in { color: var(--s-cn); } .md .hljs-string { color: var(--s-ttud); } .md .hljs-comment { color: var(--faint); font-style: italic; } .md .hljs-number, .md .hljs-literal { color: var(--s-ce); } .md .hljs-meta { color: var(--s-is); } .md .hljs-title { color: var(--s-os); }
-.md.inline-md p { display: inline; margin: 0; }
+.md.inline-md, .md.inline-md p { display: inline; margin: 0; }
 @keyframes fade { from { opacity: 0; } } @keyframes pop { from { opacity: 0; scale: .97; } }
 /* Lịch bloc: mép răng cưa phía trên */
 .bloc { position: relative; } .bloc::before { content: ''; position: absolute; inset: 0 0 auto; height: 5px; background: radial-gradient(circle at 6px 0, var(--bg) 3px, transparent 3.5px) 0 0 / 12px 5px; }
 .skeleton { background: linear-gradient(100deg, var(--sunk) 40%, var(--line) 50%, var(--sunk) 60%) 0 0 / 220% 100%; animation: sk 1.4s linear infinite; border-radius: 8px; } @keyframes sk { to { background-position: -220% 0; } }
 @media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; } }
 @media print { aside, header.top { display: none !important; } }
+/* Lịch */
+.fc { --fc-border-color: var(--line); --fc-today-bg-color: color-mix(in srgb, var(--main) 7%, transparent); --fc-now-indicator-color: var(--main); --fc-highlight-color: color-mix(in srgb, var(--main) 16%, transparent); --fc-page-bg-color: var(--panel); --fc-neutral-bg-color: var(--sunk); --fc-small-font-size: .8rem; font-size: .88rem; }
+.fc .fc-toolbar.fc-header-toolbar { margin-bottom: .9rem; flex-wrap: wrap; gap: .5rem; } .fc .fc-toolbar-title { font-size: 1.15rem; font-weight: 600; }
+.fc .fc-toolbar-title::first-letter { text-transform: uppercase; }
+.fc .fc-button-primary { background: var(--panel); color: var(--soft); border-color: var(--line); box-shadow: none !important; font-weight: 500; font-size: .88rem; padding: .4rem .8rem; text-transform: none; }
+.fc .fc-button-primary:hover { background: var(--sunk); color: var(--ink); border-color: var(--line); } .fc .fc-button-primary:not(:disabled).fc-button-active { background: var(--main-soft); color: var(--main); border-color: var(--main); } .fc .fc-button-primary:disabled { background: var(--panel); color: var(--faint); border-color: var(--line); }
+.fc .fc-button:focus-visible { outline: 2px solid var(--main); outline-offset: 2px; }
+.fc .fc-col-header-cell-cushion { padding: .5rem .25rem; font-weight: 600; } .fc .fc-timegrid-slot { height: 1.7rem; } .fc .fc-timegrid-slot-label { color: var(--faint); font-variant-numeric: tabular-nums; }
+.fc .fc-event { border-radius: 6px; cursor: pointer; overflow: hidden; } .fc .fc-event.ghost { opacity: .55; } .fc .fc-daygrid-day-number { padding: .35rem .5rem; } .fc .fc-more-link { color: var(--main); font-weight: 500; }
+.fc .fc-event.note { background: transparent; border: 1px dashed var(--line); } .fc .fc-popover { background: var(--panel); border-radius: 10px; overflow: hidden; z-index: 30; }
+.fc-event.drag-mirror { max-width: 15rem; }

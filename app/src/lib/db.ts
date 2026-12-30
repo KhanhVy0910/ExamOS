@@ -13,7 +13,7 @@ export type LessonProgress = { lessonId: string; sid: string; cid: string | null
 export type CardState = { id: string; sid: string; cid: string | null; due: number; interval: number; ease: number; reps: number; lapses: number; at: number }
 export type Note = { id: string; ref: string; kind: 'lesson' | 'question'; sid: string; title: string; text: string; at: number }
 export type Mark = { qid: string; sid: string; at: number }
-export type StudyEvent = { id: string; title: string; start: number; end: number; sid: string | null; cid: string | null; kind: 'lesson' | 'practice' | 'exam' | 'review' | 'other'; note: string; done: boolean; series: string | null }
+export type StudyEvent = { id: string; title: string; start: number; end: number; sid: string | null; cid: string | null; kind: 'lesson' | 'practice' | 'exam' | 'review' | 'other'; note: string; done: boolean; series: string | null; /** null hoặc thiếu = màu của môn */ color?: string | null }
 export type StudyTime = { id: string; date: string; sid: string; kind: 'lesson' | 'practice' | 'exam' | 'review'; seconds: number }
 export type ExamDate = { id: string; name: string; sid: string | null; type: string; date: string; time: string | null; hidden?: boolean }
 export type Setting = { key: string; value: unknown }
