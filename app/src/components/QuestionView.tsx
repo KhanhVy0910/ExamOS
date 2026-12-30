@@ -1,0 +1,79 @@
+import { useState } from 'react'
+import { Bookmark, Check, CircleHelp, Copy, X } from 'lucide-react'
+import { db, type Answer } from '@/lib/db'
+import { isAuto, isChoice, looksSame, picksMany } from '@/lib/grade'
+import { EXAM_KIND, subjectColor, TYPE_LABEL, useCore } from '@/lib/kb'
+import type { AnswerStatus, Difficulty, Question } from '@/lib/types'
+import { cn } from '@/lib/util'
+import { Badge, Button, Dot, input, Tooltip } from '@/ui/ui'
+import { Md } from './Md'
+import { Refs } from './Refs'
+import { Zoomable } from './Zoom'
+
+const STATUS: Record<AnswerStatus, { t: string; tone: 'ok' | 'warn' | 'red' | 'plain'; d: string } | null> = {
+  verified_from_source: { t: 'Đáp án từ nguồn', tone: 'ok', d: 'Tài liệu có đáp án, lời giải hoặc kết quả hệ thống đã chấm.' },
+  inferred: { t: 'Đáp án suy luận', tone: 'warn', d: 'Nguồn không có đáp án chính thức hoặc đáp án nguồn có dấu hiệu sai. Nên đối chiếu lại.' },
+  generated_key: { t: 'Câu tự soạn', tone: 'plain', d: 'Câu và đáp án do AI soạn từ slide, không phải đề của giảng viên.' },
+  not_provided: { t: 'Chưa có đáp án', tone: 'red', d: 'Câu này không tính điểm.' }, no_correct_option: { t: 'Đề không có phương án đúng', tone: 'red', d: 'Đề thiếu hoặc sai phương án. Câu này không tính điểm.' }, test_cases_only: null,
+}
+export const StatusBadge = ({ s }: { s: AnswerStatus }) => { const x = STATUS[s]; return x && <Tooltip text={x.d}><span tabIndex={0}><Badge tone={x.tone}>{x.t}</Badge></span></Tooltip> }
+export function MarkButton({ q, on }: { q: Question; on: boolean }) { return <Button v="ghost" size="icon" aria-pressed={on} aria-label={on ? 'Bỏ đánh dấu câu' : 'Đánh dấu câu'} onClick={() => void (on ? db.marks.delete(q.id) : db.marks.put({ qid: q.id, sid: q.sid, at: Date.now() }))}><Bookmark className={cn('size-4', on && 'fill-main text-main')} /></Button> }
+export const SCORES = [{ v: 0, t: 'Chưa đúng' }, { v: .5, t: 'Đúng một phần' }, { v: 1, t: 'Đúng' }]
+
+export function QuestionMeta({ q, diff, reveal }: { q: Question; diff?: { level: Difficulty | null; estimated: boolean }; reveal?: boolean }) {
+  const { chapters, subjects } = useCore(), c = chapters.find(c => c.id === q.cid)
+  return <div className="flex flex-wrap items-center gap-x-2 gap-y-1.5 text-sm text-soft"><Dot color={subjectColor(q.sid)} /><span>{subjects.find(s => s.id === q.sid)?.short}{c ? `, chương ${c.order}` : ', ngoài chương trình'}</span><Badge>{TYPE_LABEL[q.type]}</Badge>{q.past > 0 && <Badge tone="main">Đã ra trong {q.past} đề</Badge>}{diff?.level && <Badge>{diff.level}{diff.estimated && ' (ước lượng)'}</Badge>}{reveal && <StatusBadge s={q.status} />}</div>
+}
+export function QuestionBody({ q, value, onChange, reveal, disabled }: { q: Question; value: Answer | undefined; onChange: (a: Answer) => void; reveal: boolean; disabled?: boolean }) {
+  const sel = Array.isArray(value) ? value : [], many = picksMany(q), locked = reveal || disabled
+  const pick = (k: string) => { if (!locked) onChange(many ? sel.includes(k) ? sel.filter(x => x !== k) : [...sel, k].sort() : [k]) }
+  return <div>
+    {q.practice && <h2 className="mb-2 text-lg font-semibold">{q.practice.title}</h2>}
+    <Md br className="text-[1.05rem]">{q.text}</Md>
+    {q.imgs.map((i, n) => <Zoomable key={n} src={i.src} caption={i.caption} />)}
+    {isChoice(q) && <div role={many ? 'group' : 'radiogroup'} aria-label="Phương án" className="mt-5 grid gap-2">
+      {many && !reveal && <p className="text-sm text-soft">Chọn tất cả phương án đúng.</p>}{q.any && !reveal && <p className="text-sm text-soft">Đề chấp nhận nhiều đáp án, chỉ cần chọn một.</p>}
+      {q.options.map((o, i) => {
+        const on = sel.includes(o.key), right = reveal && q.answer.includes(o.key), wrong = reveal && q.answer.length > 0 && on && !right, why = q.whyNot[o.key]
+        return <div key={o.key} className={cn('overflow-hidden rounded-xl border bg-panel transition-colors', right ? 'border-ok bg-ok-soft' : wrong ? 'border-red bg-red-soft' : on ? 'border-main bg-main-soft' : !locked && 'hover:border-faint')}>
+          <button type="button" role={many ? 'checkbox' : 'radio'} aria-checked={on} aria-disabled={locked} onClick={() => pick(o.key)} className={cn('flex w-full items-start gap-3 px-4 py-3 text-left', locked && 'cursor-default!')}>
+            <span className={cn('mt-px grid size-6 shrink-0 place-items-center border text-xs font-semibold', many ? 'rounded-md' : 'rounded-full', right ? 'border-ok bg-ok text-panel' : wrong ? 'border-red bg-red text-panel' : on ? 'border-main bg-main text-main-ink' : 'text-soft')}>{right ? <Check className="size-3.5" /> : wrong ? <X className="size-3.5" /> : o.key}</span>
+            <span className="min-w-0 flex-1"><Md br>{o.text}</Md>{o.img && <img src={o.img.src} alt={o.img.caption || `Phương án ${o.key}`} className="mt-2 max-h-64 rounded border bg-white" />}{reveal && <span className="sr-only">{right ? ' (đáp án đúng)' : wrong ? ' (bạn chọn, sai)' : ''}</span>}</span>
+            {!locked && <kbd className="mt-0.5 hidden font-mono text-xs text-faint sm:block">{i + 1}</kbd>}
+          </button>
+          {reveal && why && !right && <div className="px-4 pb-3 pl-13 text-[.94rem] text-soft"><Md>{why}</Md></div>}
+        </div>
+      })}</div>}
+    {q.practice && <Coding q={q} />}
+    {!isChoice(q) && !q.practice && <label className="mt-5 block"><span className="mb-1 block text-sm font-medium">{q.type === 'essay' ? 'Bài làm hoặc dàn ý' : 'Câu trả lời'}</span><textarea rows={q.type === 'essay' ? 7 : 2} value={typeof value === 'string' ? value : ''} readOnly={locked} onChange={e => onChange(e.target.value)} className={cn(input, 'h-auto py-2.5')} placeholder="Viết ra trước khi xem đáp án để nhớ lâu hơn" /></label>}
+  </div>
+}
+function Coding({ q }: { q: Question }) {
+  const p = q.practice!, [ok, setOk] = useState<string | null>(null)
+  const copy = (k: string, t: string) => void navigator.clipboard.writeText(t).then(() => { setOk(k); setTimeout(() => setOk(null), 1500) })
+  return <div className="mt-5 grid gap-4">
+    {([['Dữ liệu vào', p.input_format], ['Kết quả ra', p.output_format], ['Ràng buộc', p.constraints]] as const).map(([t, x]) => x && <div key={t}><h3 className="mb-1 font-semibold">{t}</h3><Md br>{x}</Md></div>)}
+    <div><h3 className="font-semibold">Test mẫu</h3><p className="mb-2 text-sm text-soft">Viết và chạy code trên máy, dán từng dữ liệu vào rồi so kết quả. Khoảng trắng thừa không tính là sai.</p><div className="grid gap-3">{p.tests.map(t => <div key={t.test} className="grid overflow-hidden rounded-xl border bg-panel md:grid-cols-2">{([['Vào', t.input], ['Ra', t.output]] as const).map(([l, x], i) => <div key={l} className={cn('min-w-0', i && 'border-t md:border-t-0 md:border-l')}><div className="flex items-center justify-between border-b bg-sunk px-3 py-1 text-sm"><span>{l} {t.test}</span><button type="button" onClick={() => copy(l + t.test, x)} className="inline-flex items-center gap-1 text-soft hover:text-ink">{ok === l + t.test ? <Check className="size-3.5" /> : <Copy className="size-3.5" />}{ok === l + t.test ? 'Đã chép' : 'Chép'}</button></div><pre tabIndex={0} className="max-h-56 overflow-auto p-3 font-mono text-[.84rem]">{x}</pre></div>)}</div>)}</div></div>
+  </div>
+}
+export function Explain({ q, value }: { q: Question; value?: Answer }) {
+  const same = typeof value === 'string' && looksSame(q, value), src = Array.isArray(q.srcAnswer) ? q.srcAnswer.join(', ') : typeof q.srcAnswer === 'string' ? q.srcAnswer : null
+  const has = q.why || (!isChoice(q) && q.answerText) || q.srcWhy
+  return <div className="grid gap-4">
+    {isChoice(q) && !isAuto(q) && <p className="flex items-start gap-2 rounded-xl bg-warn-soft p-3 text-warn"><CircleHelp className="mt-0.5 size-4 shrink-0" />{q.status === 'no_correct_option' ? 'Không phương án nào trong đề đúng, nên câu này không tính điểm.' : 'Tài liệu không có đáp án cho câu này, nên không tính điểm.'}</p>}
+    {!isChoice(q) && q.answerText && <div><h3 className="mb-1 font-semibold">Đáp án {same && <Badge tone="ok" className="ml-1">Trùng với bài của bạn</Badge>}</h3><Md br>{q.answerText}</Md></div>}
+    {q.alt.length > 0 && <div><h3 className="mb-1 font-semibold">Đáp án khác trong tài liệu</h3>{q.alt.map((a, i) => <Md br key={i}>{a}</Md>)}</div>}
+    {q.why && <div><h3 className="mb-1 font-semibold">{isChoice(q) ? 'Vì sao' : 'Lời giải'}</h3><Md br>{q.why}</Md></div>}
+    {!has && !q.practice && <p className="text-soft">Chưa có đáp án hoặc lời giải cho câu này.</p>}
+    {q.conflict && <p className="rounded-xl bg-warn-soft p-3 text-[.94rem] text-warn">Tài liệu gốc ghi đáp án {src || 'khác'}; đáp án ở đây đã được đổi vì lý do nêu trên.</p>}
+    {q.srcWhy && <details className="text-soft"><summary className="font-medium">Giải thích gốc trong tài liệu</summary><Md br className="mt-2">{q.srcWhy}</Md></details>}
+    {q.note && q.noteUser && <details className="text-soft"><summary className="font-medium">Ghi chú về câu này</summary><Md br className="mt-2">{q.note}</Md></details>}
+    <Refs refs={q.refs} />{q.refNote && !q.refs.length && <p className="text-sm text-faint">{q.refNote}</p>}{q.seen.length > 0 && <Refs refs={q.seen.slice(0, 4)} label="Xuất hiện trong" />}
+  </div>
+}
+export const examTitle = (e: { title: string; kind: string; term: string | null }) => { const t = e.title.replace(/[_-]+/g, ' ').replace(/\s+/g, ' ').trim(); return e.term && ['cuoi_ky', 'giua_ky'].includes(e.kind) ? `${EXAM_KIND[e.kind]} ${e.term}` : t }
+/** Hai dòng đầu của đề, vẫn hiện đúng công thức; bỏ bảng và khối mã. */
+export function QuestionPreview({ q }: { q: Question }) {
+  const t = q.practice?.title || q.text.split(/\n\||\n?```|\n?\$\$|\n?!\[/)[0].replace(/\s*\n\s*(?:[-*] )?/g, ' ').replace(/^(?:#+|[-*>])\s+/, '').trim() || 'Xem đề trong ảnh hoặc bảng'
+  return <span className="line-clamp-2"><Md inline>{t}</Md></span>
+}
