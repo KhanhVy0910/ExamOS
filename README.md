@@ -15,11 +15,10 @@ Web ôn thi cuối kỳ chạy trên máy tính của bạn: bài học, luyện
 Bỏ qua bước này nếu máy đã có thư mục ExamOS.
 
 ```bash
-git clone -c core.longpaths=true -b knowledge-base-data https://github.com/KhanhVy0910/ExamOS.git
+git clone -c core.longpaths=true https://github.com/KhanhVy0910/ExamOS.git
 ```
 
 - Chạy ở thư mục có đường dẫn ngắn, ví dụ ổ `E:\`. Một số tệp PDF có tên rất dài, thiếu `core.longpaths=true` thì Windows có thể báo `Filename too long` và tải thiếu tệp.
-- `-b knowledge-base-data` là nhánh đầy đủ, có cả dữ liệu trung gian và bộ kiểm thử. Chỉ cần web và tài liệu gốc thì dùng nhánh `main`, thay đoạn `-b knowledge-base-data` bằng `--single-branch`.
 - Kho nặng vài trăm MB do có tài liệu gốc.
 
 ### 3. Mở ứng dụng
