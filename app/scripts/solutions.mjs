@@ -54,3 +54,18 @@ export function readFixes(file) {
   }
   return { out, err, mtime: statSync(file).mtimeMs }
 }
+
+/** Phần bổ sung cho bài học: content/bai-hoc/<id bài>.md được nối vào cuối bài; dòng đầu "@thay" thì thay hẳn bài gốc. */
+export function readLessons(dir) {
+  const out = new Map(); let mtime = 0
+  if (existsSync(dir)) for (const f of readdirSync(dir).filter(f => f.endsWith('.md'))) { mtime = Math.max(mtime, statSync(join(dir, f)).mtimeMs, statSync(dir).mtimeMs); out.set(f.slice(0, -3), readFileSync(join(dir, f), 'utf8').replace(/\r/g, '').trim()) }
+  return { out, mtime }
+}
+const PAGES = / ?\((?:[\w-]+ )?(?:tr\.|trang) ?[\d][\d–\-, ]*\)/g
+/** Bỏ số trang chen giữa câu cho dễ đọc, gom số trang theo mục về bảng tra ở cuối bài. */
+export function composeLesson(base, extra) {
+  if (extra?.startsWith('@thay')) return extra.slice(5).trim()
+  const idx = [...base.matchAll(/^## (.+?) \(tr\. ([\d–\-, ]+)\)\s*$/gm)].map(m => `| ${m[1].replace(/^\d+\. /, '')} | ${m[2]} |`)
+  const body = base.replace(PAGES, '').replace(/^## Lưu ý khi làm bài \([^)]*\)/m, '## Lưu ý khi làm bài\n\n*Ghi chú bổ sung, không lấy từ bài giảng.*\n').trim()
+  return body + (extra ? '\n\n' + extra : '') + (idx.length ? '\n\n## Tra trong bài giảng\n\n| Mục | Trang |\n|---|---|\n' + idx.join('\n') : '') + '\n'
+}

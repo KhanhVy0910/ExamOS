@@ -31,9 +31,9 @@ const comps = {
   table: ({ children }: { children?: ReactNode }) => <div className="tbl"><table>{children}</table></div>,
   img: ({ src, alt }: { src?: string; alt?: string }) => <Zoomable src={src || ''} caption={alt || ''} />,
   a: ({ href, children }: { href?: string; children?: ReactNode }) => /^(https?:)?\/\//.test(href || '') ? <a href={href} target="_blank" rel="noreferrer">{children}</a> : <span>{children}</span>,
-  pre: ({ children }: { children?: ReactNode }) => { const p = (children as { props?: { className?: string; children?: ReactNode } })?.props; const lang = /language-(\w+)/.exec(p?.className || '')?.[1]; if (lang === 'mermaid') return <Mermaid code={text(p!.children)} />; const f = lang && figure(lang, text(p!.children)); return f ? <div className="fig" tabIndex={0} dangerouslySetInnerHTML={{ __html: lang === 'uc' ? fit(f) : f }} /> : <pre tabIndex={0}>{children}</pre> },
+  pre: ({ children }: { children?: ReactNode }) => { const p = (children as { props?: { className?: string; children?: ReactNode } })?.props; const lang = /language-(\w+)/.exec(p?.className || '')?.[1]; if (lang === 'mermaid') return <Mermaid code={text(p!.children)} />; const f = lang && figure(lang, text(p!.children)); return f ? <div className="fig" tabIndex={0} dangerouslySetInnerHTML={{ __html: lang === 'uc' || lang === 'dothi' ? fit(f) : f }} /> : <pre tabIndex={0}>{children}</pre> },
 }
-const R = [gfm, [math, { singleDollarTextMath: true }]] as never[], RB = [...R, breaks] as never[], H = [[katex, { strict: false, throwOnError: false }], [hl, { plainText: ['mermaid', 'text', 'song', 'mang', 'uc', 'svg'] }]] as never[]
+const R = [gfm, [math, { singleDollarTextMath: true }]] as never[], RB = [...R, breaks] as never[], H = [[katex, { strict: false, throwOnError: false }], [hl, { plainText: ['mermaid', 'text', 'song', 'mang', 'uc', 'dothi', 'svg'] }]] as never[]
 /** Nội dung là tệp của ExamOS trên máy, không phải dữ liệu người lạ nhập, nên khối svg được chèn thẳng.
  * Hiển thị Markdown + LaTeX + bảng + mã + sơ đồ. `br` giữ xuống dòng đơn (đề thi). */
 export const Md = memo(function Md({ children, br, inline, className }: { children: string; br?: boolean; inline?: boolean; className?: string }) {

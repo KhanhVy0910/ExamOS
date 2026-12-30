@@ -17,6 +17,7 @@ export default function LessonPage() {
   if (!l) throw new Response('', { status: 404 })
   const p = useLiveQuery(() => db.lessons.get(lid), [lid]), [read, setRead] = useState(0), [cur, setCur] = useState('')
   const md = useMemo(() => clean(l.md), [l]), toc = useMemo(() => [...md.replace(/```[\s\S]*?```/g, '').matchAll(/^## (.+)$/gm)].map(m => ({ t: m[1].replace(/[*`$]/g, ''), id: slug(m[1].replace(/[*`$]/g, '')) })), [md])
+  const bt = toc.find(t => t.t.startsWith('Bài tập'))
   useStudyTimer(sid, 'lesson')
   useEffect(() => {
     let last = 0, on = true
@@ -34,6 +35,7 @@ export default function LessonPage() {
     <div className="mx-auto flex max-w-6xl gap-12 px-4 pt-7 pb-20 sm:px-8"><article className="lesson min-w-0 max-w-[76ch] flex-1">
       <Link to={`/hoc/${sid}`} className="inline-flex items-center gap-1.5 text-sm text-soft hover:text-ink"><ArrowLeft className="size-4" />{subjects.find(s => s.id === sid)?.name}</Link>
       <h1 className="mt-2 mb-6 text-[1.8rem] leading-tight font-bold">{l.title}</h1>
+      {bt && <a href={'#' + bt.id} className="-mt-3 mb-6 inline-flex items-center gap-1.5 text-sm font-medium text-main hover:underline"><ArrowRight className="size-4" />Đến phần bài tập: công thức, dạng bài và ví dụ</a>}
       {!l.overview && l.keyPoints.length > 0 && <Card className="mb-7 p-5"><h2 className="mb-2 font-semibold">Trọng tâm cần nhớ</h2><ul className="grid gap-1.5">{l.keyPoints.map((k, n) => <li key={n} className="flex gap-2.5"><span aria-hidden className="mt-2.5 size-1.5 shrink-0 rounded-full bg-main" /><Md>{k}</Md></li>)}</ul></Card>}
       <Md className="text-[1.04rem] leading-[1.75]">{md}</Md>
       <div className="mt-10 grid gap-5 border-t pt-6"><NoteBox refId={lid} kind="lesson" sid={sid} title={l.title} /><div className="flex flex-wrap items-center gap-2"><Button v={done ? 'soft' : 'main'} onClick={mark}><Check className="size-4" />{done ? 'Đã học xong' : 'Đánh dấu đã học'}</Button>{l.cid && <Link className={btn()} to={`/luyen?mon=${sid}&chuong=${l.cid}`}>Luyện câu của chương này</Link>}</div>

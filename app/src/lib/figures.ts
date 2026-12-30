@@ -68,5 +68,59 @@ export function usecase(code: string): string {
   for (const [t, p] of P) o += p.a ? `<circle class="c" cx="${p.x}" cy="${p.y - 25}" r="7"/><path class="l" d="M${p.x} ${p.y - 18}V${p.y}M${p.x - 13} ${p.y - 11}H${p.x + 13}M${p.x - 10} ${p.y + 14}L${p.x} ${p.y}L${p.x + 10} ${p.y + 14}"/>` + label(t, p.x, p.y + 26, 13, false) : `<ellipse class="c" cx="${p.x}" cy="${p.y}" rx="${rx}" ry="${ry}"/>` + label(t, p.x, p.y, 15)
   return `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Biểu đồ use case ${esc(sys)}">${o}</svg>`
 }
-export const figure = (lang: string, code: string) => lang === 'song' ? wave(code) : lang === 'mang' ? cells(code) : lang === 'uc' ? usecase(code) : lang === 'svg' ? code : null
-figure.langs = ['song', 'mang', 'uc', 'svg']
+/** Tính biểu thức một biến, chỉ nhận số, x, pi, e, + - * / ^ ( ) và vài hàm; không dùng eval. */
+const FN: Record<string, (v: number) => number> = { sin: Math.sin, cos: Math.cos, exp: Math.exp, sqrt: Math.sqrt, abs: Math.abs, log: Math.log10, ln: Math.log, sign: Math.sign, sinc: v => v ? Math.sin(Math.PI * v) / (Math.PI * v) : 1, erfc: v => { const z = Math.abs(v), t = 1 / (1 + z / 2), r = t * Math.exp(-z * z - 1.26551223 + t * (1.00002368 + t * (.37409196 + t * (.09678418 + t * (-.18628806 + t * (.27886807 + t * (-1.13520398 + t * (1.48851587 + t * (-.82215223 + t * .17087277))))))))); return v < 0 ? 2 - r : r } }
+export function expr(src: string): (x: number) => number {
+  const T = src.match(/\d+\.?\d*|[a-z]+|[-+*/^()]/g) || []; let i = 0
+  if (T.join('') !== src.replace(/\s/g, '')) throw new Error(`Biểu thức có ký tự lạ: ${src}`)
+  type F = (x: number) => number
+  const sum = (): F => { let a = mul(); while (T[i] === '+' || T[i] === '-') { const o = T[i++], l = a, r = mul(); a = o === '+' ? x => l(x) + r(x) : x => l(x) - r(x) } return a }
+  const mul = (): F => { let a = neg(); while (T[i] === '*' || T[i] === '/') { const o = T[i++], l = a, r = neg(); a = o === '*' ? x => l(x) * r(x) : x => l(x) / r(x) } return a }
+  const neg = (): F => { if (T[i] === '-') { i++; const a = neg(); return x => -a(x) } return pow() }
+  const pow = (): F => { const a = atom(); if (T[i] === '^') { i++; const b = neg(); return x => a(x) ** b(x) } return a }
+  const atom = (): F => {
+    const t = T[i++]
+    if (t === '(') { const a = sum(); if (T[i++] !== ')') throw new Error(`Thiếu ngoặc đóng: ${src}`); return a }
+    if (t === 'x') return x => x
+    if (t === 'pi') return () => Math.PI
+    if (t === 'e') return () => Math.E
+    if (t && FN[t]) { const f = FN[t], a = atom(); return x => f(a(x)) }
+    if (t && /^\d/.test(t)) return () => +t
+    throw new Error(`Không hiểu "${t}" trong ${src}`)
+  }
+  const f = sum(); if (i < T.length) throw new Error(`Thừa "${T[i]}" trong ${src}`)
+  return f
+}
+/** Đồ thị trên hệ trục. Mỗi dòng "lệnh | tham số"; dòng --- mở hệ trục mới ở bên dưới.
+ *  x | từ đến | tên trục · y | từ đến | tên trục · cỡ | rộng cao · vạch x | 1=T 2=2T · vạch y | 1=A · lưới · tên | chú thích
+ *  đường, đứt, đỏ | x,y x,y … · hàm, hàm đứt, hàm đỏ | từ đến | biểu thức theo x · vùng | x,y … · điểm, điểm đỏ | x,y nhãn; … · chữ | x,y nội dung; … · xung | x,cao … · tròn | x,y,r */
+export function plot(code: string): string {
+  const N = (s: string) => s.trim().split(/\s+/).map(Number), P = (s: string) => s.trim().split(/\s+/).map(q => q.split(',').map(Number)), parts = code.trim().split(/^---$/m); let top = 0, o = '', W = 0
+  for (const part of parts) {
+    const L = part.split('\n').map(l => l.trim()).filter(Boolean).map(l => l.split('|').map(q => q.trim())), one = (k: string) => L.find(l => l[0] === k), [w, h] = N(one('cỡ')?.[1] || '600 170')
+    const X = N(one('x')?.[1] || '0 1'), Y = N(one('y')?.[1] || '0 1'), yT = one('vạch y')?.[1], l0 = 52, r0 = 34, t0 = 26 + (one('tên') ? 22 : 0), b0 = 26, px = (v: number) => +(l0 + (v - X[0]) / (X[1] - X[0]) * (w - l0 - r0)).toFixed(1), py = (v: number) => +(top + t0 + (Y[1] - v) / (Y[1] - Y[0]) * (h - 26 - b0)).toFixed(1)
+    const H = h + t0 - 26, ax = Math.min(Math.max(0, X[0]), X[1]), ay = Math.min(Math.max(0, Y[0]), Y[1]), pts = (q: number[][]) => q.map(([a, b]) => { if (!isFinite(a) || !isFinite(b)) throw new Error('Đồ thị có tọa độ không phải số'); return `${px(a)},${py(b)}` }).join(' ')
+    const ticks = (s?: string) => (s || '').split(/\s+/).filter(Boolean).map(q => { const [v, t = v] = q.split('='); return { v: +v, t: t.replace(/_/g, ' ') } }), xs = ticks(one('vạch x')?.[1]), ys = ticks(yT)
+    let g = '', d = '', z = ''
+    if (one('tên')) g += `<text class="cap" x="0" y="${top + 16}">${esc(one('tên')![1])}</text>`
+    if (one('lưới')) { for (const q of xs) g += `<line class="g" x1="${px(q.v)}" x2="${px(q.v)}" y1="${py(Y[0])}" y2="${py(Y[1])}"/>`; for (const q of ys) g += `<line class="g" y1="${py(q.v)}" y2="${py(q.v)}" x1="${px(X[0])}" x2="${px(X[1])}"/>` }
+    for (const [k, a = '', b = ''] of L) {
+      const cls = k.endsWith('đứt') ? '"l" stroke-dasharray="5 4"' : k.endsWith('đỏ') ? '"lr"' : '"lm"'
+      if (['đường', 'đứt', 'đỏ'].includes(k)) d += `<polyline class=${cls} points="${pts(P(a))}"/>`
+      else if (['hàm', 'hàm đứt', 'hàm đỏ'].includes(k)) { const [u, v] = N(a), f = expr(b), n = Math.max(40, Math.round((v - u) / (X[1] - X[0]) * 320)); d += `<polyline class=${cls} points="${pts(Array.from({ length: n + 1 }, (_, i) => { const x = u + (v - u) * i / n; return [x, Math.min(Y[1], Math.max(Y[0], f(x)))] }))}"/>` }
+      else if (k === 'vùng') g += `<polygon class="area" points="${pts(P(a))}"/>`
+      else if (k === 'tròn') { const [cx, cy, r] = a.split(',').map(Number); d += `<ellipse class="l" stroke-dasharray="3 4" cx="${px(cx)}" cy="${py(cy)}" rx="${px(cx + r) - px(cx)}" ry="${py(cy) - py(cy + r)}"/>` }
+      else if (k === 'xung') for (const [u, v] of P(a)) { const s = v < 0 ? -1 : 1; d += `<path class="lm" d="M${px(u)} ${py(0)}V${py(v)}M${px(u) - 5} ${py(v) + 8 * s}L${px(u)} ${py(v)}L${px(u) + 5} ${py(v) + 8 * s}"/>` }
+      else if (k === 'điểm' || k === 'điểm đỏ' || k === 'chữ') for (const q of a.split(';').map(q => q.trim()).filter(Boolean)) { const m = /^(-?[\d.]+),(-?[\d.]+)\s*(.*)$/.exec(q); if (!m) throw new Error(`Đồ thị: không hiểu "${q}"`); const u = px(+m[1]), v = py(+m[2]); if (k !== 'chữ') z += `<circle class="${k === 'điểm' ? 'pt' : 'ptr'}" cx="${u}" cy="${v}" r="5"/>`; if (m[3]) z += `<text class="halo" x="${k === 'chữ' ? u : u + 9}" y="${k === 'chữ' ? v + 5 : v - 9}"${k === 'chữ' ? ' text-anchor="middle"' : ''}>${esc(m[3])}</text>` }
+      else if (!['x', 'y', 'cỡ', 'vạch x', 'vạch y', 'lưới', 'tên'].includes(k)) throw new Error(`Đồ thị: không có lệnh "${k}"`)
+    }
+    const x2 = px(X[1]) + 14, y2 = py(Y[1]) - 12
+    g += `<path class="l" d="M${px(X[0])} ${py(ay)}H${x2}M${x2 - 7} ${py(ay) - 4}L${x2} ${py(ay)}L${x2 - 7} ${py(ay) + 4}M${px(ax)} ${py(Y[0])}V${y2}M${px(ax) - 4} ${y2 + 7}L${px(ax)} ${y2}L${px(ax) + 4} ${y2 + 7}"/><text x="${x2 + 2}" y="${py(ay) + 18}" text-anchor="end">${esc(one('x')?.[2] || '')}</text><text x="${px(ax) + 9}" y="${y2 + 6}">${esc(one('y')?.[2] || '')}</text>`
+    for (const q of xs) z += `<path class="l" d="M${px(q.v)} ${py(ay) - 3}V${py(ay) + 3}"/><text class="i halo" x="${px(q.v)}" y="${py(ay) + 17}" text-anchor="middle">${esc(q.t)}</text>`
+    for (const q of ys) z += `<path class="l" d="M${px(ax) - 3} ${py(q.v)}H${px(ax) + 3}"/><text class="i halo" x="${px(ax) - 7}" y="${py(q.v) + 4}" text-anchor="end">${esc(q.t)}</text>`
+    o += g + d + z; top += H + 6; W = Math.max(W, w)
+  }
+  return `<svg viewBox="0 0 ${W} ${top}" width="${W}" height="${top}" role="img" aria-label="Đồ thị">${o}</svg>`
+}
+export const figure = (lang: string, code: string) => lang === 'song' ? wave(code) : lang === 'mang' ? cells(code) : lang === 'uc' ? usecase(code) : lang === 'dothi' ? plot(code) : lang === 'svg' ? code : null
+figure.langs = ['song', 'mang', 'uc', 'dothi', 'svg']
