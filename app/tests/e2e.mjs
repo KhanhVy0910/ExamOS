@@ -9,12 +9,15 @@ for (let i = 0; i < 100; i++) { try { if ((await fetch(U)).ok) break } catch {} 
 const b = await chromium.launch({ channel: 'msedge' }), cases = {}
 for (const f of readdirSync('tests/e2e')) Object.assign(cases, (await import('./e2e/' + f)).default)
 let bad = 0
-await Promise.all(Object.entries(cases).filter(([n]) => !only.length || only.includes(n)).map(async ([n, f]) => {
+// 4 ca một lúc để máy không quá tải
+const queue = Object.entries(cases).filter(([n]) => !only.length || only.includes(n))
+const run = async ([n, f]) => {
   const c = await b.newContext({ viewport: { width: 1366, height: 850 }, acceptDownloads: true }), p = await c.newPage(), errs = []
   p.setDefaultTimeout(12000); p.on('pageerror', e => errs.push(e.message)); p.on('console', m => m.type() === 'error' && errs.push(m.text()))
   const idb = (store) => p.evaluate(s => new Promise((ok, no) => { const r = indexedDB.open('examos'); r.onerror = no; r.onsuccess = () => { const q = r.result.transaction(s).objectStore(s).getAll(); q.onsuccess = () => { r.result.close(); ok(q.result) } } }), store)
   try { await f({ p, c, U, assert, idb }); assert.deepEqual(errs, [], 'lỗi console'); console.log('ĐẠT ', n) }
   catch (e) { bad++; console.log('HỎNG', n, '\n   ', String(e.message).slice(0, 900), errs.slice(0, 3)); await p.screenshot({ path: `tests/shots/loi-${n}.png` }).catch(() => {}) }
   await c.close()
-}))
+}
+await Promise.all([0, 1, 2, 3].map(async () => { for (let x; (x = queue.shift());) await run(x) }))
 await b.close(); srv.kill(); process.exit(bad ? 1 : 0)

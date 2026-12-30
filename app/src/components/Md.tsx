@@ -14,11 +14,11 @@ function Mermaid({ code }: { code: string }) {
   useEffect(() => { const o = new MutationObserver(() => setDark(document.documentElement.classList.contains('dark'))); o.observe(document.documentElement, { attributeFilter: ['class'] }); return () => o.disconnect() }, [])
   useEffect(() => {
     let on = true
-    import('mermaid').then(async ({ default: m }) => { m.initialize({ startOnLoad: false, securityLevel: 'strict', theme: dark ? 'dark' : 'neutral', fontFamily: 'Be Vietnam Pro' }); const r = await m.render(id + ++seq, code); if (on) set(r.svg) }).catch(() => on && setErr(true))
+    import('mermaid').then(async ({ default: m }) => { m.initialize({ startOnLoad: false, securityLevel: 'strict', flowchart: { useMaxWidth: false }, theme: dark ? 'dark' : 'neutral', fontFamily: 'Be Vietnam Pro' }); const r = await m.render(id + ++seq, code); if (on) set(r.svg) }).catch(() => on && setErr(true))
     return () => { on = false }
   }, [code, dark, id])
   if (err) return <pre><code>{code}</code></pre>
-  return svg ? <div className="my-4 overflow-x-auto [&_svg]:mx-auto [&_svg]:h-auto" dangerouslySetInnerHTML={{ __html: svg }} /> : <div className="skeleton my-4 h-40" />
+  return svg ? <div className="my-4 overflow-x-auto [&_svg]:mx-auto" dangerouslySetInnerHTML={{ __html: svg }} /> : <div className="skeleton my-4 h-40" />
 }
 const text = (n: ReactNode): string => typeof n === 'string' ? n : Array.isArray(n) ? n.map(text).join('') : n && typeof n === 'object' && 'props' in n ? text((n.props as { children?: ReactNode }).children) : ''
 export const slug = (s: string) => 'h-' + s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
