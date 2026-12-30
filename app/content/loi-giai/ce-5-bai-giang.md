@@ -111,6 +111,32 @@ $x(t)=1$ khi $-1\le t\le1$. Thay biểu thức bên trong vào điều kiện r�
 
 Câu 3 trùng câu 1 vì $x$ là hàm chẵn, lật không làm thay đổi hình dạng. Biên độ luôn bằng 1.
 
+```dothi
+cỡ | 460 130
+x | -2 3 | t
+y | 0 1.3
+vạch x | 1=1 2=2
+vạch y | 1=1
+tên | 1) x(t − 1)
+đường | -2,0 0,0 0,1 2,1 2,0 3,0
+---
+cỡ | 460 130
+x | -2 3 | t
+y | 0 1.3
+vạch x | -0.5=-½ 0.5=½
+vạch y | 1=1
+tên | 2) x(2t)
+đường | -2,0 -0.5,0 -0.5,1 0.5,1 0.5,0 3,0
+---
+cỡ | 460 130
+x | -2 3 | t
+y | 0 1.3
+vạch x | 1=1 2=2
+vạch y | 1=1
+tên | 3) x(−t + 1), trùng câu 1
+đường | -2,0 0,0 0,1 2,1 2,0 3,0
+```
+
 ## q-ce-lec-BT2.4
 
 **1)** $f_{s,min}=2f_{max}=2\cdot6=12$ kHz.
@@ -201,6 +227,18 @@ vì tích phân trên một đoạn không vượt quá tích phân toàn trục
 | Cặp bit | 10 | 01 | 11 | 00 |
 | Mức | $+3$ | $-1$ | $+1$ | $-3$ |
 
+```dothi
+cỡ | 520 190
+x | 0 4 | t
+y | -3.3 4.2
+vạch x | 1=T 2=2T 3=3T 4=4T
+vạch y | -3=-3 -1=-1 1=1 3=3
+lưới |
+tên | Nhãn Gray, T = 2 µs
+đường | 0,0 0,3 1,3 1,-1 2,-1 2,1 3,1 3,-3 4,-3 4,0
+chữ | 0.5,3.6 10; 1.5,3.6 01; 2.5,3.6 11; 3.5,3.6 00
+```
+
 $s(t)$ là đường bậc thang với bốn mức trên. Nếu dùng nhãn tự nhiên thì mức là $+1,-1,+3,-3$; cả hai đều đúng miễn là ghi rõ bảng nhãn.
 
 ## q-ce-lec-BT3.2
@@ -215,6 +253,20 @@ $s(t)$ là đường bậc thang với bốn mức trên. Nếu dùng nhãn tự
 | Tín hiệu | $s_3=-V\cos$ | $s_2=V\sin$ | $s_4=-V\sin$ | $s_1=V\cos$ |
 | Bắt đầu ô ở | $-V$, đi lên | 0, đi lên | 0, đi xuống | $+V$, đi xuống |
 
+```dothi
+cỡ | 640 170
+x | 0 8 | t [µs]
+y | -1.1 1.45
+vạch x | 2=2 4=4 6=6 8=8
+vạch y | -1=-V 1=V
+lưới |
+hàm | 0 2 | -cos(2*pi*x)
+hàm | 2 4 | sin(2*pi*x)
+hàm | 4 6 | -sin(2*pi*x)
+hàm | 6 8 | cos(2*pi*x)
+chữ | 1,1.3 10; 3,1.3 01; 5,1.3 11; 7,1.3 00
+```
+
 Biên độ luôn là $V$, chỉ pha nhảy ở ranh giới các ô. Với nhãn Gray ($11\to s_3,\ 10\to s_4$), dãy là $s_4,s_2,s_3,s_1$.
 
 ## q-ce-lec-BT3.3
@@ -227,6 +279,50 @@ $T_b=1$ µs, quy ước bit 1 → $+V$.
 | b) NRZ đơn cực | $V$ | 0 | 0 | $V$ | $V$ | $V$ | 0 | 0 | Giữ mức suốt $T_b$ |
 | c) RZ lưỡng cực | $+V$ | $-V$ | $-V$ | $+V$ | $+V$ | $+V$ | $-V$ | $-V$ | Nửa đầu giữ mức, nửa sau về 0 |
 | d) RZ đơn cực | $V$ | 0 | 0 | $V$ | $V$ | $V$ | 0 | 0 | Nửa đầu giữ mức, nửa sau về 0 |
+
+Hình vẽ, với $T$ là $T_b=1$ µs:
+
+```dothi
+cỡ | 600 150
+x | 0 8 | t
+y | -1.2 1.6
+vạch x | 1=T 2=2T 3=3T 4=4T 5=5T 6=6T 7=7T 8=8T
+vạch y | -1=-V 1=V
+lưới |
+tên | NRZ lưỡng cực
+đường | 0,0 0,1 1,1 1,-1 2,-1 2,-1 3,-1 3,1 4,1 4,1 5,1 5,1 6,1 6,-1 7,-1 7,-1 8,-1 8,0
+chữ | 0.5,1.35 1; 1.5,1.35 0; 2.5,1.35 0; 3.5,1.35 1; 4.5,1.35 1; 5.5,1.35 1; 6.5,1.35 0; 7.5,1.35 0
+---
+cỡ | 600 125
+x | 0 8 | t
+y | 0 1.6
+vạch x | 1=T 2=2T 3=3T 4=4T 5=5T 6=6T 7=7T 8=8T
+vạch y | 1=V
+lưới |
+tên | NRZ đơn cực
+đường | 0,0 0,1 1,1 1,0 2,0 2,0 3,0 3,1 4,1 4,1 5,1 5,1 6,1 6,0 7,0 7,0 8,0 8,0
+chữ | 0.5,1.35 1; 1.5,1.35 0; 2.5,1.35 0; 3.5,1.35 1; 4.5,1.35 1; 5.5,1.35 1; 6.5,1.35 0; 7.5,1.35 0
+---
+cỡ | 600 150
+x | 0 8 | t
+y | -1.2 1.6
+vạch x | 1=T 2=2T 3=3T 4=4T 5=5T 6=6T 7=7T 8=8T
+vạch y | -1=-V 1=V
+lưới |
+tên | RZ lưỡng cực
+đường | 0,0 0,1 0.5,1 0.5,0 1,0 1,-1 1.5,-1 1.5,0 2,0 2,-1 2.5,-1 2.5,0 3,0 3,1 3.5,1 3.5,0 4,0 4,1 4.5,1 4.5,0 5,0 5,1 5.5,1 5.5,0 6,0 6,-1 6.5,-1 6.5,0 7,0 7,-1 7.5,-1 7.5,0 8,0 8,0
+chữ | 0.5,1.35 1; 1.5,1.35 0; 2.5,1.35 0; 3.5,1.35 1; 4.5,1.35 1; 5.5,1.35 1; 6.5,1.35 0; 7.5,1.35 0
+---
+cỡ | 600 125
+x | 0 8 | t
+y | 0 1.6
+vạch x | 1=T 2=2T 3=3T 4=4T 5=5T 6=6T 7=7T 8=8T
+vạch y | 1=V
+lưới |
+tên | RZ đơn cực
+đường | 0,0 0,1 0.5,1 0.5,0 1,0 1,0 1.5,0 1.5,0 2,0 2,0 2.5,0 2.5,0 3,0 3,1 3.5,1 3.5,0 4,0 4,1 4.5,1 4.5,0 5,0 5,1 5.5,1 5.5,0 6,0 6,0 6.5,0 6.5,0 7,0 7,0 7.5,0 7.5,0 8,0 8,0
+chữ | 0.5,1.35 1; 1.5,1.35 0; 2.5,1.35 0; 3.5,1.35 1; 4.5,1.35 1; 5.5,1.35 1; 6.5,1.35 0; 7.5,1.35 0
+```
 
 **Điểm khác khi vẽ:** với NRZ, ba bit 1 liền nhau là một đoạn thẳng dài $3T_b$. Với RZ, chúng là ba xung tách rời, nên dễ đồng bộ hơn nhưng tốn băng thông gấp đôi.
 
@@ -290,6 +386,41 @@ Giả thiết $f_0T$ nguyên với các sơ đồ có sóng mang.
 
 **Hình vẽ:** chùm một chiều nằm trên trục số. 4-PSK là bốn điểm trên đường tròn. 2-FSK là hai điểm trên hai trục vuông góc, cách nhau $V\sqrt T$.
 
+```dothi
+cỡ | 520 104
+x | -1.8 1.8 | b₁
+y | -1 1
+tên | Hai điểm đối cực: NRZ và RZ lưỡng cực, 2-PSK
+điểm | -1,0 s₂; 1,0 s₁
+---
+cỡ | 520 104
+x | -1.8 1.8 | b₁
+y | -1 1
+tên | NRZ và RZ đơn cực
+điểm | 0,0 s₂; 1,0 s₁
+---
+cỡ | 520 104
+x | -4 4 | b₁
+y | -1 1
+vạch x | -3=-3 -1=-1 1=1 3=3
+tên | 4-PAM và 4-ASK
+điểm | -3,0; -1,0; 1,0; 3,0
+---
+cỡ | 330 300
+x | -1.5 1.5 | b₁
+y | -1.5 1.5 | b₂
+tên | 4-PSK
+tròn | 0,0,1
+điểm | 1,0 s₁; 0,1 s₂; -1,0 s₃; 0,-1 s₄
+---
+cỡ | 330 300
+x | -1.5 1.5 | b₁
+y | -1.5 1.5 | b₂
+tên | 2-FSK
+đứt | 1,0 0,1
+điểm | 1,0 s₁; 0,1 s₂
+```
+
 ## q-ce-lec-BT4.5
 
 Giả thiết $f_0T$ nguyên.
@@ -313,6 +444,17 @@ $$b_1=\sqrt{\tfrac2T}P_T\cos2\pi f_0t,\qquad b_2=-\sqrt{\tfrac2T}P_T\sin2\pi f_0
 Dấu trừ ở $b_2$ giúp tọa độ gọn là $(\cos\theta_i,\sin\theta_i)$.
 
 **b)** $\theta=0,\frac\pi2,\pi,\frac{3\pi}2$ cho $(1,0),\ (0,1),\ (-1,0),\ (0,-1)$: bốn điểm trên đường tròn bán kính 1.
+
+```dothi
+cỡ | 330 300
+x | -1.5 1.5 | b₁
+y | -1.5 1.5 | b₂
+vạch x | -1=-1 1=1
+vạch y | -1=-1 1=1
+tròn | 0,0,1
+đứt | 1,0 0,1
+điểm | 1,0 s₁; 0,1 s₂; -1,0 s₃; 0,-1 s₄
+```
 
 **c)** $d_{min}=\sqrt{1^2+1^2}=\sqrt2$.
 
@@ -375,6 +517,17 @@ Quyết định **$(0,1)$**. Giá trị $N_0=0{,}5$ không ảnh hưởng tới 
 1. Trung trực của $(-1,1)$ và $(1,1)$ là $x=0$; của $(1,-1)$ và $(1,1)$ là $y=0$.
 2. Hai trục tọa độ chia mặt phẳng thành bốn vùng. Vùng Voronoi của mỗi điểm là **góc phần tư chứa nó**.
 
+```dothi
+cỡ | 400 340
+x | -2.2 2.2 | b₁
+y | -2.2 2.2 | b₂
+tên | Đường đỏ là biên, vùng tô là của (1, 1)
+vùng | 0,0 2.2,0 2.2,2.2 0,2.2
+đỏ | -2.2,0 2.2,0
+đỏ | 0,-2.2 0,2.2
+điểm | 1,1 (1, 1); 1,-1 (1, −1); -1,1 (−1, 1); -1,-1 (−1, −1)
+```
+
 Các cặp chéo nhau, ví dụ $(-1,-1)$ và $(1,1)$, có trung trực $x+y=0$ nhưng đường này không tạo thêm biên vì chỉ chạm các vùng tại gốc.
 
 **Hệ quả:** bộ thu QPSK chỉ cần xét **dấu** của từng tọa độ.
@@ -408,11 +561,50 @@ plt.xlabel("Eb/N0 [dB]"); plt.ylabel("BER"); plt.grid(True, which="both"); plt.s
 - So khoảng cách tới $\pm\sqrt{E_b}$ tương đương với xét dấu của $\rho$.
 - Các điểm mô phỏng nằm sát đường $\frac12\mathrm{erfc}\sqrt{E_b/N_0}$. Riêng ở 10 dB chỉ có vài lỗi trong $10^6$ bit nên dao động lớn.
 
+Đường lý thuyết để đối chiếu:
+
+```dothi
+cỡ | 600 330
+x | 0 12 | Eb/N₀ [dB]
+y | -6 0 | BER
+vạch x | 2=2 4=4 6=6 8=8 10=10 12=12
+vạch y | -1=10⁻¹ -2=10⁻² -3=10⁻³ -4=10⁻⁴ -5=10⁻⁵ -6=10⁻⁶
+lưới |
+hàm | 0 10.52 | log(0.5*erfc(sqrt(1*10^(x/10))))
+chữ | 7.86,-3.5 lý thuyết
+```
+
 ## q-ce-lec-BT5.8
 
 **Ý nghĩa của đường biên:** là tập hợp các điểm cách đều hai tín hiệu kề nhau. Điểm thu ở bên nào thì bộ thu chọn tín hiệu bên đó. Biên càng xa tín hiệu thì nhiễu càng khó đẩy điểm thu sang vùng khác.
 
 **Khi nhiễu tăng:** hình dạng vùng Voronoi **không đổi**, vì nó chỉ phụ thuộc vị trí các tín hiệu (với ký hiệu đồng xác suất). Cái thay đổi là đám mây điểm thu quanh mỗi tín hiệu **rộng ra**, nên dễ vượt biên hơn và xác suất lỗi tăng.
+
+```dothi
+cỡ | 330 300
+x | -2.6 2.6 | b₁
+y | -2.6 2.6 | b₂
+tên | Nhiễu nhỏ: mây điểm nằm gọn trong vùng
+tròn | 1,1,0.6
+tròn | 1,-1,0.6
+tròn | -1,1,0.6
+tròn | -1,-1,0.6
+đỏ | -2.6,0 2.6,0
+đỏ | 0,-2.6 0,2.6
+điểm | 1,1; 1,-1; -1,1; -1,-1
+---
+cỡ | 330 300
+x | -2.6 2.6 | b₁
+y | -2.6 2.6 | b₂
+tên | Nhiễu lớn: biên đỏ giữ nguyên, mây tràn qua biên
+tròn | 1,1,1.45
+tròn | 1,-1,1.45
+tròn | -1,1,1.45
+tròn | -1,-1,1.45
+đỏ | -2.6,0 2.6,0
+đỏ | 0,-2.6 0,2.6
+điểm | 1,1; 1,-1; -1,1; -1,-1
+```
 
 > Nếu các ký hiệu **không** đồng xác suất và dùng MAP, biên dời về phía ký hiệu ít xảy ra hơn, và độ dời đó có phụ thuộc $N_0$.
 
@@ -432,11 +624,32 @@ Cách làm tương đương là cân bằng kênh: tính $\rho/h$ rồi so với
 
 **a)** $h(t)=s(T-t)$. Lật và dịch xung chữ nhật trên $[0,T]$ được chính nó: $h(t)=1$ trên $[0,T]$, bằng 0 ở ngoài.
 
+```dothi
+cỡ | 460 130
+x | 0 2.4 | t
+y | 0 1.3
+vạch x | 1=T
+vạch y | 1=1
+tên | h(t)
+đường | 0,0 0,1 1,1 1,0 2.4,0
+```
+
 **b)** $y(t)=\int s(\tau)h(t-\tau)d\tau$ là độ dài phần chồng nhau của hai xung:
 
 $$y(t)=\begin{cases}t,&0\le t\le T\\2T-t,&T<t\le2T\\0,&\text{khác}\end{cases}$$
 
 Đồ thị là tam giác cân, đỉnh $T$ tại $t=T$. Giá trị đỉnh bằng đúng **năng lượng** của $s(t)$: $\int_0^T1\,dt=T$. Vì vậy phải lấy mẫu tại $t=T$.
+
+```dothi
+cỡ | 460 160
+x | 0 2.4 | t
+y | 0 1.25
+vạch x | 1=T 2=2T
+vạch y | 1=T
+tên | y(t)
+đường | 0,0 1,1 2,0
+điểm đỏ | 1,1
+```
 
 ## q-ce-lec-BT6.2
 
@@ -444,9 +657,33 @@ Quy ước bit $1\to s_1$, $0\to s_2$.
 
 **a)** Sóng vuông $+1,-1,+1,-1,+1,-1,\ldots$, mỗi mức dài $T$.
 
+```dothi
+cỡ | 600 160
+x | 0 7 | t
+y | -1.2 1.7
+vạch x | 1=T 2=2T 3=3T 4=4T 5=5T 6=6T 7=7T
+vạch y | -1=-1 1=1
+lưới |
+tên | Dạng sóng truyền s(t)
+đường | 0,0 0,1 1,1 1,-1 2,-1 2,1 3,1 3,-1 4,-1 4,1 5,1 5,-1 6,-1 6,0
+chữ | 0.5,1.45 1; 1.5,1.45 0; 2.5,1.45 1; 3.5,1.45 0; 4.5,1.45 1; 5.5,1.45 0
+```
+
 **b)** $b_1(t)=\dfrac1{\sqrt T}P_T(t)$ nên $h(t)=b_1(T-t)=\dfrac1{\sqrt T}P_T(t)$.
 
 **c)** Đầu ra là đường gấp khúc: từ 0 lên $+\sqrt T$ tại $T$, xuống $-\sqrt T$ tại $2T$, lên $+\sqrt T$ tại $3T$, … Đồ thị cắt trục hoành ở giữa mỗi chu kỳ.
+
+```dothi
+cỡ | 600 170
+x | 0 7 | t
+y | -1.2 1.4
+vạch x | 1=T 2=2T 3=3T 4=4T 5=5T 6=6T 7=7T
+vạch y | -1=-√T 1=√T
+lưới |
+tên | Đầu ra bộ lọc phối hợp, chấm là mẫu
+đường | 0,0 1,1 2,-1 3,1 4,-1 5,1 6,-1 7,0
+điểm đỏ | 1,1; 2,-1; 3,1; 4,-1; 5,1; 6,-1
+```
 
 **d)** Mẫu tại $T,2T,3T,\ldots$ là $+\sqrt T,-\sqrt T,+\sqrt T,-\sqrt T,\ldots$ Dấu dương ứng với bit 1, âm ứng với bit 0: thu lại đúng 101010.
 
@@ -650,6 +887,19 @@ plt.xlabel("Eb/N0 [dB]"); plt.ylabel("BER"); plt.legend(); plt.grid(True, which=
 - Ở 10 dB số lỗi ít hơn nên dao động lớn hơn. Ở 12 dB, BER lý thuyết chỉ $9\cdot10^{-9}$: $2\cdot10^7$ bit thường không gặp lỗi nào, muốn đo được phải cần cỡ $10^{10}$ bit.
 - Quy tắc nên nhớ: mô phỏng đủ để có khoảng **100 lỗi** thì ước lượng mới tin cậy.
 
+Đường lý thuyết để đối chiếu:
+
+```dothi
+cỡ | 600 330
+x | 0 12 | Eb/N₀ [dB]
+y | -6 0 | BER
+vạch x | 2=2 4=4 6=6 8=8 10=10 12=12
+vạch y | -1=10⁻¹ -2=10⁻² -3=10⁻³ -4=10⁻⁴ -5=10⁻⁵ -6=10⁻⁶
+lưới |
+hàm | 0 10.52 | log(0.5*erfc(sqrt(1*10^(x/10))))
+chữ | 7.86,-3.5 lý thuyết
+```
+
 ## q-ce-lec-BT8.6
 
 **1)** Cặp biến đổi cơ bản: $\mathrm{sinc}(t/T)\leftrightarrow T\,\mathrm{rect}(fT)$. Vậy $P(f)=T\,\mathrm{rect}(fT)$: bằng $T$ khi $|f|\le\dfrac1{2T}$, bằng 0 ở ngoài.
@@ -659,6 +909,15 @@ plt.xlabel("Eb/N0 [dB]"); plt.ylabel("BER"); plt.legend(); plt.grid(True, which=
 $$G_s(f)=\frac{A^2}T|P(f)|^2=\frac{A^2}T\cdot T^2\,\mathrm{rect}(fT)=A^2T\,\mathrm{rect}(fT)$$
 
 Thay $A=1$, $T=1$ s: $G_s(f)=\mathrm{rect}(f)$, hình chữ nhật cao 1 trên $|f|\le0{,}5$ Hz.
+
+```dothi
+cỡ | 460 160
+x | -1.5 1.5 | f [Hz]
+y | 0 1.3
+vạch x | -0.5=-0,5 0.5=0,5
+vạch y | 1=1
+đường | -1.5,0 -0.5,0 -0.5,1 0.5,1 0.5,0 1.5,0
+```
 
 > **Đối xứng cần nhớ:** xung chữ nhật theo thời gian cho phổ sinc²; xung sinc theo thời gian cho phổ chữ nhật.
 

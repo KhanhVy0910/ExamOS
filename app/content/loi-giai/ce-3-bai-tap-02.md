@@ -60,6 +60,22 @@ $T=T_b=0{,}5$ µs, $V=2$ V. Cả hai chùm đều tỉ lệ với $P_T(t)$ nên 
 
 Mỗi ký hiệu mang 1 bit nên $E_b=E_s$.
 
+```dothi
+cỡ | 520 104
+x | -1.8 1.8 | b₁
+y | -1 1
+vạch x | -1=-1 1=1
+tên | NRZ lưỡng cực, đơn vị V√T
+điểm | -1,0 s₂; 1,0 s₁
+---
+cỡ | 520 104
+x | -1.8 1.8 | b₁
+y | -1 1
+vạch x | 1=1
+tên | NRZ đơn cực, đơn vị V√T
+điểm | 0,0 s₂; 1,0 s₁
+```
+
 **Nhận xét:** đơn cực tiết kiệm một nửa năng lượng, nhưng $d^2$ giảm 4 lần. Tính ở cùng $E_b$, nó kém lưỡng cực 3 dB.
 
 ## q-ce-bt02-5
@@ -92,6 +108,22 @@ $T_b=0{,}5$ µs nên $T=2T_b=1$ µs.
 
 Cả hai đều một chiều, bốn điểm cách đều và đối xứng qua gốc.
 
+```dothi
+cỡ | 520 104
+x | -4 4 | b₁
+y | -1 1
+vạch x | -3=-3 -1=-1 1=1 3=3
+tên | 4-PAM, đơn vị V√T
+điểm | -3,0 s₄; -1,0 s₃; 1,0 s₂; 3,0 s₁
+---
+cỡ | 520 104
+x | -4 4 | b₁
+y | -1 1
+vạch x | -2.121=-2,12 -0.707=-0,71 0.707=0,71 2.121=2,12
+tên | 4-ASK, cùng đơn vị V√T: các điểm sát nhau hơn
+điểm | -2.121,0 s₄; -0.707,0 s₃; 0.707,0 s₂; 2.121,0 s₁
+```
+
 **2)** Trung bình của $a_i^2$ là $\dfrac{9+1+1+9}4=5$:
 - 4-PAM: $E_s=5V^2T=5$ µJ, $E_b=\dfrac{E_s}2=2{,}5$ µJ;
 - 4-ASK: $E_s=5V^2\dfrac T2=2{,}5$ µJ, $E_b=1{,}25$ µJ.
@@ -110,6 +142,23 @@ Cả hai đều một chiều, bốn điểm cách đều và đối xứng qua 
 - $E_s=A^2T_b$, $E_b=\dfrac{E_s}2=\dfrac{A^2T_b}2$.
 - Hai điểm kề lệch 90° nên $d_{min}=\sqrt2\cdot A\sqrt{T_b}=A\sqrt{2T_b}$.
 
+```dothi
+cỡ | 520 104
+x | -1.4 1.4 | b₁
+y | -1 1
+vạch x | -0.707=-0,71 0.707=0,71
+tên | 2-PSK, đơn vị A√Tb
+điểm | -0.707,0 s₂; 0.707,0 s₁
+---
+cỡ | 330 300
+x | -1.4 1.4 | b₁
+y | -1.4 1.4 | b₂
+tên | 4-PSK, nét đứt là d nhỏ nhất
+tròn | 0,0,1
+đứt | 0.707,0.707 0.707,-0.707
+điểm | 0.707,0.707 s₁; -0.707,0.707 s₂; -0.707,-0.707 s₃; 0.707,-0.707 s₄
+```
+
 **3) So sánh:** $E_b$ và $d_{min}$ **bằng nhau**, nên BER như nhau. Nhưng 4-PSK có $T$ dài gấp đôi, chỉ cần **một nửa băng thông**. Đây là lý do QPSK được dùng rộng rãi thay cho BPSK.
 
 ## q-ce-bt02-8
@@ -125,6 +174,17 @@ $T=1$ µs nên $(f_2-f_1)T=1$ và $(f_1+f_2)T=5$ đều nguyên. Mỗi cosin ch�
 - Khoảng cách: $d=\sqrt2\cdot V\sqrt{T/2}=V\sqrt T$.
 - $S=\{a_1b_1+a_2b_2\mid a_1,a_2\in\mathbb R\}$.
 - $E_s=E_b=\dfrac{V^2T}2=0{,}5$ µJ.
+
+```dothi
+cỡ | 330 300
+x | -1.5 1.5 | b₁
+y | -1.5 1.5 | b₂
+vạch x | 1=1
+vạch y | 1=1
+tên | Đơn vị V√(T/2)
+đứt | 1,0 0,1
+điểm | 1,0 s₁; 0,1 s₂
+```
 
 > **So với 2-PSK:** cùng năng lượng nhưng $d_{2FSK}=V\sqrt T$, $d_{2PSK}=V\sqrt{2T}$. FSK kém 3 dB.
 
@@ -170,6 +230,15 @@ Hai tín hiệu cùng biên độ, lệch pha 90°.
 
 **1)** Tám điểm nằm trên lưới 4 cột × 2 hàng: hoành độ $-3,-1,1,3$; tung độ $-1,1$.
 
+```dothi
+cỡ | 440 240
+x | -4 4 | b₁
+y | -2 2 | b₂
+vạch x | -3=-3 -1=-1 1=1 3=3
+vạch y | -1=-1 1=1
+điểm | -3,-1; -3,1; -1,-1; -1,1; 1,-1; 1,1; 3,-1; 3,1
+```
+
 **2)** Năng lượng mỗi điểm là $x^2+y^2$:
 - bốn điểm $(\pm1,\pm1)$: 2;
 - bốn điểm $(\pm3,\pm1)$: 10.
@@ -201,6 +270,32 @@ $d$ càng lớn thì xác suất này càng nhỏ, và giảm rất nhanh.
 | 4-QAM | $(\pm1,\pm1)$ | 2 | 2 | **1** |
 
 Cách tìm bán kính 4-PSK: hai điểm kề lệch 90° nên $d_{min}=r\sqrt2=2$, suy ra $r=\sqrt2$.
+
+```dothi
+cỡ | 520 104
+x | -2 2 | b₁
+y | -1 1
+vạch x | -1=-1 1=1
+tên | 2-PSK
+điểm | -1,0; 1,0
+---
+cỡ | 330 300
+x | -2 2 | b₁
+y | -2 2 | b₂
+vạch x | -1.414=-√2 1.414=√2
+tên | 4-PSK, nét đứt dài 2
+đứt | 1.414,0 0,1.414
+điểm | 1.414,0; -1.414,0; 0,1.414; 0,-1.414
+---
+cỡ | 330 300
+x | -2 2 | b₁
+y | -2 2 | b₂
+vạch x | -1=-1 1=1
+vạch y | -1=-1 1=1
+tên | 4-QAM, nét đứt dài 2
+đứt | 1,1 1,-1
+điểm | 1,1; 1,-1; -1,1; -1,-1
+```
 
 **Nhận xét:** ba sơ đồ có hiệu quả năng lượng **như nhau**. 4-QAM chính là 4-PSK quay 45°. Nhưng 4-PSK và 4-QAM mang 2 bit mỗi ký hiệu nên hiệu suất phổ gấp đôi 2-PSK.
 
@@ -280,6 +375,17 @@ print("mean =", x.mean(), " var =", x.var())
 1. Số chiều bằng 3; tọa độ khớp Bài 9; năng lượng tính theo hai cách đều là 2, 2, 3, 6.
 2. $E_s=6$, $E_b=2$, khớp kết quả giải tích.
 3. Kỳ vọng gần 0, phương sai gần $\sigma^2$; sai số cỡ $\dfrac1{\sqrt N}$.
+
+Hình của câu 2:
+
+```dothi
+cỡ | 440 240
+x | -4 4 | b₁
+y | -2 2 | b₂
+vạch x | -3=-3 -1=-1 1=1 3=3
+vạch y | -1=-1 1=1
+điểm | -3,-1; -3,1; -1,-1; -1,1; 1,-1; 1,1; 3,-1; 3,1
+```
 
 ## q-ce-bt02b-1
 

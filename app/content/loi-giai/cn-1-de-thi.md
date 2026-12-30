@@ -47,6 +47,16 @@ Trễ lan truyền càng lớn, tức dây càng dài, khả năng đụng độ
 2. Gói 2 của B có ACK = 6400: B đã nhận hết tới byte 6399 và chờ byte 6400. Gói 3 của A phải bắt đầu từ đó, vậy $y=6400$.
 3. Gói 3 của A có ACK = 3200: A chờ byte 3200. Gói 4 của B có $z=3200$.
 
+```mermaid
+sequenceDiagram
+  participant A
+  participant B
+  A->>B: ACK = 1300, SEQ = 1700
+  B->>A: ACK = 6400, SEQ = 1300
+  A->>B: ACK = 3200, SEQ = 6400
+  B->>A: ACK = 6400, SEQ = 3200
+```
+
 ### b) Tổng dữ liệu đã trao đổi thành công
 
 Chỉ tính phần **đã có báo nhận**.
@@ -89,6 +99,14 @@ Quy trình: gom các mảnh cùng Identification → xếp theo offset → thấ
 | Mạng | **IP, RIP** | IP đánh địa chỉ và chuyển gói, RIP tìm đường cho IP |
 | Liên kết dữ liệu | **CSMA/CD** | Quyết định ai được phát trên đường truyền chung |
 | Vật lý | không có | Truyền bit bằng tín hiệu |
+
+```mang
+Ứng dụng | !DNS !HTTP
+Giao vận | !TCP !UDP
+Mạng | !IP !RIP
+Liên kết dữ liệu | !CSMA/CD
+Vật lý | _
+```
 
 Nếu vẽ mô hình 4 tầng thì gộp hai tầng dưới thành **tầng truy nhập mạng**, CSMA/CD nằm ở đó.
 
@@ -248,6 +266,16 @@ Mạng còn sức nhưng bên nhận chỉ nhận được 16800 byte, nên đi�
 | (3) gmail.com – yahoo.com | **SMTP** | Máy chủ thư chuyển thư cho nhau |
 | (4) Máy chủ tên miền – máy Bob | **DNS** | Hỏi địa chỉ máy chủ thư của Yahoo |
 | (5) yahoo.com – máy Bob | **POP hoặc IMAP** | Outlook là phần mềm thư, dùng để **lấy** thư về |
+
+```mermaid
+flowchart LR
+  D1[Máy chủ tên miền]
+  A[Máy Alice] <-->|1: DNS| D1
+  A -->|2: HTTP/HTTPS| G[gmail.com]
+  G -->|3: SMTP| Y[yahoo.com]
+  Y -->|5: POP hoặc IMAP| B[Máy Bob]
+  D1 <-->|4: DNS| B
+```
 
 > **Dễ nhầm:** chặng (2) sẽ là SMTP nếu Alice dùng phần mềm thư như Outlook. Đọc kỹ cách truy cập trong đề trước khi điền.
 
@@ -933,6 +961,16 @@ SEQ là byte đầu tiên trong gói, ACK là byte tiếp theo đang chờ. ACK 
 1. Gói 1 của B có ACK = 2800: B chờ byte 2800 của A. Gói 2 của A có $y=2800$.
 2. Gói 3 của B có SEQ = 5800, là byte A đang chờ khi gửi gói 2, vậy $x=5800$.
 3. Gói 4 của A có SEQ = 7700, là byte B đang chờ khi gửi gói 3, vậy $z=7700$.
+
+```mermaid
+sequenceDiagram
+  participant A
+  participant B
+  B->>A: ACK = 2800, SEQ = 3700
+  A->>B: ACK = 5800, SEQ = 2800
+  B->>A: ACK = 7700, SEQ = 5800
+  A->>B: ACK = 5800, SEQ = 7700
+```
 
 ### b) Dữ liệu trao đổi thành công
 

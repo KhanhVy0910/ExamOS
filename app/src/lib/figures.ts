@@ -118,7 +118,8 @@ export function plot(code: string): string {
     }
     const x2 = px(X[1]) + 14, y2 = py(Y[1]) - 12
     g += `<path class="l" d="M${px(X[0])} ${py(ay)}H${x2}M${x2 - 7} ${py(ay) - 4}L${x2} ${py(ay)}L${x2 - 7} ${py(ay) + 4}M${px(ax)} ${py(Y[0])}V${y2}M${px(ax) - 4} ${y2 + 7}L${px(ax)} ${y2}L${px(ax) + 4} ${y2 + 7}"/><text x="${x2 + 2}" y="${py(ay) + 18}" text-anchor="end">${esc(one('x')?.[2] || '')}</text><text x="${px(ax) + 9}" y="${y2 + 6}">${esc(one('y')?.[2] || '')}</text>`
-    for (const q of xs) z += `<path class="l" d="M${px(q.v)} ${py(ay) - 3}V${py(ay) + 3}"/><text class="i halo" x="${px(q.v)}" y="${py(ay) + 17}" text-anchor="middle">${esc(q.t)}</text>`
+    const nx = one('x')?.[2] || '' // tên trục dài thì nhường chỗ: bỏ nhãn vạch nằm dưới nó
+    for (const q of xs) z += `<path class="l" d="M${px(q.v)} ${py(ay) - 3}V${py(ay) + 3}"/>` + (nx.length > 2 && px(q.v) + 8 > x2 - nx.length * 7.6 ? '' : `<text class="i halo" x="${px(q.v)}" y="${py(ay) + 17}" text-anchor="middle">${esc(q.t)}</text>`)
     for (const q of ys) z += `<path class="l" d="M${px(ax) - 3} ${py(q.v)}H${px(ax) + 3}"/><text class="i halo" x="${px(ax) - 7}" y="${py(q.v) + 4}" text-anchor="end">${esc(q.t)}</text>`
     o += g + d + z; top += H + 6; W = Math.max(W, w)
   }

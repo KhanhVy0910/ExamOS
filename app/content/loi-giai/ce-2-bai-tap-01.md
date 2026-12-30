@@ -190,6 +190,40 @@ $$P=\frac14\int_{-2}^2t^2dt=\frac14\cdot\frac{t^3}3\Big|_{-2}^{2}=\frac14\cdot\f
 | 3) $x(2t+2)$ | $-1$ | 0 | $\frac12$ | Dịch trái, nén 2 lần |
 | 4) $x(1-\frac t2)$ | 2 | $-2$ | $-4$ | Lật, giãn 2 lần: bằng 2 trên $[-4,-2]$, giảm về 0 tại 2 |
 
+```dothi
+cỡ | 560 150
+x | -5 5 | t
+y | 0 2.4
+vạch x | -3=-3 -2=-2
+vạch y | 2=2
+tên | 1) x(−t)
+đường | -5,0 -3,0 -3,2 -2,2 0,0 5,0
+---
+cỡ | 560 150
+x | -5 5 | t
+y | 0 2.4
+vạch x | 1=1 3=3 4=4
+vạch y | 2=2
+tên | 2) x(t − 1)
+đường | -5,0 1,0 3,2 4,2 4,0 5,0
+---
+cỡ | 560 150
+x | -5 5 | t
+y | 0 2.4
+vạch x | -1=-1 0.5=½
+vạch y | 2=2
+tên | 3) x(2t + 2)
+đường | -5,0 -1,0 0,2 0.5,2 0.5,0 5,0
+---
+cỡ | 560 150
+x | -5 5 | t
+y | 0 2.4
+vạch x | -4=-4 -2=-2 2=2
+vạch y | 2=2
+tên | 4) x(1 − t/2)
+đường | -5,0 -4,0 -4,2 -2,2 2,0 5,0
+```
+
 **5)** Biểu thức từng đoạn:
 
 $$x(2t+2)=\begin{cases}2t+2,&-1\le t\le0\\2,&0<t\le\frac12\\0,&\text{khác}\end{cases}$$
@@ -207,6 +241,40 @@ Giải phương trình "biến bên trong = mốc" để có vị trí mới:
 | c) $g(2t)$ | 1 | 3 | 4 | 6 | Nén 2 lần |
 | d) $g(4-t)$ | 2 | $-2$ | $-4$ | $-8$ | Lật rồi dịch |
 
+```dothi
+cỡ | 560 170
+x | -9 16 | t
+y | -1.1 0.8
+vạch x | 5=5 9=9 11=11 15=15
+vạch y | -1=-1 0.5=0,5
+tên | a) g(t − 3)
+đường | -9,0 5,0 5,-1 9,0 11,0.5 15,0 16,0
+---
+cỡ | 560 170
+x | -9 16 | t
+y | -1.1 0.8
+vạch x | 4=4 6=6 10=10
+vạch y | -1=-1 0.5=0,5
+tên | b) g(t + 2)
+đường | -9,0 0,0 0,-1 4,0 6,0.5 10,0 16,0
+---
+cỡ | 560 170
+x | -9 16 | t
+y | -1.1 0.8
+vạch x | 1=1 3=3 4=4 6=6
+vạch y | -1=-1 0.5=0,5
+tên | c) g(2t)
+đường | -9,0 1,0 1,-1 3,0 4,0.5 6,0 16,0
+---
+cỡ | 560 170
+x | -9 16 | t
+y | -1.1 0.8
+vạch x | -8=-8 -4=-4 -2=-2 2=2
+vạch y | -1=-1 0.5=0,5
+tên | d) g(4 − t)
+đường | -9,0 -8,0 -4,0.5 -2,0 2,-1 2,0 16,0
+```
+
 **Vẽ câu d từ trái sang phải:** bằng 0 tại $-8$, tăng tới $0{,}5$ tại $-4$, giảm qua 0 tại $-2$, xuống $-1$ tại $2$ rồi nhảy về 0.
 
 Các phép này chỉ thay đổi trục thời gian, giá trị trên trục tung giữ nguyên.
@@ -221,6 +289,50 @@ Các phép này chỉ thay đổi trục thời gian, giá trị trên trục tu
 | NRZ đơn cực | 0 | $V$ | $V$ | 0 | $V$ | $V$ | 0 | 0 | Suốt $T_b$ |
 | RZ lưỡng cực | $-V$ | $+V$ | $+V$ | $-V$ | $+V$ | $+V$ | $-V$ | $-V$ | Nửa đầu $T_b$, nửa sau về 0 |
 | RZ đơn cực | 0 | $V$ | $V$ | 0 | $V$ | $V$ | 0 | 0 | Nửa đầu $T_b$, nửa sau về 0 |
+
+Hình vẽ, với $T$ là $T_b=0{,}5$ µs:
+
+```dothi
+cỡ | 600 150
+x | 0 8 | t
+y | -1.2 1.6
+vạch x | 1=T 2=2T 3=3T 4=4T 5=5T 6=6T 7=7T 8=8T
+vạch y | -1=-V 1=V
+lưới |
+tên | NRZ lưỡng cực
+đường | 0,0 0,-1 1,-1 1,1 2,1 2,1 3,1 3,-1 4,-1 4,1 5,1 5,1 6,1 6,-1 7,-1 7,-1 8,-1 8,0
+chữ | 0.5,1.35 0; 1.5,1.35 1; 2.5,1.35 1; 3.5,1.35 0; 4.5,1.35 1; 5.5,1.35 1; 6.5,1.35 0; 7.5,1.35 0
+---
+cỡ | 600 125
+x | 0 8 | t
+y | 0 1.6
+vạch x | 1=T 2=2T 3=3T 4=4T 5=5T 6=6T 7=7T 8=8T
+vạch y | 1=V
+lưới |
+tên | NRZ đơn cực
+đường | 0,0 0,0 1,0 1,1 2,1 2,1 3,1 3,0 4,0 4,1 5,1 5,1 6,1 6,0 7,0 7,0 8,0 8,0
+chữ | 0.5,1.35 0; 1.5,1.35 1; 2.5,1.35 1; 3.5,1.35 0; 4.5,1.35 1; 5.5,1.35 1; 6.5,1.35 0; 7.5,1.35 0
+---
+cỡ | 600 150
+x | 0 8 | t
+y | -1.2 1.6
+vạch x | 1=T 2=2T 3=3T 4=4T 5=5T 6=6T 7=7T 8=8T
+vạch y | -1=-V 1=V
+lưới |
+tên | RZ lưỡng cực
+đường | 0,0 0,-1 0.5,-1 0.5,0 1,0 1,1 1.5,1 1.5,0 2,0 2,1 2.5,1 2.5,0 3,0 3,-1 3.5,-1 3.5,0 4,0 4,1 4.5,1 4.5,0 5,0 5,1 5.5,1 5.5,0 6,0 6,-1 6.5,-1 6.5,0 7,0 7,-1 7.5,-1 7.5,0 8,0 8,0
+chữ | 0.5,1.35 0; 1.5,1.35 1; 2.5,1.35 1; 3.5,1.35 0; 4.5,1.35 1; 5.5,1.35 1; 6.5,1.35 0; 7.5,1.35 0
+---
+cỡ | 600 125
+x | 0 8 | t
+y | 0 1.6
+vạch x | 1=T 2=2T 3=3T 4=4T 5=5T 6=6T 7=7T 8=8T
+vạch y | 1=V
+lưới |
+tên | RZ đơn cực
+đường | 0,0 0,0 0.5,0 0.5,0 1,0 1,1 1.5,1 1.5,0 2,0 2,1 2.5,1 2.5,0 3,0 3,0 3.5,0 3.5,0 4,0 4,1 4.5,1 4.5,0 5,0 5,1 5.5,1 5.5,0 6,0 6,0 6.5,0 6.5,0 7,0 7,0 7.5,0 7.5,0 8,0 8,0
+chữ | 0.5,1.35 0; 1.5,1.35 1; 2.5,1.35 1; 3.5,1.35 0; 4.5,1.35 1; 5.5,1.35 1; 6.5,1.35 0; 7.5,1.35 0
+```
 
 **2)** Năng lượng $=$ (biên độ)² × thời gian có xung. $E_b$ là trung bình của hai tín hiệu:
 
@@ -250,6 +362,68 @@ Các phép này chỉ thay đổi trục thời gian, giá trị trên trục tu
 - **4-PSK** (cùng nhóm): $s_2s_3s_4s_1$, tức $\sin,-\cos,-\sin,\cos$.
 - **2-FSK**: $f_1f_2f_2f_1f_2f_2f_1f_1$; biên độ không đổi, chỉ tần số đổi.
 
+```dothi
+cỡ | 640 150
+x | 0 4 | t [µs]
+y | -1.1 1.45
+vạch x | 0.5=0,5 1=1 1.5=1,5 2=2 2.5=2,5 3=3 3.5=3,5 4=4
+vạch y | -1=-V 1=V
+lưới |
+tên | 2-PSK: đổi bit thì đảo pha
+hàm | 0 0.5 | cos(2*pi*4*x)
+hàm | 0.5 1 | -cos(2*pi*4*x)
+hàm | 1 1.5 | -cos(2*pi*4*x)
+hàm | 1.5 2 | cos(2*pi*4*x)
+hàm | 2 2.5 | -cos(2*pi*4*x)
+hàm | 2.5 3 | -cos(2*pi*4*x)
+hàm | 3 3.5 | cos(2*pi*4*x)
+hàm | 3.5 4 | cos(2*pi*4*x)
+chữ | 0.25,1.3 0; 0.75,1.3 1; 1.25,1.3 1; 1.75,1.3 0; 2.25,1.3 1; 2.75,1.3 1; 3.25,1.3 0; 3.75,1.3 0
+---
+cỡ | 640 180
+x | 0 4 | t [µs]
+y | -3.3 4.35
+vạch x | 1=1 2=2 3=3 4=4
+vạch y | -3=-3V -1=-V 1=V 3=3V
+lưới |
+tên | 4-ASK: đổi biên độ
+hàm | 0 1 | sin(2*pi*4*x)
+hàm | 1 2 | -sin(2*pi*4*x)
+hàm | 2 3 | -3*sin(2*pi*4*x)
+hàm | 3 4 | 3*sin(2*pi*4*x)
+chữ | 0.5,3.9 01; 1.5,3.9 10; 2.5,3.9 11; 3.5,3.9 00
+---
+cỡ | 640 150
+x | 0 4 | t [µs]
+y | -1.1 1.45
+vạch x | 1=1 2=2 3=3 4=4
+vạch y | -1=-V 1=V
+lưới |
+tên | 4-PSK: biên độ giữ nguyên, đổi pha
+hàm | 0 1 | sin(2*pi*4*x)
+hàm | 1 2 | -cos(2*pi*4*x)
+hàm | 2 3 | -sin(2*pi*4*x)
+hàm | 3 4 | cos(2*pi*4*x)
+chữ | 0.5,1.3 01; 1.5,1.3 10; 2.5,1.3 11; 3.5,1.3 00
+---
+cỡ | 640 150
+x | 0 4 | t [µs]
+y | -1.1 1.45
+vạch x | 0.5=0,5 1=1 1.5=1,5 2=2 2.5=2,5 3=3 3.5=3,5 4=4
+vạch y | -1=-V 1=V
+lưới |
+tên | 2-FSK: bit 0 có 2 chu kỳ, bit 1 có 3 chu kỳ
+hàm | 0 0.5 | cos(2*pi*4*x)
+hàm | 0.5 1 | cos(2*pi*6*x)
+hàm | 1 1.5 | cos(2*pi*6*x)
+hàm | 1.5 2 | cos(2*pi*4*x)
+hàm | 2 2.5 | cos(2*pi*6*x)
+hàm | 2.5 3 | cos(2*pi*6*x)
+hàm | 3 3.5 | cos(2*pi*4*x)
+hàm | 3.5 4 | cos(2*pi*4*x)
+chữ | 0.25,1.3 0; 0.75,1.3 1; 1.25,1.3 1; 1.75,1.3 0; 2.25,1.3 1; 2.75,1.3 1; 3.25,1.3 0; 3.75,1.3 0
+```
+
 > **Khi vẽ:** kẻ sẵn các vạch chu kỳ ký hiệu $T$, đếm đúng số chu kỳ trong mỗi ô rồi mới vẽ sóng.
 
 ## q-ce-bt01-18
@@ -259,6 +433,28 @@ Các phép này chỉ thay đổi trục thời gian, giá trị trên trục tu
 **2)** Nhóm 01 10 11 00, nhãn tự nhiên: $s_2,s_3,s_4,s_1$, mức $-V,+V,+3V,-3V$.
 
 **3)** Nhãn Gray $00\to s_1,\ 01\to s_2,\ 11\to s_3,\ 10\to s_4$. Cùng chuỗi bit cho mức $-V,+3V,+V,-3V$.
+
+```dothi
+cỡ | 520 190
+x | 0 4 | t
+y | -3.3 4.2
+vạch x | 1=T 2=2T 3=3T 4=4T
+vạch y | -3=-3V -1=-V 1=V 3=3V
+lưới |
+tên | Nhãn tự nhiên
+đường | 0,0 0,-1 1,-1 1,1 2,1 2,3 3,3 3,-3 4,-3 4,0
+chữ | 0.5,3.6 01; 1.5,3.6 10; 2.5,3.6 11; 3.5,3.6 00
+---
+cỡ | 520 190
+x | 0 4 | t
+y | -3.3 4.2
+vạch x | 1=T 2=2T 3=3T 4=4T
+vạch y | -3=-3V -1=-V 1=V 3=3V
+lưới |
+tên | Nhãn Gray
+đường | 0,0 0,-1 1,-1 1,3 2,3 2,1 3,1 3,-3 4,-3 4,0
+chữ | 0.5,3.6 01; 1.5,3.6 10; 2.5,3.6 11; 3.5,3.6 00
+```
 
 **4)** $s_2$ bị nhầm thành $s_3$:
 - nhãn tự nhiên: $01\to10$, sai **2 bit**;
@@ -376,6 +572,16 @@ for v in [0.1, 0.5, 1]:
 - **5)** PSD phẳng ở mọi dải tần. Gọi là "trắng" vì chứa mọi tần số với cường độ như nhau, giống ánh sáng trắng.
 - **6)** BER lý thuyết là $Q(V/\sigma)$: khoảng $7{,}8\cdot10^{-4}$; $0{,}079$; $0{,}159$ cho ba mức nhiễu. Kết quả mô phỏng dao động quanh các giá trị này.
 
+```dothi
+cỡ | 560 200
+x | -2 4 | x
+y | 0 0.65
+vạch x | -1=-1 1=1 2=2 3=3
+vạch y | 0.564=0,56
+tên | PDF lý thuyết của câu 1. Histogram khi N lớn phải bám đường này
+hàm | -2 4 | exp(-(x-1)^2)/sqrt(pi)
+```
+
 Phần vẽ: dùng `plt.plot(c, pdf)`, `plt.stairs(h, edge)`, `plt.loglog` cho sai số và `plt.plot(s[:80])` cho dạng sóng.
 
 ## q-ce-bt01-VN
@@ -425,6 +631,30 @@ for ty in ["Bi-NRZ", "Uni-NRZ", "Bi-RZ", "Uni-RZ"]:
 2. **Rayleigh không có phương sai bằng 1.** Với tham số $b=\frac1{\sqrt2}$: phương sai $=\left(2-\dfrac\pi2\right)b^2\approx0{,}215$, kỳ vọng $=b\sqrt{\dfrac\pi2}\approx0{,}886$. Cái bằng 1 là **moment bậc hai** $2b^2=1$. Muốn phương sai 1 phải chọn $b=\dfrac1{\sqrt{2-\pi/2}}\approx1{,}526$.
 3. Cả bốn đều có $R(\tau\ne0)\approx0$ sau khi trừ kỳ vọng, nên PSD đều phẳng. Trắng hay không do **tính độc lập giữa các mẫu**, không do hình dạng phân phối. Riêng Rayleigh nếu không trừ kỳ vọng sẽ có thêm vạch tại $f=0$.
 
+```dothi
+cỡ | 620 270
+x | -4 4 | x
+y | 0 0.95
+vạch x | -1.732=−√3 1.732=√3 3=3
+hàm | -4 4 | exp(-x^2/2)/sqrt(2*pi)
+hàm đứt | -4 4 | 0.7071*exp(-1.4142*abs(x))
+đường | -4,0 -1.732,0 -1.732,0.2887 1.732,0.2887 1.732,0 4,0
+hàm đỏ | 0 4 | 2*x*exp(-x^2)
+chữ | -1.25,0.66 Laplace, nét đứt; 0.95,0.86 Rayleigh, đỏ; -1.72,0.31 đều; -2.6,0.12 Gauss
+```
+
 **Phần B.**
 4. $C(B)$ tăng nhanh lúc đầu rồi tiến tới tiệm cận $R_\infty\approx28{,}85$ Mbps.
 5. Hàm `linecode` trả về dạng sóng khớp với bảng mức ở Bài 16.
+
+```dothi
+cỡ | 600 230
+x | 0 500 | B [MHz]
+y | 0 33 | C [Mbps]
+vạch x | 100=100 200=200 300=300 400=400 500=500
+vạch y | 10=10 20=20
+hàm | 0.1 500 | x*ln(1+20/x)/ln(2)
+đứt | 0,28.85 500,28.85
+chữ | 300,30.5 tiệm cận 28,85
+```
+

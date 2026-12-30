@@ -184,6 +184,18 @@ Chọn nhãn $0\to s_1$, $1\to s_2$ (phải ghi rõ quy ước trong bài). Mỗ
 
 Hình vẽ là sóng vuông đổi dấu sau mỗi $T$. Nếu chọn nhãn ngược lại thì đảo dấu toàn bộ.
 
+```dothi
+cỡ | 600 160
+x | 0 7 | t
+y | -1.2 1.7
+vạch x | 1=T 2=2T 3=3T 4=4T 5=5T 6=6T 7=7T
+vạch y | -1=-A 1=A
+lưới |
+tên | Dạng sóng truyền s(t)
+đường | 0,0 0,1 1,1 1,-1 2,-1 2,1 3,1 3,-1 4,-1 4,1 5,1 5,-1 6,-1 6,0
+chữ | 0.5,1.45 0; 1.5,1.45 1; 2.5,1.45 0; 3.5,1.45 1; 4.5,1.45 0; 5.5,1.45 1
+```
+
 ### c) Bộ lọc phối hợp
 
 $$q(t)=b_1(T-t)=\frac1{\sqrt T}P_T(T-t)=\frac1{\sqrt T}P_T(t)$$
@@ -206,6 +218,18 @@ $$y((n+1)T)=\sum_ka[k]\,x((n+1-k)T)=a[n]$$
 vì chỉ số hạng $k=n$ cho $x(T)=1$, các số hạng khác bằng 0.
 
 **Kết luận:** mẫu bằng đúng ký hiệu đã phát, không có ISI. So dấu của mẫu với 0 thì thu lại chính xác chuỗi bit (khi không có nhiễu).
+
+```dothi
+cỡ | 600 170
+x | 0 7 | t
+y | -1.2 1.4
+vạch x | 1=T 2=2T 3=3T 4=4T 5=5T 6=6T 7=7T
+vạch y | -1=-A√T 1=A√T
+lưới |
+tên | Đầu ra bộ lọc phối hợp, chấm là mẫu
+đường | 0,0 1,1 2,-1 3,1 4,-1 5,1 6,-1 7,0
+điểm đỏ | 1,1; 2,-1; 3,1; 4,-1; 5,1; 6,-1
+```
 
 ## q-ce-exam-ck20241-fc3285
 
@@ -230,6 +254,15 @@ Ba tín hiệu nhưng $s_3=-s_1$, nên không gian chỉ có **hai chiều**.
 ### c) Vẽ trên mặt phẳng Euclid
 
 Trục ngang $b_1$, trục dọc $b_2$. Ba điểm nằm trên đường tròn bán kính $a$: $s_1$ ở trên cùng, $s_2$ ở bên trái, $s_3$ ở dưới cùng. Khoảng cách $d(s_1,s_2)=d(s_2,s_3)=a\sqrt2=A\sqrt T$; $d(s_1,s_3)=2a$.
+
+```dothi
+cỡ | 330 300
+x | -1.5 1.5 | b₁
+y | -1.5 1.5 | b₂
+tên | Đơn vị a = A√(T/2)
+tròn | 0,0,1
+điểm | 0,1 s₁; -1,0 s₂; 0,-1 s₃
+```
 
 ### d) Không gian tín hiệu
 
@@ -340,6 +373,15 @@ $$G(f)=\frac{\sigma_a^2|P(f)|^2}T=5T\,\mathrm{sinc}^2(fT)$$
 - Búp chính nằm trong $\left[-\dfrac1T,\dfrac1T\right]$; các búp phụ rộng $\dfrac1T$, thấp dần. Búp phụ đầu tiên chỉ cao khoảng 4,7% đỉnh.
 - Đồ thị đối xứng qua trục tung và không âm.
 
+```dothi
+cỡ | 600 210
+x | -3.5 3.5 | f
+y | 0 1.15
+vạch x | -3=-3/T -2=-2/T -1=-1/T 1=1/T 2=2/T 3=3/T
+vạch y | 1=5T
+hàm | -3.5 3.5 | sinc(x)^2
+```
+
 ## q-ce-exam-gk20231-d2-03
 
 Tín hiệu sin biên độ $A$ có công suất trung bình:
@@ -396,6 +438,18 @@ Quy ước nhãn: $1\to s_1$, $0\to s_2$; $T=T_b$.
 
 Mỗi mức giữ trong $T$. Hai bit 0 liền nhau tạo một đoạn $-1$ dài $2T$.
 
+```dothi
+cỡ | 600 160
+x | 0 9 | t
+y | -1.2 2.8
+vạch x | 1=T 2=2T 3=3T 4=4T 5=5T 6=6T 7=7T 8=8T 9=9T
+vạch y | -1=-1 2=2
+lưới |
+tên | Dạng sóng truyền s(t)
+đường | 0,0 0,2 1,2 1,-1 2,-1 2,2 3,2 3,-1 4,-1 4,2 5,2 5,-1 6,-1 6,-1 7,-1 7,2 8,2 8,0
+chữ | 0.5,2.55 1; 1.5,2.55 0; 2.5,2.55 1; 3.5,2.55 0; 4.5,2.55 1; 5.5,2.55 0; 6.5,2.55 0; 7.5,2.55 1
+```
+
 ### b) Bộ lọc phối hợp
 
 Cơ sở $b_1(t)=\dfrac1{\sqrt T}P_T(t)$, do đó $q(t)=b_1(T-t)=\dfrac1{\sqrt T}P_T(t)$.
@@ -407,6 +461,18 @@ Dạng véc-tơ: $s_1=(2\sqrt T)$, $s_2=(-\sqrt T)$.
 - $x(t)=b_1*q$ là xung tam giác, chân tại 0 và $2T$, đỉnh 1 tại $T$.
 - $y(t)=\sum_na[n]\,x(t-nT)$ với $a[n]\in\{2\sqrt T,-\sqrt T\}$.
 - Các tam giác kề nhau chồng lên nhau và cộng lại thành **đường gấp khúc** nối các giá trị mẫu. Đồ thị bắt đầu từ 0 tại $t=0$, đi thẳng lên $2\sqrt T$ tại $T$, xuống $-\sqrt T$ tại $2T$, lên $2\sqrt T$ tại $3T$, … Đoạn từ $6T$ đến $7T$ nằm ngang ở $-\sqrt T$ vì hai bit 0 liền nhau.
+
+```dothi
+cỡ | 600 170
+x | 0 9 | t
+y | -1.2 2.4
+vạch x | 1=T 2=2T 3=3T 4=4T 5=5T 6=6T 7=7T 8=8T 9=9T
+vạch y | -1=-√T 2=2√T
+lưới |
+tên | Đầu ra bộ lọc phối hợp, chấm là mẫu
+đường | 0,0 1,2 2,-1 3,2 4,-1 5,2 6,-1 7,-1 8,2 9,0
+điểm đỏ | 1,2; 2,-1; 3,2; 4,-1; 5,2; 6,-1; 7,-1; 8,2
+```
 
 ### d) Kiểm chứng tại $t=(n+1)T$
 
@@ -548,6 +614,15 @@ $s_1=\left(A\sqrt{\tfrac T2},\ 0\right)$; $s_2=\left(0,\ -A\sqrt{\tfrac T2}\righ
 Trục ngang $b_1$, trục dọc $b_2$. $s_1$ nằm trên nửa dương trục ngang, $s_2$ nằm trên nửa âm trục dọc, cùng cách gốc $A\sqrt{T/2}$.
 
 Khoảng cách: $d=\sqrt{\dfrac{A^2T}2+\dfrac{A^2T}2}=A\sqrt T$.
+
+```dothi
+cỡ | 330 300
+x | -1.5 1.5 | b₁
+y | -1.5 1.5 | b₂
+tên | Đơn vị A√(T/2)
+đứt | 1,0 0,-1
+điểm | 1,0 s₁; 0,-1 s₂
+```
 
 ### d) Không gian tín hiệu
 
