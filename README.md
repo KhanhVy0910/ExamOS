@@ -15,10 +15,11 @@ Web ôn thi cuối kỳ chạy trên máy tính của bạn: bài học, luyện
 Bỏ qua bước này nếu máy đã có thư mục ExamOS.
 
 ```bash
-git clone --single-branch https://github.com/KhanhVy0910/ExamOS.git
+git clone -c core.longpaths=true --single-branch https://github.com/KhanhVy0910/ExamOS.git
 ```
 
-`--single-branch` để chỉ tải nhánh `main`, là nhánh chứa đúng phần cần để chạy web. Tài liệu gốc, dữ liệu trung gian và bộ kiểm thử nằm ở nhánh `knowledge-base-data`.
+- Chạy ở thư mục có đường dẫn ngắn, ví dụ ổ `E:\`. Một số tệp PDF có tên rất dài, thiếu `core.longpaths=true` thì Windows có thể báo `Filename too long` và tải thiếu tệp.
+- `--single-branch` để chỉ tải nhánh `main`, gồm web và tài liệu gốc, nặng vài trăm MB. Dữ liệu trung gian và bộ kiểm thử nằm ở nhánh `knowledge-base-data`.
 
 ### 3. Mở ứng dụng
 
@@ -59,6 +60,7 @@ Tiến độ, lịch, ghi chú nằm trong trình duyệt bạn dùng để mở
 
 | Hiện tượng | Cách xử lý |
 |---|---|
+| `git clone` báo `Filename too long` | Xóa thư mục vừa tải, chạy lại đúng lệnh ở bước 2 |
 | Báo cần cài Node.js | Cài Node.js, rồi mở lại `ExamOS.bat` |
 | Báo cài đặt lỗi ở lần đầu | Kiểm tra mạng rồi mở lại `ExamOS.bat`, máy tự cài lại từ đầu |
 | Trang không mở được | Kiểm tra cửa sổ đen còn mở không, rồi vào http://localhost:5180 |
@@ -81,7 +83,4 @@ Chạy trong thư mục `app`:
 |---|---|
 | `app/` | Mã nguồn web, lời giải và nội dung bài học bổ sung trong `app/content/` |
 | `knowledge-base/` | Bài học, câu hỏi, thẻ, lịch thi và hình mà web đọc |
-
-## Mở tài liệu gốc từ web
-
-Trên nhánh này, tên bài giảng và số trang vẫn hiện dưới lời giải nhưng không bấm mở được, vì không kèm PDF gốc. Muốn mở được, chép thư mục `input-materials` từ nhánh `knowledge-base-data` vào cạnh thư mục `app`, rồi chạy `npm run data` trong `app`.
+| `input-materials/` | Tài liệu gốc, web dùng để mở đúng trang bài giảng |
