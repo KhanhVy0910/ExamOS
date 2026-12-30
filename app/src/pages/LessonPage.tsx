@@ -21,7 +21,7 @@ export default function LessonPage() {
   useStudyTimer(sid, 'lesson')
   useEffect(() => {
     let last = 0, on = true
-    void db.lessons.get(lid).then(x => { if (!on) return; if (!x) void db.lessons.put({ lessonId: lid, sid, cid: l.cid, status: 'reading', at: Date.now(), scroll: 0 }); else { void db.lessons.update(lid, { at: Date.now() }); if (x.status === 'reading' && x.scroll > .03 && x.scroll < .97) requestAnimationFrame(() => scrollTo(0, x.scroll * (document.documentElement.scrollHeight - innerHeight))) } })
+    void db.lessons.get(lid).then(x => { if (!on) return; if (!x) void db.lessons.put({ lessonId: lid, sid, cid: l.cid, status: 'reading', at: Date.now(), scroll: 0 }); else { void db.lessons.update(lid, { at: Date.now() }); if (!location.hash && x.status === 'reading' && x.scroll > .03 && x.scroll < .97) requestAnimationFrame(() => scrollTo(0, x.scroll * (document.documentElement.scrollHeight - innerHeight))) } })
     const f = () => {
       const h = document.documentElement.scrollHeight - innerHeight, r = h > 0 ? Math.min(1, scrollY / h) : 1; setRead(r)
       let c = ''; for (const e of document.querySelectorAll('.lesson h2')) if (e.getBoundingClientRect().top < 140) c = e.id; setCur(c)
@@ -29,6 +29,12 @@ export default function LessonPage() {
     }
     addEventListener('scroll', f, { passive: true }); return () => { on = false; removeEventListener('scroll', f) }
   }, [lid, sid, l.cid])
+  // Mở từ liên kết tới một mục: cuộn tới mục đó, canh lại vài lần vì hình và sơ đồ hiện sau
+  useEffect(() => {
+    const id = decodeURIComponent(location.hash.slice(1)); if (!id) return
+    const go = () => document.getElementById(id)?.scrollIntoView(), T = [0, 250, 700, 1500, 2500].map(t => setTimeout(go, t)), stop = () => T.forEach(clearTimeout), ev = ['wheel', 'touchstart', 'keydown', 'pointerdown']
+    ev.forEach(e => addEventListener(e, stop, { passive: true })); return () => { stop(); ev.forEach(e => removeEventListener(e, stop)) }
+  }, [lid])
   const done = p?.status === 'done', next = L[i + 1], prev = L[i - 1]
   const mark = () => void db.lessons.put({ lessonId: lid, sid, cid: l.cid, status: done ? 'reading' : 'done', at: Date.now(), scroll: read })
   return <><div className="sticky top-14 z-20 h-1 lg:top-0"><div className="h-full bg-main transition-[width] duration-150" style={{ width: read * 100 + '%' }} /></div>

@@ -1,6 +1,6 @@
 // Tầng đọc kiến thức (chỉ đọc). Dữ liệu cá nhân nằm ở db.ts.
 import { use } from 'react'
-import type { Core, Question, SubjectData } from './types'
+import type { Core, FormData, Question, SubjectData } from './types'
 
 const cache = new Map<string, Promise<unknown>>()
 function load<T>(name: string): Promise<T> {
@@ -26,6 +26,7 @@ export function loadQuestionsOf(sids: string[]) {
 export const useCore = () => use(loadCore())
 export const useQuestions = (sid: string) => use(loadQuestions(sid))
 export const useSubjectData = (sid: string) => use(loadSubject(sid))
+export const useForms = (sid: string) => use(load<FormData>('d-' + sid))
 export const useQuestionsOf = (sids: string[]) => use(loadQuestionsOf(sids))
 
 /** Màu nhận diện môn, dùng chung cho mọi biểu đồ và nhãn. */

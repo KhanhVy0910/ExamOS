@@ -65,6 +65,11 @@ export function applyFilter(qs: Question[], f: Filter, hist: Map<string, Attempt
     return !t || plain(q.text + ' ' + q.options.map(o => o.text).join(' ') + ' ' + (q.practice?.title || '')).includes(t)
   })
 }
+/** Lượt luyện kế tiếp: câu chưa làm trước, rồi câu lần gần nhất chưa đúng, cuối cùng là câu đã đúng; trong mỗi nhóm câu từng ra thi đứng trước. n = 0 là lấy hết. */
+export function pickNext(qs: Question[], hist: Map<string, Attempt[]>, n: number, rnd = Math.random) {
+  const rank = (q: Question) => { const s = hist.get(q.id)?.at(-1)?.score; return (s == null ? 0 : s < 1 ? 2 : 4) + (q.past ? 0 : 1) }
+  return shuffled(qs, rnd).sort((a, b) => rank(a) - rank(b)).slice(0, n || qs.length)
+}
 /** Trộn đề: chia đều theo tỉ lệ câu của từng chương, ưu tiên câu từng ra trong đề. */
 export function mixExam(qs: Question[], n: number, rnd = Math.random) {
   const g = new Map<string, Question[]>()

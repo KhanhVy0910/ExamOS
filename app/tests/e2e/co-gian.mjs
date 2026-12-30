@@ -1,5 +1,5 @@
 import { seed } from '../seed.mjs'
-const R = ['/', '/hoc', '/hoc/is', '/hoc/is/lesson-is-ch03', '/luyen?mon=ktpm', '/thi?mon=is', '/thi/ket-qua/s1', '/on?mon=ce', '/on?mon=is&tab=cong-thuc', '/lich', '/tien-do', '/cai-dat']
+const R = ['/', '/hoc', '/hoc/is', '/hoc/is/lesson-is-ch03', '/luyen?mon=ktpm', '/luyen?mon=ktpm&kieu=loc', '/thi?mon=is', '/thi/ket-qua/s1', '/on?mon=ce', '/on?mon=is&tab=cong-thuc', '/lich', '/tien-do', '/cai-dat']
 const run = (w, h) => async ({ p, U, assert }) => {
   await p.setViewportSize({ width: w, height: h }); await p.goto(U + '/cai-dat'); await p.getByText('Mục tiêu').first().waitFor(); await seed(p); const bad = []
   for (const r of R) { await p.goto(U + r); await p.locator('h1').first().waitFor(); await p.waitForTimeout(250); const o = await p.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth); if (o > 1) bad.push(`${r} tràn ${o}px`) }

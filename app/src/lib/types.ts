@@ -19,6 +19,9 @@ export type Concept = { id: string; cid: string | null; term: string; def: strin
 export type Formula = { id: string; cid: string | null; name: string; latex: string; vars: string[]; cond: string | null; ex: string | null; refs: Ref[] }
 export type Card = { id: string; sid: string; cid: string | null; front: string; back: string; hint: string | null; refs: Ref[] }
 export type SubjectData = { lessons: Lesson[]; concepts: Concept[]; formulas: Formula[]; cards: Card[] }
+/** Một dạng bài: exams là số đề thi có dạng này, past là số câu từng ra thi. */
+export type Form = { name: string; desc: string; cids: string[]; links: { lid: string; id: string; t: string }[]; qids: string[]; exams: number; past: number }
+export type FormData = { exams: number; forms: Form[] }
 export type Subject = { id: string; name: string; short: string; questions: number; lessons: number; cards: number; formulas: number }
 export type Chapter = { id: string; sid: string; order: number; title: string; lessonId: string | null; questions: number; cards: number; past: number; gradable: number }
 export type ExamSet = { id: string; sid: string; title: string; term: string | null; kind: string; minutes: number | null; qids: string[]; notes: string | null }

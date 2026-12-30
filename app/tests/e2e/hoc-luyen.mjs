@@ -20,14 +20,26 @@ export default {
     await p.reload(); await p.getByText('Câu 2/10').waitFor(); await p.getByText(/Chưa đúng\. Đáp án/).waitFor()
     const a = await idb('attempts'); assert.deepEqual(a.map(x => x.score).sort(), [0, 1])
   },
+  // Dạng xếp giảm dần theo số đề; luyện một dạng chỉ lấy câu của dạng đó, câu từng ra thi trước; liên kết mở đúng mục trong bài học
+  async 'theo-dang'({ p, U, assert, idb }) {
+    const D = await (await fetch(U + '/kb/d-cn.json')).json(), f = D.forms[0]; assert.ok(D.forms.every((x, i, a) => !i || a[i - 1].exams >= x.exams))
+    await p.goto(U + '/luyen?mon=cn'); await p.getByLabel('Hạng 1', { exact: true }).waitFor(); await p.getByRole('img', { name: `Có trong ${f.exams} trên ${D.exams} đề` }).first().waitFor()
+    await p.getByLabel('Số câu mỗi lượt').selectOption('5'); await p.getByRole('button', { name: 'Luyện dạng ' + f.name }).click(); await p.getByText('Câu 1/5').waitFor()
+    const s = (await idb('sessions'))[0], Q = new Map((await (await fetch(U + '/kb/q-cn.json')).json()).map(q => [q.id, q])); assert.equal(s.title, f.name); assert.ok(s.qids.every(i => f.qids.includes(i) && Q.get(i).past))
+    await p.goto(U + '/luyen?mon=cn'); await p.getByRole('button', { name: new RegExp('^' + f.name) }).click(); await p.getByRole('link', { name: f.links[0].t }).click()
+    await p.waitForFunction(id => { const e = document.getElementById(id); return e && Math.abs(e.getBoundingClientRect().top) < 120 }, f.links[0].id)
+    await p.goto(U + '/luyen?mon=cn'); await p.getByRole('button', { name: /^Luyện lý thuyết C5/ }).click(); await p.getByText('Câu 1/10').waitFor()
+    const t = (await idb('sessions')).find(x => x.title.startsWith('Lý thuyết')), used = new Set(D.forms.flatMap(x => x.qids)); assert.ok(t.qids.every(i => Q.get(i).cid === 'cn-ch05' && !used.has(i)))
+    await p.goto(U + '/luyen?mon=tthcm'); await p.getByRole('heading', { name: 'Lý thuyết theo chương' }).waitFor(); assert.equal(await p.getByText('mức hay ra thi').count(), 0)
+  },
   async 'tu-cham'({ p, U, assert, idb }) {
-    await p.goto(U + '/luyen?mon=ttud'); await p.getByRole('button', { name: 'Lập trình', exact: true }).click(); await p.getByRole('button', { name: 'Bắt đầu luyện' }).click()
+    await p.goto(U + '/luyen?mon=ttud&chuong=ttud-ch07'); await p.getByRole('button', { name: 'Lập trình', exact: true }).click(); await p.getByRole('button', { name: 'Bắt đầu luyện' }).click()
     await p.getByText('Test mẫu').waitFor(); await p.getByRole('button', { name: 'Tự chấm' }).click(); await p.getByRole('button', { name: 'Qua cả 5 test' }).click(); await p.waitForTimeout(300)
     assert.equal((await idb('attempts'))[0].score, 1)
   },
   // Thẻ UML như <include>, <extend> phải hiện thành chữ, không bị nuốt như HTML
   async 'the-uml'({ p, U, assert }) {
     const Q = await (await fetch(U + '/kb/q-ktpm.json')).json(), L = Q.filter(q => /<(include|extend|Interface)>/.test(q.text)); assert.ok(L.length >= 4)
-    for (const q of L) { await p.goto(U + '/luyen?mon=ktpm'); await p.getByLabel('Tìm câu hỏi').fill(q.text.replace(/[*`$]/g, '').split(/[<\n]/)[0].trim().slice(0, 60)); const tag = q.text.match(/<(include|extend|Interface)>/)[0]; await p.locator('.md', { hasText: tag }).first().waitFor() }
+    for (const q of L) { await p.goto(U + '/luyen?mon=ktpm&kieu=loc'); await p.getByLabel('Tìm câu hỏi').fill(q.text.replace(/[*`$]/g, '').split(/[<\n]/)[0].trim().slice(0, 60)); const tag = q.text.match(/<(include|extend|Interface)>/)[0]; await p.locator('.md', { hasText: tag }).first().waitFor() }
   },
 }

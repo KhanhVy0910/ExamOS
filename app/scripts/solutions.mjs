@@ -89,3 +89,44 @@ export function composeLesson(base, extra) {
   const body = tidy(base).replace(PAGES, '').replace(/^## Lưu ý khi làm bài \([^)]*\)/m, '## Lưu ý khi làm bài\n\n*Ghi chú bổ sung, không lấy từ bài giảng.*\n').trim()
   return body + (extra ? '\n\n' + extra : '') + (idx.length ? '\n\n## Tra trong bài giảng\n\n| Mục | Trang |\n|---|---|\n' + idx.join('\n') : '') + '\n'
 }
+export const slug = s => 'h-' + s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
+const glob = p => new RegExp('^' + p.replace(/[.+?^${}()|[\]\\]/g, '\\$&').replace(/\*/g, '.*') + '$')
+/** Các mã khớp một mục: "ex-001", "quiz-ch01-*" hoặc dãy "bt01-1..6" (giữ số chữ số 0 ở đầu). */
+export function pick(tok, ids) {
+  const r = /^(.*?)(\d+)\.\.(\d+)$/.exec(tok); if (!r) { const re = glob(tok); return ids.filter(i => re.test(i)) }
+  const [, pre, a, b] = r, out = []; for (let n = +a; n <= +b; n++) { const id = pre + String(n).padStart(a.length, '0'); if (!ids.includes(id)) return []; out.push(id) }
+  return out
+}
+/** Đọc content/dang-bai.md (cách viết ghi ở đầu tệp), kiểm mã câu, chương, "Dạng N" rồi xếp hạng theo số đề thi thật. */
+export function readForms(md, { questions, exams, chapters, lessonMd }) {
+  const err = [], out = {}
+  for (const part of md.replace(/\r/g, '').replace(/<!--[\s\S]*?-->/, '').split(/^(?=# )/m)) {
+    const sid = /^# (\S+)/.exec(part)?.[1]; if (!sid) continue
+    const pre = `q-${sid}-`, ids = questions.filter(q => q.subject_id === sid).map(q => q.id.slice(pre.length)), used = new Map()
+    if (!ids.length) { err.push(`dạng bài: môn lạ ${sid}`); continue }
+    const line = k => new RegExp(`^${k}: (.+)$`, 'm').exec(part)?.[1], sets = exams.filter(e => e.subject_id === sid), names = sets.map(e => e.id.slice(`exam-${sid}-`.length))
+    const match = t => { const r = pick(t, names); if (!r.length) err.push(`dạng bài ${sid}: không có bộ đề ${t}`); return r }
+    const drop = new Set((line('bỏ đề') || '').split(/\s+/).filter(Boolean).flatMap(match)), group = new Map()
+    for (const g of (line('gộp đề') || '').split(',').map(x => x.trim()).filter(Boolean)) { const L = g.split(/\s+/).flatMap(match); L.forEach(n => group.set(n, L[0])) }
+    const of = new Map(), all = new Set()
+    sets.forEach((e, i) => { const n = names[i]; if (drop.has(n)) return; const g = group.get(n) || n; all.add(g); for (const q of e.question_ids) { if (!of.has(q)) of.set(q, new Set()); of.get(q).add(g) } })
+    const forms = part.split(/^(?=## )/m).slice(1).map(p => {
+      const [name, where = ''] = p.slice(3, p.indexOf('\n')).split('|').map(x => x.trim()), at = `dạng bài ${sid} "${name}"`, desc = /^> (.+)$/m.exec(p)?.[1], toks = (/^câu: (.+)$/m.exec(p)?.[1] || '').split(/\s+/).filter(Boolean), set = new Set()
+      if (!desc) err.push(`${at}: thiếu dòng tả`)
+      for (const t of toks) { const no = t.startsWith('-'), r = pick(no ? t.slice(1) : t, ids); if (!r.length) err.push(`${at}: không có câu ${t}`); r.forEach(i => no ? set.delete(i) : set.add(i)) }
+      for (const i of set) { if (used.has(i)) err.push(`${at}: câu ${i} đã nằm trong "${used.get(i)}"`); used.set(i, name) }
+      const links = [], cids = []
+      for (const w of where.split(',').map(x => x.trim()).filter(Boolean)) {
+        const [c, ...ns] = w.split(/\s+/), ch = chapters.find(x => x.id === `${sid}-${c}`); if (!ch) { err.push(`${at}: chương lạ ${c}`); continue }
+        cids.push(ch.id); const H = [...(lessonMd(ch.lesson_id) || '').replace(/```[\s\S]*?```/g, '').matchAll(/^(#{2,3}) (.+)$/gm)].map(m => m[2].trim())
+        for (const n of ns) { const h = H.find(x => new RegExp(`^Dạng ${n}[:.]`).test(x)); if (!h) err.push(`${at}: ${c} không có "Dạng ${n}"`); else links.push({ lid: ch.lesson_id, id: slug(h.replace(/[*`$]/g, '')), t: h.replace(/^Dạng \d+[:.]\s*/, '') }) }
+        if (!ns.length && ch.lesson_id) links.push({ lid: ch.lesson_id, id: '', t: ch.title })
+      }
+      const qids = [...set].map(i => pre + i), seen = new Set(qids.flatMap(i => [...(of.get(i) || [])]))
+      return { name, desc, cids, links, qids, exams: seen.size, past: qids.filter(i => of.has(i)).length }
+    })
+    forms.sort((a, b) => b.exams - a.exams || b.past - a.past || b.qids.length - a.qids.length)
+    out[sid] = { exams: all.size, forms }
+  }
+  return { out, err }
+}

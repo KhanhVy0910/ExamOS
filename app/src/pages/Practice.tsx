@@ -9,17 +9,21 @@ import { useHistory, useMarks, useSetting } from '@/lib/hooks'
 import { createSession } from '@/lib/session'
 import { dateVi, shuffled } from '@/lib/util'
 import { Badge, Button, Card, Chip, Dialog, Dot, Empty, input, Page, Segmented, Select, Toggle } from '@/ui/ui'
-import { Explain, QuestionBody, QuestionMeta, QuestionPreview } from '@/components/QuestionView'
+import { Forms } from '@/components/Forms'
+import { Peek } from '@/components/Peek'
+import { QuestionPreview } from '@/components/QuestionView'
 import type { Question } from '@/lib/types'
 
 export default function Practice() {
   const [sp, setSp] = useSearchParams(), { subjects } = useCore(), sid = subjects.some(s => s.id === sp.get('mon')) ? sp.get('mon')! : (localStorage.getItem('examos-mon') || 'ce')
   useEffect(() => localStorage.setItem('examos-mon', sid), [sid])
+  const kieu = sp.get('kieu') === 'loc' || sp.get('chuong') ? 'loc' : 'dang'
   const open = useLiveQuery(() => db.sessions.where('kind').equals('practice').filter(s => !s.finishedAt).reverse().sortBy('startedAt'), []) || []
   return <Page title="Luyện tập" sub="Chọn phần muốn luyện. Mỗi câu chấm ngay và có giải thích." actions={<Link className="text-sm font-medium text-main hover:underline" to="/on?tab=sai">Câu từng sai</Link>}>
     {open.length > 0 && <Card className="mb-6 divide-y">{open.slice(0, 3).map(s => { const n = Object.keys(s.scores).length; return <div key={s.id} className="flex flex-wrap items-center gap-3 px-5 py-3"><Dot color={subjectColor(s.sids[0])} /><span className="min-w-0 flex-1 truncate"><b className="font-medium">{s.title}</b> <span className="text-soft">đã làm {n}/{s.qids.length}, {dateVi(s.startedAt)}</span></span><Button size="sm" v="ghost" onClick={() => void db.sessions.update(s.id, { finishedAt: Date.now() })}>Kết thúc</Button><Link className="text-sm font-semibold text-main hover:underline" to={`/luyen/s/${s.id}`}>Làm tiếp</Link></div> })}</Card>}
-    <div className="mb-5 flex flex-wrap gap-2">{subjects.map(s => <Chip key={s.id} on={s.id === sid} onClick={() => setSp({ mon: s.id })}><Dot color={subjectColor(s.id)} />{s.short}</Chip>)}</div>
-    <Bank key={sid + (sp.get('chuong') || '')} sid={sid} cid={sp.get('chuong')} />
+    <div className="mb-5 flex flex-wrap gap-2">{subjects.map(s => <Chip key={s.id} on={s.id === sid} onClick={() => setSp(kieu === 'loc' ? { mon: s.id, kieu } : { mon: s.id })}><Dot color={subjectColor(s.id)} />{s.short}</Chip>)}</div>
+    <div className="mb-6"><Segmented label="Cách luyện" value={kieu} onChange={k => setSp(k === 'loc' ? { mon: sid, kieu: k } : { mon: sid })} items={[{ k: 'dang', t: 'Theo dạng hay thi' }, { k: 'loc', t: 'Tự lọc câu' }]} /></div>
+    {kieu === 'dang' ? <Forms key={sid} sid={sid} /> : <Bank key={sid + (sp.get('chuong') || '')} sid={sid} cid={sp.get('chuong')} />}
   </Page>
 }
 function Bank({ sid, cid }: { sid: string; cid: string | null }) {
@@ -54,8 +58,4 @@ function Bank({ sid, cid }: { sid: string; cid: string | null }) {
     </div>
     <Dialog open={!!view} onOpenChange={o => !o && setView(null)} title="Xem câu hỏi" wide>{view && <Peek key={view.id} q={view} />}</Dialog>
   </div>
-}
-function Peek({ q }: { q: Question }) {
-  const [on, set] = useState(false)
-  return <div className="grid gap-5"><QuestionMeta q={q} reveal={on} /><QuestionBody q={q} value={undefined} onChange={() => {}} reveal={on} disabled />{on ? <Explain q={q} /> : <Button v="main" onClick={() => set(true)} className="justify-self-start">Xem đáp án</Button>}</div>
 }
