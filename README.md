@@ -15,10 +15,10 @@ Web ôn thi cuối kỳ chạy trên máy tính của bạn: bài học, luyện
 Bỏ qua bước này nếu máy đã có thư mục ExamOS.
 
 ```bash
-git clone https://github.com/KhanhVy0910/ExamOS.git
+git clone --single-branch https://github.com/KhanhVy0910/ExamOS.git
 ```
 
-Nhánh `main` chỉ chứa phần cần để chạy web. Tài liệu gốc, dữ liệu trung gian và bộ kiểm thử nằm ở nhánh `knowledge-base-data`.
+`--single-branch` để chỉ tải nhánh `main`, là nhánh chứa đúng phần cần để chạy web. Tài liệu gốc, dữ liệu trung gian và bộ kiểm thử nằm ở nhánh `knowledge-base-data`.
 
 ### 3. Mở ứng dụng
 
