@@ -8002,5 +8002,90 @@
   "origin": "claude",
   "conflict_with_source": false,
   "answer_added": false
+ },
+ "ce-quiz-20251:9.2": {
+  "answer": [
+   "C"
+  ],
+  "why_correct": "Truyền quá nhanh, tức $R>2B$, thì các bản dịch của phổ không lấp kín trục tần số, không thể thỏa mãn tiêu chuẩn Nyquist, nên ký hiệu lân cận chồng lên nhau tại thời điểm lấy mẫu.",
+  "why_wrong": {
+   "A": "Lọc phù hợp với kênh chính là cách để tránh ISI. Bản in trong bài giảng ghi \"không phù hợp\" nên ở bản đó A mới đúng, cần đọc kỹ chữ \"không\".",
+   "B": "Tần số sóng mang cao hay thấp chỉ dịch phổ, không tạo ISI.",
+   "D": "Biên độ chỉ nhân cùng một hệ số lên mọi mẫu, tỉ lệ ISI không đổi."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     168,
+     169,
+     170
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     176,
+     177
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-20251:9.3": {
+  "answer": [
+   "A"
+  ],
+  "why_correct": "RRC đặc trưng bởi hệ số $\\frac{4\\alpha}{\\pi\\sqrt T}$, mẫu số $1-(4\\alpha t/T)^2$ và số hạng sin nhân với $\\frac T{4\\alpha t}$; chỉ A có dạng này.",
+  "why_wrong": {
+   "B": "Là bộ lọc raised cosine, tức tích của RRC phát và RRC thu trong miền tần số.",
+   "C": "Mẫu số phải chứa $4\\alpha t/T$, không phải $2\\alpha t/T$.",
+   "D": "Chỉ là hàm sinc có băng thông rộng hơn, không có số hạng cosin của vùng chuyển tiếp."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     181
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
+ },
+ "ce-quiz-20251:11.13": {
+  "answer": [
+   "A",
+   "C"
+  ],
+  "why_correct": "Cả bốn điểm đều có $E_s=\\alpha_1^2+\\beta_1^2$, nên A đúng. Đặt $p_1=\\frac12\\mathrm{erfc}\\sqrt{\\alpha_1^2/N_0}$ và $p_2=\\frac12\\mathrm{erfc}\\sqrt{\\beta_1^2/N_0}$ là xác suất lỗi trên từng trục. Công thức chính xác là $P_s=p_1+p_2-p_1p_2$. Khi nhiễu nhỏ, $p_1p_2$ không đáng kể nên $P_s\\approx p_1+p_2$, chính là C. Không phương án nào ghi đủ ba số hạng, nên C là lựa chọn hợp lý nhất.",
+  "why_wrong": {
+   "B": "Hệ số $\\frac12$ thừa: đây là năng lượng mỗi bit $E_b$.",
+   "D": "Thiếu số hạng $p_2=\\frac12\\mathrm{erfc}\\sqrt{\\beta_1^2/N_0}$, nên bỏ sót lỗi trên trục $b_2$."
+  },
+  "lecture_refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     79
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     249,
+     250
+    ]
+   }
+  ],
+  "ref_note": null,
+  "origin": "claude",
+  "conflict_with_source": false,
+  "answer_added": false
  }
 }

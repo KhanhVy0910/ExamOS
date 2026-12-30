@@ -120,7 +120,7 @@
   "summary": "Phổ của xung chữ nhật kéo dài vô hạn, mà kênh giới hạn băng thông. Cắt phổ làm xung **trải rộng** trong miền thời gian, chồng lên các ký hiệu kế cận.",
   "lesson_id": "lesson-ce-ch09",
   "diagrams": [],
-  "question_count": 43,
+  "question_count": 45,
   "concept_count": 6,
   "formula_count": 6,
   "flashcard_count": 17
@@ -148,7 +148,7 @@
   "summary": "- $s_{1,2}(t)=\\alpha p(t)\\cos(2\\pi f_0t)$ và $\\alpha p(t)\\cos(2\\pi f_0t-\\pi)$: hai pha lệch $\\pi$, tương đương 2-ASK đối cực (tr. 226, 235).",
   "lesson_id": "lesson-ce-ch11",
   "diagrams": [],
-  "question_count": 42,
+  "question_count": 43,
   "concept_count": 7,
   "formula_count": 6,
   "flashcard_count": 18

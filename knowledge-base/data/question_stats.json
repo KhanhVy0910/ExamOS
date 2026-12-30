@@ -542,11 +542,11 @@
  {
   "subject_id": "ce",
   "chapter_id": "ce-ch09",
-  "question_count": 43,
+  "question_count": 45,
   "in_past_exams": 18,
   "by_type": {
    "short_answer": 10,
-   "mcq": 29,
+   "mcq": 31,
    "essay": 1,
    "multi_select": 3
   },
@@ -557,14 +557,14 @@
    },
    {
     "topic": "Nhiễu liên ký hiệu",
-    "count": 7
-   },
-   {
-    "topic": "Bộ lọc raised cosine",
-    "count": 5
+    "count": 8
    },
    {
     "topic": "Bộ lọc root raised cosine",
+    "count": 6
+   },
+   {
+    "topic": "Bộ lọc raised cosine",
     "count": 5
    },
    {
@@ -741,12 +741,12 @@
  {
   "subject_id": "ce",
   "chapter_id": "ce-ch11",
-  "question_count": 42,
+  "question_count": 43,
   "in_past_exams": 17,
   "by_type": {
    "short_answer": 12,
    "mcq": 26,
-   "multi_select": 4
+   "multi_select": 5
   },
   "topics": [
    {
@@ -758,11 +758,11 @@
     "count": 4
    },
    {
-    "topic": "Điều chế m-PSK",
-    "count": 3
+    "topic": "Xác suất lỗi 4-PSK",
+    "count": 4
    },
    {
-    "topic": "Xác suất lỗi 4-PSK",
+    "topic": "Điều chế m-PSK",
     "count": 3
    },
    {

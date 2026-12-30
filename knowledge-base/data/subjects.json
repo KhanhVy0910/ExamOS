@@ -5,18 +5,18 @@
   "slug": "communication-engineering",
   "name": "Nhập môn kỹ thuật truyền thông",
   "short_name": "Kỹ thuật truyền thông",
-  "description": "12 chương lý thuyết, 504 câu hỏi từ 24 tài liệu; mọi câu trắc nghiệm có giải thích.",
+  "description": "12 chương lý thuyết, 507 câu hỏi từ 25 tài liệu; mọi câu trắc nghiệm có giải thích.",
   "kind": "course",
-  "source_file_count": 24,
+  "source_file_count": 25,
   "data_origin": "claude-knowledge",
   "chapter_count": 12,
   "lesson_count": 12,
-  "question_count": 504,
+  "question_count": 507,
   "concept_count": 79,
   "formula_count": 58,
   "flashcard_count": 187,
-  "exam_count": 23,
-  "answered_question_count": 470
+  "exam_count": 24,
+  "answered_question_count": 473
  },
  {
   "id": "cn",

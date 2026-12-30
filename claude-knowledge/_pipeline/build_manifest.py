@@ -7,7 +7,7 @@ def nfc(s): return unicodedata.normalize('NFC',s)
 R=[
 ('ce','(bổ sung) BT_KTTT','bt02b','exercise-slides'),('ce','(updated)_BT','bt02','exercise-slides'),('ce','BT01_','bt01','exercise-slides'),('ce','BT03_','bt03','exercise-slides'),('ce','BT04_','bt04','exercise-slides'),('ce','BT05_','bt05','exercise-slides'),
 ('ce','truyền thông - ôn tập','ontap','question-bank'),('ce','Exercise_Chap1','ex-ch1-3','exercise'),('ce','IT4593_Ngan_hang','bank-md','question-bank'),
-('ce','Quiz 4 _','quiz-c4','mooc-quiz'),('ce','Quiz C2','quiz-c2','mooc-quiz'),('ce','Quiz C7','quiz-c7','mooc-quiz'),('ce','Quiz _ Quiz','quiz-c5','mooc-quiz'),('ce','Quiz-1-_','quiz-c1','mooc-quiz'),('ce','Quiz_w3','quiz-c3','mooc-quiz'),
+('ce','Quiz 4 _','quiz-c4','mooc-quiz'),('ce','Quiz C2','quiz-c2','mooc-quiz'),('ce','Quiz C7','quiz-c7','mooc-quiz'),('ce','Quiz _ Quiz','quiz-c5','mooc-quiz'),('ce','Quiz-1-_','quiz-c1','mooc-quiz'),('ce','Quiz_w3','quiz-c3','mooc-quiz'),('ce','quiz-kì-20251','quiz-20251','mooc-quiz'),
 ('ce','LectureNotes','lec','lecture-notes'),('ce','chữa đề các kì','exam-chua-de','scan-exam'),
 *[('ce',f'cuối kì {y}',f'exam-ck{y}','scan-exam') for y in(20211,20221,20231,20232,20241)],('ce','giữa kì 20221','exam-gk20221','scan-exam'),('ce','giữa kì 20231','exam-gk20231','scan-exam'),
 *[('cn',f'Quiz {n}{s}',f'quiz-{n:02d}','mooc-quiz') for n in range(1,13) for s in('_',' -') if n!=8],('cn','Quiz _ Quiz 8','quiz-08','mooc-quiz'),

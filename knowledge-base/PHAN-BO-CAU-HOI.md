@@ -14,9 +14,9 @@ Sinh tự động bởi `claude-knowledge/_pipeline/merge_kb.py`. "Trong đề t
 | Chương 6: Kiến trúc bộ thu | 38 | 9 | Bộ lọc phối hợp (19); Bộ thu tương quan (4); Tích chập (3) |
 | Chương 7: Hiệu năng của hệ thống truyền thông | 30 | 8 | Hiệu năng bộ thu (10); Hiệu suất sử dụng phổ (3); Xác suất lỗi (2) |
 | Chương 8: Mật độ phổ công suất của tín hiệu | 20 | 2 | Mật độ phổ công suất (7); Xác suất lỗi tiệm cận (4); Gán nhãn Gray (3) |
-| Chương 9: Nhiễu liên ký hiệu | 43 | 18 | Tiêu chuẩn Nyquist (9); Nhiễu liên ký hiệu (7); Bộ lọc raised cosine (5) |
+| Chương 9: Nhiễu liên ký hiệu | 45 | 18 | Tiêu chuẩn Nyquist (9); Nhiễu liên ký hiệu (8); Bộ lọc root raised cosine (6) |
 | Chương 10: Điều chế biên độ xung | 77 | 47 | Biểu đồ mắt (10); Điều chế ASK (7); Điều chế m-PAM (7) |
-| Chương 11: Điều chế khóa dịch pha | 42 | 17 | Điều chế 2-PSK (8); Xác suất lỗi m-PSK (4); Điều chế m-PSK (3) |
+| Chương 11: Điều chế khóa dịch pha | 43 | 17 | Điều chế 2-PSK (8); Xác suất lỗi m-PSK (4); Xác suất lỗi 4-PSK (4) |
 | Chương 12: Thực hành mô phỏng | 12 | 0 | Mô phỏng Monte-Carlo và nhiễu Gauss (1); Phân phối xác suất và mã đường truyền (1); Mô phỏng 2-ASK (1) |
 
 ## Mạng máy tính

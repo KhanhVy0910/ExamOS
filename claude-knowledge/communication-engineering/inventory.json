@@ -209,6 +209,20 @@
   ]
  },
  {
+  "id": "ce-quiz-20251",
+  "kind": "mooc-quiz",
+  "source": "input-materials/communication-engineering/past-exams/Kỹ-thuật-truyền-thông-quiz-kì-20251.pdf",
+  "status": "PROCESSED",
+  "pages": 55,
+  "unprocessed": [],
+  "questions": 158,
+  "note": "",
+  "outputs": [
+   "sources/ce-quiz-20251.md",
+   "questions/ce-quiz-20251.json"
+  ]
+ },
+ {
   "id": "ce-lec",
   "kind": "lecture-notes",
   "source": "input-materials/communication-engineering/lectures/IT4593_LectureNotes_Nhap_mon_ky_thuat_truyen_thong (2).pdf",

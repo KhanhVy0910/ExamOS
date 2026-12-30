@@ -1,0 +1,1226 @@
+{
+ "doc": "ce-quiz-20251",
+ "source": "communication-engineering/past-exams/Kỹ-thuật-truyền-thông-quiz-kì-20251.pdf",
+ "questions": [
+  {
+   "id": "ce-quiz-20251:9.2",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Nhiễu liên ký hiệu",
+   "type": "single",
+   "stem": "Trong các phát biểu dưới đây, đâu có thể là nguyên nhân khiến xảy ra hiện tượng nhiễu liên ký hiệu (ISI)?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Do lọc tín hiệu phù hợp kênh truyền."
+    },
+    {
+     "key": "B",
+     "text": "Do tần số quá cao."
+    },
+    {
+     "key": "C",
+     "text": "Do tốc độ truyền dữ liệu quá nhanh."
+    },
+    {
+     "key": "D",
+     "text": "Do biên độ tín hiệu truyền đi quá lớn."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-20251",
+     "pages": [
+      43
+     ],
+     "no": "9.2"
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "ce-quiz-20251:9.3",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Bộ lọc root raised cosine",
+   "type": "single",
+   "stem": "Đâu là hàm đáp ứng xung của bộ lọc root raised cosine với hệ số roll–off là $\\alpha$?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$h(t)=\\dfrac{4\\alpha}{\\pi\\sqrt T}\\cdot\\dfrac{\\cos((1+\\alpha)\\pi t/T)+\\frac T{4\\alpha t}\\sin((1-\\alpha)\\pi t/T)}{1-\\left(\\frac{4\\alpha t}T\\right)^2}$"
+    },
+    {
+     "key": "B",
+     "text": "$h(t)=\\dfrac{\\sin(\\pi t/T)}{\\pi t/T}\\cdot\\dfrac{\\cos(\\alpha\\pi t/T)}{1-(2\\alpha t/T)^2}$"
+    },
+    {
+     "key": "C",
+     "text": "$h(t)=\\dfrac{\\sin((1-\\alpha)\\pi t/T)+2\\alpha\\frac tT\\cos((1+\\alpha)\\pi t/T)}{\\pi t/T\\,[1-(2\\alpha t/T)^2]}$"
+    },
+    {
+     "key": "D",
+     "text": "$h(t)=\\dfrac{\\sin((1+\\alpha)\\pi t/T)}{\\pi t/T}$"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-20251",
+     "pages": [
+      43
+     ],
+     "no": "9.3"
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "ce-quiz-20251:11.13",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "Xác suất lỗi 4-PSK",
+   "type": "multiple",
+   "stem": "Cho chòm sao điều chế 4-PSK với $s_1=\\alpha_1b_1(t)+\\beta_1b_2(t)$, $s_2=-\\alpha_1b_1(t)+\\beta_1b_2(t)$, $s_3=-\\alpha_1b_1(t)-\\beta_1b_2(t)$, $s_4=\\alpha_1b_1(t)-\\beta_1b_2(t)$, với nhiễu $n_{b_1}(t)\\sim\\mathcal N(0,\\frac{N_0}2)$, $n_{b_2}(t)\\sim\\mathcal N(0,\\frac{N_0}2)$. Kết luận nào sau đây là ĐÚNG?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Năng lượng ký hiệu của hệ thống là $E_s=\\alpha_1^2+\\beta_1^2$."
+    },
+    {
+     "key": "B",
+     "text": "Năng lượng ký hiệu của hệ thống là $E_s=\\frac{\\alpha_1^2+\\beta_1^2}2$."
+    },
+    {
+     "key": "C",
+     "text": "Xác suất lỗi ký hiệu của hệ thống là $P_s(e)=\\frac12\\mathrm{erfc}\\left(\\sqrt{\\frac{\\alpha_1^2}{N_0}}\\right)+\\frac12\\mathrm{erfc}\\left(\\sqrt{\\frac{\\beta_1^2}{N_0}}\\right)$."
+    },
+    {
+     "key": "D",
+     "text": "$P_s(e)=\\frac12\\mathrm{erfc}\\left(\\sqrt{\\frac{\\alpha_1^2}{N_0}}\\right)-\\frac14\\mathrm{erfc}\\left(\\sqrt{\\frac{\\alpha_1^2}{N_0}}\\right)\\,\\mathrm{erfc}\\left(\\sqrt{\\frac{\\beta_1^2}{N_0}}\\right)$."
+    }
+   ],
+   "answer": [
+    "A",
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-20251",
+     "pages": [
+      55
+     ],
+     "no": "11.13"
+    }
+   ],
+   "images": []
+  }
+ ],
+ "shared_question_refs": [
+  {
+   "id": "ce-quiz-c1:01",
+   "no": "1.1",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "id": "ce-quiz-c1:02",
+   "no": "1.2",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "id": "ce-quiz-c1:03",
+   "no": "1.3",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "id": "ce-quiz-c1:04",
+   "no": "1.4",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "id": "ce-quiz-c1:05",
+   "no": "1.5",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "id": "ce-quiz-c1:06",
+   "no": "1.6",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "id": "ce-quiz-c1:07",
+   "no": "1.7",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "id": "ce-quiz-c1:08",
+   "no": "1.8",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "id": "ce-quiz-c1:09",
+   "no": "1.9",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "id": "ce-quiz-c1:10",
+   "no": "1.10",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "id": "ce-quiz-c1:11",
+   "no": "1.11",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "id": "ce-quiz-c1:12",
+   "no": "1.12",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "id": "ce-quiz-c1:13",
+   "no": "1.13",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "id": "ce-quiz-c1:14",
+   "no": "1.14",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "id": "ce-quiz-c1:15",
+   "no": "1.15",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "id": "ce-quiz-c1:16",
+   "no": "1.16",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "id": "ce-quiz-c1:17",
+   "no": "1.17",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "id": "ce-quiz-c1:18",
+   "no": "1.18",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "id": "ce-quiz-c2:01",
+   "no": "2.1",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "id": "ce-quiz-c2:02",
+   "no": "2.2",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "id": "ce-quiz-c2:03",
+   "no": "2.3",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "id": "ce-quiz-c2:04",
+   "no": "2.4",
+   "pages": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "ce-quiz-c2:05",
+   "no": "2.5",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "id": "ce-quiz-c2:06",
+   "no": "2.6",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "id": "ce-quiz-c2:07",
+   "no": "2.7",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "id": "ce-quiz-c2:08",
+   "no": "2.8",
+   "pages": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "ce-quiz-c2:09",
+   "no": "2.9",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "id": "ce-quiz-c2:10",
+   "no": "2.10",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "id": "ce-quiz-c2:11",
+   "no": "2.11",
+   "pages": [
+    8,
+    9
+   ]
+  },
+  {
+   "id": "ce-quiz-c2:12",
+   "no": "2.12",
+   "pages": [
+    9
+   ]
+  },
+  {
+   "id": "ce-quiz-c2:13",
+   "no": "2.13",
+   "pages": [
+    9
+   ]
+  },
+  {
+   "id": "ce-quiz-c2:14",
+   "no": "2.14",
+   "pages": [
+    9
+   ]
+  },
+  {
+   "id": "ce-quiz-c2:15",
+   "no": "2.15",
+   "pages": [
+    10
+   ]
+  },
+  {
+   "id": "ce-quiz-c2:16",
+   "no": "2.16",
+   "pages": [
+    10
+   ]
+  },
+  {
+   "id": "ce-quiz-c2:17",
+   "no": "2.17",
+   "pages": [
+    10
+   ]
+  },
+  {
+   "id": "ce-quiz-c2:18",
+   "no": "2.18",
+   "pages": [
+    10
+   ]
+  },
+  {
+   "id": "ce-quiz-c3:01",
+   "no": "3.1",
+   "pages": [
+    11
+   ]
+  },
+  {
+   "id": "ce-quiz-c3:02",
+   "no": "3.2",
+   "pages": [
+    11
+   ]
+  },
+  {
+   "id": "ce-quiz-c3:03",
+   "no": "3.3",
+   "pages": [
+    11
+   ]
+  },
+  {
+   "id": "ce-quiz-c3:04",
+   "no": "3.4",
+   "pages": [
+    12
+   ]
+  },
+  {
+   "id": "ce-quiz-c3:05",
+   "no": "3.5",
+   "pages": [
+    12
+   ]
+  },
+  {
+   "id": "ce-quiz-c3:06",
+   "no": "3.6",
+   "pages": [
+    12
+   ]
+  },
+  {
+   "id": "ce-quiz-c3:07",
+   "no": "3.7",
+   "pages": [
+    12,
+    13
+   ]
+  },
+  {
+   "id": "ce-quiz-c3:08",
+   "no": "3.8",
+   "pages": [
+    13
+   ]
+  },
+  {
+   "id": "ce-quiz-c3:09",
+   "no": "3.9",
+   "pages": [
+    13
+   ]
+  },
+  {
+   "id": "ce-quiz-c3:10",
+   "no": "3.10",
+   "pages": [
+    13
+   ]
+  },
+  {
+   "id": "ce-quiz-c3:11",
+   "no": "3.11",
+   "pages": [
+    13,
+    14
+   ]
+  },
+  {
+   "id": "ce-quiz-c3:12",
+   "no": "3.12",
+   "pages": [
+    14
+   ]
+  },
+  {
+   "id": "ce-quiz-c3:13",
+   "no": "3.13",
+   "pages": [
+    14
+   ]
+  },
+  {
+   "id": "ce-quiz-c3:14",
+   "no": "3.14",
+   "pages": [
+    14,
+    15
+   ]
+  },
+  {
+   "id": "ce-quiz-c3:15",
+   "no": "3.15",
+   "pages": [
+    15
+   ]
+  },
+  {
+   "id": "ce-quiz-c3:16",
+   "no": "3.16",
+   "pages": [
+    15
+   ]
+  },
+  {
+   "id": "ce-quiz-c4:01",
+   "no": "4.1",
+   "pages": [
+    16
+   ]
+  },
+  {
+   "id": "ce-quiz-c4:02",
+   "no": "4.2",
+   "pages": [
+    16
+   ]
+  },
+  {
+   "id": "ce-quiz-c4:03",
+   "no": "4.3",
+   "pages": [
+    16
+   ]
+  },
+  {
+   "id": "ce-quiz-c4:04",
+   "no": "4.4",
+   "pages": [
+    17
+   ]
+  },
+  {
+   "id": "ce-quiz-c4:05",
+   "no": "4.5",
+   "pages": [
+    17
+   ]
+  },
+  {
+   "id": "ce-quiz-c4:06",
+   "no": "4.6",
+   "pages": [
+    17
+   ]
+  },
+  {
+   "id": "ce-quiz-c4:07",
+   "no": "4.7",
+   "pages": [
+    18
+   ]
+  },
+  {
+   "id": "ce-quiz-c4:08",
+   "no": "4.8",
+   "pages": [
+    18
+   ]
+  },
+  {
+   "id": "ce-quiz-c4:09",
+   "no": "4.9",
+   "pages": [
+    18
+   ]
+  },
+  {
+   "id": "ce-quiz-c4:10",
+   "no": "4.10",
+   "pages": [
+    18
+   ]
+  },
+  {
+   "id": "ce-quiz-c4:11",
+   "no": "4.11",
+   "pages": [
+    19
+   ]
+  },
+  {
+   "id": "ce-quiz-c4:12",
+   "no": "4.12",
+   "pages": [
+    19
+   ]
+  },
+  {
+   "id": "ce-quiz-c4:13",
+   "no": "4.13",
+   "pages": [
+    19
+   ]
+  },
+  {
+   "id": "ce-quiz-c4:14",
+   "no": "4.14",
+   "pages": [
+    19
+   ]
+  },
+  {
+   "id": "ce-quiz-c4:15",
+   "no": "4.15",
+   "pages": [
+    20
+   ]
+  },
+  {
+   "id": "ce-quiz-c4:16",
+   "no": "4.16",
+   "pages": [
+    20
+   ]
+  },
+  {
+   "id": "ce-quiz-c5:01",
+   "no": "5.1",
+   "pages": [
+    26
+   ]
+  },
+  {
+   "id": "ce-quiz-c5:02",
+   "no": "5.2",
+   "pages": [
+    26
+   ]
+  },
+  {
+   "id": "ce-quiz-c5:03",
+   "no": "5.3",
+   "pages": [
+    26,
+    27
+   ]
+  },
+  {
+   "id": "ce-quiz-c5:04",
+   "no": "5.4",
+   "pages": [
+    27
+   ]
+  },
+  {
+   "id": "ce-quiz-c5:05",
+   "no": "5.5",
+   "pages": [
+    27
+   ]
+  },
+  {
+   "id": "ce-quiz-c5:06",
+   "no": "5.6",
+   "pages": [
+    27
+   ]
+  },
+  {
+   "id": "ce-quiz-c5:07",
+   "no": "5.7",
+   "pages": [
+    27,
+    28
+   ]
+  },
+  {
+   "id": "ce-quiz-c5:08",
+   "no": "5.8",
+   "pages": [
+    28
+   ]
+  },
+  {
+   "id": "ce-quiz-c5:09",
+   "no": "5.9",
+   "pages": [
+    28
+   ]
+  },
+  {
+   "id": "ce-quiz-c5:10",
+   "no": "5.10",
+   "pages": [
+    28,
+    29
+   ]
+  },
+  {
+   "id": "ce-quiz-c5:11",
+   "no": "5.11",
+   "pages": [
+    29
+   ]
+  },
+  {
+   "id": "ce-quiz-c5:12",
+   "no": "5.12",
+   "pages": [
+    29
+   ]
+  },
+  {
+   "id": "ce-quiz-c7:01",
+   "no": "7.1",
+   "pages": [
+    35
+   ]
+  },
+  {
+   "id": "ce-quiz-c7:02",
+   "no": "7.2",
+   "pages": [
+    35
+   ]
+  },
+  {
+   "id": "ce-quiz-c7:03",
+   "no": "7.3",
+   "pages": [
+    35
+   ]
+  },
+  {
+   "id": "ce-quiz-c7:04",
+   "no": "7.4",
+   "pages": [
+    36
+   ]
+  },
+  {
+   "id": "ce-quiz-c7:05",
+   "no": "7.5",
+   "pages": [
+    36
+   ]
+  },
+  {
+   "id": "ce-quiz-c7:06",
+   "no": "7.6",
+   "pages": [
+    36
+   ]
+  },
+  {
+   "id": "ce-quiz-c7:07",
+   "no": "7.7",
+   "pages": [
+    37
+   ]
+  },
+  {
+   "id": "ce-quiz-c7:08",
+   "no": "7.8",
+   "pages": [
+    37
+   ]
+  },
+  {
+   "id": "ce-quiz-c7:09",
+   "no": "7.9",
+   "pages": [
+    37
+   ]
+  },
+  {
+   "id": "ce-quiz-c7:10",
+   "no": "7.10",
+   "pages": [
+    38
+   ]
+  },
+  {
+   "id": "ce-lec:6.1",
+   "no": "6.1",
+   "pages": [
+    30
+   ]
+  },
+  {
+   "id": "ce-lec:6.2",
+   "no": "6.2",
+   "pages": [
+    30
+   ]
+  },
+  {
+   "id": "ce-lec:6.3",
+   "no": "6.3",
+   "pages": [
+    30
+   ]
+  },
+  {
+   "id": "ce-lec:6.4",
+   "no": "6.4",
+   "pages": [
+    31
+   ]
+  },
+  {
+   "id": "ce-lec:6.5",
+   "no": "6.5",
+   "pages": [
+    31
+   ]
+  },
+  {
+   "id": "ce-lec:6.6",
+   "no": "6.6",
+   "pages": [
+    31
+   ]
+  },
+  {
+   "id": "ce-lec:6.7",
+   "no": "6.7",
+   "pages": [
+    32
+   ]
+  },
+  {
+   "id": "ce-lec:6.8",
+   "no": "6.8",
+   "pages": [
+    32
+   ]
+  },
+  {
+   "id": "ce-lec:6.9",
+   "no": "6.9",
+   "pages": [
+    32
+   ]
+  },
+  {
+   "id": "ce-lec:6.10",
+   "no": "6.10",
+   "pages": [
+    33
+   ]
+  },
+  {
+   "id": "ce-lec:6.11",
+   "no": "6.11",
+   "pages": [
+    33
+   ]
+  },
+  {
+   "id": "ce-lec:6.12",
+   "no": "6.12",
+   "pages": [
+    33
+   ]
+  },
+  {
+   "id": "ce-lec:6.13",
+   "no": "6.13",
+   "pages": [
+    33
+   ]
+  },
+  {
+   "id": "ce-lec:6.14",
+   "no": "6.14",
+   "pages": [
+    34
+   ]
+  },
+  {
+   "id": "ce-lec:6.15",
+   "no": "6.15",
+   "pages": [
+    34
+   ]
+  },
+  {
+   "id": "ce-lec:8.1",
+   "no": "8.1",
+   "pages": [
+    39
+   ]
+  },
+  {
+   "id": "ce-lec:8.2",
+   "no": "8.2",
+   "pages": [
+    39
+   ]
+  },
+  {
+   "id": "ce-lec:8.3",
+   "no": "8.3",
+   "pages": [
+    39
+   ]
+  },
+  {
+   "id": "ce-lec:8.4",
+   "no": "8.4",
+   "pages": [
+    40
+   ]
+  },
+  {
+   "id": "ce-lec:8.5",
+   "no": "8.5",
+   "pages": [
+    40
+   ]
+  },
+  {
+   "id": "ce-lec:8.6",
+   "no": "8.6",
+   "pages": [
+    40
+   ]
+  },
+  {
+   "id": "ce-lec:8.7",
+   "no": "8.7",
+   "pages": [
+    41
+   ]
+  },
+  {
+   "id": "ce-lec:8.8",
+   "no": "8.8",
+   "pages": [
+    41
+   ]
+  },
+  {
+   "id": "ce-lec:8.9",
+   "no": "8.9",
+   "pages": [
+    41
+   ]
+  },
+  {
+   "id": "ce-lec:8.10",
+   "no": "8.10",
+   "pages": [
+    42
+   ]
+  },
+  {
+   "id": "ce-lec:8.11",
+   "no": "8.11",
+   "pages": [
+    42
+   ]
+  },
+  {
+   "id": "ce-lec:9.1",
+   "no": "9.1",
+   "pages": [
+    43
+   ]
+  },
+  {
+   "id": "ce-lec:9.4",
+   "no": "9.4",
+   "pages": [
+    44
+   ]
+  },
+  {
+   "id": "ce-lec:9.5",
+   "no": "9.5",
+   "pages": [
+    44
+   ]
+  },
+  {
+   "id": "ce-lec:9.6",
+   "no": "9.6",
+   "pages": [
+    44
+   ]
+  },
+  {
+   "id": "ce-lec:9.7",
+   "no": "9.7",
+   "pages": [
+    44
+   ]
+  },
+  {
+   "id": "ce-lec:9.8",
+   "no": "9.8",
+   "pages": [
+    45
+   ]
+  },
+  {
+   "id": "ce-lec:9.9",
+   "no": "9.9",
+   "pages": [
+    45
+   ]
+  },
+  {
+   "id": "ce-lec:9.10",
+   "no": "9.10",
+   "pages": [
+    45
+   ]
+  },
+  {
+   "id": "ce-lec:9.11",
+   "no": "9.11",
+   "pages": [
+    45
+   ]
+  },
+  {
+   "id": "ce-lec:9.12",
+   "no": "9.12",
+   "pages": [
+    46
+   ]
+  },
+  {
+   "id": "ce-lec:9.13",
+   "no": "9.13",
+   "pages": [
+    46
+   ]
+  },
+  {
+   "id": "ce-lec:9.14",
+   "no": "9.14",
+   "pages": [
+    46
+   ]
+  },
+  {
+   "id": "ce-lec:10.1",
+   "no": "10.1",
+   "pages": [
+    47
+   ]
+  },
+  {
+   "id": "ce-lec:10.2",
+   "no": "10.2",
+   "pages": [
+    47
+   ]
+  },
+  {
+   "id": "ce-lec:10.3",
+   "no": "10.3",
+   "pages": [
+    47
+   ]
+  },
+  {
+   "id": "ce-lec:10.4",
+   "no": "10.4",
+   "pages": [
+    48
+   ]
+  },
+  {
+   "id": "ce-lec:10.5",
+   "no": "10.5",
+   "pages": [
+    48
+   ]
+  },
+  {
+   "id": "ce-lec:10.6",
+   "no": "10.6",
+   "pages": [
+    48
+   ]
+  },
+  {
+   "id": "ce-lec:10.7",
+   "no": "10.7",
+   "pages": [
+    48
+   ]
+  },
+  {
+   "id": "ce-lec:10.8",
+   "no": "10.8",
+   "pages": [
+    49
+   ]
+  },
+  {
+   "id": "ce-lec:10.9",
+   "no": "10.9",
+   "pages": [
+    49
+   ]
+  },
+  {
+   "id": "ce-lec:10.10",
+   "no": "10.10",
+   "pages": [
+    49
+   ]
+  },
+  {
+   "id": "ce-lec:10.11",
+   "no": "10.11",
+   "pages": [
+    49
+   ]
+  },
+  {
+   "id": "ce-lec:10.12",
+   "no": "10.12",
+   "pages": [
+    50
+   ]
+  },
+  {
+   "id": "ce-lec:10.13",
+   "no": "10.13",
+   "pages": [
+    50
+   ]
+  },
+  {
+   "id": "ce-lec:10.14",
+   "no": "10.14",
+   "pages": [
+    50
+   ]
+  },
+  {
+   "id": "ce-lec:10.15",
+   "no": "10.15",
+   "pages": [
+    50
+   ]
+  },
+  {
+   "id": "ce-lec:11.1",
+   "no": "11.1",
+   "pages": [
+    52
+   ]
+  },
+  {
+   "id": "ce-lec:11.2",
+   "no": "11.2",
+   "pages": [
+    52
+   ]
+  },
+  {
+   "id": "ce-lec:11.3",
+   "no": "11.3",
+   "pages": [
+    52
+   ]
+  },
+  {
+   "id": "ce-lec:11.4",
+   "no": "11.4",
+   "pages": [
+    53
+   ]
+  },
+  {
+   "id": "ce-lec:11.5",
+   "no": "11.5",
+   "pages": [
+    53
+   ]
+  },
+  {
+   "id": "ce-lec:11.6",
+   "no": "11.6",
+   "pages": [
+    53
+   ]
+  },
+  {
+   "id": "ce-lec:11.7",
+   "no": "11.7",
+   "pages": [
+    53
+   ]
+  },
+  {
+   "id": "ce-lec:11.8",
+   "no": "11.8",
+   "pages": [
+    54
+   ]
+  },
+  {
+   "id": "ce-lec:11.9",
+   "no": "11.9",
+   "pages": [
+    54
+   ]
+  },
+  {
+   "id": "ce-lec:11.10",
+   "no": "11.10",
+   "pages": [
+    54
+   ]
+  },
+  {
+   "id": "ce-lec:11.11",
+   "no": "11.11",
+   "pages": [
+    54
+   ]
+  },
+  {
+   "id": "ce-lec:11.12",
+   "no": "11.12",
+   "pages": [
+    55
+   ]
+  }
+ ]
+}

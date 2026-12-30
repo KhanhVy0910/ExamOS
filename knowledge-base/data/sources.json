@@ -195,6 +195,19 @@
   ]
  },
  {
+  "id": "ce-quiz-20251",
+  "subject_id": "ce",
+  "kind": "mooc-quiz",
+  "source_path": "input-materials/communication-engineering/past-exams/Kỹ-thuật-truyền-thông-quiz-kì-20251.pdf",
+  "pages": 55,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/communication-engineering/sources/ce-quiz-20251.md"
+  ]
+ },
+ {
   "id": "ce-lec",
   "subject_id": "ce",
   "kind": "lecture-notes",

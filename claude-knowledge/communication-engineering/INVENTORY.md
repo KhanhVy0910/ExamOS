@@ -1,6 +1,6 @@
 # Kiểm kê: Kỹ thuật truyền thông
 
-24 tài liệu (kể cả tệp trong zip), PROCESSED 24, NOT_PROCESSED 0. Tệp trong thư mục gốc chưa có trong bảng: 0.
+25 tài liệu (kể cả tệp trong zip), PROCESSED 25, NOT_PROCESSED 0. Tệp trong thư mục gốc chưa có trong bảng: 0.
 
 | ID | Trạng thái | Trang | Chưa xử lý | Câu hỏi (kể cả câu dùng chung) | Tệp gốc | Ghi chú |
 |---|---|---|---|---|---|---|
@@ -19,6 +19,7 @@
 | `ce-quiz-c5` | PROCESSED | 4 | — | 12 | exercises/Quiz _ Quiz luyện tập _ Chương trình học của IT4593 _ MOOC daotao.ai.pdf |  |
 | `ce-quiz-c1` | PROCESSED | 6 | — | 18 | exercises/Quiz-1-_-Bài-tập-luyện-tập-Chương-1-_-IT4593-Courseware-_-MOOC-daotao.ai.pdf |  |
 | `ce-quiz-c3` | PROCESSED | 5 | — | 16 | exercises/Quiz_w3.pdf |  |
+| `ce-quiz-20251` | PROCESSED | 55 | — | 158 | past-exams/Kỹ-thuật-truyền-thông-quiz-kì-20251.pdf |  |
 | `ce-lec` | PROCESSED | 286 | — | 247 | lectures/IT4593_LectureNotes_Nhap_mon_ky_thuat_truyen_thong (2).pdf |  |
 | `ce-exam-chua-de` | PROCESSED | 12 | — | 75 | past-exams/Bản sao của Kỹ thuật truyền thông - chữa đề các kì.pdf |  |
 | `ce-exam-ck20211` | PROCESSED | 13 | — | 35 | past-exams/Bản sao của Kỹ thuật truyền thông - cuối kì 20211.pdf |  |

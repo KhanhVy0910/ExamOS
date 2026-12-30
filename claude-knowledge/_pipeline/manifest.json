@@ -120,6 +120,14 @@
   "local": "E:/ExamOS/input-materials/communication-engineering/exercises/Quiz_w3.pdf"
  },
  {
+  "id": "ce-quiz-20251",
+  "subject": "communication-engineering",
+  "kind": "mooc-quiz",
+  "source": "communication-engineering/past-exams/Kỹ-thuật-truyền-thông-quiz-kì-20251.pdf",
+  "md5": "1799610f748eae6eb682922c21ed3a06",
+  "local": "E:/ExamOS/input-materials/communication-engineering/past-exams/Kỹ-thuật-truyền-thông-quiz-kì-20251.pdf"
+ },
+ {
   "id": "ce-lec",
   "subject": "communication-engineering",
   "kind": "lecture-notes",

@@ -64,7 +64,7 @@ câu: bt03-6..10 bt04-5 exam-chua-de-x-mf-shape exam-chua-de-3b6d0f exam-chua-de
 
 ## Xác suất lỗi SER và BER | ch07 1 2 3 4 5, ch08 1 2, ch10 6, ch11 4
 > Thay Eb/N0 vào công thức erfc, lập công thức cho từng chùm, so sánh hai chùm theo dB.
-câu: bt02-12 bt02b-3 bt03-11..15 bt04-1 bt04-2 bt05-3 bt05-9 exam-chua-de-gk2-11 exam-chua-de-gk2-19 exam-gk20231-k2-12 exam-gk20231-k2-20 exam-ck20241-0cd592 exam-ck20241-cedc7d exam-ck20232-8d6652 lec-BT7.2..5 lec-BT10.4 lec-BT11.6 lec-8.6 lec-8.10 lec-8.11 lec-11.8 lec-11.12 lec-11.13 quiz-c7-01 quiz-c7-02 quiz-c7-05 quiz-c7-08..10 ontap-I.19
+câu: bt02-12 bt02b-3 bt03-11..15 bt04-1 bt04-2 bt05-3 bt05-9 exam-chua-de-gk2-11 exam-chua-de-gk2-19 exam-gk20231-k2-12 exam-gk20231-k2-20 exam-ck20241-0cd592 exam-ck20241-cedc7d exam-ck20232-8d6652 lec-BT7.2..5 lec-BT10.4 lec-BT11.6 lec-8.6 lec-8.10 lec-8.11 lec-11.8 lec-11.12 lec-11.13 quiz-20251-11.13 quiz-c7-01 quiz-c7-02 quiz-c7-05 quiz-c7-08..10 ontap-I.19
 
 ## Mật độ phổ công suất | ch08 3 4 5
 > Tính trung bình và phương sai của a[n], suy ra Gs(f) rồi vẽ phổ.
