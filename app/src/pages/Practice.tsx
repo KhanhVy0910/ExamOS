@@ -34,7 +34,7 @@ function Bank({ sid, cid }: { sid: string; cid: string | null }) {
     const ids = (order === 'mix' ? shuffled(list) : list).slice(0, n || list.length).map(q => q.id), c = f.cids.length === 1 ? C.find(c => c.id === f.cids[0]) : null
     nav('/luyen/s/' + await createSession({ kind: 'practice', title: c ? chapterShort(c.title) : subjects.find(s => s.id === sid)!.short, sids: [sid], qids: ids, minutes: null }))
   }
-  return <div className="grid items-start gap-6 lg:grid-cols-[19rem_1fr]">
+  return <div className="grid items-start gap-6 lg:grid-cols-[19rem_minmax(0,1fr)]">
     <Card className="grid gap-5 p-5 lg:sticky lg:top-6 lg:max-h-[calc(100vh-3rem)] lg:overflow-y-auto">
       <h2 className="flex items-center gap-2 font-semibold"><ListFilter className="size-4" />Bộ lọc{JSON.stringify(f) !== JSON.stringify(emptyFilter) && <button className="ml-auto text-sm font-medium text-main hover:underline" onClick={() => set(emptyFilter)}>Xóa lọc</button>}</h2>
       <div><p className="mb-1.5 text-sm font-medium">Tình trạng</p><Select value={f.state} onChange={e => set({ state: e.target.value as Filter['state'] })} aria-label="Tình trạng"><option value="all">Tất cả câu</option><option value="new">Chưa làm</option><option value="wrong">Lần gần nhất làm sai</option><option value="marked">Đã đánh dấu</option></Select></div>

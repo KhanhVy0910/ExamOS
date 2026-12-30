@@ -8,7 +8,7 @@ export default {
     assert.equal((await idb('lessons'))[0].status, 'done')
     const imgs = p.locator('article img'); for (let i = 0; i < Math.min(3, await imgs.count()); i++) { await imgs.nth(i).scrollIntoViewIfNeeded(); await p.waitForFunction(x => x.complete && x.naturalWidth > 0, await imgs.nth(i).elementHandle()) }
   },
-  async 'so-do'({ p, U }) { await p.goto(U + '/hoc/ktpm/lesson-ktpm-00-tong-quan'); await p.locator('article svg[id^=m]').first().waitFor() },
+  async 'so-do'({ p, U }) { await p.goto(U + '/hoc/ktpm/lesson-ktpm-00-tong-quan'); await p.locator('article svg[id^=m]').first().waitFor({ timeout: 25000 }) },
   async 'luyen-tap'({ p, U, assert, idb }) {
     await p.goto(U + '/luyen?mon=is&chuong=is-ch03'); await p.getByRole('button', { name: 'Nhiều đáp án', exact: true }).first().click()
     await p.getByLabel('Số câu', { exact: true }).selectOption('10'); await p.getByRole('button', { name: 'Bắt đầu luyện' }).click()

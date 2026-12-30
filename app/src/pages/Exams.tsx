@@ -28,8 +28,8 @@ function Sets({ sid }: { sid: string }) {
   const { exams, chapters, subjects } = useCore(), qs = useQuestions(sid), by = useMemo(() => new Map(qs.map(q => [q.id, q])), [qs]), [pick, setPick] = useState<ExamSet | null>(null), [mix, setMix] = useState(false)
   const L = exams.filter(e => e.sid === sid), real = L.filter(e => REAL.includes(e.kind) && e.kind !== 'photo_exam').sort((a, b) => (b.term || '').localeCompare(a.term || '') || REAL.indexOf(a.kind) - REAL.indexOf(b.kind)), photo = L.filter(e => e.kind === 'photo_exam'), rest = L.filter(e => !REAL.includes(e.kind) && e.kind !== 'problem_bank')
   const row = (e: ExamSet) => { const q = e.qids.map(i => by.get(i)).filter(x => !!x), a = q.filter(isAuto).length, n = q.filter(x => !isCounted(x)).length; return <button key={e.id} onClick={() => setPick(e)} className="flex w-full items-center gap-4 px-5 py-3.5 text-left transition-colors hover:bg-sunk"><span className="min-w-0 flex-1"><span className="block truncate font-medium">{examTitle(e)}</span><span className="text-sm text-soft">{q.length} câu{a < q.length - n && `, ${q.length - n - a} câu tự chấm`}{n > 0 && `, ${n} câu chưa có đáp án`}</span></span><Badge tone={REAL.includes(e.kind) ? 'main' : 'plain'}>{EXAM_KIND[e.kind] || e.kind}</Badge></button> }
-  return <div className="grid items-start gap-8 lg:grid-cols-[1fr_20rem]">
-    <div className="grid min-w-0 gap-8">
+  return <div className="grid items-start gap-8 lg:grid-cols-[minmax(0,1fr)_20rem]">
+    <div className="grid min-w-0 grid-cols-[minmax(0,1fr)] gap-8">
       {real.length > 0 ? <Section title="Đề thi các kỳ"><Card className="divide-y overflow-hidden">{real.map(row)}</Card></Section> : <Empty icon={Timer} title="Môn này chưa có đề các kỳ">Dùng đề trộn hoặc các bộ bên dưới.</Empty>}
       {rest.length > 0 && <Section title="Bài tập và quiz"><Card className="divide-y overflow-hidden">{rest.map(row)}</Card></Section>}
       {photo.length > 0 && <details><summary className="mb-3 text-lg font-semibold">Đề chụp ảnh ({photo.length} bộ nhỏ)</summary><Card className="divide-y overflow-hidden">{photo.map(row)}</Card></details>}

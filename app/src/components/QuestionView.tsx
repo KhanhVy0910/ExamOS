@@ -71,7 +71,7 @@ export function Explain({ q, value }: { q: Question; value?: Answer }) {
     <Refs refs={q.refs} />{q.refNote && !q.refs.length && <p className="text-sm text-faint">{q.refNote}</p>}{q.seen.length > 0 && <Refs refs={q.seen.slice(0, 4)} label="Xuất hiện trong" />}
   </div>
 }
-export const examTitle = (e: { title: string; kind: string; term: string | null }) => { const t = e.title.replace(/[_-]+/g, ' ').replace(/\s+/g, ' ').trim(); return e.term && ['cuoi_ky', 'giua_ky'].includes(e.kind) ? `${EXAM_KIND[e.kind]} ${e.term}` : t }
+export const examTitle = (e: { title: string; kind: string; term: string | null }) => { const t = e.title.replace(/[_-]+/g, ' ').replace(/\s+/g, ' ').trim(); const p = t.match(/page (\d+) of (\d+)/); return e.term && ['cuoi_ky', 'giua_ky'].includes(e.kind) ? `${EXAM_KIND[e.kind]} ${e.term}${p ? `, trang ${p[1]}/${p[2]}` : ''}` : t }
 /** Hai dòng đầu của đề, vẫn hiện đúng công thức; bỏ bảng và khối mã. */
 export function QuestionPreview({ q }: { q: Question }) {
   const t = q.practice?.title || q.text.split(/\n\||\n?```|\n?\$\$|\n?!\[/)[0].replace(/\s*\n\s*(?:[-*] )?/g, ' ').replace(/^(?:#+|[-*>])\s+/, '').trim() || 'Xem đề trong ảnh hoặc bảng'

@@ -6,6 +6,7 @@ import { gzipSync } from 'node:zlib'
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 const MOUNT = { '/kb/': join(ROOT, '.generated/kb'), '/kb-assets/': join(ROOT, '../knowledge-base/assets'), '/materials/': join(ROOT, '../input-materials') }
 export const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.woff2': 'font/woff2', '.woff': 'font/woff', '.pdf': 'application/pdf', '.ico': 'image/x-icon' }
+const zipped = new Map() // bản nén gần nhất của từng tệp
 export function sendFile(req, res, base, rel, cache = 'no-cache') {
   const p = normalize(join(base, rel)), type = MIME[extname(p).toLowerCase()]
   if (!(p + sep).startsWith(normalize(base) + sep) || !type) { res.statusCode = 404; return res.end() }
@@ -13,7 +14,7 @@ export function sendFile(req, res, base, rel, cache = 'no-cache') {
   const tag = `"${st.size}-${Math.round(st.mtimeMs)}"`
   res.setHeader('Content-Type', type); res.setHeader('ETag', tag); res.setHeader('Cache-Control', cache); res.setHeader('X-Content-Type-Options', 'nosniff')
   if (req.headers['if-none-match'] === tag) { res.statusCode = 304; return res.end() }
-  if (/json|javascript|css|html|svg/.test(type) && /gzip/.test(req.headers['accept-encoding'] || '')) { res.setHeader('Content-Encoding', 'gzip'); return res.end(gzipSync(readFileSync(p))) }
+  if (/json|javascript|css|html|svg/.test(type) && /gzip/.test(req.headers['accept-encoding'] || '')) { res.setHeader('Content-Encoding', 'gzip'); const old = zipped.get(p), z = old?.tag === tag ? old.z : gzipSync(readFileSync(p)); zipped.set(p, { tag, z }); return res.end(z) }
   // PDF cần Range để mở nhanh đúng trang
   res.setHeader('Accept-Ranges', 'bytes')
   const m = /^bytes=(\d*)-(\d*)$/.exec(req.headers.range || '')
