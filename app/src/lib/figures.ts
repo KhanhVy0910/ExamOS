@@ -10,6 +10,8 @@ export function levels(name: string, bits: string): [number, number][] {
   }
   if (n.includes('manchester')) return B.map(b => b === '0' ? [1, -1] : [-1, 1])
   if (n.includes('ami')) { let s = -1; return B.map(b => { if (b === '0') return [0, 0]; s = -s; return [s, s] }) }
+  if (n.includes('giả tam phân')) { let s = -1; return B.map(b => { if (b === '1') return [0, 0]; s = -s; return [s, s] }) }
+  if (n.includes('mlt-3')) { let k = 0; return B.map(b => { if (b === '1') k = (k + 1) % 4; const v = [0, 1, 0, -1][k]; return [v, v] }) }
   if (n.includes('nrz-i')) { let s = -1; return B.map(b => { if (b === '1') s = -s; return [s, s] }) }
   if (n.includes('nrz')) return B.map(b => b === '1' ? [1, 1] : [-1, -1])
   throw new Error(`Không biết mã đường truyền "${name}"`)
