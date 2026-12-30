@@ -1,0 +1,54 @@
+{
+  "version": "2.0.0",
+  "owner": "antigravity",
+  "completed_at": "2026-12-29T23:10:00.000000",
+  "overall_status": "COMPLETED",
+  "summary": {
+    "total_files": 87,
+    "processed": 87,
+    "not_processed": 0
+  },
+  "completed_subjects": [
+    "ky-thuat-phan-mem",
+    "thuat-toan-ung-dung",
+    "tu-tuong-ho-chi-minh",
+    "lich-thi"
+  ],
+  "ktpm_question_bank_totals": {
+    "total_entries": 794,
+    "total_verified_answers": 510,
+    "total_entries_with_images": 210
+  },
+  "ttud_question_bank_totals": {
+    "total_entries": 16,
+    "assets_rendered": 42
+  },
+  "tthcm_question_bank_totals": {
+    "total_entries": 11,
+    "assets_rendered": 0
+  },
+  "lichthi_totals": {
+    "exam_events": 11,
+    "distinct_subjects": 10,
+    "daily_entries": 40
+  },
+  "web_data_totals": {
+    "path": "antigravity-knowledge/web-data/",
+    "subjects": 4,
+    "chapters": 25,
+    "lessons": 28,
+    "concepts": 178,
+    "formulas": 27,
+    "flashcards": 399,
+    "questions": 879,
+    "verified_questions": 590,
+    "inferred_questions": 1,
+    "not_provided_questions": 288,
+    "exams": 22,
+    "assets": 300,
+    "recreated_svgs": 13,
+    "source_images": 287,
+    "validation_errors": 0,
+    "validation_warnings": 0
+  }
+}

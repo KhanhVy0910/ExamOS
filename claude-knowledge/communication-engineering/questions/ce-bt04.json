@@ -1,0 +1,309 @@
+{
+ "doc": "ce-bt04",
+ "source": "communication-engineering/exercises/BT04_KTTT_20261.pdf",
+ "questions": [
+  {
+   "id": "ce-bt04:1",
+   "subject": "communication-engineering",
+   "chapter": 8,
+   "topic": "Xác suất lỗi cặp",
+   "type": "short",
+   "stem": "Cho chùm tín hiệu $M=\\{s_1,\\ldots,s_m\\}$ trong kênh AWGN $n\\sim\\mathcal N(0,N_0/2)$, bộ thu quyết định theo khoảng cách Euclid nhỏ nhất. Với hai ký hiệu $s_i$ (phát) và $s_j$ ($j\\ne i$), đặt $d=\\|s_j-s_i\\|^2$.\n1) Đường biên giữa $V(s_i)$ và $V(s_j)$ cách $s_i$ một khoảng bằng bao nhiêu? Thành phần nhiễu theo phương $s_j-s_i$ có phân phối gì?\n2) Chứng minh: $\\Pr(s_R=s_j\\mid s_T=s_i)=\\frac12\\mathrm{erfc}\\left(\\sqrt{\\frac d{4N_0}}\\right)$.\nGợi ý: $\\Pr(n>x)=\\frac12\\mathrm{erfc}(x/\\sqrt{N_0})$ với $n\\sim\\mathcal N(0,N_0/2)$.",
+   "options": [],
+   "answer": "1) $\\frac{\\sqrt d}2$; $\\mathcal N(0,N_0/2)$",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt04",
+     "pages": [
+      3
+     ],
+     "no": "1"
+    },
+    {
+     "doc": "ce-lec",
+     "pages": [
+      158
+     ],
+     "no": "BT8.1"
+    }
+   ],
+   "explanation": "Lưu ý $d$ là bình phương khoảng cách. Biên là đường trung trực nên cách $s_i$ đúng $\\frac{\\sqrt d}2$. Chiếu nhiễu trắng lên một phương đơn vị vẫn được $\\mathcal N(0,N_0/2)$. Quyết định nhầm sang $s_j$ khi $n>\\frac{\\sqrt d}2$, nên xác suất bằng $\\frac12\\mathrm{erfc}\\frac{\\sqrt d}{2\\sqrt{N_0}}=\\frac12\\mathrm{erfc}\\sqrt{\\frac d{4N_0}}$. Bài giảng: ce-lec tr. 145."
+  },
+  {
+   "id": "ce-bt04:2",
+   "subject": "communication-engineering",
+   "chapter": 8,
+   "topic": "Xác suất lỗi tiệm cận",
+   "type": "short",
+   "stem": "Một hệ thống M-PSK dùng nhãn Gray, năng lượng mỗi bit $E_b$, truyền qua kênh AWGN.\n1) 4-PSK: xác định $d_{min},A_{min}$ (số láng giềng gần nhất) và $w_{min}$ (tổng khoảng cách Hamming tới các láng giềng đó). Tính xấp xỉ SER và BER khi $E_b/N_0=12$ [dB].\n2) 8-PSK: viết biểu thức SER tiệm cận theo $E_b/N_0$ và tính SER, BER khi $E_b/N_0=15$ [dB].\nGợi ý: $P_s\\approx\\frac12A_{min}\\mathrm{erfc}\\sqrt{d_{min}^2/4N_0}$, $P_b\\approx\\frac12\\frac{w_{min}}k\\mathrm{erfc}\\sqrt{d_{min}^2/4N_0}$; $M$ điểm cách đều trên đường tròn bán kính $\\sqrt{E_s}$ có $d_{min}=2\\sqrt{E_s}\\sin(\\pi/M)$. Ôn: $E_s=kE_b$ (Chương 4), nhãn Gray (Chương 3).",
+   "options": [],
+   "answer": "1) $d_{min}=2\\sqrt{E_b}$, $A_{min}=2$, $w_{min}=2$; SER ≈ 1,8·10⁻⁸, BER ≈ 9,0·10⁻⁹; 2) SER ≈ $\\mathrm{erfc}\\sqrt{3\\sin^2(\\pi/8)E_b/N_0}$ ≈ 1,35·10⁻⁷, BER ≈ 4,5·10⁻⁸",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt04",
+     "pages": [
+      4
+     ],
+     "no": "2"
+    },
+    {
+     "doc": "ce-lec",
+     "pages": [
+      158,
+      159
+     ],
+     "no": "BT8.2, BT8.5"
+    }
+   ],
+   "explanation": "1) $d_{min}=2\\sqrt{2E_b}\\sin45°=2\\sqrt{E_b}$; SER $=\\mathrm{erfc}\\sqrt{E_b/N_0}$, BER bằng một nửa. 2) $A_{min}=2$, $3\\sin^2(\\pi/8)=0{,}439$; BER ≈ SER/3."
+  },
+  {
+   "id": "ce-bt04:3",
+   "subject": "communication-engineering",
+   "chapter": 8,
+   "topic": "Mật độ phổ công suất",
+   "type": "short",
+   "stem": "Cho chùm đối cực $M=\\{\\pm A\\,P_T(t)\\}$, dạng sóng $s(t)=\\sum_na[n]p(t-nT)$ với $p(t)=\\frac1{\\sqrt T}P_T(t)$ và $a[n]\\in\\{\\pm A\\sqrt T\\}$ đồng xác suất, độc lập.\n1) Tính kỳ vọng $\\mu_a$ và phương sai $\\sigma_a^2$ của chuỗi ký hiệu.\n2) Xác định mật độ phổ công suất $G_s(f)$, vẽ đồ thị theo $f$. Xác định búp chính và băng thông (null-to-null).\nGợi ý: $G_s(f)=\\sigma_a^2|P(f)|^2/T$ khi $\\mu_a=0$ và các ký hiệu độc lập; $F\\{P_T\\}=T\\mathrm{sinc}(fT)e^{-j\\pi fT}$.",
+   "options": [],
+   "answer": "$\\mu_a=0$, $\\sigma_a^2=A^2T$; $G_s(f)=A^2T\\,\\mathrm{sinc}^2(fT)$; búp chính $|f|\\le1/T$",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt04",
+     "pages": [
+      5
+     ],
+     "no": "3"
+    },
+    {
+     "doc": "ce-lec",
+     "pages": [
+      158
+     ],
+     "no": "BT8.3"
+    }
+   ],
+   "explanation": "$|P(f)|^2=T\\,\\mathrm{sinc}^2(fT)$. Đỉnh $A^2T$ tại $f=0$, các điểm không tại $f=\\pm\\frac nT$. Độ rộng null-to-null $\\frac2T$ tính hai phía, tức băng thông một phía $\\frac1T$. Bài giảng: ce-lec tr. 149–153."
+  },
+  {
+   "id": "ce-bt04:4",
+   "subject": "communication-engineering",
+   "chapter": 8,
+   "topic": "Mật độ phổ công suất",
+   "type": "short",
+   "stem": "Một hệ điều chế thông dải dùng xung $p(t)=\\sqrt{\\frac2T}P_T(t)\\cos(2\\pi f_0t)$ ($f_0\\gg1/T$), các ký hiệu $a[n]\\in\\{\\pm A\\sqrt T\\}$ độc lập, đồng xác suất.\n1) Xác định và vẽ $|P(f)|^2$.\n2) Viết biểu thức $G_s(f)$ và chỉ rõ búp chính (độ rộng, tần số trung tâm), búp phụ, băng thông.\nGợi ý: $\\cos(2\\pi f_0t)=\\frac12(e^{j2\\pi f_0t}+e^{-j2\\pi f_0t})$ dịch phổ của $P_T$ đi $\\pm f_0$; bỏ qua số hạng chéo vì $f_0\\gg1/T$.",
+   "options": [],
+   "answer": "$|P(f)|^2\\approx\\frac T2[\\mathrm{sinc}^2((f-f_0)T)+\\mathrm{sinc}^2((f+f_0)T)]$; $G_s(f)=\\frac{A^2T}2[\\mathrm{sinc}^2((f-f_0)T)+\\mathrm{sinc}^2((f+f_0)T)]$; băng thông $\\frac2T$",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt04",
+     "pages": [
+      6
+     ],
+     "no": "4"
+    },
+    {
+     "doc": "ce-lec",
+     "pages": [
+      158,
+      159
+     ],
+     "no": "BT8.4"
+    }
+   ],
+   "explanation": "Búp chính tâm $\\pm f_0$, từ $f_0-\\frac1T$ đến $f_0+\\frac1T$; các búp phụ rộng $\\frac1T$, thấp dần. Băng thông gấp đôi băng cơ sở cùng xung. Bài giảng: ce-lec tr. 154–156."
+  },
+  {
+   "id": "ce-bt04:5",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Tiêu chuẩn Nyquist miền thời gian",
+   "type": "short",
+   "stem": "Hệ thống dùng bộ lọc phối hợp ở phía thu. Tín hiệu phát $s(t)=\\sum_na[n]p(t-nT)$ với $p(t)$ là xung chữ nhật chuẩn hóa: $p(t)=\\frac1{\\sqrt T}$ khi $0\\le t<T$, bằng 0 nơi khác.\n1) Tìm $q(t)$, bộ lọc phối hợp với $p(t)$.\n2) Biểu diễn $x(t)=p(t)\\otimes q(t)$.\n3) Vẽ $x(t)$ và cho biết hệ thống có gây ISI không (kiểm tra tiêu chuẩn Nyquist theo thời gian).",
+   "options": [],
+   "answer": "$q(t)=p(T-t)=p(t)$; $x(t)$ là tam giác trên $[0,2T]$, đỉnh 1 tại $T$; không có ISI",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt04",
+     "pages": [
+      7
+     ],
+     "no": "5"
+    },
+    {
+     "doc": "ce-lec",
+     "pages": [
+      182,
+      183
+     ],
+     "no": "BT9.4"
+    }
+   ],
+   "explanation": "$x(t)=\\frac tT$ khi $0\\le t\\le T$; $2-\\frac tT$ khi $T<t\\le2T$; 0 khác. Mẫu tại $T$ bằng 1, tại 0 và $2T$ bằng 0. Bài giảng: ce-lec tr. 168–173."
+  },
+  {
+   "id": "ce-bt04:6",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Tiêu chuẩn Nyquist miền thời gian",
+   "type": "short",
+   "stem": "Một hệ thống băng tần cơ sở dùng cơ sở trực chuẩn $B=\\{b_1(t)=\\frac1{\\sqrt{2T}}P_{2T}(t)\\}$, phía thu dùng bộ lọc phối hợp, nhưng các ký hiệu được phát với chu kỳ $T$ (nghĩa là $s(t)=\\sum_na[n]p(t-nT)$, $p(t)=b_1(t)$).\n1) Định nghĩa và vẽ $p(t),q(t)$ và $x(t)$.\n2) Kiểm tra xem hệ thống có thỏa mãn tiêu chuẩn Nyquist theo thời gian không. Nếu không, mức ISI từ ký hiệu lân cận là bao nhiêu?",
+   "options": [],
+   "answer": "Không thỏa mãn; mỗi ký hiệu liền kề gây ISI bằng 0,5 lần biên độ của nó",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt04",
+     "pages": [
+      8
+     ],
+     "no": "6"
+    },
+    {
+     "doc": "ce-lec",
+     "pages": [
+      182
+     ],
+     "no": "BT9.1"
+    }
+   ],
+   "explanation": "$p(t)=q(t)=\\frac1{\\sqrt{2T}}$ trên $[0,2T)$. $x(t)$ là tam giác trên $[0,4T]$, đỉnh 1 tại $2T$. Các mẫu cách đỉnh $\\pm T$ bằng $\\frac12\\ne0$, cách $\\pm2T$ bằng 0, nên có ISI từ hai ký hiệu kề. Bài giảng: ce-lec tr. 168–173."
+  },
+  {
+   "id": "ce-bt04:7",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Bộ lọc thông thấp lý tưởng",
+   "type": "short",
+   "stem": "Cho tín hiệu $x(t)=\\frac{\\sin(\\pi t/T)}{\\pi t/T}$.\n1) Tính $x(iT)$ với $i\\in\\mathbb Z$. Tín hiệu này có thỏa mãn điều kiện Nyquist để loại bỏ ISI không?\n2) Tính phổ $X(f)$ và băng thông chiếm dụng của $x(t)$.\n3) Nếu $x(t)=p(t)\\otimes q(t)$ với bộ lọc phát và thu giống nhau ($p=q$), hãy tìm $P(f)$ và $p(t)$.\nGợi ý: $F\\{\\mathrm{sinc}(t/T)\\}=T\\,\\mathrm{rect}(fT)$; khi $p=q$ chẵn thì $X(f)=P(f)^2$.",
+   "options": [],
+   "answer": "1) $x(0)=1$, $x(iT)=0$ với $i\\ne0$: thỏa mãn; 2) $X(f)=T\\,\\mathrm{rect}(fT)$, $B=\\frac1{2T}$; 3) $P(f)=\\sqrt T\\,\\mathrm{rect}(fT)$, $p(t)=\\frac1{\\sqrt T}\\mathrm{sinc}(t/T)$",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt04",
+     "pages": [
+      9
+     ],
+     "no": "7"
+    },
+    {
+     "doc": "ce-lec",
+     "pages": [
+      182,
+      183
+     ],
+     "no": "BT9.2, BT9.5"
+    }
+   ],
+   "explanation": "$\\sin(i\\pi)=0$ với $i\\ne0$; tại 0 lấy giới hạn bằng 1. $P=\\sqrt X$; biến đổi ngược $\\sqrt T\\cdot\\frac1T\\mathrm{sinc}(t/T)$. Bài giảng: ce-lec tr. 176–181."
+  },
+  {
+   "id": "ce-bt04:8",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Bộ lọc raised cosine",
+   "type": "short",
+   "stem": "Một hệ thống có đáp ứng xung tổng thể $x(t)$ là bộ lọc raised cosine (RC) với hệ số cuốn $\\alpha=0,5$ và tốc độ ký hiệu $R=1/T=1$ [MHz].\n1) Tính băng thông chiếm dụng của hệ thống. So sánh với $\\alpha=0$ và $\\alpha=1$.\n2) Nếu dùng RRC ở cả phía phát và phía thu ($p=q$), viết biểu thức $P(f)$ theo $X(f)$ của RC và nêu băng thông mỗi bên (tính từ $f=0$).\n3) Hệ thống cần không có ISI và băng thông tối đa 0,8 [MHz] với $R=1$ [MHz]: $\\alpha$ lớn nhất là bao nhiêu?\nQuy ước (lecture note): băng thông RC/RRC (băng cơ sở, một phía) $B=\\frac{1+\\alpha}{2T}=\\frac{R(1+\\alpha)}2$.",
+   "options": [],
+   "answer": "1) 0,75 MHz (α = 0: 0,5 MHz; α = 1: 1 MHz); 2) $P(f)=\\sqrt{X(f)}$, 0,75 MHz; 3) α = 0,6",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt04",
+     "pages": [
+      10
+     ],
+     "no": "8"
+    },
+    {
+     "doc": "ce-lec",
+     "pages": [
+      183
+     ],
+     "no": "BT9.6"
+    }
+   ],
+   "explanation": "$\\frac{1+\\alpha}2\\cdot1\\le0{,}8$ cho $\\alpha\\le0{,}6$. $P(f)=\\sqrt T$ khi $|f|\\le\\frac{1-\\alpha}{2T}$; $\\sqrt T\\cos\\left[\\frac{\\pi T}{2\\alpha}\\left(|f|-\\frac{1-\\alpha}{2T}\\right)\\right]$ ở vùng chuyển tiếp; 0 khi $|f|>\\frac{1+\\alpha}{2T}$. Bài giảng: ce-lec tr. 178–181."
+  },
+  {
+   "id": "ce-bt04:9",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Tiêu chuẩn Nyquist miền tần số",
+   "type": "short",
+   "stem": "Cho phổ raised cosine với $\\alpha=0,5$, $T=1$: $X(f)=T$ khi $|f|\\le\\frac{1-\\alpha}{2T}$; $\\frac T2\\left[1+\\cos\\left(\\frac{\\pi T}\\alpha\\left(|f|-\\frac{1-\\alpha}{2T}\\right)\\right)\\right]$ khi $\\frac{1-\\alpha}{2T}<|f|\\le\\frac{1+\\alpha}{2T}$; $0$ nơi khác.\n1) Tính $X(0,4)$ và $X(-0,6)$. Kiểm tra tiêu chuẩn Nyquist trong miền tần số $\\sum_nX(f-n/T)=T$ tại $f=0,4$.\n2) Nếu phổ bị cắt ở $f_{max}=0,5<\\frac{1+\\alpha}{2T}$ (bỏ mọi thành phần $|f|>0,5$) thì tổng tại $f=0,4$ bằng bao nhiêu? Kết luận về ISI.",
+   "options": [],
+   "answer": "1) ≈ 0,794 và ≈ 0,206, tổng = 1: thỏa mãn; 2) tổng ≈ 0,794 ≠ 1, có ISI",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt04",
+     "pages": [
+      11
+     ],
+     "no": "9"
+    }
+   ],
+   "explanation": "$X(0{,}4)=\\frac12[1+\\cos(2\\pi\\cdot0{,}15)]=0{,}794$; $X(-0{,}6)=\\frac12[1+\\cos(2\\pi\\cdot0{,}35)]=0{,}206$. Tại $f=0{,}4$ chỉ hai bản sao $n=0$ và $n=1$ khác 0. Khi cắt, $X(-0{,}6)$ mất nên tổng không còn là hằng số. Bài giảng: ce-lec tr. 173–179."
+  },
+  {
+   "id": "ce-bt04:MP",
+   "subject": "communication-engineering",
+   "chapter": 12,
+   "topic": "Mô phỏng biểu đồ mắt",
+   "type": "essay",
+   "stem": "Bài tập mô phỏng. Dựa vào mã nguồn mẫu, mô phỏng biểu đồ mắt (eye diagram) cho 2-PAM ($a[n]\\in\\{\\pm1\\}$):\n1) Sinh chuỗi ký hiệu ngẫu nhiên, tạo dạng sóng $s(t)=\\sum_na[n]p(t-nT)$ với 8–16 mẫu/ký hiệu; $p(t)$ là xung chữ nhật, rồi $p(t)$ là RRC với $\\alpha\\in\\{0;0,5;1\\}$ (phát và thu dùng cùng RRC).\n2) Vẽ biểu đồ mắt: chồng các đoạn dài $2T$ của tín hiệu sau bộ lọc thu. Quan sát độ mở đứng (tại $t=nT$) và độ mở ngang.\n3) Thêm nhiễu AWGN hoặc lệch thời điểm lấy mẫu / dùng bộ lọc không phối hợp; quan sát mắt khép lại và giải thích.\n(Sinh viên sử dụng mã nguồn tham khảo trong lecture note, chạy code và giải thích kết quả.)",
+   "options": [],
+   "answer": null,
+   "answer_source": null,
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt04",
+     "pages": [
+      12
+     ],
+     "no": "MP"
+    }
+   ],
+   "note": "Bài thực hành, không có đáp số. Mã tham khảo: ce-lec tr. 280–285."
+  },
+  {
+   "id": "ce-bt04:VN",
+   "subject": "communication-engineering",
+   "chapter": 12,
+   "topic": "Ước lượng PSD và BER tiệm cận",
+   "type": "essay",
+   "stem": "Bài tập về nhà.\n1) Ước lượng PSD. Sinh $10^5$ ký hiệu $\\pm1$ với xung chữ nhật ($T=1$, 8 mẫu/ký hiệu); ước lượng $G_s(f)$ bằng pwelch và vẽ cùng $A^2T\\mathrm{sinc}^2(fT)$ (Bài 3). Lặp lại với xung RRC $\\alpha=0,5$ và kiểm tra băng thông $\\frac{1+\\alpha}{2T}$.\n2) Xác suất lỗi tiệm cận. Vẽ BER tiệm cận của 4-PSK và 8-PSK (Bài 2) theo $E_b/N_0\\in[0,15]$ [dB] (thang log) và so sánh độ lệch giữa hai đường.\n(Sinh viên nộp báo cáo gồm mã nguồn có chú thích và giải thích kết quả thu được.)",
+   "options": [],
+   "answer": null,
+   "answer_source": null,
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt04",
+     "pages": [
+      13
+     ],
+     "no": "VN"
+    }
+   ],
+   "note": "Bài thực hành. Để đối chiếu câu 2: đối số erfc² của 8-PSK nhỏ hơn 4-PSK 0,439 lần, tức lệch khoảng 3,6 dB."
+  }
+ ],
+ "shared_question_refs": []
+}

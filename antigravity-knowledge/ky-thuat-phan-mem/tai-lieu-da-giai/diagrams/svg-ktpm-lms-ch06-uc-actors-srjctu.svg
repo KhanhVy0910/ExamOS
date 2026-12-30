@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 268" width="460" height="268">
+  <rect width="460" height="268" fill="#ffffff" rx="6"/>
+  <defs>
+    <marker id="arrow-solid" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arrow-open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+    </marker>
+    <marker id="arrow-gen" viewBox="0 0 14 12" refX="13" refY="6" markerWidth="11" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#65a30d"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrow-navy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f296b"/>
+    </marker>
+  </defs>
+  <rect x="8" y="8" width="444" height="252" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+  <rect x="92" y="22" width="276" height="224" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <circle cx="44" cy="41.64" r="10.32" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="44" y1="51.96" x2="44" y2="76.03999999999999" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="30.240000000000002" y1="60.56" x2="57.76" y2="60.56" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="44" y1="76.03999999999999" x2="32.82" y2="91.52" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="44" y1="76.03999999999999" x2="55.18" y2="91.52" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="44" y="104.42" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.32" font-weight="600" fill="#0f172a">S</text>
+  <circle cx="44" cy="175.64" r="10.32" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="44" y1="185.95999999999998" x2="44" y2="210.03999999999996" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="30.240000000000002" y1="194.55999999999997" x2="57.76" y2="194.55999999999997" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="44" y1="210.03999999999996" x2="32.82" y2="225.51999999999995" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="44" y1="210.03999999999996" x2="55.18" y2="225.51999999999995" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="44" y="238.41999999999996" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.32" font-weight="600" fill="#0f172a">R</text>
+  <circle cx="414" cy="41.64" r="10.32" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="414" y1="51.96" x2="414" y2="76.03999999999999" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="400.24" y1="60.56" x2="427.76" y2="60.56" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="414" y1="76.03999999999999" x2="402.82" y2="91.52" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="414" y1="76.03999999999999" x2="425.18" y2="91.52" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="414" y="104.42" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.32" font-weight="600" fill="#0f172a">T</text>
+  <circle cx="414" cy="175.64" r="10.32" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="414" y1="185.95999999999998" x2="414" y2="210.03999999999996" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="400.24" y1="194.55999999999997" x2="427.76" y2="194.55999999999997" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="414" y1="210.03999999999996" x2="402.82" y2="225.51999999999995" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="414" y1="210.03999999999996" x2="425.18" y2="225.51999999999995" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="414" y="238.41999999999996" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.32" font-weight="600" fill="#0f172a">U</text>
+  <line x1="44" y1="108" x2="44" y2="158" stroke="#1e293b" stroke-width="1.5" marker-end="url(#arrow-gen)"/>
+  <line x1="414" y1="160" x2="414" y2="110" stroke="#1e293b" stroke-width="1.5" marker-end="url(#arrow-gen)"/>
+  <ellipse cx="290" cy="76" rx="55" ry="34" fill="#f1f5f9" stroke="#334155" stroke-width="1.6"/>
+  <text x="290" y="81" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">J</text>
+  <ellipse cx="152" cy="196" rx="50" ry="34" fill="#f1f5f9" stroke="#334155" stroke-width="1.6"/>
+  <text x="152" y="201" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">B</text>
+  <ellipse cx="290" cy="196" rx="50" ry="34" fill="#f1f5f9" stroke="#334155" stroke-width="1.6"/>
+  <text x="290" y="201" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">C</text>
+  <line x1="65" y1="196" x2="102" y2="196" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="345" y1="74" x2="394" y2="74" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="336" y1="95" x2="396" y2="165" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="340" y1="196" x2="394" y2="196" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="240" y1="196" x2="205" y2="196" stroke="#1e293b" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#arrow-open)"/>
+  <text x="222" y="220" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#0f172a">&#x00ab;include&#x00bb;</text>
+  <line x1="290" y1="162" x2="290" y2="112" stroke="#1e293b" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#arrow-open)"/>
+  <text x="256" y="141" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#0f172a">&#x00ab;include&#x00bb;</text>
+</svg>

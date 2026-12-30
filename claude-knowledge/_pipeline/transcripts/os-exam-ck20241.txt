@@ -1,0 +1,222 @@
+@doc os-exam-ck20241
+Q|tl1|3|5|FAT32 – giải mã bảng FAT và bản ghi file
+(1,5 điểm) Xét một phân vùng sử dụng hệ thống file FAT32. Giả sử 32 phần tử đầu của bảng FAT (viết theo hệ Hexa, chỉ viết 2 chữ số cuối cùng, các chữ còn lại đều là 0) cho ở bảng sau
+| | 00 | 01 | 02 | 03 | 04 | 05 | 06 | 07 | 08 | 09 | 0A | 0B | 0C | 0D | 0E | 0F |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 0 | – | – | 03 | -1 | 00 | 07 | 0D | 0B | 09 | -1 | 00 | 0F | -1 | -1 | 13 | 18 |
+| 1 | 12 | 1E | 1D | 19 | 00 | 00 | 10 | 06 | 0C | -1 | 0E | 1F | 00 | 1A | 1B | -1 |
+Một bản ghi file trong ROOT có giá trị như sau.
+52 45 41 44 4D 42 52 20 43 20 20 21 00 02 A2 49
+BF 48 BF 48 00 00 F0 05 A9 46 16 00 2E 15 00 00
+Hãy cho biết các thông tin sau
+- File ứng với bản ghi file nói trên có thuộc tính ẩn (Đúng/sai)?
+- Ngày tạo file (Ngày/tháng/năm)?
+- Trong số 30 Cluster đầu tiên của phân vùng, những cluster nào còn tự do?
+- Danh sách các cluster mà file sử dụng.
+ans=Thuộc tính ẩn: Sai. Ngày tạo: 31/05/2016. Cluster tự do: 04, 0A, 14, 15, 1C (hexa). File dùng các cluster 16 → 10 → 12 → 1D → 1A → 0E → 13 → 19 (hexa).|src=derived
+exp=Byte thuộc tính (offset 0Bh) = 21h = 0010 0001: chỉ đọc + lưu trữ, bit ẩn (02h) bằng 0. Ngày tạo ở offset 10h = BF 48 → 48BFh = 0100100 0101 11111: năm 1980+36 = 2016, tháng 5, ngày 31. Phần tử FAT bằng 00 là cluster tự do. Cluster đầu: phần cao (14h) = 0000, phần thấp (1Ah) = 0016h; lần theo bảng FAT đến phần tử -1.
+Q|tl2|1|3|Đèn báo – điều độ thứ tự thực hiện
+(1,0 điểm) Cho 3 tiến trình (hoặc luồng) P1, P2, P3 thực hiện song song như bên dưới. P1 thực hiện các công việc A1 và A2; P2 thực hiện các công việc B1 và B2; P3 thực hiện các công việc C1 và C2. Hãy sử dụng 2 đèn báo S1, S2 và đặt các thủ tục P() và V() trên các đèn báo S1 và S2, tại các vị trí phù hợp sao cho thỏa mãn đồng thời các điều kiện sau:
+- A2 luôn thực hiện sau B1 và C1
+- C2 luôn thực hiện sau A2 và B2
+Khởi tạo các đèn báo, đặt các câu lệnh P(S), V(S) vào đúng vị trí và giải thích ngắn gọn.
+ans=S1 = 0, S2 = 0. P1: A1; P(S1); P(S1); A2; V(S2). P2: B1; V(S1); B2; V(S2). P3: C1; V(S1); P(S2); P(S2); C2.|src=derived
+exp=P1 phải qua hai lần P(S1) nên chỉ chạy A2 khi cả B1 và C1 đã V(S1). P3 phải qua hai lần P(S2) nên chỉ chạy C2 khi cả A2 và B2 đã V(S2).
+Q|buddy|2,19|4|Phân chương động – Buddy
+Giả thiết hệ thống có bộ nhớ kích thước 256K và được quản lý theo phương pháp phân chương động với thuật toán cung cấp nhớ Buddy allocation. Hãy cho biết tổng phí tổn bộ nhớ gây ra do hiện tượng phân đoạn trong là bao nhiêu sau khi chuỗi yêu cầu bộ nhớ 14, 26K, 9K và 44K được đáp ứng
+Lưu ý: Chỉ ghi giá trị, không ghi đơn vị. Ví dụ ghi 100, không ghi 100K
+ans=35|src=derived
+exp=Mỗi yêu cầu được cấp khối 2^k nhỏ nhất đủ chứa: 14→16 (dư 2), 26→32 (dư 6), 9→16 (dư 7), 44→64 (dư 20). Tổng 2+6+7+20 = 35.
+Q|91b56e|4|3|Đèn báo – giá trị biến
+Cho 3 tiến trình (hoặc luồng) P1, P2, P3 thực hiện song song như bên dưới. Giả thiết rằng S1, S2, S3 là các biến Semaphores được khởi tạo giá trị bằng 0. Các biến a, b kiểu nguyên và có giá trị ban đầu là: a = 2, b = 3
+P1: P(S1); a = a + b; a = a * 2; V(S3)
+P2: P(S2); P(S3); b = b * a
+P3: b = b + a; V(S1); b = b * 2; V(S2)
+(Các) giá trị có thể của các biến a, b khi cả 3 tiến trình/luồng cùng kết thúc là
+A) a = 14 và b = 140
+B) a = 24 và b = 240
+C) a = 10 và b = 80
+D) a = 24 và b = 480
+E) a = 24 và b = 140
+ans=A,B|src=derived
+Q|33e5ef|4,11,16|4|Cấu trúc chương trình
+Hiệu quả sử dụng chương trình không tăng khi tăng kích thước của bộ nhớ là đặc điểm của cấu trúc chương trình nào dưới đây?
+A) Cấu trúc phân trang
+B) Cấu trúc Overlay
+C) Cấu trúc tuyến tính
+D) Cấu trúc nạp động
+E) Cấu trúc phân đoạn
+ans=B|src=derived
+note=Xuất hiện với hai mã #33e5ef và #cf833e.
+Q|cpusched|6|2|Bộ điều phối
+Phát biểu nào dưới đây là đúng về bộ điều phối CPU (CPU-Scheduler)
+A) Lựa chọn tiến trình trong Job queue
+B) Cần đảm bảo tỷ lệ hợp lý giữa các I/O-bound Process và CPU-Bound Process
+C) Được thực hiện không thường xuyên
+D) Quyết định số tiến trình tồn tại đồng thời trong bộ nhớ
+E) Yêu cầu tốc độ thực hiện nhanh
+ans=E|src=derived
+Q|0bbcae|6|5|FAT – Boot sector
+16 Byte đầu tiên trong Bootsector của một đĩa có giá trị như sau
+EB 58 90 4D 53 44 4F 53 35 2E 30 00 02 10 24 03
+Hãy cho biết hệ thống file trên đĩa là
+A) FAT16
+B) FAT64
+C) FAT32
+D) NTFS
+E) FAT12
+ans=C|src=derived
+note=Phương án B bị con trỏ chuột che trong ảnh gốc, chỉ đọc được "F…4"; "FAT64" là phỏng đoán.
+Q|9e188|6|5|Thao tác file
+Thao tác cơ bản Ghi file (WriteFile) KHÔNG thực hiện công việc nào dưới đây
+A) Tìm vị trí của File trên thiết bị lưu trữ
+B) Cập nhật vị trí con trỏ file sau khi ghi dữ liệu
+C) Ghi thuộc tính của file vào Bản ghi file
+D) Ghi dữ liệu vào vùng không gian lưu trữ của file
+E) Duyệt thư mục file
+ans=E|src=derived
+Q|6f54c4|7,8|3|Điều kiện của giải thuật điều độ
+Giải thuật điều độ nào dưới đây KHÔNG đảm bảo tất cả các điều kiện của một thuật toán điều độ tiến trình qua chỗ hẹp
+A) Kỹ thuật đèn báo
+B) Phương pháp khóa trong
+C) Thuật toán Kiểm tra và xác lập mở rộng
+D) Thuật toán Test And Set
+E) Thuật toán Dekker
+ans=B,D|src=derived
+note=Xuất hiện với hai mã #6f54c4 và #b39049.
+Q|f249ad|7|4|Thuật toán đổi trang
+Hãy chỉ ra thuật ngữ không nằm cùng nhóm với các thuật ngữ còn lại
+A) FIFO
+B) LFU
+C) MFU
+D) LRU
+E) OPT
+ans=E|src=derived
+Q|d891a6|9|3|Kiểm tra và xác lập
+Phương pháp "kiểm tra và xác lập" còn tồn tại vấn đề nào sau đây chưa giải quyết được?
+A) Tính tiến triển
+B) Chờ đợi tích cực
+C) Tính loại trừ lẫn nhau
+D) Chờ đợi hữu hạn
+ans=B,D|src=derived
+Q|68a804|10|2|Luồng
+Hãy chỉ ra phát biểu KHÔNG chính xác về luồng (thread) trong hệ điều hành
+A) Các luồng trong một tiến trình chia sẻ nhau không gian ngăn xếp của tiến trình
+B) Các luồng trong một tiến trình dùng chung không gian địa chỉ.
+C) Mô hình lập trình đa luồng cho phép tăng tính đáp ứng của hệ thống.
+D) Trên hệ thống đơn vi xử lý, thực chất các luồng trong một tiến trình thực hiện tuần tự
+E) Mỗi một tiến trình luôn phải tồn tại ít nhất một luồng thực thi.
+ans=A|src=derived
+Q|0a5d59|10|6|Vùng đệm
+Đặc trưng nào dưới đây thuộc về vùng đệm (Buffer) gắn với file
+A) Không phải tạo/ xóa vùng đệm nhiều lần
+B) Được xây dựng riêng cho từng thiết bị
+C) Là tài nguyên găng của hệ thống
+D) Tồn tại trong quá trình hoạt động của hệ thống
+E) Vùng đệm bị xóa đi khi xóa file/thiết bị
+ans=B,E|src=derived
+note=Bài giảng viết "bị xóa khi đóng thiết bị"; phương án E của đề ghi "khi xóa file/thiết bị". Đây là câu chọn nhiều đáp án.
+Q|981ee8|11|4|Kết hợp phân trang – phân đoạn
+Một hệ thống được quản lý theo chiến lược kết hợp phân trang – phân đoạn với kích thước trang vật lý là 1000B (để đơn giản trong tính toán). Một chương trình gồm 5 đoạn, lần lượt có kích thước là 12234B, 7434B, 24668B, 5456B và 7910B. Biết rằng khi thực hiện chương trình, bảng quản lý đoạn và bảng quản lý trang luôn được nạp vào các trang độc lập. Hãy cho biết. Địa chỉ vật lý tương ứng với địa chỉ tương đối 4572 của đoạn số 3 là bao nhiêu nếu các phần tử bảng quản lý trang của đoạn 3 có giá trị lần lượt là 7, 4, 12, 8, 6, 9
+A) 8572
+B) Giá trị khác
+C) 6572
+D) 10028
+E) 12572
+ans=C|src=derived
+Q|f899bd|12|4|Kết hợp phân trang – phân đoạn
+Một hệ thống được quản lý theo chiến lược kết hợp phân trang – phân đoạn với kích thước trang vật lý là 1000B (để đơn giản trong tính toán). Một chương trình gồm 5 đoạn, lần lượt có kích thước là 12234B, 7434B, 24668B, 5456B và 7910B. Biết rằng khi thực hiện chương trình, bảng quản lý đoạn và bảng quản lý trang luôn được nạp vào các trang độc lập. Hãy cho biết bảng quản lý trang của đoạn 2 có bao nhiêu phần tử
+A) 24
+B) Giá trị khác
+C) 25
+D) 8
+E) 7
+ans=C|src=derived
+Q|130c34|17|4|Kết hợp phân trang – phân đoạn
+Một hệ thống được quản lý theo chiến lược kết hợp phân trang – phân đoạn với kích thước trang vật lý là 1000B (để đơn giản trong tính toán). Một chương trình gồm 5 đoạn, lần lượt có kích thước là 12234B, 7434B, 24668B, 5456B và 7910B. Biết rằng khi thực hiện chương trình, bảng quản lý đoạn và bảng quản lý trang luôn được nạp vào các trang độc lập. Nếu nạp toàn bộ chương trình khi thực hiện, cần bao nhiêu trang vật lý (kể cả các trang dành cho phần quản lý)
+A) 61
+B) Giá trị khác
+C) 65
+D) 66
+E) 60
+ans=D|src=derived
+Q|b6f9d4|12|1|Tính chất của hệ điều hành
+Tính Tổng quát theo thời gian của hệ điều hành đòi hỏi các yêu cầu nào sau đây
+A) Thích nghi với thay đổi trong tương lai
+B) Nhiều mức khai thác với hiệu quả khác nhau
+C) Không bị truy nhập bất hợp lệ
+D) Hoạt động phải chính xác tuyệt đối
+E) Phải được kế thừa khi nâng cấp phiên bản
+ans=A,E|src=derived
+Q|c72193|13|2|Trạng thái tiến trình
+Một tiến trình đang thực hiện thì đưa ra một yêu cầu đọc dữ liệu từ một file bên ngoài. Khi đó tiến trình chuyển sang trạng thái:
+A) Chờ đợi
+B) Kết thúc
+C) Không thay đổi trạng thái
+D) Bắt đầu
+ans=A|src=derived
+note=Ảnh bị cắt ngay dưới phương án D, có thể còn phương án khác.
+Q|60a429|15,20|2|Luồng
+Hãy chỉ ra phát biểu chính xác về luồng (thread) trong hệ điều hành
+A) Các luồng trong một tiến trình chia sẻ nhau không gian ngăn xếp của tiến trình
+B) Các luồng trong một tiến trình có không gian địa chỉ riêng biệt
+C) Các luồng trong một tiến trình chia sẻ mã lệnh của tiến trình
+D) Các luồng trong một tiến trình luôn được thực hiện song song trên mọi hệ thống
+E) Luồng có thể tồn tại độc lập bên ngoài tiến trình
+ans=C|src=derived
+Q|f34ca1|15,20|5|FAT – Boot sector
+40 Byte đầu tiên trong Bootsector của một đĩa sử dụng FAT 32 có giá trị như sau
+EB 58 90 4D 53 44 4F 53 35 2E 30 00 02 10 24 03 02 00 00 00
+00 F8 00 00 3F 00 FF 00 00 08 00 00 00 E8 F3 01 6E 3E 00 00
+Hãy cho biết số hiệu sector đầu tiên của vùng dữ liệu so với sector đầu tiên của phân vùng
+A) 34817
+B) 32768
+C) Giá trị khác
+D) 32769
+E) 32027
+F) 34816
+ans=B|src=derived
+Q|fbfad0|16|4|Phân chương động – chọn vùng trống
+Trong các chiến lược lựa chọn vùng nhớ trống, chiến lược nào lựa chọn vùng nhớ nhanh nhất khi có một yêu cầu bộ nhớ
+A) Best Fit
+B) Next Fit
+C) Worst Fit
+D) Second Fit
+E) First Fit
+ans=E|src=derived
+Q|a2df0d|16|6|Ngắt
+Khi một tiến trình thực hiện truy nhập vào một trang chưa được đưa vào trong bộ nhớ. Yêu cầu này sẽ phát sinh ra một ngắt để tiến hành nạp trang cần thiết vào bộ nhớ. Vậy đây là loại ngắt gì?
+A) Ngắt cứng
+B) Ngắt ngoài
+C) Ngắt trong
+D) Ngắt mềm
+E) Ngắt che được
+ans=C|src=derived
+Q|555aed|18|2|Đa chương trình
+Chọn câu trả lời chính xác nhất: Hệ thống chuyển processor cho tiến trình khác khi một tiến trình đang ở trạng thái thực hiện yêu cầu vào ra để nhằm mục đích:
+A) Chia sẻ bộ nhớ giữa các tiến trình
+B) Cho phép tiến trình kết thúc đúng hạn
+C) Tăng tính đáp ứng của hệ thống
+D) Tăng tốc độ hoạt động của thiết bị vào ra
+E) Giảm thời gian rảnh của Processor
+ans=E|src=derived
+Q|fa1a63|18|3|Tài nguyên găng
+Phát biểu nào sau đây KHÔNG chính xác
+A) Biến dữ liệu có thể là tài nguyên găng
+B) Máy in có thể là tài nguyên găng
+C) Tập tin có thể là tài nguyên găng
+D) Tài nguyên găng là tài nguyên có khả năng sử dụng chung vô hạn
+ans=D|src=derived
+~|Trong kĩ thuật quản lí phân chương động, các vùng nhớ sau còn trống có kích thước như sau: 50k|2,8,19|#233b71, #71ec68
+~|@os-bank-ontap:004|2,19|#2d575e
+~|@os-bank-ontap:105|4|#b4bf20
+~|Trong đồ thị cung cấp tài nguyên, một cung đi từ đỉnh tiến trình P tới đỉnh tài nguyên R và biểu diễn bởi|5|#08d372
+~|Theo quan điểm kỹ thuật, hệ điều hành là|5|#0f0a80
+~|Đặc trưng nào dưới đây KHÔNG thuộc về vùng đệm (Buffer) gắn với hệ thống|7|#98fcaf
+~|@os-bank-ontap:055|9,21|#ee4942
+~|Giải thuật điều độ tiến trình qua chỗ hẹp KHÔNG đòi hỏi điều kiện nào|14|#14fc63
+~|Trong quản lý bộ nhớ, khái niệm phân đoạn trong đề cập|15,20|
+~|Ngày 13 tháng 01 năm 2021 khi mã hóa|17,21|#2b6cdc
+~|Trong chiến lược quản lý bộ nhớ theo chiến lược phân chương động, giả thiết đang có tập vùng trống|17|#91b7ad
+~|Chiến lược quản lý bộ nhớ theo phương pháp _PHÂN CHƯƠNG CỐ ĐỊNH_|18|#d350cd
+~|Lời gọi hệ thống (system calls) là Là môi trường|21|

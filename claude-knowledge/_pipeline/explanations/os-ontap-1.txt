@@ -1,0 +1,459 @@
+@q os-bank-ontap:001
+ref=os-lec-ch01:78
+why=Bài giảng xếp yêu cầu "duy trì được tính đồng bộ, thiết bị tốc độ chậm không ảnh hưởng tới toàn hệ thống" vào tính Hiệu quả.
+A=An toàn nói về bảo vệ dữ liệu, chương trình và hạn chế truy nhập bất hợp pháp (trang 76).
+C=Thuận tiện nói về dễ sử dụng và hệ thống trợ giúp (trang 82).
+D=Tin cậy cao nói về hoạt động và thông báo phải chuẩn xác (trang 74).
+E=Tổng quát theo thời gian nói về tính kế thừa và thích nghi (trang 80).
+@q os-bank-ontap:002
+ref=os-lec-ch01:7-12
+why=Hệ thống tính toán gồm đủ bốn thành phần: phần cứng, hệ điều hành, chương trình ứng dụng và người dùng.
+A=Thiếu chương trình ứng dụng.
+B=Thiếu hệ điều hành, thành phần nằm giữa phần cứng và ứng dụng.
+D=Thiếu người dùng.
+@q os-bank-ontap:003
+ref=os-lec-ch01:16-20
+why=Hai chức năng của hệ điều hành là giả lập máy tính ảo và quản lý tài nguyên. Viết chương trình điều khiển là việc của người lập trình.
+B=Đây là chức năng chính của hệ điều hành.
+C=Đây là chức năng ẩn chi tiết phần cứng sau một máy tính ảo.
+D=Máy tính ảo giúp khai thác phần cứng dễ dàng hơn, nên cũng là chức năng của hệ điều hành.
+@q os-bank-ontap:004
+ref=os-lec-ch01:62
+why=Câu trong đề là định nghĩa hệ điều hành theo người quản lý: quản lý chặt chẽ và sử dụng tối ưu tài nguyên.
+A=Người dùng nhìn hệ điều hành như công cụ khai thác máy tính một cách thuận lợi.
+B=Quan điểm hệ thống coi hệ điều hành là hệ thống mô hình hóa, mô phỏng máy tính, người dùng và thao tác viên.
+D=Quan điểm kỹ thuật coi hệ điều hành là phần tạo ra máy tính logic mới trên một máy cụ thể.
+E=Mỗi quan điểm có định nghĩa riêng, câu này chỉ khớp quan điểm quản lý.
+@q os-bank-ontap:005
+ref=os-lec-ch01:35
+why=Khi nhân công đắt, thời gian của con người mới đáng tiết kiệm, nên hệ phân chia thời gian ra đời để giảm thời gian chờ của người dùng.
+A=Giảm thời gian rảnh của processor là mục tiêu của giai đoạn phần cứng đắt, nhân công rẻ (trang 30-34).
+B=Bảo vệ chống tấn công chỉ là vấn đề kèm theo khi có mạng, không phải mục đích chính.
+D=Tốc độ thiết bị vào ra do phần cứng quyết định.
+E=Bài giảng không nêu tiết kiệm năng lượng là mục tiêu của giai đoạn này.
+@q os-bank-ontap:006
+ref=os-lec-ch02:22-24
+why=Hết thời gian CPU thì tiến trình về Sẵn sàng; sự kiện chờ đã xảy ra thì tiến trình từ Chờ đợi cũng về Sẵn sàng.
+A=Từ Chờ đợi không thể sang thẳng Thực hiện, phải qua hàng đợi sẵn sàng.
+C=Từ Sẵn sàng không thể sang Chờ đợi vì tiến trình chưa chạy nên chưa yêu cầu gì.
+D=Hai phương án A và C đều chứa một chuyển đổi không xảy ra.
+E=Phương án B gồm hai chuyển đổi hợp lệ.
+@q os-bank-ontap:007
+ref=os-lec-ch02:146
+why=P1 chờ 0; P2 bắt đầu lúc 24, chờ 24-1 = 23; P3 bắt đầu lúc 27, chờ 27-2 = 25. Trung bình (0+23+25)/3 = 16.
+B=17 có được khi tính (0+24+27)/3, tức quên trừ thời điểm đến.
+C=18 không khớp tổng thời gian chờ 48.
+D=15 ứng với tổng thời gian chờ 45, thiếu 3 đơn vị.
+@q os-bank-ontap:008
+ref=os-lec-ch03:236-250
+why=Còn lại (1,5,2). Nhu cầu còn thiếu: P1 000, P2 075, P3 100, P4 002, P5 064. P1 xong còn (1,5,3); P3 xong còn (2,8,8); P5 xong còn (2,8,9); P2 xong còn (3,8,9); P4 xong. Dãy B chạy được.
+A=Sau P1 còn (1,5,3) mà P2 cần 7 đơn vị B nên không chạy được ngay.
+C=Đã chỉ ra được một dãy an toàn nên hệ thống an toàn.
+D=Sau P1 còn (1,5,3) mà P5 cần 6 đơn vị B.
+E=P5 cần (0,6,4) trong khi ban đầu chỉ còn (1,5,2).
+@q os-bank-ontap:009
+ref=os-lec-ch03:48-50
+why=P2 chạy trước: b = 3+2 = 5 rồi V(S1) hai lần. P1: b = 5*2 = 10. P4: a = 2+2 = 4. P5: a = 4*2 = 8. P3 chờ cả S2 và S4 nên chạy cuối: b = 10*8 = 80.
+A=Bỏ sót phép nhân đôi a của P5 và phép nhân của P3.
+B=Không khớp phép tính nào; a phải được cộng 2 rồi nhân đôi.
+C=b = 16 đòi hỏi b chỉ bằng 2 trước khi nhân với a, trong khi b đã là 10.
+E=Phương án D đúng.
+@q os-bank-ontap:010
+ref=os-lec-ch02:22
+why=Trạng thái Thực hiện (Running) được định nghĩa là lúc các câu lệnh của tiến trình đang được xử lý.
+A=Sẵn sàng là đang đợi được cấp processor.
+B=Chờ đợi là đang đợi một sự kiện như hoàn thành vào ra.
+D=Bắt đầu (New) là tiến trình đang được khởi tạo.
+E=Tạm dừng không nằm trong năm trạng thái của bài giảng.
+@q os-bank-ontap:011
+ans=D
+ref=os-lec-ch02:149
+why=Thứ tự chạy: A 0-3, B 3-6, C 6-9, D 9-11, A 11-14, E 14-17, C 17-18, A 18-19, E 19-21. Thời gian chờ: 12, 2, 12, 6, 12; trung bình 44/5 = 8,8. Nguồn ghi đáp án B (10,8), giá trị này có được khi quên trừ thời điểm đến.
+A=9,0 ứng với giả thiết cả năm tiến trình có mặt trong hàng đợi trước khi A quay lại, không đúng vì E đến lúc 4.
+B=10,8 = 8,8 + 2: chưa trừ thời điểm đến trung bình (0+1+2+3+4)/5 = 2.
+C=11,0 ứng với việc coi mọi tiến trình đến lúc 0.
+E=9,8 không khớp tổng thời gian chờ 44.
+@q os-bank-ontap:012
+ref=os-lec-ch03:23-25
+why=Phải có đủ hai yếu tố: khả năng phục vụ hạn chế và nhiều tiến trình cùng cần một lúc.
+A=Tài nguyên găng có thể là tài nguyên logic như biến dùng chung, và phải có tranh chấp.
+B=Mới có một nửa: nếu không có nhiều tiến trình cùng cần thì không găng.
+C=Mới có một nửa: nếu dùng chung thoải mái (file chỉ đọc) thì không găng.
+E=Dùng được đồng thời cho nhiều tiến trình thì không cần điều độ, trái với khái niệm găng.
+@q os-bank-ontap:013
+ref=os-lec-ch03:38-40
+why=Dekker bắt tiến trình lặp kiểm tra quyền vào đoạn găng, tức chờ đợi tích cực và vẫn tốn processor.
+A=Loại trừ lẫn nhau được đảm bảo bằng hai khóa C1, C2.
+B=Tài nguyên tự do thì tiến trình muốn vào được vào ngay.
+C=Biến turn phân xử luân phiên nên không ai phải đợi vô hạn.
+E=Tiến trình thấy khóa của bên kia đang đóng thì phải đợi.
+@q os-bank-ontap:014
+ref=os-lec-ch02:32
+why=Bài giảng chỉ nêu Job queue, Ready queue và Device queue; chương trình trên đĩa là thực thể tĩnh, không xếp hàng.
+A=Device queue là hàng đợi của từng thiết bị vào ra.
+B=Ready queue là hàng đợi các tiến trình trong bộ nhớ đang chờ CPU.
+C=Job queue là tập các tiến trình trong hệ thống.
+@q os-bank-ontap:015
+ref=os-lec-ch03:176
+why=Bài giảng: phòng tránh áp dụng cho hệ thống ít xảy ra bế tắc nhưng tổn hại lớn.
+A=Ít xảy ra và tổn hại không lớn thì dùng nhận biết và khắc phục.
+B=Hay xảy ra và tổn hại lớn thì dùng phòng ngừa.
+D=Bài giảng không gắn phòng tránh với tổn hại nhỏ; kiểm tra từng yêu cầu là quá tốn kém cho trường hợp này.
+E=Chọn lớp giải thuật tùy tần suất và mức tổn hại, không phải cứ có tài nguyên găng là dùng.
+@q os-bank-ontap:016
+ref=os-lec-ch02:147-148
+why=SJF và SRTF luôn ưu tiên tiến trình ngắn; nếu tiến trình ngắn đến liên tục, tiến trình dài có thể không bao giờ được chạy.
+A=FCFS phục vụ theo thứ tự đến nên ai cũng tới lượt.
+B=RR quay vòng nên mọi tiến trình đều được một lượng tử thời gian.
+C=RR không gây chờ vô hạn, dù SJF thì có.
+E=Cả RR và FCFS đều không gây chờ vô hạn.
+@q os-bank-ontap:017
+ref=os-lec-ch03:158
+why=Điều kiện bế tắc là CÓ chờ đợi trước khi vào đoạn găng (vừa giữ vừa chờ). "Không tổ chức chờ đợi" là phủ định của điều kiện này.
+A=Có tài nguyên găng là điều kiện thứ nhất.
+C=Không có hệ thống phân phối lại tài nguyên là điều kiện thứ ba.
+D=Chờ đợi vòng tròn là điều kiện thứ tư.
+@q os-bank-ontap:018
+ref=os-lec-ch04:50
+why=Cấu trúc tuyến tính đã nạp và định vị toàn bộ chương trình trước khi chạy nên thời gian thực hiện nhanh.
+A=Overlay phải nạp thay thế modul giữa chừng.
+C=Nạp động mất thời gian nạp modul khi cần tới.
+D=Liên kết động mất thời gian tìm và liên kết thư viện lúc chạy.
+@q os-bank-ontap:019
+ref=os-lec-ch04:253;os-lec-ch04:212-217
+why=Phải truy nhập bảng mô tả đoạn (1 lần), thư mục trang (1 lần) và bảng trang (1 lần), tổng cộng 3 lần, chưa kể lần truy nhập dữ liệu.
+A=1 lần mới đủ để lấy mô tả đoạn.
+B=2 lần chỉ đủ cho phân trang hai mức, thiếu bước tra bảng đoạn.
+D=4 là khi tính cả lần truy nhập dữ liệu, đề đã loại trừ.
+E=486 chỉ phân trang hai mức nên không có tới 5 lần.
+@q os-bank-ontap:020
+ref=os-lec-ch04:50
+why=Cấu trúc tuyến tính cần toàn bộ chương trình nằm trong bộ nhớ, nên chương trình không thể lớn hơn bộ nhớ vật lý.
+A=Phân đoạn cho phép chỉ nạp các đoạn cần dùng.
+B=Phân trang cho phép chỉ nạp các trang cần dùng.
+D=Nạp động chỉ nạp modul khi cần tới.
+E=Overlay cho các modul cùng mức dùng chung một vùng nhớ.
+@q os-bank-ontap:021
+ref=os-lec-ch04:61-73
+why=Mỗi mức cần vùng nhớ bằng modul lớn nhất của mức đó: 80 + 70 + 80 + 60 = 290K.
+A=200K không đủ chứa bốn mức.
+B=240K = 80 + 50 + 60 + 50, lấy theo modul nhỏ hơn (M1, M5, M7) nên không đủ cho modul lớn nhất.
+D=320K lớn hơn mức tối thiểu.
+E=300K lớn hơn mức tối thiểu 10K.
+@q os-bank-ontap:022
+ref=os-lec-ch04:98
+why=Worst Fit chọn vùng lớn nhất: 128K lấy vùng 600K, còn dư 472K; lúc này vùng lớn nhất là 500K nên 280K lấy vùng 500K.
+A=300K không phải vùng lớn nhất ở bước nào.
+B=200K và 300K là lựa chọn của Best Fit.
+C=Yêu cầu đầu tiên phải lấy vùng 600K, lớn nhất.
+E=Sau khi cấp 128K, vùng 600K chỉ còn 472K, nhỏ hơn vùng 500K.
+@q os-bank-ontap:023
+ref=os-lec-ch04:98
+why=Worst Fit được định nghĩa là chọn vùng trống có kích thước lớn nhất.
+A=First Fit chọn vùng đầu tiên đủ lớn.
+B=Best Fit chọn vùng vừa vặn nhất.
+D=Second Fit không chọn theo kích thước lớn nhất và không có trong bài giảng.
+E=Next Fit chọn vùng đủ lớn kế tiếp tính từ lần tìm trước.
+@q os-bank-ontap:024
+ref=os-lec-ch04:98
+why=Duyệt từ đầu: 50k không đủ, 150k đủ 130k nên chọn ngay.
+A=50k nhỏ hơn 130k.
+C=160k cũng đủ nhưng đứng sau 150k; đây là lựa chọn của Worst Fit.
+D=100k nhỏ hơn 130k.
+E=120k nhỏ hơn 130k.
+@q os-bank-ontap:025
+ref=os-lec-ch04:225-230
+why=Một lần tra bảng đoạn, một lần tra bảng trang của đoạn, một lần truy nhập dữ liệu.
+A=1 lần chỉ đúng khi địa chỉ đã là địa chỉ vật lý.
+B=2 lần là của phân đoạn thuần túy hoặc phân trang một mức.
+D=4 lần là của phân trang ba mức.
+@q os-bank-ontap:026
+ref=os-lec-ch04:145-148
+why=Mỗi phần tử của bảng quản lý đoạn ứng với một modul của chương trình.
+A=1024 không phải con số cố định trong kỹ thuật phân đoạn.
+B=Chương trình có thể có nhiều modul hơn ba đoạn stack, data, code.
+D=Số phần tử xác định được khi biết số modul.
+@q os-bank-ontap:027
+ref=os-lec-ch04:243-244
+why=FCFS ở đây là FIFO. Lỗi tại 1, 2, 3, 4, 1, 2, 5, 3, 4 = 9 lần.
+A=7 là số lỗi của OPT với 3 khung.
+B=8 thiếu một lỗi so với mô phỏng từng bước.
+D=10 là số lỗi của FIFO với 4 khung (nghịch lý Belady).
+@q os-bank-ontap:028
+ref=os-lec-ch04:190-193;os-lec-ch04:240
+why=Lỗi trang xảy ra khi trường dấu hiệu M = 0, tức trang cần truy nhập chưa có trong bộ nhớ vật lý.
+A=Đây là hỏng phần cứng, không phải lỗi trang.
+C=Lỗi tính toán (như chia cho 0) là ngắt khác, không liên quan việc nạp trang.
+D=Độ lệch được tách từ các bit thấp của địa chỉ nên không thể vượt kích thước trang.
+@q os-bank-ontap:029
+ref=os-lec-ch05:75;os-lec-ch05:84-92
+why=Phân phối liên kết và chỉ mục đều dùng được các khối rời rạc, khối trống nào cũng tận dụng được.
+A=Đúng nhưng chưa đủ, chỉ mục cũng loại bỏ được.
+B=Đúng nhưng chưa đủ, liên kết cũng loại bỏ được.
+C=Phân phối liên tục cần dãy khối liền nhau nên gây phân đoạn ngoài.
+D=Sai vì gồm cả phân phối liên tục.
+@q os-bank-ontap:030
+ref=os-lec-ch05:133
+why=Hai byte cuối sector viết theo thứ tự trên đĩa là 55 AA.
+B=5A5A không phải chữ ký hệ thống.
+C=A5A5 không phải chữ ký hệ thống.
+D=AA55 là giá trị khi đọc thành một từ 16 bit (byte thấp trước); bài giảng viết theo thứ tự byte là 55AA.
+E=5AA5 không phải chữ ký hệ thống.
+@q os-bank-ontap:031
+ref=os-lec-ch05:91-92
+why=Mỗi khối chỉ mục chứa 1024/4 = 256 con trỏ. Ba mức cho 256^3 = 2^24 khối, mỗi khối 2^10 byte, tổng 2^34 byte = 16GB.
+A=256GB = 2^38 byte, thừa 16 lần.
+B=8TB = 2^43 byte, vượt xa ba mức chỉ mục.
+C=64MB = 256^2 * 1KB, mới tính hai mức.
+E=Giá trị đúng 16GB có trong các phương án.
+@q os-bank-ontap:032
+ref=os-lec-ch05:120-125
+why=Số hiệu = C*(số mặt)*(sector/rãnh) + H*(sector/rãnh) + S - 1 = 1*10*63 + 2*63 + 32 - 1 = 787.
+A=788 quên trừ 1, trong khi sector trên rãnh đánh số từ 1.
+B=113 118 đổi chỗ vai trò mặt đĩa và cylinder: 2*897*63 + 63 + 32 rồi lệch, không theo công thức.
+D=789 cộng thừa 2.
+E=113 117 cũng nhân với 897 cylinder thay vì 10 mặt đĩa.
+@q os-bank-ontap:033
+ref=os-lec-ch05:210
+why=Trường kích thước trong bản ghi file dài 4 byte = 32 bit nên file tối đa khoảng 2^32 byte = 4GB.
+A=16GB cần 34 bit, trường 4 byte không chứa được.
+B=2GB chỉ dùng 31 bit.
+C=8GB cần 33 bit.
+@q os-bank-ontap:034
+ref=os-lec-ch05:218
+why=Bit thư mục con là 10h, bit ẩn là 02h; cộng lại 12h.
+B=03h là ẩn + chỉ đọc, thiếu bit thư mục.
+C=02h chỉ có ẩn, thiếu bit thư mục.
+D=13h thừa bit chỉ đọc (01h).
+E=11h là thư mục + chỉ đọc, thiếu bit ẩn.
+@q os-bank-ontap:035
+ans=E
+ref=os-lec-ch05:144;os-lec-ch05:199
+why=Mỗi phần tử FAT32 dài 32 bit = 4 byte (chỉ dùng 28 bit làm số hiệu cluster), đúng như tên gọi FAT32. Nguồn ghi đáp án B "32 Byte", nhiều khả năng nhầm đơn vị.
+A=Kích thước phần tử cố định theo loại FAT, không theo cỡ đĩa.
+B=32 byte là kích thước một bản ghi file trong thư mục, không phải phần tử FAT.
+C=16 byte không phải kích thước phần tử FAT; FAT16 dùng 16 bit.
+D=Kích thước do loại FAT quy định, không do phiên bản hệ điều hành.
+@q os-bank-ontap:037
+ref=os-lec-ch05:199
+why=FAT32 dùng 28 bit nên giá trị kết thúc file là 0FFF FFFF.
+A=FFFF FFFF dùng cả 4 bit cao vốn để dành.
+B=0FFF FFF7 đánh dấu cluster hỏng.
+D=FFFF FFF0 không phải giá trị kết thúc file.
+E=0000 FFFF là dấu kết thúc của FAT16 viết trong 32 bit.
+@q os-bank-ontap:038
+ref=os-lec19-ch05:17
+why=Phân theo nguồn gốc, ngắt do chính hoạt động của tiến trình đang chạy gây ra là ngắt bên trong.
+A=Ngắt cứng do thiết bị phần cứng gây ra.
+B=Ngắt bên ngoài đến từ thiết bị ngoài tiến trình.
+C=Che được là cách phân loại theo khả năng quản lý, không theo nguồn gốc.
+D=Ngắt mềm do lệnh gọi ngắt, thuộc cách phân loại theo thiết bị.
+@q os-bank-ontap:039
+ref=os-lec19-ch05:23
+why=Vùng đệm gắn với thiết bị được xây dựng khi mở thiết bị/file, phục vụ riêng cho nó và bị xóa khi đóng.
+A=Xây dựng khi khởi tạo là đặc điểm của vùng đệm gắn với hệ thống.
+B=Tránh tạo xóa nhiều lần là ưu điểm của vùng đệm gắn với hệ thống.
+D=Thành tài nguyên găng là đặc điểm của vùng đệm gắn với hệ thống vì dùng chung.
+E=Tồn tại suốt thời gian hoạt động là đặc điểm của vùng đệm gắn với hệ thống.
+@q os-bank-ontap:040
+ref=os-lec19-ch05:40;os-lec19-ch05:45
+why=SSTF luôn chọn yêu cầu gần đầu đọc nhất, nên yêu cầu ở xa có thể bị bỏ lại mãi nếu liên tục có yêu cầu gần.
+A=FCFS phục vụ theo thứ tự đến.
+B=LOOK quét qua lại giữa các yêu cầu nên yêu cầu nào cũng được gặp.
+C=SCAN quét hết đĩa theo hai chiều nên yêu cầu nào cũng được gặp.
+E=FCFS, LOOK và SCAN đều không gây chờ vô hạn.
+@q os-bank-ontap:041
+ref=os-lec19-ch05:44
+why=Đầu đọc đi xuống tới yêu cầu nhỏ nhất (4) rồi quay lại phục vụ dần tới 19, không chạm biên đĩa, đúng kiểu LOOK.
+A=SCAN phải đi tới cylinder 0 trước khi quay lại.
+C=C-LOOK sau 4 sẽ nhảy tới 19 rồi phục vụ tiếp theo cùng chiều.
+D=FCFS sẽ theo thứ tự đến 15, 4, 12, 7, 19.
+E=C-SCAN phải đi tới biên rồi vòng sang biên kia.
+@q os-bank-ontap:042
+ref=os-lec19-ch05:40
+why=Chọn gần nhất: 8→7 (1) →4 (3) →12 (8) →15 (3) →19 (4), tổng 19.
+A=43 là quãng đường của FCFS.
+C=36 không ứng với dãy 8, 7, 4, 12, 15, 19.
+D=18 thiếu một đơn vị so với tổng 1+3+8+3+4.
+E=Giá trị đúng 19 có trong các phương án.
+@q os-bank-ontap:043
+ref=os-lec19-ch05:7
+why=Processor không điều khiển trực tiếp thiết bị mà thông qua thiết bị điều khiển (Device Controller).
+B=Đặt thiết bị ngoại vi trước thiết bị điều khiển là ngược thứ tự.
+C=Processor là nơi ra lệnh nên phải đứng đầu.
+D=Phương án A đúng với bài giảng.
+@q os-bank-ontap:044
+ref=os-lec19-ch05:7
+why=Chuỗi điều khiển là Processor → Device Controller → thiết bị vào ra.
+B=Thiết bị không nằm giữa processor và bộ điều khiển.
+C=Processor phải đứng đầu chuỗi điều khiển.
+D=Thiếu thiết bị vào ra ở cuối chuỗi.
+E=Thiếu processor ở đầu chuỗi.
+@q os-bank-ontap:045
+ref=os-lec19-ch05:17
+why=Ngắt trong ứng với sự kiện do chính tiến trình đang chạy gây ra, như lỗi trang hay chia cho 0.
+A=Gọi dịch vụ hệ điều hành bằng lệnh ngắt là ngắt mềm.
+C=Sự kiện do thiết bị phần cứng gây ra là ngắt ngoài.
+D=Bắt buộc phải xử lý là khái niệm ngắt không che được.
+E=Ngắt lồng nhau chỉ nói về thời điểm xảy ra, không phải định nghĩa ngắt trong.
+@q os-bank-ontap:046
+ref=os-lec19-ch05:17
+why=Tín hiệu đến từ ổ đĩa nên là ngắt ngoài; processor bỏ qua được nên là ngắt che được.
+A=Nguồn gây ngắt là thiết bị, không phải tiến trình đang chạy.
+B=Processor đã bỏ qua ngắt nên nó che được.
+D=Ngắt mềm do lệnh chương trình gọi, ở đây là tín hiệu phần cứng.
+E=Phần "không che được" sai vì ngắt đã bị bỏ qua.
+@q os-bank-ontap:047
+ref=os-lec19-ch05:21-22
+why=Phòng đệm không làm thiết bị chạy nhanh hơn; nó chỉ giảm số lần truy nhập và thời gian chờ.
+B=Thực hiện song song vào ra với các thao tác khác là mục đích của phòng đệm.
+C=Phòng đệm tách tốc độ xử lý khỏi tốc độ thiết bị.
+D=Làm việc theo từng khối nên giảm số thao tác vật lý.
+E=Vùng đệm vào cho phép đọc trước dữ liệu.
+@q os-bank-ontap:048
+ref=os-lec19-ch05:23
+why=Vùng đệm gắn với hệ thống không gắn với thiết bị cụ thể; xây dựng riêng cho từng thiết bị là loại gắn với thiết bị.
+A=Đúng là đặc trưng: xây dựng khi khởi tạo hệ thống.
+B=Đúng là đặc trưng: tránh tạo xóa nhiều lần.
+D=Đúng là đặc trưng: trở thành tài nguyên găng, phải điều độ.
+E=Đúng là đặc trưng: tồn tại suốt quá trình hoạt động.
+@q os-bank-ontap:049
+ref=os-lec19-ch05:38;os-lec-ch02:147
+why=SRTF (Shortest Remaining Time First) là thuật toán điều phối CPU.
+A=FCFS dùng được cho cả điều phối đĩa.
+B=LOOK là chiến lược điều phối đĩa.
+C=SCAN là chiến lược điều phối đĩa.
+D=SSTF chọn yêu cầu có thời gian định vị ngắn nhất, là chiến lược điều phối đĩa.
+@q os-bank-ontap:050
+ref=os-lec19-ch05:44
+why=Chỉ đi giữa yêu cầu nhỏ nhất và lớn nhất (LOOK), phục vụ một chiều và bỏ qua khi quay về (Circular), tức C-LOOK.
+A=C-SCAN đi tới tận biên đĩa chứ không dừng ở yêu cầu xa nhất.
+B=LOOK phục vụ cả khi quay trở lại.
+C=SCAN đi tới biên đĩa và phục vụ cả hai chiều.
+D=SSTF chọn yêu cầu gần nhất, không quét theo chiều.
+@q os-bank-ontap:051
+ref=os-lec19-ch05:39
+why=Theo thứ tự đến: 8→15 (7) →4 (11) →12 (8) →7 (5) →19 (12), tổng 43.
+B=19 là quãng đường của SSTF.
+C=36 bỏ sót đoạn đầu 8→15 dài 7.
+D=18 không khớp tổng các đoạn.
+E=Giá trị đúng 43 có trong các phương án.
+@q os-bank-ontap:052
+ref=os-lec19-ch05:44
+why=Đi xuống tới 4, nhảy thẳng lên yêu cầu lớn nhất 19 rồi tiếp tục phục vụ theo chiều giảm, đúng kiểu C-LOOK.
+A=SCAN đi tới 0 rồi phục vụ theo chiều tăng.
+B=LOOK sau 4 sẽ phục vụ 12, 15, 19.
+D=SSTF sau 4 sẽ chọn 12 là gần nhất.
+E=C-SCAN phải đi tới 0 rồi sang biên bên kia.
+@q os-bank-ontap:053
+ref=os-lec19-ch05:41
+why=SCAN đi xuống phục vụ 7, 4, chạm cylinder 0 rồi quay lại phục vụ 12, 15, 19.
+A=Đây là C-LOOK.
+B=Đây là LOOK, không đi tới cylinder 0.
+D=Đây không phải quét một chiều: 15 rồi 4 rồi 12 là thứ tự gần FCFS.
+E=Nhảy từ 0 sang 19 rồi phục vụ giảm dần là C-SCAN.
+@q os-bank-ontap:054
+ref=os-lec19-ch05:41
+why=Vừa đi từ 12 tới 15 nên đang đi lên: phục vụ 18, 19, 25, chạm biên 29 rồi quay lại 13, 9, 6.
+A=Không chạm biên 29, đây là LOOK.
+B=Đi xuống trước là sai chiều đang di chuyển.
+D=Cũng sai chiều, đầu đọc đang đi lên.
+E=Từ 29 về 6 rồi phục vụ tăng dần là C-SCAN.
+@q os-bank-ontap:055
+ref=os-lec19-ch05:44
+why=Đang đi lên: phục vụ 18, 19, 25 rồi quay ngay về yêu cầu nhỏ nhất 6, tiếp tục 9, 13.
+A=Phục vụ cả chiều về, đây là LOOK.
+B=Sai chiều di chuyển ban đầu.
+D=Sai chiều và đi tới biên 0.
+E=Đi tới biên 29 là C-SCAN, C-LOOK dừng ở yêu cầu xa nhất.
+@q os-bank-ontap:056
+ref=os-lec19-ch05:40
+why=Gần nhất lần lượt: 13 (cách 2), 9 (cách 4), 6 (cách 3), rồi 18, 19, 25.
+A=Từ 15, cylinder 13 cách 2 còn 18 cách 3 nên không thể chọn 18 trước.
+B=SSTF không đi tới biên 29.
+D=SSTF không đi tới biên 0.
+E=Đây là C-LOOK.
+@q os-bank-ontap:057
+ref=os-lec19-ch05:39
+why=Đề dùng dữ liệu của các câu trước (đầu đọc ở 15; yêu cầu 9, 19, 13, 25, 6, 18): 6 + 10 + 6 + 12 + 19 + 12 = 65.
+B=59 thiếu đoạn đầu 15→9 dài 6.
+C=37 không khớp tổng các đoạn.
+D=28 là quãng đường của SSTF (2+4+3+12+1+6).
+E=Giá trị đúng 65 có trong các phương án.
+@q os-bank-ontap:058
+ref=os-lec19-ch05:41
+why=Đang đi xuống: phục vụ 7, 4, chạm cylinder 0 rồi quay lại phục vụ 12, 15, 19.
+A=Đây là C-LOOK.
+B=Đây là LOOK vì không đi tới 0.
+D=Không theo chiều quét nào.
+E=Từ 0 nhảy sang 19 rồi giảm dần là C-SCAN.
+@q os-bank-ontap:059
+ref=os-lec-ch05:51
+why=Mở file đưa thông tin của file vào bảng file đang mở, các thao tác sau dùng luôn thông tin này.
+A=Tạo file thêm bản ghi mới vào thư mục.
+B=Xóa file phải tìm bản ghi của nó trong thư mục.
+D=Đọc file cần thông tin vị trí; chính Open cung cấp sẵn thông tin đó.
+E=Ghi file cũng cần thông tin vị trí do Open cung cấp.
+@q os-bank-ontap:060
+ref=os-lec-ch05:70-92
+why=Cả ba đều cấp phát theo khối nên phần thừa ở khối cuối của file vẫn lãng phí.
+A=Liên kết vẫn dư ở khối cuối, còn tốn chỗ cho con trỏ.
+B=Chỉ mục vẫn dư ở khối cuối và trong khối chỉ mục.
+C=Liên tục vẫn dư ở khối cuối.
+E=Có phân đoạn trong vì kích thước file hiếm khi là bội của kích thước khối.
+@q os-bank-ontap:061
+ref=os-lec-ch05:84
+why=Mỗi phần tử FAT chứa số hiệu khối kế tiếp của file, tạo thành danh sách liên kết.
+B=FAT không có khối chỉ mục riêng cho từng file.
+C=Các cluster của file có thể nằm rời rạc.
+D=FAT không yêu cầu các khối liền nhau.
+E=Bảng FAT là danh sách liên kết gom vào một chỗ, bài giảng xếp vào phân phối liên kết.
+@q os-bank-ontap:062
+ref=os-lec-ch05:84
+why=Các khối nối bằng con trỏ; con trỏ lỗi thì mất liên kết tới phần còn lại của file.
+A=Muốn tới khối n phải duyệt n-1 khối trước.
+B=File mở rộng được tới khi hết khối trống.
+C=Chỉ cần nối thêm khối trống bất kỳ nên dễ mở rộng.
+E=Dùng được khối rời rạc nên không có phân đoạn ngoài.
+@q os-bank-ontap:063
+ref=os-lec-ch05:220
+why=Năm 2021-1980 = 41 (0101001), tháng 1 (0001), ngày 13 (01101): 0101 0010 0010 1101 = 522Dh.
+A=2D52 là thứ tự byte khi lưu trên đĩa, không phải giá trị.
+B=D0A9 không khớp cách ghép năm-tháng-ngày.
+D=291D sai vị trí các trường bit.
+E=Giá trị đúng 522D có trong các phương án.
+@q os-bank-ontap:064
+ref=os-lec-ch05:199
+why=FAT32 dùng 28 bit, giá trị đánh dấu cluster hỏng là 0FFF FFF7.
+A=0FFF FFFE thuộc nhóm giá trị kết thúc file.
+C=0FFF FFFF đánh dấu cluster cuối của file.
+D=FFFF FFF7 dùng cả 4 bit cao vốn để dành.
+E=0000 00F7 là số hiệu cluster bình thường.
+@q os-bank-ontap:065
+ref=os-lec-ch05:210;os-lec-ch05:220
+why=Ngày tạo ở offset 10h là 47 4A → 4A47h = 0100101 0010 00111: năm 1980+37 = 2017, tháng 2, ngày 7.
+A=21/09/2014 giải mã từ 4535h, là ngày cập nhật cuối.
+C=Không trường ngày nào trong bản ghi cho giá trị này.
+D=09/06/2021 giải mã từ 52C9h, là ngày truy nhập cuối.
+E=Không trường ngày nào trong bản ghi cho giá trị này.
+@q os-bank-ontap:066
+ref=os-lec-ch05:210;os-lec-ch05:219
+why=Giờ tạo ở offset 0Eh là A2 49 → 49A2h = 01001 001101 00010: 9 giờ 13 phút 4 giây.
+B=20h18m có được khi quên đảo byte, đọc thành A249h.
+C=00h47m giải mã từ 05F0h, là giờ cập nhật cuối.
+D=09h05m đúng giờ nhưng tách sai 6 bit phút.
+E=Giá trị đúng 09h13m có trong các phương án.
+@q os-bank-ontap:067
+ref=os-lec-ch05:218
+why=02h là mặt nạ của bit ẩn; R & 0x02 khác 0 nghĩa là bit ẩn đang bật.
+B=Bit chỉ đọc có mặt nạ 01h.
+C=Hệ thống là 04h, chỉ đọc là 01h, phép AND với 02h không kiểm tra hai bit này.
+D=Bit hệ thống có mặt nạ 04h.
+E=Phép AND này không cho biết gì về bit chỉ đọc.
+@q os-bank-ontap:068
+ref=os-lec-ch05:199-205
+why=Bản trong nguồn thiếu bảng FAT. Dùng bảng của đề cuối kỳ 20241 (cùng dạng câu): 05 → 07 → 0B → 0F → 18 → 0C → kết thúc, tổng 6 cluster.
+A=Chuỗi chưa kết thúc sau 4 cluster, 0F còn trỏ tới 18.
+B=Chuỗi chưa kết thúc sau 5 cluster, 18 còn trỏ tới 0C.
+D=0C đã mang giá trị kết thúc nên không có cluster thứ 7.
+E=0C đã mang giá trị kết thúc nên không có cluster thứ 8.

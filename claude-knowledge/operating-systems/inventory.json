@@ -1,0 +1,582 @@
+[
+ {
+  "id": "os-bank-300",
+  "kind": "question-bank",
+  "source": "input-materials/operating-systems/exercises/Ngan_hang_300_cau_hoi_Giua_ky_Nguyen_ly_HDH.html",
+  "status": "PROCESSED",
+  "pages": null,
+  "unprocessed": [],
+  "questions": 300,
+  "note": "",
+  "outputs": [
+   "sources/os-bank-300.md",
+   "questions/os-bank-300.json"
+  ]
+ },
+ {
+  "id": "os-ol-3f",
+  "kind": "outline",
+  "source": "input-materials/operating-systems/exercises/Nguyen_Ly_H_Diu_Hanh.pdf",
+  "status": "PROCESSED",
+  "pages": 52,
+  "unprocessed": [],
+  "questions": 16,
+  "note": "",
+  "outputs": [
+   "sources/os-ol-3f.md",
+   "questions/os-ol-3f.json"
+  ]
+ },
+ {
+  "id": "os-bank-326",
+  "kind": "question-bank",
+  "source": "input-materials/operating-systems/exercises/Quiz_He_Dieu_Hanh_Chuong_2_326_cau.html",
+  "status": "PROCESSED",
+  "pages": null,
+  "unprocessed": [],
+  "questions": 326,
+  "note": "",
+  "outputs": [
+   "sources/os-bank-326.md",
+   "questions/os-bank-326.json"
+  ]
+ },
+ {
+  "id": "os-bank-tn",
+  "kind": "question-bank",
+  "source": "input-materials/operating-systems/exercises/tonghopcauhoitracnghiemhdh-130529183632-phpapp02.pdf",
+  "status": "PROCESSED",
+  "pages": 12,
+  "unprocessed": [],
+  "questions": 180,
+  "note": "",
+  "outputs": [
+   "sources/os-bank-tn.md",
+   "questions/os-bank-tn.json"
+  ]
+ },
+ {
+  "id": "os-note-c1-1",
+  "kind": "notes",
+  "source": "input-materials/operating-systems/lectures/C1.1 Khái niệm, lịch sử, định nghĩa và phân loại HĐH.txt",
+  "status": "PROCESSED",
+  "pages": null,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/os-note-c1-1.md"
+  ]
+ },
+ {
+  "id": "os-note-c1-2",
+  "kind": "notes",
+  "source": "input-materials/operating-systems/lectures/C1.2 Các khái niệm trong HĐH.txt",
+  "status": "PROCESSED",
+  "pages": null,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/os-note-c1-2.md"
+  ]
+ },
+ {
+  "id": "os-note-c1-3",
+  "kind": "notes",
+  "source": "input-materials/operating-systems/lectures/C1.3 Cấu trúc HĐH.txt",
+  "status": "PROCESSED",
+  "pages": null,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/os-note-c1-3.md"
+  ]
+ },
+ {
+  "id": "os-note-c1-4",
+  "kind": "notes",
+  "source": "input-materials/operating-systems/lectures/C1.4 Tính chất và nguyên tắc xây dựng HĐH.txt",
+  "status": "PROCESSED",
+  "pages": null,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/os-note-c1-4.md"
+  ]
+ },
+ {
+  "id": "os-note-c2-1",
+  "kind": "notes",
+  "source": "input-materials/operating-systems/lectures/C2.1 Tiến trình - Khái niệm tiến trình.txt",
+  "status": "PROCESSED",
+  "pages": null,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/os-note-c2-1.md"
+  ]
+ },
+ {
+  "id": "os-note-c2-2",
+  "kind": "notes",
+  "source": "input-materials/operating-systems/lectures/C2.2 Tiến trình - Điều phối tiến trình.txt",
+  "status": "PROCESSED",
+  "pages": null,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/os-note-c2-2.md"
+  ]
+ },
+ {
+  "id": "os-note-c2-3",
+  "kind": "notes",
+  "source": "input-materials/operating-systems/lectures/C2.3 Tiến trình - Thao tác trên tiến trình.txt",
+  "status": "PROCESSED",
+  "pages": null,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/os-note-c2-3.md"
+  ]
+ },
+ {
+  "id": "os-note-c2-4",
+  "kind": "notes",
+  "source": "input-materials/operating-systems/lectures/C2.4 Tiến trình - Hợp tác tiến trình và truyền thông liên TT.txt",
+  "status": "PROCESSED",
+  "pages": null,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/os-note-c2-4.md"
+  ]
+ },
+ {
+  "id": "os-note-c2-5",
+  "kind": "notes",
+  "source": "input-materials/operating-systems/lectures/C2.5 TN Găng và điều độ TT.txt",
+  "status": "PROCESSED",
+  "pages": null,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/os-note-c2-5.md"
+  ]
+ },
+ {
+  "id": "os-lec-dta",
+  "kind": "slides",
+  "source": "input-materials/operating-systems/lectures/HĐH _ thầy Đỗ Tuấn Anh.pdf",
+  "status": "PROCESSED",
+  "pages": 36,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/os-lec-dta.md"
+  ]
+ },
+ {
+  "id": "os-lec-ch05",
+  "kind": "slides",
+  "source": "input-materials/operating-systems/lectures/IT3070-Five.pdf",
+  "status": "PROCESSED",
+  "pages": 243,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/os-lec-ch05.md"
+  ]
+ },
+ {
+  "id": "os-lec-ch04",
+  "kind": "slides",
+  "source": "input-materials/operating-systems/lectures/IT3070-Four.pdf",
+  "status": "PROCESSED",
+  "pages": 254,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/os-lec-ch04.md"
+  ]
+ },
+ {
+  "id": "os-lec-ch01",
+  "kind": "slides",
+  "source": "input-materials/operating-systems/lectures/IT3070-One.pdf",
+  "status": "PROCESSED",
+  "pages": 114,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/os-lec-ch01.md"
+  ]
+ },
+ {
+  "id": "os-lec-ch03",
+  "kind": "slides",
+  "source": "input-materials/operating-systems/lectures/IT3070-Three.pdf",
+  "status": "PROCESSED",
+  "pages": 325,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/os-lec-ch03.md"
+  ]
+ },
+ {
+  "id": "os-lec-ch02",
+  "kind": "slides",
+  "source": "input-materials/operating-systems/lectures/IT3070-Two.pdf",
+  "status": "PROCESSED",
+  "pages": 158,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/os-lec-ch02.md"
+  ]
+ },
+ {
+  "id": "os-lec-notes",
+  "kind": "lecture-notes",
+  "source": "input-materials/operating-systems/lectures/OS_LectureNotes_20251.pdf",
+  "status": "PROCESSED",
+  "pages": 173,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/os-lec-notes.md"
+  ]
+ },
+ {
+  "id": "os-zip-lec",
+  "kind": "archive",
+  "source": "input-materials/operating-systems/lectures/drive-download-20261229T133712Z-1-001.zip",
+  "status": "PROCESSED",
+  "pages": null,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/os-zip-lec.md"
+  ]
+ },
+ {
+  "id": "os-exam-gk20242",
+  "kind": "scan-exam",
+  "source": "input-materials/operating-systems/past-exams/OS - giữa kì 20242.pdf",
+  "status": "PROCESSED",
+  "pages": 3,
+  "unprocessed": [],
+  "questions": 32,
+  "note": "",
+  "outputs": [
+   "sources/os-exam-gk20242.md",
+   "questions/os-exam-gk20242.json"
+  ]
+ },
+ {
+  "id": "os-exam-gk-huy",
+  "kind": "scan-exam",
+  "source": "input-materials/operating-systems/past-exams/OS - giữa kì thầy Huy.pdf",
+  "status": "PROCESSED",
+  "pages": 16,
+  "unprocessed": [],
+  "questions": 83,
+  "note": "",
+  "outputs": [
+   "sources/os-exam-gk-huy.md",
+   "questions/os-exam-gk-huy.json"
+  ]
+ },
+ {
+  "id": "os-exam-gk-hai",
+  "kind": "scan-exam",
+  "source": "input-materials/operating-systems/past-exams/OS - giữa kì thầy Hải.pdf",
+  "status": "PROCESSED",
+  "pages": 38,
+  "unprocessed": [
+   33,
+   34
+  ],
+  "questions": 67,
+  "note": "",
+  "outputs": [
+   "sources/os-exam-gk-hai.md",
+   "questions/os-exam-gk-hai.json"
+  ]
+ },
+ {
+  "id": "os-exam-gk-tanh",
+  "kind": "exam",
+  "source": "input-materials/operating-systems/past-exams/OS - giữa kì thầy Tuấn Anh.pdf",
+  "status": "PROCESSED",
+  "pages": 4,
+  "unprocessed": [],
+  "questions": 64,
+  "note": "",
+  "outputs": [
+   "sources/os-exam-gk-tanh.md",
+   "questions/os-exam-gk-tanh.json"
+  ]
+ },
+ {
+  "id": "os-exam-gk-hai-studocu",
+  "kind": "scan-exam",
+  "source": "input-materials/operating-systems/past-exams/[studocu.com] - OS - giữa kì thầy Hải.pdf",
+  "status": "PROCESSED",
+  "pages": 35,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "Bản sao trang 5–38 của os-exam-gk-hai",
+  "outputs": [
+   "sources/os-exam-gk-hai-studocu.md",
+   "questions/os-exam-gk-hai-studocu.json"
+  ]
+ },
+ {
+  "id": "os-zip-exam",
+  "kind": "archive",
+  "source": "input-materials/operating-systems/past-exams/drive-download-20261229T133743Z-1-001.zip",
+  "status": "PROCESSED",
+  "pages": null,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/os-zip-exam.md"
+  ]
+ },
+ {
+  "id": "os-exam-thu20202",
+  "kind": "scan-exam",
+  "source": "input-materials/operating-systems/past-exams/Đề-thi-thử-nguyên-lý-hệ-điều-hành.pdf",
+  "status": "PROCESSED",
+  "pages": 7,
+  "unprocessed": [],
+  "questions": 20,
+  "note": "",
+  "outputs": [
+   "sources/os-exam-thu20202.md",
+   "questions/os-exam-thu20202.json"
+  ]
+ },
+ {
+  "id": "os-ref-a",
+  "kind": "reference",
+  "source": "input-materials/operating-systems/references/a.docx",
+  "status": "PROCESSED",
+  "pages": 20,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/os-ref-a.md"
+  ]
+ },
+ {
+  "id": "os-textbook",
+  "kind": "textbook",
+  "source": "input-materials/operating-systems/textbooks/Abraham-Silberschatz-Operating-System-Concepts-10th-2018.pdf",
+  "status": "PROCESSED",
+  "pages": 1278,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/os-textbook.md"
+  ]
+ },
+ {
+  "id": "os-lec19-ch01",
+  "kind": "slides",
+  "source": "input-materials/operating-systems/lectures/drive-download-20261229T133712Z-1-001.zip!/HDH_chuong 1_2019_color.pdf",
+  "status": "PROCESSED",
+  "pages": 111,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/os-lec19-ch01.md"
+  ]
+ },
+ {
+  "id": "os-lec19-ch02",
+  "kind": "slides",
+  "source": "input-materials/operating-systems/lectures/drive-download-20261229T133712Z-1-001.zip!/HDH_chuong 2_2019_color.pdf",
+  "status": "PROCESSED",
+  "pages": 348,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/os-lec19-ch02.md"
+  ]
+ },
+ {
+  "id": "os-lec19-ch03",
+  "kind": "slides",
+  "source": "input-materials/operating-systems/lectures/drive-download-20261229T133712Z-1-001.zip!/HDH_chuong 3_2019_color.pdf",
+  "status": "PROCESSED",
+  "pages": 140,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/os-lec19-ch03.md"
+  ]
+ },
+ {
+  "id": "os-lec19-ch04",
+  "kind": "slides",
+  "source": "input-materials/operating-systems/lectures/drive-download-20261229T133712Z-1-001.zip!/HDH_chuong 4_2019_color.pdf",
+  "status": "PROCESSED",
+  "pages": 200,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/os-lec19-ch04.md"
+  ]
+ },
+ {
+  "id": "os-lec19-ch05",
+  "kind": "slides",
+  "source": "input-materials/operating-systems/lectures/drive-download-20261229T133712Z-1-001.zip!/HDH_chuong 5_2019_color.pdf",
+  "status": "PROCESSED",
+  "pages": 46,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/os-lec19-ch05.md"
+  ]
+ },
+ {
+  "id": "os-exam-ck20221",
+  "kind": "scan-exam",
+  "source": "input-materials/operating-systems/past-exams/drive-download-20261229T133743Z-1-001.zip!/OS - cuối kì 20221.pdf",
+  "status": "PROCESSED",
+  "pages": 32,
+  "unprocessed": [],
+  "questions": 39,
+  "note": "",
+  "outputs": [
+   "sources/os-exam-ck20221.md",
+   "questions/os-exam-ck20221.json"
+  ]
+ },
+ {
+  "id": "os-exam-ck20241",
+  "kind": "scan-exam",
+  "source": "input-materials/operating-systems/past-exams/drive-download-20261229T133743Z-1-001.zip!/OS - cuối kì 20241.pdf",
+  "status": "PROCESSED",
+  "pages": 21,
+  "unprocessed": [],
+  "questions": 37,
+  "note": "",
+  "outputs": [
+   "sources/os-exam-ck20241.md",
+   "questions/os-exam-ck20241.json"
+  ]
+ },
+ {
+  "id": "os-exam-gk-bang",
+  "kind": "scan-exam",
+  "source": "input-materials/operating-systems/past-exams/drive-download-20261229T133743Z-1-001.zip!/OS - giữa kì thầy Bằng.pdf",
+  "status": "PROCESSED",
+  "pages": 5,
+  "unprocessed": [],
+  "questions": 44,
+  "note": "",
+  "outputs": [
+   "sources/os-exam-gk-bang.md",
+   "questions/os-exam-gk-bang.json"
+  ]
+ },
+ {
+  "id": "os-note-hai",
+  "kind": "notes",
+  "source": "input-materials/operating-systems/past-exams/drive-download-20261229T133743Z-1-001.zip!/OS - note thầy Hải.pdf",
+  "status": "PROCESSED",
+  "pages": 38,
+  "unprocessed": [],
+  "questions": 105,
+  "note": "",
+  "outputs": [
+   "sources/os-note-hai.md",
+   "questions/os-note-hai.json"
+  ]
+ },
+ {
+  "id": "os-quiz-hai",
+  "kind": "scan-exam",
+  "source": "input-materials/operating-systems/past-exams/drive-download-20261229T133743Z-1-001.zip!/OS - quiz thầy Hải.pdf",
+  "status": "PROCESSED",
+  "pages": 8,
+  "unprocessed": [],
+  "questions": 9,
+  "note": "",
+  "outputs": [
+   "sources/os-quiz-hai.md",
+   "questions/os-quiz-hai.json"
+  ]
+ },
+ {
+  "id": "os-exam-thu20232",
+  "kind": "scan-exam",
+  "source": "input-materials/operating-systems/past-exams/drive-download-20261229T133743Z-1-001.zip!/OS - thi thử kì 20232.pdf",
+  "status": "PROCESSED",
+  "pages": 3,
+  "unprocessed": [],
+  "questions": 11,
+  "note": "",
+  "outputs": [
+   "sources/os-exam-thu20232.md",
+   "questions/os-exam-thu20232.json"
+  ]
+ },
+ {
+  "id": "os-bank-ontap",
+  "kind": "question-bank",
+  "source": "input-materials/operating-systems/past-exams/drive-download-20261229T133743Z-1-001.zip!/OS - ôn tập_tracnghiem.pdf",
+  "status": "PROCESSED",
+  "pages": 63,
+  "unprocessed": [],
+  "questions": 269,
+  "note": "",
+  "outputs": [
+   "sources/os-bank-ontap.md",
+   "questions/os-bank-ontap.json"
+  ]
+ },
+ {
+  "id": "os-ol-tuluan",
+  "kind": "exercise",
+  "source": "input-materials/operating-systems/past-exams/drive-download-20261229T133743Z-1-001.zip!/OS-ôn-tập-tự-luận.pdf",
+  "status": "PROCESSED",
+  "pages": 7,
+  "unprocessed": [],
+  "questions": 9,
+  "note": "",
+  "outputs": [
+   "sources/os-ol-tuluan.md",
+   "questions/os-ol-tuluan.json"
+  ]
+ }
+]

@@ -1,0 +1,486 @@
+{
+  "schema_version": "1.0.0",
+  "subject": "ktpm",
+  "collection": "exercise-bank",
+  "summary": {
+    "total_chapters": 8,
+    "total_pages_covered": 102,
+    "total_diagram_pages_rendered": 15
+  },
+  "questions": [
+    {
+      "id": "q-ktpm-bbt-ch02-001",
+      "subject": "ktpm",
+      "type": "essay",
+      "chapter": "ch02",
+      "topic": "Chương 2: Vòng đời phần mềm",
+      "question_text": "Bộ bài tập Chương 2: Vòng đời phần mềm (tr. 9–14) — Case study: Hệ thống Quản lý thu phí, đóng góp & nhân/hộ khẩu.",
+      "content_extract": "[tr. 9] Nhập môn Công nghệ phần mềm – Bộ bài tập 9 CHƯƠNG 2 VÒNG ĐỜI PHẦN MỀM Bài 2.1 Tổng hợp và phân tích dữ liệu của dự án Hướng dẫn: Tiến hành tổng hợp các thông tin cơ bản nhất của dự án. Đây là tài liệu ban đầu, xuyên suốt trong dự án. Về thông tin tổng hợp, có thể bao gồm nhiều khía cạnh, tùy theo độ phức tạp hay kiểu hình của dự án. Thông thường, tài liệu tổng hợp thông tin ban đầu trùng hay có nhiều nội dung sẽ được kế thừa dùng làm bản “Tuyên ngôn dự án” (Project charter) Tài liệu này thường được thực hiện thông bởi người quản lý của đơn vị (hoặc cũng có thể là quản lý dự án), sau khi tìm hiểu và thu thập các thông tin, sẽ tiến hành báo cáo và gửi cho các đơn vị liên quan Tài liệu này có thể được sử dụng với những tên khác như “Điều lệ dự án”, “Tờ trình chủ trương”, “Báo cáo nghiên cứu khả thi”. Bảng 2-1: Thông tin chung của dự án 1. Thông tin chung Tên dự án Tên dự án được sử dụng Nhà tài trợ dự án Tên đơn vị tài trợ, đơn vị cung cáp kinh phí cho dự án Đơn vị thực hiện Tên đơn vị tiến hành thực hiện dự án (có thể trùng với tên đơn vị tài trợ) Phạm vi của dự án: Mô tả phạm vi áp dụng của dự án hay những chức năng quan trọng hướng tới, hay hiệu quả mà sản phẩm dự án mang lại Một số chú ý Thông tin chú ý liên quan tới đặc thù của dự án.\n[tr. 10] Nhập môn Công nghệ phần mềm – Bộ bài tập 10 Ngoài ra cũng cần cung cấp bổ sung nếu có như các thông tin về mục tiêu, hoàn cảnh ra đời của dự án, các thông tin về các bên liên quan hay đại diện các đầu mối sẽ phối hợp trong quá trình phát triển dự án. Đây là tài liệu ban đầu, mang tính tổng hợp thông tin về dự án và khái quát hóa các tính năng, mục tiêu mà dự án hướng tới. Bài 2.2 Tổng hợp và chuẩn bị các tài liệu phân tích kĩ thuật của dự án Hướng dẫn: Từ các thông tin thu thập được từ phần trước, tiến hành xây dựng các tài liệu mô tả kĩ thuật của dự án. Các tài liệu có thể bao gồm • Tài liệu SRS (Software Requirement Specification): Là tài liệu yêu cầu có cấu trúc và chi tiết, gồm các yêu cầu về chức năng (function requirements), phi chức năng (non-function requirements) và tất cả các điều kiện khác mà phần mềm cần đáp ứng. Ví dụ trong bài toán của tài liệu này + Về mặt chức năng/tính năng ghi rõ danh sách các chức năng của hệ thống quản lý thu phí trong chung cư. Việc này thường được mô tả thông qua các biểu đồ use-case của dự án (Xem ví dụ ở phần Bài 6 của tài liệu này) + Để làm rõ về mặt tính năng, chức năng: có thể sử dụng bổ sung các bảng mô tả từng trường hợp use-case cụ thể; hoặc dùng các biểu đồ UML như biểu đồ sequence diagram để mô tả luông nghiệp vụ tương ứng với use-case hay chức năng mong muốn. + Về các yêu cầu phi chức năng: như việc phân quyền, độ mật của thông tin, thời gian phục vụ của hệ thống 24/7…. + Về các yêu cầu dữ liệu và thiết kế cơ sở dữ liệu dùng trong bài toán: Bao gồm sơ đồ liên kết, bảng mô tả rõ các trường dữ liệu cùng với kiểu dữ liệu tương ứng. ….. Có thể tham khảo Chương 6 của tài liệu này để biết chi tiết cách thức xây dựng các biểu đồ use-case, chức năng sẽ được lưu trữ trong tài liệu này.\n[tr. 11] Nhập môn Công nghệ phần mềm – Bộ bài tập 11 Bài 2.3 Đề xuất dự kiến quy trình, kế hoạch phát triển phần mềm phù hợp Hướng dẫn: Bước 1: Lựa chọn hình thức, mô hình quy trình phát triển phần mềm sẽ áp dụng trong dự án: Tiến hành phân tính và trả lời một số câu hỏi để xác định và đề xuất mô hình sẽ áp dụng trong quá trình phát triển dự án. Các câu hỏi có thể ví dụ như sau: 1. Phần mềm mới hay không? 2. Phạm vị áp dụng như thế nào?: phần mềm nội bộ, thay đổi cách thức quản lý thông tin thu phí và thông tin hộ dân cư ở chung cư Blue Moon 3. Vai trò của các bên liên quan ra sao? 4. Quy trình nghiệp vụ cụ thể đã rõ ràng chưa?: tương đối rõ khi chuyển đổi cách quản lý thu phí thông thường qua phần mềm. Tuy nhiên, cần phải làm rõ và điều chỉnh phù hợp 5. Kích thước phần mềm sẽ như nào?: nhỏ, 6. Đội ngũ lập trình cần thiết cho dự án khoảng bao nhiêu Sau khi trả lời các câu hỏi trên sẽ đề xuất mô hình phù hợp, song song với mô hình quản lý sẽ là các thành viên tham ra dự án cùng với các vai trò của thành viên. Ví dụ, áp dụng mô hình phát triển phần mềm linh hoạt (Agile) có thể có các đề xuất về thanh viên như sau:\n[tr. 12] Nhập môn Công nghệ phần mềm – Bộ bài tập 12 Hình 2-1: Ví dụ về danh sách thành viên tham gia dự án Như vậy, chúng ta cần phải chỉ rõ các vai trò của thành viên trong dự án. Sau khi có thành viên, hiểu rõ nguồn lực mà dự án có thể sử dụng, chúng ta có thể tiến hành song song các bước 2-1 và 2-2 về kế hoạch tổng thể và các quy định cần chú ý trong quy trình.\n[tr. 13] Nhập môn Công nghệ phần mềm – Bộ bài tập 13 Bước 2-1: Đề xuất kế hoạch tổng thể ban đầu của dự án: Một bảng kế hoạch ban đầu có thể như hình bên dưới. Bao gồm các mốc thời gian đối với từng cong đoạn trong các pha của phát triển phẩn mềm Hình 2-2: Ví dụ về master plan của dự án Bước 2-2: Đề nghị các quy định áp dụng cụ thể đối với quy trình • Bao gồm các quy định về phân chia quản lý trách nhiệm • Định nghĩa rõ các công việc/nhiệm vụ như thế nào được coi là xong. Quá trình xác định một công việc hay nhiệm vụ xong cần phải qua các giai đoạn nào. Ví dụ: - B1: nhận công việc, nhiệm vụ - B2: tiến hành phát triển - B3: Tiến hành kiểm thử, rà soát - B4-1: chuyển sang trạng thái hoàn thành nếu kiểm thử thành công - B4-2: Nếu kiểm thử không thành công thì chuyển sang B2. (Chú ý: đây chỉ là ví dụ, tùy bài toán và yêu cầu chặt chẽ có thể quy định chi tiết hơn) • Quy định về quản lý mã nguồn, quản lý phiên bản: Cần chỉ rõ công cụ, môi trường phát triển và quản lý phiên bản mã nguồn • Quy định về quyền người được tiến hành deploy sản phẩm. Điều này là cần thiết đối với các dự án có nhiều thành viên. Khi đó, việc deployment cần phải là người có trách nhiệm và kinh nghiệm. Thường là người quản lý dự án. • Quy định về vấn đề giao tiếp: giao tiếp qua kênh nào, công cụ nào, thời hạn phải cung cấp thông tin hay mức độ chi tiết về thông tin cần có….\n[tr. 14] Nhập môn Công nghệ phần mềm – Bộ bài tập 14 • Các quy định khác nếu có: như các vấn đề liên quan đến khen/thưởng nội bộ nhóm, giờ giấc ,…. Chú ý: Tất cả các vấn đề trên cần phải được văn bản hóa và lưu lại trong quá trình thực hiện dự án. Bài 2.4 Các tài liệu liên quan trong quá trình vận hành phát triển dự án Hướng dẫn: Xem xét và cập nhật tài liệu dự án thường xuyên. Quá trình vận hành của dự án cần liên tục cập nhật các thông tin: • Điều này sẽ giữ cho các tài liệu có liên quan, chính xác và cập nhật. • Sử dụng quy trình phân phối và cập nhật tài liệu, chẳng hạn như yêu cầu thay đổi, thông báo hoặc phản hồi. • Lưu ý về quá trình kết thúc dự án, cùng với việc lưu trữ hoặc chuyển giao tài liệu sau đó. Ví dụ: - Cần cập nhật trạng thái của các công việc, nhiệm vụ thông qua biểu đồ Burn- Chart (hay các biểu đồ tương tự để theo dõi tiến độ dự án) - Cập nhật các mô tả yêu cầu công việc ở mức chi tiết hơn, hay các phản hồi đánh giá đối với kết quả của từng công việc trong bảng quản lý công việc (Bảng quản lý thường theo mô hình Scum hay Kanban)",
+      "options": [],
+      "correct_answer": "Có hướng dẫn lời giải mẫu, bảng biểu & sơ đồ chi tiết ngay trong nội dung trích xuất và hình ảnh đính kèm.",
+      "answer_status": "verified_from_source",
+      "explanation": null,
+      "images": [],
+      "tags": [
+        "exercise-book",
+        "bo-bai-tap",
+        "ch02",
+        "case-study"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-bo-bai-tap",
+        "source_path": "input-materials/ky-thuat-phan-mem/excercies/08. Bo Bai Tap.pdf",
+        "pages": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "extraction_method": "direct_text",
+        "confidence": "high",
+        "notes": "Trích xuất từ Bộ bài tập IT3180 (6/2023)."
+      }
+    },
+    {
+      "id": "q-ktpm-bbt-ch03-001",
+      "subject": "ktpm",
+      "type": "essay",
+      "chapter": "ch03",
+      "topic": "Chương 3: Phương pháp Agile",
+      "question_text": "Bộ bài tập Chương 3: Phương pháp Agile (tr. 15–19) — Case study: Hệ thống Quản lý thu phí, đóng góp & nhân/hộ khẩu.",
+      "content_extract": "[tr. 15] Nhập môn Công nghệ phần mềm – Bộ bài tập 15 CHƯƠNG 3 PHƯƠNG PHÁP AGILE Trong phần tài liệu này sẽ hướng dẫn tạo bảng quản lý theo Agile-Scrum thông qua công cụ Github (http://github.com). Như vậy, việc quản lý mã nguồn cũng như tiến độ công việc của dự án có thể thực hiện thông qua công cụ Github này. Chú ý: Các hướng dẫn ở trong Chương này sẽ giả thiết người đọc đã có tài khoản Gỉthub, do đó sẽ không mô tả các bước tạo tài khoản, hay đăng ký tài khoản. Bài 3.1 Lập danh sách các công việc cho Product Backlog Hướng dẫn: Khi một nhóm phát triển dự án có dự định sử dụng Framework Scrum vào quản lý dự án, thì trước khi có thể bắt đầu Sprint đầu tiên cần xây một Product Backlog. Đây là một danh sách ưu tiên (được sắp xếp 1, 2, 3, ...) của các tính năng hướng-khách hàng (customer-centric). Nghĩa là mức độ ưu tiên của các tính năng này sẽ dựa trên giá trị mà nó đem lại cho khách hàng. Ví dụ như: tạo ra giá trị sử dụng ngay, tạo ra các tính năng cơ bản trước để quảng cáo, hay tạo ra trang giới thiệu,…. Product Backlog tồn tại và có thể liên tục được cập nhật, thay đổi trong suốt quá trình phát triển sản phẩm. Tại bất cứ thời điểm nào, Product Backlog cũng là một nơi duy nhất và mang tính quyết định của danh sách công việc nhóm phát triển cần hoàn thành theo thứ tự ưu tiên. Cách tạo ra Product Backlog Bước 1: Liệt kê các Story, có thể mô tả bằng lời. Ví dụ: Story 1: Là một người sống trong chung cư, tôi muốn nộp một khoản lệ phí Story 2: là một người sống trong chung cư, tôi muốn xem lịch sử các khoản phí mà tôi đã đóng Story 3: ….. Bước 2: Sắp xếp các story vào bảng danh sách ưu tiên, đồng thời có thể bổ sung các thông tin về ước lượng công sức để hoàn thành nếu cần thiết.\n[tr. 16] Nhập môn Công nghệ phần mềm – Bộ bài tập 16 Từ các thông tin của bảng này, chúng ta sẽ tiến hành áp dụng với công cụ Github được đề xuất. Bảng 3-1: Bảng ví dụ Product Backlog Độ ưu tiên Hạng mục Ước tính (ngay công) 1 Là người quản lý thu phí, tôi muốn tạo một khoản thu 15 2 Là người quản lý thu phí, tôi muốn tiến hành ghi nhận các khoản thu 20 3 Là người quản lý thu phí, tôi muốn tiến hành thống kê các khoản đóng góp của từng hộ gia đình 25 4 .. 5 .. .. .. Chú ý Product Backlog bao gồm nhiều hạng mục khác nhau, chủ yếu là các tính năng mới cho khách, hay các mục tiêu cải tiến, kỹ thuật trọng yếu…. Bài 3.2 Lập danh sách các công việc cho Sprint Backlog Hướng dẫn: Để lập kế hoach cho Sprint chúng ta cần phải làm 2 việc chính: (1) Việc cần làm: Thành phần tham dự bao gồm: Product Owner, Nhóm Phát triển, ScrumMaster. (2) Thực hiện như thế nào: thành phần tham dự gồm : Nhóm Phát triển, ScrumMaster, Product Owner (không bắt buộc nhưng cần phải sẵn sàng để trảlời các thắc mắc). Đối với công việc đầu tiên (1), có thể đưa ra mục tiêu của Sprint, hạng mục công việc trong 1 sprint cần có độ lớn bao nhiêu là vừa. Sau đó mỗi hạng mục cần phải tiếp tục\n[tr. 17] Nhập môn Công nghệ phần mềm – Bộ bài tập 17 chia đủ nhỏ để con số ước tính thường thường một thành viên có thể thực hiện trong 1-2 ngày, tối ưu là thực hiện được trong ngày. Đối với phần công việc thứ hai (2), nhìn vào lượng công việc đã sắp xếp theo thứ tự ưu tiên trong Product Backlog, nhóm phát triển lựa chọn công việc. Nghĩa là nhóm Phát triển quyết định lượng ông việc mà họ sẽ hoàn thành, thay vì được giao bởi Product Owner. Với mỗi hạng mục công việc, Nhóm Phát triển tạo một danh sách các nhiệm vụ nhỏ tương ứng. Các nhiệm vụ này có thể là được phân rã từ các hạng mục Product Backlog hoặc là chính bảnthân các hạng mục Product Backlog nếu chúng đủ nhỏ để chỉ cần thực hiện trong vài giờ. Danh sách công việc cần hoàn thành trong Sprint được gọi là Sprint Backlog. Bảng 3-2: Bảng ví dụ Product Backlog Product Backlog Sprint Backlog Người thực hiện Ước tính Là người quản lý thu phí, tôi muốn tạo một khoản thu Chỉnh sửa cơ sở dữ liệu Nguyễn Văn A 2 Tạo giao diện Nguyễn Văn A 3 Tao thao tác bắt sự kiện qua Javascript Nguyễn Văn A 5 Cập nhật thông tin khoản thu vào csld Nguyễn Văn A 5 Là người quản lý thu phí, tôi muốn tiến hành ghi nhận các khoản thu Thiết kế giao diện nhập thông tin khoản thu Nguyễn Văn B Tạo thao tác bắt sự kiện nhập nhầm định dạng Nguyễn Văn B Lưu vào CSDL Nguyễn Văn B\n[tr. 18] Nhập môn Công nghệ phần mềm – Bộ bài tập 18 … … Bài 3.3 Thiết lập bảng quản lý công việc trên Github Bước 1: tạo 1 repository trên Github. Ví dụ “TestAgile” Bước 2: Tạo Project trong Repository Đầu tiên, vào phần Project như trên hình Hình 3-1: Vào phần tạo Project trong Github Sau đó tạo bảng công việc theo template Scum đã được gợi ý/cung cấp bởi Github Hình 3-2: Tạo bảng công việc theo mô hình Scrum\n[tr. 19] Nhập môn Công nghệ phần mềm – Bộ bài tập 19 Bước 3: Tạo các danh sách công việc trong Product Backlog và Sprint Backlog - Sau khi tạo bảng công việc, sẽ được kết quả như hình dưới đây. Bảng công việc này gồm 5 cột: Product Backlog, Sprint Backlog, Todo, Review, Done Hình 3-3: Tạo bảng công việc theo mô hình Scrum - Sau khi có bảng công việc, chúng ta có thể thêm các đầu công việc vào từng bảng tương ứng (product backlog, sprint backlog) theo như hướng dẫn ở các phần trước Các công việc được tạo ra trong bảng có thể kéo-thả (drap &drop) vào từng cột tùy theo trạng thái của công việc",
+      "options": [],
+      "correct_answer": "Có hướng dẫn lời giải mẫu, bảng biểu & sơ đồ chi tiết ngay trong nội dung trích xuất và hình ảnh đính kèm.",
+      "answer_status": "verified_from_source",
+      "explanation": null,
+      "images": [],
+      "tags": [
+        "exercise-book",
+        "bo-bai-tap",
+        "ch03",
+        "case-study"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-bo-bai-tap",
+        "source_path": "input-materials/ky-thuat-phan-mem/excercies/08. Bo Bai Tap.pdf",
+        "pages": [
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "extraction_method": "direct_text",
+        "confidence": "high",
+        "notes": "Trích xuất từ Bộ bài tập IT3180 (6/2023)."
+      }
+    },
+    {
+      "id": "q-ktpm-bbt-ch04-001",
+      "subject": "ktpm",
+      "type": "essay",
+      "chapter": "ch04",
+      "topic": "Chương 4: Quản lý dự án phần mềm",
+      "question_text": "Bộ bài tập Chương 4: Quản lý dự án phần mềm (tr. 20–27) — Case study: Hệ thống Quản lý thu phí, đóng góp & nhân/hộ khẩu.",
+      "content_extract": "[tr. 20] Nhập môn Công nghệ phần mềm – Bộ bài tập 20 CHƯƠNG 4 QUẢN LÝ DỰ ÁN PHẦN MỀM Bài 4.1 Khởi tạo dự án (tuyên ngôn dự án) Hướng dẫn: Tuyên ngôn dự án (Project charter) là tài liệu quan trọng nhất cần viết khi bắt đầu một dự án. Tài liệu này do nhà tài trợ dự án ban hành, chính thức cho phép tồn tại của dự án và trao cho người quản lý dự án quyền áp dụng các nguồn lực của tổ chức vào các hoạt động của dự án. Tuyên ngôn dự án có thể được gọi với những tên khác như “Điều lệ dự án”, “Tờ trình chủ trương”, “Báo cáo nghiên cứu khả thi”. Nội dung của tuyên ngôn dự án gồm những thông tin cốt lõi về dự án và sản phẩm phần mềm mà dự án dự định đáp ứng. 1. Thông tin chung Tên dự án: Xây dựng phần mềm quản lý và thu phí ở chung cư Blue Moon Nhà tài trợ dự án: Xxx Cơ quan tài trợ: Công ty ABC Mức độ ảnh hưởng của dự án: Phần mềm nội bộ, thay đổi cách thức quản lý thông tin thu phí và thông tin hộ dân cư ở chung cư Blue Moon 2. Đội ngũ thực hiện Họ và tên Nơi công tác Điện thoại E-mail Người quản lý dự án: Thành viên dự án: 3. Các bên liên quan khác (vai trò, trách nhiệm của các cá nhân và đơn vị tham gia chính trong dự án) Đại diện khách hàng: ông Nguyễn Văn C, trưởng ban quản trị tòa nhà Blue Moon Đại diện người dùng cuối: bà Phạm Thị A, kế toán ban quản trị tòa nhà Blue Moon Đại diện bộ phận kinh doanh: ông Lê Văn B, nhân viên kinh doanh Công ty ABC\n[tr. 21] Nhập môn Công nghệ phần mềm – Bộ bài tập 21 4. Tuyên bố phạm vi dự án Bối cảnh và động cơ Mô tả bối cảnh, động cơ thực hiện dự án Hiện tại, Ban quản trị chung cư BlueMoon đang quản lý việc thu phí theo phương thức thủ công, có sử dụng một số công cụ hỗ trợ như Excel nhưng hiệu quả quản lý chưa cao. Ban quản trị có nhu cầu xây dựng một phần mềm quản lý thu các loại phí tại chung cư BlueMoon, cũng như hỗ trợ các công việc quản lý khác tại chung cư được thông suốt. Mục đích của dự án Mô tả các nhu cầu nghiệp vụ cần giải quyết Xây dựng phần mềm hỗ trợ ban quản trị chung cư BlueMoon quản lý thông tin về các loại phí cần đóng góp (phí chung cư, phí dịch vụ, tiền thu hộ, khoản đóng góp) của các hộ gia đình, quản lý thông tin về các hộ gia đình (hộ khẩu) và nhân dân (nhân khẩu) đang sinh sống tại chung cư. Mục tiêu Mô tả các kết quả mong muốn đạt được theo cách có thể đo lường được Phần mềm phải: - Quản lý được 100% các loại phí cần thu. - Quản lý được 100% thông tin về các hộ gia đình sinh sống tại chung cư BlueMoon và các biến động nhân khẩu liên quan đến từng căn hộ. Sản phẩm bàn giao Liệt kê danh sách các đầu mục sản phẩm cần bàn giao Cho khách hàng: - Bộ cài đặt phần mềm hoàn chỉnh cho các máy tính cá nhân sử dụng các phiên bản khác nhau của hệ điều hành Windows - Chứng nhận Bản quyền phần mềm - Hướng dẫn sử dụng - Hướng dẫn cài đặt Cho chủ đầu tư: - Mã nguồn phần mềm - Các tài liệu kỹ thuật: tài liệu đặc tả yêu cầu, tài liệu phân tích thiết kế, tài liệu kiểm thử, tài liệu mô tả cấu trúc mã nguồn, API docs - Các tài liệu dự án Phạm vi Liệt kê những gì dự án sẽ làm hoặc không làm Phạm vi dự án bao gồm các công việc đặc tả yêu cầu, phân tích, thiết kế, lập trình, kiểm thử và triển khai phần mềm; không bao gồm việc nhập liệu thông tin đầu vào cho phần mềm như nhân khẩu, hộ khẩu, các loại phí. Phạm vi sản phẩm: phần mềm gồm 3 module chính: - Module quản lý thu phí - Module quản lý người dùng - Module quản lý hộ gia đình Ngân sách Ngân sách của dự án là 100.000.000 đồng, bao gồm kinh phí xây dựng phần mềm, quản lý dự án và kinh phí dự phòng. Lịch trình thực hiện Các mốc thời gian chính (bắt đầu, kết thúc) cho các pha trong dự án và các mốc khác Dự án được thực hiện trong quý IV 2023. - Bàn giao phiên bản thử nghiệm (First user acceptance test): 30/11/2023 - Bàn giao phiên bản chính thức (Second user acceptance test): 15/12/2023 - Thời gian hoàn thành: 30/12/2023\n[tr. 22] Nhập môn Công nghệ phần mềm – Bộ bài tập 22 Rủi ro và giả định Liệt kê các trở ngại có thể khiến dự án thất bại Rủi ro / Giả định Xác suất xảy ra Tác động Rủi ro kỹ thuật: … Rủi ro chi phí: … … Giả định về nhân lực: … Giả định về máy móc thiết bị: … Giả định về khách hàng: - Người dùng cuối sẽ dùng thử phần mềm phiên bản thử nghiệm, đóng góp ý kiến để hoàn thiện phiên bản chính thức. Giả định về phạm vi: - Phạm vi dự án sẽ không thay đổi sau khi các bên liên quan đã ký kết Ràng buộc Liệt kê bất kỳ điều kiện nào có thể hạn chế các lựa chọn của nhóm dự án liên quan đến nguồn lực, nhân sự hoặc lịch trình (ví dụ: ngân sách định trước hoặc ngày kết thúc dự án, giới hạn số lượng nhân viên có thể được phân công cho dự án). - Dự án sẽ không kéo dài quá 4 tháng. Nếu chậm tiến độ, có thể tính đến phương án bổ sung thêm nhân lực thực hiện nếu không vượt quá ngân sách dự án. - Ngân sách dự án đã dự tính kinh phí dự phòng trong trường hợp có chi phí vượt mức, vì vậy không được phép vượt quá vì bất kỳ lý do gì. Các yếu tố phụ thuộc bên ngoài Liệu sự thành công của dự án có phụ thuộc vào sự phối hợp nỗ lực giữa nhóm dự án và các bên liên quan khác không? Các bên liên quan có đồng ý phối hợp không? 5. Chiến lược truyền thông cách người quản lý dự án sẽ liên lạc với nhà tài trợ dự án, nhóm dự án và các bên liên quan, ví dụ: tần suất báo cáo tiến độ, tần suất các cuộc họp của nhóm dự án, v.v. - Gửi báo cáo tiến độ dự án hàng tuần cho nhà tài trợ và đội dự án qua email - Họp nhanh với các thành viên dự án vào đầu giờ sáng hàng ngày - Họp đánh giá kết quả dự án tại mỗi mốc thời gian theo lịch trình thực hiện với khách hàng, nhà tài trợ và đội thực hiện dự án. 6. Phê duyệt Họ và tên Chữ ký Ngày Nhà tài trợ dự án Cơ quan tài trợ dự án Người quản lý dự án 7. Ghi chú Bài 4.2 Lập kế hoạch dự án (Work Breakdown Structure, Gantt Chart) Hướng dẫn:\n[tr. 23] Nhập môn Công nghệ phần mềm – Bộ bài tập 23 Với các dự án phần mềm, có 2 cách phổ biến để xây dựng cấu trúc phân cấp công việc là xây dựng cấu trúc phân cấp công việc theo sản phẩm bàn giao, và xây dựng cấu trúc phân cấp công việc theo quy trình. - Để xây dựng cấu trúc phân cấp công việc theo sản phẩm bàn giao, mức 0 chính là phần mềm, mức 1 chính là các module phần mềm, các mức tiếp theo chính là các tính năng phần mềm. Mỗi tính năng sẽ trở thành 1 gói công việc. Hình 4-1: Cấu trúc phân cấp công việc theo sản phẩm bàn giao Trong một số trường hợp, gói công việc là quá lớn để có thể giao cho 1 người thực hiện. Khi đó, ta cần tiếp tục chia nhỏ gói công việc thành các hoạt động cần thiết để tạo lập được sản phẩm của gói công việc đó. - Để xây dựng cấu trúc phân cấp công việc theo quy trình, mức 0 chính là phần mềm, mức 1 chính là các pha trong phạm vi dự án. Tiếp tục phân chia các pha này thành các công việc cần thực hiện để có thể tạo ra sản phẩm bàn giao tương ứng với từng pha. Ví dụ: Phần mềm quản lý và thu phí ở chung cư Blue Moon 1. Quản lý thu phí 1.1. Tạo khoản thu 1.2. Thu phí 1.3. Thống kê các khoản đóng góp … 2. Quản lý người dùng 2.1. Đăng ký tài khoản … 3. Quản lý hộ gia đình ..\n[tr. 24] Nhập môn Công nghệ phần mềm – Bộ bài tập 24 Hình 4-2: Cấu trúc phân cấp công việc theo quy trình Waterfall Hình 4-3: Cấu trúc phân cấp công việc theo quy trình Scrum Lưu ý quy tắc 100%: khi hoàn thành hết các gói công việc lớp dưới, gói công việc lớp trên cũng hoàn thành. Phần mềm quản lý và thu phí ở chung cư Blue Moon 1. Quản lý dựán … 2. Xây dựng phần mềm 2.1. Phân tích 2.2. Thiết kế 2.2.1.Thiết kế chức năng 2.2.2. Thiết kếgiao diện 2.2.3 Thiết kếdữliệu 2.2.3.1. Module Quản lý thu phí Tạo khoản thu Thu phí Thống kê các khoản đóng góp 2.2.3.2. Module Quản lý người dùng 2.2.3.3. Module Quản lý hộgia đình .. 2.2.4 Rà soát 2.2.5 Phân quyền 2.3. Cài đặt 2.4. Kiểm thử 3. Chăm sóc hỗ trợ … 4. Vận hành phần mềm … Phần mềm quản lý và thu phí ở chung cư Blue Moon 1. Quản lý dựán 1.1. Lập kế hoạch 1.2. Giám sát và kiểm soát 1.3. Kết thúc dự án 1.4. Quản lý hợp đồng 2. Xây dựng phần mềm 2.1. Quản lý thu phí 2.1.1. Thiết lập yêu cầu 2.1.2. Lập kế hoạch phân đoạn 2.1.3. Phát triển 2.1.3.1. Tạo khoản thu 2.1.3.2. Thu phí 2.1.3.3. Thống kê các khoản đóng góp 2.1.4. Vận hành 2.2. Quản lý người dùng .. 2.3. Quản lý hộ gia đình .. 3. Chăm sóc hỗ trợ 3.1. Hỗtrợ người dùng cuối 3.2. Áp dụng công cụhỗtrợ 3.3. Áp dụng tiêu chuẩn\n[tr. 25] Nhập môn Công nghệ phần mềm – Bộ bài tập 25 Bài 4.3 Lập kế hoạch quản lý rủi ro Hướng dẫn: Bảng 4-1: Mô tả rủi ro dự án STT Mô tả Xác suất Tác động Mức độ rủi ro cho dự án Hành động ngăn ngừa rủi ro 1 Nhân sự phải tham gia nhiều dự án cùng lúc hoặc rời dự án Thấp (1) Vừa (2) 2 (Minor) - Chia đều các công việc quan trọng cho các thành viên. - Chuẩn bị nhân sự dự phòng. - Chuẩn bị phương án phân chia lại khối lượng công việc cho các thành viên - Đảm bảo mọi nhân sự trong dự án nắm được yêu cầu cụ thể về hiệu suất cá nhân. 2 Các bên liên quan thay đổi yêu cầu hoặc bổ sung yêu cầu mới sau khi dự án bắt đầu Vừa (2) Thấp (1) 2 (Minor) - Có hợp đồng, văn bản, sự chấp thuận yêu cầu cụ thể của các bên liên quan - Xây dựng quy trình xử lý thay đổi - Đàm phán lại về thời gian hoàn thành và chi phí phát sinh 3 Các tài liệu kỹ thuật và tài liệu thiết kế kèm theo mã nguồn chưa hoàn thiện Thấp (1) Cao (3) 3 (Vừa) - Theo dõi, kiểm tra sản phẩm giao nộp trung gian, xử lý kịp thời các vấn đề. 4 Thiếu sự tương tác, trao đổi đa chiều dẫn đến hiểu lầm, bất đồng quan điểm Vừa (2) Vừa (2) 4 (Vừa) - Tổ chức các cuộc họp giữa các bên liên quan để gỡ rối các vấn đề hiện tại, xem xét và tiếp nhận các ý kiến đóng góp của thành viên - Xây dựng và gợi ý về tình huống sử dụng giả định cho khách hàng - Thiết lập thêm kênh trao đổi trực tiếp giữa khách hàng với nhóm phát triển (qua Zalo, điện thoại). 5 Sự chậm trễ trong các giai đoạn dự án trước đó Thấp (1) Vừa (2) 2 (Minor) - Sắp xếp công việc theo thứ tự trước sau và thứ tự ưu tiên - Tổ chức hội thảo công bố kế hoạch dự án và cấu trúc phân chia công việc. 6 Hành động pháp lý trì hoãn hoặc tạm dừng dự án Thấp (1) Vừa (2) 2 (Minor) - Kiểm tra kỹ các điều khoản hợp đồng trước khi ký - Báo cáo cấp trên 7 Khách hàng từ chối nghiệm thu sản phẩm Thấp (1) Vừa (2) 2 (Minor) - Kiểm tra kỹ các điều khoản về bàn giao sản phẩm trước khi ký hợp đồng - Thiết lập và thỏa thuận với khách hàng về các tiêu chí nghiệm thu sản phẩm một cách định lượng - Kiểm thử với dữ liệu, hệ thống thật nếu có thể 8 Cắt giảm ngân sách bất ngờ Thấp (1) Thấp (1) 1 (Trivial) Có những nguồn ngân sách dự phòng 9 Ước tính thời gian và chi phí quá lạc quan Vừa (2) Vừa (2) 4 (Vừa) Cần phải họp kỹ, tham khảo nhiều bên để đưa ra được ước tính thời gian và chi phí phù hợp\n[tr. 26] Nhập môn Công nghệ phần mềm – Bộ bài tập 26 Trong đó, xác suất rủi ro được đánh giá như sau: Bảng 4-2: Đánh giá xác suất rủi ro dự án Tác động của rủi ro được đánh giá theo 3 mức như dưới đây: Bảng 4-3: Đánh giá tác động rủi ro dự án Tác động Về phạm vi Về chất lượng Về chi phí Thấp (1) < 5% quy mô dự án bị ảnh hưởng Hoặc Các khu vực nhỏ trong phạm vi dự án bị ảnh hưởng Hiệu suất chất lượng giảm < 5% Mục tiêu < 5% nỗ lực dự án / tăng chi phí Vừa (2) 5% - 10% quy mô dự án bị ảnh hưởng Giảm chất lượng yêu cầu sự chấp thuận của nhà tài trợ Hoặc Hiệu suất chất lượng giảm 5%- 10% Mục tiêu Giảm chất lượng yêu cầu sự chấp thuận của nhà tài trợ Hoặc Hiệu suất chất lượng giảm 5%- 10% Mục tiêu Cao (3) >10% quy mô dự án bị ảnh hưởng Giảm chất lượng không thể chấp nhận để tài trợ Hoặc Hiệu suất chất lượng giảm >10% Mục tiêu >10% nỗ lực dự án/tăng chi phí Sắp xếp các rủi ro theo thứ tự ưu tiên: Sau khi ước lượng xác suất và tác động, các rủi ro được sắp xếp thứ tự ưu tiên theo mức độ ảnh hưởng của chúng đến các mục tiêu của dự án. Như được mô tả trong bảng ma trận xác suất và tác động bên dưới, sự kết hợp giữa xác suất và tác động dẫn đến rủi ro được xếp thành 5 mức từ 1 – 5, trong đó mức 5 là nghiêm trọng nhất. Mức 5: Không thể tiếp tục thực hiện dự án. Mức 4: Tác động đáng kể đến dự án, một số công việc của dự án không thực hiện được Mức 3: Tác động đến dự án, nhưng dự án vẫn thực hiện được. Mức 4: Không ảnh hưởng đáng kể đến dự án. Mức 5: Hầu như không ảnh hưởng hoặc ảnh hưởng không rõ ràng. Xác suất Giải thích Thấp (1) Rất hiếm khi xảy ra hoặc được cho là sẽ không xảy ra Vừa (2) Đã xảy ra t",
+      "options": [],
+      "correct_answer": "Có hướng dẫn lời giải mẫu, bảng biểu & sơ đồ chi tiết ngay trong nội dung trích xuất và hình ảnh đính kèm.",
+      "answer_status": "verified_from_source",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-bbt-ch04-p023",
+          "file": "assets/img-ktpm-bbt-ch04-p023.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-bbt-ch04-p023.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/excercies/08. Bo Bai Tap.pdf",
+          "page": 23,
+          "role": "diagram",
+          "caption": "Trang sơ đồ/bài tập mẫu 23 (Chương 4: Quản lý dự án phần mềm)"
+        },
+        {
+          "id": "img-ktpm-bbt-ch04-p024",
+          "file": "assets/img-ktpm-bbt-ch04-p024.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-bbt-ch04-p024.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/excercies/08. Bo Bai Tap.pdf",
+          "page": 24,
+          "role": "diagram",
+          "caption": "Trang sơ đồ/bài tập mẫu 24 (Chương 4: Quản lý dự án phần mềm)"
+        }
+      ],
+      "tags": [
+        "exercise-book",
+        "bo-bai-tap",
+        "ch04",
+        "case-study"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-bo-bai-tap",
+        "source_path": "input-materials/ky-thuat-phan-mem/excercies/08. Bo Bai Tap.pdf",
+        "pages": [
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27
+        ],
+        "extraction_method": "mixed",
+        "confidence": "high",
+        "notes": "Trích xuất từ Bộ bài tập IT3180 (6/2023)."
+      }
+    },
+    {
+      "id": "q-ktpm-bbt-ch05-001",
+      "subject": "ktpm",
+      "type": "essay",
+      "chapter": "ch05",
+      "topic": "Chương 5: Quản lý cấu hình phần mềm",
+      "question_text": "Bộ bài tập Chương 5: Quản lý cấu hình phần mềm (tr. 28–38) — Case study: Hệ thống Quản lý thu phí, đóng góp & nhân/hộ khẩu.",
+      "content_extract": "[tr. 28] Nhập môn Công nghệ phần mềm – Bộ bài tập 28 CHƯƠNG 5 QUẢN LÝ CẤU HÌNH PHẦN MỀM Bài 5.1 Xây dựng cấu trúc thư mục dự án Hướng dẫn: 1. Tổ chức thư mục dự án Cấu trúc thư mục và đặt tên tài liệu rõ ràng và nhất quán sẽ giúp việc định vị tệp nhanh chóng dễ dàng hơn, bao gồm các phiên bản mới nhất của tệp. Tổ chức thư mục dự án tốt giúp giảm sự nhầm lẫn và khả năng xảy ra các lỗi có thể gây tốn kém. Đồng thời tạo điều kiện thuận lợi cho việc truy xuất và cập nhật tệp một cách tin cậy từ kho lưu trữ của dự án. Để đạt được mục tiêu nói trên, nhóm dự án cần phát triển các nguyên tắc và hướng dẫn đơn giản và linh hoạt phù hợp với bối cảnh thực tiễn. Các thành viên tham gia dự án cũng cần được phổ biến về những nguyên tắc này. Ngoài ra việc xây dựng một cấu trúc thư mục mẫu đủ linh hoạt có thể được sử dụng lại cho các dự án tiếp theo. Sẽ là không thực tế nếu mong đợi các kho lưu trữ của dự án được tổ chức một cách hoàn hảo vì nó bị ảnh hưởng bởi các quy trình quản lý dự án và quy trình phát triển phần mềm phức tạp. Tuy nhiên, việc quản lý tốt các tài liệu dự án có thể đạt được qua các thiết kế chu đáo ngay từ đầu với lưu ý đến việc tổ chức lưu trữ các kết quả cuối cùng khi kết thúc dự án. Bước 1: Chọn định dạng chuẩn cho thư mục và tài liệu dự án • Sử dụng các mẫu thư mục có sẵn hoặc làm theo hướng dẫn như PMBOK Guide. Có thể tạo định dạng của riêng mình dựa trên nhu cầu của dự án. Điều quan trọng là đảm bảo rằng định dạng dễ đọc, dễ hiểu và dễ cập nhật. Bước 2: Xây dựng quy ước đặt tên phù hợp • Giúp xác định, sắp xếp và tìm kiếm chúng một cách nhanh chóng và chính xác. Sau khi được thiết lập, hệ thống định danh này sẽ được sử dụng nhất quán cho các dự án trong tương lai. • Sử dụng tên ngắn gọn, đơn giản, có tính mô tả.\n[tr. 29] Nhập môn Công nghệ phần mềm – Bộ bài tập 29 • Khi đánh số tập tin hoặc thư mục, các số 0 ở đầu sẽ giúp các mục được sắp xếp chính xác (ví dụ: 01, 02 hoặc 001, 002 thay vì 1, 2). • Sử dụng dấu gạch dưới hoặc dấu gạch ngang thay vì dấu cách (ví dụ: file- name.docx; file_name.docx). • Sử dụng mã ngày gồm sáu hoặc tám chữ số trong tên tệp hoặc thư mục, kết hợp năm, tháng và ngày (ví dụ: 20231022). • Không sử dụng các ký tự 'đặc biệt' có thể gây khó khăn cho việc tìm kiếm (ví dụ: dấu ngoặc nhọn, dấu sổ chéo, ký hiệu đặc biệt v.v.). • Mỗi thư mục dự án (project folder) cần được gán một mã định danh duy nhất, có thể là sự kết hợp ký tự với chữ số. Ví dụ như: Số thứ tự cho từng dự án hoặc mã cho mỗi khách hàng. • Đối với tài liệu dự án, có thể sử dụng tiền tố hoặc hậu tố để cho biết trạng thái tài liệu, chẳng hạn như bản nháp, bản cuối cùng, đã được phê duyệt hoặc đã lưu trữ (draft, final, approved, or archived). Bước 3: Tạo cấu trúc thư mục dự án • Cấu trúc thư mục dự án nên bao gồm một thư mục dự án chính và một loạt các thư mục con thích hợp. Thư mục dự án chính phải được gắn nhãn bằng mã định danh duy nhất. Các thư mục con có thể được đặt tên theo các giai đoạn dự án điển hình chẳng hạn như bắt đầu, lập kế hoạch, thực hiện, giám sát và kiểm soát cũng như kết thúc. • Có thể tạo các thư mục cho các mục đích cụ thể, chẳng hạn như liên lạc, quản lý rủi ro hoặc kiểm soát thay đổi. Bước 4: Lựa chọn vị trí lưu trữ • Giúp truy cập các tài liệu và thư mục một cách dễ dàng và an toàn từ mọi nơi và mọi lúc. • Sử dụng giải pháp lưu trữ tại chỗ hoặc dựa trên đám mây, chẳng hạn như Google Drive, Dropbox, SharePoint hoặc ổ đĩa mạng, có thể kết hợp sử dụng phần mềm hoặc công cụ quản lý dự án, chẳng hạn như Asana, Trello hoặc Microsoft Project.\n[tr. 30] Nhập môn Công nghệ phần mềm – Bộ bài tập 30 Bước 5: Triển khai kiểm soát truy cập và kiểm soát phiên bản cho tài liệu dự án • Có thể sử dụng mật khẩu, quyền hoặc vai trò để hạn chế những người có thể xem, chỉnh sửa hoặc xóa tài liệu trong thư mục dự án. • Sử dụng các hệ thống kiểm soát phiên bản để ghi dấu thời gian, nhật ký lịch sử hoặc bản sao lưu để theo dõi ai đã thực hiện thay đổi nào và khi nào. Bước 6: Xem xét và cập nhật tài liệu dự án thường xuyên • Điều này sẽ giữ cho các tài liệu có liên quan, chính xác và cập nhật. • Sử dụng quy trình phân phối và cập nhật tài liệu, chẳng hạn như yêu cầu thay đổi, thông báo hoặc phản hồi. • Lưu ý về quá trình kết thúc dự án, cùng với việc lưu trữ hoặc chuyển giao tài liệu sau đó. Vi dụ tổ chức thư mục dự án: Hình 5-1: Tổ chức thư mục dự án theo các sản phẩm của dự án\n[tr. 31] Nhập môn Công nghệ phần mềm – Bộ bài tập 31 Hình 5-2: Tổ chức thư mục dự án theo các pha trong tiến trình phát triển phần mềm Lập một bảng chi tiết cho các mục cấu hình gồm tài liệu và cấu trúc thư mục. Chỉ có các mục trong khu vực có kiểm soát được đề cập ở đây. Quy ước đặt tên theo quy ước sẽ được dùng để đặt tên cho tất cả các tài liệu và các tập tin nguồn. Hình 5-3: Lập bảng quản lý các mục cấu hình 2. Tổ chức thư mục mã nguồn phần mềm Việc tổ chức mã nguồn có vai trò rất quan trọng để duy trì và cập nhật phần mềm theo thời gian. Để đảm bảo khả năng bảo trì tối ưu, điều quan trọng là áp dụng cách tiếp cận có cấu trúc để tổ chức các tệp mã nguồn. Thuật ngữ “cấu trúc” ở đây có nghĩa là cách thức chúng ta tổ chức các tệp mã nguồn và sắp xếp chúng vào các thư\n[tr. 32] Nhập môn Công nghệ phần mềm – Bộ bài tập 32 mục một cách logic với các phần phụ thuộc rõ ràng. Khi tìm kiếm câu trả lời cho các câu hỏi dưới đây, nhà phát triển sẽ định hình sản phẩm hoàn thiện trông như thế nào: • Những chức năng của sản phẩm nên gắn với mô-đun nào? • Các tệp mã nguồn nào có thể được nhóm lại với nhau hoặc cần phải tách biệt? • Luồng dữ liệu đi qua dự án như thế nào? • … Dưới đây là một số hướng dẫn về tổ chức thư mục mã nguồn phần mềm: 2.1 Thư mục gốc Thư mục gốc sẽ bao gồm các tệp tin liên quan đến toàn bộ mã nguồn dự án, đây là điểm khởi đầu đối với hầu hết các nhà phát triển và được hiển thị theo mặc định khi truy nhập vào dự án, ví dụ như các kho lưu trữ mã nguồn trên GitHub. Không nên đặt quá nhiều thứ vào thư mục gốc vì nó khiến việc điều hướng trở nên khó khăn. Một số tệp tin và thư mục phổ biến có thể được đặt trong thư mục gốc: • README (Readme.md): tệp mô tả các thông tin cơ bản về phần mềm, các hướng dẫn về cách thực thi phần mềm, bao gồm các tham chiếu thư viện, các khóa cần thiết lập, cách tạo cơ sở dữ liệu, v.v. Có thể bao gồm liên kết đến bản demo trực tiếp (nếu có phiên bản được triển khai). • CHANGELOG: liệt kê những tính năng mới, đã sửa đổi hoặc đã ngừng trên mỗi phiên bản hoặc bản sửa đổi - thường theo thứ tự thời gian đảo ngược để thuận tiện theo dõi (những thay đổi mới nhất được hiển thị trên đầu tệp) • LICENSE: một tệp chứa nội dung của giấy phép sao chép và sử dụng, bao gồm một số thông tin bản quyền bổ sung (chẳng hạn như giấy phép của bên thứ ba). • .gitignore: tệp tin của hệ thống kiểm soát phiên bản Git, cho biết những tệp nào không được đồng bộ hóa với kho lưu trữ. • Thư mục src: chứa mã nguồn của toàn bộ ứng dụng • Thư mục build / bin / dist: chứa các tệp được biên dịch từ mã nguồn\n[tr. 33] Nhập môn Công nghệ phần mềm – Bộ bài tập 33 • Thư mục docs: chứa các tệp tin tài liệu cho phần mềm • Thư mục test: chứa các dữ liệu và tệp script cho kiểm thử • Thư mục config: cấu hình cho ứng dụng, ví dụ như tệp môi trường (.env). Thư mục này cũng có thể nằm trong từng phần (máy khách, máy chủ, v.v.) sẽ tùy thuộc vào từng ứng dụng. • Thư mục scripts / tools: lưu trữ các công cụ và tập lệnh script (để đặt lại cơ sở dữ liệu, tạo báo cáo, v.v.). Ví dụ nếu dự án sử dụng docker thì có thể chưa tệp được sử dụng để khởi động ứng dụng: Dockerfile / docker-compose.yml • Các thư mục khác: data, libs,… 2.2 Thư mục src Thư mục src sẽ chứa các mô-đun phần mềm. Mọi thứ trong đó đều tác động trực tiếp đến cách nhà phát triển viết mã nguồn và cách ứng dụng hoạt động. Các lựa chọn tổ chức thư mục src phổ biến: • Tổ chức các tệp mã nguồn theo mô-đun tính năng / chức năng. Mỗi mô-đun phản ánh các thực thể miền nghiệp vụ mà nó liên quan đến. • Nhóm các tệp mã nguồn theo mục đích của tệp, ví dụ các thư mục riêng cho hình ảnh, video, css,… • Cấu trúc theo yêu cầu của framework hoặc thư viện, ví dụ các thư mục models, views, controllers,… Ví dụ một số thư mục con trong thư mục src\n[tr. 34] Nhập môn Công nghệ phần mềm – Bộ bài tập 34 Hình 5-4: Ví dụ tổ chức thư mục mã nguồn phần mềm Bài 5.2 Tạo lập kho lưu trữ dự án Hướng dẫn: 1. Tạo mới kho lưu trữ dự án trên Github Bước 1: Đăng nhập vào Github, nếu chưa có tài khoản thì tạo một tài khoản miễn phí Bước 2: Nhấn vào nút dấu + ở góc trên bên phải và chọn mục New repository trong danh sách để tạo một kho lưu trữ (repository) mới Hình 5-5: Tạo kho lưu trữ mới trên Github Bước 3: Nhập các thông tin về kho lưu trữ, bao gồm:\n[tr. 35] Nhập môn Công nghệ phần mềm – Bộ bài tập 35 • Tên kho lưu trữ • Mô tả • Lựa chọn kho lưu trữ là Public / Private • Một số tệp tin khởi tạo theo mẫu: README, License, .gitignore Hình 5-6: Thông tin kho lưu trữ trên Github Bước 4: Nhấn nút Create repository, một kho lưu trữ trống mới được tạo thành công. Địa chỉ sau khi tạo thành công trong hướng dẫn này là: https://github.com/tuannm-soict/Project-IT3180\n[tr. 36] Nhập môn Công nghệ phần mềm – Bộ bài tập 36 2. Tạo mới kho lưu trữ dự án cục bộ Tạo kho lưu trữ dữ án cục bộ trên máy của nhà phát triển có thể thực hiện theo 2 cách: Cách 1: Tạo bản sao từ kho lưu trữ từ xa trên Github, sử dụng lệnh git clone git clone https://github.com/tuannm-soict/Project-IT3180 Cách 2: Tạo kho lưu trữ dự án cục bộ rồi sau đó kết nối với kho lưu trữ từ xa trên Gỉhub git init git add \"temp.txt\" git commit -m \"Tao moi file\"; git remote add origin https://github.com/tuannm-soict/Project-IT3180 Tuỳ theo yêu cầu có thể sẽ cần phải nhập username và password đăng nhập của tài khoản Github để đưa dữ liệu lên. 3. Thêm thành viên vào kho lưu trữ Github Bước 1: Truy cập vào Github, tại màn hình kho lưu trữ dự án à truy cập tab Setting Bước 2: Chọn mục Collaborators bên phải à nhấn nút Add people Bước 3: Nhập vào email hoặc username Github của thành viên Hình 5-7: Thêm thành viên vào kho lưu trữ trên Github Bài 5.3 Thao tác với kho lưu trữ dự án Hướng dẫn: Luồng công việc khi thao tác với Git và Github:\n[tr. 37] Nhập môn Công nghệ phần mềm – Bộ bài tập 37 - Bước 1: Chọn một bug/feature để giải quyết - Bước 2: Checkout nhánh phù hợp - Bước 3: Pull các bổ sung mới nhất từ kho lưu trữ chính - Bước 4: Tạo một branch cho bug/feature yêu cầu - Bước 5: Thực hiện viết code / lập trình & commit - Bước 6: Push các thay đổi đến các kho lưu trữ từ xa (remote repository) - Bước 7: Tạo một pull request đến nhánh chính Pull Request là một tính năng của hệ thống quản lý mã nguồn (source control management) như Git, GitHub, hay GitLab. Nó là một cách để nhà phát triển có thể đề xuất thay đổi vào mã nguồn của một dự án đã được lưu trữ trên hệ thống quản lý mã nguồn đó. Pull request được quan tâm sau khi nhà phát triển đã hoàn tất việc viết mã và sẵn sàng chuyển tiếp sang bước xét duyệt mã nguồn. - Nếu cần thay đổi hay chỉnh sửa mã nguồn, hãy lặp lại quy trình Thực hiện các thao tác cơ bản: - Thay đổi nội dung mã nguồn dưới local repo, lệnh sử dụng: git status, git add, git commit - Đưa sự thay đổi lên remote repo, lệnh sử dụng: git push, git fetch, git pull - Thay đổi mã nguồn trong cùng một nội dung file dưới local repo và trên remote repo sau đó giải quyết vấn đề xung đột mã nguồn. Câu lệnh git merge có chức năng chính là hợp nhất hai nhánh và tự động xử lý xung đột. Tuy nhiên, có những xung đột mà không thể tự xử lý được, nó sẽ đánh dấu và dừng quá trình merge. Những conflict này bắt buộc phải xử lý thủ công. Cuối cùng là thực hiện commit lại code sau khi đã xử lý xung đột, các bước như sau: o Chạy lệnh git status để kiểm tra lại lần nữa những thay đổi o Chạy lệnh git add [file name] để thêm những file thay đổi vào stage\n[tr. 38] Nhập môn Công nghệ phần mềm – Bộ bài tập 38 o Thực hiện commit các thay đổi lên local repo bằng lệnh : git commit -m “nội dung message” o Cuối cùng là push code bằng lệnh git push - Khôi phục một file với phiên bản cũ hơn. Những file đã đuợc commit vào Git luôn có thể phục hồi lại. Một trong những cách phục hồi phổ biến thườ",
+      "options": [],
+      "correct_answer": "Có hướng dẫn lời giải mẫu, bảng biểu & sơ đồ chi tiết ngay trong nội dung trích xuất và hình ảnh đính kèm.",
+      "answer_status": "verified_from_source",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-bbt-ch05-p030",
+          "file": "assets/img-ktpm-bbt-ch05-p030.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-bbt-ch05-p030.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/excercies/08. Bo Bai Tap.pdf",
+          "page": 30,
+          "role": "diagram",
+          "caption": "Trang sơ đồ/bài tập mẫu 30 (Chương 5: Quản lý cấu hình phần mềm)"
+        },
+        {
+          "id": "img-ktpm-bbt-ch05-p031",
+          "file": "assets/img-ktpm-bbt-ch05-p031.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-bbt-ch05-p031.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/excercies/08. Bo Bai Tap.pdf",
+          "page": 31,
+          "role": "diagram",
+          "caption": "Trang sơ đồ/bài tập mẫu 31 (Chương 5: Quản lý cấu hình phần mềm)"
+        }
+      ],
+      "tags": [
+        "exercise-book",
+        "bo-bai-tap",
+        "ch05",
+        "case-study"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-bo-bai-tap",
+        "source_path": "input-materials/ky-thuat-phan-mem/excercies/08. Bo Bai Tap.pdf",
+        "pages": [
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38
+        ],
+        "extraction_method": "mixed",
+        "confidence": "high",
+        "notes": "Trích xuất từ Bộ bài tập IT3180 (6/2023)."
+      }
+    },
+    {
+      "id": "q-ktpm-bbt-ch06-001",
+      "subject": "ktpm",
+      "type": "essay",
+      "chapter": "ch06",
+      "topic": "Chương 6: Kỹ nghệ yêu cầu phần mềm",
+      "question_text": "Bộ bài tập Chương 6: Kỹ nghệ yêu cầu phần mềm (tr. 39–48) — Case study: Hệ thống Quản lý thu phí, đóng góp & nhân/hộ khẩu.",
+      "content_extract": "[tr. 39] Nhập môn Công nghệ phần mềm – Bộ bài tập 39 CHƯƠNG 6 KỸ NGHỆ YÊU CẦU PHẦN MỀM Bài 6.1 Đặc tả chung về dự án và xác định các tác nhân chính. Dự án có thể được đặc tả ngắn gọn như sau: • Thông tin về nhân khẩu của mỗi hộ gia đình được lưu trong sổ hộ khẩu với một mã định danh duy nhất. Sổ hộ khẩu gia đình sẽ lưu trư các thông tin như: số hộ khẩu, họ tên chủ hộ, số nhà, đường phố (thôn ấp), phường (xã), quận (huyện) • Sổ hộ khẩu thêm các chi tiết cho các nhân khẩu trong hộ như họ và tên, bí danh, ngày tháng năm sinh, nơi sinh, nguyên quán, dân tộc, nghề nghiệp, nơi làm việc, số CMND hoặc số CCCD, ngày cấp, nơi cấp, các thông tin lưu trú trước khi chuyển đến • Các hoạt động biến đổi nhân khẩu: Thêm nhân khẩu mới, thay đổi nhân khẩu, đăng ký thường trú, đăng ký tạm trú • Hàng năm khu chung cư thực hiện thu một số khoản phí và đóng góp của các hộ gia đình, công việc này do cán bộ kế toán phụ trách. Khoản phí vệ sinh là bắt buộc với tất cả các hộ gia đình, mỗi năm thu 1 lần với định mức 6.000VNĐ/ 1 tháng/ 1 nhân khẩu. • Cán bộ kế toán sẽ lập danh sách các hộ gia đình và số nhân khẩu tương ứng, sau đó đến từng nhà thu phí và ghi nhận số tiền nộp. • Đối với các khoản đóng góp thì không quy định số tiền mà phụ thuộc vào từng hộ, các khoản đóng góp này được thu theo từng đợt của các cuộc vận động như: “Ủng hộ ngày thương binh- liệt sỹ 27/07”, “Ủng hộ ngày tết thiếu nhi”, “Ủng hộ vì người nghèo”, … • Cán bộ kế toán cũng cần thống kê tổng số tiền đã thu trong mỗi đợt, tổng số hộ đã nộp và có thể xem chi tiết mỗi hộ đã nộp những khoản tiền nào. Hướng dẫn xác định tác nhân và nghiệp vụ: Hệ thống có 2 tác nhân:\n[tr. 40] Nhập môn Công nghệ phần mềm – Bộ bài tập 40 § Tổ trưởng/Tổ phó: Người sử dụng hệ thống với chức năng quản lý hộ khẩu, nhân khẩu và cũng là người quản lý, phân quyền cho các tài khoản trong hệ thống § Kế toán: Người sử dụng hệ thống liên quan đến quản lý thu phí, quản lý các khoản đóng góp của các hộ dân Hệ thống có 2 luồng nghiệp vụ chính § Quản lý thông tin hộ khẩu và nhân khẩu § Quản lý biến đổi nhân khẩu § Thống kê § Truy vấn § Quản lý thu phí và đóng góp § Lập danh sách các khoản thu § Thống kê § Truy vấn Bài 6.2 Sử dụng biểu đồ hoạt động mô hình hoá nghiệp vụ và phân rã chức năng của hệ thống Hướng dẫn: Xác định các đối tượng tham gia trong nghiệp vụ và phân làn rồi xây dựng luồng hành động Nghiệp vụ quản lý hộ khẩu và nhân khẩu\n[tr. 41] Nhập môn Công nghệ phần mềm – Bộ bài tập 41 Hình 6-1: Nghiệp vụ quản lý nhân khẩu và hộ khẩu Từ nghiệp vụ nói trên chúng ta gom nhóm các chức năng và xây dựng sơ đồ phân rã chức năng cho nghiệp vụ quản lý nhân khẩu và hộ khẩu như trong hình dưới đây.\n[tr. 42] Nhập môn Công nghệ phần mềm – Bộ bài tập 42 Hình 6-2: Phân rã chức năng nghiệp vụ quản lý nhân khẩu và hộ khẩu Nghiệp vụ quản lý hộ khẩu và nhân khẩu Hình 6-3: Nghiệp vụ quản lý thu phí và đóng góp\n[tr. 43] Nhập môn Công nghệ phần mềm – Bộ bài tập 43 Phân rã các chức năng cho nghiệp vụ quản lý thu phí và đóng góp như trong sơ đồ phân rã chức năng dưới đây. Hình 6-4: Phân rã chức năng nghiệp vụ quản lý thu phí và đóng góp Bài 6.3 Xây dựng use case tổng quan và các các use case phân rã cho nghiệp vụ quản lý thu phí và đóng góp. Kế toán có thể thực hiện các chức năng như sau: § Đăng nhập § Quản lý các khoản thu: Tạo/Sửa/Xoá khoản thu § Quản lý đợt thu phí: Thêm thông tin nộp khoản thu các hộ gia đình, Thống kê, Truy vấn Hướng dẫn: Từ các đặc tả trên vẽ ra biểu đồ usecase tổng quan\n[tr. 44] Nhập môn Công nghệ phần mềm – Bộ bài tập 44 Hình 6-5: Usecase tổng quan module quản lý thu phí Thực hiện phân rã từng usecase: UC Quản lý khoản thu và UC Quản lý đợt thu phí Hình 6-6: Biểu đồ UC quản lý khoản thu Hình 6-7: Biểu đồ Usecase quản lý đợt thu phí\n[tr. 45] Nhập môn Công nghệ phần mềm – Bộ bài tập 45 Bài 6.4 Xây dựng đặc tả chi tiết Usecase: Tạo khoản thu mới Hướng dẫn: Cấu trúc cơ bản của bảng đặc tả chi tiết usecase: Hình 6-8: Cấu trúc đặc tả chi tiết usecase Chức năng tạo khoản thu mới có các bước thực hiện như sau: 1. Kế toán đăng nhập vào hệ thống và chọn chức năng tạo khoản thu mới 2. Hệ thống hiển thị màn hình Tạo khoản thu 3. Kế toán chọn loại hình khoản thu: Bắt buộc hoặc Đóng góp 4. Kế toán chọn khoản thu bắt buộc: Tiền vệ sinh 5. Kế toán truy vấn thông tin nhân khẩu của các hộ gia đình trong tổ dân phố 6. Hệ thống trả về danh sách thông tin nhân khẩu các hộ gia đình 7. Kế toán chọn cập nhật khoản thu bắt buộc cho các hộ gia đình 8. Hệ thống tính toán số tiền cần nộp cho từng hộ 9. Kế toán chọn hoàn thành tạo khoản thu 10. Hệ thống lưu khoản thu mới cho từng hộ gia đình. Các luồng sự kiện thay thế xảy ra ở các bước trung gian: 4a. Kế toán chọn hình thức khoản thu Đóng góp\n[tr. 46] Nhập môn Công nghệ phần mềm – Bộ bài tập 46 5a. Hệ thống hiển thị màn hình nhập thông tin khoản thu đóng góp 6a. Kế toán nhập thông tin: Tên khoản thu – Số tiền tối thiểu (mặc định: 0đ) 7a. Kế toán chọn hoàn thành nhập thông tin khoản thu 8a. Hệ thống hiển thị thông tin khoản thu mới 9a. Tiếp tục bước 5 trên luồng sự kiện chính Xây dựng bảng đặc tả chi tiết UC Tạo khoản thu như sau: Bảng 6-1: Đặc tả chi tiết UC Tạo khoản thu Mã Use case UC002 Tên Use case Tạo khoản thu Tác nhân chính Kế toán Tác nhân phụ Không có Tiền điều kiện Người dùng đã đăng nhập thành công vào hệ thống Luồng sự kiện chính (Thành công) STT Thực hiện bởi Hành động 1. Kế toán chọn chức năng tạo khoản thu mới 2. Hệ thống hiển thị màn hình tạo khoản thu 3. Kế toán chọn loại hình khoản thu: Bắt buộc hoặc Đóng góp 4. Kế toán chọn khoản thu bắt buộc là: Tiền vệ sinh 5. Kế toán Truy vấn thông tin nhân khẩu các hộ gia đình trong tổ dân phố 6. Hệ thống trả về danh sách các hộ gia đình 7. Kế toán chọn cập nhất khoản thu cho các hộ gia đình 8. Hệ thống Tính toán số tiền cần nộp cho từng hộ 9. Kế toán chọn hoàn thành tạo khoản thu 10. Hệ thống Lưu khoản thu mới cho từng hộ gia đình Luồng sự kiện thay thế STT Thực hiện bởi Hành động 4a. Kế toán Chọn hình thức khoản thu đóng góp 5a. Hệ thống Hệ thống hiển thị màn hình nhập thông tin khoản thu đóng góp 6a. Kế toán Nhập thông tin: Tên khoản thu – Số tiền tối thiểu (mặc định: 0đ) 7a. Kế toán Chọn hoàn thành nhập thông tin khoản thu 8a. Hệ thống Hiển thị thông tin khoản thu mới 9a. Kế toán Truy vấn thông tin nhân khẩu các hộ gia đình trong tổ dân phố 10a. Hệ thống trả về danh sách các hộ gia đình 11a. Kế toán chọn hoàn thành tạo khoản thu 12a. Hệ thống Lưu khoản thu mới cho từng hộ gia đình Hậu điều kiện Khoản thu mới được cập nhật cho mỗi hộ gia đình trong tổ dân phố\n[tr. 47] Nhập môn Công nghệ phần mềm – Bộ bài tập 47 Bài 6.5 Vẽ biểu đồ hoạt động trực quan hoá luồng hành động chi tiết của UC Tạo khoản thu. Hướng dẫn: § Swimlanes: - Kế toán / Hệ thống § Activities: - Xác định các hoạt động ứng với các bước tương ứng trong đặc tả chi tiết UC - Bước 1 – bước 10 - Bước 4a – 12a § Decision nodes: - Xác định các điểm quyết định tương ứng với các bước có điều kiện cần kiểm chứng § Bước 3: Khoản thu là bắt buộc thì theo luồng sự kiện chính. Khoản thu là đóng góp thì theo luồng sự kiện thay thế\n[tr. 48] Nhập môn Công nghệ phần mềm – Bộ bài tập 48 Hình 6-9: Biểu đồ hoạt động UC Tạo khoản thu",
+      "options": [],
+      "correct_answer": "Có hướng dẫn lời giải mẫu, bảng biểu & sơ đồ chi tiết ngay trong nội dung trích xuất và hình ảnh đính kèm.",
+      "answer_status": "verified_from_source",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-bbt-ch06-p044",
+          "file": "assets/img-ktpm-bbt-ch06-p044.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-bbt-ch06-p044.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/excercies/08. Bo Bai Tap.pdf",
+          "page": 44,
+          "role": "diagram",
+          "caption": "Trang sơ đồ/bài tập mẫu 44 (Chương 6: Kỹ nghệ yêu cầu phần mềm)"
+        },
+        {
+          "id": "img-ktpm-bbt-ch06-p048",
+          "file": "assets/img-ktpm-bbt-ch06-p048.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-bbt-ch06-p048.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/excercies/08. Bo Bai Tap.pdf",
+          "page": 48,
+          "role": "diagram",
+          "caption": "Trang sơ đồ/bài tập mẫu 48 (Chương 6: Kỹ nghệ yêu cầu phần mềm)"
+        }
+      ],
+      "tags": [
+        "exercise-book",
+        "bo-bai-tap",
+        "ch06",
+        "case-study"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-bo-bai-tap",
+        "source_path": "input-materials/ky-thuat-phan-mem/excercies/08. Bo Bai Tap.pdf",
+        "pages": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48
+        ],
+        "extraction_method": "mixed",
+        "confidence": "high",
+        "notes": "Trích xuất từ Bộ bài tập IT3180 (6/2023)."
+      }
+    },
+    {
+      "id": "q-ktpm-bbt-ch07-001",
+      "subject": "ktpm",
+      "type": "essay",
+      "chapter": "ch07",
+      "topic": "Chương 7: Thiết kế phần mềm",
+      "question_text": "Bộ bài tập Chương 7: Thiết kế phần mềm (tr. 49–79) — Case study: Hệ thống Quản lý thu phí, đóng góp & nhân/hộ khẩu.",
+      "content_extract": "[tr. 49] Nhập môn Công nghệ phần mềm – Bộ bài tập 49 CHƯƠNG 7 THIẾT KẾ PHẦN MỀM Bài 7.1 Xây dựng mô hình lớp phân tích cho ca sử dụng \"Thêm khoản thu\" trong project \"Phần mềm quản lý thu phí ở chung cư” Hướng dẫn: Qua các bài học trước chúng ta đã thấy được mối quan hệ gắn bó giữa hai giai đoạn phân tích và thiết kế. Đầu vào của thiết kế chính là các kết quả của quá trình phân tích yêu cầu, trong đó các yêu cầu phần mềm được biểu diễn qua các mô hình bao gồm các thành phần dựa trên kịch bản, các thành phần hành vi và các thành phần dựa trên lớp. Nhiệm vụ của nhà phát triển là phân tích sự tương tác của các lớp phân tích và xác định các phần tử của mô hình thiết kế để hình thành các lớp thiết kế chi tiết. Trong đó các yếu tố của mô hình thiết kế bao gồm: - Các yếu tố thiết kế dữ liệu: mô hình dữ liệu được thể hiện qua các mức trừu tượng khác nhau - Các yếu tố thiết kế kiến trúc - Các yếu tố thiết kế giao diện - Các yếu tố thiết kế mức thành phần: Mô tả đầy đủ chi tiết bên trong của từng thành phần phần mềm - Các yếu tố thiết kế mức triển khai: cách phân bổ chức năng phần mềm và các hệ thống con trong môi trường máy tính vật lý sẽ hỗ trợ thực thi phần mềm Các bạn cần tự hoàn thiện trước bước phân tích yêu cầu phần mềm (Requirement Analysis) trước buổi học. Kết quả của bước phân tích yêu cầu phần mềm là tài liệu SRS (Software Requirement Specification) bao gồm các nội dung: biểu đồ use case tổng quan, biểu đồ use case phân rã nếu có, đặc tả các use case nghiệp vụ, từ điển thuật ngữ (glossary), đặc tả phụ trợ. Dựa trên nội dung đặc tả của ca sử dụng \"Thêm khoản thu\" đã thực hiện trong các bài tập trước, trong usecase này tác nhân tham gia thực hiện là Kế toán, luồng nghiệp vụ của usecase khi thực hiện thành công sẽ thêm thông tin khoản thu mới vào cơ sở dữ liệu. Các bước xây dựng mô hình lớp phân tích cho ca sử dụng \"Thêm khoản thu\" như sau:\n[tr. 50] Nhập môn Công nghệ phần mềm – Bộ bài tập 50 Bước 1. Phân tích lớp Tìm các lớp (class) từ các hành vi trong use case. Tìm lớp boundary: Lớp giao diện người dùng (user interface), trong ca sử dụng này chúng ta có Form danh sách khoản thu và Form thêm khoản thu Tìm lớp entity: Khoản thu Tìm lớp control: Control quản lý khoản thu Hình 7-1: Phân rã usecase \"Thêm khoản thu\" Kết quả thu được sau khi phân tích lớp được thể hiện trong hình 7.1. Đây là các lớp ban đầu được xác định từ ba khía cạnh của hệ thống có thể sẽ thay đổi: - Ranh giới giữa hệ thống và các tác nhân của nó - Thông tin hệ thống sử dụng - Logic điều khiển của hệ thống Các lớp phân tích đại diện cho một mô hình khái niệm ban đầu cho “những thứ trong hệ thống có trách nhiệm và hành vi”. Các lớp phân tích xử lý các yêu cầu chức năng chủ yếu. Chúng mô hình hóa các đối tượng từ miền vấn đề. Các lớp phân tích có thể được sử dụng để đại diện cho \"các đối tượng mà chúng ta muốn hệ thống hỗ trợ\" mà không cần đưa ra quyết định về mức độ hỗ trợ của chúng bao nhiêu với phần cứng và bao nhiêu với phần mềm. Bước 2. Phân phối hành vi trong use case tới các lớp\n[tr. 51] Nhập môn Công nghệ phần mềm – Bộ bài tập 51 Phân bổ trách nhiệm tới các lớp và mô hình hóa mối quan hệ giữa các lớp bằng cách sử dụng biểu đồ tương tác (interaction diagram). Chúng ta có thể sử dụng biểu đồ trình tự (sequence diagram) hoặc/và biểu đồ giao tiếp (communication diagram). Để xác định các lớp phân tích chịu trách nhiệm về hành vi được yêu cầu thực hiện bằng cách xem qua luồng sự kiện của ca sử dụng. Ở bước trước, chúng ta đã phác thảo một số lớp. Bây giờ là lúc để xem chính xác vị trí chúng được áp dụng trong luồng sự kiện ca sử dụng. Ngoài các lớp phân tích đã xác định, sơ đồ tương tác sẽ hiển thị các tương tác của hệ thống với các tác nhân của nó. Các tương tác nên bắt đầu với một tác nhân, vì một tác nhân luôn gọi ca sử dụng. Hình 7.2 minh họa Biểu đồ trình tự cho usecase \"Thêm khoản thu\". Hình 7-2: Biểu đồ trình tự cho usecase \"Thêm khoản thu\" Bước 3. Xây dựng sơ đồ lớp phân tích Để tìm mối quan hệ giữa các lớp phân tích, hãy bắt đầu nghiên cứu các liên kết trong sơ đồ Giao tiếp. Liên kết giữa các lớp chỉ ra rằng các đối tượng của hai lớp cần giao tiếp với nhau để thực hiện ca sử dụng. Trước khi công việc thiết kế có thể được thực hiện, các lớp phân tích cần phải được lọc để đảm bảo rằng số lượng khái niệm mới tối thiểu đã được tạo ra. Một lớp có thể\n[tr. 52] Nhập môn Công nghệ phần mềm – Bộ bài tập 52 tham gia vào nhiều ca sử dụng. Do đó, điều quan trọng là phải kiểm tra từng lớp để đảm bảo tính nhất quán trên toàn bộ hệ thống. Hợp nhất các lớp xác định những hành vi tương tự hoặc đại diện cho cùng một thực thể. Kết quả chúng ta thu được sơ đồ lớp phân tích cho usecase tổng hợp \"Quản lý khoản thu\" bao gồm các lớp thực hiện usecase \"Thêm khoản thu\", “Sửa khoản thu” và “Danh sách khoản thu” trong hình 7.3. Hình 7-3: Sơ đồ lớp phân tích cho usecase tổng hợp \"Quản lý khoản thu\" Bài 7.2 Xây dựng mô hình lớp phân tích cho ca sử dụng \"Quản lý thu phí\" trong project \"Phần mềm quản lý thu phí ở chung cư” Hướng dẫn: Bước 1. Phân tích lớp Tìm các lớp (class) phân tích từ các hành vi trong ca sử dụng \"Quản lý thu phí\". Tìm lớp boundary: Lớp giao diện người dùng (user interface), trong ca sử dụng này chúng ta có Form danh sách nộp phí Tìm lớp entity: Khoản thu, Hộ khẩu, Nộp phí Tìm lớp control: Control thu phí\n[tr. 53] Nhập môn Công nghệ phần mềm – Bộ bài tập 53 Bước 2. Phân phối hành vi trong ca sử dụng tới các lớp Phân bổ trách nhiệm tới các lớp và mô hình hóa mối quan hệ giữa các lớp thông qua phân tích luồng nghiệp vụ của ca sử dụng \"Quản lý thu phí\". Bước 3. Xây dựng sơ đồ lớp phân tích Hình 7-4: Sơ đồ lớp phân tích cho usecase tổng hợp \"Quản lý thu phí\" Bài 7.3 Thiết kế kiến trúc phần mềm Hướng dẫn: Khởi đầu của pha thiết kế là hoạt động xác định các yếu tố thiết kế. Các lớp phân tích được xác định trong Phân tích ca sử dụng thu được ở bước trước sẽ được tinh chỉnh thành các yếu tố thiết kế (ví dụ: các lớp hoặc hệ thống con). Các lớp phân tích chủ yếu xử lý các yêu cầu chức năng và các đối tượng mô hình từ miền “yêu cầu\"; các phần tử thiết kế sẽ xử lý gồm cả các yêu cầu phi chức năng và các đối tượng mô hình từ miền \"giải pháp\". Trong đó, mô hình kiến trúc được bắt nguồn từ: (1) Thông tin về miền ứng dụng cho phần mềm sẽ được xây dựng; (2) Các thành phần của mô hình yêu cầu cụ thể như trường hợp sử dụng hoặc lớp phân tích, mối quan hệ và sự cộng tác của chúng đối với vấn đề hiện tại; (3) Sự sẵn có của các phong cách kiến trúc.\n[tr. 54] Nhập môn Công nghệ phần mềm – Bộ bài tập 54 Trong bài tập này chúng ta xây dựng thiết kế theo kiến trúc MVC. Hình 7-5: Mẫu kiến trúc MVC Đặc điểm chính của kiến trúc MVC là cấu trúc liên kết \"bộ ba\" hoặc \"tam giác\": - Khi có một sự kiện đầu vào, input view (đầu vào) sẽ liên hệ với bộ điều khiển. - Bộ điều khiển thực thi đúng giao thức (thuật toán) để cập nhật mô hình. - Các output view có liên quan được báo hiệu gián tiếp thông qua lệnh để truy vấn mô hình về kết quả được hiển thị. Khi xác định các lớp, bạn nên nhóm chúng thành các gói, cho các mục đích quản lý cấu hình và tổ chức. Thông qua phân chia hay nhóm thành các gói, mô hình thiết kế có thể được cấu trúc thành các đơn vị nhỏ hơn để dễ hiểu hơn. Hình 7-6: Biều đồ gói cho usecase “Thêm khoản thu\" Theo các thành phần của mô hình kiến trúc MVC, chúng ta tổ chức các gói cho ca sử dụng \"Thêm khoản thu\" như hình 7.6, bao gồm:\n[tr. 55] Nhập môn Công nghệ phần mềm – Bộ bài tập 55 • Package models: chứa các lớp mô hình hóa dữ liệu nghiệp vụ, trong usecase này là class KhoanThuModel • Package views: chứa các package nhỏ hơn phân tách theo usecase. Package views.khoanthu gồm các file .fxml định nghĩa các giao diện người dùng • Package controllers: chứa các package theo usecase với các lớp điều khiển để thực hiện luồng xử lý logic của usecase • Package services: chứa các lớp xử lý các truy vấn dữ liệu với cơ sở dữ liệu Bài 7.4 Thiết kế dữ liệu cho \"Phần mềm quản lý thu phí ở chung cư“ Hướng dẫn: Bước 1. Mô hình dữ liệu mức khái niệm: biểu diễn bằng sơ đồ thực thể - quan hệ (ER diagram) • Xác định các tập thực thể dữ liệu: o users: lưu trữ tài khoản đăng nhập o nhankhau: lưu trữ thông tin nhân khẩu của hệ thống o hokhau: lưu trữ thông tin về hộ khẩu o tamtrutamvang: lưu trữ thông tin tạm trú tạm vắng o khoanthu: lưu trữ thông tin các khoản thu • Xác định các thuộc tính mô tả cho thực thể dữ liệu: o user: username, password, vaitro o nhankhau: id, hoten, ngaysinh, gioitinh, dantoc, tongiao, cccd, ngaycap, noicap, nghenghiep, ghichu o hokhau: sohokhau, sonha, duong, phuong, quan, ngaylamhokhau o tamtrutamvang: id, trangthai (tạm trú hay tạm vắng), diachitamtrutamvang, thoigian, noidungdenghi o khoanthu: id, ngaytao, thoihan, tenkhoanthu, batbuoc, ghichu\n[tr. 56] Nhập môn Công nghệ phần mềm – Bộ bài tập 56 • Xác định mối quan hệ liên kết giữa các thực thể dữ liệu o Quan hệ: Nhân khẩu là chủ hộ của Hộ khẩu: § Bội số quan hệ: một nhân khẩu chỉ có thể là chủ hộ của tối đa một hộ khẩu, và một hộ khẩu bắt buộc phải có một chủ hộ duy nhất. Hộ khẩu không được phép không có chủ hộ. Quan hệ 1-1. § Thuộc tính bổ sung: Không o Quan hệ: Hộ khẩu chứa Nhân khẩu § Bội số quan hệ: một Hộ khẩu có thể chứa nhiều nhân khẩu khác nhau nhưng bắt buộc phải chứa ít nhất một nhân khẩu, một nhân khẩu chỉ có thể hoặc không thuộc hộ khẩu nào hoặc nằm trong một hộ khẩu duy nhất. Quan hệ 1-n. § Thuộc tính bổ sung: • ngaythemnhankhau: lưu trữ ngày thêm nhân khẩu vào hộ khẩu • quanhevoichuho: lưu trữ quan hệ của nhân khẩu với chủ hộ khẩu o Quan hệ: Nhân khẩu thay đổi lịch sử Hộ khẩu § Giải thích: Lưu trữ thông tin về toàn bộ hoạt động thêm nhân khẩu vào hộ khẩu và xóa nhân khẩu khỏi hộ khẩu để tạo nên lịch sử thay đổi nhân khẩu của hộ khẩu. § Bội số quan hệ: Một nhân khẩu có thể thay đổi lịch sử (vào-ra hộ khẩu) của nhiều hộ khẩu khác nhau (tại những thời điểm khác nhau) và ngược lại, một hộ khẩu cũng có thể bị thay đổi lịch sử bởi nhiều nhân khẩu (không giới hạn số lượng nhân khẩu tối đa cho một hộ khẩu). Quan hệ n-n. § Thuộc tính bổ sung: • id: khóa chính, id của mỗi phiên thay đổi lịch sử\n[tr. 57] Nhập môn Công nghệ phần mềm – Bộ bài tập 57 • loaithaydoi: loại thay đổi: 1 - thêm vào hộ khẩu, 2 - xóa ra hộ khẩu • thoigian: thời gian thực hiện hành động thay đổi lịch sử o Quan hệ: Nhân khẩu tham gia Tạm trú tạm vắng § Bội số quan hệ: Một nhân khẩu có thể tham gia nhiều hoạt động tạm trú, tạm vắng tại những thời điểm khác nhau. Một hoạt động tạm trú tạm vắng xác định duy nhât một nhân khẩu thực hiện hoạt động ấy. Quan hệ 1-n. § Thuộc tính bổ sung: Không o Quan hệ: Nhân khẩu nộp phí cho Khoản thu § Giải thích: lưu trữ thông tin nộp tiền của từng hộ khẩu cho từng khoản thu. § Bội số quan hệ: Một hộ khẩu nộp tiền cho nhiều khoản thu và mỗi khoản thu bao gồm nhiều hộ nộp tiền. Quan hệ n-n. § Thuộc tính bổ sung: • id: Khóa chính, định danh cho mỗi phiên mà một hộ khẩu nộp tiền cho một khoản thu cụ thể. • nguoinop: tên người đại diện nhân khẩu nộp tiền • sotien: số tiền mà hộ khẩu đã nộp cho khoản thu • ngaynop: thời gian hộ khẩu nộp tiền cho khoản thu • Xây dựng sơ đồ thực thể - quan hệ, hình 7.7 minh họa quan hệ giữa hộ khẩu và khoản thu\n[tr. 58] Nhập môn Công nghệ phần mềm – Bộ bài tập 58 Hình 7-7: Sơ đồ thực thể - quan hệ Bước 2. Mô hình dữ liệu mức logic: mô hình dữ liệu quan hệ CSDL biểu diễn dưới dạng bảng (table), mỗi bảng gồm gồm các hàng (row / tuple) và các cột (column / field). Các thao tác thực hiện trên các hàng của bảng. Sự kết nối giữa các bảng được mô tả logic bằng các giá trị được lưu trữ trong một trường chung. Hình 7.8 minh họa lược đồ các bảng dữ liệu tương ứng với sơ đồ thực thể - quan hệ đã xây dựng ở bước trước. Hình 7-8: Lược đồ các bảng dữ liệu Bước 3. Xây dựng cơ sở dữ liệu và đặc tả cho các bảng dữ liệu Đặc tả dữ liệu cho bảng ho_khau: Tên trường Kiểu dữ liệu Kích thước Ràng buộc Khuôn dạng Ghi chú MaHo int Khóa chính Số nguyên dương SoThanhVien int Số nguyên dương DiaChi varchar(200) 200 ký tự Văn bản Bảng 7.1. Đặc tả dữ liệu bảng ho_khau\n[tr. 59] Nhập môn Công nghệ phần mềm – Bộ bài tập 59 Đặc tả dữ liệu cho bảng khoan_thu: Tên trường Kiểu dữ ",
+      "options": [],
+      "correct_answer": "Có hướng dẫn lời giải mẫu, bảng biểu & sơ đồ chi tiết ngay trong nội dung trích xuất và hình ảnh đính kèm.",
+      "answer_status": "verified_from_source",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-bbt-ch07-p051",
+          "file": "assets/img-ktpm-bbt-ch07-p051.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-bbt-ch07-p051.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/excercies/08. Bo Bai Tap.pdf",
+          "page": 51,
+          "role": "diagram",
+          "caption": "Trang sơ đồ/bài tập mẫu 51 (Chương 7: Thiết kế phần mềm)"
+        },
+        {
+          "id": "img-ktpm-bbt-ch07-p052",
+          "file": "assets/img-ktpm-bbt-ch07-p052.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-bbt-ch07-p052.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/excercies/08. Bo Bai Tap.pdf",
+          "page": 52,
+          "role": "diagram",
+          "caption": "Trang sơ đồ/bài tập mẫu 52 (Chương 7: Thiết kế phần mềm)"
+        },
+        {
+          "id": "img-ktpm-bbt-ch07-p054",
+          "file": "assets/img-ktpm-bbt-ch07-p054.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-bbt-ch07-p054.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/excercies/08. Bo Bai Tap.pdf",
+          "page": 54,
+          "role": "diagram",
+          "caption": "Trang sơ đồ/bài tập mẫu 54 (Chương 7: Thiết kế phần mềm)"
+        },
+        {
+          "id": "img-ktpm-bbt-ch07-p058",
+          "file": "assets/img-ktpm-bbt-ch07-p058.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-bbt-ch07-p058.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/excercies/08. Bo Bai Tap.pdf",
+          "page": 58,
+          "role": "diagram",
+          "caption": "Trang sơ đồ/bài tập mẫu 58 (Chương 7: Thiết kế phần mềm)"
+        },
+        {
+          "id": "img-ktpm-bbt-ch07-p061",
+          "file": "assets/img-ktpm-bbt-ch07-p061.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-bbt-ch07-p061.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/excercies/08. Bo Bai Tap.pdf",
+          "page": 61,
+          "role": "diagram",
+          "caption": "Trang sơ đồ/bài tập mẫu 61 (Chương 7: Thiết kế phần mềm)"
+        }
+      ],
+      "tags": [
+        "exercise-book",
+        "bo-bai-tap",
+        "ch07",
+        "case-study"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-bo-bai-tap",
+        "source_path": "input-materials/ky-thuat-phan-mem/excercies/08. Bo Bai Tap.pdf",
+        "pages": [
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79
+        ],
+        "extraction_method": "mixed",
+        "confidence": "high",
+        "notes": "Trích xuất từ Bộ bài tập IT3180 (6/2023)."
+      }
+    },
+    {
+      "id": "q-ktpm-bbt-ch08-001",
+      "subject": "ktpm",
+      "type": "essay",
+      "chapter": "ch08",
+      "topic": "Chương 8: Xây dựng phần mềm",
+      "question_text": "Bộ bài tập Chương 8: Xây dựng phần mềm (tr. 80–89) — Case study: Hệ thống Quản lý thu phí, đóng góp & nhân/hộ khẩu.",
+      "content_extract": "[tr. 80] Nhập môn Công nghệ phần mềm – Bộ bài tập 80 CHƯƠNG 8 XÂY DỰNG PHẦN MỀM Bài 8.1 Thiết kế biểu đồ lớp chi tiết cho project “Phần mềm quản lý thu phí ở chung cư” Hướng dẫn: Dựa vào thiết kế kiến trúc hệ thống, tách các chức năng của mô hình vào các gói tương ứng. Ví dụ: KhoanThu, KhoanThuService, KhoanThuController... Một số lưu ý khi thiết kế biểu đồ lớp chi tiết: 1. Đối với thiết kế các lớp model • Lớp model là trừu tượng hóa của đối tượng trong thực tế § Ví dụ: Lớp KhoanThu không có các phương thức như getConnection(), updateKhoanThuDb() hay showKhoanThuInfo() • Các phương thức của lớp cũng là các hành vi trừu tượng § Ví dụ: Không dùng println(“Nhap so tien:”); bên trong setSoTien() • Lớp là kiểu của một đối tượng § Ví dụ: Lớp KhoanThu không có các phương thức như addKhoanThu() hay showAllKhoanThu()... • Lớp model không nhất thiết phải giống hoàn toàn dữ liệu trong db § Ví dụ: Loại khoản thu § Các ví dụ khác: Danh sách hộ phải nộp; Cán bộ phụ trách; Khoản thu bắt buộc hay tự nguyện… 2. Đối với thiết kế các lớp view • Thường do các IDE hoặc các công cụ thiết kế giao diện sinh ra\n[tr. 81] Nhập môn Công nghệ phần mềm – Bộ bài tập 81 • Hạn chế tối đa các xử lý (tính toán, kết nối CSDL,…) trên giao diện. (Trừ trường hợp không ảnh hưởng đến dữ liệu) 3. Đối với thiết kế các lớp controller • Một model có thể có nhiều controller (xem lại khái niệm về móc nối và kết dính) • Ví dụ: Xây dựng các lớp Service hay Adapter Bài 8.2 Hoàn thiện viết mã nguồn cho project “Phần mềm quản lý thu phí ở chung cư”, sau đó tiến hành xác định các code smell và tái cấu trúc lại mã nguồn (refactor) Hướng dẫn: Người hoc học cần thực hiện những việc sau trước tiến hành tái cấu trúc mã nguồn • Viết mã nguồn cài đặt các chức năng của hệ thống quản lý • Xây dựng các test case để đảm bảo các chức năng của hệ thống không bị thay đổi sau quá trình refactor Khi tiến hành refactor, trước hết, cần xác định các “code smell” thông dụng do đó là những nơi dễ có mã nguồn xấu cần phải tái cấu trúc lại. Xem xét ví dụ thiết kế trong Hình 8.1. Các code smell có thể có đối với thiết kế này • Shotgun Surgery: Ví dụ khi các có thay đổi đối với khoản thu (chẳng hạn như thêm một thuộc tính), phải thay đổi ở cả Model, Controller và Service. • Duplicate Code: Thiết kế “copy-pasta” nên nhiều khả năng các đoạn mã bị trùng lặp. • Data Clump: Các dữ liệu (vd. mã khoản thu, khoản thu, loại khoản thu, số tiền) được truyền qua lại trong mã nguồn mà không được gói lại thành một đối tượng riêng biệt. • ...\n[tr. 82] Nhập môn Công nghệ phần mềm – Bộ bài tập 82 Hình 8-1: Thiết kế biểu đồ lớp cho các chức năng Khoản thu và Nộp tiền\n[tr. 83] Nhập môn Công nghệ phần mềm – Bộ bài tập 83 Bài 8.3. Cài đặt mã nguồn cho project “Phần mềm quản lý thu phí ở chung cư” tuân thủ theo nguyên tắc viết mã (coding convention). Người học có thể tham khảo nguyên tắc viết mã của Java. Hướng dẫn: Nên xây dựng một bộ tài liệu hướng dẫn để thống nhất giữa các thành viên cùng nhóm hoặc để tham khảo trong quá trình phát triển phần mềm sau này (Đặc biệt nếu các nguyên tắc viết mã không tương đồng với nguyên tắc viết mã chuẩn của Java hoặc bổ sung thêm các nguyên tắc khác). Ngoài ra, người học cũng nên tuân theo nguyên tắc viết chú thích Javadocs do nguyên tắc này là nguyên tắc viết chú thích tiêu chuẩn, được tích hợp trong nhiều IDE và cũng là công cụ để tự động sinh tài liệu mã nguồn. Đối với nguyên tắc viết mã Java a) Cách lề (Identation) - Đơn vị cách lề: 4 khoảng trắng. Đối với tab là 8 khoảng trắng - Dòng: Không nên quá 80 ký tự (documentation: không quá 70 ký tự). Trong trường hợp dòng quá 80 ký tự: Xuống dòng sau dấu phẩy, hoặc trước toán tử - Dòng mới căn thẳng với bắt đầu của biểu thức - Trường hợp dễ gây hiểu nhầm, có thể cách lề 8 khoảng trắng Ví dụ update(int maKhoanThu, String tenKhoanThu, double soTien, int loaiKhoanThu) { KhoanThuService().update(maKhoanThu, tenKhoanThu, soTien, getLoaiKhoanThu(param01, param02, param 03 param04, param05)); String query = \"UPDATE khoan_thu SET \" + \"TenKhoanThu =\" + \"'\" + tenKhoanThu + \"'\" + \"SoTien = \" + soTien + \",\" + \"LoaiKhoanThu =\" + loaiKhoanThu + \" WHERE MaKhoanThu = \" + maKhoanThu; b) Khai báo và khởi tạo - Mỗi khai báo một dòng để tiện cho việc chú thích\n[tr. 84] Nhập môn Công nghệ phần mềm – Bộ bài tập 84 Ví dụ private int maKhoanThu; // Mã khoản thu private String tenKhoanThu; // Tên khoản thu private int soTien; // Số tiền; Đơn vị: đồng private int loaiKhoanThu; // 1: Tự nguyện; 0: bắt buộc - Khai báo ngay sau khi bắt đầu block mới (sau dấu “{”) - Nên khởi tạo ngay sau khi khai báo - Đối với các block § Giữa tên phương thức và dấu ngoặc đơn “(” không có khoảng trắng § Mở ngoặc nhọn “{” cùng dòng với khai báo § Các phương thức cách nhau một dòng trống c) Các biểu thức - Không dùng ngoặc đơn “(…)” khi return - Luôn dùng ngoặc nhọn “{…}” với lệnh if - Đối với cấu trúc if… else… else if… if (condition) { statements; } else if (condition) { statements; } else { statements; } - Đối với cấu trúc switch switch (condition) { case ABC: statements; /* falls through */ case DEF: statements; break; case XYZ: statements; break; default: statements; break; } d) Khoảng trắng - Cách 1 khoảng trắng sau từ khóa và trước ngoặc đơn\n[tr. 85] Nhập môn Công nghệ phần mềm – Bộ bài tập 85 for (expr1; expr2; expr3) - Cách 1 khoảng trắng sau dấu phẩy trong danh sách tham số - Cách 1 khoảng trắng trước và sau toán tử (trừ toán tử “.” và “++”, “--”) - Cách 1 khoảng trắng sau ép kiểu myFunc((int) (cp + 5), ((int) (i + 3)) + 1); e) Nguyên tắc đặt tên - Tên lớp, giao diện: là danh từ, viết hoa chữ cái đầu tiên class KhoanThuModel; - Tên phương thức: là động từ, viết thường chữ cái đầu tiên getMaKhoanThu(); - Tên biến: viết thường chữ cái đầu tiên int maKhoanThu; String tenKhoanThu; - Hằng số: viết hoa tất cả các chữ cái, thay khoảng trắng bằng ký tự _ final String ID_PREFIX = “KT_”; Đối với chú thích mã nguồn - Chú thích kết thúc dòng (End-Of-Line comment): Không nên dùng cho nhiều dòng (trừ trường hợp chú thích code) if (foo > 1) { // Do a double-flip. ... } else return false; // Explain why //if (bar > 1) { // // Do a triple-flip. // ... //} //else // return false; - Chú thích nối tiếp (trailing comment): cùng dòng với đoạn mã cần chú thích, cách một khoảng đủ xa. Nếu có nhiều chú thích cuối dòng trong cùng một đoạn thì cần căn thẳng lề\n[tr. 86] Nhập môn Công nghệ phần mềm – Bộ bài tập 86 if (a == 2) { return TRUE; /* special case */ } else { return isprime(a); /* works only for odd a */ } - Chú thích 1 dòng: căn thẳng hàng với đoạn mã tiếp theo Đối với chú thích Javadocs: viết chú thích dạng block được viết bằng HTML. Phải được viết ở trước khai báo lớp, trường, phương thức khởi tạo hoặc phương thức. Chú thích Javadocs bao gồm hai phần 1. Phần mô tả 2. Phần tag. Ví dụ: @param, @see Ví dụ Hình 8.2 minh họa một đoạn chú thích được viết bằng Javadocs Chú thích được viết bằng Javadocs có thể dễ dàng sinh ra các tài liệu từ mã nguồn. Để thực hiện việc này, có thể sử dụng các tiện ích trong IDE, hoặc chạy Javadocs từ dòng lệnh javadoc -d C:\\test com.test Kết quả của chú thích tài liệu có thể được xem ở Hình 8.3.\n[tr. 87] Nhập môn Công nghệ phần mềm – Bộ bài tập 87 Hình 8-2: Minh họa một đoạn chú thích bằng Javadocs Hình 8-3: Tài liệu được sinh ra từ chú thích tài liệu Javadocs /** * Returns an Image object that can then be painted on the screen. * The url argument must specify an absolute <a href=\"#{@link}\">{@link URL}</a>. * The name argument is a specifier that is relative to the url argument. * <p> * This method always returns immediately, whether or not the * image exists. When this applet attempts to draw the image on * the screen, the data will be loaded. The graphics primitives * that draw the image will incrementally paint on the screen. * * @param url an absolute URL giving the base location of the image * @param name the location of the image, relative to the url argument * @return the image at the specified URL * @see Image */ public Image getImage(URL url, String name) { ... }\n[tr. 88] Nhập môn Công nghệ phần mềm – Bộ bài tập 88 Bài 8.4. Sử dụng Null Object để thay thế đoạn mã nguồn sau Customer c = findCustomer(...); ... if (customer == null) { name = \"occupant\"; } else { name = customer.getName(); } if (customer == null) { ... Hướng dẫn: Có rất nhiều mã nguồn kiểm tra giá trị null. Do đó, có thể thay thế giá trị null bằng một đối tượng NullCustomer public class NullCustomer extends Customer { public String getName() { return \"occupant\"; } ... Customer c = findCustomer() name = c.getName() Bài 8.5. Tái cấu trúc đoạn mã nguồn sau bằng cách thay thế các kiểm thử điều kiện bằng đa hình. double getSpeed() { switch (_type) { case EUROPEAN: return getBaseSpeed(); case AFRICAN: return getBaseSpeed() - getLoadFactor()*numberOfCoconuts; case NORWEGIAN_BLUE: return (_isNailed) ? 0 : getBaseSpeed(_voltage); } throw new RuntimeException (\"Should be unreachable\"); } Hướng dẫn:\n[tr. 89] Nhập môn Công nghệ phần mềm – Bộ bài tập 89 Di chuyển từng nhánh của điều kiện sang một phương thức ghi đè trong mỗi lớp con. Thay đổi phương thức gốc thành phương thức trừu tượng. Hình 8-4: Biểu đồ lớp sau khi refactor Bài 8.6. Tìm hiểu các công cụ hỗ trợ refactor của IDE người học đang sử dụng Hướng dẫn: Ví dụ trong NetBeans: Nhấp phải vào một file bất kỳ, sau đó chọn Refactor | Inspect and Transform. Xem Hình 8.5 Hình 8-5 : Bộ công cụ Inspect and Transform trong NetBeans",
+      "options": [],
+      "correct_answer": "Có hướng dẫn lời giải mẫu, bảng biểu & sơ đồ chi tiết ngay trong nội dung trích xuất và hình ảnh đính kèm.",
+      "answer_status": "verified_from_source",
+      "explanation": null,
+      "images": [],
+      "tags": [
+        "exercise-book",
+        "bo-bai-tap",
+        "ch08",
+        "case-study"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-bo-bai-tap",
+        "source_path": "input-materials/ky-thuat-phan-mem/excercies/08. Bo Bai Tap.pdf",
+        "pages": [
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89
+        ],
+        "extraction_method": "direct_text",
+        "confidence": "high",
+        "notes": "Trích xuất từ Bộ bài tập IT3180 (6/2023)."
+      }
+    },
+    {
+      "id": "q-ktpm-bbt-ch09-001",
+      "subject": "ktpm",
+      "type": "essay",
+      "chapter": "ch09",
+      "topic": "Chương 9: Đảm bảo chất lượng phần mềm",
+      "question_text": "Bộ bài tập Chương 9: Đảm bảo chất lượng phần mềm (tr. 90–110) — Case study: Hệ thống Quản lý thu phí, đóng góp & nhân/hộ khẩu.",
+      "content_extract": "[tr. 90] Nhập môn Công nghệ phần mềm – Bộ bài tập 90 CHƯƠNG 9 ĐẢM BẢO CHẤT LƯỢNG PHẦN MỀM Luồng nghiệp vụ cần xử lý: 1. Đăng nhập 2. Tạo khoản thu 3. Thu phí 4. Thống kê các khoản đóng góp Trong bài học này chúng ta cùng thực hiện thao tác kiểm thử đối với chương trình quản lý thu phí và đóng góp của các hộ dân trong khu chung cư. Luồng nghiệp vụ xử lý chính của chương trình mà ta cần quan tâm được thực hiện theo các chức năng sau: 1. Đăng nhập 2. Tạo khoản thu 3. Nộp tiền với khoản thu đó 4. Thực hiện việc thống kê báo biểu Trước khi thực hiện phần này chúng ta cũng cần nhắc lại một số điểm cần lưu ý như sau trong các kĩ thuật kiểm thử thì việc thực hiện kiểm thử hộp trắng phụ thuộc vào yếu tố cấu trúc của chương trình, tức là cách thực hiện viết code như thế nào và việc kiểm thử hộp đen tùy thuộc vào mô tả đầu vào và đầu ra của chương trình. Trong phần bài tập này, chúng ta giả thiết rằng không có một yêu cầu cụ thể nào về chi tiết về dữ liệu và cũng không có một mô tả hoặc yêu cầu đầy đủ về mặt chức năng nào. Do đó, việc viết code tùy thuộc hoàn toàn vào người lập trình. Phần minh họa kiểm thử trong nội dung bài học này nhằm mục đích cung cấp cách thực hiện kiểm thử đối với một số nội dung cụ thể. Sau đây là phần thực hiện cho bài tập. Phần chương trình đối với bài toán thu phí, đóng góp được xây dựng bằng ngôn ngữ Java, theo mô hình MVC, sử dụng JavaFX để phục vụ cho việc thiết kế giao diện và lập trình. Hình bên dưới thể hiện cấu trúc của chương trình trên bộ công cụ lập trình Eclipse.\n[tr. 91] Nhập môn Công nghệ phần mềm – Bộ bài tập 91 Hình 9-1: Cấu trúc của chương trình Theo đó, nhiệm vụ của các package là: • Phần application sử dụng cho phần khởi động chương trình • Phần controller thực hiện phần xử lý nghiệp vụ • Phần models phục vụ cho phần dữ liệu • Phần views dành cho phần giao tiếp Phần dữ liệu được thiết kế và cài đặt trên hệ quản trị CSDL mySQL. Hình bên dưới mô tả là phần cơ sở dữ liệu đã được thiết kế trên hệ quản trị CSDL này.\n[tr. 92] Nhập môn Công nghệ phần mềm – Bộ bài tập 92 Hình 9-2: Cơ sở dữ liệu trên phpMyAdmin Về mặt yêu cầu tổng thể của bài tập thì phần nghiệp vụ sẽ thực hiện một số thao tác liên quan đến quản lý thông tin về nhân khẩu và hộ khẩu. Trong đó, quản lý thu phí, đóng góp là một chức năng của hệ thống này. Các dữ liệu được thiết kế và bố trí trong các bảng users, chu_ho, ho_khau, khoan_thu, nhan_khau, nop_tien, quan_he, tam_tru, tam_vang. Theo luồng nghiệp vụ được mô tả ở trên và trong phạm vi hướng dẫn về mặt chức năng của phần bài tập này, chúng ta chủ yếu hướng đến phần quản lý thu phí và đóng góp theo luồng xử lý nghiệp vụ đã được đề cập. Do đó, về mặt thông tin và dữ liệu, chúng ta chỉ cần quan tâm đến các bảng liên quan như sau: users, chu_ho, ho_khau, khoan_thu, nhan_khau, nop_tien còn một số thông tin quản lý khác sẽ không được đề cập đến. Đối với phần kiểm thử, chúng ta chỉ xem xét phần xử lý nghiệp vụ tương ứng theo luồng đã đề cập ở phần đầu, và như vậy theo đó chúng ta chỉ quan tâm đến tầng điều khiển ở mô hình MVC (tương ứng với các lớp trong package controller). Theo đó các chức năng kiểm thử bao gồm. 1. Bài tập 1. Kiểm thử chức năng đăng nhập 2. Bài tập 2. Kiểm thử chức năng tạo khoản thu 3. Bài tập 3. Kiểm thử chức năng nộp tiền cho khoản thu\n[tr. 93] Nhập môn Công nghệ phần mềm – Bộ bài tập 93 Bài 9.1 Kiểm thử chức năng đăng nhập Mô tả chức năng Giao diện của chức năng được thể hiện trong hình dưới. Hình 9-3: Màn hình chức năng login Kiểm thử hộp trắng chức năng đăng nhập Chức năng này được xử lý trong class LoginController và phương thức thực hiện là Login. Đoạn code tương ứng cho chức năng này như sau:\n[tr. 94] Nhập môn Công nghệ phần mềm – Bộ bài tập 94 Theo nội dung đoạn mã thực hiện chức năng đăng nhập thì chương trình sẽ thực hiện qua các bước như sau: 1. Lấy username & password từ giao diện đăng nhập của người dùng. 2. Thực hiện kết nối đến cơ sở dữ liệu và lấy thông tin các tài khoản của người dùng 3. Duyệt qua tất cả các tài khoản, nếu thấy có thông tin tài khoản trùng với thông tin đăng nhập thì hiển thị giao tiếp tương ứng với quyền của người dùng đang đăng nhập. Trong trường hợp ngược lại thì hiển thị thông báo \"Tài khoản hoặc mật khẩu không chính xác\". Trong đó, thao tác kết với cơ sở dữ liệu được thực hiện qua class MysqlConnection như sau:\n[tr. 95] Nhập môn Công nghệ phần mềm – Bộ bài tập 95 Nếu ta xét về cấu trúc và chức năng của chương trình với giả thiết là việc kết nối với dữ liệu thành công và việc lấy thông tin từ giao diện (username và password) là không gặp vấn đề nào thì ta thấy rằng các bước thực hiện ở trên ngoài vòng lặp duyệt qua các tài khoản của người dùng thì các câu lệnh được thực hiện một cách tuần tự. Đối với kĩ thuật kiểm thử hộp trắng, chúng ta xét phương pháp thiết kế các test case theo tiêu chí phủ mọi đường dẫn. Ở đây chúng ta cần vẽ sơ đồ luồng điều khiển cho đoạn chương trình trên. Kết quả được thể hiện ở trong hình.\n[tr. 96] Nhập môn Công nghệ phần mềm – Bộ bài tập 96 Theo đó, các đường dẫn đi qua các node trên đồ thị có thể là: (1) 1, 2, (3, 4)+, 5, 6, 7, 9, 10 (2) 1, 2, (3, 4)+, 5, 6, 7, 8, 10 (3) 1, 2, (3, 4)+, 7, 9, 10 (4) 1, 2, (3, 4)+, 3, 7, 8, 10 (5) 1, 2, 3, 7, 9, 10 (6) 1, 2, 3, 7, 8, 10 Nhận xét: ở đây ta có tổng cộng 6 đường dẫn. Tuy nhiên, trong số 6 đường dẫn này thì có 2 đường dẫn (2) và (5) không thực thi được, lý do là biến isLogin không thể cùng nhận cả hai giá trị true và false (biến này được khởi tạo với giá trị ban đầu là false).\n[tr. 97] Nhập môn Công nghệ phần mềm – Bộ bài tập 97 Trong cơ sở dữ liệu chúng ta đã có tài khoản như sau: username: admin, password: 123456789. Theo đó, loại hai trường hợp (2) và (5) ở trên, chúng ta có thể thiết lập nên 4 test case tương ứng như sau: Bảng 9-1: Các test case TC username password expected outcome Kết quả 1 admin 123456789 chuyển sang form làm việc của admin passed 2 admin 123456 TB \"Tài khoản hoặc mật khẩu không chính xác\" passed 3 adminn 123456789 TB \"Tài khoản hoặc mật khẩu không chính xác\" passed 4 adminn 12345678 TB \"Tài khoản hoặc mật khẩu không chính xác\" passed\n[tr. 98] Nhập môn Công nghệ phần mềm – Bộ bài tập 98 Hình 9-4: TC2 cho chức năng login Kiểm thử hộp đen chức năng đăng nhập Phân tích chức năng đăng nhập với kiểm thử hộp đen, chúng ta thấy - Đầu vào (input) gồm 2 thông tin: username, password - Đầu ra (output) có 2 khả năng như sau 1. (TH1) TB: username hoặc password không chính xác; 2. (TH2) chuyển sang Form làm việc Ta lập bảng kết quả như sau: Bảng 9-2: Các kết quả có thể Username true true false false Password true false true false kết quả (TH2) Form (TH1) TB (TH1) TB (TH1) TB Bảng giá trị này có thể được rút gọn thành bảng sau Bảng 9-3: Bảng rút gọn các kết quả có thể Rule 1 Rule 2 Rule 3 điều kiện Đúng username false - true\n[tr. 99] Nhập môn Công nghệ phần mềm – Bộ bài tập 99 Đúng password - false true kết quả \"Tài khoản hoặc mật khẩu không chính xác\" \"Tài khoản hoặc mật khẩu không chính xác\" Chuyển sang màn hình làm việc Như vậy ta có thể thực hiện kiểm thử về mặt nghiệp vụ của chức năng này với 3 test case như sau: 1. Nhập đúng username & password, kết quả là hệ thống sẽ hiển thị form làm việc. 2. Nhập đúng username nhưng password sai, kết quả nhận được là thông báo \"Tài khoản hoặc mật khẩu không chính xác\". 3. Nhập sai username (muốn sử dụng theo dự kiến) nhưng nhập đúng password, kết quả nhận được là thông báo \"Tài khoản hoặc mật khẩu không chính xác\". Ta thiết kế và thực hiện các ca kiểm thử trên và nhận được kết quả như sau: Bảng 9-4: Kết quả thực hiện các test case TC username password expected outcome Kết quả 1 admin 123456789 chuyển sang form làm việc passed 2 admin 12345678 TB \"Tài khoản hoặc mật khẩu không chính xác\" passed 3 adminn 123456789 TB \"Tài khoản hoặc mật khẩu không chính xác\" passed\n[tr. 100] Nhập môn Công nghệ phần mềm – Bộ bài tập 100 Bài 9.2 Kiểm thử chức năng tạo khoản thu Mô tả chức năng • Đối với khoản thu, chúng ta có 4 thông tin cần được ghi nhận, đó là: mã khoản thu, tên khoản thu, loại khoản thu, và số tiền cần đóng. • Với loại khoản thu ta có 2 hình thức đó là tự nguyện hoặc bắt buộc. Thông tin này được lựa chọn từ combobox trên giao diện của chức năng. Hình 9-5: Giao diện thêm khoản thu Các yêu cầu về mặt thông tin dành cho thêm khoản thu như sau: • maKhoanThu là một dãy số từ 1 đến 11 chữ số • tenKhoanThu là một chuỗi từ 1 đến 50 kí tự • sotien là số và nhỏ hơn 11 chữ số Mã nguồn cho chức năng này được chỉ ra ở bên dưới, chức năng được tiến hành thông qua hàm addKhoanThu trong class AddKhoanThu ở trong package controller.khoanthu như sau:\n[tr. 101] Nhập môn Công nghệ phần mềm – Bộ bài tập 101\n[tr. 102] Nhập môn Công nghệ phần mềm – Bộ bài tập 102 Kiểm thử hộp trắng chức năng tạo khoản thu Dựa vào cấu trúc của chương trình ta xây dựng đồ thị luồng điều khiển như sau: Nhận thấy, với đoạn chương trình trên các đường dẫn có thể là: (1) 1, 2, 7 (2) 1, 2, 3, 7 (3) 1, 2, 3, 4, 7 (4) 1, 2, 3, 4, 5, 7 (5) 1, 2, 3, 4, 5, 6, 7 Ngoài ra, ta có dữ liệu của bảng khoản thu trong cơ sở dữ liệu như sau\n[tr. 103] Nhập môn Công nghệ phần mềm – Bộ bài tập 103 Hình 9-6: Dữ liệu khoản thu Ta thiết kế và thực hiện các test case với kết quả thực hiện như sau: Bảng 9-5: Các test case kiểm thử hộp trắng với tạo khoản thu TC maKhoant hu tenKhoant hu sotien expected outcome Kết quả Ghi chú 1 a 5000 \"Hãy nhập vào mã khoản thu hợp lệ!\" passed Mã khoản thu trống 2 1 a 50000 \"Mã khoản thu đã bị trùng!\" passed Mã khoản thu trùng 3 4 50000 \"Hãy nhập vào 1 tên khoản thu hợp lệ!\" passed Tên khoản thu trống 4 4 tiền vệ sinh \"Hãy nhập vào số tiền hợp lệ!\" passed số tiền bị trống\n[tr. 104] Nhập môn Công nghệ phần mềm – Bộ bài tập 104 5 4 tiền vệ sinh 50000 \"Thêm khoản thu thành công!\" passed Kiểm thử hộp đen chức năng tạo khoản thu Với các thông tin đầu vào đã được mô tả, ta lập bảng quyết định với các điều kiện cho các thông tin như sau Bảng 9-6: Bảng quyết định cho tạo khoản thu Rule 1 Rule 2 Rule 3 Rule 4 Rule 5 điều kiện 1<maKh oanThu< 11 S Đ Đ Đ Đ maKhoan Thu không trùng - S Đ Đ Đ 1<=Ten< =50 - - S Đ Đ Số tiền < 11 chữ số - - - S Đ kết quả \"Hãy nhập vào mã khoản thu hợp lệ!\" \"Mã khoản thu đã bị trùng!\" \"Hãy nhập vào 1 tên khoản thu hợp lệ!\" \"Hãy nhập vào số tiền hợp lệ!\" \"Thêm khoản thu thành công!\" các test case được thiết kế như sau\n[tr. 105] Nhập môn Công nghệ phần mềm – Bộ bài tập 105 Bảng 9-7: Các test case kiểm thử hộp đen với tạo khoản thu TC maKhoant hu tenKhoant hu sotien expected outcome Kết quả Ghi chú 1 a 5000 \"Hãy nhập vào mã khoản thu hợp lệ!\" passed Mã khoản thu trống 2 1 a 50000 \"Mã khoản thu đã bị trùng!\" passed Mã khoản thu trùng 3 4 50000 \"Hãy nhập vào 1 tên khoản thu hợp lệ!\" passed Tên khoản thu trống 4 4 tiền vệ sinh \"Hãy nhập vào số tiền hợp lệ!\" passed số tiền bị trống 5 4 tiền vệ sinh 50000 \"Thêm khoản thu thành công!\" passed Nhận xét: Trong trường hợp này, ta có thể sử dụng chung các test case cho cả kiểm thử hộp trắng lẫn kiểm thử hộp đen. Bài 9.3 Kiểm thử chức năng thu phí Mô tả chức năng Thao tác nộp tiền được thực hiện thông qua giao diện đóng phí.\n[tr. 106] Nhập môn Công nghệ phần mềm – Bộ bài tập 106 Hình 9-7: Giao diện đóng phí Các thao tác thực hiện gồm: 1. Chọn khoản thu 2. Chọn người nộp 3. Chọn ngày nộp 4. Nhấn thêm Lưu ý: • các thao tác chọn khoản thu và chọn tên người nộp được thực hiện thông qua các giao diện khác, • chúng ta không thực hiện việc kiểm tra logic về ngày thu. Kiểm thử hộp trắng chức năng thu phí Về mã nguồn chức năng thu phí được cài đặt trên class AddNopTien\n[tr. 107] Nhập môn Công nghệ phần mềm – Bộ bài tập 107 Thao tác thêm khoản thu được thực hiện thông qua hàm addNopTien như sau: Thiết kế ca kiểm thử Sơ đồ luồng điều khiển cho đoạn chương trình này được biểu diễn như sau\n[tr. 108] Nhập môn Công nghệ phần mềm – Bộ bài tập 108 Thông tin về nộp tiền có trong CSDL như sau: Hình 9-8: Dữ liệu nộp tiền Theo đó, chúng ta sẽ thiết kế được các test case như sau Bảng 9-8: Các test case kiểm thử hộp trắng với thêm khoản thu TC IDNopTien MaKhoanT hu NgayThu expected outcome Ghi chú Kết quả 1 2 2020-12- 16 \"Vui lòng nhập khoản Mã khoản thu trốn",
+      "options": [],
+      "correct_answer": "Có hướng dẫn lời giải mẫu, bảng biểu & sơ đồ chi tiết ngay trong nội dung trích xuất và hình ảnh đính kèm.",
+      "answer_status": "verified_from_source",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-bbt-ch09-p095",
+          "file": "assets/img-ktpm-bbt-ch09-p095.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-bbt-ch09-p095.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/excercies/08. Bo Bai Tap.pdf",
+          "page": 95,
+          "role": "diagram",
+          "caption": "Trang sơ đồ/bài tập mẫu 95 (Chương 9: Đảm bảo chất lượng phần mềm)"
+        },
+        {
+          "id": "img-ktpm-bbt-ch09-p097",
+          "file": "assets/img-ktpm-bbt-ch09-p097.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-bbt-ch09-p097.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/excercies/08. Bo Bai Tap.pdf",
+          "page": 97,
+          "role": "diagram",
+          "caption": "Trang sơ đồ/bài tập mẫu 97 (Chương 9: Đảm bảo chất lượng phần mềm)"
+        },
+        {
+          "id": "img-ktpm-bbt-ch09-p102",
+          "file": "assets/img-ktpm-bbt-ch09-p102.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-bbt-ch09-p102.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/excercies/08. Bo Bai Tap.pdf",
+          "page": 102,
+          "role": "diagram",
+          "caption": "Trang sơ đồ/bài tập mẫu 102 (Chương 9: Đảm bảo chất lượng phần mềm)"
+        },
+        {
+          "id": "img-ktpm-bbt-ch09-p104",
+          "file": "assets/img-ktpm-bbt-ch09-p104.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-bbt-ch09-p104.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/excercies/08. Bo Bai Tap.pdf",
+          "page": 104,
+          "role": "diagram",
+          "caption": "Trang sơ đồ/bài tập mẫu 104 (Chương 9: Đảm bảo chất lượng phần mềm)"
+        }
+      ],
+      "tags": [
+        "exercise-book",
+        "bo-bai-tap",
+        "ch09",
+        "case-study"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-bo-bai-tap",
+        "source_path": "input-materials/ky-thuat-phan-mem/excercies/08. Bo Bai Tap.pdf",
+        "pages": [
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110
+        ],
+        "extraction_method": "mixed",
+        "confidence": "high",
+        "notes": "Trích xuất từ Bộ bài tập IT3180 (6/2023)."
+      }
+    }
+  ]
+}

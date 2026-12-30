@@ -1,0 +1,364 @@
+{
+ "doc": "os-ol-3f",
+ "source": "operating-systems/exercises/Nguyen_Ly_H_Diu_Hanh.pdf",
+ "questions": [
+  {
+   "id": "os-ol-3f:I-1",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Tính chất cơ bản của hệ điều hành",
+   "type": "short",
+   "stem": "Nêu các tính chất của HĐH? Vì sao HĐH phải là một hệ thống mở và phải tích hợp nhiều hình thái giao tiếp? Nguyên lý xây dựng một hệ thống mở?",
+   "options": [],
+   "answer": "5 tính chất: tin cậy, an toàn, hiệu quả, tổng quát theo thời gian, thuận tiện; xây dựng theo nguyên tắc môđun và nguyên tắc sinh.",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-ol-3f",
+     "pages": [
+      10
+     ],
+     "no": "I-1"
+    }
+   ],
+   "explanation": "Hệ mở để dễ nâng cấp và thích nghi, đáp ứng 5 tính chất trên. Tích hợp nhiều hình thái giao tiếp vì người dùng có yêu cầu và trình độ khác nhau (người dùng cuối dùng biểu tượng, quản trị hệ thống dùng dòng lệnh), mỗi hình thái có ưu nhược điểm riêng. Nguyên tắc môđun: hệ thống gồm các môđun độc lập, quan hệ qua dữ liệu vào ra, có quy tắc liên kết. Nguyên tắc sinh: có môđun khởi sinh hệ điều hành. Bài giảng: os-lec-ch01 trang 73–82."
+  },
+  {
+   "id": "os-ol-3f:I-2",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Khái niệm hệ điều hành",
+   "type": "short",
+   "stem": "Định nghĩa và chức năng của HĐH?",
+   "options": [],
+   "answer": "Về kiến trúc là hệ thống chương trình; về chức năng là giúp khai thác phần cứng dễ dàng, hiệu quả hơn và quản lý tài nguyên hệ thống tính toán.",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-ol-3f",
+     "pages": [
+      10,
+      11
+     ],
+     "no": "I-2"
+    }
+   ],
+   "explanation": "Hệ điều hành đảm bảo giao tiếp giữa người và máy, đồng thời quản lý tài nguyên. Bài giảng: os-lec-ch01 trang 13–19."
+  },
+  {
+   "id": "os-ol-3f:I-3",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Cấu trúc và phân loại hệ điều hành",
+   "type": "short",
+   "stem": "Nêu các kiến trúc và phân loại HĐH.",
+   "options": [],
+   "answer": "Kiến trúc: phân lớp, vi nhân, đa nhân, máy ảo. Phân loại: đơn chương, đa chương, xử lý theo lô, tập trung/phân tán, phân chia thời gian, thời gian thực.",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-ol-3f",
+     "pages": [
+      11
+     ],
+     "no": "I-3"
+    }
+   ],
+   "explanation": "Phần phân loại ở trang 4 cùng tài liệu. Bài giảng: os-lec-ch01 trang 65–71 (phân loại), 105–112 (cấu trúc)."
+  },
+  {
+   "id": "os-ol-3f:I-4",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Thành phần của hệ điều hành",
+   "type": "short",
+   "stem": "Nêu các thành phần của HĐH.",
+   "options": [],
+   "answer": "Điều khiển hệ thống (quản lý CPU, bộ nhớ, tiến trình, vào ra, chương trình monitor, điều phối công việc) và phục vụ hệ thống (nhật ký, soạn thảo hệ thống, tiện ích).",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-ol-3f",
+     "pages": [
+      11,
+      12
+     ],
+     "no": "I-4"
+    }
+   ],
+   "explanation": "Quản lý bộ nhớ: cấp phát/thu hồi, ghi nhận trạng thái, bảo vệ, chọn tiến trình nạp vào. Quản lý tiến trình: tạo/hủy, tạm dừng/kích hoạt lại, thông tin liên lạc, đồng bộ. Quản lý vào ra: gửi lệnh điều khiển, nhận ngắt, phát hiện và xử lý lỗi, tối ưu thời gian trao đổi. Bài giảng: os-lec-ch01 trang 84–100."
+  },
+  {
+   "id": "os-ol-3f:II-1",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Quản lý tiến trình",
+   "type": "short",
+   "stem": "Vì sao phải quản lý tiến trình? Nhiệm vụ và mục tiêu của quản lý tiến trình?",
+   "options": [],
+   "answer": "Vì nhiều tiến trình cùng muốn dùng các tài nguyên có khả năng phục vụ hữu hạn, dễ xung đột và bế tắc.",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-ol-3f",
+     "pages": [
+      27
+     ],
+     "no": "II-1"
+    }
+   ],
+   "explanation": "Nhiệm vụ: tạo lập/hủy bỏ, tạm dừng/tái kích hoạt, cung cấp cơ chế liên lạc và đồng bộ giữa các tiến trình. Mục tiêu: hạn chế tối đa xung đột, bế tắc và có giải pháp nếu xảy ra; tận dụng tối đa CPU (bài toán lập lịch)."
+  },
+  {
+   "id": "os-ol-3f:II-2",
+   "subject": "operating-systems",
+   "chapter": 3,
+   "topic": "Công cụ điều độ tiến trình",
+   "type": "short",
+   "stem": "Giải pháp quản lý (điều độ) tiến trình và yêu cầu đối với giải pháp đó?",
+   "options": [],
+   "answer": "Khóa trong, Test and Set, semaphore, công cụ điều độ cấp cao; phải bảo đảm loại trừ lẫn nhau, tiến triển và chờ đợi hữu hạn.",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-ol-3f",
+     "pages": [
+      27
+     ],
+     "no": "II-2"
+    }
+   ],
+   "explanation": "Đề cương liệt kê bốn kỹ thuật. Phần yêu cầu bổ sung theo os-lec-ch03 trang 28: loại trừ lẫn nhau, tiến triển, chờ đợi hữu hạn."
+  },
+  {
+   "id": "os-ol-3f:II-5",
+   "subject": "operating-systems",
+   "chapter": 3,
+   "topic": "Xử lý bế tắc",
+   "type": "short",
+   "stem": "(Đề giữa kỳ) Trong trường hợp khả năng xảy ra bế tắc là lớn, hậu quả gây ra nghiêm trọng thì cần sử dụng kỹ thuật nào?",
+   "options": [],
+   "answer": "Phòng ngừa bế tắc",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-ol-3f",
+     "pages": [
+      27
+     ],
+     "no": "II-5"
+    }
+   ],
+   "explanation": "os-lec-ch03 trang 176: phòng ngừa áp dụng cho hệ hay xảy ra bế tắc và tổn thất do bế tắc gây ra lớn; thực hiện bằng cách loại bỏ ít nhất một trong bốn điều kiện gây bế tắc."
+  },
+  {
+   "id": "os-ol-3f:II-7",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Lời gọi hệ thống",
+   "type": "short",
+   "stem": "Thế nào là lời gọi hệ thống (System Call)? Phân biệt Shell và System Call.",
+   "options": [],
+   "answer": "Lời gọi hệ thống là giao tiếp giữa chương trình và HĐH; Shell là môi trường giao tiếp giữa người sử dụng và HĐH.",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-ol-3f",
+     "pages": [
+      27,
+      28
+     ],
+     "no": "II-7"
+    }
+   ],
+   "explanation": "Chương trình dùng lời gọi hệ thống để yêu cầu dịch vụ của hệ điều hành; người dùng nhập lệnh qua Shell, Shell lại dùng lời gọi hệ thống để thực hiện. Bài giảng: os-lec-ch01 trang 55–58.",
+   "note": "Nguồn viết \"là lời gọi từ HĐH đến chương trình\"; chiều đúng là chương trình gọi hệ điều hành."
+  },
+  {
+   "id": "os-ol-3f:II-8",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Ngắt và quản lý ngắt",
+   "type": "short",
+   "stem": "Công cụ để quản lý tiến trình là gì? Quản lý công cụ đó như thế nào?",
+   "options": [],
+   "answer": "Ngắt (Interrupt), xử lý theo quy trình 5 bước.",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-ol-3f",
+     "pages": [
+      28
+     ],
+     "no": "II-8"
+    }
+   ],
+   "explanation": "Dựa vào dấu hiệu ngắt, số hiệu ngắt và bảng ngắt để tìm địa chỉ chương trình con xử lý. 5 bước: (1) lưu đặc trưng của ngắt, xác định chương trình con ngắt; (2) lưu trạng thái tiến trình bị ngắt; (3) gọi chương trình con ngắt; (4) thực hiện; (5) phục hồi tiến trình bị ngắt và thực hiện tiếp."
+  },
+  {
+   "id": "os-ol-3f:III-1",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Quản lý bộ nhớ",
+   "type": "short",
+   "stem": "Vì sao phải quản lý bộ nhớ? Nhiệm vụ, mục tiêu của quản lý bộ nhớ?",
+   "options": [],
+   "answer": "Vì bộ nhớ hữu hạn, mọi chương trình muốn chạy phải nạp vào bộ nhớ và hệ điều hành muốn giữ nhiều tiến trình cùng lúc.",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-ol-3f",
+     "pages": [
+      42
+     ],
+     "no": "III-1"
+    }
+   ],
+   "explanation": "Mục tiêu: hiệu suất cao (nạp được nhiều chương trình, ít phụ thuộc giới hạn vật lý) và tránh xung đột khi chia sẻ. Nhiệm vụ cụ thể: tái định vị, bảo vệ, chia sẻ, tổ chức bộ nhớ logic, tổ chức bộ nhớ vật lý (luồng thông tin giữa bộ nhớ chính và phụ)."
+  },
+  {
+   "id": "os-ol-3f:III-3",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Đa nhiệm và thường trú",
+   "type": "short",
+   "stem": "Phân biệt môi trường đa nhiệm và hệ thống thường trú.",
+   "options": [],
+   "answer": "Giống: đều có các chương trình hoạt động song song. Khác: đa nhiệm do HĐH khởi tạo, kết thúc và cấp tài nguyên, một chương trình có thể có nhiều phiên bản; thường trú do người dùng đảm nhiệm, chỉ có một phiên bản trong bộ nhớ.",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-ol-3f",
+     "pages": [
+      42
+     ],
+     "no": "III-3"
+    }
+   ]
+  },
+  {
+   "id": "os-ol-3f:IV-1",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Thao tác với file",
+   "type": "short",
+   "stem": "Khi nào có lỗi \"Too many Files Opened\"? Nguyên nhân, khắc phục?",
+   "options": [],
+   "answer": "Khi số tệp mở đồng thời vượt giới hạn của HĐH; khắc phục bằng cách đóng tệp không cần thiết hoặc sửa tham số files= trong config.sys.",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-ol-3f",
+     "pages": [
+      50
+     ],
+     "no": "IV-1"
+    }
+   ],
+   "explanation": "Với Windows XP tệp cấu hình là config.nt. Nội dung này theo hệ DOS/Windows cũ."
+  },
+  {
+   "id": "os-ol-3f:IV-2",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Thao tác với file",
+   "type": "short",
+   "stem": "Tại sao cặp lệnh mở và đóng tệp lại là cặp lệnh P, V?",
+   "options": [],
+   "answer": "Vì khối FCB cấp cho mỗi tệp mở là tài nguyên găng: mở tệp xin một khối (P), đóng tệp trả khối đó (V).",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-ol-3f",
+     "pages": [
+      50
+     ],
+     "no": "IV-2"
+    }
+   ],
+   "explanation": "Số khối FCB hữu hạn, được khai báo khi nạp hệ điều hành (dòng FCBS= trong config.sys), trong khi nhiều tiến trình cùng yêu cầu. Khi hết khối FCB sẽ có lỗi \"Too many files open\"."
+  },
+  {
+   "id": "os-ol-3f:IV-3",
+   "subject": "operating-systems",
+   "chapter": 6,
+   "topic": "Quản lý vào ra",
+   "type": "short",
+   "stem": "Quản lý vào ra là gì? Nhiệm vụ? Vấn đề tối ưu hóa trong quản lý vào ra?",
+   "options": [],
+   "answer": "Nhiệm vụ: gửi lệnh điều khiển, tiếp nhận ngắt, phát hiện và xử lý lỗi, tối ưu thời gian trao đổi; tối ưu bằng kết khối dữ liệu và kỹ thuật vùng đệm.",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-ol-3f",
+     "pages": [
+      50
+     ],
+     "no": "IV-3"
+    }
+   ],
+   "explanation": "Bài giảng: os-lec19-ch05 trang 21–24 (vùng đệm)."
+  },
+  {
+   "id": "os-ol-3f:IV-7",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "An toàn tệp",
+   "type": "short",
+   "stem": "Virus là gì? Cơ chế tồn tại, ẩn mình và phá hoại của virus. Phân biệt spyware với virus.",
+   "options": [],
+   "answer": "Virus là đoạn mã tự nhân bản, sao chép chính nó vào đối tượng khác và phá hoại; spyware chủ yếu thu thập thông tin.",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-ol-3f",
+     "pages": [
+      50,
+      51
+     ],
+     "no": "IV-7"
+    }
+   ],
+   "explanation": "Tồn tại: tự nhân bản. Phá hoại: lây vào đối tượng khác, chiếm quyền điều khiển, làm cạn bộ nhớ, hỏng chương trình và dữ liệu. Giống nhau: đều có mục đích xấu. Khác nhau: spyware thu thập thông tin vì mục đích thương mại, virus phá hoại máy tính.",
+   "note": "Nguồn bỏ trống phần \"cơ chế ẩn mình\"."
+  },
+  {
+   "id": "os-ol-3f:IV-8",
+   "subject": "operating-systems",
+   "chapter": 6,
+   "topic": "Kỹ thuật SPOOL",
+   "type": "short",
+   "stem": "Khi in tài liệu thì đường kẻ bảng bị mờ đi hoặc một phần của ảnh bị mờ đi. Giải thích nguyên nhân và cho cách xử lý.",
+   "options": [],
+   "answer": "Tệp in đòi hỏi quá nhiều bộ nhớ nên không đưa hết được vào vùng spool; cần giải phóng bộ nhớ và chỗ trống trên đĩa.",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-ol-3f",
+     "pages": [
+      51
+     ],
+     "no": "IV-8"
+    }
+   ],
+   "explanation": "Windows ghi tạm dữ liệu in vào thư mục spool trên đĩa để trả điều khiển ngay cho chương trình. Cách xử lý: đóng các ứng dụng và tài liệu khác, khởi động lại máy, kiểm tra và dọn dung lượng đĩa."
+  }
+ ],
+ "shared_question_refs": []
+}

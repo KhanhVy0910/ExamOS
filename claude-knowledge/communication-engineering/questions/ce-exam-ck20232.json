@@ -1,0 +1,168 @@
+{
+ "doc": "ce-exam-ck20232",
+ "source": "communication-engineering/past-exams/Bản sao của Kỹ thuật truyền thông - cuối kì 20232.pdf",
+ "questions": [
+  {
+   "id": "ce-exam-ck20232:a165e3",
+   "subject": "communication-engineering",
+   "chapter": 6,
+   "topic": "Bộ lọc phối hợp",
+   "type": "essay",
+   "stem": "Tự luận. Xem xét chòm sao điều chế $M=\\{s_1(t)=AP_T(t),\\ s_2(t)=-AP_T(t)\\}$\na) Xây dựng cơ sở trực chuẩn cho chòm sao điều chế M\nb) Vẽ dạng sóng truyền đi cho tín hiệu đầu vào $u_T=(010101\\ldots)$\nc) Xác định bộ lọc phối hợp (matched filter) cho các tín hiệu trong chòm sao điều chế M\nd) Chứng minh rằng tại các thời điểm lấy mẫu $t=(n+1)T$, hệ thống có thể khôi phục chính xác tín hiệu đã truyền đi",
+   "options": [],
+   "answer": null,
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20232",
+     "pages": [
+      1,
+      9
+     ],
+     "no": "a165e3"
+    }
+   ],
+   "explanation": "a) $b_1(t)=\\frac{1}{\\sqrt T}P_T(t)$, $s_1=(A\\sqrt T)$, $s_2=(-A\\sqrt T)$. b) Với nhãn $e(0)=s_1$, $e(1)=s_2$: mức lần lượt $+A,-A,+A,-A,\\ldots$, mỗi mức dài $T$ (nếu đổi nhãn thì đảo dấu). c) $q(t)=b_1(T-t)=\\frac1{\\sqrt T}P_T(t)$. d) Không nhiễu: $y(t)=\\sum_ka[k]\\,x(t-kT)$ với $x(t)=b_1*q$ là xung tam giác trên $[0,2T]$, $x(T)=1$, $x(mT)=0$ với $m\\neq1$. Do đó $y((n+1)T)=\\sum_ka[k]x((n+1-k)T)=a[n]$, đúng bằng ký hiệu đã truyền, không có ISI."
+  },
+  {
+   "id": "ce-exam-ck20232:x-snr-2pam",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "SNR và Eb/N0",
+   "type": "single",
+   "stem": "Đối với một hệ thống truyền thông với mức điều chế 2-PAM và tỷ số năng lượng trên bit $E_b=10^{-5}$ [Watt-s]. Công suất nhiễu $N_0=10^{-6}$ [Watt/Hz]. Tỷ số tín hiệu trên nhiễu (SNR) của hệ thống này là",
+   "options": [
+    {
+     "key": "A",
+     "text": "26 dB"
+    },
+    {
+     "key": "B",
+     "text": "10 dB"
+    },
+    {
+     "key": "C",
+     "text": "14 dB"
+    },
+    {
+     "key": "D",
+     "text": "13 dB"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20232",
+     "pages": [
+      6,
+      14
+     ],
+     "no": "x-snr-2pam"
+    }
+   ],
+   "explanation": "$\\frac SN=\\frac{E_bR_b}{N_0B}$; 2-PAM với bộ lọc lý tưởng có $R_b/B=2$ nên $\\frac SN=10\\cdot2=20\\approx13$ dB."
+  },
+  {
+   "id": "ce-exam-ck20232:8d6652",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "Xác suất lỗi 4-PSK",
+   "type": "single",
+   "stem": "Với mức điều chế 4-PSK, biểu thức phù hợp nhất của xác suất lỗi là",
+   "options": [
+    {
+     "key": "A",
+     "text": "$P_e\\approx\\frac14\\mathrm{erfc}^2\\left(\\sqrt{\\frac{E_b}{2N_0}}\\right)$"
+    },
+    {
+     "key": "B",
+     "text": "$P_e\\approx\\frac14\\mathrm{erfc}^2\\left(\\sqrt{\\frac{2E_b}{N_0}}\\right)$"
+    },
+    {
+     "key": "C",
+     "text": "$P_e\\approx\\frac12\\mathrm{erfc}^2\\left(\\sqrt{\\frac{E_b}{N_0}}\\right)$"
+    },
+    {
+     "key": "D",
+     "text": "$P_e\\approx\\frac14\\mathrm{erfc}^2\\left(\\sqrt{\\frac{E_b}{N_0}}\\right)$"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20232",
+     "pages": [
+      6,
+      7,
+      14,
+      15
+     ],
+     "no": "8d6652"
+    }
+   ],
+   "note": "Đáp án theo người chữa trong nguồn. Công thức chuẩn là $P_b=\\frac12\\mathrm{erfc}(\\sqrt{E_b/N_0})$ và $P_s=\\mathrm{erfc}(\\sqrt{E_b/N_0})-\\frac14\\mathrm{erfc}^2(\\sqrt{E_b/N_0})$; không phương án nào khớp hoàn toàn, C gần dạng $P_b$ nhất (số mũ 2 có thể là lỗi đề)."
+  },
+  {
+   "id": "ce-exam-ck20232:60f737",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Định lý lấy mẫu",
+   "type": "single",
+   "stem": "Với tín hiệu $s(t)=1+\\sin(3000\\pi t)+\\cos(5000\\pi t)$, tốc độ lấy mẫu Nyquist là",
+   "options": [
+    {
+     "key": "A",
+     "text": "$f_N=1500$ Hz"
+    },
+    {
+     "key": "B",
+     "text": "$f_N=3000$ Hz"
+    },
+    {
+     "key": "C",
+     "text": "$f_N=2500$ Hz"
+    },
+    {
+     "key": "D",
+     "text": "$f_N=5000$ Hz"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20232",
+     "pages": [
+      8,
+      16
+     ],
+     "no": "60f737"
+    }
+   ],
+   "explanation": "$f_{max}=2500$ Hz, $f_N=2f_{max}=5000$ Hz."
+  }
+ ],
+ "shared_question_refs": [
+  "ce-exam-ck20241:8f7d5a",
+  "ce-exam-chua-de:x-noise",
+  "ce-exam-ck20231:f3d4ce",
+  "ce-exam-ck20231:902042",
+  "ce-exam-ck20231:fe0658",
+  "ce-exam-ck20231:1cc19",
+  "ce-exam-ck20231:e66750",
+  "ce-exam-ck20231:e03ff3",
+  "ce-exam-ck20231:a6a5bb"
+ ]
+}

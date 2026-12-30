@@ -1,0 +1,416 @@
+@q cn-exam-ck20241:1a
+ref=cn-lec-ch04:15;cn-lec-ch04:42-48
+why=Mỗi cổng router phải nằm ở một mạng khác nhau và mang địa chỉ máy hợp lệ.
+A=Đây là ba địa chỉ mạng, không gán cho cổng được.
+B=Hai cổng đầu cùng nằm trong mạng 192.168.1.0/24.
+@q cn-exam-ck20241:1b
+ref=cn-lec-ch06:21-23
+why=DNS là Domain Name System, hệ thống tên miền.
+B=Không phải tên của DNS.
+C=Không phải tên của DNS.
+D=Không phải tên của DNS.
+@q cn-exam-ck20241:1d
+ref=cn-lec-ch03:51;cn-lec-ch03:56-58
+why=Các nút nối tới một thiết bị trung tâm: access point với Wifi, switch với Ethernet.
+C=Internet là mạng của các mạng, nối theo hình trạng hỗn hợp.
+@q cn-exam-ck20241:1f
+ref=cn-lec-ch05:37-39;cn-lec-ch05:67-69
+why=TCP có cơ chế kiểm soát tắc nghẽn.
+B=TCP truyền tin tin cậy.
+C=TCP hướng kết nối.
+D=TCP phải bắt tay và báo nhận nên chậm hơn UDP.
+@q cn-exam-ck20241:1g
+ref=cn-lec-ch03:48-49
+why=Switch và bridge chuyển khung tin theo địa chỉ MAC, thuộc tầng liên kết dữ liệu.
+A=Repeater khuếch đại tín hiệu ở tầng vật lý.
+B=Hub phát lại tín hiệu ở tầng vật lý.
+C=Router hoạt động ở tầng mạng.
+F=Máy tính có đủ mọi tầng.
+@q cn-exam-ck20241:2a
+ref=cn-lec-ch05:12;cn-lec-ch05:15
+why=UDP không phát lại, không kiểm soát luồng và không kiểm soát tắc nghẽn, nên cả ba ý đều đúng.
+A=Đúng nhưng chưa đủ.
+B=Đúng nhưng chưa đủ.
+C=Đúng nhưng chưa đủ.
+@q cn-exam-ck20241:2b
+ref=cn-lec-ch05:63-65
+why=Phát biểu C sai: receive window trong gói đến nói về bộ đệm của máy kia, dùng để hạn chế lượng mình gửi đi.
+A=Phát biểu đúng.
+B=Phát biểu đúng: Rwnd = 0 thì dừng gửi.
+D=Phát biểu đúng: đó là mục tiêu của kiểm soát luồng.
+@q cn-exam-ck20241:2c
+ref=cn-lec-ch01:75-76
+why=Đó là định nghĩa của thông lượng.
+B=Băng tần là dải tần số.
+C=Độ trễ là thời gian truyền tin.
+D=Băng thông là tốc độ tối đa, không phải lượng thực tế.
+@q cn-exam-ck20241:2d
+ref=cn-lec-ch04:143-144
+why=ICMP không có thông báo tên "Router error".
+A=Có trong ICMP: không tới được đích.
+C=Có trong ICMP: yêu cầu nguồn giảm tốc độ.
+D=Có trong ICMP: hết TTL.
+@q cn-exam-ck20241:2e
+ref=cn-lec-ch03:43-44
+why=Địa chỉ của A chưa có trong bảng nên được thêm với cổng 1. Địa chỉ của D chưa biết nên khung được gửi ra mọi cổng trừ cổng 1.
+B=Switch chỉ học địa chỉ nguồn.
+C=Bảng chưa có D nên switch chưa biết cổng 4.
+D=Không gửi ngược ra cổng nhận (cổng 1).
+@q cn-exam-ck20241:3a
+ref=cn-lec-ch03:25-27
+why=FDMA chia kênh theo dải tần số.
+A=TDMA chia theo khe thời gian.
+B=CDMA chia theo mã.
+D=Chỉ FDMA đúng.
+@q cn-exam-ck20241:3b
+ref=cn-lec-ch03:4-7;cn-lec-ch03:42-44
+why=Trong ba trường hợp này, hai nút nằm trong cùng một mạng.
+B=Router nối hai mạng khác nhau nên cần tầng mạng.
+@q cn-exam-ck20241:3c
+ref=cn-lec-ch06:67-68
+why=SMTP là giao thức gửi email.
+A=SNMP dùng để quản trị mạng.
+B=DHCP cấp phát địa chỉ IP.
+C=FTP truyền file.
+@q cn-exam-ck20241:4a
+ref=cn-lec-ch03:50-52
+why=Hình sao có thiết bị trung tâm nối với mọi nút.
+A=Hình lưới nối các nút trực tiếp với nhau.
+B=Hình trục dùng một đường truyền chung.
+C=Hình vòng nối mỗi nút với nút kề bên.
+@q cn-exam-ck20241:4b
+ref=cn-lec-ch04:28
+why=Gói được gửi tới một nhóm nên ra vài cổng, đó là multicast.
+B=Unicast chỉ ra một cổng.
+C=Broadcast ra tất cả các cổng, và router không chuyển tiếp broadcast.
+D=A đúng.
+@q cn-exam-ck20241:4c
+ref=cn-lec-ch04:15;cn-lec-ch04:28
+why=Unicast là truyền từ một máy tới đúng một máy.
+B=Đây là broadcast.
+C=Đây là multicast.
+D=Máy đích được chỉ định, không ngẫu nhiên.
+@q cn-exam-ck20241:4f
+ref=cn-lec-ch04:58-59
+why=PAT dùng chung một địa chỉ công cộng cho nhiều máy, còn gọi là NAT overload.
+A=Không có chế độ NAT này.
+C=NAT tĩnh ánh xạ một-một cố định.
+@q cn-exam-ck20241:5a
+ref=cn-lec-ch06:38-39
+why=HTTP dùng cổng 80.
+A=20 là cổng dữ liệu của FTP.
+B=21 là cổng điều khiển của FTP.
+D=25 là cổng của SMTP.
+@q cn-exam-ck20241:5e
+ref=cn-lec-ch04:28
+why=Ba địa chỉ này thuộc các dải riêng 172.16.0.0/12, 192.168.0.0/16 và 10.0.0.0/8.
+B=Địa chỉ công cộng.
+E=Địa chỉ công cộng.
+F=Địa chỉ công cộng.
+@q cn-exam-ck20241:6b
+ref=cn-lec-ch06:45-48
+why=HTTP/1.1 giữ một kết nối TCP cho nhiều yêu cầu; HTTP/1.0 mở kết nối mới cho mỗi yêu cầu.
+A=Ngược lại.
+B=HTTP/1.0 không duy trì kết nối.
+C=HTTP/1.1 có duy trì kết nối.
+@q cn-exam-ck20241:6c
+ref=cn-lec-ch04:4-9
+why=Tầng mạng định tuyến và chuyển gói tin giữa các mạng.
+A=Phân giải tên miền là việc của DNS, tầng ứng dụng.
+C=Quản lý kết nối là việc của TCP, tầng giao vận.
+D=A và C sai.
+@q cn-exam-ck20241:6e
+ref=cn-lec-ch04:133-140
+why=Máy trạm nhận nhiều Offer, chọn một rồi gửi Request cho máy chủ đó.
+A=Dải địa chỉ không quyết định việc chọn.
+C=Các máy chủ không trao đổi với nhau.
+D=Địa chỉ của máy chủ không quyết định việc chọn.
+@q cn-exam-ck20241:6f
+ref=cn-lec-ch05:63;cn-lec-ch03:4-7
+why=Kiểm soát luồng giữ cho bên gửi nhanh không làm quá tải bên nhận chậm.
+A=Kiểm soát lỗi xử lý dữ liệu hỏng.
+B=Kiểm soát tắc nghẽn bảo vệ mạng, không bảo vệ nút nhận.
+C=Điều khiển truy nhập xử lý việc dùng chung đường truyền.
+@q cn-exam-ck20241:7a
+ref=cn-lec-ch04:86;cn-lec-ch04:112-114
+why=Chia vùng nên thông tin trạng thái liên kết chỉ lan trong từng vùng: ít lưu lượng hơn và hội tụ nhanh hơn.
+A=Chia vùng làm cấu hình phức tạp hơn.
+D=Phân cấp không nhằm giảm độ trễ truyền tin.
+@q cn-exam-ck20241:7d
+ref=cn-lec-ch03:55
+why=1000BASE-T đạt 1000 Mbps.
+A=100BASE-T đạt 100 Mbps.
+C=10BASE5 đạt 10 Mbps.
+D=10BASE2 đạt 10 Mbps.
+@q cn-exam-ck20241:7e
+ref=cn-lec-ch04:37-40
+why=Mỗi mảnh chở 600 - 20 = 580 byte, mảnh thứ ba bắt đầu ở byte 2 x 580 = 1160, chia 8 được 145. Lưu ý: đúng chuẩn thì dữ liệu mỗi mảnh phải chia hết cho 8, tức 576 byte, và offset là 144; đề không có phương án này nên 145 là gần nhất.
+B=216 là offset của mảnh thứ tư khi tính 576 byte mỗi mảnh.
+C=0 là offset của mảnh đầu.
+D=72 là offset của mảnh thứ hai.
+@q cn-exam-ck20241:8b
+ref=cn-lec-ch06:32-33
+why=Máy hỏi chỉ gửi một yêu cầu và nhận một trả lời, việc hỏi tiếp do các máy chủ tự làm.
+A=Máy chủ phải nhớ các yêu cầu đang chờ nên tốn bộ nhớ hơn.
+B=Số lần hỏi vẫn như cũ nên không chắc nhanh hơn.
+D=A và B sai.
+@q cn-exam-ck20241:8c
+ref=cn-lec-ch06:49
+why=Máy chủ xử lý từng yêu cầu độc lập, không nhớ yêu cầu trước.
+B=Mã hóa là việc của HTTPS.
+C=Khái niệm này nói về máy chủ.
+D=Ngược với nghĩa "không trạng thái".
+@q cn-exam-ck20241:8d
+ref=cn-lec-ch03:22;cn-lec-ch03:50;cn-lec-ch03:56
+why=Trục và sóng vô tuyến là đường truyền chung nên mọi nút đều nhận tín hiệu.
+C=Switch truyền điểm-điểm trên từng cổng.
+D=Router truyền điểm-điểm trên từng cổng.
+@q cn-exam-ck20241:9b
+ref=cn-lec-ch05:38;cn-lec-ch05:41
+why=URG (urgent) đánh dấu có dữ liệu khẩn cấp.
+A=SYN dùng để thiết lập liên kết.
+B=RST hủy liên kết đột ngột.
+D=FIN báo kết thúc gửi dữ liệu.
+@q cn-exam-ck20241:9c
+ref=cn-lec-ch05:6-7
+why=Hội nghị trực tuyến thường dùng UDP, còn xem video lưu sẵn (qua HTTP) thường dùng TCP.
+B=Không bắt buộc là UDP.
+C=Không bắt buộc là TCP.
+D=Ứng dụng vẫn cần một giao thức tầng giao vận.
+@q cn-exam-ck20241:9d
+ref=cn-lec-ch04:152-153
+why=ARP tìm địa chỉ MAC (địa chỉ phần cứng) của máy đích từ địa chỉ IP.
+A=Máy nguồn đã biết địa chỉ của mình.
+C=Máy gửi đã biết địa chỉ IP của mình.
+D=Địa chỉ IP đích đã biết trước.
+@q cn-exam-ck20241:9e
+ref=cn-lec-ch03:23-40;cn-lec-ch03:50
+why=Trục là đường truyền chung nên cần đa truy nhập: FDMA, Token bus hoặc CSMA.
+D=Tự học là cơ chế của switch, dùng cho mạng hình sao.
+@q cn-exam-ck20241:9f
+ref=cn-lec-ch01:98;cn-lec-ch05:39-40
+why=Bắt tay đảm bảo bên nhận sẵn sàng, và trạng thái liên kết giúp kiểm soát luồng để không quá tải.
+A=Dữ liệu vẫn có thể mất, nhưng sẽ được phát lại.
+D=Các gói vẫn có thể đi đường khác nhau.
+@q cn-exam-ck20241:9g
+ref=cn-lec-ch05:22-35
+why=Hai kỹ thuật này gửi nhiều gói liên tiếp nên phải đánh số để biết gói nào cần phát lại.
+A=Mỗi lần chỉ có một gói chờ báo nhận. (Thực tế vẫn cần 1 bit đánh số để tránh nhận trùng, nhưng đề chỉ cho chọn 2.)
+@q cn-exam-ck20241:10a
+ref=cn-lec-ch05:63-65
+why=Lượng gửi bị giới hạn bởi chỗ còn trống trong bộ đệm bên nhận.
+A=Hai bên có thể truyền cùng lúc.
+B=Bộ đệm có thể đang chứa dữ liệu chưa đọc.
+D=Giới hạn theo bên nhận, không theo bộ đệm bên gửi.
+@q cn-exam-ck20241:10b
+ref=cn-lec-ch04:37-40
+why=Dữ liệu 980 byte. Mỗi mảnh chở tối đa 100 - 20 = 80 byte. 980/80 = 12,25, làm tròn lên 13.
+A=10 là 1000/100, quên tiêu đề của các mảnh.
+B=12 là làm tròn xuống, còn thiếu 20 byte.
+D=50 không khớp phép tính nào ở đây.
+@q cn-exam-ck20241:10d
+ref=cn-lec-ch05:28-35
+why=Theo khóa, báo nhận là tích lũy: báo khung 5 nghĩa là đã nhận đủ từ 1 đến 5.
+A=Đúng nhưng chưa đủ, các khung trước cũng đã nhận.
+C=Báo nhận tích lũy gồm cả khung 1, 2, 3.
+D=Đây là cách hiểu khi số báo nhận chỉ khung đang chờ; đề nói "báo nhận cho khung số 5".
+@q cn-exam-ck20241:10e
+ref=cn-lec-ch04:118-123
+why=BGP chọn đường theo chính sách trước, và là giao thức path-vector.
+B=BGP tránh vòng lặp nhờ danh sách AS trong đường đi.
+D=Tiêu chí chính là chính sách, không phải băng thông.
+@q cn-exam-ck20241:10f
+ref=cn-lec-ch04:133-140
+why=Máy chủ gửi Offer để giới thiệu địa chỉ và ACK để xác nhận.
+A=Discover do máy trạm gửi.
+C=Request do máy trạm gửi.
+@q cn-exam-ck20241:11a
+ref=cn-lec-ch03:21-23
+why=Điểm-đa điểm là nhiều nút dùng chung đường truyền nên cần phân chia quyền truy nhập.
+B=Điểm-điểm chỉ có hai nút, không tranh chấp.
+C=Dùng địa chỉ MAC không có nghĩa là đường truyền dùng chung.
+D=Nối qua nút trung gian thì mỗi liên kết là điểm-điểm.
+@q cn-exam-ck20241:11b
+ref=cn-lec-ch06:21-33
+why=Trình phân giải nhận tên miền và tìm địa chỉ IP tương ứng.
+B=Đăng ký tên miền do nhà đăng ký quản lý.
+C=DNS không dùng để bảo mật liên lạc.
+D=Lưu trang web là việc của máy chủ web.
+@q cn-exam-ck20241:11c
+ref=cn-lec-ch03:48;cn-lec-ch03:51
+why=Hub phát lại tín hiệu ra mọi cổng.
+A=Chuyển khung theo địa chỉ là việc của switch.
+B=Chọn đường là việc của router.
+C=Hub ở tầng vật lý, không biết địa chỉ IP.
+@q cn-exam-ck20241:11d
+ref=cn-lec-ch04:15;cn-lec-ch03:8
+why=Broadcast là truyền từ một máy tới mọi máy trong mạng.
+A=Không có phương thức truyền ngẫu nhiên.
+C=Đây là multicast.
+D=Đây là unicast.
+@q cn-exam-ck20241:11e
+ref=cn-lec-ch03:34-36;cn-lec-ch03:56-58
+why=Mạng không dây khó phát hiện đụng độ khi đang phát nên dùng cách tránh đụng độ, CSMA/CA.
+A=CSMA/CD dùng cho Ethernet có dây.
+C=ALOHA không được dùng trong 802.11.
+D=CDMA không phải cơ chế truy nhập của 802.11.
+@q cn-exam-ck20241:11g
+ref=cn-lec-ch04:4-9
+why=Tầng mạng không sửa lỗi; IP chỉ hủy gói có tiêu đề lỗi.
+A=Là vai trò của tầng mạng: địa chỉ IP.
+B=Là vai trò của tầng mạng.
+D=Là vai trò của tầng mạng.
+@q cn-exam-ck20241:12c
+ref=cn-lec-ch04:44;cn-lec-ch04:87
+why=Gateway là cửa ngõ mà dữ liệu vào ra mạng phải đi qua.
+A=Router thường đảm nhận vai trò này, nhưng có những router không nằm ở cửa ngõ.
+C=Switch chuyển khung trong nội bộ mạng.
+D=Hub chỉ phát lại tín hiệu.
+@q cn-exam-ck20241:12d
+ref=cn-lec-ch06:67-70
+why=SMTP để gửi thư, POP và IMAP để nhận thư.
+D=DNS phân giải tên miền, chỉ hỗ trợ tìm máy chủ thư.
+E=ICMP báo lỗi ở tầng mạng.
+@q cn-exam-ck20241:12e
+ref=cn-lec-ch04:143-144
+why=Tiêu đề ICMP dài 8 byte: Type 1 byte, Code 1 byte, Checksum 2 byte và 4 byte còn lại tùy loại thông điệp.
+A=8 bit chỉ là trường Type.
+C=16 bit chỉ gồm Type và Code.
+D=16 byte lớn gấp đôi.
+@q cn-exam-ck20241:13c
+ref=cn-lec-ch05:46-47
+why=Đang ESTABLISHED mà nhận FIN từ client thì server gửi ACK và chuyển sang CLOSE_WAIT.
+A=SYN_RCVD là trạng thái trước ESTABLISHED.
+C=CLOSED đến sau LAST_ACK.
+D=LISTEN là trạng thái chờ yêu cầu kết nối.
+@q cn-exam-ck20241:13d
+ref=cn-lec-ch03:28-30
+why=Slotted Aloha là truy nhập ngẫu nhiên và các nút phải đồng bộ thời gian theo khe.
+A=Nghe trước khi truyền là CSMA.
+D=Mỗi khe chỉ truyền một khung.
+E=Khe dành riêng là TDMA.
+F=Phát hiện và báo đụng độ là CSMA/CD.
+@q cn-exam-ck20241:13e
+ref=cn-lec-ch04:92-100
+why=Router nhận vec-tơ khoảng cách từ hàng xóm rồi cập nhật bảng.
+A=Chưa nêu được cách cập nhật.
+B=Không có bảng định tuyến dự phòng.
+C=Quản trị mạng cập nhật là định tuyến tĩnh.
+@q cn-exam-ck20241:13f
+ref=cn-lec-ch06:35-39
+why=HTTP truyền các tài liệu siêu văn bản giữa máy chủ và máy khách.
+A=Liên lạc an toàn là việc của HTTPS.
+B=Cấu trúc trang web do HTML quy định.
+C=HTTP không quản lý cơ sở dữ liệu.
+@q cn-exam-ck20241:14b
+ref=cn-lec-ch03:50-51;cn-lec-ch03:56-58
+why=Cả ba mạng nêu ra đều không phải hình trục.
+A=Wifi với access point là hình sao.
+B=Ethernet dùng switch là hình sao.
+C=Internet có hình trạng hỗn hợp.
+@q cn-exam-ck20241:14c
+ref=cn-lec-ch04:142-143
+why=ICMP thuộc tầng mạng nhưng được đóng gói trong gói IP, nên nằm trên IP.
+A=ICMP được IP chở, không ở dưới IP.
+B=ICMP không phải giao thức tầng liên kết dữ liệu.
+D=ICMP không phục vụ truyền dữ liệu giữa các ứng dụng.
+@q cn-exam-ck20241:14e
+ref=cn-lec-ch06:36
+why=URL là địa chỉ xác định một tài nguyên trên web.
+A=Kiểu dáng do HTML và CSS quy định.
+C=URL không nói về ngôn ngữ lập trình.
+D=URL không cho biết vị trí thực tế của máy chủ.
+@q cn-exam-ck20241:14g
+ref=cn-lec-ch06:41
+why=GET yêu cầu máy chủ trả về tài nguyên.
+A=POST chủ yếu dùng để gửi dữ liệu lên máy chủ.
+B=PUT đưa tài nguyên lên máy chủ.
+C=DELETE xóa tài nguyên.
+@q cn-exam-ck20241:15a
+ref=cn-lec-ch04:133-140;cn-lec-ch01:106
+why=DHCP là giao thức tầng ứng dụng, chạy trên UDP.
+A=DHCP không điều khiển liên kết vật lý.
+C=DHCP cấp cấu hình cho tầng mạng nhưng bản thân chạy trên UDP.
+D=Tầng giao vận là UDP mà DHCP sử dụng.
+@q cn-exam-ck20241:15b
+ref=cn-lec-ch05:63;cn-lec-ch03:4-7
+why=Kiểm soát luồng giảm tốc độ gửi cho hợp với nút nhận chậm hơn.
+B=Điều khiển truy nhập xử lý việc dùng chung đường truyền.
+C=Store and forward là cách switch chuyển khung.
+D=Kiểm soát tắc nghẽn bảo vệ mạng, không bảo vệ nút nhận.
+@q cn-exam-ck20241:15f
+ref=cn-lec-ch06:11-19
+why=Các máy trao đổi trực tiếp với nhau, không qua máy chủ.
+B=Các nút có thể vào ra tùy ý.
+C=Mô hình thuần túy không có máy chủ.
+D=Ngược với đặc điểm của mô hình này.
+@q cn-exam-ck20241:16c
+ref=cn-lec-ch04:92-100
+why=Khi cập nhật, router gửi cả bảng (vec-tơ khoảng cách) cho hàng xóm.
+A=Trao đổi thông tin về hàng xóm, liên kết là cách của trạng thái liên kết.
+B=Tính toán làm sau khi nhận được thông tin.
+C=Chặng tiếp theo là kết quả của tính toán.
+@q cn-exam-ck20241:16e
+ref=cn-lec-ch05:63-65;cn-lec-ch05:71
+why=Lượng gửi không được vượt min(100, 150) = 100 byte; cửa sổ nhận bảo vệ máy B.
+A=Vượt 100 byte là quá bộ đệm của B.
+B=Giới hạn áp dụng cho dữ liệu A gửi, không phải phản hồi của B.
+C=Giới hạn áp dụng cho dữ liệu A gửi, không phải phản hồi của B.
+@q cn-exam-ck20241:16f
+ref=cn-lec-ch03:43
+why=Đây là cơ chế tự học: ghi địa chỉ nguồn cùng cổng nhận.
+A=Địa chỉ nguồn mới không phải lý do để hủy.
+C=Switch không gửi trả khung tin.
+D=Quảng bá khi chưa biết địa chỉ đích, không phải địa chỉ nguồn.
+@q cn-exam-ck20241:17b
+ref=cn-lec-ch04:4-9;cn-lec-ch04:73-79
+why=Tìm đường là việc của các giao thức định tuyến như RIP, OSPF, BGP.
+A=Là vai trò của IP: địa chỉ IP.
+B=Là vai trò của IP.
+C=Là vai trò của IP: đóng gói thành gói tin IP.
+@q cn-exam-ck20241:17d
+ref=cn-lec-ch06:74-75
+why=Ở chế độ thụ động (passive), client mở cả hai kết nối nên không bị tường lửa phía client chặn. Bài giảng chỉ nêu hai kết nối của FTP, chưa nêu hai chế độ này.
+A=Không phải chế độ kết nối dữ liệu.
+B=Nhị phân là kiểu truyền file.
+D=Ở chế độ chủ động, máy chủ mở kết nối dữ liệu tới client.
+@q cn-exam-ck20241:17e
+ref=cn-lec-ch06:32-33
+why=Tương tác: bên hỏi tự đi hỏi lần lượt từng máy chủ. Đệ quy: chỉ hỏi một máy chủ, máy chủ đó hỏi tiếp thay.
+A=Đảo ngược hai khái niệm.
+B=Cả hai cách đều dùng được bộ đệm.
+D=Hai cơ chế khác nhau.
+@q cn-exam-ck20241:17g
+ref=cn-lec-ch04:37-40
+why=Dữ liệu IP là 8880 + 8 = 8888 byte, mỗi mảnh chở 1480 byte. 8888/1480 = 6,005 nên cần 7 mảnh; mảnh cuối bắt đầu ở byte 6 x 1480 = 8880, offset = 8880/8 = 1110.
+A=Quên 8 byte tiêu đề UDP, và offset chưa chia 8.
+B=Quên 8 byte tiêu đề UDP nên chỉ tính ra 6 mảnh.
+D=8880 là vị trí tính bằng byte, chưa chia 8.
+@q cn-exam-ck20241:18b
+ref=cn-lec-ch01:14
+why=Kiến trúc mạng gồm hình trạng (cách nối) và giao thức (quy tắc truyền thông).
+A=Thiếu phần giao thức.
+C=OSI là một mô hình tham chiếu phân tầng.
+D=Thiếu phần giao thức.
+@q cn-exam-ck20241:18c
+ref=cn-lec-ch05:34-35
+why=A sai vì bên nhận loại pk3, pk4 nên chỉ lặp lại ack1. C sai vì phải gửi lại từ pk2 trở đi.
+B=Khẳng định đúng: ack1 được lặp lại.
+D=Khẳng định đúng: gửi lại pk2, pk3, pk4.
+@q cn-exam-ck20241:18d
+ref=cn-lec-ch04:152-154
+why=Máy trả lời đã biết địa chỉ của máy hỏi nên gửi thẳng tới máy đó.
+A=ARP không dùng multicast.
+B=Chỉ unicast đúng.
+C=Broadcast dùng cho ARP Request.
+@q cn-exam-ck20241:18f
+ref=cn-lec-ch05:6-7;cn-lec-ch05:12
+why=UDP đơn giản nên nhanh hơn, và video chịu được mất vài gói.
+C=Băng thông là đặc tính của đường truyền, không phụ thuộc giao thức.
+D=TCP phức tạp hơn nhưng không gây lỗi nhiều hơn.
+@q cn-exam-ck20241:19d
+ref=cn-lec-ch02:25-27
+why=Mỗi bit luôn có một lần đổi mức ở giữa, bên nhận dựa vào đó để chỉnh đồng hồ.
+A=Giữ nguyên một mức là NRZ, dễ mất đồng bộ khi có chuỗi bit giống nhau.
+B=Dùng hai mức điện áp chưa đảm bảo có đổi mức.
+C=Đây là mã lưỡng cực AMI.

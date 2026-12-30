@@ -1,0 +1,2313 @@
+[
+ {
+  "id": "cn-exam-k53:a01",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Báo hiệu kênh chung (CCS) là phương thức báo hiệu mà",
+  "options": [
+   {
+    "key": "A",
+    "text": "Tín hiệu báo hiệu và tín hiệu thoại truyền chung trên một đường truyền dẫn"
+   },
+   {
+    "key": "B",
+    "text": "Các tín hiệu báo hiệu truyền chung trên một đường truyền dẫn"
+   }
+  ],
+  "answer": "B",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     1
+    ],
+    "no": "1"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:a02",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Sự khác biệt giữa packet switching và circuit switching",
+  "options": [
+   {
+    "key": "A",
+    "text": "Không có sự khác biệt"
+   },
+   {
+    "key": "B",
+    "text": "Trong chuyển mạch kênh, các gói đến đích theo một thứ tự trong khi chuyển mạch gói thì không"
+   },
+   {
+    "key": "C",
+    "text": "Trong chuyển mạch kênh, đường dẫn là xác định cho một cuộc nối, còn chuyển mạch gói thì không"
+   }
+  ],
+  "answer": "C",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     1
+    ],
+    "no": "2"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:a03",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Giao thức nào có chức năng điều khiển luồng",
+  "options": [
+   {
+    "key": "A",
+    "text": "X25"
+   },
+   {
+    "key": "B",
+    "text": "ATM"
+   },
+   {
+    "key": "C",
+    "text": "MPLS"
+   }
+  ],
+  "answer": "B",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     1
+    ],
+    "no": "3"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:a04",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Các bản tin trong kiểu mạng tựa kết hợp ở CCS7",
+  "options": [
+   {
+    "key": "A",
+    "text": "Cần phải có"
+   },
+   {
+    "key": "B",
+    "text": "Không cần phải có"
+   },
+   {
+    "key": "C",
+    "text": "Không có quy định về DPC ( mã điểm nguồn ) và OPC( mã điểm đích )"
+   }
+  ],
+  "answer": "A",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     1
+    ],
+    "no": "4"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:a05",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Hạn chế của chuyện mạch T trong chuyển mạch PCM-TDM ?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Tốc độ chuyển mạch chậm"
+   },
+   {
+    "key": "B",
+    "text": "Dung lượng bị hạn chế"
+   },
+   {
+    "key": "C",
+    "text": "Dung lượng phụ thuộc vào công nghệ chế tạo RAM"
+   },
+   {
+    "key": "D",
+    "text": "Cả ba câu trên đều đúng"
+   }
+  ],
+  "answer": "D",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     1
+    ],
+    "no": "5"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:a06",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Các chức năng BORSCHT được thực hen ở bộ phận nào trong thiết bị chuyển mạch PCM-TDM ?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Trong SLC"
+   },
+   {
+    "key": "B",
+    "text": "Trong card giao tiếp thuê bao"
+   },
+   {
+    "key": "C",
+    "text": "Trong phân hệ ứng dụng"
+   },
+   {
+    "key": "D",
+    "text": "Cả ba câu trên đều đúng"
+   }
+  ],
+  "answer": "A",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     1
+    ],
+    "no": "6"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:a07",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Giải pháp cho truyền dẫn số trên 2 đường dây ( ISDN) ?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Kỹ thuật nén thời gian TDD"
+   },
+   {
+    "key": "B",
+    "text": "Kỹ thuật triệt ECHO"
+   },
+   {
+    "key": "C",
+    "text": "Dùng mã đường dây đặc biệt"
+   },
+   {
+    "key": "D",
+    "text": "Dùng lọc số"
+   }
+  ],
+  "answer": "C",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     1
+    ],
+    "no": "7"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:a08",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Loại báo hiệu nào phải đi qua Gatekeeper",
+  "options": [
+   {
+    "key": "A",
+    "text": "RAS"
+   },
+   {
+    "key": "B",
+    "text": "Q931"
+   },
+   {
+    "key": "C",
+    "text": "H245"
+   }
+  ],
+  "answer": "A",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     1
+    ],
+    "no": "8"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:a09",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Một báo hiệu số 7 (CCS7) 64Kb/s phục vụ được tối đa bao nhiêu kênh thoại ?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Không hạn chế tuỳ vào thiết kế"
+   },
+   {
+    "key": "B",
+    "text": "2048"
+   },
+   {
+    "key": "C",
+    "text": "4096"
+   },
+   {
+    "key": "D",
+    "text": "Cả ba phương án trên đều sai"
+   }
+  ],
+  "answer": "D",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     1
+    ],
+    "no": "9"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:a10",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "MPLS hỗ trợ",
+  "options": [
+   {
+    "key": "A",
+    "text": "Nhiều lớp chất lượng dịch vụ"
+   },
+   {
+    "key": "B",
+    "text": "16 lớp chất lượng dịch vụ"
+   },
+   {
+    "key": "C",
+    "text": "8 lớp chất lượng dịch vụ"
+   }
+  ],
+  "answer": "C",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     1
+    ],
+    "no": "10"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:a11",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Chuyển mạch có thể sắp xếp lại là",
+  "options": [
+   {
+    "key": "A",
+    "text": "Chuyển mạch có thể nối bất kì sự hoán vị của các đường dẫn từ các đầu vào riêng biệt đến các đầu ra riêng biệt"
+   },
+   {
+    "key": "B",
+    "text": "Cho bất kỳ cuộc nối qua chuyển mạch, bất kỳ đầu vào rỗi nào cũng có thể nối đến bất kỳ đầu ra rỗi"
+   },
+   {
+    "key": "C",
+    "text": "Chuyển mạch nối bất kỳ đầu vào nào đến bất kỳ đầu ra"
+   },
+   {
+    "key": "D",
+    "text": "Chuyển mạch có thể nối bất kỳ đầu vào nào đến bất kỳ đầu ra rỗi"
+   }
+  ],
+  "answer": "A",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     1
+    ],
+    "no": "11"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:a12",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Báo hiệu số 7 thuộc loại báo hiệu",
+  "options": [
+   {
+    "key": "A",
+    "text": "CAS"
+   },
+   {
+    "key": "B",
+    "text": "CCS"
+   },
+   {
+    "key": "C",
+    "text": "R2"
+   }
+  ],
+  "answer": "B",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     2
+    ],
+    "no": "12"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:a13",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Mạch sai động (hybrid) có ở",
+  "options": [
+   {
+    "key": "A",
+    "text": "Máy điện thoại"
+   },
+   {
+    "key": "B",
+    "text": "Giao tiếp thuê bao tổng đài"
+   },
+   {
+    "key": "C",
+    "text": "Cả hai"
+   }
+  ],
+  "answer": "A",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     2
+    ],
+    "no": "13"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:a14",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Truyền tải ATM hỗ trợ điều khiển lỗi đầy đủ nhằm cung cấp sự truyền dẫn chính xác tin cậy",
+  "options": [
+   {
+    "key": "A",
+    "text": "Đúng"
+   },
+   {
+    "key": "B",
+    "text": "Sai"
+   }
+  ],
+  "answer": "B",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     2
+    ],
+    "no": "14"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:a15",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Trong chuyển mạch ATM, VPI và VCI:",
+  "options": [
+   {
+    "key": "A",
+    "text": "Được sử dụng như một số hiệu nhận dạng toàn cục"
+   },
+   {
+    "key": "B",
+    "text": "Chỉ có ý nghĩa trên từng chẳng, duy nhất trên mỗi vòng liên kết"
+   }
+  ],
+  "answer": "B",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     2
+    ],
+    "no": "15"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:a16",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Tốc độ truy cập chuẩn trong N-ISDN ?",
+  "options": [
+   {
+    "key": "A",
+    "text": "2B+D"
+   },
+   {
+    "key": "B",
+    "text": "30B+D"
+   },
+   {
+    "key": "C",
+    "text": "Cả 2 loại trên"
+   },
+   {
+    "key": "D",
+    "text": "Cả ba câu trên đều sai"
+   }
+  ],
+  "answer": "C",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     2
+    ],
+    "no": "16"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:a17",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Trong mạng viễn thông áp dụng CCS7, có tối đa bao nhiêu điểm báo hiệu (SP) ?",
+  "options": [
+   {
+    "key": "A",
+    "text": "2^12"
+   },
+   {
+    "key": "B",
+    "text": "2^14"
+   },
+   {
+    "key": "C",
+    "text": "2^32"
+   },
+   {
+    "key": "D",
+    "text": "Không hạn chế"
+   }
+  ],
+  "answer": "B",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     2
+    ],
+    "no": "17"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:a18",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Tín hiệu SS7 không đi qua",
+  "options": [
+   {
+    "key": "A",
+    "text": "MG"
+   },
+   {
+    "key": "B",
+    "text": "Softswitch"
+   },
+   {
+    "key": "C",
+    "text": "MGC"
+   }
+  ],
+  "answer": "A",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     2
+    ],
+    "no": "18"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:a19",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Một gói MPLS có thể đi",
+  "options": [
+   {
+    "key": "A",
+    "text": "Không giới hạn số nút trong mạng"
+   },
+   {
+    "key": "B",
+    "text": "Không quá 64 nút"
+   },
+   {
+    "key": "C",
+    "text": "Không quá 256 nút"
+   }
+  ],
+  "answer": "C",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     2
+    ],
+    "no": "19"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:a20",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Tín hiệu thoại đi qua",
+  "options": [
+   {
+    "key": "A",
+    "text": "MG"
+   },
+   {
+    "key": "B",
+    "text": "Softswitch"
+   },
+   {
+    "key": "C",
+    "text": "MGC"
+   }
+  ],
+  "answer": "A",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     2
+    ],
+    "no": "20"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:a21",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Mô hình nào sai",
+  "options": [
+   {
+    "key": "A",
+    "text": "IP/MPLS/MPLS"
+   },
+   {
+    "key": "B",
+    "text": "IP/ATM"
+   },
+   {
+    "key": "C",
+    "text": "IP/ATM/MPLS"
+   }
+  ],
+  "answer": "A",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     2
+    ],
+    "no": "21"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:a22",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Gói tin nào được đánh số thứ tự khi truyền đi",
+  "options": [
+   {
+    "key": "A",
+    "text": "IP"
+   },
+   {
+    "key": "B",
+    "text": "X25"
+   },
+   {
+    "key": "C",
+    "text": "MPLS"
+   }
+  ],
+  "answer": "B",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     2
+    ],
+    "no": "22"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:a23",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Tổng số tế bào ATM dùng dịch vụ AAL3/4 cần dùng để chứa một gói IP kích thước 500byte là",
+  "options": [
+   {
+    "key": "A",
+    "text": "10 cells"
+   },
+   {
+    "key": "B",
+    "text": "11 cells"
+   },
+   {
+    "key": "C",
+    "text": "12 cells"
+   }
+  ],
+  "answer": "C",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     2
+    ],
+    "no": "23"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:a24",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Nếu một tổng đài cho tải lưu lượng tối đa là 1000Er và thời gian xử lý mỗi cuộc gọi tối thiểu là 2 phút thì BHCA của tổng đài đó là",
+  "options": [
+   {
+    "key": "A",
+    "text": "2000 BHCA"
+   },
+   {
+    "key": "B",
+    "text": "30000 BHCA"
+   },
+   {
+    "key": "C",
+    "text": "60000 BHCA"
+   }
+  ],
+  "answer": "B",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     2
+    ],
+    "no": "24"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:a25",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Điện thoại nhà riêng thực hiện trung bình mỗi ngày 10 cuộc gọi, mỗi cuộc gọi trung bình 4 phút. Tải trung bình sẽ là",
+  "options": [
+   {
+    "key": "A",
+    "text": "0.067Er/h"
+   },
+   {
+    "key": "B",
+    "text": "0.667Er/h"
+   },
+   {
+    "key": "C",
+    "text": "0.027Er/h"
+   }
+  ],
+  "answer": "C",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     2
+    ],
+    "no": "25"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:tl01",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "essay",
+  "stem": "Những yếu tố thúc đẩy sự ra đời mạng NGN ? Các hiểu biết của bản thân về sự phát triển của mạng NGN ở Việt Nam ?",
+  "options": [],
+  "answer": null,
+  "answer_source": null,
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     3
+    ],
+    "no": "1"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:tl02",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "essay",
+  "stem": "Trình bày kiến trúc và hoạt động của MGC và MG ?",
+  "options": [],
+  "answer": null,
+  "answer_source": null,
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     3
+    ],
+    "no": "2"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:tl03",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "essay",
+  "stem": "Hãy trình bày tóm tắt ý nghĩa và lĩnh vực sử dụng của các hệ thống báo hiệu trong NGN ? Cho các ví dụ minh hoạ",
+  "options": [],
+  "answer": null,
+  "answer_source": null,
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     3
+    ],
+    "no": "3"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:tl04",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "essay",
+  "stem": "Trình bày cấu trúc và hoạt động của chuyển mạch kết hợp thời gian và không gian kiểu T-S bao gồm 8 đường vào, 8 đường ra, mỗi đường vào/ra có 128 TS:\na. Trình bày nguyên tắc hoạt động. Sơ đồ khối chức năng, chức năng từng khối. Các tín hiệu vào/ra hoặc điều khiển của từng khối\nb. Xác định dung lượng của các bộ nhớ các loại, đánh giá thời gian ghi đọc các mẫu tín hiệu thoại của bộ đệm\nc. Nêu ưu nhược điểm của phương pháp này",
+  "options": [],
+  "answer": null,
+  "answer_source": null,
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     3
+    ],
+    "no": "4"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:tl05",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "essay",
+  "stem": "Cho chuyển mạch S-T-S cso 8 đường vào 4 đường ra, mỗi đường vào ra có 128 khe thời gian. Biết chuyển mạch S điều khiển đường vào, chuyển mạch T hoạt động theo phương thức ghi tuần tự- đọc điều khiển:\na. Tính tổng dung lượng các bộ nhớ chuyển mạch\nb. Tính khả năng tiếp thông của chuyển mạch\nc. Minh hoạ về sự kết nối kênh giữa 2 thuê bao thông qua một ví dụ",
+  "options": [],
+  "answer": null,
+  "answer_source": null,
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     3
+    ],
+    "no": "5"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:tl06",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "essay",
+  "stem": "Thiết kế chuyển mạch ma trận 3 tầng không phong toả kích thước 128x128 ( lựa chọn các thông số phù hợp ). Mô tả hoạt động của mạch và các thuật toán chọn đường",
+  "options": [],
+  "answer": null,
+  "answer_source": null,
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     3
+    ],
+    "no": "6"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:b01",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Trong mạng viễn thông truyền thống, các hệ thống chuyển mạch từ lớp 4 đến lớp 1 là :",
+  "options": [
+   {
+    "key": "A",
+    "text": "Hệ thống chuyển mạch chuyển tiếp"
+   },
+   {
+    "key": "B",
+    "text": "Hệ thống chuyển mạch nội hạt"
+   },
+   {
+    "key": "C",
+    "text": "Hệ thống chuyển mạch vệ tinh"
+   }
+  ],
+  "answer": "A",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     4
+    ],
+    "no": "1"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:b02",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Với đường truyền dẫn viễn thông, để bù suy hao, người ta sử dụng phương pháp nào :",
+  "options": [
+   {
+    "key": "A",
+    "text": "Chỉ cần khuếch đại tín hiệu ở điểm phát"
+   },
+   {
+    "key": "B",
+    "text": "Chỉ cần khuếch đại tín hiệu ở điểm thu"
+   },
+   {
+    "key": "C",
+    "text": "Khuếch đại tín hiệu ở một vài điểm"
+   }
+  ],
+  "answer": "C",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     4
+    ],
+    "no": "2"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:b03",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Các thành phần cơ bản của mạng viễn thông truyền thống gồm",
+  "options": [
+   {
+    "key": "A",
+    "text": "Hệ thống chuyển mạch, hệ thống truyền dẫn, các thiết bị cuối"
+   },
+   {
+    "key": "B",
+    "text": "Hệ thống chuyển mạch, các đường trung kế, các đường thuê bao"
+   },
+   {
+    "key": "C",
+    "text": "Hệ thống chuyển mạch, mạng truy nhập, các thiết bị cuối"
+   }
+  ],
+  "answer": "A",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     4
+    ],
+    "no": "3"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:b04",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Mạng thông minh ( IN ) là loại mạng",
+  "options": [
+   {
+    "key": "A",
+    "text": "Tự thích nghi với các thành phần khác nhau của mạng"
+   },
+   {
+    "key": "B",
+    "text": "Có khả năng tính cước linh hoạt"
+   },
+   {
+    "key": "C",
+    "text": "Cho phép nhiều nhà cung cấp dịch vụ tự định nghĩa và phát triển dịch vụ độc lập, cạnh tranh"
+   }
+  ],
+  "answer": "C",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     4
+    ],
+    "no": "4"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:b05",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Truy nhập tới mạng ISDN bằng các dạng :",
+  "options": [
+   {
+    "key": "A",
+    "text": "Truy nhập cơ sở 2B+D"
+   },
+   {
+    "key": "B",
+    "text": "Truy nhật sơ cấo 30B+D"
+   },
+   {
+    "key": "C",
+    "text": "Cả hai"
+   }
+  ],
+  "answer": "C",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     4
+    ],
+    "no": "5"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:b06",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Báo hiệu số 7 thuộc loại báo hiệu",
+  "options": [
+   {
+    "key": "A",
+    "text": "CAS"
+   },
+   {
+    "key": "B",
+    "text": "CCS"
+   },
+   {
+    "key": "C",
+    "text": "R2"
+   }
+  ],
+  "answer": "B",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     4
+    ],
+    "no": "6"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:b07",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Báo hiệu đường dây thuê bao :",
+  "options": [
+   {
+    "key": "A",
+    "text": "Điều khiển đường dây thuê bao, cung cấp thông tin địa chỉ đến hệ thống chuyển mạch"
+   },
+   {
+    "key": "B",
+    "text": "Điều khiển giao tiếp thuê bao, cung cấp thôn tin giám sát trạng thái nhấc đặt máy của thuê bao"
+   },
+   {
+    "key": "C",
+    "text": "Điều khiển đường truyền dẫn giữa các hệ thống chuyển mạch"
+   }
+  ],
+  "answer": "A",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     4
+    ],
+    "no": "7"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:b08",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Báo hiệu kênh chung CCS",
+  "options": [
+   {
+    "key": "A",
+    "text": "Tín hiệu báo hiệu và tín hiệu thoại truyền chung trên một đường truyền dẫn"
+   },
+   {
+    "key": "B",
+    "text": "Các tín hiệu báo hiệu truyền chung trên một đường truyền dẫn"
+   }
+  ],
+  "answer": "B",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     4
+    ],
+    "no": "8"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:b09",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Các bản tin trong kiểu mạng tựa kết hợp ở CCS7 ( có SP điểm báo hiệu và STP điểm chuyển tiếp báo hiệu",
+  "options": [
+   {
+    "key": "A",
+    "text": "Cần"
+   },
+   {
+    "key": "B",
+    "text": "Không cần DPC ( Mã điểm nguồn) và OPC( Mã đỉểm đích)"
+   }
+  ],
+  "answer": "A",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     4
+    ],
+    "no": "9"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:b10",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Đơn vị bản tin nào dùng để giữ đường truyền tích cực",
+  "options": [
+   {
+    "key": "A",
+    "text": "MSU"
+   },
+   {
+    "key": "B",
+    "text": "FISU"
+   },
+   {
+    "key": "C",
+    "text": "LSU"
+   }
+  ],
+  "answer": "C",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     4,
+     5
+    ],
+    "no": "10"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:b11",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Lớp để điều khiển sự trao đổi bản tin giữa các user ở các nút mạng CCS7 khác nhau",
+  "options": [
+   {
+    "key": "A",
+    "text": "TCAP"
+   },
+   {
+    "key": "B",
+    "text": "SCCP"
+   }
+  ],
+  "answer": "A",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     5
+    ],
+    "no": "11"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:b12",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Lớp hỗ trợ phần chuyển giao tin báo MTP và cung cấp các chức năng phụ cho việc chuyển giao tin báo",
+  "options": [
+   {
+    "key": "A",
+    "text": "TCAP"
+   },
+   {
+    "key": "B",
+    "text": "SCCP"
+   }
+  ],
+  "answer": "B",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     5
+    ],
+    "no": "12"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:b13",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Các trường sau dùng đề sửa lỗi",
+  "options": [
+   {
+    "key": "A",
+    "text": "FIB, BIB, FSN, BSN"
+   },
+   {
+    "key": "B",
+    "text": "FIB, SIF, SIO, SIF"
+   },
+   {
+    "key": "C",
+    "text": "SIO, SIF, BIB, BSN"
+   }
+  ],
+  "answer": "A",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     5
+    ],
+    "no": "13"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:b14",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "BORSHTC là các chức năng giao tiếp",
+  "options": [
+   {
+    "key": "A",
+    "text": "Thuê bao"
+   },
+   {
+    "key": "B",
+    "text": "Trung kế"
+   },
+   {
+    "key": "C",
+    "text": "Điều khiển báo hiệu"
+   }
+  ],
+  "answer": "A",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     5
+    ],
+    "no": "14"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:b15",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Chức năng giám sát S dùng để giám sát tình trạng của đường dây thuê bao ( ví dụ đứt dây )",
+  "options": [
+   {
+    "key": "A",
+    "text": "Đúng"
+   },
+   {
+    "key": "B",
+    "text": "Sai"
+   }
+  ],
+  "answer": "B",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     5
+    ],
+    "no": "15"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:b16",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Bộ nhớ thích nghi trong giao tiếp trung kế dùng để",
+  "options": [
+   {
+    "key": "A",
+    "text": "Đệm dữ liệu"
+   },
+   {
+    "key": "B",
+    "text": "Khắc phục sai lệch pha khung"
+   },
+   {
+    "key": "C",
+    "text": "Khôi phục tín hiệu nhịp"
+   }
+  ],
+  "answer": "B",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     5
+    ],
+    "no": "16"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:b17",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Sở dĩ ATM được gọi là truyền tải không đồng bộ là vì",
+  "options": [
+   {
+    "key": "A",
+    "text": "Dữ liệu được truyền theo phương thức không đồng bộ"
+   },
+   {
+    "key": "B",
+    "text": "Gói dữ liệu có kích thước không giống nhau, tuỳ vào lưu lượng từng dịch vụ"
+   },
+   {
+    "key": "C",
+    "text": "Gói dữ liệu có thể xuất hiện một cách bất thường theo nhu cầu chứ không theo chu kỳ"
+   }
+  ],
+  "answer": "C",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     5
+    ],
+    "no": "17"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:b18",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Truyền tải ATM hỗ trợ điều khiển lỗi đầy đủ, cung cấp sự truyền dẫn chính xác tin cậy",
+  "options": [
+   {
+    "key": "A",
+    "text": "Đúng"
+   },
+   {
+    "key": "B",
+    "text": "Sai"
+   }
+  ],
+  "answer": "B",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     5
+    ],
+    "no": "18"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:b19",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Trong chuyển mạch ATM, VPI và VCI",
+  "options": [
+   {
+    "key": "A",
+    "text": "Được sử dụng như một số hiệu nhận dạng toàn cục"
+   },
+   {
+    "key": "B",
+    "text": "Chỉ có ý nghĩa trên từng chặng, duy nhất trên mỗi vòng liên kết"
+   }
+  ],
+  "answer": "B",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     5
+    ],
+    "no": "19"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:b20",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Chuyển mạch mềm ( softswitch) trong NGN có nghĩa là",
+  "options": [
+   {
+    "key": "A",
+    "text": "Phần mềm trên các máy chủ điều khiển các hệ thống chuyển mạch"
+   },
+   {
+    "key": "B",
+    "text": "Chuyển mạch được thực hiện trên các kênh ảo, qua Media Gateway bằng các giao thức như MGCP"
+   }
+  ],
+  "answer": "A",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     5
+    ],
+    "no": "20"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:b21",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Điều gì xảy ra khi mạch hybrid nối với đường dây thuê bao 2 dây mà không phối hợp được",
+  "options": [
+   {
+    "key": "A",
+    "text": "Có tiếng vọng"
+   },
+   {
+    "key": "B",
+    "text": "Biên độ suy giảm"
+   },
+   {
+    "key": "C",
+    "text": "Xảy ra hen tượng trễ"
+   }
+  ],
+  "answer": "A",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     5
+    ],
+    "no": "21"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:b22",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Trường nào của ATM làm nhiệm vụ sửa lỗi",
+  "options": [
+   {
+    "key": "A",
+    "text": "CLP"
+   },
+   {
+    "key": "B",
+    "text": "HEC"
+   },
+   {
+    "key": "C",
+    "text": "VPC"
+   },
+   {
+    "key": "D",
+    "text": "Không phải các trường trên"
+   }
+  ],
+  "answer": "B",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     5
+    ],
+    "no": "22"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:b23",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Hiện tường phong toả trong ma trận chuyển mạch là",
+  "options": [
+   {
+    "key": "A",
+    "text": "Một đầu vào cũng nối đến nhiều đầu ra"
+   },
+   {
+    "key": "B",
+    "text": "Một đầu vào không thể nối đến một đầu ra còn rỗi khi có một số đầu vào khác đã thực hiện các cuộc nối của chúng"
+   },
+   {
+    "key": "C",
+    "text": "Một đầu vào không thể nối đến một đầu ra còn rỗi trong khi mọi tình huống"
+   }
+  ],
+  "answer": "B",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     6
+    ],
+    "no": "23"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:b24",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Chuyển mạch hoàn toàn không phong toả nghĩa là",
+  "options": [
+   {
+    "key": "A",
+    "text": "Chuyển mạch có thể nối bất kỳ sự hoán vị của các đường dân từ các đầu vào riêng biệt đến các đầu ra riêng biệt"
+   },
+   {
+    "key": "B",
+    "text": "Cho bất kỳ cuộc nối qua chuyển mạch, bất kỳ đầu vào rỗi nào cũng có thể nối đến bất kỳ đầu ra rỗi"
+   },
+   {
+    "key": "C",
+    "text": "Chuyển mạch nối bất kỳ đầu vào nào đến bất kỳ đầu ra"
+   },
+   {
+    "key": "D",
+    "text": "Chuyển mạch có thể nối bất kỳ đầu vào nào đến bất kỳ đầu ra rỗi"
+   }
+  ],
+  "answer": "D",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     6
+    ],
+    "no": "24"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:b25",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Chuyển mạch không gian S",
+  "options": [
+   {
+    "key": "A",
+    "text": "Dùng độc lập trong hệ thống chuyển mạch, tạo thành trường chuyển mạch"
+   },
+   {
+    "key": "B",
+    "text": "Là chuyển mạch ma trận tương tự có dung lượng lớn"
+   },
+   {
+    "key": "C",
+    "text": "Phối hợp với chuyển mạch T tạo thành các trường chuyển mạch dung lượng lớn"
+   }
+  ],
+  "answer": "C",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     6
+    ],
+    "no": "25"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:b26",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Sự khác biệt giữa circuit switching và virtual circuit packet switching",
+  "options": [
+   {
+    "key": "A",
+    "text": "Đường dẫn của circuit switching được xác định tại thời điểm thiết lập cuộc nối còn ở virtual circuit packet switching sự phân phối tài nguyên chưa được xác định ở thời điểm này"
+   },
+   {
+    "key": "B",
+    "text": "Circuit switching là chuyển mạch kênh và virtual circuit switching là chuyển mạch gói"
+   },
+   {
+    "key": "C",
+    "text": "Circuit switching và virtual circuit switching đều là chuyển mạch kênh"
+   }
+  ],
+  "answer": "A",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     6
+    ],
+    "no": "26"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:b27",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Sự khác biệt giữa packet switching và circuit swtching",
+  "options": [
+   {
+    "key": "A",
+    "text": "Không có sự khác biệt"
+   },
+   {
+    "key": "B",
+    "text": "Trong chuyển mạch kênh, các gói đến đích theo một thứ tự trong khi chuyển mạch gói thì không"
+   },
+   {
+    "key": "C",
+    "text": "Trong chuyển mạch kênh, đường dẫn là xác định cho một cuộc nối, còn chuyển mạch gói thì không"
+   }
+  ],
+  "answer": "C",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     6
+    ],
+    "no": "27"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:b28",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Điểm gì không đúng ở virtual circuit packet switching",
+  "options": [
+   {
+    "key": "A",
+    "text": "Có giai đoạn thiết lập đường dẫn cho tất cả các packet trong cuộc nối"
+   },
+   {
+    "key": "B",
+    "text": "Mỗi gói chứa VCI xác định cuộc nối"
+   },
+   {
+    "key": "C",
+    "text": "Mỗi packet header chứa đầy đủ các thông tin về đích của packet"
+   }
+  ],
+  "answer": "A",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     6
+    ],
+    "no": "28"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:b29",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Chuyển mạch có thể sắp xếp lại là",
+  "options": [
+   {
+    "key": "A",
+    "text": "Chuyển mạch có thể nối bất kỳ sự hoán vị của các đường dẫn từ các đầu vào riêng biệt đến các đầu ra riêng biệt"
+   },
+   {
+    "key": "B",
+    "text": "Cho bất kỳ cuộc nối qua chuyển mạch, bất kỳ đầu vào rỗi nào cũng có thể nối đến bất kỳ đầu ra rỗi"
+   },
+   {
+    "key": "C",
+    "text": "Chuyển mạch nối bất kỳ đầu vào nào đến bất kỳ đầu ra"
+   },
+   {
+    "key": "D",
+    "text": "Chuyển mạch cso thể nối bất kỳ đầu vào nào đến bất kỳ đầu ra rỗi"
+   }
+  ],
+  "answer": "A",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     6
+    ],
+    "no": "29"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:b30",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Chuyển mạch xử lý các gói đến",
+  "options": [
+   {
+    "key": "A",
+    "text": "Nối các gói đến default router"
+   },
+   {
+    "key": "B",
+    "text": "Theo địa chỉ IP trong header của packet"
+   },
+   {
+    "key": "C",
+    "text": "Gửi các gói trên giao diện với tải tối thiểu"
+   },
+   {
+    "key": "D",
+    "text": "Dựa trên thông tin có trong header của gói"
+   }
+  ],
+  "answer": "D",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     6
+    ],
+    "no": "30"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:b31",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Nếu kích thước của một đơn vị báo hiệu trong CC7 là 72 bit ( chỉ tính 1 cờ F đầu khung ) thì đó là",
+  "options": [
+   {
+    "key": "A",
+    "text": "FISU"
+   },
+   {
+    "key": "B",
+    "text": "LSSU"
+   },
+   {
+    "key": "C",
+    "text": "MSU"
+   }
+  ],
+  "answer": "C",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     6
+    ],
+    "no": "31"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:b32",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Bản tin báo hiệu mang địa chỉ thuê bao trong báo hiệu số 7",
+  "options": [
+   {
+    "key": "A",
+    "text": "CON"
+   },
+   {
+    "key": "B",
+    "text": "ACM"
+   },
+   {
+    "key": "C",
+    "text": "IAM"
+   }
+  ],
+  "answer": "B",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     7
+    ],
+    "no": "32"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:b33",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Nếu một tổng đài cho tải lưu lượng tối đa là 10000 Er và thời gian xử lý mỗi cuộc gọi tối thiểu là 1.5 phút thì BHCA của tổng đài là",
+  "options": [
+   {
+    "key": "A",
+    "text": "20000BHCA"
+   },
+   {
+    "key": "B",
+    "text": "200000BHCA"
+   },
+   {
+    "key": "C",
+    "text": "400000BHCA"
+   }
+  ],
+  "answer": "C",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     7
+    ],
+    "no": "33"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:b34",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Tốc độ báo hiệu cho một kênh điện thoại trên đường trung kế 24 kênh 1.544 Mb/s theo chuẩn Mỹ Nhật là",
+  "options": [
+   {
+    "key": "A",
+    "text": "500b/s"
+   },
+   {
+    "key": "B",
+    "text": "1000b/s"
+   },
+   {
+    "key": "C",
+    "text": "1333b/s"
+   }
+  ],
+  "answer": "C",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     7
+    ],
+    "no": "34"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:b35",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Giao thức có chức năng điều khiển luồng",
+  "options": [
+   {
+    "key": "A",
+    "text": "X25"
+   },
+   {
+    "key": "B",
+    "text": "ATM"
+   },
+   {
+    "key": "C",
+    "text": "MPLS"
+   }
+  ],
+  "answer": "B",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     7
+    ],
+    "no": "35"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:b36",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Hạn chế của chuyển mạch T trong chuyển mạch PCM-TDM",
+  "options": [
+   {
+    "key": "A",
+    "text": "Tốc độ chuyển mạch chậm"
+   },
+   {
+    "key": "B",
+    "text": "Dung lượng bị hạn chế"
+   },
+   {
+    "key": "C",
+    "text": "Dung lượng phụ thuộc vào công nghệ chế tạo RAM"
+   },
+   {
+    "key": "D",
+    "text": "Cả ba câu trên đều đúng"
+   }
+  ],
+  "answer": "D",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     7
+    ],
+    "no": "36"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:b37",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Một gói MPLS có thể đi",
+  "options": [
+   {
+    "key": "A",
+    "text": "Không giới hạn số nút trong mạng"
+   },
+   {
+    "key": "B",
+    "text": "Không quá 64 nút"
+   },
+   {
+    "key": "C",
+    "text": "Không quá 256 nút"
+   }
+  ],
+  "answer": "C",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     7
+    ],
+    "no": "37"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:b38",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "MPLS hỗ trợ",
+  "options": [
+   {
+    "key": "A",
+    "text": "Nhiều lớp chất lượng dịch vụ"
+   },
+   {
+    "key": "B",
+    "text": "16 lớp chất lượng dịch vụ"
+   },
+   {
+    "key": "C",
+    "text": "8 lớp chất lượng dịch vụ"
+   }
+  ],
+  "answer": "C",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     7
+    ],
+    "no": "38"
+   }
+  ]
+ },
+ {
+  "id": "cn-exam-k53:b39",
+  "subject": "computer-networks",
+  "chapter": 0,
+  "topic": "Mạng viễn thông (đề Mạng thông tin, Viện ĐTVT – ngoài chương trình IT3080)",
+  "type": "single",
+  "stem": "Trong mạng viễn thông áp dụng cho CCS7, có tối đa bao nhiêu điểm báo hiệu (SP) ?",
+  "options": [
+   {
+    "key": "A",
+    "text": "2^12"
+   },
+   {
+    "key": "B",
+    "text": "2^14"
+   },
+   {
+    "key": "C",
+    "text": "2^32"
+   },
+   {
+    "key": "D",
+    "text": "Không hạn chế"
+   }
+  ],
+  "answer": "B",
+  "answer_source": "marked",
+  "origin": "extracted",
+  "occurrences": [
+   {
+    "doc": "cn-exam-k53",
+    "pages": [
+     7
+    ],
+    "no": "39"
+   }
+  ]
+ }
+]

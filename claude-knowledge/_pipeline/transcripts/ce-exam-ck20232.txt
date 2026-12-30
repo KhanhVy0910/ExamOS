@@ -1,0 +1,42 @@
+@doc ce-exam-ck20232
+Q|a165e3|1,9|6|Bộ lọc phối hợp
+Tự luận. Xem xét chòm sao điều chế $M=\{s_1(t)=AP_T(t),\ s_2(t)=-AP_T(t)\}$
+a) Xây dựng cơ sở trực chuẩn cho chòm sao điều chế M
+b) Vẽ dạng sóng truyền đi cho tín hiệu đầu vào $u_T=(010101\ldots)$
+c) Xác định bộ lọc phối hợp (matched filter) cho các tín hiệu trong chòm sao điều chế M
+d) Chứng minh rằng tại các thời điểm lấy mẫu $t=(n+1)T$, hệ thống có thể khôi phục chính xác tín hiệu đã truyền đi
+src=derived
+exp=a) $b_1(t)=\frac{1}{\sqrt T}P_T(t)$, $s_1=(A\sqrt T)$, $s_2=(-A\sqrt T)$. b) Với nhãn $e(0)=s_1$, $e(1)=s_2$: mức lần lượt $+A,-A,+A,-A,\ldots$, mỗi mức dài $T$ (nếu đổi nhãn thì đảo dấu). c) $q(t)=b_1(T-t)=\frac1{\sqrt T}P_T(t)$. d) Không nhiễu: $y(t)=\sum_ka[k]\,x(t-kT)$ với $x(t)=b_1*q$ là xung tam giác trên $[0,2T]$, $x(T)=1$, $x(mT)=0$ với $m\neq1$. Do đó $y((n+1)T)=\sum_ka[k]x((n+1-k)T)=a[n]$, đúng bằng ký hiệu đã truyền, không có ISI.
+=|ce-exam-ck20241:8f7d5a|2,10|
+=|ce-exam-chua-de:x-noise|2,10|
+=|ce-exam-ck20231:f3d4ce|3,11|
+=|ce-exam-ck20231:902042|3,11|
+=|ce-exam-ck20231:fe0658|4,12|
+=|ce-exam-ck20231:1cc19|4,12|
+=|ce-exam-ck20231:e66750|5,13|
+=|ce-exam-ck20231:e03ff3|5,13|
+Q|x-snr-2pam|6,14|10|SNR và Eb/N0
+Đối với một hệ thống truyền thông với mức điều chế 2-PAM và tỷ số năng lượng trên bit $E_b=10^{-5}$ [Watt-s]. Công suất nhiễu $N_0=10^{-6}$ [Watt/Hz]. Tỷ số tín hiệu trên nhiễu (SNR) của hệ thống này là
+A) 26 dB
+B) 10 dB
+C) 14 dB
+D) 13 dB
+ans=D|src=solution
+exp=$\frac SN=\frac{E_bR_b}{N_0B}$; 2-PAM với bộ lọc lý tưởng có $R_b/B=2$ nên $\frac SN=10\cdot2=20\approx13$ dB.
+Q|8d6652|6,7,14,15|11|Xác suất lỗi 4-PSK
+Với mức điều chế 4-PSK, biểu thức phù hợp nhất của xác suất lỗi là
+A) $P_e\approx\frac14\mathrm{erfc}^2\left(\sqrt{\frac{E_b}{2N_0}}\right)$
+B) $P_e\approx\frac14\mathrm{erfc}^2\left(\sqrt{\frac{2E_b}{N_0}}\right)$
+C) $P_e\approx\frac12\mathrm{erfc}^2\left(\sqrt{\frac{E_b}{N_0}}\right)$
+D) $P_e\approx\frac14\mathrm{erfc}^2\left(\sqrt{\frac{E_b}{N_0}}\right)$
+ans=C|src=solution
+note=Đáp án theo người chữa trong nguồn. Công thức chuẩn là $P_b=\frac12\mathrm{erfc}(\sqrt{E_b/N_0})$ và $P_s=\mathrm{erfc}(\sqrt{E_b/N_0})-\frac14\mathrm{erfc}^2(\sqrt{E_b/N_0})$; không phương án nào khớp hoàn toàn, C gần dạng $P_b$ nhất (số mũ 2 có thể là lỗi đề).
+=|ce-exam-ck20231:a6a5bb|8,16|
+Q|60f737|8,16|2|Định lý lấy mẫu
+Với tín hiệu $s(t)=1+\sin(3000\pi t)+\cos(5000\pi t)$, tốc độ lấy mẫu Nyquist là
+A) $f_N=1500$ Hz
+B) $f_N=3000$ Hz
+C) $f_N=2500$ Hz
+D) $f_N=5000$ Hz
+ans=D|src=solution
+exp=$f_{max}=2500$ Hz, $f_N=2f_{max}=5000$ Hz.

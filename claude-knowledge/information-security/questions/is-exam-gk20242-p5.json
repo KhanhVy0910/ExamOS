@@ -1,0 +1,46 @@
+{
+ "doc": "is-exam-gk20242-p5",
+ "questions": [
+  {
+   "id": "is-exam-gk20242-p5:42",
+   "subject": "information-security",
+   "chapter": 1,
+   "topic": "Nguyên tắc ATBM",
+   "type": "single",
+   "stem": "Khi xây dựng mô hình đe dọa, việc đánh giá mối đe dọa và lỗ hổng giúp hệ thống AT-ANTT đạt được điều gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Giảm chi phí bảo vệ bằng cách bỏ qua các mối đe dọa không quan trọng."
+    },
+    {
+     "key": "B",
+     "text": "Đảm bảo hệ thống hoạt động mà không cần giám sát liên tục."
+    },
+    {
+     "key": "C",
+     "text": "Xác định rủi ro cụ thể để thiết kế các biện pháp bảo vệ phù hợp."
+    },
+    {
+     "key": "D",
+     "text": "Loại bỏ hoàn toàn mọi tấn công mà không cần cơ chế bảo vệ."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20242-p5",
+     "pages": [
+      1
+     ],
+     "no": 42
+    }
+   ],
+   "images": []
+  }
+ ]
+}

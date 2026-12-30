@@ -1,0 +1,4336 @@
+{
+ "doc": "cn-bank-crypto",
+ "source": "computer-networks/exercises/quizzz khác/Ngan_hang_de_thi_trac_nghiem_mon_mang_ma.pdf",
+ "questions": [
+  {
+   "id": "cn-bank-crypto:001",
+   "subject": "computer-networks",
+   "chapter": 2,
+   "topic": "Môi trường truyền",
+   "type": "multiple",
+   "stem": "đánh dấu tất cả các câu có nội dung đúng:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mạng máy tính (Computer Network) - là một hệ thống các máy tính kết nối với nhau để thực hiện các công việc chung."
+    },
+    {
+     "key": "B",
+     "text": "Mạng máy tính là quá trình đi dây cáp mạng, và cài đặt máy chủ."
+    },
+    {
+     "key": "C",
+     "text": "Mạng máy tính là hệ thống máy tính phân tán (Distributed System)."
+    },
+    {
+     "key": "D",
+     "text": "Mạng máy tính là hệ thống tính toán theo mô hình Client-Server."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      1
+     ],
+     "no": 1
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:002",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Khái niệm cơ bản",
+   "type": "multiple",
+   "stem": "đánh dấu tất cả các câu có nội dung đúng:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mô hình Client - Server bao gồm các máy tính ngang hàng."
+    },
+    {
+     "key": "B",
+     "text": "Mô hình Client - Server hoạt động theo quá trình truy vấn và trả lời (query - reply)."
+    },
+    {
+     "key": "C",
+     "text": "Mô hình Client - Server bao gồm các máy chủ (server) và những người sử dụng (Client) liên kết với nhau."
+    },
+    {
+     "key": "D",
+     "text": "Mô hình Client-Server là hệ thống máy tính phân tán."
+    },
+    {
+     "key": "E",
+     "text": "Mô hình Client-Server gồm 3 lớp - lớp truy nhập, lớp giữa (MiddleWare) và lớp máy chủ."
+    }
+   ],
+   "answer": [
+    "B",
+    "C"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      1
+     ],
+     "no": 2
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:003",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Mạng LAN: Ethernet, không dây, WAN",
+   "type": "multiple",
+   "stem": "Mạng không dây bao gồm các mô hình nào dưới đây (đánh dấu tất cả phương án đúng):",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mạng FDDI (Fibre Distributed Data Interface)."
+    },
+    {
+     "key": "B",
+     "text": "Mạng 10Base-T."
+    },
+    {
+     "key": "C",
+     "text": "Mạng IEEE 802.11."
+    },
+    {
+     "key": "D",
+     "text": "Mạng ISDN (Integrated Services Digital Network)."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      1
+     ],
+     "no": 3
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:004",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Kiến trúc phân tầng",
+   "type": "multiple",
+   "stem": "đánh dấu tất cả các câu có nội dung đúng về giao thức (Protocol):",
+   "options": [
+    {
+     "key": "A",
+     "text": "Giao thức quy định cách thức liên kết (communication) trao đổi thông tin trong mạng máy tính."
+    },
+    {
+     "key": "B",
+     "text": "Giao thức được phân theo từng tầng."
+    },
+    {
+     "key": "C",
+     "text": "Giao thức là bộ quy ước, quy tắc quy định cách thức xử lý số liệu."
+    },
+    {
+     "key": "D",
+     "text": "Giao thức là mô hình phân tầng."
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "D"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      1
+     ],
+     "no": 4
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:005",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Kiến trúc phân tầng",
+   "type": "multiple",
+   "stem": "đánh dấu các tầng trong mô hình tham chiếu ISO OSI:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tầng liên mạng (Internet Layer)."
+    },
+    {
+     "key": "B",
+     "text": "Tầng truy nhập (Access Layer)."
+    },
+    {
+     "key": "C",
+     "text": "Tầng liên kết (Data Link Layer)."
+    },
+    {
+     "key": "D",
+     "text": "Tầng phương tiện (Medium Layer)."
+    },
+    {
+     "key": "E",
+     "text": "Tầng ứng dụng (Application Layer)."
+    },
+    {
+     "key": "F",
+     "text": "Tầng lõi (Core Layer)."
+    }
+   ],
+   "answer": [
+    "C",
+    "E"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      1
+     ],
+     "no": 5
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:006",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Kiến trúc phân tầng",
+   "type": "multiple",
+   "stem": "đánh dấu các tầng trong mô hình tham chiếu TCP/IP:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tầng liên mạng (Internet Layer)."
+    },
+    {
+     "key": "B",
+     "text": "Tầng truy nhập (Access Layer)."
+    },
+    {
+     "key": "C",
+     "text": "Tầng phân phối (Distribution Layer)."
+    },
+    {
+     "key": "D",
+     "text": "Tầng biểu diễn (Presentation Layer)."
+    },
+    {
+     "key": "E",
+     "text": "Tầng ứng dụng (Application Layer)."
+    },
+    {
+     "key": "F",
+     "text": "Tầng lõi (Core Layer)."
+    }
+   ],
+   "answer": [
+    "A",
+    "E"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      1
+     ],
+     "no": 6
+    }
+   ],
+   "note": "Trong nguồn có lượt tô thứ hai (màu cam) ở E.",
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:007",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Đóng khung và tầng liên kết",
+   "type": "single",
+   "stem": "đơn vị dữ liệu (DU) tại tầng liên kết (Data Link) gọi là gì:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Frames - Khung"
+    },
+    {
+     "key": "B",
+     "text": "Packets - Gói tin"
+    },
+    {
+     "key": "C",
+     "text": "Datagrams - Gói dữ liệu"
+    },
+    {
+     "key": "D",
+     "text": "TPDU - đơn vị truyền vận"
+    },
+    {
+     "key": "E",
+     "text": "Segments - đoạn dữ liệu"
+    },
+    {
+     "key": "F",
+     "text": "Bits - Bit"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      1
+     ],
+     "no": 7
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:008",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Tổng quan tầng mạng",
+   "type": "single",
+   "stem": "đơn vị dữ liệu (DU) tại tầng mạng (Network) gọi là gì:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Frames - Khung"
+    },
+    {
+     "key": "B",
+     "text": "Packets - Gói tin"
+    },
+    {
+     "key": "C",
+     "text": "Datagrams - Gói dữ liệu"
+    },
+    {
+     "key": "D",
+     "text": "TPDU - đơn vị truyền vận"
+    },
+    {
+     "key": "E",
+     "text": "Segments - đoạn dữ liệu"
+    },
+    {
+     "key": "F",
+     "text": "Bits - Bit"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      1
+     ],
+     "no": 8
+    }
+   ],
+   "note": "Trong nguồn có lượt tô thứ hai (màu cam) ở B, C.",
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:009",
+   "subject": "computer-networks",
+   "chapter": 2,
+   "topic": "Tín hiệu và kênh truyền",
+   "type": "single",
+   "stem": "Tầng nào trong mô hình tham chiếu OSI biến đổi 0 và 1 thành tín hiệu số:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Application - Tầng ứng dụng"
+    },
+    {
+     "key": "B",
+     "text": "Physical - Vật lý"
+    },
+    {
+     "key": "C",
+     "text": "Data Link - Liên kết"
+    },
+    {
+     "key": "D",
+     "text": "Network - Mạng"
+    },
+    {
+     "key": "E",
+     "text": "Transport - Truyền vận"
+    },
+    {
+     "key": "F",
+     "text": "Presentation - Biểu diễn"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      1
+     ],
+     "no": 9
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:010",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Kiến trúc phân tầng",
+   "type": "single",
+   "stem": "Tầng nào trong mô hình tham chiếu OSI đảm bảo dữ liệu được truyền đúng tới host (máy tính) cần gửi:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Application - Tầng ứng dụng"
+    },
+    {
+     "key": "B",
+     "text": "Physical - Vật lý"
+    },
+    {
+     "key": "C",
+     "text": "Data Link - Liên kết"
+    },
+    {
+     "key": "D",
+     "text": "Network - Mạng"
+    },
+    {
+     "key": "E",
+     "text": "Transport - Truyền vận"
+    },
+    {
+     "key": "F",
+     "text": "Presentation - Biểu diễn"
+    }
+   ],
+   "answer": [
+    "E"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      1
+     ],
+     "no": 10
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:011",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Kiến trúc phân tầng",
+   "type": "single",
+   "stem": "Tầng nào trong mô hình OSI cung cấp dịch vụ biên dịch dữ liệu",
+   "options": [
+    {
+     "key": "A",
+     "text": "Application - Tầng ứng dụng"
+    },
+    {
+     "key": "B",
+     "text": "Physical - Vật lý"
+    },
+    {
+     "key": "C",
+     "text": "Data Link - Liên kết"
+    },
+    {
+     "key": "D",
+     "text": "Network - Mạng"
+    },
+    {
+     "key": "E",
+     "text": "Transport - Truyền vận"
+    },
+    {
+     "key": "F",
+     "text": "Presentation - Biểu diễn"
+    }
+   ],
+   "answer": [
+    "F"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      1
+     ],
+     "no": 11
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:012",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Định tuyến",
+   "type": "multiple",
+   "stem": "Tầng nào trong mô hình OSI có chức năng định tuyến giữa các mạng (routing) - đánh dấu tất cả các tầng có thể:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Application - Tầng ứng dụng"
+    },
+    {
+     "key": "B",
+     "text": "Physical - Vật lý"
+    },
+    {
+     "key": "C",
+     "text": "Data Link - Liên kết"
+    },
+    {
+     "key": "D",
+     "text": "Network - Mạng"
+    },
+    {
+     "key": "E",
+     "text": "Transport - Truyền vận"
+    },
+    {
+     "key": "F",
+     "text": "Presentation - Biểu diễn"
+    },
+    {
+     "key": "G",
+     "text": "Session - Phiên"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      1
+     ],
+     "no": 12
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:013",
+   "subject": "computer-networks",
+   "chapter": 2,
+   "topic": "Tín hiệu và kênh truyền",
+   "type": "multiple",
+   "stem": "Tầng vật lý có chứa những thành phần nào (đánh dấu tất cả ô đúng):",
+   "options": [
+    {
+     "key": "A",
+     "text": "Các khung tin (Frames)."
+    },
+    {
+     "key": "B",
+     "text": "Tiêu chuẩn vật lý của phương tiện truyền dẫn (cáp, sóng điện từ)."
+    },
+    {
+     "key": "C",
+     "text": "Tiêu chuẩn vật lý ghép nối các phương tiện vật lý."
+    },
+    {
+     "key": "D",
+     "text": "Sơ đồ mã hóa (coding) tín hiệu."
+    },
+    {
+     "key": "E",
+     "text": "Segments - đoạn dữ liệu"
+    },
+    {
+     "key": "F",
+     "text": "Các Bit dữ liệu."
+    }
+   ],
+   "answer": [
+    "B",
+    "C",
+    "F"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      2
+     ],
+     "no": 13
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:014",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Đóng khung và tầng liên kết",
+   "type": "multiple",
+   "stem": "đánh dấu các phương tiện truyền dẫn (đánh dấu tất cả ô đúng):",
+   "options": [
+    {
+     "key": "A",
+     "text": "Khung tin (Frames)."
+    },
+    {
+     "key": "B",
+     "text": "Cáp quang."
+    },
+    {
+     "key": "C",
+     "text": "Vệ tinh."
+    },
+    {
+     "key": "D",
+     "text": "Sóng Microwave."
+    },
+    {
+     "key": "E",
+     "text": "Sóng radio."
+    },
+    {
+     "key": "F",
+     "text": "Tia hồng ngoại."
+    }
+   ],
+   "answer": [
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      2
+     ],
+     "no": 14
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:015",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Chuyển mạch LAN",
+   "type": "single",
+   "stem": "đánh dấu các câu đúng:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cáp xoắn đôi không bọc là STP (Shielded Twisted Pair Cable)."
+    },
+    {
+     "key": "B",
+     "text": "Cáp đồng trục là UTP (Unshielded Twisted Pair Cable)."
+    },
+    {
+     "key": "C",
+     "text": "Cáp quang đơn mode là Single-Mode Fiber Optic."
+    },
+    {
+     "key": "D",
+     "text": "Cáp quang đơn mode là Multi-Mode Fiber Optic."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      2
+     ],
+     "no": 15
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:016",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Đóng khung và tầng liên kết",
+   "type": "multiple",
+   "stem": "Tầng Data Link tìm ra host (máy tính) trên mạng cục bộ bằng điều gì:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Logical network address - địa chỉ lô-gich mạng"
+    },
+    {
+     "key": "B",
+     "text": "Port number - Mã số cổng"
+    },
+    {
+     "key": "C",
+     "text": "Hardware address - địa chỉ vật lý"
+    },
+    {
+     "key": "D",
+     "text": "Default Gateway - Cổng IP mặc định"
+    },
+    {
+     "key": "E",
+     "text": "IP address - địa chỉ IP"
+    }
+   ],
+   "answer": [
+    "C",
+    "E"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      2
+     ],
+     "no": 16
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:017",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Tổng quan tầng mạng",
+   "type": "single",
+   "stem": "Tầng Mạng tìm ra mạng trên liên mạng bằng điều gì:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Logical network address - địa chỉ lô-gich mạng"
+    },
+    {
+     "key": "B",
+     "text": "Port number - Mã số cổng"
+    },
+    {
+     "key": "C",
+     "text": "Hardware address - địa chỉ vật lý"
+    },
+    {
+     "key": "D",
+     "text": "Default Gateway - Cổng IP mặc định"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      2
+     ],
+     "no": 17
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:018",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "Tổng quan tầng giao vận",
+   "type": "single",
+   "stem": "Tầng Truyền vận (Transport) tìm ra host trên mạng bằng điều gì:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Logical network address - địa chỉ lô-gich mạng"
+    },
+    {
+     "key": "B",
+     "text": "Port number - Mã số cổng"
+    },
+    {
+     "key": "C",
+     "text": "Hardware address - địa chỉ vật lý"
+    },
+    {
+     "key": "D",
+     "text": "Default Gateway - Cổng IP mặc định"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      2
+     ],
+     "no": 18
+    }
+   ],
+   "note": "Trong nguồn có lượt tô thứ hai (màu cam) ở A, B.",
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:019",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Mạng LAN: Ethernet, không dây, WAN",
+   "type": "single",
+   "stem": "Tiêu chuẩn cho mạng Ethernet là gì:",
+   "options": [
+    {
+     "key": "A",
+     "text": "IEEE 802.5"
+    },
+    {
+     "key": "B",
+     "text": "IEEE 802.3"
+    },
+    {
+     "key": "C",
+     "text": "IEEE 802.11"
+    },
+    {
+     "key": "D",
+     "text": "IEEE 802.4"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      2
+     ],
+     "no": 19
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:020",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Khái niệm cơ bản",
+   "type": "single",
+   "stem": "địa chỉ vật lý (hardware address) gồm bao nhiêu bit",
+   "options": [
+    {
+     "key": "A",
+     "text": "6 bit"
+    },
+    {
+     "key": "B",
+     "text": "8 bit"
+    },
+    {
+     "key": "C",
+     "text": "16 bit"
+    },
+    {
+     "key": "D",
+     "text": "32 bit"
+    },
+    {
+     "key": "E",
+     "text": "48 bit"
+    }
+   ],
+   "answer": [
+    "E"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      2
+     ],
+     "no": 20
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:021",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Địa chỉ IP",
+   "type": "single",
+   "stem": "địa chỉ IP (logich address) gồm bao nhiêu bit",
+   "options": [
+    {
+     "key": "A",
+     "text": "6 bit"
+    },
+    {
+     "key": "B",
+     "text": "8 bit"
+    },
+    {
+     "key": "C",
+     "text": "16 bit"
+    },
+    {
+     "key": "D",
+     "text": "32 bit"
+    },
+    {
+     "key": "E",
+     "text": "48 bit"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      2
+     ],
+     "no": 21
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:022",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Khái niệm cơ bản",
+   "type": "single",
+   "stem": "đánh dấu câu đúng về Bit 0 (left-most) của địa chỉ vật lý (hardware address):",
+   "options": [
+    {
+     "key": "A",
+     "text": "Gán là 0 nếu là địa chỉ được quản lý trên toàn cầu (globally administered)."
+    },
+    {
+     "key": "B",
+     "text": "Gán là 1 nếu là địa chỉ được quản lý cục bộ (local administered)."
+    },
+    {
+     "key": "C",
+     "text": "Gán là 1 nếu là địa chỉ đơn (individual)."
+    },
+    {
+     "key": "D",
+     "text": "Gán là 0 nếu là địa chỉ đơn (individual)."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      2
+     ],
+     "no": 22
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:023",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "Tổng quan tầng giao vận",
+   "type": "multiple",
+   "stem": "Các giao thức nào cho tầng Transport của OSI (chọn tất cả các phương án đúng)",
+   "options": [
+    {
+     "key": "A",
+     "text": "IP"
+    },
+    {
+     "key": "B",
+     "text": "TCP"
+    },
+    {
+     "key": "C",
+     "text": "UDP"
+    },
+    {
+     "key": "D",
+     "text": "FTP"
+    },
+    {
+     "key": "E",
+     "text": "DNS"
+    }
+   ],
+   "answer": [
+    "B",
+    "C"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      2
+     ],
+     "no": 23
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:024",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Kiến trúc phân tầng",
+   "type": "multiple",
+   "stem": "Các giao thức nào cho tầng Network của OSI (chọn tất cả các phương án đúng):",
+   "options": [
+    {
+     "key": "A",
+     "text": "IP"
+    },
+    {
+     "key": "B",
+     "text": "TCP"
+    },
+    {
+     "key": "C",
+     "text": "UDP"
+    },
+    {
+     "key": "D",
+     "text": "FTP"
+    },
+    {
+     "key": "E",
+     "text": "ICMP"
+    }
+   ],
+   "answer": [
+    "A",
+    "B"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      2
+     ],
+     "no": 24
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:025",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "Tổng quan tầng giao vận",
+   "type": "single",
+   "stem": "Tầng Transport ngừng nhận các gói dữ liệu vào buffer đã bị đầy bằng:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Phân đoạn (Segmentation)."
+    },
+    {
+     "key": "B",
+     "text": "Gửi các gói tin (Packets)."
+    },
+    {
+     "key": "C",
+     "text": "Gửi các thông báo đã nhận tin (Acknowledgements)."
+    },
+    {
+     "key": "D",
+     "text": "Quản lý dòng dữ liệu (Flow Control)."
+    },
+    {
+     "key": "E",
+     "text": "Gửi các gói tin BPDUs"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      2
+     ],
+     "no": 25
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:026",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "TCP",
+   "type": "multiple",
+   "stem": "Các giao thức nào là connection-oriented (chọn tất cả các phương án đúng)",
+   "options": [
+    {
+     "key": "A",
+     "text": "IP"
+    },
+    {
+     "key": "B",
+     "text": "TCP"
+    },
+    {
+     "key": "C",
+     "text": "UDP"
+    }
+   ],
+   "answer": [
+    "A",
+    "B"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      2
+     ],
+     "no": 26
+    }
+   ],
+   "note": "Trong nguồn có lượt tô thứ hai (màu cam) ở B.",
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:027",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "TCP",
+   "type": "multiple",
+   "stem": "Các giao thức nào là connectionless (chọn tất cả các phương án đúng):",
+   "options": [
+    {
+     "key": "A",
+     "text": "IP."
+    },
+    {
+     "key": "B",
+     "text": "TCP."
+    },
+    {
+     "key": "C",
+     "text": "UDP."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      2
+     ],
+     "no": 27
+    }
+   ],
+   "note": "Trong nguồn có lượt tô thứ hai (màu cam) ở A.",
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:028",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Mạng LAN: Ethernet, không dây, WAN",
+   "type": "single",
+   "stem": "Phương tiện vật lý nào cho tỷ lệ lỗi ít nhất khi truyền thông tin:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cáp đồng trục"
+    },
+    {
+     "key": "B",
+     "text": "Cáp xoắn đôi UTP"
+    },
+    {
+     "key": "C",
+     "text": "Cáp quang"
+    },
+    {
+     "key": "D",
+     "text": "Truyền dẫn không dây (Wireless, Microwave)."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      3
+     ],
+     "no": 28
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:029",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Mạng LAN: Ethernet, không dây, WAN",
+   "type": "single",
+   "stem": "Phương tiện vật lý nào cho khoảng cách xa nhất đối với mạng Ethernet:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cáp đồng trục."
+    },
+    {
+     "key": "B",
+     "text": "Cáp xoắn đôi UTP."
+    },
+    {
+     "key": "C",
+     "text": "Cáp quang đa mode (Multi-Mode)."
+    },
+    {
+     "key": "D",
+     "text": "Cáp quang đơn mode (Single-Mode)."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      3
+     ],
+     "no": 29
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:030",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Đóng khung và tầng liên kết",
+   "type": "multiple",
+   "stem": "đánh dấu tất cả các cách thức nhận biết khung tin tại tầng liên kết dữ liệu (DataLink):",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chèn độ dài"
+    },
+    {
+     "key": "B",
+     "text": "Cửa sổ trượt (Sliding Window)"
+    },
+    {
+     "key": "C",
+     "text": "Chèn bit (Bit Stuffing)"
+    },
+    {
+     "key": "D",
+     "text": "đặt cờ và chèn byte"
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      3
+     ],
+     "no": 30
+    }
+   ],
+   "note": "Trong nguồn có lượt tô thứ hai (màu cam) ở C.",
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:031",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Phát hiện và sửa lỗi",
+   "type": "multiple",
+   "stem": "đánh dấu tất cả các cách thức phát hiện lỗi (Error Detecting) tại tầng liên kết dữ liệu (DataLink):",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thuật toán Hamming."
+    },
+    {
+     "key": "B",
+     "text": "Dùng cửa sổ trượt (Sliding Window)."
+    },
+    {
+     "key": "C",
+     "text": "Chèn bit (Bit Stuffing)."
+    },
+    {
+     "key": "D",
+     "text": "Sử dụng thuật toán CRC (Cyclic Redundancy Check) với đa thức sinh (polynomial generation)."
+    }
+   ],
+   "answer": [
+    "A",
+    "D"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      3
+     ],
+     "no": 31
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:032",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Kiểm soát luồng và lỗi ARQ",
+   "type": "multiple",
+   "stem": "đánh dấu tất cả các câu đúng về cách thức quản lý dòng dữ liệu (Flow Control)",
+   "options": [
+    {
+     "key": "A",
+     "text": "Kỹ thuật gửi theo ống (pipelining): gửi từng khung, và chờ thông tin báo nhận rồi gửi tiếp (khung tin Ack)"
+    },
+    {
+     "key": "B",
+     "text": "Go-Back N: khi có lỗi thì bỏ qua các khung cho đến hết hạn (time-out), sau đó gửi lại đủ N khung từ khung có lỗi."
+    },
+    {
+     "key": "C",
+     "text": "Dừng và chờ (Stop and Wait): gửi các khung đầy buffer và sau đó truyền đi một lần"
+    },
+    {
+     "key": "D",
+     "text": "Gửi lại có chọn lựa (Selective Repeat): khung hỏng bị bỏ đi, khung tốt cho vào buffer. Khi time-out chỉ gửi lại các khung không có ACK."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      3
+     ],
+     "no": 32
+    }
+   ],
+   "note": "Trong nguồn có lượt tô thứ hai (màu cam) ở B, D.",
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:033",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Điều khiển truy nhập đường truyền",
+   "type": "single",
+   "stem": "CD (Collision Detect) trong mô hình CSMA/CD có nghĩa là gì:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nghe ngóng đường truyền - luôn kiểm tra tình trạng kênh mang (tín hiệu) có bận hay không."
+    },
+    {
+     "key": "B",
+     "text": "Phát hiện tranh chấp đường truyền."
+    },
+    {
+     "key": "C",
+     "text": "đa truy nhập - nhiều thiết bị/người dùng có thể gửi/nhận tín hiệu trên đường truyền."
+    },
+    {
+     "key": "D",
+     "text": "Gửi nhận đồng thời hai chiều trên một kênh vật lý."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      3
+     ],
+     "no": 33
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:034",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Điều khiển truy nhập đường truyền",
+   "type": "single",
+   "stem": "CS (Carrier Sense) trong mô hình CSMA/CD có nghĩa là gì:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nghe ngóng đường truyền - luôn kiểm tra tình trạng kênh mang (tín hiệu) có bận hay không."
+    },
+    {
+     "key": "B",
+     "text": "Phát hiện tranh chấp đường truyền."
+    },
+    {
+     "key": "C",
+     "text": "đa truy nhập - nhiều thiết bị/người dùng có thể gửi/nhận tín hiệu trên đường truyền."
+    },
+    {
+     "key": "D",
+     "text": "Gửi nhận đồng thời hai chiều trên một kênh vật lý."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      3
+     ],
+     "no": 34
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:035",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Điều khiển truy nhập đường truyền",
+   "type": "single",
+   "stem": "MA (Multiple Access) trong mô hình CSMA/CD có nghĩa là gì:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nghe ngóng đường truyền - luôn kiểm tra tình trạng kênh mang (tín hiệu) có bận hay không."
+    },
+    {
+     "key": "B",
+     "text": "Phát hiện tranh chấp đường truyền."
+    },
+    {
+     "key": "C",
+     "text": "đa truy nhập - nhiều thiết bị/người dùng có thể gửi/nhận tín hiệu trên đường truyền."
+    },
+    {
+     "key": "D",
+     "text": "Gửi nhận đồng thời hai chiều trên một kênh vật lý."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      3
+     ],
+     "no": 35
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:036",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Mạng LAN: Ethernet, không dây, WAN",
+   "type": "single",
+   "stem": "đánh dấu các câu đúng về cách Ethernet quản lý việc sử dụng kênh truyền vật lý:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Phân chia kênh theo thời gian."
+    },
+    {
+     "key": "B",
+     "text": "Phát hiện tranh chấp đường truyền, khi có tranh chấp thì hoãn gửi, sẽ gửi lại sau một khoảng thời gian ngẫu nhiên."
+    },
+    {
+     "key": "C",
+     "text": "Phân chia theo tần số."
+    },
+    {
+     "key": "D",
+     "text": "Phát hiện tranh chấp đường truyền, khi có tranh chấp thì hoãn gửi, sẽ gửi lại sau một khoảng thời gian xác định."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      3
+     ],
+     "no": 36
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:037",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Điều khiển truy nhập đường truyền",
+   "type": "single",
+   "stem": "BaseBand là (đánh dấu các câu đúng):",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nhiều thông tin truyền đồng thời trên một kênh truyền vật lý."
+    },
+    {
+     "key": "B",
+     "text": "Phát hiện tranh chấp đường truyền, khi có tranh chấp thì hoãn gửi, sẽ gửi lại sau một khoảng thời gian ngẫu nhiên."
+    },
+    {
+     "key": "C",
+     "text": "Thông tin truyền chiếm toàn bộ kênh truyền vật lý."
+    },
+    {
+     "key": "D",
+     "text": "Gửi nhận đồng thời hai chiều trên một kênh vật lý."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      3
+     ],
+     "no": 37
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:038",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Mạng LAN: Ethernet, không dây, WAN",
+   "type": "multiple",
+   "stem": "Ethernet là chuẩn mạng dựa trên phương thức truyền thông tin nào (đánh dấu các câu đúng):",
+   "options": [
+    {
+     "key": "A",
+     "text": "BroadBand - Nhiều thông tin truyền đồng thời trên một kênh truyền vật lý."
+    },
+    {
+     "key": "B",
+     "text": "CSMA/CD - Phát hiện tranh chấp đường truyền, khi có tranh chấp thì hoãn gửi, sẽ gửi lại sau một khoảng thời gian ngẫu nhiên."
+    },
+    {
+     "key": "C",
+     "text": "Base-Band - Thông tin truyền chiếm toàn bộ kênh truyền vật lý."
+    },
+    {
+     "key": "D",
+     "text": "Full-Duplex - Gửi nhận đồng thời hai chiều trên một kênh vật lý."
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "D"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      3
+     ],
+     "no": 38
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:039",
+   "subject": "computer-networks",
+   "chapter": 2,
+   "topic": "Môi trường truyền",
+   "type": "multiple",
+   "stem": "đánh dấu tất cả các câu đúng:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chế độ half-duplex là gửi nhận đồng thời hai chiều trên một kênh vật lý."
+    },
+    {
+     "key": "B",
+     "text": "Chế độ full-duplex là gửi và nhận đồng thời trên cùng một kênh truyền."
+    },
+    {
+     "key": "C",
+     "text": "Chế độ half-duplex cho phép gửi hoặc nhận theo chiều này hoặc chiều kia trong một thời điểm."
+    },
+    {
+     "key": "D",
+     "text": "Mọi loại cáp mạng đều cho phép chế độ full-duplex."
+    }
+   ],
+   "answer": [
+    "B",
+    "C"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      3
+     ],
+     "no": 39
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:040",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Định tuyến",
+   "type": "multiple",
+   "stem": "đánh dấu tất cả các câu đúng về thiết bị mạng:",
+   "options": [
+    {
+     "key": "A",
+     "text": "DTE (Data Terminal Equipment) là thiết bị đầu cuối như máy tính, NIC, Máy in."
+    },
+    {
+     "key": "B",
+     "text": "DTE là thiết bị trung gian như switch, router."
+    },
+    {
+     "key": "C",
+     "text": "DCE (Data Communication Equipment) là thiết bị trung gian như switch, router."
+    },
+    {
+     "key": "D",
+     "text": "DCE là thiết bị đầu cuối của mạng như máy tính, NIC, máy in."
+    }
+   ],
+   "answer": [
+    "A",
+    "C"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      4
+     ],
+     "no": 40
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:041",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Tổng quan tầng mạng",
+   "type": "multiple",
+   "stem": "đánh dấu tất cả các câu đúng:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tầng con MAC (Media Access Control sublayer) được quy định bởi chuẩn IEEE 802.2."
+    },
+    {
+     "key": "B",
+     "text": "Tầng con LLC (Logical Link Control sublayer) được quy định bởi chuẩn IEEE 802.3."
+    },
+    {
+     "key": "C",
+     "text": "LLC cung cấp giao diện và chuẩn bị dữ liệu cho tầng mạng."
+    },
+    {
+     "key": "D",
+     "text": "LLC nằm ngay trên tầng vật lý."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      4
+     ],
+     "no": 41
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:042",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Mạng LAN: Ethernet, không dây, WAN",
+   "type": "multiple",
+   "stem": "Khung tin Ethernet IEEE 802.3 bao gồm các trường sau đây (đánh dấu tất cả các câu đúng):",
+   "options": [
+    {
+     "key": "A",
+     "text": "Preamble."
+    },
+    {
+     "key": "B",
+     "text": "địa chỉ vật lý của máy nhận (đích)."
+    },
+    {
+     "key": "C",
+     "text": "Số thứ tự khung tin."
+    },
+    {
+     "key": "D",
+     "text": "địa chỉ vật lý của máy gửi (nguồn)."
+    },
+    {
+     "key": "E",
+     "text": "Số thứ tự khung tin phản hồi (ACK)."
+    },
+    {
+     "key": "F",
+     "text": "độ dài hoặc kiểu khung tin."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      4
+     ],
+     "no": 42
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:043",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Mạng LAN: Ethernet, không dây, WAN",
+   "type": "multiple",
+   "stem": "đánh dấu các câu đúng dưới đây về các loại cáp mạng cho mạng Ethernet:",
+   "options": [
+    {
+     "key": "A",
+     "text": "10Base-T dùng cáp xoắn đôi có độ dài một đoạn cáp mạng lớn nhất là 100 mét, Ethernet 10Mb/s."
+    },
+    {
+     "key": "B",
+     "text": "10Base-2 dùng cáp đồng trục có độ dài một đoạn cáp mạng lớn nhất là 500 mét, Ethernet 10Mb/s"
+    },
+    {
+     "key": "C",
+     "text": "100Base-TX dùng cáp xoắn đôi có độ dài một đoạn cáp mạng lớn nhất là 100 mét, Fast Ethernet 100Mb/s."
+    },
+    {
+     "key": "D",
+     "text": "100Base-FX dùng cáp quang có độ dài một đoạn cáp mạng lớn nhất là 2000 mét, Fast Ethernet 100Mb/s."
+    }
+   ],
+   "answer": [
+    "A",
+    "C"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      4
+     ],
+     "no": 43
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:044",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Mạng LAN: Ethernet, không dây, WAN",
+   "type": "multiple",
+   "stem": "đánh dấu các câu đúng dưới đây về các chuẩn cáp mạng cho mạng Ethernet:",
+   "options": [
+    {
+     "key": "A",
+     "text": "1000Base-T dùng cáp xoắn đôi có độ dài một đoạn cáp mạng lớn nhất là 100 mét, Giga Ethernet 1000Mb/s."
+    },
+    {
+     "key": "B",
+     "text": "10Base-2 dùng cáp đồng trục có độ dài một đoạn cáp mạng lớn nhất là 500 mét, Ethernet 10Mb/s"
+    },
+    {
+     "key": "C",
+     "text": "100Base-TX dùng cáp xoắn đôi có độ dài một đoạn cáp mạng lớn nhất là 100 mét, Fast Ethernet 100Mb/s."
+    },
+    {
+     "key": "D",
+     "text": "1000Base-SX dùng cáp quang có độ dài một đoạn cáp mạng lớn nhất là 550 mét, Giga Ethernet 1000Mb/s."
+    }
+   ],
+   "answer": [
+    "A",
+    "C",
+    "D"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      4
+     ],
+     "no": 44
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:045",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Điều khiển truy nhập đường truyền",
+   "type": "multiple",
+   "stem": "Lớp MAC (Media Access Control) của CSMA/CD xử lý tranh chấp (collision) bằng các cách nào (đánh dấu tất cả các cách đúng):",
+   "options": [
+    {
+     "key": "A",
+     "text": "Gửi lại khung tin."
+    },
+    {
+     "key": "B",
+     "text": "Thêm các bit vào khung tin (Jam Bit)."
+    },
+    {
+     "key": "C",
+     "text": "Hoãn gửi theo thuật toán Back-Off."
+    },
+    {
+     "key": "D",
+     "text": "Kiểm tra lỗi CRC."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      4
+     ],
+     "no": 45
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:046",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Mạng LAN: Ethernet, không dây, WAN",
+   "type": "single",
+   "stem": "đánh dấu các câu đúng dưới đây về các chế độ mã hóa (coding) chuẩn Ethernet:",
+   "options": [
+    {
+     "key": "A",
+     "text": "10Base-T dùng sơ đồ Manchester."
+    },
+    {
+     "key": "B",
+     "text": "100Base-TX dùng sơ đồ 4B/5B."
+    },
+    {
+     "key": "C",
+     "text": "100Base-T4 dùng sơ đồ 8B/6T."
+    },
+    {
+     "key": "D",
+     "text": "1000Base-X dùng sơ đồ 8B/10B."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      4
+     ],
+     "no": 46
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:047",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Mạng LAN: Ethernet, không dây, WAN",
+   "type": "single",
+   "stem": "Tiêu chuẩn Gigabit Ethernet 1000Base-TX sử dụng cách thức nào để đạt tốc độ 1000Mb/s:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Dùng 04 cặp dây xoắn với xung nhịp là 25MHz."
+    },
+    {
+     "key": "B",
+     "text": "Dùng 02 cặp dây xoắn với xung nhịp là 100MHz."
+    },
+    {
+     "key": "C",
+     "text": "Dùng 01 cặp dây xoắn với xung nhịp là 1GHz."
+    },
+    {
+     "key": "D",
+     "text": "Dùng 04 cặp dây xoắn với xung nhịp là 125MHz."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      4
+     ],
+     "no": 47
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:048",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Mạng LAN: Ethernet, không dây, WAN",
+   "type": "single",
+   "stem": "Tiêu chuẩn Fast Ethernet 100Base-TX sử dụng cách thức nào để đạt tốc độ 100Mb/s:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Dùng 04 cặp dây xoắn với xung nhịp là 25MHz."
+    },
+    {
+     "key": "B",
+     "text": "Dùng 02 cặp dây xoắn với xung nhịp là 100MHz."
+    },
+    {
+     "key": "C",
+     "text": "Dùng 01 cặp dây xoắn với xung nhịp là 1GHz."
+    },
+    {
+     "key": "D",
+     "text": "Dùng 02 cặp dây xoắn với xung nhịp là 125MHz."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      4
+     ],
+     "no": 48
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:049",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Đóng khung và tầng liên kết",
+   "type": "multiple",
+   "stem": "đánh dấu tất cả các câu đúng về các kỹ thuật Carrier Extension và Frame Bursting:",
+   "options": [
+    {
+     "key": "A",
+     "text": "được áp dụng cho Fast Ethernet."
+    },
+    {
+     "key": "B",
+     "text": "được áp dụng cho Gigabit Ethernet."
+    },
+    {
+     "key": "C",
+     "text": "Áp dụng để đảm bảo phát hiện ra tranh chấp trong chế độ Half-Duplex và giữ khoảng cách lớn nhất cho một đoạn cáp là 200-250 (m)."
+    },
+    {
+     "key": "D",
+     "text": "đảm bảo tốc độ Gigabit/s và độ dài một đoạn cáp có tranh chấp là 25 (m)."
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      4
+     ],
+     "no": 49
+    }
+   ],
+   "note": "Trong nguồn có lượt tô thứ hai (màu cam) ở B.",
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:050",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Định tuyến",
+   "type": "multiple",
+   "stem": "đánh dấu các câu đúng dưới đây về các thiết bị mạng:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Repeater/Hub hoạt động tại tầng vật lý."
+    },
+    {
+     "key": "B",
+     "text": "Thiết bị định tuyến (Router) hoạt động tại tầng vật lý và tầng liên kết dữ liệu."
+    },
+    {
+     "key": "C",
+     "text": "Thiết bị cầu nối (Bridge) hoạt động tại tầng liên kết dữ liệu."
+    },
+    {
+     "key": "D",
+     "text": "Thiết bị Switch (LAN) hoạt động tại tầng vật lý."
+    }
+   ],
+   "answer": [
+    "A",
+    "C"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      4
+     ],
+     "no": 50
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:051",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Chuyển mạch LAN",
+   "type": "multiple",
+   "stem": "đánh dấu các câu đúng dưới đây về các thiết bị Hub:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hub hoạt động tại tầng mạng (network)."
+    },
+    {
+     "key": "B",
+     "text": "Hub về cơ bản là Repeater có nhiều cổng."
+    },
+    {
+     "key": "C",
+     "text": "Hub là bộ tập trung mạng không làm giảm tranh chấp (collision) trên mạng."
+    }
+   ],
+   "answer": [
+    "B",
+    "C"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      4
+     ],
+     "no": 51
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:052",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Chuyển mạch LAN",
+   "type": "multiple",
+   "stem": "đánh dấu các câu đúng dưới đây về các thiết bị Switch:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Switch hoạt động tại tầng mạng (network)."
+    },
+    {
+     "key": "B",
+     "text": "Switch về cơ bản là Bridge có nhiều cổng."
+    },
+    {
+     "key": "C",
+     "text": "Switch là bộ tập trung mạng làm giảm tranh chấp (collision) trên mạng bằng cách chia mạng ra các vùng xung đột (collision domain khác nhau)."
+    },
+    {
+     "key": "D",
+     "text": "Switch thực hiện chức năng định tuyến (routing) trên mạng."
+    }
+   ],
+   "answer": [
+    "B",
+    "C"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      4
+     ],
+     "no": 52
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:053",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Định tuyến",
+   "type": "multiple",
+   "stem": "đánh dấu các câu đúng dưới đây về các thiết bị mạng:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Repeater/Hub phân chia mạng máy tính ra các vùng xung đột (collision domain) khác nhau."
+    },
+    {
+     "key": "B",
+     "text": "Thiết bị định tuyến (Router) phân chia mạng máy tính ra các vùng quảng bá (broadcast domain) khác nhau."
+    },
+    {
+     "key": "C",
+     "text": "Các thiết bị cầu nối (Bridge) tạo ra mạng máy tính có một vùng quảng bá, nhiều vùng xung đột."
+    },
+    {
+     "key": "D",
+     "text": "Thiết bị Switch (LAN) tạo ra mạng máy tính có một vùng xung đột, nhiều vùng quảng bá."
+    }
+   ],
+   "answer": [
+    "B",
+    "D"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      5
+     ],
+     "no": 53
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:054",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Định tuyến",
+   "type": "multiple",
+   "stem": "đánh dấu các câu đúng dưới đây về các thiết bị mạng:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Repeater có chức năng kéo dài độ dài cáp mạng."
+    },
+    {
+     "key": "B",
+     "text": "Thiết bị định tuyến (Router) có chức năng định tuyến (routing)."
+    },
+    {
+     "key": "C",
+     "text": "Thiết bị cầu nối (Bridge) hoạt động tại tầng mạng."
+    },
+    {
+     "key": "D",
+     "text": "Thiết bị Switch (LAN) hoạt động tại tầng vật lý."
+    }
+   ],
+   "answer": [
+    "A",
+    "B"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      5
+     ],
+     "no": 54
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:055",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Chuyển mạch LAN",
+   "type": "single",
+   "stem": "Thiết bị cầu nối (Bridge) sử dụng các phương thức sau để xử lý khung tin:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lưu toàn bộ khung tin vào bộ đệm, kiểm tra lỗi (CRC), lọc gói tin và chuyển khung đi (cơ chế Store- Filter-Forward)."
+    },
+    {
+     "key": "B",
+     "text": "Chỉ lưu phần header của khung tin vào bộ đệm, kiểm tra CRC phần header, chuyển khung tin."
+    },
+    {
+     "key": "C",
+     "text": "Chỉ lưu phần header của khung tin vào bộ đệm, kiểm tra địa chỉ đích, chuyển khung tin (Cut-Through)."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      5
+     ],
+     "no": 55
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:056",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Chuyển mạch LAN",
+   "type": "single",
+   "stem": "Nêu ba chức năng của Switch tại tầng liên kết dữ liệu:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Học các địa chỉ (Address Learning)."
+    },
+    {
+     "key": "B",
+     "text": "định tuyến (Routing)."
+    },
+    {
+     "key": "C",
+     "text": "Truyền và lọc (Forwarding và Filtering)."
+    },
+    {
+     "key": "D",
+     "text": "Tạo ra các vòng lặp mạng (network loops)."
+    },
+    {
+     "key": "E",
+     "text": "Tránh các vòng lặp (Loop avoidance)."
+    },
+    {
+     "key": "F",
+     "text": "định địa chỉ IP."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      5
+     ],
+     "no": 56
+    }
+   ],
+   "note": "Trong nguồn có lượt tô thứ hai (màu cam) ở A, C, E.",
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:057",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Định tuyến",
+   "type": "multiple",
+   "stem": "Nêu ba chức năng của Router tại tầng mạng:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Học các địa chỉ (Address Learning)."
+    },
+    {
+     "key": "B",
+     "text": "định tuyến (Routing)."
+    },
+    {
+     "key": "C",
+     "text": "Truyền và lọc (Forwarding và Filtering)."
+    },
+    {
+     "key": "D",
+     "text": "Tạo ra các vòng lặp mạng (network loops)."
+    },
+    {
+     "key": "E",
+     "text": "Tránh các vòng lặp (Loop avoidance)."
+    },
+    {
+     "key": "F",
+     "text": "định địa chỉ IP."
+    }
+   ],
+   "answer": [
+    "A",
+    "B"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      5
+     ],
+     "no": 57
+    }
+   ],
+   "note": "Trong nguồn có lượt tô thứ hai (màu cam) ở A, B, F.",
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:058",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Chuyển mạch LAN",
+   "type": "single",
+   "stem": "đánh dấu các hoạt động của chế độ cầu nối trong suốt (Transparent Bridging):",
+   "options": [
+    {
+     "key": "A",
+     "text": "Học các địa chỉ (Address Learning)."
+    },
+    {
+     "key": "B",
+     "text": "Tràn (Flooding)."
+    },
+    {
+     "key": "C",
+     "text": "Truyền (Forwarding)."
+    },
+    {
+     "key": "D",
+     "text": "định tuyến (Routing)."
+    },
+    {
+     "key": "E",
+     "text": "Lọc (Filtering)."
+    },
+    {
+     "key": "F",
+     "text": "định địa chỉ IP."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      5
+     ],
+     "no": 58
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:059",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Chuyển mạch LAN",
+   "type": "multiple",
+   "stem": "Thuật toán STA là (đánh dấu tất cả các câu đúng):",
+   "options": [
+    {
+     "key": "A",
+     "text": "Shrinking Tree Algorithm."
+    },
+    {
+     "key": "B",
+     "text": "Spanning Tree Algorithm."
+    },
+    {
+     "key": "C",
+     "text": "Thuật toán tránh vòng lặp trong mạng các thiết bị Switch và Bridge."
+    },
+    {
+     "key": "D",
+     "text": "Thiết lập từ đồ thị mạng ra đồ thị hình cây chứa tất cả các đỉnh để tránh vòng lặp."
+    },
+    {
+     "key": "E",
+     "text": "Tìm đường ngắn nhất trên đồ thị mạng."
+    }
+   ],
+   "answer": [
+    "A",
+    "D"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      5
+     ],
+     "no": 59
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:060",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Chuyển mạch LAN",
+   "type": "multiple",
+   "stem": "Giao thức STP là (đánh dấu tất cả các câu đúng):",
+   "options": [
+    {
+     "key": "A",
+     "text": "Shrinking Tree Protocol."
+    },
+    {
+     "key": "B",
+     "text": "Spanning Tree Protocol."
+    },
+    {
+     "key": "C",
+     "text": "Giao thức tránh vòng lặp trong mạng dựa trên thuật toán STA."
+    },
+    {
+     "key": "D",
+     "text": "IEEE 802.1D."
+    },
+    {
+     "key": "E",
+     "text": "Giao thức định tuyến dựa trên thuật toán tìm đường ngắn nhất trên đồ thị mạng."
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      5
+     ],
+     "no": 60
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:061",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Định tuyến",
+   "type": "multiple",
+   "stem": "đánh dấu tất cả các câu đúng:",
+   "options": [
+    {
+     "key": "A",
+     "text": "STA xác định khoảng cách từ các cầu nối tới gốc bằng cách quảng bá các thông tin BPDU (Bridge Protocol Data Unit)."
+    },
+    {
+     "key": "B",
+     "text": "STA xác định lộ trình tối ưu tới gốc (root bridge) theo tổng giá trị các cổng trên lộ trình."
+    },
+    {
+     "key": "C",
+     "text": "STA xác định lộ trình tối ưu tới gốc (root bridge) theo thuật toán đường ngắn nhất (Djisktra)."
+    },
+    {
+     "key": "D",
+     "text": "STP liên tục cập nhật các bảng các thông tin BPDU."
+    },
+    {
+     "key": "E",
+     "text": "STP là giao thức định tuyến dựa trên thuật toán tìm đường ngắn nhất trên đồ thị mạng."
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      5
+     ],
+     "no": 61
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:062",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Chuyển mạch LAN",
+   "type": "single",
+   "stem": "Mạng VLAN là (đánh dấu hai câu đúng):",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mạng LAN ảo, xác định theo sơ đồ lo-gích, không theo vị trí mạng vật lý."
+    },
+    {
+     "key": "B",
+     "text": "Mạng dùng riêng ảo xác định trên mạng công cộng (public network)."
+    },
+    {
+     "key": "C",
+     "text": "Mạng cục bộ trong một tòa nhà."
+    },
+    {
+     "key": "D",
+     "text": "Mạng diện rộng liên kết các mạng LAN trong khu vực rộng."
+    },
+    {
+     "key": "E",
+     "text": "IEEE 802.1Q"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      5
+     ],
+     "no": 62
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:063",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Tổng quan tầng mạng",
+   "type": "multiple",
+   "stem": "đánh dấu tất cả các chức năng của tầng mạng:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Phân, đóng gói các gói tin."
+    },
+    {
+     "key": "B",
+     "text": "định địa chỉ lô gích của mạng (Network Addressing)."
+    },
+    {
+     "key": "C",
+     "text": "định địa chỉ vật lý của thiết bị mạng (Hardware Addressing)."
+    },
+    {
+     "key": "D",
+     "text": "định tuyến (Routing)."
+    },
+    {
+     "key": "E",
+     "text": "Quản lý tắc nghẽn."
+    },
+    {
+     "key": "F",
+     "text": "Quản lý chất lượng dịch vụ."
+    },
+    {
+     "key": "G",
+     "text": "Truyền gói tin đến thiết bị mạng theo địa chỉ vật lý."
+    }
+   ],
+   "answer": [
+    "C",
+    "D",
+    "E"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      5
+     ],
+     "no": 63
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:064",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Định tuyến",
+   "type": "multiple",
+   "stem": "đánh dấu tất cả các câu đúng về định tuyến trong mạng gói (packet-switching network):",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mỗi router có một bảng định tuyến gồm các thông tin router đích và router kế tiếp."
+    },
+    {
+     "key": "B",
+     "text": "Gói tin được chuyển theo một mạch ảo (virtual circuit) định sẵn trước khi truyền dữ liệu."
+    },
+    {
+     "key": "C",
+     "text": "Gói tin có thể được định tuyến theo các lộ trình khác nhau tới router đích theo từng chặng."
+    },
+    {
+     "key": "D",
+     "text": "Mỗi gói tin chỉ phải chứa một số hiệu VC (virtual circuit)."
+    }
+   ],
+   "answer": [
+    "A",
+    "C"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      5
+     ],
+     "no": 64
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:065",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Định tuyến",
+   "type": "multiple",
+   "stem": "Thuật toán định tuyến theo đường ngắn nhất (đánh dấu tất cả các câu đúng):",
+   "options": [
+    {
+     "key": "A",
+     "text": "Là Shortest Path Routing."
+    },
+    {
+     "key": "B",
+     "text": "Là Open Shortest Path First."
+    },
+    {
+     "key": "C",
+     "text": "điền cặp số (khoảng cách ngắn nhất từ đỉnh gốc, đỉnh vừa đi qua) cho tất cả các đỉnh cho tới đỉnh đích."
+    },
+    {
+     "key": "D",
+     "text": "Là thuật toán của giao thức RIP."
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      6
+     ],
+     "no": 65
+    }
+   ],
+   "note": "Trong nguồn có lượt tô thứ hai (màu cam) ở A, B, C.",
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:066",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Định tuyến",
+   "type": "multiple",
+   "stem": "đánh dấu tất cả các câu đúng về thuật toán định tuyến theo vec-tơ khoảng cách:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Là Distance Vector Routing."
+    },
+    {
+     "key": "B",
+     "text": "Là Shortest Path Routing."
+    },
+    {
+     "key": "C",
+     "text": "Xác định khoảng cách tối ưu giữa các router, trao đổi và lưu vào bảng routing table."
+    },
+    {
+     "key": "D",
+     "text": "Là thuật toán của giao thức RIP."
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      6
+     ],
+     "no": 66
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:067",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Định tuyến",
+   "type": "multiple",
+   "stem": "đánh dấu tất cả các câu đúng về thuật toán định tuyến theo trạng thái kết nối:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Là Distance Vector Routing."
+    },
+    {
+     "key": "B",
+     "text": "Là Link-State Routing."
+    },
+    {
+     "key": "C",
+     "text": "Là thuật toán của giao thức OSPF."
+    },
+    {
+     "key": "D",
+     "text": "Là thuật toán của giao thức RIP."
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      6
+     ],
+     "no": 67
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:068",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Định tuyến",
+   "type": "multiple",
+   "stem": "đánh dấu tất cả các câu đúng về các bước của thuật toán định tuyến theo trạng thái kết nối:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tìm các router lân cận, học địa chỉ mạng."
+    },
+    {
+     "key": "B",
+     "text": "Xác định Metric (delay, cost) tới các router lân cận."
+    },
+    {
+     "key": "C",
+     "text": "Quảng bá thông tin RIP tới các router lân cận."
+    },
+    {
+     "key": "D",
+     "text": "Tìm đường đi ngắn nhất trên mạng theo thuật toán đường ngắn nhất (Djisktra)."
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      6
+     ],
+     "no": 68
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:069",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Định tuyến",
+   "type": "single",
+   "stem": "đánh dấu các câu đúng về các giao thức định tuyến RIP và OSPF:",
+   "options": [
+    {
+     "key": "A",
+     "text": "RIP sử dụng thuật toán liên kết trạng thái (Link State), cho phép các host và các router trao đổi thông tin để tìm ra đường đi (định tuyến) cho các gói tin IP."
+    },
+    {
+     "key": "B",
+     "text": "RIP quảng bá các gói tin RIP trong mạng để trao đổi thông tin mạng giữa các router."
+    },
+    {
+     "key": "C",
+     "text": "OSPF sử dụng thuật toán distance vector (Bellman- Ford)."
+    },
+    {
+     "key": "D",
+     "text": "OSPF sử dụng gói tin LSA (Link State Advertisement) để trao đổi thông tin định tuyến giữa các thiết bị mạng."
+    },
+    {
+     "key": "E",
+     "text": "OSPF hỗ trợ phân hệ về định tuyến (Routing Hierarchy) chia ra các hệ thống tự trị (AS- Autonomous System), vùng (Area)."
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      6
+     ],
+     "no": 69
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:070",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Định tuyến",
+   "type": "multiple",
+   "stem": "Bảng tìm kiếm (lookup table) của giao thức RIP gồm các thông tin nào (đánh dấu tất cả các câu đúng):",
+   "options": [
+    {
+     "key": "A",
+     "text": "địa chỉ IP của router nguồn."
+    },
+    {
+     "key": "B",
+     "text": "Metric tới các router đích."
+    },
+    {
+     "key": "C",
+     "text": "địa chỉ IP của router đích."
+    },
+    {
+     "key": "D",
+     "text": "địa chỉ IP của router vừa đi qua."
+    },
+    {
+     "key": "E",
+     "text": "địa chỉ IP của router kế tiếp (next hop) để tới đích."
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      6
+     ],
+     "no": 70
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:071",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Định tuyến",
+   "type": "single",
+   "stem": "đánh dấu các câu đúng về các giao thức OSPF:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Giao thức Exchange dùng để xác định router lân cận, kiểm tra kết nối."
+    },
+    {
+     "key": "B",
+     "text": "Giao thức Exchange dùng để thiết lập quá trình đồng bộ dữ liệu trạng thái kết nối (LSA)."
+    },
+    {
+     "key": "C",
+     "text": "Giao thức Flood dùng để thực hiện, quản lý quá trình đồng bộ dữ liệu trạng thái kết nối (LSA)."
+    },
+    {
+     "key": "D",
+     "text": "Giao thức Hello dùng để thiết lập quá trình đồng bộ dữ liệu trạng thái kết nối (LSA)."
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      6
+     ],
+     "no": 71
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:072",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Tổng quan tầng mạng",
+   "type": "multiple",
+   "stem": "đánh dấu các câu đúng về các giao thức IP:",
+   "options": [
+    {
+     "key": "A",
+     "text": "IP là giao thức tầng giao vận (Transport)."
+    },
+    {
+     "key": "B",
+     "text": "IP có tính định hướng kết nối (connection oriented)."
+    },
+    {
+     "key": "C",
+     "text": "IP xác định đường kết nối, sau đó truyền và nhận các gói tin theo trình tự."
+    },
+    {
+     "key": "D",
+     "text": "IP thực hiện chức năng định tuyến (Routing)."
+    },
+    {
+     "key": "E",
+     "text": "IP thực hiện chức năng định địa chỉ mạng IP (IP addressing)."
+    }
+   ],
+   "answer": [
+    "B",
+    "E"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      6
+     ],
+     "no": 72
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:073",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Tổng quan tầng mạng",
+   "type": "multiple",
+   "stem": "Gói tin IP v.4 bao gồm các trường sau đây (đánh dấu tất cả các câu đúng):",
+   "options": [
+    {
+     "key": "A",
+     "text": "Preamble."
+    },
+    {
+     "key": "B",
+     "text": "địa chỉ IP của máy nhận (đích)."
+    },
+    {
+     "key": "C",
+     "text": "Số thứ tự của gói tin phản hồi."
+    },
+    {
+     "key": "D",
+     "text": "địa chỉ vật lý của máy gửi (nguồn)."
+    },
+    {
+     "key": "E",
+     "text": "Kiểu dịch vụ (TOS)."
+    },
+    {
+     "key": "F",
+     "text": "Mã số (id) của gói tin."
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      6
+     ],
+     "no": 73
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:074",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Tổng quan tầng mạng",
+   "type": "multiple",
+   "stem": "Trường TOS trong gói tin IP v.4 bao gồm các bit với ý nghĩa sau đây (đánh dấu tất cả các câu đúng):",
+   "options": [
+    {
+     "key": "A",
+     "text": "03 bit độ quan trọng (ưu tiên) của gói tin IP."
+    },
+    {
+     "key": "B",
+     "text": "Bit D (delay) = 1 là ưu tiên cho tốc độ truyền cao nhất."
+    },
+    {
+     "key": "C",
+     "text": "Bit T (Throughput) = 1 là ưu tiên cho thời gian truyền (độ trễ) thấp nhất."
+    },
+    {
+     "key": "D",
+     "text": "Bit R (Reliability) = 1 là ưu tiên cho độ ổn định cao nhất."
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      6
+     ],
+     "no": 74
+    }
+   ],
+   "note": "Trong nguồn có lượt tô thứ hai (màu cam) ở A, B, C, D.",
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:075",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Địa chỉ IP",
+   "type": "multiple",
+   "stem": "địa chỉ IP là (đánh dấu tất cả các câu đúng):",
+   "options": [
+    {
+     "key": "A",
+     "text": "32 bit được chia thành 4 số cách nhau bằng dấu chấm."
+    },
+    {
+     "key": "B",
+     "text": "Bao gồm địa chỉ mạng (NetworkID) và địa chỉ máy trong mạng (HostID)."
+    },
+    {
+     "key": "C",
+     "text": "48 bit được chia thành 6 số cách nhau bằng dấu chấm."
+    },
+    {
+     "key": "D",
+     "text": "địa chỉ vật lý của các thiết bị mạng trong mạng LAN."
+    }
+   ],
+   "answer": [
+    "A",
+    "B"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      6
+     ],
+     "no": 75
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:076",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Định tuyến",
+   "type": "single",
+   "stem": "Máy tính A có địa chỉ IP là 193.160.1.5 nằm trong mạng 193.160.1.0, máy tính B có địa chỉ IP là 193.160.2.5 trong nhánh mạng địa chỉ 193.160.2.0. Router có các cổng mạng 1 địa chỉ IP là 193.160.1.1, cổng 2 với địa chỉ 193.162.161.1 và cổng 3 - 193.160.2.1. đánh dấu các câu đúng:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Máy A nối với cổng số 1 của router."
+    },
+    {
+     "key": "B",
+     "text": "Máy A nối với cổng số 2 của router."
+    },
+    {
+     "key": "C",
+     "text": "Máy A nối với cổng số 3 của router."
+    },
+    {
+     "key": "D",
+     "text": "Máy B nối với cổng số 1 của router."
+    },
+    {
+     "key": "E",
+     "text": "Máy B nối với cổng số 2 của router."
+    },
+    {
+     "key": "F",
+     "text": "Máy B nối với cổng số 3 của router."
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      6
+     ],
+     "no": 76
+    }
+   ],
+   "note": "Trong nguồn có lượt tô thứ hai (màu cam) ở A, F.",
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:077",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Địa chỉ IP",
+   "type": "multiple",
+   "stem": "đánh dấu các câu đúng về các lớp địa chỉ IP:",
+   "options": [
+    {
+     "key": "A",
+     "text": "địa chỉ IP 101.10.10.0 thuộc lớp B."
+    },
+    {
+     "key": "B",
+     "text": "địa chỉ IP 192.10.10.1 thuộc lớp C."
+    },
+    {
+     "key": "C",
+     "text": "địa chỉ IP 129.10.10.5 thuộc lớp A."
+    },
+    {
+     "key": "D",
+     "text": "địa chỉ IP 225.10.10.11 thuộc lớp D."
+    },
+    {
+     "key": "E",
+     "text": "địa chỉ IP 223.10.10.0 thuộc lớp C."
+    }
+   ],
+   "answer": [
+    "B",
+    "E"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      7
+     ],
+     "no": 77
+    }
+   ],
+   "note": "Trong nguồn, B và E được tô vàng ở ô chọn; có lượt tô thứ hai (màu cam) ở B, D, E.",
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:078",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Địa chỉ IP",
+   "type": "multiple",
+   "stem": "đánh dấu các câu đúng về các lớp địa chỉ IP:",
+   "options": [
+    {
+     "key": "A",
+     "text": "địa chỉ IP 10.20.10.0 thuộc lớp B."
+    },
+    {
+     "key": "B",
+     "text": "địa chỉ IP 160.10.10.1 thuộc lớp C."
+    },
+    {
+     "key": "C",
+     "text": "địa chỉ IP 192.168.10.5 thuộc lớp A."
+    },
+    {
+     "key": "D",
+     "text": "địa chỉ IP 203.162.10.11 thuộc lớp D."
+    },
+    {
+     "key": "E",
+     "text": "địa chỉ IP 225.10.10.0 thuộc lớp C."
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      7
+     ],
+     "no": 78
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:079",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Địa chỉ IP",
+   "type": "single",
+   "stem": "địa chỉ mạng và host nào là đúng đối với IP 202.101.10.25, subnet mask 255.255.255.240:",
+   "options": [
+    {
+     "key": "A",
+     "text": "202.101.10.0 và 25."
+    },
+    {
+     "key": "B",
+     "text": "202.101.10.16 và 9."
+    },
+    {
+     "key": "C",
+     "text": "202.101.10.8 và 17."
+    },
+    {
+     "key": "D",
+     "text": "202.101.10.16 và 5."
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      7
+     ],
+     "no": 79
+    }
+   ],
+   "note": "Trong nguồn có lượt tô thứ hai (màu cam) ở B.",
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:080",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Địa chỉ IP",
+   "type": "single",
+   "stem": "địa chỉ mạng và host nào là đúng đối với IP 202.101.10.25, subnet mask 255.255.255.248:",
+   "options": [
+    {
+     "key": "A",
+     "text": "202.101.10.0 và 25."
+    },
+    {
+     "key": "B",
+     "text": "202.101.10.16 và 9."
+    },
+    {
+     "key": "C",
+     "text": "202.101.10.8 và 17."
+    },
+    {
+     "key": "D",
+     "text": "202.101.10.24 và 1."
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      7
+     ],
+     "no": 80
+    }
+   ],
+   "note": "Trong nguồn có lượt tô thứ hai (màu cam) ở D.",
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:081",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Địa chỉ IP",
+   "type": "single",
+   "stem": "địa chỉ nào là địa chỉ quảng bá trong subnet 200.200.200.176, subnet mask 255.255.255.240:",
+   "options": [
+    {
+     "key": "A",
+     "text": "200.200.200.192."
+    },
+    {
+     "key": "B",
+     "text": "200.200.200.191."
+    },
+    {
+     "key": "C",
+     "text": "200.200.200.177."
+    },
+    {
+     "key": "D",
+     "text": "200.200.200.223."
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      7
+     ],
+     "no": 81
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:082",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Địa chỉ IP",
+   "type": "single",
+   "stem": "địa chỉ nào là địa chỉ quảng bá trong subnet 200.200.200.128, subnet mask 255.255.255.192:",
+   "options": [
+    {
+     "key": "A",
+     "text": "200.200.200.193."
+    },
+    {
+     "key": "B",
+     "text": "200.200.200.192."
+    },
+    {
+     "key": "C",
+     "text": "200.200.200.191."
+    },
+    {
+     "key": "D",
+     "text": "200.200.200.190."
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      7
+     ],
+     "no": 82
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:083",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Địa chỉ IP",
+   "type": "single",
+   "stem": "địa chỉ IP nào nằm cùng trong subnet với IP 200.200.200.200, subnet mask 255.255.255.240:",
+   "options": [
+    {
+     "key": "A",
+     "text": "200.200.200.196."
+    },
+    {
+     "key": "B",
+     "text": "200.200.200.191."
+    },
+    {
+     "key": "C",
+     "text": "200.200.200.177."
+    },
+    {
+     "key": "D",
+     "text": "200.200.200.223."
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      7
+     ],
+     "no": 83
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:084",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Địa chỉ IP",
+   "type": "single",
+   "stem": "địa chỉ IP nào nằm cùng trong subnet với IP 200.200.200.200, subnet mask 255.255.255.224:",
+   "options": [
+    {
+     "key": "A",
+     "text": "200.200.200.196."
+    },
+    {
+     "key": "B",
+     "text": "200.200.200.191."
+    },
+    {
+     "key": "C",
+     "text": "200.200.200.177."
+    },
+    {
+     "key": "D",
+     "text": "200.200.200.223."
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      7
+     ],
+     "no": 84
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:085",
+   "subject": "computer-networks",
+   "chapter": 6,
+   "topic": "DNS",
+   "type": "multiple",
+   "stem": "Giao thức DNS là (đánh dấu các câu đúng):",
+   "options": [
+    {
+     "key": "A",
+     "text": "Giao thức xác định địa chỉ vật lý từ địa chỉ IP."
+    },
+    {
+     "key": "B",
+     "text": "Giao thức xác định địa chỉ IP từ địa chỉ vật lý."
+    },
+    {
+     "key": "C",
+     "text": "Giao thức xác định địa chỉ IP từ tên miền."
+    },
+    {
+     "key": "D",
+     "text": "Domain Name System."
+    }
+   ],
+   "answer": [
+    "C",
+    "D"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      7
+     ],
+     "no": 85
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:086",
+   "subject": "computer-networks",
+   "chapter": 6,
+   "topic": "DNS",
+   "type": "single",
+   "stem": "đánh dấu các câu đúng về giao thức DNS:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Giao thức xác định địa chỉ vật lý từ địa chỉ IP."
+    },
+    {
+     "key": "B",
+     "text": "Giao thức xác định địa chỉ IP từ địa chỉ vật lý."
+    },
+    {
+     "key": "C",
+     "text": "CSDL tên miền của DNS được tổ chức theo hình cây."
+    },
+    {
+     "key": "D",
+     "text": "Tìm kiếm theo hình cây từ nhánh tới gốc (root)."
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      7
+     ],
+     "no": 86
+    }
+   ],
+   "note": "Trong nguồn có lượt tô thứ hai (màu cam) ở C.",
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:087",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "ARP",
+   "type": "single",
+   "stem": "đánh dấu các câu đúng về giao thức ARP:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Giao thức xác định địa chỉ vật lý từ địa chỉ IP."
+    },
+    {
+     "key": "B",
+     "text": "Giao thức xác định địa chỉ IP từ địa chỉ vật lý."
+    },
+    {
+     "key": "C",
+     "text": "Giao thức xác định địa chỉ IP từ tên miền."
+    },
+    {
+     "key": "D",
+     "text": "Tìm kiếm bằng cách quảng bá để hỏi thông tin trên toàn mạng LAN."
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      7
+     ],
+     "no": 87
+    }
+   ],
+   "note": "Trong nguồn có lượt tô thứ hai (màu cam) ở A.",
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:088",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "ARP",
+   "type": "single",
+   "stem": "đánh dấu các câu đúng về giao thức RARP:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Giao thức xác định địa chỉ vật lý từ địa chỉ IP."
+    },
+    {
+     "key": "B",
+     "text": "Giao thức xác định địa chỉ IP từ địa chỉ vật lý."
+    },
+    {
+     "key": "C",
+     "text": "Giao thức xác định địa chỉ IP từ tên miền."
+    },
+    {
+     "key": "D",
+     "text": "Là Reverse Address Resolution Protocol."
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      7
+     ],
+     "no": 88
+    }
+   ],
+   "note": "Trong nguồn có lượt tô thứ hai (màu cam) ở B, D.",
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:089",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "ICMP",
+   "type": "single",
+   "stem": "đánh dấu các câu đúng về giao thức ICMP:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Giao thức gửi các thông tin lỗi, điều khiển bằng các gói tin IP."
+    },
+    {
+     "key": "B",
+     "text": "ping là một lệnh dựa trên giao thức ICMP."
+    },
+    {
+     "key": "C",
+     "text": "Giao thức xác định địa chỉ IP từ tên miền."
+    },
+    {
+     "key": "D",
+     "text": "Là Internet Control Message Protocol."
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      7
+     ],
+     "no": 89
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:090",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "Tổng quan tầng giao vận",
+   "type": "single",
+   "stem": "đánh dấu các chức năng của tầng giao vận (Transport):",
+   "options": [
+    {
+     "key": "A",
+     "text": "đóng gói đơn vị thông tin."
+    },
+    {
+     "key": "B",
+     "text": "Liên kết các mạng máy tính."
+    },
+    {
+     "key": "C",
+     "text": "Kết nối máy tính - máy tính (host to host)."
+    },
+    {
+     "key": "D",
+     "text": "Quản lý giao thông (trafic management)."
+    },
+    {
+     "key": "E",
+     "text": "Quản lý tắc nghẽn."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      7
+     ],
+     "no": 90
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:091",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "Tổng quan tầng giao vận",
+   "type": "single",
+   "stem": "đánh dấu các câu đúng về tầng giao vận (Transport):",
+   "options": [
+    {
+     "key": "A",
+     "text": "Truyền các gói tin thông qua tầng vật lý."
+    },
+    {
+     "key": "B",
+     "text": "Liên kết các mạng máy tính."
+    },
+    {
+     "key": "C",
+     "text": "Làm việc với các máy tính đầu cuối."
+    },
+    {
+     "key": "D",
+     "text": "Làm việc với các router."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      7
+     ],
+     "no": 91
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:092",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "Tổng quan tầng giao vận",
+   "type": "single",
+   "stem": "đánh dấu các câu đúng về tầng giao vận (Transport):",
+   "options": [
+    {
+     "key": "A",
+     "text": "Gửi nhận các TPDU thông qua router và địa chỉ IP."
+    },
+    {
+     "key": "B",
+     "text": "Gửi nhận thông tin TPDU theo địa chỉ là cổng (port)."
+    },
+    {
+     "key": "C",
+     "text": "Giao diện với tầng mạng thông qua cổng TSAP (Transport Services Access Point)."
+    },
+    {
+     "key": "D",
+     "text": "Giao diện với tầng trên thông qua cổng NSAP (Network Services Access Point)."
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      7
+     ],
+     "no": 92
+    }
+   ],
+   "note": "Trong nguồn có lượt tô thứ hai (màu cam) ở C, D.",
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:093",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "TCP",
+   "type": "multiple",
+   "stem": "đánh dấu các câu đúng về giao thức TCP:",
+   "options": [
+    {
+     "key": "A",
+     "text": "TCP là giao thức tầng trình diễn (Presentation)."
+    },
+    {
+     "key": "B",
+     "text": "TCP định hướng kết nối (Connection Oriented): thiết lập đường truyền trước khi truyền dữ liệu."
+    },
+    {
+     "key": "C",
+     "text": "TCP cung cấp kết nối ổn định giữa hai máy tính (host)."
+    },
+    {
+     "key": "D",
+     "text": "TCP giao diện với các ứng dụng thông qua địa chỉ IP."
+    },
+    {
+     "key": "E",
+     "text": "Gói tin TCP có trường số thứ tự để xác định trình tự gói tin khi nhận."
+    }
+   ],
+   "answer": [
+    "B",
+    "C",
+    "D"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      8
+     ],
+     "no": 93
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:094",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "TCP",
+   "type": "single",
+   "stem": "Chọn câu trả lời đúng về 03 giai đoạn chính của phiên truyền nhận dữ liệu TCP:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thiết lập kênh truyền; truyền dữ liệu; kết thúc kênh truyền."
+    },
+    {
+     "key": "B",
+     "text": "Thiết lập kênh truyền; đặt thông số cửa sổ gửi và nhận; truyền dữ liệu."
+    },
+    {
+     "key": "C",
+     "text": "đặt thông số cửa sổ gửi và nhận; truyền dữ liệu; gửi thông báo đã nhận gói tin (Acknowledgement)."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      8
+     ],
+     "no": 94
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:095",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "TCP",
+   "type": "multiple",
+   "stem": "đánh dấu các trường của gói tin TCP:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Số thứ tự của gói tin."
+    },
+    {
+     "key": "B",
+     "text": "Số thứ tự của gói tin báo đã nhận (ACK)."
+    },
+    {
+     "key": "C",
+     "text": "địa chỉ IP đích."
+    },
+    {
+     "key": "D",
+     "text": "Cổng đích đến ."
+    },
+    {
+     "key": "E",
+     "text": "Cổng nguồn gửi đi."
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      8
+     ],
+     "no": 95
+    }
+   ],
+   "note": "Trong nguồn có lượt tô thứ hai (màu cam) ở A, B, D.",
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:096",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "TCP",
+   "type": "multiple",
+   "stem": "đánh dấu các trường của gói tin TCP:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Kích thước cửa sổ gửi /nhận các gói tin."
+    },
+    {
+     "key": "B",
+     "text": "Số thứ tự của gói tin báo đã nhận (ACK)."
+    },
+    {
+     "key": "C",
+     "text": "địa chỉ IP đích."
+    },
+    {
+     "key": "D",
+     "text": "Cổng đích đến ."
+    },
+    {
+     "key": "E",
+     "text": "Cờ trạng thái tính chất của gói tin TCP."
+    }
+   ],
+   "answer": [
+    "B",
+    "C",
+    "D"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      8
+     ],
+     "no": 96
+    }
+   ],
+   "note": "Trong nguồn có lượt tô thứ hai (màu cam) ở A, D, E.",
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:097",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "TCP",
+   "type": "single",
+   "stem": "đánh dấu các cách quản lý giao thông (trafic management) của TCP:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sử dụng thuật toán Slow Start."
+    },
+    {
+     "key": "B",
+     "text": "Sử dụng số thứ tự của gói tin báo đã nhận (ACK)."
+    },
+    {
+     "key": "C",
+     "text": "Sử dụng thuật toán tránh tắc nghẽn (Congestion Avoidance)."
+    },
+    {
+     "key": "D",
+     "text": "Sử dụng thuật toán gửi lại nhanh và khôi phục nhanh."
+    },
+    {
+     "key": "E",
+     "text": "Sử dụng số thứ tự của gói tin TCP."
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      8
+     ],
+     "no": 97
+    }
+   ],
+   "note": "Trong nguồn có lượt tô thứ hai (màu cam) ở A, D.",
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:098",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "Kiểm soát tắc nghẽn TCP",
+   "type": "single",
+   "stem": "đánh dấu các câu đúng về thuật toán Slow Start:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ban đầu gửi 1 gói tin, tăng dần lên mỗi khi nhận thêm thông báo nhận được (ACK)."
+    },
+    {
+     "key": "B",
+     "text": "Ban đầu gửi 1 gói tin, tăng dần lên mỗi khi nhận thêm thông báo nhận được (ACK), không vượt quá kích thước cửa sổ và cửa sổ nghẽn (cwnd)."
+    },
+    {
+     "key": "C",
+     "text": "Khi có tắc nghẽn (có time-out, có thông báo ACK đúp - lặp lại) thì giảm tốc độ truyền đi một nửa."
+    },
+    {
+     "key": "D",
+     "text": "Khi có từ 3 thông báo nhận ACK đúp (lặp lại) thì không chờ hết thời hạn (time-out) mà gửi lại gói tin ngay."
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      8
+     ],
+     "no": 98
+    }
+   ],
+   "note": "Trong nguồn có lượt tô thứ hai (màu cam) ở B, D.",
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:099",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "TCP",
+   "type": "multiple",
+   "stem": "đánh dấu các câu đúng về cổng TCP:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ứng dụng WWW có cổng TCP là 25."
+    },
+    {
+     "key": "B",
+     "text": "Ứng dụng e-mail (gửi mail) SMTP - cổng 80."
+    },
+    {
+     "key": "C",
+     "text": "DNS - cổng 53."
+    },
+    {
+     "key": "D",
+     "text": "Ứng dụng e-mail (nhận mail) POP/IMAP cổng 110."
+    },
+    {
+     "key": "E",
+     "text": "Ứng dụng truyền file FTP - cổng 21."
+    }
+   ],
+   "answer": [
+    "C",
+    "E"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      8
+     ],
+     "no": 99
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "cn-bank-crypto:100",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "UDP",
+   "type": "multiple",
+   "stem": "UDP là giao thức:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thuộc tầng Transport."
+    },
+    {
+     "key": "B",
+     "text": "định hướng kết nối (connection-oriented)."
+    },
+    {
+     "key": "C",
+     "text": "Có chứa số thứ tự gói tin."
+    },
+    {
+     "key": "D",
+     "text": "Có cổng đích đến."
+    },
+    {
+     "key": "E",
+     "text": "Có số thứ tự gói tin thông báo nhận (ACK)."
+    }
+   ],
+   "answer": [
+    "A",
+    "D"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-bank-crypto",
+     "pages": [
+      8
+     ],
+     "no": 100
+    }
+   ],
+   "chapter_source": "auto"
+  }
+ ]
+}

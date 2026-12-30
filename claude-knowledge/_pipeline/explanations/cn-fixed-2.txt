@@ -1,0 +1,483 @@
+@q cn-bank-a-fixed:081
+ref=cn-lec-ch04:15;cn-lec-ch04:18-21
+why=Mạng 172.16.0.0/21 trải từ 172.16.0.0 đến 172.16.7.255, nên 172.16.3.255 là địa chỉ máy bình thường.
+A=230.x là địa chỉ multicast.
+B=Phần máy trạm toàn 0: địa chỉ mạng.
+C=Phần máy trạm toàn 0: địa chỉ mạng (64 chia hết cho 16).
+D=Phần máy trạm toàn 0: địa chỉ mạng.
+F=Với /22, mạng trải tới 172.16.3.255 nên đây là địa chỉ quảng bá.
+@q cn-bank-a-fixed:082
+ref=cn-lec-ch04:22-27
+why=8 = 2^3, mượn 3 bit: /10 thành /13 = 255.248.0.0.
+A=/8 ngắn hơn cả mặt nạ gốc.
+B=/11 chỉ chia được 2 mạng con.
+C=/12 chỉ chia được 4 mạng con.
+E=/14 chia được 16 mạng con.
+@q cn-bank-a-fixed:083
+ref=cn-lec-ch04:21-27
+why=Chia 4 mượn 2 bit, thành /25, còn 7 bit máy trạm: 2^7 - 2 = 126.
+A=512 là tổng địa chỉ của mạng /23 ban đầu.
+B=256 là của mạng /24.
+C=128 quên trừ địa chỉ mạng và quảng bá.
+D=254 là khi chỉ chia 2.
+F=30 là của mạng /27.
+@q cn-bank-a-fixed:084
+ref=cn-lec-ch04:21
+why=/27 còn 5 bit máy trạm: 2^5 - 2 = 30.
+A=32 quên trừ địa chỉ mạng và quảng bá.
+C=27 là độ dài phần mạng.
+D=5 là số bit máy trạm.
+@q cn-bank-a-fixed:085
+ref=cn-lec-ch04:28
+why=Multicast là dải 224.0.0.0 đến 239.255.255.255.
+A=127.0.0.1 là loopback.
+B=192.168.1.1 là địa chỉ riêng.
+C=8.8.8.8 là địa chỉ công cộng của một máy.
+@q cn-bank-a-fixed:086
+ref=cn-lec-ch04:46-47
+why=67.125.64.0/19 gồm octet thứ ba từ 64 đến 95, chứa 90. Nó cũng dài hơn /17 nên được chọn theo quy tắc khớp dài nhất.
+B=67.125.0.0/17 cũng khớp nhưng ngắn hơn.
+C=67.125.96.0/19 gồm 96 đến 127.
+D=67.125.128.0/17 gồm 128 đến 255.
+@q cn-bank-a-fixed:087
+ref=cn-lec-ch04:22-27
+why=16 = 2^4, mượn 4 bit: /18 thành /22 = 255.255.252.0.
+A=/16 ngắn hơn mặt nạ gốc.
+B=/18 là mặt nạ gốc, chưa chia.
+D=/24 chia thành 64 mạng con.
+@q cn-bank-a-fixed:088
+ref=cn-lec-ch04:32-34
+why=Mỗi router giảm TTL đi 1, về 0 thì hủy gói; nên TTL là số chặng tối đa còn được đi.
+A=TTL không dùng để đồng bộ.
+B=TTL không ghi thời điểm gửi.
+D=TTL đếm ngược số chặng còn lại, không đếm số đã đi.
+E=TTL không tính thời gian trong hàng đợi.
+@q cn-bank-a-fixed:089
+ref=cn-lec-ch04:9
+why=IP không hướng kết nối và không báo nhận.
+A=Có thực hiện: đóng gói dữ liệu của tầng giao vận.
+C=Có thực hiện: chuyển xuống tầng liên kết dữ liệu.
+@q cn-bank-a-fixed:090
+ref=cn-lec-ch04:32-39
+why=Bên nhận kiểm tra checksum tiêu đề, hợp các mảnh, rồi dựa vào trường Protocol để chuyển lên đúng giao thức.
+A=IP không có báo nhận.
+D=Bên nhận bỏ tiêu đề, không thêm.
+@q cn-bank-a-fixed:091
+ref=cn-lec-ch04:9;cn-lec-ch04:32-35
+why=IP chỉ phát hiện lỗi rồi hủy gói, không sửa và không báo nhận.
+A=Có thực hiện: kiểm tra checksum của tiêu đề.
+D=Có thực hiện: gói hết TTL bị hủy.
+@q cn-bank-a-fixed:092
+ref=cn-lec-ch04:48;cn-lec-ch04:142-144
+why=Router hủy gói và gửi thông điệp ICMP Destination Unreachable về nút nguồn.
+A=Quảng bá khi không biết đích là cách của switch.
+B=Định tuyến là quá trình riêng, không chạy theo từng gói.
+D=Router chỉ gửi thông báo lỗi, không gửi trả gói tin.
+@q cn-bank-a-fixed:093
+ref=cn-lec-ch04:42-48
+why=Bảng chuyển tiếp do giao thức định tuyến hoặc người quản trị tạo, không học từ gói tin đi qua.
+A=Có thực hiện khi chuyển tiếp.
+B=Có thực hiện: kiểm tra checksum của tiêu đề.
+C=Có thực hiện với IPv4.
+D=Có thực hiện: tra bảng theo địa chỉ đích.
+F=Có thực hiện: giảm TTL đi 1.
+@q cn-bank-a-fixed:094
+ref=cn-lec-ch04:42-48
+why=IP không thiết lập liên kết, không quảng bá khi thiếu đường (gói bị hủy), và không học địa chỉ đích từ gói tin.
+C=Có thực hiện: giảm TTL đi 1.
+D=Có thực hiện khi gói lớn hơn MTU.
+@q cn-bank-a-fixed:095
+ref=cn-lec-ch04:48;cn-lec-ch01:74
+why=Lỗi checksum, không có đường, hàng đợi đầy, hoặc TTL = 1 (giảm đi 1 thành 0) đều khiến gói bị hủy.
+B=Gói đã phân mảnh vẫn được chuyển tiếp bình thường.
+@q cn-bank-a-fixed:096
+ref=cn-lec-ch04:51-53
+why=NAT đổi địa chỉ riêng thành địa chỉ công cộng và ngược lại.
+A=DNS chuyển tên miền sang địa chỉ IP.
+B=DHCP cấp phát địa chỉ IP.
+C=ARP tìm địa chỉ MAC.
+@q cn-bank-a-fixed:097
+ref=cn-lec-ch04:37
+why=Gói lớn hơn MTU của đường truyền thì phải chia nhỏ.
+A=Tắc nghẽn làm gói phải chờ hoặc bị hủy, không gây phân mảnh.
+C=Bộ đệm bên nhận do TCP kiểm soát luồng.
+D=Gói lỗi bị hủy.
+@q cn-bank-a-fixed:098
+ref=cn-lec-ch04:37
+why=Gói lớn hơn MTU của đường truyền thì phải chia nhỏ.
+A=Tắc nghẽn không gây phân mảnh.
+B=Đụng độ xử lý ở tầng liên kết dữ liệu.
+D=Có nhiều lối ra thì chọn theo quy tắc khớp dài nhất.
+E=Hàng đợi đầy thì gói bị hủy.
+@q cn-bank-a-fixed:099
+ref=cn-lec-ch04:37-39
+why=Offset tính theo đơn vị 8 byte: 69*8 = 552, 138*8 = 1104. Các mảnh dài 552, 552 và 1200 - 1104 = 96.
+A=Đây là giá trị offset, không phải kích thước.
+B=Chia đều thì offset phải là 0, 50, 100.
+C=Tổng chỉ có 150 byte.
+E=Mảnh nhỏ nhất phải nằm cuối.
+@q cn-bank-a-fixed:100
+ref=cn-lec-ch04:15;cn-lec-ch04:28;cn-lec-ch04:135
+why=Đây là địa chỉ quảng bá trong mạng cục bộ, mọi nút trong miền quảng bá đều nhận.
+A=IP không thiết lập liên kết.
+B=Router không chuyển tiếp gói này.
+D=Đụng độ được báo ở tầng liên kết dữ liệu.
+E=Gói không ra khỏi mạng cục bộ.
+@q cn-bank-a-fixed:101
+ref=cn-lec-ch04:92-101;cn-lec-ch04:115
+why=Mỗi nút tính đường ngắn nhất tới mọi đích, nên toàn mạng có đường ngắn nhất giữa mọi cặp nút.
+A=Thu thập từ tất cả các nút là cách của trạng thái liên kết.
+C=Tránh lặp vô hạn bằng split horizon, poison reverse, giới hạn số hop.
+D=Nút chỉ gửi vec-tơ của chính mình cho hàng xóm.
+E=Thời gian hội tụ thay đổi theo cấu trúc mạng.
+@q cn-bank-a-fixed:102
+ref=cn-lec-ch04:92-100
+why=Nút trao đổi vec-tơ với hàng xóm rồi tính lại đường đi theo Bellman-Ford.
+B=Nút không chuyển tiếp vec-tơ của nút khác.
+D=Xây dựng sơ đồ mạng là cách của trạng thái liên kết.
+@q cn-bank-a-fixed:103
+ref=cn-lec-ch04:97-98;cn-lec-ch04:115
+why=Thông tin lan từng bước qua hàng xóm nên phụ thuộc số nút và số kết nối.
+C=Thông điệp nhỏ, băng thông không phải yếu tố quyết định.
+D=Theo khóa, độ trễ không phải yếu tố quyết định; số lần trao đổi mới quyết định.
+E=Mất gói không phải yếu tố trong phân tích của bài giảng.
+@q cn-bank-a-fixed:104
+ans=B
+ref=cn-lec-ch04:103-109;cn-lec-ch04:115
+why=Trạng thái liên kết dùng Dijkstra, Bellman-Ford là của vec-tơ khoảng cách. Nguồn đánh dấu cả D, nhưng bài giảng ghi số thông điệp là O(nE), tức tăng theo số liên kết, nên D là phát biểu đúng.
+A=Phát biểu đúng: thông tin được gửi tràn tới mọi nút.
+C=Phát biểu đúng: mỗi nút tự dựng topology.
+D=Phát biểu đúng theo trang 115.
+@q cn-bank-a-fixed:105
+ref=cn-lec-ch04:103-109
+why=Nhận đường đi tính sẵn từ hàng xóm là cách của vec-tơ khoảng cách.
+A=Có thực hiện: gửi LSA tới mọi nút.
+C=Có thực hiện: dựng topology từ các LSA.
+D=Có thực hiện: chạy Dijkstra.
+@q cn-bank-a-fixed:106
+ans=B,D
+ref=cn-lec-ch04:104-109
+why=Tới B: A-C-B = 1 + 1 = 2, nhỏ hơn A-B = 8. Tới D: A-C-B-D = 1 + 1 + 15 = 17, nhỏ hơn A-B-D = 23. Nguồn đánh dấu B, C nhưng C không phải đường ngắn nhất.
+A=A-B có chi phí 8, lớn hơn 2.
+C=A-B-D có chi phí 8 + 15 = 23, lớn hơn 17.
+@q cn-bank-a-fixed:107
+ref=cn-lec-ch04:92-96
+why=Tới E: qua B = 3 + 5 = 8, qua C = 5 + 4 = 9, qua D = 3 + 4 = 7. A chọn 7 nên (E, 8) không được chọn.
+A=Đi thẳng tới B là 3, được chọn.
+B=Tới C qua B = 3 + 1 = 4, nhỏ hơn đi thẳng là 5, được chọn.
+C=Đi thẳng tới D là 3, nhỏ hơn 5 + 8 = 13, được chọn.
+@q cn-bank-a-fixed:108
+ref=cn-lec-ch04:88-89;cn-lec-ch04:120
+why=BGP là giao thức định tuyến liên vùng.
+A=RIP là giao thức nội vùng.
+B=OSPF là giao thức nội vùng.
+C=IGRP là giao thức nội vùng.
+D=EIGRP là giao thức nội vùng.
+@q cn-bank-a-fixed:109
+ref=cn-lec-ch04:88-89;cn-lec-ch04:120
+why=BGP là giao thức liên vùng, bốn giao thức còn lại là nội vùng.
+A=OSPF là giao thức nội vùng.
+B=RIP là giao thức nội vùng.
+C=IGRP là giao thức nội vùng.
+D=EIGRP là giao thức nội vùng.
+@q cn-bank-a-fixed:110
+ref=cn-lec-ch04:103-116
+why=OSPF dùng Dijkstra; Bellman-Ford là của RIP.
+A=Phát biểu đúng: LSA được gửi tràn.
+B=Phát biểu đúng: OSPF có phân cấp.
+D=Phát biểu đúng: mỗi nút tự dựng topology.
+E=Phát biểu đúng: Dijkstra cho đường ngắn nhất từ một nút tới các nút khác.
+@q cn-bank-a-fixed:111
+ref=cn-lec-ch04:110-116
+why=OSPF là giao thức theo trạng thái liên kết.
+B=Phát biểu đúng: chạy trên router.
+C=Phát biểu đúng: nội vùng.
+D=Phát biểu đúng: OSPF có phân cấp.
+@q cn-bank-a-fixed:112
+ref=cn-lec-ch04:99-101
+why=RIP đếm số chặng tới đích.
+A=Chi phí theo băng thông là của OSPF.
+C=RIP không dùng độ trễ.
+D=RIP không dùng tải.
+@q cn-bank-a-fixed:113
+ref=cn-lec-ch04:101;cn-lec-ch04:116
+why=OSPF dùng cho mạng cỡ vừa và lớn, không giới hạn số chặng.
+A=RIPv1 giới hạn 15 chặng, dành cho mạng nhỏ.
+B=RIPv2 cũng giới hạn số chặng, dành cho mạng nhỏ.
+D=BGP dùng giữa các AS.
+E=RIP và BGP không phù hợp.
+@q cn-bank-a-fixed:114
+ref=cn-lec-ch04:116
+why=RIP cấu hình dễ và tính toán đơn giản.
+B=RIP hội tụ chậm hơn.
+C=RIP gửi cả bảng định tuyến mỗi 30 giây.
+D=RIP chỉ hợp với mạng nhỏ.
+@q cn-bank-a-fixed:115
+ref=cn-lec-ch04:106-113
+why=OSPF tính theo chi phí: A-C-D-E = 3 + 1 + 2 = 6, nhỏ nhất.
+A=A-B-D-E = 2 + 4 + 2 = 8.
+C=A-C-E = 3 + 5 = 8.
+D=A-B-C-D-E = 2 + 2 + 1 + 2 = 7.
+@q cn-bank-a-fixed:116
+ref=cn-lec-ch04:99-101
+why=RIP tính theo số chặng: A-C-E chỉ 2 chặng.
+A=A-B-D-E dài 3 chặng.
+B=A-C-D-E dài 3 chặng.
+D=A-B-C-D-E dài 4 chặng.
+@q cn-bank-a-fixed:117
+ref=cn-lec-ch04:120
+why=BGP tìm đường giữa các vùng tự trị.
+A=Đây là việc của tầng giao vận.
+B=BGP không liên quan chuyển mạch kênh.
+D=Đây là việc của tầng liên kết dữ liệu.
+@q cn-bank-a-fixed:118
+ref=cn-lec-ch04:99;cn-lec-ch04:110;cn-lec-ch04:88
+why=108.21.16.0/20 không theo phân lớp (108 là lớp A), nên cần giao thức nội vùng gửi kèm mặt nạ: RIPv2 và OSPF.
+A=RIPv1 không gửi mặt nạ mạng, chỉ hỗ trợ địa chỉ phân lớp.
+D=BGP tìm đường tới AS khác.
+@q cn-bank-a-fixed:119
+ref=cn-lec-ch04:127-128
+why=eBGP chạy giữa các router biên của hai AS khác nhau; trong cùng AS là iBGP.
+A=Phát biểu đúng.
+C=Phát biểu đúng: đường đi giữa các router iBGP do IGP tìm.
+D=Phát biểu đúng: cùng là BGP.
+@q cn-bank-a-fixed:120
+ref=cn-lec-ch04:120-127
+why=BGP được cài trên các router biên, router nội vùng dùng IGP.
+B=Phát biểu đúng.
+C=Phát biểu đúng: BGP chạy trên TCP.
+D=Phát biểu đúng: path-vector.
+@q cn-bank-a-fixed:121
+ref=cn-lec-ch03:7;cn-lec-ch02:3
+why=Biến bit thành tín hiệu là việc của tầng vật lý.
+A=Có thực hiện: kiểm soát luồng.
+C=Có thực hiện: phát hiện lỗi khung tin.
+D=Có thực hiện: điều khiển đa truy nhập.
+@q cn-bank-a-fixed:122
+ref=cn-lec-ch03:50-52
+why=Mọi nút dùng chung một trục, đứt trục là cả mạng ngừng.
+B=Đứt một nhánh chỉ ảnh hưởng một nút.
+C=Theo khóa, hình vòng không được chọn: có thể có vòng kép dự phòng như FDDI.
+D=Hình lưới có nhiều đường thay thế.
+@q cn-bank-a-fixed:123
+ref=cn-lec-ch03:50-51
+why=Router nhận và phát lại trên từng cổng, mỗi liên kết là điểm-điểm.
+A=Trục là đường truyền chung, điểm-đa điểm.
+B=Hub phát tín hiệu ra mọi cổng, điểm-đa điểm.
+D=A và B không phải.
+@q cn-bank-a-fixed:124
+ref=cn-lec-ch03:50-51;cn-lec-ch03:56
+why=Trục, hub và sóng vô tuyến đều phát tín hiệu tới mọi nút.
+C=Switch truyền điểm-điểm trên từng cổng.
+E=Router truyền điểm-điểm trên từng cổng.
+@q cn-bank-a-fixed:125
+ref=cn-lec-ch03:50-52;cn-lec-ch03:56
+why=Trục, hub và sóng vô tuyến đều phát tín hiệu tới mọi nút.
+C=Switch truyền điểm-điểm trên từng cổng.
+E=Hình vòng thường truyền điểm-điểm giữa hai nút kề nhau (bài giảng lưu ý cũng có loại điểm-đa điểm).
+@q cn-bank-a-fixed:126
+ref=cn-lec-ch03:23-31;cn-lec-ch03:38-39
+why=Aloha và CSMA là truy nhập ngẫu nhiên. Đề ghi chọn 3 nhưng chỉ có 2 phương án thuộc nhóm này.
+B=TDMA là chia kênh theo thời gian.
+C=FDMA là chia kênh theo tần số.
+D=CDMA là chia kênh theo mã.
+F=Token Passing là truy nhập lần lượt.
+@q cn-bank-a-fixed:127
+ref=cn-lec-ch03:29-34;cn-lec-ch03:39
+why=Truyền ngay khi cần, không nghe và không đồng bộ; tỉ lệ thành công chỉ khoảng 18,4%.
+B=Slotted Aloha đồng bộ khe thời gian, thành công khoảng 36,8%.
+C=CSMA/CA nghe trước và chờ ngẫu nhiên.
+D=CSMA/CD nghe trước khi truyền.
+E=Chỉ nút giữ thẻ bài mới được truyền.
+@q cn-bank-a-fixed:128
+ref=cn-lec-ch03:23;cn-lec-ch03:28-39
+why=Token Passing truy nhập lần lượt, ba phương pháp kia là truy nhập ngẫu nhiên.
+A=Truy nhập ngẫu nhiên.
+B=Truy nhập ngẫu nhiên.
+C=Truy nhập ngẫu nhiên.
+@q cn-bank-a-fixed:129
+ref=cn-lec-ch03:23-31
+why=CSMA là truy nhập ngẫu nhiên, ba phương pháp kia là chia kênh.
+A=Chia kênh theo tần số.
+B=Chia kênh theo mã.
+D=Chia kênh theo thời gian.
+@q cn-bank-a-fixed:130
+ref=cn-lec-ch03:28-29
+why=Pure Aloha là phương pháp truy nhập ngẫu nhiên đơn giản nhất.
+B=Nghe trước khi truyền là CSMA.
+C=Đồng bộ thời gian là Slotted Aloha.
+D=Mỗi lần chỉ truyền một khung.
+@q cn-bank-a-fixed:131
+ans=B,C
+ref=cn-lec-ch03:30
+why=B sai: khe dành riêng cho từng nút là TDMA. C sai: phải chờ tới đầu khe tiếp theo. Nguồn đánh dấu A, C nhưng bài giảng ghi rõ các nút phải đồng bộ thời gian nên A là phát biểu đúng.
+A=Phát biểu đúng theo trang 30.
+D=Không được nêu trong hoạt động của Slotted Aloha; bài giảng chỉ ghi khi có lỗi thì chờ ngẫu nhiên rồi truyền lại. Đề chỉ cho chọn 2, B và C trái rõ với bài giảng hơn.
+@q cn-bank-a-fixed:132
+ref=cn-lec-ch03:29-30
+why=Đồng bộ theo khe làm các khung chỉ có thể đụng nhau hoàn toàn, không đụng một phần, nên tỉ lệ thành công gấp đôi.
+A=Nghe đường truyền là CSMA.
+B=Aloha không có mức ưu tiên.
+D=Mỗi khe chỉ truyền một khung.
+@q cn-bank-a-fixed:133
+ref=cn-lec-ch03:29-30
+why=Khác biệt duy nhất là Pure Aloha không đồng bộ thời gian nên khung dễ chồng lấn.
+A=Slotted Aloha cũng không kiểm tra đường truyền.
+B=Slotted Aloha cũng chỉ gửi một khung mỗi khe.
+D=Slotted Aloha cũng không kiểm tra đường truyền.
+E=Slotted Aloha cũng không có thứ tự truy cập.
+@q cn-bank-a-fixed:134
+ref=cn-lec-ch03:31-33
+why=Nghe trước khi truyền, nghe trong khi truyền, và phát tín hiệu JAM khi có đụng độ.
+D=CSMA/CD không có mức ưu tiên.
+@q cn-bank-a-fixed:135
+ref=cn-lec-ch03:33
+why=Sau thời gian chờ backoff, nút quay lại bước kiểm tra đường truyền rồi mới truyền.
+A=Có thực hiện: nghe sóng mang.
+B=Có thực hiện: nghe trong khi truyền.
+C=Có thực hiện: phát JAM.
+D=Có thực hiện: chờ backoff.
+@q cn-bank-a-fixed:136
+ref=cn-lec-ch03:39-40
+why=Thẻ bài là gói tin có khuôn dạng cố định, chuyển lần lượt qua các nút, có 3 bit ưu tiên. Đề ghi chọn 2 nhưng cả ba đều đúng theo bài giảng.
+B=Nút giữ thẻ bài tới khi truyền xong, không theo khe cố định.
+C=Dùng thẻ bài thì không có đụng độ để phát hiện.
+@q cn-bank-a-fixed:137
+ref=cn-lec-ch03:39
+why=C sai: chính nút nguồn đặt lại thẻ bài về rỗi. D sai: thẻ bài chuyển sang nút kế tiếp, không có trung tâm phân phối.
+A=Phát biểu đúng.
+B=Phát biểu đúng.
+@q cn-bank-a-fixed:138
+ref=cn-lec-ch03:37;cn-lec-ch03:39
+why=Chỉ nút giữ thẻ bài được truyền nên tránh được đụng độ.
+B=Quản lý thẻ bài phức tạp hơn.
+C=Khi tải nhỏ, nút phải chờ thẻ bài nên hiệu suất thấp hơn.
+D=B và C sai.
+@q cn-bank-a-fixed:139
+ref=cn-lec-ch03:33;cn-lec-ch03:39
+why=CSMA/CD không phải quản lý thẻ bài.
+B=Token Passing mới tránh được đụng độ.
+C=Mức ưu tiên là của Token Passing.
+D=Có cơ chế này vì có đụng độ, không phải ưu điểm so với phương pháp không có đụng độ.
+E=B, C, D sai.
+@q cn-bank-a-fixed:140
+ref=cn-lec-ch03:43-44;cn-lec-ch03:49
+why=Switch tự học, không cần giao thức định tuyến; nó chỉ chuyển trong cùng một mạng.
+B=Switch vẫn cần bảng MAC Table.
+D=Cả hai đều xử lý từng gói độc lập.
+E=Switch có quảng bá khung với địa chỉ FF-FF-FF-FF-FF-FF.
+@q cn-bank-a-fixed:141
+ref=cn-lec-ch03:43-44
+why=Switch học địa chỉ nguồn, tra cổng ra theo địa chỉ đích, và quảng bá khi chưa biết đích.
+B=Phân mảnh là việc của tầng mạng.
+@q cn-bank-a-fixed:142
+ref=cn-lec-ch03:43
+why=Switch ghi địa chỉ nguồn cùng cổng nhận khung tin.
+B=Địa chỉ đích chưa biết nằm ở cổng nào nên không ghi được.
+C=Switch không gửi thông điệp tìm kiếm.
+D=Mỗi switch tự học bảng của mình.
+@q cn-bank-a-fixed:143
+ref=cn-lec-ch03:43-44;cn-lec-ch03:49
+why=Switch nhận đủ khung, kiểm tra lỗi, rồi tra bảng để chuyển tiếp.
+B=Chỉ địa chỉ nguồn mới được bổ sung.
+D=Chỉ quảng bá khi không tìm thấy địa chỉ trong bảng.
+E=Đây là địa chỉ MAC hợp lệ.
+@q cn-bank-a-fixed:144
+ref=cn-lec-ch03:8;cn-lec-ch03:44;cn-lec-ch03:49
+why=Store-and-forward nhận đủ khung và kiểm tra lỗi; đây là địa chỉ quảng bá nên gửi ra mọi cổng còn lại (đề gõ thiếu một cặp FF).
+A=Địa chỉ quảng bá không gắn với một cổng.
+B=Bảng chỉ ghi địa chỉ nguồn.
+E=Địa chỉ quảng bá là hợp lệ.
+@q cn-bank-a-fixed:145
+ref=cn-lec-ch04:152-154
+why=ARP Request hỏi địa chỉ MAC ứng với địa chỉ IP đích.
+A=Gateway chỉ dùng khi đích ở mạng khác.
+B=Dữ liệu không được gửi quảng bá.
+D=Nút tìm địa chỉ chứ không từ chối.
+@q cn-bank-a-fixed:146
+ref=cn-lec-ch04:152-153
+why=ARP tìm địa chỉ MAC từ địa chỉ IP.
+A=Đây là việc của NAT.
+C=Ngược chiều (đó là RARP).
+D=Địa chỉ mạng tính từ IP và mặt nạ.
+@q cn-bank-a-fixed:147
+ref=cn-lec-ch03:8
+why=Địa chỉ MAC định danh ở tầng liên kết dữ liệu, địa chỉ quảng bá là FF-FF-FF-FF-FF-FF.
+A=Địa chỉ MAC dài 48 bit.
+C=Địa chỉ MAC gắn với cổng mạng, không thay đổi.
+D=DHCP cấp địa chỉ IP.
+@q cn-bank-a-fixed:148
+ref=cn-lec-ch03:8
+why=Địa chỉ MAC định danh nút ở tầng liên kết dữ liệu. Đề ghi chọn 2 nhưng chỉ có một phương án đúng.
+B=Không cần đổi khi chuyển sang mạng khác.
+C=Địa chỉ MAC dài 48 bit.
+D=DHCP cấp địa chỉ IP.
+@q cn-bank-a-fixed:149
+ref=cn-lec-ch03:55;cn-lec-ch02:9
+why=Phát biểu C sai: cáp xoắn đôi chỉ nối được tối đa khoảng 100 mét.
+A=Phát biểu đúng: chữ T là twisted pair.
+B=Phát biểu đúng: Ethernet dùng CSMA/CD.
+D=Phát biểu đúng: 1000 là 1000 Mbps.
+@q cn-bank-a-fixed:150
+ref=cn-lec-ch03:10-19
+why=CRC-32 dùng 32 bit kiểm tra, dài nhất trong các phương án nên bỏ sót ít lỗi nhất.
+A=Parity không phát hiện được số chẵn bit lỗi.
+B=Checksum dễ bỏ sót các lỗi bù trừ nhau.
+C=CRC-16 chỉ có 16 bit kiểm tra.
+@q cn-bank-a-fixed:151
+ref=cn-lec-ch03:56-58;cn-lec-ch03:34
+why=IEEE 802.11 là chuẩn WLAN (Wi-Fi).
+A=802.3 là Ethernet.
+B=802.5 là Token Ring.
+D=802.13 không dùng cho WLAN.
+@q cn-bank-a-fixed:152
+ref=cn-lec-ch03:55
+why=Fast Ethernet đạt tối đa 100 Mbps.
+A=10 Mbps là Ethernet ban đầu.
+C=10 Gbps là chuẩn 10 Gigabit Ethernet.
+D=1 Gbps là Gigabit Ethernet.
+E=54 Mbps là tốc độ của chuẩn không dây 802.11a/g.
+@q cn-bank-a-fixed:153
+ref=cn-lec-ch03:55;cn-lec-ch02:9
+why=1000BASE-T dùng cáp xoắn đôi, đầu nối RJ-45, và CSMA/CD của Ethernet.
+B=Khoảng cách tối đa chỉ khoảng 100 m.
+C=Cáp xoắn đôi mỗi đoạn chỉ nối 2 đầu nên dùng cho hình sao.
+@q cn-bank-a-fixed:154
+ref=cn-lec-ch03:55
+why=Fast Ethernet có tốc độ 100 Mbps nên tên bắt đầu bằng 100BASE.
+A=10BASE-2 là Ethernet 10 Mbps.
+B=10BASE-5 là Ethernet 10 Mbps.
+E=1000BASE-T là Gigabit Ethernet.
+F=1000BASE-CX là Gigabit Ethernet.
+@q cn-bank-a-fixed:155
+ref=cn-lec-ch03:55;cn-lec-ch02:8-10
+why=Chữ T trong 100BASE-T là twisted pair.
+A=10BASE2 dùng cáp đồng trục gầy.
+B=10BASE5 dùng cáp đồng trục béo.
+D=Chữ F là cáp quang (fiber).
+E=802.11n là mạng không dây.
+@q cn-bank-a-fixed:156
+ref=cn-lec-ch02:21-27
+why=NRZ và Manchester là mã đường truyền, biến bit thành tín hiệu số.
+A=Parity là mã phát hiện lỗi.
+B=Checksum là mã phát hiện lỗi.
+C=CRC là mã phát hiện lỗi.
+@q cn-bank-a-fixed:157
+ref=cn-lec-ch02:21;cn-lec-ch02:25-27
+why=Manchester là mã đường truyền, thuộc tầng vật lý.
+B=Đây là mã lưỡng cực AMI.
+C=Đây là mã RZ; Manchester chuyển mức cao/thấp ở giữa chu kỳ, không về 0.
+D=Đây là kỹ thuật thay chuỗi bit 0 của mã khác, Manchester luôn đổi mức nên không cần.
+@q cn-bank-a-fixed:158
+ref=cn-lec-ch03:10-19
+why=CRC-32 có nhiều bit kiểm tra nhất nên bỏ sót ít lỗi nhất.
+A=Parity không phát hiện được số chẵn bit lỗi.
+B=Parity không phát hiện được số chẵn bit lỗi.
+C=Checksum dễ bỏ sót các lỗi bù trừ nhau.
+D=CRC-16 chỉ có 16 bit kiểm tra.
+@q cn-bank-a-fixed:159
+ref=cn-lec-ch02:21-27
+why=Mã đường truyền biến bit thành tín hiệu, việc của tầng vật lý.
+A=Tầng ứng dụng không làm việc với tín hiệu.
+B=Tầng giao vận không làm việc với tín hiệu.
+C=Tầng liên kết dữ liệu làm việc với khung tin.

@@ -1,0 +1,2029 @@
+{
+ "doc": "cn-exam-final-scan",
+ "source": "computer-networks/past-exams/Computer Network final exam.pdf",
+ "questions": [
+  {
+   "id": "cn-exam-final-scan:01",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Mạng LAN: Ethernet, không dây, WAN",
+   "type": "short",
+   "stem": "Các chuẩn sau đây cho phép truyền dữ liệu với tốc độ cao nhất là bao nhiêu? (Chọn 1000 Mbps / 10 Mbps / 100 Mbps cho mỗi chuẩn): (1) Giga Ethernet; (2) Fast Ethernet; (3) Ethernet",
+   "options": [],
+   "answer": "(1) 1000 Mbps; (2) 100 Mbps; (3) 10 Mbps",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      8,
+      19
+     ],
+     "no": "01"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-final-scan:03",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Tổng quan tầng mạng",
+   "type": "multiple",
+   "stem": "Giao thức IP thực hiện vai trò của một giao thức liên mạng như thế nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Điều khiển chuyển tiếp dữ liệu qua các mạng khác nhau"
+    },
+    {
+     "key": "B",
+     "text": "Tìm đường tới các mạng khác nhau"
+    },
+    {
+     "key": "C",
+     "text": "Quy định cách thức đóng gói dữ liệu khi truyền qua các mạng khác nhau"
+    },
+    {
+     "key": "D",
+     "text": "Sử dụng không gian địa chỉ chung cho tất cả các mạng"
+    }
+   ],
+   "answer": [
+    "A",
+    "C",
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      8,
+      19
+     ],
+     "no": "03"
+    }
+   ],
+   "student_selected": [
+    "B",
+    "C"
+   ],
+   "explanation": "Tìm đường là nhiệm vụ của giao thức định tuyến, không phải của IP; ba vai trò còn lại (chuyển tiếp, đóng gói, định danh) thuộc IP."
+  },
+  {
+   "id": "cn-exam-final-scan:04",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Phát hiện và sửa lỗi",
+   "type": "single",
+   "stem": "Coi hiệu suất sử dụng đường truyền với một phương pháp kiểm soát lỗi là tỷ lệ giữa số bit dữ liệu truyền được trên tổng số bit cần truyền. Khi sử dụng phương pháp CRC với chuỗi sinh $x^{16}+x^{12}+x^5+1$ thì các dữ liệu cần được chia thành các chuỗi có độ dài như thế nào để hiệu suất sử dụng đường truyền đạt tối thiểu 75%.",
+   "options": [
+    {
+     "key": "A",
+     "text": "Dài hơn 16 bit"
+    },
+    {
+     "key": "B",
+     "text": "Ngắn hơn 16 bit"
+    },
+    {
+     "key": "C",
+     "text": "Dài hơn 32 bit"
+    },
+    {
+     "key": "D",
+     "text": "Ngắn hơn 32 bit"
+    },
+    {
+     "key": "E",
+     "text": "Dài hơn 48 bit"
+    },
+    {
+     "key": "F",
+     "text": "Ngắn hơn 48 bit"
+    }
+   ],
+   "answer": [
+    "E"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      23
+     ],
+     "no": "04"
+    }
+   ],
+   "explanation": "CRC-16 thêm 16 bit: n/(n+16) ≥ 0,75 → n ≥ 48."
+  },
+  {
+   "id": "cn-exam-final-scan:05",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Tổng quan tầng mạng",
+   "type": "multiple",
+   "stem": "Những lý do nào sau đây khiến một gói tin IP không được chuyển tiếp đi?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Gói tin bị phân mảnh"
+    },
+    {
+     "key": "B",
+     "text": "Hàng đợi trên bộ định tuyến (router) đã đầy"
+    },
+    {
+     "key": "C",
+     "text": "Kiểm tra checksum cho thấy gói tin bị lỗi"
+    },
+    {
+     "key": "D",
+     "text": "Giá trị TTL = 0"
+    },
+    {
+     "key": "E",
+     "text": "Không tìm thấy đường đi"
+    }
+   ],
+   "answer": [
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      23
+     ],
+     "no": "05"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-final-scan:06",
+   "subject": "computer-networks",
+   "chapter": 6,
+   "topic": "HTTP và Web",
+   "type": "short",
+   "stem": "Mã nguồn HTML của một trang web cho thấy có 5 bức ảnh được chèn vào. Nếu các máy chủ dịch vụ chỉ hỗ trợ giao thức HTTP 1.0 thì trình duyệt cần phải thiết lập bao nhiêu kết nối TCP khi người dùng muốn truy cập vào trang web này?",
+   "options": [],
+   "answer": "6",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      26
+     ],
+     "no": "06"
+    }
+   ],
+   "explanation": "HTTP 1.0 dùng một kết nối TCP cho mỗi đối tượng: 1 tệp HTML + 5 ảnh."
+  },
+  {
+   "id": "cn-exam-final-scan:07",
+   "subject": "computer-networks",
+   "chapter": 6,
+   "topic": "DNS",
+   "type": "short",
+   "stem": "Ý nghĩa của các bản ghi thông tin tên miền dưới đây là gì? (1) Bản ghi A; (2) Bản ghi SOA; (3) Bản ghi NS. Các lựa chọn: Địa chỉ của máy chủ tên miền được ủy quyền theo phân cấp trong hệ thống DNS / Địa chỉ của máy chủ tên miền trả lời yêu cầu phân giải / Ánh xạ từ tên miền sang địa chỉ IPv4",
+   "options": [],
+   "answer": "(1) Ánh xạ từ tên miền sang địa chỉ IPv4; (2) Địa chỉ của máy chủ tên miền trả lời yêu cầu phân giải; (3) Địa chỉ của máy chủ tên miền được ủy quyền theo phân cấp trong hệ thống DNS",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      7,
+      26
+     ],
+     "no": "07"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-final-scan:08",
+   "subject": "computer-networks",
+   "chapter": 6,
+   "topic": "DNS",
+   "type": "short",
+   "stem": "Đâu là đặc điểm của các cơ chế phân giải trên máy chủ tên miền khi xử lý yêu cầu phân giải một tên miền thành địa chỉ IP? (Phân giải đệ quy – Recursive query / Phân giải tương tác – Iterative query)\n(1) Là cơ chế phân giải mở rộng\n(2) Là cơ chế phân giải mặc định\n(3) Nếu không có thông tin thì gửi yêu cầu truy vấn tới một máy chủ tên miền khác\n(4) Nếu không có thông tin thì gửi trả lời là địa chỉ của máy chủ tên miền khác",
+   "options": [],
+   "answer": "(1) Đệ quy; (2) Tương tác; (3) Đệ quy; (4) Tương tác",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      7,
+      25,
+      26
+     ],
+     "no": "08"
+    }
+   ],
+   "explanation": "Bài giảng chương 6, slide 32–33: phân giải tương tác là cơ chế thường dùng trên các máy chủ DNS; phân giải đệ quy thường cài trên DNS Resolver."
+  },
+  {
+   "id": "cn-exam-final-scan:09",
+   "subject": "computer-networks",
+   "chapter": 6,
+   "topic": "HTTP và Web",
+   "type": "short",
+   "stem": "Mã trả lời nào trên thông điệp HTTP Response cho thấy yêu cầu truy cập đã được đáp ứng thành công?",
+   "options": [],
+   "answer": "200",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      7,
+      25
+     ],
+     "no": "09"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-final-scan:10",
+   "subject": "computer-networks",
+   "chapter": 6,
+   "topic": "DNS",
+   "type": "single",
+   "stem": "Một máy chủ phát đi thông điệp trả lời đóng gói vào gói tin của tầng giao vận với số hiệu cổng ứng dụng nguồn là 53. Theo tiêu chuẩn định danh, thông điệp trả lời này là của dịch vụ nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "HTTP"
+    },
+    {
+     "key": "B",
+     "text": "FTP"
+    },
+    {
+     "key": "C",
+     "text": "DHCP"
+    },
+    {
+     "key": "D",
+     "text": "DNS"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      25
+     ],
+     "no": "10"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-final-scan:11",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "Kiểm soát tắc nghẽn TCP",
+   "type": "short",
+   "stem": "Giao thức TCP điều khiển việc truyền tin của một tiến trình. Giá trị cửa sổ kiểm soát tắc nghẽn đang là 29200 và ngưỡng kiểm soát tắc nghẽn là 16060. Giả sử các bên đã thỏa thuận 1 MSS = 1460 byte. Nếu nhận được báo nhận thành công, trong đó giá trị trường Receive Windows là 20000, bên gửi có thể gửi tối đa bao nhiêu byte dữ liệu tiếp theo? (Chỉ ghi đáp án số, không ghi đơn vị)",
+   "options": [],
+   "answer": "20000",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      35
+     ],
+     "no": "11"
+    }
+   ],
+   "explanation": "cwnd > ssthresh → tránh tắc nghẽn: cwnd = 29200 + 1460 = 30660. Lượng gửi = min(30660, 20000) = 20000."
+  },
+  {
+   "id": "cn-exam-final-scan:12",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Định tuyến",
+   "type": "single",
+   "stem": "Làm thế nào mà giao thức định tuyến liên vùng BGP có thể phát hiện được việc các gói tin lặp vòng giữa các vùng tự trị?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Kiểm tra xem router hiện tại đã có trên path-vector (AS-path) hay không?"
+    },
+    {
+     "key": "B",
+     "text": "Giới hạn số hop hạn chế số router có thể đi qua để tránh lặp vòng vô hạn"
+    },
+    {
+     "key": "C",
+     "text": "Các router biên kiểm tra thông tin từng gói tin xem có bị gửi lặp lại trước đó hay không?"
+    },
+    {
+     "key": "D",
+     "text": "Tất cả các phương án khác đều sai"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      35
+     ],
+     "no": "12"
+    }
+   ],
+   "explanation": "BGP từ chối tuyến nếu AS của mình đã có trong AS-path."
+  },
+  {
+   "id": "cn-exam-final-scan:13",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Khái niệm cơ bản",
+   "type": "short",
+   "stem": "Các địa chỉ sau đây có kích thước bao nhiêu bit? (16 / 128 / 48 / 32): (1) Địa chỉ IPv4; (2) Địa chỉ IPv6; (3) Địa chỉ MAC; (4) Số hiệu cổng ứng dụng",
+   "options": [],
+   "answer": "(1) 32; (2) 128; (3) 48; (4) 16",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      18,
+      35
+     ],
+     "no": "13"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-final-scan:14",
+   "subject": "computer-networks",
+   "chapter": 2,
+   "topic": "Mã hóa đường truyền và điều chế",
+   "type": "short",
+   "stem": "Khi sử dụng mã Bipolar AMI-NRZ, hình ảnh của tín hiệu trên được truyền như sau? Chuỗi bit được truyền đi là gì? (Viết chuỗi bit liền nhau, không có dấu cách trắng) (Tín hiệu lần lượt ở các mức: +V, −V, +V, 0, 0, 0, −V, +V)",
+   "options": [],
+   "answer": "11100011",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      18
+     ],
+     "no": "14"
+    }
+   ],
+   "explanation": "AMI: bit 0 ở mức 0; bit 1 luân phiên +V/−V.",
+   "note": "Trục dưới cùng của hình trong đề ghi \"+V\", đúng ra là \"−V\".",
+   "images": [
+    "assets/questions/cn-exam-final-scan_14-1.webp"
+   ]
+  },
+  {
+   "id": "cn-exam-final-scan:15",
+   "subject": "computer-networks",
+   "chapter": 2,
+   "topic": "Phương tiện truyền dẫn",
+   "type": "single",
+   "stem": "Trong đặc tả cáp CAT5UTP có ghi 100Base-T, số 100 nghĩa là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "100MHz"
+    },
+    {
+     "key": "B",
+     "text": "100Mb/s"
+    },
+    {
+     "key": "C",
+     "text": "100m"
+    },
+    {
+     "key": "D",
+     "text": "100Mb"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      18
+     ],
+     "no": "15"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-final-scan:16",
+   "subject": "computer-networks",
+   "chapter": 6,
+   "topic": "Khái niệm tầng ứng dụng",
+   "type": "short",
+   "stem": "Các giao thức dưới đây điều khiển hoạt động của dịch vụ nào? (Nhận email / Truyền file / World Wide Web / Gửi email): (1) SMTP; (2) HTTP; (3) POP; (4) IMAP; (5) FTP",
+   "options": [],
+   "answer": "(1) Gửi email; (2) World Wide Web; (3) Nhận email; (4) Nhận email; (5) Truyền file",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      10,
+      31
+     ],
+     "no": "16"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-final-scan:17",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Chuyển mạch kênh và chuyển mạch gói",
+   "type": "short",
+   "stem": "Mỗi đặc điểm sau đây là của mạng sử dụng kỹ thuật chuyển mạch nào? (Chuyển mạch gói – Packet switching / Chuyển mạch kênh – Circuit switching)\n(1) Dữ liệu được truyền gửi đi ngay\n(2) Thiết lập kênh trước khi gửi dữ liệu\n(3) Các gói tin có thể tới đích không đúng thứ tự\n(4) Các gói tin trong mỗi phiên truyền giữa 2 nút luôn đi theo tuyến đường giống nhau\n(5) Tài nguyên được cấp phát để dùng riêng trên mỗi phiên truyền giữa 2 nút",
+   "options": [],
+   "answer": "(1) Gói; (2) Kênh; (3) Gói; (4) Kênh; (5) Kênh",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      10,
+      24,
+      31
+     ],
+     "no": "17"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-final-scan:18",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Chuyển mạch LAN",
+   "type": "single",
+   "stem": "Bảng MAC/CAM của một switch có nội dung như sau. Switch thực hiện các xử lý nào khi nhận được một khung tin có địa chỉ nguồn là 11-11-11-aa-aa-aa và địa chỉ đích là 55-55-55-ee-ee-ee?\n| Host | Interface |\n|---|---|\n| 11-11-11-aa-aa-aa | e1 |\n| 22-22-22-bb-bb-bb | e2 |\n| 33-33-33-cc-cc-cc | e3 |\n| 44-44-44-dd-dd-dd | e4 |",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chuyển tiếp khung tin ra cổng e1"
+    },
+    {
+     "key": "B",
+     "text": "Thêm địa chỉ 55-55-55-ee-ee-ee vào bảng MAC/CAM"
+    },
+    {
+     "key": "C",
+     "text": "Gửi báo lỗi cho nút nguồn"
+    },
+    {
+     "key": "D",
+     "text": "Hủy khung tin"
+    },
+    {
+     "key": "E",
+     "text": "Quảng bá khung tin"
+    }
+   ],
+   "answer": [
+    "E"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      3,
+      24,
+      31
+     ],
+     "no": "18"
+    }
+   ],
+   "explanation": "Địa chỉ đích chưa có trong bảng nên khung được phát ra mọi cổng trừ cổng nhận. Switch chỉ học địa chỉ nguồn (đã có sẵn)."
+  },
+  {
+   "id": "cn-exam-final-scan:19",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Điều khiển truy nhập đường truyền",
+   "type": "single",
+   "stem": "Mục tiêu của các phương pháp điều khiển đa truy nhập đường truyền (multiple access control) là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Trên đường truyền chỉ có một nút truyền dữ liệu"
+    },
+    {
+     "key": "B",
+     "text": "Các nút truyền cùng một tốc độ trên đường truyền"
+    },
+    {
+     "key": "C",
+     "text": "Các nút được sử dụng một lượng tài nguyên như nhau"
+    },
+    {
+     "key": "D",
+     "text": "Các nút truyền có thể truyền dữ liệu vào cùng một thời điểm"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      3,
+      15,
+      24
+     ],
+     "no": "19"
+    }
+   ],
+   "explanation": "Mục tiêu là tránh đụng độ khi nhiều nút dùng chung đường truyền.",
+   "note": "Độ tin cậy trung bình: các phương pháp chia kênh (FDMA, CDMA) vẫn cho nhiều nút truyền đồng thời trên các kênh con khác nhau."
+  },
+  {
+   "id": "cn-exam-final-scan:20",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Mạng LAN: Ethernet, không dây, WAN",
+   "type": "single",
+   "stem": "Tiêu chuẩn nào sau đây được sử dụng trên mạng WLAN?",
+   "options": [
+    {
+     "key": "A",
+     "text": "IEEE 802.11"
+    },
+    {
+     "key": "B",
+     "text": "IEEE 802.3"
+    },
+    {
+     "key": "C",
+     "text": "IEEE 802.4"
+    },
+    {
+     "key": "D",
+     "text": "IEEE 802.5"
+    },
+    {
+     "key": "E",
+     "text": "IEEE 802.15"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      15
+     ],
+     "no": "20"
+    }
+   ],
+   "explanation": "802.15 là chuẩn mạng cá nhân không dây (WPAN)."
+  },
+  {
+   "id": "cn-exam-final-scan:21",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Kiến trúc phân tầng",
+   "type": "single",
+   "stem": "Trong kiến trúc phân tầng, tại bên nhận, hoạt động nào sau đây có thể được thực hiện trong xử lý ở mỗi tầng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Phân nhỏ gói tin"
+    },
+    {
+     "key": "B",
+     "text": "Bóc tách tiêu đề và chuyển phần thân lên tầng trên"
+    },
+    {
+     "key": "C",
+     "text": "Thêm tiêu đề mới và chuyển xuống tầng dưới"
+    },
+    {
+     "key": "D",
+     "text": "Thay thế tiêu đề của gói tin bằng tiêu đề mới và chuyển lên tầng trên"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      9,
+      29
+     ],
+     "no": "21"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-final-scan:22",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "Kiểm soát tắc nghẽn TCP",
+   "type": "single",
+   "stem": "Quan sát kích thước cửa sổ kiểm soát tắc nghẽn TCP của một quá trình truyền tin, người ta thấy giá trị kích thước cửa sổ như sau sau mỗi RTT: … 32, 33, 34, 35, 36, 18, 19, 20… Hỏi trong quá trình trên có hiện tượng gì xảy ra:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Không có hiện tượng gì"
+    },
+    {
+     "key": "B",
+     "text": "Có quá trình slowstart"
+    },
+    {
+     "key": "C",
+     "text": "Có nhận được 3 ACK trùng nhau"
+    },
+    {
+     "key": "D",
+     "text": "Có xảy ra timeout"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      9,
+      29
+     ],
+     "no": "22"
+    }
+   ],
+   "explanation": "cwnd giảm một nửa rồi tăng tuyến tính là phản ứng với 3 ACK trùng; nếu timeout thì cwnd về 1 MSS."
+  },
+  {
+   "id": "cn-exam-final-scan:23",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Kiến trúc phân tầng",
+   "type": "multiple",
+   "stem": "Trong mô hình TCP/IP, tầng ứng dụng thực hiện những chức năng tầng nào trong mô hình tham chiếu OSI?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tầng trình diễn (Presentation Layer)"
+    },
+    {
+     "key": "B",
+     "text": "Tầng phiên (Session Layer)"
+    },
+    {
+     "key": "C",
+     "text": "Tầng giao vận (Transport Layer)"
+    },
+    {
+     "key": "D",
+     "text": "Tầng ứng dụng (Application Layer)"
+    },
+    {
+     "key": "E",
+     "text": "Tầng liên kết dữ liệu (Data-link Layer)"
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      9,
+      12,
+      29
+     ],
+     "no": "23"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-final-scan:24",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Điều khiển truy nhập đường truyền",
+   "type": "single",
+   "stem": "Nhược điểm của các phương pháp điều khiển truy nhập đường truyền dựa trên chia kênh so với các phương pháp khác là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tài nguyên đường truyền bị lãng phí"
+    },
+    {
+     "key": "B",
+     "text": "Phức tạp hơn"
+    },
+    {
+     "key": "C",
+     "text": "Xác suất đụng độ cao hơn"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      12
+     ],
+     "no": "24"
+    }
+   ],
+   "explanation": "Kênh con cấp cho nút không có dữ liệu bị bỏ trống."
+  },
+  {
+   "id": "cn-exam-final-scan:26",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Truyền thông tin cậy",
+   "type": "multiple",
+   "stem": "Đặc điểm của một giao thức truyền thông tin cậy là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Đảm bảo các gói tin được truyền tới đích"
+    },
+    {
+     "key": "B",
+     "text": "Thiết lập liên kết trước khi truyền"
+    },
+    {
+     "key": "C",
+     "text": "Đảm bảo thứ tự cho các gói tin khi nhận"
+    },
+    {
+     "key": "D",
+     "text": "Không gây tắc nghẽn đường truyền"
+    },
+    {
+     "key": "E",
+     "text": "Truyền đi với tốc độ nhanh nhất có thể"
+    }
+   ],
+   "answer": [
+    "A",
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      6
+     ],
+     "no": "26"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-final-scan:27",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Định tuyến",
+   "type": "short",
+   "stem": "Mỗi đặc điểm sau đây là của phương pháp định tuyến nào? (Định tuyến theo véc tơ khoảng cách – distance vector routing / Định tuyến theo trạng thái liên kết – link-state routing)\n(1) Chia sẻ thông tin bảng định tuyến với các router hàng xóm\n(2) Tính toán đường đi mới khi nhận được thông tin về liên kết\n(3) Thu thập thông tin liên kết của các router trong mạng\n(4) Tính toán đường đi mới khi nhận được bảng định tuyến từ hàng xóm",
+   "options": [],
+   "answer": "(1) Véc tơ khoảng cách; (2) Trạng thái liên kết; (3) Trạng thái liên kết; (4) Véc tơ khoảng cách",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      1,
+      6
+     ],
+     "no": "27"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-final-scan:28",
+   "subject": "computer-networks",
+   "chapter": 2,
+   "topic": "Mã hóa đường truyền và điều chế",
+   "type": "single",
+   "stem": "Khi sử dụng một phương pháp mã hóa đường dây X trên đường truyền có khả năng phát được 100 xung/s thì tốc độ dữ liệu phát được là 50 bit/s. Hỏi phương pháp mã hóa X này có thể là phương pháp nào sau đây",
+   "options": [
+    {
+     "key": "A",
+     "text": "NRZ-L"
+    },
+    {
+     "key": "B",
+     "text": "AMI Bipolar"
+    },
+    {
+     "key": "C",
+     "text": "Manchester"
+    },
+    {
+     "key": "D",
+     "text": "Không có trong các phương pháp kể trên"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      1,
+      6
+     ],
+     "no": "28"
+    }
+   ],
+   "explanation": "Manchester cần 2 xung cho mỗi bit."
+  },
+  {
+   "id": "cn-exam-final-scan:29",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "TCP",
+   "type": "multiple",
+   "stem": "Trong hoạt động của giao thức TCP, khi nhận được gói tin không đúng thứ tự, bên nhận xử lý như thế nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Gửi gói tin cho ứng dụng tầng trên sắp xếp"
+    },
+    {
+     "key": "B",
+     "text": "Loại bỏ gói tin"
+    },
+    {
+     "key": "C",
+     "text": "Báo nhận bằng các gói tin ACK với giá trị ACK Number giống nhau để thực hiện hồi phục nhanh"
+    },
+    {
+     "key": "D",
+     "text": "Tính toán lại cửa sổ kiểm soát tắc nghẽn"
+    },
+    {
+     "key": "E",
+     "text": "Đưa gói tin vào bộ đệm để chờ sắp xếp"
+    }
+   ],
+   "answer": [
+    "C",
+    "E"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      1,
+      34
+     ],
+     "no": "29"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-final-scan:30",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Địa chỉ IP",
+   "type": "single",
+   "stem": "Địa chỉ 160.202.13.200 /10 nằm trong mạng có địa chỉ là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "160.202.13.20 /10"
+    },
+    {
+     "key": "B",
+     "text": "160.128.0.0 /10"
+    },
+    {
+     "key": "C",
+     "text": "160.0.0.0 /10"
+    },
+    {
+     "key": "D",
+     "text": "160.192.0.0 /10"
+    },
+    {
+     "key": "E",
+     "text": "16.0.0.0 /10"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      1,
+      34
+     ],
+     "no": "30"
+    }
+   ],
+   "explanation": "202 = 11001010; giữ 2 bit đầu → 11000000 = 192."
+  },
+  {
+   "id": "cn-exam-final-scan:31",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Đóng khung và tầng liên kết",
+   "type": "single",
+   "stem": "Đâu là giao thức ở tầng liên kết dữ liệu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "IP"
+    },
+    {
+     "key": "B",
+     "text": "Không có giao thức nào"
+    },
+    {
+     "key": "C",
+     "text": "802.11ac"
+    },
+    {
+     "key": "D",
+     "text": "TCP"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      22
+     ],
+     "no": "31"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-final-scan:32",
+   "subject": "computer-networks",
+   "chapter": 2,
+   "topic": "Mã hóa đường truyền và điều chế",
+   "type": "single",
+   "stem": "Trong các phát biểu sau đây, phát biểu nào là SAI đối với mã hóa Manchester?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Các phát biểu khác đều đúng"
+    },
+    {
+     "key": "B",
+     "text": "Mã Manchester tránh được việc tín hiệu duy trì ở một mức điện áp cố định trong một thời gian dài"
+    },
+    {
+     "key": "C",
+     "text": "Mã Manchester cần ít bit để truyền hơn so với tín hiệu gốc"
+    },
+    {
+     "key": "D",
+     "text": "Tín hiệu có khả năng tự đồng bộ hóa tại nơi nhận"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      5,
+      22
+     ],
+     "no": "32"
+    }
+   ],
+   "explanation": "Manchester cần 2 xung cho mỗi bit, tức tốn băng thông hơn."
+  },
+  {
+   "id": "cn-exam-final-scan:33",
+   "subject": "computer-networks",
+   "chapter": 6,
+   "topic": "Khái niệm tầng ứng dụng",
+   "type": "short",
+   "stem": "Mỗi giao thức ứng dụng dưới đây sử dụng dịch vụ của giao thức tầng giao vận nào? (TCP / UDP): (1) SMTP; (2) FTP; (3) DNS; (4) HTTP",
+   "options": [],
+   "answer": "(1) TCP; (2) TCP; (3) UDP; (4) TCP",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      5,
+      22
+     ],
+     "no": "33"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-final-scan:34",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Tổng quan tầng mạng",
+   "type": "multiple",
+   "stem": "Hoạt động nào sau đây có thể được thực hiện khi bộ định tuyến (router) chuyển tiếp một gói tin IPv4?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Phân mảnh gói tin"
+    },
+    {
+     "key": "B",
+     "text": "Thiết lập kết nối với nút kế tiếp"
+    },
+    {
+     "key": "C",
+     "text": "Chuyển đổi địa chỉ trên gói tin"
+    }
+   ],
+   "answer": [
+    "A",
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      5
+     ],
+     "no": "34"
+    }
+   ],
+   "explanation": "Phân mảnh khi vượt MTU; NAT khi chuyển giữa mạng cục bộ và mạng công cộng. IP là giao thức không hướng liên kết."
+  },
+  {
+   "id": "cn-exam-final-scan:35",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Điều khiển truy nhập đường truyền",
+   "type": "single",
+   "stem": "Trong một mạng Ethernet gồm 5 máy tính kết nối với nhau thông qua 1 switch trung tâm. Các máy này có thể truyền dữ liệu đồng thời nhờ có cơ chế điều khiển nào sau đây:",
+   "options": [
+    {
+     "key": "A",
+     "text": "CDMA"
+    },
+    {
+     "key": "B",
+     "text": "Token"
+    },
+    {
+     "key": "C",
+     "text": "Aloha"
+    },
+    {
+     "key": "D",
+     "text": "Không phương án nào trong các phương án trên"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      2,
+      5
+     ],
+     "no": "35"
+    }
+   ],
+   "explanation": "Switch chuyển mạch riêng từng cặp cổng, mỗi cổng là một miền đụng độ riêng.",
+   "note": "Mép phải dòng đầu bị cắt trong ảnh; cụm \"đồng\" trong \"đồng thời\" được khôi phục theo ngữ cảnh.",
+   "images": [
+    "assets/questions/cn-exam-final-scan_35-1.webp"
+   ]
+  },
+  {
+   "id": "cn-exam-final-scan:36",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Định tuyến",
+   "type": "single",
+   "stem": "Trong các phát biểu về giao thức định tuyến nội vùng (inter-AS routing protocol) và giao thức định tuyến liên vùng (intra-AS routing protocol), phát biểu nào là sai?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Giao thức định tuyến liên vùng có xu hướng ưu tiên chính sách của từng vùng tự trị (AS)"
+    },
+    {
+     "key": "B",
+     "text": "Giao thức định tuyến nội vùng có xu hướng ưu tiên hiệu năng"
+    },
+    {
+     "key": "C",
+     "text": "Giao thức định tuyến liên vùng sử dụng \"Path vector routing\" thay vì các thuật toán định tuyến cổ điển để định tuyến gói tin liên vùng"
+    },
+    {
+     "key": "D",
+     "text": "eBGP dùng để trao đổi thông tin giữa các router biên thuộc cùng vùng tự trị"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      21
+     ],
+     "no": "36"
+    }
+   ],
+   "explanation": "eBGP chạy giữa các router biên thuộc các AS khác nhau; trong cùng AS là iBGP.",
+   "note": "Đề ghi nhầm thuật ngữ tiếng Anh: nội vùng là intra-AS, liên vùng là inter-AS."
+  },
+  {
+   "id": "cn-exam-final-scan:37",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Định tuyến",
+   "type": "single",
+   "stem": "Một gói tin IP có địa chỉ đích là 102.78.15.10 đến một router với bảng định tuyến như sau:\n| Network address | Outgoing port |\n|---|---|\n| 102.78.0.0/16 | 1 |\n| 102.0.0.0/8 | 2 |\n| 102.78.12.0/22 | 3 |\n| 102.78.13.0/24 | 4 |\nHãy cho biết gói tin sẽ được định tuyến đi qua cổng nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "2"
+    },
+    {
+     "key": "B",
+     "text": "1"
+    },
+    {
+     "key": "C",
+     "text": "Ngẫu nhiên qua 1 trong 4 cổng tùy thuộc vào tình trạng mạng"
+    },
+    {
+     "key": "D",
+     "text": "4"
+    },
+    {
+     "key": "E",
+     "text": "Báo lỗi gói tin không đến được đích"
+    },
+    {
+     "key": "F",
+     "text": "3"
+    }
+   ],
+   "answer": [
+    "F"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      21,
+      36
+     ],
+     "no": "37"
+    }
+   ],
+   "explanation": "Longest prefix match: 102.78.12.0/22 bao phủ 12.0–15.255."
+  },
+  {
+   "id": "cn-exam-final-scan:38",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "Tổng quan tầng giao vận",
+   "type": "single",
+   "stem": "Trên một máy tính có thể có nhiều ứng dụng mạng cùng chạy như Web, zalo, email, … nhưng vì sao dữ liệu từ bên ngoài gửi đến cùng một máy này vẫn được chuyển đến đúng ứng dụng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Vì mỗi ứng dụng sử dụng một khuôn dạng gói tin khác nhau"
+    },
+    {
+     "key": "B",
+     "text": "Vì các ứng dụng này phân chia nhau thời gian hoạt động"
+    },
+    {
+     "key": "C",
+     "text": "Vì mỗi ứng dụng sử dụng một cổng tầng giao vận khác nhau"
+    },
+    {
+     "key": "D",
+     "text": "Vì mỗi ứng dụng sử dụng một biện pháp mã hóa khác nhau"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      33,
+      36
+     ],
+     "no": "38"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-final-scan:39",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Kiểm soát luồng và lỗi ARQ",
+   "type": "short",
+   "stem": "Giữa 2 nút A và B có một liên kết với băng thông là 10 Mbps (1 Mbps = 1000 Kbps, 1 Kbps = 1000 bps), độ dài là 2 km. Nút A cần truyền đi các gói tin có kích thước 1000 byte. Với mỗi gói tin, B mất 100 micro giây để xử lý và tạo báo nhận. Giả sử tốc độ lan truyền tín hiệu là 200.000 km/giây, kích thước gói tin báo nhận là không đáng kể. Nếu các bên sử dụng chế độ truyền stop-and-wait thì mất bao lâu để A truyền xong 100 gói tin, tính theo đơn vị mili giây. (Chỉ ghi đáp án số, không ghi đơn vị)",
+   "options": [],
+   "answer": "92",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      33,
+      36
+     ],
+     "no": "39"
+    }
+   ],
+   "explanation": "Phát gói: 8000/10^7 = 0,8 ms; lan truyền mỗi chiều 2/200000 s = 0,01 ms. Mỗi gói: 0,8 + 0,01×2 + 0,1 = 0,92 ms → 100 gói = 92 ms."
+  },
+  {
+   "id": "cn-exam-final-scan:40",
+   "subject": "computer-networks",
+   "chapter": 6,
+   "topic": "HTTP và Web",
+   "type": "single",
+   "stem": "Ưu điểm của HTTP 1.1 so với HTTP 1.0 là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hỗ trợ truyền nhiều loại dữ liệu hơn phiên bản 1.0"
+    },
+    {
+     "key": "B",
+     "text": "Cải thiện khả năng hiển thị trên các trình duyệt web"
+    },
+    {
+     "key": "C",
+     "text": "Hỗ trợ duy trì liên kết TCP để gửi nhiều đối tượng đồng thời"
+    },
+    {
+     "key": "D",
+     "text": "Cho phép truy cập vào nhiều địa chỉ khác nhau đồng thời để tải nội dung trang web về"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      33
+     ],
+     "no": "40"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-final-scan:41",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Địa chỉ IP",
+   "type": "multiple",
+   "stem": "Những thay đổi của IPv6 so với IPv4 là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Loại bỏ một số trường trong tiêu đề (header) chuẩn"
+    },
+    {
+     "key": "B",
+     "text": "Truyền thông hướng liên kết"
+    },
+    {
+     "key": "C",
+     "text": "Cung cấp thêm chức năng tìm đường"
+    },
+    {
+     "key": "D",
+     "text": "Truyền thông tin cậy"
+    },
+    {
+     "key": "E",
+     "text": "Sử dụng địa chỉ có kích thước lớn hơn"
+    }
+   ],
+   "answer": [
+    "A",
+    "E"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      14
+     ],
+     "no": "41"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-final-scan:42",
+   "subject": "computer-networks",
+   "chapter": 2,
+   "topic": "Phương tiện truyền dẫn",
+   "type": "single",
+   "stem": "Băng tần trên loại đường truyền nào sau đây là rộng nhất?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cáp đồng trục"
+    },
+    {
+     "key": "B",
+     "text": "Các loại đường truyền trên đều có băng tần như nhau"
+    },
+    {
+     "key": "C",
+     "text": "Cáp quang"
+    },
+    {
+     "key": "D",
+     "text": "Cáp đồng xoắn đôi"
+    },
+    {
+     "key": "E",
+     "text": "Sóng điện từ truyền trong không gian"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      14
+     ],
+     "no": "42"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-final-scan:43",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Chia mạng con",
+   "type": "single",
+   "stem": "Sử dụng mặt nạ nào sau đây để chia mạng 102.191.56.16 /20 thành 16 mạng con?",
+   "options": [
+    {
+     "key": "A",
+     "text": "255.255.255.0"
+    },
+    {
+     "key": "B",
+     "text": "16.0.0.0"
+    },
+    {
+     "key": "C",
+     "text": "255.255.255.240"
+    },
+    {
+     "key": "D",
+     "text": "255.255.255.16"
+    },
+    {
+     "key": "E",
+     "text": "255.255.255.224"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      13,
+      14
+     ],
+     "no": "43"
+    }
+   ],
+   "explanation": "16 = 2^4 → mượn 4 bit: /24."
+  },
+  {
+   "id": "cn-exam-final-scan:44",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "TCP",
+   "type": "multiple",
+   "stem": "Trong những phát biểu dưới đây, phát biểu nào là SAI về cơ chế truyền thông của TCP? (2 đáp án)",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cho phép gửi gói tin theo cơ chế đường ống (pipeline) để tăng hiệu suất truyền"
+    },
+    {
+     "key": "B",
+     "text": "Đánh số gói tin để phục vụ cho quá trình truyền thông tin cậy"
+    },
+    {
+     "key": "C",
+     "text": "Sử dụng ACK để báo nhận thành công và NAK để báo nhận thất bại"
+    },
+    {
+     "key": "D",
+     "text": "Phát hiện tắc nghẽn thông qua việc gói tin bị mất"
+    },
+    {
+     "key": "E",
+     "text": "Bên nhận sẽ báo lại cho bên gửi giảm tốc độ truyền khi bị tràn bộ đệm bên nhận"
+    },
+    {
+     "key": "F",
+     "text": "Sử dụng quá trình bắt tay ba bước (three-way handshaking) để thiết lập và hủy bỏ liên kết"
+    }
+   ],
+   "answer": [
+    "C",
+    "F"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      13,
+      30
+     ],
+     "no": "44"
+    }
+   ],
+   "explanation": "TCP không dùng NAK; hủy liên kết dùng 4 bước (FIN/ACK mỗi chiều)."
+  },
+  {
+   "id": "cn-exam-final-scan:45",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "TCP",
+   "type": "short",
+   "stem": "Trong hoạt động của giao thức TCP, bên nhận nhận được một gói tin có giá trị Sequence Number là 5601, phần thân có kích thước là 1400 byte. Gói tin báo nhận có giá trị ACK Number là bao nhiêu?",
+   "options": [],
+   "answer": "7001",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      30
+     ],
+     "no": "45"
+    }
+   ],
+   "explanation": "5601 + 1400 = 7001."
+  },
+  {
+   "id": "cn-exam-final-scan:46",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "UDP",
+   "type": "multiple",
+   "stem": "Phát biểu nào sau đây là đúng về giao thức UDP?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Gửi dữ liệu của ứng dụng ngay mà không cần thiết lập liên kết"
+    },
+    {
+     "key": "B",
+     "text": "Phát lại dữ liệu khi có lỗi"
+    },
+    {
+     "key": "C",
+     "text": "Gửi dữ liệu nhanh nhất có thể"
+    },
+    {
+     "key": "D",
+     "text": "Là giao thức nằm ở tầng giao vận"
+    }
+   ],
+   "answer": [
+    "A",
+    "C",
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      11,
+      27
+     ],
+     "no": "46"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-final-scan:47",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Hình trạng mạng",
+   "type": "short",
+   "stem": "Đâu là đặc điểm của các hình trạng mạng? (Hình trục – Bus / Hình vòng – Ring / Hình lưới – Mesh / Hình sao – Star)\n(1) Sử dụng một đường truyền dùng chung cho mọi nút\n(2) Có liên kết giữa mọi cặp nút\n(3) Tất cả các nút kết nối với một thiết bị trung tâm\n(4) Các nút kết nối thành đường khép kín",
+   "options": [],
+   "answer": "(1) Hình trục; (2) Hình lưới; (3) Hình sao; (4) Hình vòng",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      11,
+      27
+     ],
+     "no": "47"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-final-scan:48",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Kiểm soát luồng và lỗi ARQ",
+   "type": "short",
+   "stem": "Một nút mạng cần truyền đi 10 gói tin đi ở chế độ pipeline sử dụng thuật toán Go-back-N, với kích thước cửa sổ gửi là 5 gói tin. Nếu có time-out khi gửi gói tin đầu tiên thì bao nhiêu gói tin đã được phát khi nút mạng truyền xong?",
+   "options": [],
+   "answer": "15",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      11,
+      27
+     ],
+     "no": "48"
+    }
+   ],
+   "explanation": "Lần đầu phát gói 1–5; gói 1 time-out nên phát lại cả 1–5, sau đó phát 6–10: 5 + 10 = 15."
+  },
+  {
+   "id": "cn-exam-final-scan:49",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Phát hiện và sửa lỗi",
+   "type": "single",
+   "stem": "Trong các loại mã phát hiện lỗi dưới đây, mã nào có khả năng phát hiện lỗi tốt nhất?",
+   "options": [
+    {
+     "key": "A",
+     "text": "CRC-32"
+    },
+    {
+     "key": "B",
+     "text": "CRC-16"
+    },
+    {
+     "key": "C",
+     "text": "Checksum"
+    },
+    {
+     "key": "D",
+     "text": "Parity"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      32
+     ],
+     "no": "49"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-final-scan:51",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Tham số đường truyền",
+   "type": "multiple",
+   "stem": "Các yếu tố nào sau đây ảnh hưởng đến trễ khứ hồi (Round Trip Time) trong mạng? (Chọn tất cả đáp án có thể)",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tốc độ xử lý của các thiết bị mạng"
+    },
+    {
+     "key": "B",
+     "text": "Tải trên đường truyền"
+    },
+    {
+     "key": "C",
+     "text": "Băng thông đường truyền"
+    },
+    {
+     "key": "D",
+     "text": "Tốc độ xử lý của nút nhận"
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      4
+     ],
+     "no": "51"
+    }
+   ],
+   "explanation": "Đáp án đề 20181 câu 10 (cn-exam-dapan1, trang 4–5) liệt kê cả bốn yếu tố, cộng thêm khoảng cách."
+  },
+  {
+   "id": "cn-exam-final-scan:52",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "TCP",
+   "type": "multiple",
+   "stem": "Trong hoạt động của giao thức TCP, bên gửi thực hiện hoạt động nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chờ báo nhận"
+    },
+    {
+     "key": "B",
+     "text": "Yêu cầu thiết lập liên kết trước khi gửi dữ liệu"
+    },
+    {
+     "key": "C",
+     "text": "Gửi dữ liệu với khả năng cao nhất"
+    },
+    {
+     "key": "D",
+     "text": "Phát lại dữ liệu khi có lỗi"
+    },
+    {
+     "key": "E",
+     "text": "Đặt bộ đếm chờ time-out cho dữ liệu được gửi đi"
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "D",
+    "E"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      4
+     ],
+     "no": "52"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-final-scan:54",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "ICMP",
+   "type": "single",
+   "stem": "Nếu có lỗi xảy ra khi chuyển tiếp một gói tin IP, giao thức nào được sử dụng để gửi thông điệp báo lỗi?",
+   "options": [
+    {
+     "key": "A",
+     "text": "ARP"
+    },
+    {
+     "key": "B",
+     "text": "ICMP"
+    },
+    {
+     "key": "C",
+     "text": "DHCP"
+    },
+    {
+     "key": "D",
+     "text": "OSPF"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      16,
+      17
+     ],
+     "no": "54"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-final-scan:56",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Phát hiện và sửa lỗi",
+   "type": "short",
+   "stem": "Tính checksum 4 bit cho đoạn dữ liệu 0010 1001 0001. (Viết đáp án là chuỗi bit, không có dấu cách trắng)",
+   "options": [],
+   "answer": "0011",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      28
+     ],
+     "no": "56"
+    }
+   ],
+   "explanation": "0010 + 1001 + 0001 = 1100 → bù 1 = 0011."
+  },
+  {
+   "id": "cn-exam-final-scan:57",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Định tuyến",
+   "type": "single",
+   "stem": "Giao thức nào sau đây được router sử dụng để tìm đường đi tới một AS (Autonomous System)?",
+   "options": [
+    {
+     "key": "A",
+     "text": "OSPF"
+    },
+    {
+     "key": "B",
+     "text": "Không phải các giao thức đã liệt kê"
+    },
+    {
+     "key": "C",
+     "text": "BGP"
+    },
+    {
+     "key": "D",
+     "text": "RIP"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      28
+     ],
+     "no": "57"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-final-scan:58",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Chuyển mạch LAN",
+   "type": "single",
+   "stem": "Làm thế nào để switch cập nhật bảng MAC của các máy kết nối đến switch đó?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Không cần thiết cập nhật bảng MAC của switch"
+    },
+    {
+     "key": "B",
+     "text": "Switch thu thập thông tin của mạng cục bộ và dùng các giao thức định tuyến để dựng nên bảng MAC"
+    },
+    {
+     "key": "C",
+     "text": "Thông qua địa chỉ nguồn của các gói tin MAC được gửi đến switch từ các máy kết nối với nó"
+    },
+    {
+     "key": "D",
+     "text": "Switch định kỳ yêu cầu các máy kết nối với switch gửi thông tin địa chỉ MAC cho switch"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      20,
+      28
+     ],
+     "no": "58"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-final-scan:59",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Điều khiển truy nhập đường truyền",
+   "type": "short",
+   "stem": "Mỗi đặc điểm sau đây là của phương pháp điều khiển truy nhập đường truyền nào?\n(1) Các nút lần lượt sử dụng đường truyền\n(2) Kiểm tra sự có mặt của sóng mang trên đường truyền\n(3) Mỗi nút truyền trên một băng tần\n(4) Truyền dữ liệu đi ngay mà không kiểm tra trạng thái đường truyền",
+   "options": [],
+   "answer": "(1) Token passing; (2) CSMA; (3) FDMA; (4) Pure Aloha",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      20
+     ],
+     "no": "59"
+    }
+   ],
+   "note": "Danh sách lựa chọn trong ô xổ xuống không hiện trong ảnh; tên phương pháp suy từ mô tả."
+  },
+  {
+   "id": "cn-exam-final-scan:60",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Địa chỉ IP",
+   "type": "multiple",
+   "stem": "Địa chỉ nào dưới đây thuộc phân lớp C?",
+   "options": [
+    {
+     "key": "A",
+     "text": "172.16.1.1"
+    },
+    {
+     "key": "B",
+     "text": "202.191.56.65"
+    },
+    {
+     "key": "C",
+     "text": "192.168.1.1"
+    },
+    {
+     "key": "D",
+     "text": "8.8.8.8"
+    }
+   ],
+   "answer": [
+    "B",
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-final-scan",
+     "pages": [
+      20
+     ],
+     "no": "60"
+    }
+   ],
+   "explanation": "Lớp C: octet đầu từ 192 đến 223."
+  }
+ ],
+ "shared_question_refs": [
+  "cn-exam-ck20241:11f",
+  "cn-exam-ck20221:24",
+  "cn-exam-ck20241:6f",
+  "cn-exam-ck20241:12b",
+  "cn-exam-ck20221:f54a19"
+ ]
+}

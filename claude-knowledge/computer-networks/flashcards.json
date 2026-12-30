@@ -1,0 +1,2655 @@
+[
+ {
+  "id": "fc-cn-ch01-q01",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "front": "Trễ nào phụ thuộc kích thước gói, trễ nào phụ thuộc khoảng cách?",
+  "back": "Trễ truyền tin L/R phụ thuộc kích thước gói; trễ lan truyền d/s phụ thuộc khoảng cách.",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     79
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-cn-ch01-q02",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "front": "Chuyển mạch gói mất gói khi nào?",
+  "back": "Khi gói đến lúc hàng đợi của nút trung gian đã đầy.",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     74
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-cn-ch01-q03",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "front": "Hub, switch, router hoạt động tới tầng mấy?",
+  "back": "Hub tầng 1, switch tầng 2, router tầng 3.",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     103
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-cn-ch01-q04",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "front": "Kiến trúc TCP/IP gộp những tầng nào của OSI?",
+  "back": "Gộp ba tầng Ứng dụng, Trình diễn, Phiên vào một tầng Ứng dụng.",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     101
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-cn-ch01-q05",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "front": "Vì sao TCP/IP có dạng đồng hồ cát?",
+  "back": "Tầng mạng chỉ dùng một giao thức liên mạng là IP, nên trên và dưới đều thay đổi độc lập được.",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     107
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-cn-ch01-q06",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "front": "Độ dài địa chỉ MAC, IPv4 và số hiệu cổng?",
+  "back": "48 bit, 32 bit và 16 bit.",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     126,
+     128
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-cn-ch01-01t",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "front": "Mạng máy tính là gì?",
+  "back": "Tập hợp máy tính kết nối với nhau bằng đường truyền theo một kiến trúc mạng",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     11
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch01-02t",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "front": "Topology (hình trạng mạng) là gì?",
+  "back": "Cách các nút mạng được nối với nhau, gồm hình trạng vật lý và logic",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     14
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch01-03t",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "front": "Giao thức (protocol) là gì?",
+  "back": "Quy tắc trao đổi dữ liệu giữa các thực thể đồng cấp",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     14
+    ]
+   },
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     96
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch01-04t",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "front": "Chuyển mạch kênh (circuit switching) là gì?",
+  "back": "Cấp tài nguyên đường truyền dành riêng cho từng kết nối trước khi truyền",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     54
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch01-05t",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "front": "Chuyển mạch gói (packet switching) là gì?",
+  "back": "Chia dữ liệu thành gói, chuyển tiếp độc lập dựa trên header, dùng chung tài nguyên",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     63,
+     65
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch01-06t",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "front": "Store-and-forward là gì?",
+  "back": "Nút trung gian phải nhận đủ gói tin rồi mới chuyển tiếp",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     66
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch01-07t",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "front": "Thông lượng (throughput) là gì?",
+  "back": "Tốc độ truyền tin thực tế qua một điểm trong mạng",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     76
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch01-08t",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "front": "Nút thắt cổ chai (bottleneck) là gì?",
+  "back": "Điểm trên đường truyền làm giới hạn thông lượng toàn tuyến",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     77
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch01-09t",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "front": "Trễ truyền tin (transmission delay) là gì?",
+  "back": "Thời gian đẩy hết gói tin lên đường truyền, L/R",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     79
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch01-10t",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "front": "Trễ lan truyền (propagation delay) là gì?",
+  "back": "Thời gian tín hiệu đi hết độ dài đường truyền, d/s",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     79
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch01-11t",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "front": "RTT là gì?",
+  "back": "Thời gian trễ khứ hồi giữa hai nút",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     83
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch01-12t",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "front": "MTU là gì?",
+  "back": "Kích thước tối đa của gói tin truyền được trên một đường truyền",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     84
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch01-13t",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "front": "SAP (điểm truy cập dịch vụ) là gì?",
+  "back": "Nơi tầng trên sử dụng dịch vụ tầng dưới cung cấp, không cần biết cách thực hiện",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     90
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch01-14t",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "front": "PDU là gì?",
+  "back": "Đơn vị dữ liệu của một tầng, gồm header và payload",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     92
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch01-15t",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "front": "Đóng gói (encapsulation) là gì?",
+  "back": "Bên gửi thêm header của tầng hiện tại vào dữ liệu nhận từ tầng trên",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     93
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch01-01f",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "front": "Công thức: Trễ truyền tin",
+  "back": "$$d_{trans}=\\frac LR$$\n\nĐiều kiện: Tính cho một gói trên một liên kết",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     79
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch01-02f",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "front": "Công thức: Trễ lan truyền",
+  "back": "$$d_{prop}=\\frac ds$$\n\nĐiều kiện: Một liên kết; cáp thường lấy s ≈ 2·10^8 m/s",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     79
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch01-03f",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "front": "Công thức: Tổng trễ tại một nút",
+  "back": "$$d_{nodal}=d_{proc}+d_{queue}+d_{trans}+d_{prop}$$\n\nĐiều kiện: Cộng qua từng nút trên đường đi",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     79,
+     80
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch01-04f",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "front": "Công thức: Cường độ lưu lượng",
+  "back": "$$\\rho=\\frac{La}R$$\n\nĐiều kiện: ρ gần 0: trễ hàng đợi nhỏ; ρ → 1: trễ rất lớn; ρ > 1: hàng đợi tràn, mất gói",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     81
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch01-05f",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "front": "Công thức: Thông lượng qua nhiều liên kết",
+  "back": "$$T=\\min(R_1,R_2,\\dots,R_n)$$\n\nĐiều kiện: Các liên kết nối tiếp, không chia sẻ với luồng khác",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     77
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch01-06f",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "front": "Công thức: Xác suất đúng k trong n người dùng cùng truyền",
+  "back": "$$P(k)=C_n^kp^k(1-p)^{n-k}$$\n\nĐiều kiện: Các người dùng độc lập, mỗi người hoạt động với xác suất p",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     67,
+     68
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch01-07f",
+  "subject": "computer-networks",
+  "chapter": 1,
+  "front": "Công thức: Tỉ lệ mất gói",
+  "back": "$$\\frac{\\text{số gói mất}}{\\text{tổng số gói truyền}}$$\n\nĐiều kiện: Trong một khoảng quan sát",
+  "refs": [
+   {
+    "doc": "cn-lec-ch01",
+    "pages": [
+     75
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch02-q01",
+  "subject": "computer-networks",
+  "chapter": 2,
+  "front": "Vì sao Manchester đồng bộ tốt?",
+  "back": "Luôn có chuyển mức giữa mỗi chu kỳ bit nên bên nhận lấy lại được nhịp.",
+  "refs": [
+   {
+    "doc": "cn-lec-ch02",
+    "pages": [
+     25,
+     27
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-cn-ch02-q02",
+  "subject": "computer-networks",
+  "chapter": 2,
+  "front": "Nhược điểm của Manchester?",
+  "back": "Cần băng thông cao, gấp đôi NRZ ở cùng tốc độ dữ liệu.",
+  "refs": [
+   {
+    "doc": "cn-lec-ch02",
+    "pages": [
+     27
+    ]
+   },
+   {
+    "doc": "cn-lec-ch02",
+    "pages": [
+     34
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-cn-ch02-q03",
+  "subject": "computer-networks",
+  "chapter": 2,
+  "front": "Vai trò của mã 4B/5B?",
+  "back": "Tránh chuỗi bit 0 dài gây mất đồng bộ cho NRZ-I và MLT-3.",
+  "refs": [
+   {
+    "doc": "cn-lec-ch02",
+    "pages": [
+     33
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-cn-ch02-q04",
+  "subject": "computer-networks",
+  "chapter": 2,
+  "front": "UTP và STP khác nhau ở đâu?",
+  "back": "STP có lớp bọc chống nhiễu, UTP thì không.",
+  "refs": [
+   {
+    "doc": "cn-lec-ch02",
+    "pages": [
+     9
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-cn-ch02-01t",
+  "subject": "computer-networks",
+  "chapter": 2,
+  "front": "Song công (full duplex) là gì?",
+  "back": "Truyền hai chiều tại cùng một thời điểm",
+  "refs": [
+   {
+    "doc": "cn-lec-ch02",
+    "pages": [
+     14
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch02-02t",
+  "subject": "computer-networks",
+  "chapter": 2,
+  "front": "Bán song công (half duplex) là gì?",
+  "back": "Truyền được hai chiều nhưng mỗi thời điểm chỉ một chiều",
+  "refs": [
+   {
+    "doc": "cn-lec-ch02",
+    "pages": [
+     14
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch02-03t",
+  "subject": "computer-networks",
+  "chapter": 2,
+  "front": "DTE / DCE là gì?",
+  "back": "Thiết bị đầu cuối dữ liệu / thiết bị cuối kênh dữ liệu trực tiếp truyền bit lên đường truyền",
+  "refs": [
+   {
+    "doc": "cn-lec-ch02",
+    "pages": [
+     16
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch02-04t",
+  "subject": "computer-networks",
+  "chapter": 2,
+  "front": "Mã đường truyền (line coding) là gì?",
+  "back": "Biến đổi bit thành dạng tín hiệu phù hợp để truyền trên đường truyền vật lý",
+  "refs": [
+   {
+    "doc": "cn-lec-ch02",
+    "pages": [
+     21
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch02-05t",
+  "subject": "computer-networks",
+  "chapter": 2,
+  "front": "Mã Manchester là gì?",
+  "back": "Mã luôn chuyển mức điện áp giữa chu kỳ bit nên tự đồng bộ và không có thành phần một chiều",
+  "refs": [
+   {
+    "doc": "cn-lec-ch02",
+    "pages": [
+     25,
+     27
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch02-06t",
+  "subject": "computer-networks",
+  "chapter": 2,
+  "front": "Bipolar AMI là gì?",
+  "back": "Mã dùng ba mức, bit 0 là mức 0, bit 1 luân phiên +V và −V",
+  "refs": [
+   {
+    "doc": "cn-lec-ch02",
+    "pages": [
+     28
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch02-07t",
+  "subject": "computer-networks",
+  "chapter": 2,
+  "front": "MLT-3 là gì?",
+  "back": "Mã ba mức tuần hoàn 0, +V, 0, −V; bit 1 chuyển mức, bit 0 giữ mức",
+  "refs": [
+   {
+    "doc": "cn-lec-ch02",
+    "pages": [
+     31
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch02-08t",
+  "subject": "computer-networks",
+  "chapter": 2,
+  "front": "Mã nB/mB là gì?",
+  "back": "Thay khối n bit dữ liệu bằng khối m bit mã, m > n",
+  "refs": [
+   {
+    "doc": "cn-lec-ch02",
+    "pages": [
+     33
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch02-09t",
+  "subject": "computer-networks",
+  "chapter": 2,
+  "front": "Baud là gì?",
+  "back": "Đơn vị tốc độ tín hiệu, số đơn vị tín hiệu truyền trong một giây",
+  "refs": [
+   {
+    "doc": "cn-lec-ch02",
+    "pages": [
+     34
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch02-01f",
+  "subject": "computer-networks",
+  "chapter": 2,
+  "front": "Công thức: Tốc độ dữ liệu và tốc độ tín hiệu",
+  "back": "$$R=D\\cdot\\log_2M$$\n\nĐiều kiện: M là số trạng thái của mỗi đơn vị tín hiệu; mã NRZ có R = D, mã Manchester có R = D/2",
+  "refs": [
+   {
+    "doc": "cn-lec-ch02",
+    "pages": [
+     34
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch02-02f",
+  "subject": "computer-networks",
+  "chapter": 2,
+  "front": "Công thức: Hiệu suất mã khối nB/mB",
+  "back": "$$\\eta=\\frac nm$$\n\nĐiều kiện: Tỉ lệ bit dữ liệu trên bit truyền",
+  "refs": [
+   {
+    "doc": "cn-lec-ch02",
+    "pages": [
+     33
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch03-q01",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "front": "Switch học từ địa chỉ nguồn hay đích?",
+  "back": "Học từ MAC nguồn, chuyển tiếp theo MAC đích.",
+  "refs": [
+   {
+    "doc": "cn-lec-ch03",
+    "pages": [
+     43,
+     44
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-cn-ch03-q02",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "front": "Switch làm gì khi không biết MAC đích?",
+  "back": "Gửi frame ra tất cả các cổng, trừ cổng nhận.",
+  "refs": [
+   {
+    "doc": "cn-lec-ch03",
+    "pages": [
+     44,
+     45
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-cn-ch03-q03",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "front": "Vì sao WiFi không dùng CSMA/CD?",
+  "back": "Nút không dây không thể vừa truyền vừa nghe để phát hiện đụng độ, lại có vấn đề trạm ẩn.",
+  "refs": [
+   {
+    "doc": "cn-lec-ch03",
+    "pages": [
+     34
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-cn-ch03-q04",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "front": "Vì sao CSMA nghe đường truyền rỗi mà vẫn đụng độ?",
+  "back": "Do trễ lan truyền, tín hiệu của nút khác chưa kịp tới.",
+  "refs": [
+   {
+    "doc": "cn-lec-ch03",
+    "pages": [
+     31,
+     32
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-cn-ch03-q05",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "front": "Hai VLAN trên cùng một switch liên lạc với nhau bằng gì?",
+  "back": "Phải qua router (thiết bị tầng 3).",
+  "refs": [
+   {
+    "doc": "cn-lec-ch03",
+    "pages": [
+     64
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-cn-ch03-q06",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "front": "Trường EtherType dùng để làm gì?",
+  "back": "Cho biết giao thức tầng trên, ví dụ IP.",
+  "refs": [
+   {
+    "doc": "cn-lec-ch03",
+    "pages": [
+     54
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-cn-ch03-01t",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "front": "Frame (khung tin) là gì?",
+  "back": "Đơn vị dữ liệu của tầng liên kết dữ liệu",
+  "refs": [
+   {
+    "doc": "cn-lec-ch03",
+    "pages": [
+     5
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch03-02t",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "front": "Địa chỉ MAC là gì?",
+  "back": "Địa chỉ vật lý 48 bit gắn với cổng mạng, không phân cấp",
+  "refs": [
+   {
+    "doc": "cn-lec-ch03",
+    "pages": [
+     8
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch03-03t",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "front": "CRC là gì?",
+  "back": "Mã phát hiện lỗi lấy từ phần dư phép chia modulo 2 cho đa thức sinh",
+  "refs": [
+   {
+    "doc": "cn-lec-ch03",
+    "pages": [
+     15
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch03-04t",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "front": "Checksum là gì?",
+  "back": "Mã phát hiện lỗi bằng tổng các khối n bit rồi đảo bit",
+  "refs": [
+   {
+    "doc": "cn-lec-ch03",
+    "pages": [
+     11
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch03-05t",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "front": "ALOHA phân khe (Slotted ALOHA) là gì?",
+  "back": "ALOHA chỉ cho truyền ở đầu khe thời gian, hiệu suất tối đa 36,8%",
+  "refs": [
+   {
+    "doc": "cn-lec-ch03",
+    "pages": [
+     30
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch03-06t",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "front": "CSMA/CD là gì?",
+  "back": "Nghe trước và trong khi truyền; phát hiện đụng độ thì dừng, gửi JAM và backoff",
+  "refs": [
+   {
+    "doc": "cn-lec-ch03",
+    "pages": [
+     31,
+     33
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch03-07t",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "front": "CSMA/CA là gì?",
+  "back": "Tránh đụng độ bằng thời gian chờ ngẫu nhiên và RTS/CTS, dùng trong WiFi",
+  "refs": [
+   {
+    "doc": "cn-lec-ch03",
+    "pages": [
+     34,
+     35
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch03-08t",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "front": "Trạm ẩn (hidden station) là gì?",
+  "back": "Trạm không nghe được nhau nhưng cùng truyền tới một đích gây đụng độ",
+  "refs": [
+   {
+    "doc": "cn-lec-ch03",
+    "pages": [
+     34
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch03-09t",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "front": "Token (thẻ bài) là gì?",
+  "back": "Khung đặc biệt luân chuyển; nút giữ thẻ rỗi mới được truyền",
+  "refs": [
+   {
+    "doc": "cn-lec-ch03",
+    "pages": [
+     39
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch03-10t",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "front": "Tự học (self-learning) là gì?",
+  "back": "Switch ghi địa chỉ MAC nguồn và cổng nhận để xây dựng bảng MAC",
+  "refs": [
+   {
+    "doc": "cn-lec-ch03",
+    "pages": [
+     43
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch03-11t",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "front": "VLAN là gì?",
+  "back": "Mạng LAN ảo, nhóm các trạm vào cùng miền quảng bá logic không phụ thuộc vị trí",
+  "refs": [
+   {
+    "doc": "cn-lec-ch03",
+    "pages": [
+     59
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch03-12t",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "front": "Trunk link là gì?",
+  "back": "Liên kết mang dữ liệu của nhiều VLAN, thường nối switch với switch hoặc router",
+  "refs": [
+   {
+    "doc": "cn-lec-ch03",
+    "pages": [
+     63
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch03-13t",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "front": "PON là gì?",
+  "back": "Mạng quang thụ động, nút phân phối chỉ chia tín hiệu, không tiêu thụ điện",
+  "refs": [
+   {
+    "doc": "cn-lec-ch03",
+    "pages": [
+     72
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch03-01f",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "front": "Công thức: Tính CRC",
+  "back": "$$R=(F\\cdot2^k)\\bmod P,\\quad T=F\\cdot2^k+R$$\n\nĐiều kiện: Phép chia modulo 2 (XOR không nhớ); k là bậc đa thức sinh",
+  "refs": [
+   {
+    "doc": "cn-lec-ch03",
+    "pages": [
+     15,
+     16
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch03-02f",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "front": "Công thức: Hiệu suất tối đa của ALOHA",
+  "back": "$$\\eta_{pure}=\\frac1{2e}\\approx18{,}4\\%,\\quad\\eta_{slotted}=\\frac1e\\approx36{,}8\\%$$\n\nĐiều kiện: Nhiều nút, tải tối ưu",
+  "refs": [
+   {
+    "doc": "cn-lec-ch03",
+    "pages": [
+     29,
+     30
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch03-03f",
+  "subject": "computer-networks",
+  "chapter": 3,
+  "front": "Công thức: Kích thước khung tối thiểu của CSMA/CD",
+  "back": "$$L_{min}=2\\cdot d_{prop}\\cdot R$$\n\nĐiều kiện: Điều kiện để phát hiện được đụng độ khi còn đang truyền; suy ra từ nguyên lý vừa truyền vừa nghe, slide không ghi công thức",
+  "refs": [
+   {
+    "doc": "cn-lec-ch03",
+    "pages": [
+     31,
+     33
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch04-q01",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "front": "Khi gói đi qua router, địa chỉ nào đổi, địa chỉ nào giữ?",
+  "back": "MAC nguồn và đích đổi ở mỗi chặng; IP nguồn và đích giữ nguyên (nếu không có NAT).",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     155,
+     157
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-cn-ch04-q02",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "front": "Bốn thông điệp DHCP khi cấp mới, theo thứ tự?",
+  "back": "Discover, Offer, Request, ACK.",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     135,
+     138
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-cn-ch04-q03",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "front": "Các mảnh IP được ghép lại ở đâu?",
+  "back": "Ở trạm đích, không phải ở router.",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     37
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-cn-ch04-q04",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "front": "Vì sao offset phải chia hết cho 8 byte?",
+  "back": "Trường offset tính theo đơn vị 8 byte.",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     38
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-cn-ch04-q05",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "front": "traceroute hoạt động dựa trên trường nào?",
+  "back": "TTL: tăng dần từ 1, mỗi router làm TTL về 0 sẽ trả ICMP Time exceeded.",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     148
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-cn-ch04-q06",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "front": "RIP và OSPF dùng giải thuật gì?",
+  "back": "RIP dùng distance vector (Bellman–Ford), OSPF dùng link state (Dijkstra).",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     93,
+     116
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-cn-ch04-q07",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "front": "BGP chọn đường theo tiêu chí nào trước?",
+  "back": "Chính sách của AS, rồi mới tới độ dài đường đi.",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     123
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-cn-ch04-q08",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "front": "BGP dùng giao thức giao vận và cổng nào?",
+  "back": "TCP, cổng 179.",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     129
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-cn-ch04-q09",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "front": "ARP Request gửi kiểu gì, ARP Reply gửi kiểu gì?",
+  "back": "Request quảng bá, Reply gửi riêng cho máy hỏi.",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     153,
+     154
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-cn-ch04-01t",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "front": "Datagram là gì?",
+  "back": "Đơn vị dữ liệu của tầng mạng",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     4
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch04-02t",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "front": "Best effort là gì?",
+  "back": "Cố gắng chuyển tốt nhất có thể nhưng không bảo đảm tới đích",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     9
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch04-03t",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "front": "CIDR là gì?",
+  "back": "Đánh địa chỉ không phân lớp, độ dài phần mạng bất kỳ, viết dạng /n",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     17
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch04-04t",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "front": "Mặt nạ mạng (netmask) là gì?",
+  "back": "Dãy bit cho biết bao nhiêu bit đầu của địa chỉ là phần mạng",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     18
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch04-05t",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "front": "Địa chỉ quảng bá là gì?",
+  "back": "Địa chỉ có mọi bit HostID bằng 1, gửi tới tất cả máy trong mạng",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     15
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch04-06t",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "front": "Địa chỉ riêng (private address) là gì?",
+  "back": "Dải địa chỉ chỉ dùng trong mạng nội bộ, không định tuyến trên Internet",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     28
+    ]
+   },
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     52
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch04-07t",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "front": "TTL là gì?",
+  "back": "Số chặng tối đa gói tin còn được đi qua, giảm ở mỗi router",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     34
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch04-08t",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "front": "Phân mảnh (fragmentation) là gì?",
+  "back": "Chia gói IP lớn hơn MTU thành nhiều mảnh, hợp lại ở trạm đích",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     37
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch04-09t",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "front": "Longest matching là gì?",
+  "back": "Quy tắc chọn mục khớp có mặt nạ dài nhất khi tra bảng chuyển tiếp",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     46
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch04-10t",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "front": "NAT là gì?",
+  "back": "Cơ chế đổi địa chỉ IP trong gói tin khi đi qua thiết bị, thường giữa địa chỉ riêng và công cộng",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     51,
+     53
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch04-11t",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "front": "PAT là gì?",
+  "back": "Dạng NAT ánh xạ N:1, phân biệt các máy trong bằng số hiệu cổng",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     58
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch04-12t",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "front": "Anycast là gì?",
+  "back": "Địa chỉ gán cho nhóm cổng, gói tin tới nút gần nhất",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     67
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch04-13t",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "front": "Hệ tự trị (AS) là gì?",
+  "back": "Tập hợp nút mạng có cùng chính sách định tuyến, có số hiệu riêng",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     87
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch04-14t",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "front": "Distance vector là gì?",
+  "back": "Giải thuật định tuyến trao đổi vector khoảng cách với hàng xóm, dựa trên Bellman–Ford",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     92,
+     93
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch04-15t",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "front": "Link state là gì?",
+  "back": "Giải thuật mà mỗi nút biết topo toàn mạng rồi chạy Dijkstra",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     103
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch04-16t",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "front": "Count-to-infinity là gì?",
+  "back": "Hiện tượng khoảng cách tăng dần vô hạn khi một liên kết hỏng trong distance vector",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     97
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch04-17t",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "front": "Path vector là gì?",
+  "back": "Cách định tuyến của BGP, quảng bá danh sách AS trên đường đi",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     122
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch04-18t",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "front": "DHCP là gì?",
+  "back": "Giao thức tự động cấp cấu hình IP cho máy trạm",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     133
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch04-19t",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "front": "ICMP là gì?",
+  "back": "Giao thức báo lỗi và truy vấn trạng thái ở tầng mạng",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     142
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch04-20t",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "front": "ARP là gì?",
+  "back": "Giao thức tìm địa chỉ MAC khi biết địa chỉ IP trong cùng mạng",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     152
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch04-01f",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "front": "Công thức: Số địa chỉ máy trạm của mạng /n",
+  "back": "$$N=2^{32-n}-2$$\n\nĐiều kiện: IPv4; trừ địa chỉ mạng và địa chỉ quảng bá",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     21
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch04-02f",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "front": "Công thức: Chia mạng con",
+  "back": "$$2^k\\ge S,\\quad n'=n+k$$\n\nĐiều kiện: Chia mạng /n thành S mạng con bằng nhau",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     27
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch04-03f",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "front": "Công thức: Kích thước header IPv4",
+  "back": "$$L_{header}=4\\cdot HLEN\\ \\text{byte}$$\n\nĐiều kiện: HLEN từ 5 đến 15, tức 20–60 byte",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     32
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch04-04f",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "front": "Công thức: Dữ liệu tối đa mỗi mảnh",
+  "back": "$$D=8\\left\\lfloor\\frac{MTU-20}8\\right\\rfloor,\\quad \\text{offset}_i=\\frac{(i-1)D}8$$\n\nĐiều kiện: Header 20 byte không có tùy chọn; mảnh cuối mang phần còn lại",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     38,
+     39
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch04-05f",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "front": "Công thức: Phương trình Bellman–Ford",
+  "back": "$$d_x(y)=\\min_v\\{c(x,v)+d_v(y)\\}$$\n\nĐiều kiện: v chạy qua mọi hàng xóm của x",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     93
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch04-06f",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "front": "Công thức: Cập nhật trong Dijkstra",
+  "back": "$$d[v]=\\min(d[v],\\ d[u]+c(u,v))$$\n\nĐiều kiện: Chi phí không âm; u vừa được đưa vào tập đã xét",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     107
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch04-07f",
+  "subject": "computer-networks",
+  "chapter": 4,
+  "front": "Công thức: Chi phí mặc định OSPF",
+  "back": "$$cost=\\frac{100\\ \\text{Mbps}}{\\text{băng thông cổng}}$$\n\nĐiều kiện: Làm tròn, giá trị nhỏ nhất là 1; quản trị viên có thể đặt lại",
+  "refs": [
+   {
+    "doc": "cn-lec-ch04",
+    "pages": [
+     112,
+     113
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch05-q01",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "front": "Ba bước bắt tay TCP?",
+  "back": "SYN, SYN/ACK, ACK.",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     40
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-cn-ch05-q02",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "front": "Ack# = 100 nghĩa là gì?",
+  "back": "Đã nhận đúng mọi byte tới 99, đang chờ byte 100.",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     41,
+     42
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-cn-ch05-q03",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "front": "Go-back-N và Selective Repeat khác nhau thế nào khi mất một gói?",
+  "back": "Go-back-N gửi lại cả cửa sổ; Selective Repeat chỉ gửi lại gói mất.",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     31,
+     35
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-cn-ch05-q04",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "front": "Timeout và 3 ACK trùng làm Cwnd thay đổi thế nào?",
+  "back": "Timeout: Cwnd = 1 MSS. 3 ACK trùng: Cwnd = một nửa.",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     69
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-cn-ch05-q05",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "front": "Kiểm soát luồng khác kiểm soát tắc nghẽn thế nào?",
+  "back": "Luồng bảo vệ bên nhận (Rwnd); tắc nghẽn bảo vệ mạng (Cwnd).",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     37
+    ]
+   },
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     63
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-cn-ch05-q06",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "front": "Vì sao cần số thứ tự gói tin?",
+  "back": "Để bên nhận nhận ra gói lặp khi ACK bị lỗi hoặc mất.",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     21,
+     22
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-cn-ch05-q07",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "front": "Router có cài tầng giao vận không?",
+  "back": "Không cần cho việc chuyển tiếp; tầng này cài ở hệ thống cuối.",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     5
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-cn-ch05-01t",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "front": "Socket là gì?",
+  "back": "Đối tượng dịch vụ mà tầng giao vận cung cấp cho tiến trình ứng dụng",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     8
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch05-02t",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "front": "Dồn kênh / phân kênh (mux/demux) là gì?",
+  "back": "Gom dữ liệu nhiều tiến trình để gửi / giao dữ liệu tới đúng socket ở bên nhận",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     9,
+     10
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch05-03t",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "front": "UDP là gì?",
+  "back": "Giao thức giao vận không liên kết, không tin cậy, header nhỏ",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     12
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch05-04t",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "front": "TCP là gì?",
+  "back": "Giao thức giao vận hướng liên kết, tin cậy, truyền theo dòng byte",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     37
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch05-05t",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "front": "Stop-and-wait là gì?",
+  "back": "Gửi một gói rồi chờ ACK mới gửi gói tiếp",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     19
+    ]
+   },
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     27
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch05-06t",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "front": "Go-back-N là gì?",
+  "back": "Cơ chế pipeline gửi lại mọi gói trong cửa sổ khi timeout",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     34
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch05-07t",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "front": "Selective Repeat là gì?",
+  "back": "Cơ chế pipeline chỉ gửi lại gói bị mất, bên nhận đệm gói sai thứ tự",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     30,
+     31
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch05-08t",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "front": "ACK tích lũy là gì?",
+  "back": "Ack# = i xác nhận đã nhận mọi byte trước i",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     54
+    ]
+   },
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     60
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch05-09t",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "front": "Kiểm soát luồng (flow control) là gì?",
+  "back": "Giới hạn lượng gửi theo Rwnd để không làm tràn bộ đệm bên nhận",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     63,
+     65
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch05-10t",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "front": "Kiểm soát tắc nghẽn (congestion control) là gì?",
+  "back": "Điều chỉnh Cwnd để không làm quá tải mạng",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     66,
+     69
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch05-11t",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "front": "Slow start là gì?",
+  "back": "Giai đoạn Cwnd bắt đầu từ 1 MSS và tăng gấp đôi sau mỗi RTT",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     68
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch05-12t",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "front": "ssthresh là gì?",
+  "back": "Ngưỡng chuyển từ slow start sang tránh tắc nghẽn",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     68
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch05-13t",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "front": "Phục hồi nhanh (fast recovery) là gì?",
+  "back": "Phát lại ngay khi nhận thêm 3 ACK trùng lặp, không đợi timeout",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     45
+    ]
+   },
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     69
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch05-01f",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "front": "Công thức: Hiệu năng stop-and-wait",
+  "back": "$$U=\\frac{L/R}{RTT+L/R}$$\n\nĐiều kiện: Không lỗi, bỏ qua thời gian truyền ACK",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     27
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch05-02f",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "front": "Công thức: Hiệu năng pipeline",
+  "back": "$$U=\\frac{n\\cdot L/R}{RTT+L/R}$$\n\nĐiều kiện: n gói gửi liên tục, giá trị không vượt quá 1",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     29
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch05-03f",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "front": "Công thức: Số báo nhận TCP",
+  "back": "$$Ack\\#=Seq\\#+\\text{số byte dữ liệu}$$\n\nĐiều kiện: Segment nhận đúng thứ tự; SYN/FIN tính như 1 byte",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     42
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch05-04f",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "front": "Công thức: Lượng dữ liệu gửi tối đa",
+  "back": "$$W=\\min(Rwnd,Cwnd)$$\n\nĐiều kiện: Tổng dữ liệu đã gửi mà chưa được báo nhận",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     63
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch05-05f",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "front": "Công thức: Cửa sổ nhận",
+  "back": "$$Rwnd=RcvBuffer-(LastByteRcvd-LastByteRead)$$\n\nĐiều kiện: Tính ở bên nhận",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     64
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch05-06f",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "front": "Công thức: Ước lượng RTT",
+  "back": "$$EstRTT_i=\\alpha\\,EstRTT_{i-1}+(1-\\alpha)\\,SampleRTT_{i-1}$$\n\nĐiều kiện: 0 < α < 1, Jacobson đề nghị α = 0,875",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     56
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch05-07f",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "front": "Công thức: Độ lệch và timeout",
+  "back": "$$DevRTT_i=(1-\\beta)DevRTT_{i-1}+\\beta|SampleRTT_{i-1}-EstRTT_{i-1}|,\\quad Timeout_i=EstRTT_i+4\\,DevRTT_i$$\n\nĐiều kiện: β = 0,25",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     57
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch05-08f",
+  "subject": "computer-networks",
+  "chapter": 5,
+  "front": "Công thức: Phản ứng khi tắc nghẽn",
+  "back": "$$ssthresh=\\frac{Cwnd}2;\\quad Cwnd=\\begin{cases}1\\ MSS&\\text{timeout}\\\\ssthresh&\\text{3 ACK trùng}\\end{cases}$$\n\nĐiều kiện: Dùng Cwnd tại thời điểm xảy ra sự kiện",
+  "refs": [
+   {
+    "doc": "cn-lec-ch05",
+    "pages": [
+     69
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch06-q01",
+  "subject": "computer-networks",
+  "chapter": 6,
+  "front": "Cổng mặc định của HTTP, HTTPS, DNS, SMTP, POP, IMAP, FTP?",
+  "back": "80, 443, 53, 25, 110, 143, 21 (điều khiển) và 20 (dữ liệu).",
+  "refs": [
+   {
+    "doc": "cn-lec-ch06",
+    "pages": [
+     27
+    ]
+   },
+   {
+    "doc": "cn-lec-ch06",
+    "pages": [
+     39
+    ]
+   },
+   {
+    "doc": "cn-lec-ch06",
+    "pages": [
+     68,
+     74
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-cn-ch06-q02",
+  "subject": "computer-networks",
+  "chapter": 6,
+  "front": "HTTP/1.0 và HTTP/1.1 khác nhau thế nào về liên kết TCP?",
+  "back": "1.0 mỗi đối tượng một liên kết; 1.1 dùng một liên kết cho nhiều đối tượng.",
+  "refs": [
+   {
+    "doc": "cn-lec-ch06",
+    "pages": [
+     45
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-cn-ch06-q03",
+  "subject": "computer-networks",
+  "chapter": 6,
+  "front": "HTTP/3 chạy trên giao thức nào?",
+  "back": "QUIC, dựa trên UDP.",
+  "refs": [
+   {
+    "doc": "cn-lec-ch06",
+    "pages": [
+     65
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-cn-ch06-q04",
+  "subject": "computer-networks",
+  "chapter": 6,
+  "front": "Vì sao Web cần cookie?",
+  "back": "HTTP không lưu trạng thái, cookie giúp server nhận ra cùng một phiên.",
+  "refs": [
+   {
+    "doc": "cn-lec-ch06",
+    "pages": [
+     49,
+     51
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-cn-ch06-q05",
+  "subject": "computer-networks",
+  "chapter": 6,
+  "front": "POP và IMAP khác nhau ở đâu?",
+  "back": "POP lấy thư về máy; IMAP lưu và xử lý thư trên máy chủ.",
+  "refs": [
+   {
+    "doc": "cn-lec-ch06",
+    "pages": [
+     69
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-cn-ch06-q06",
+  "subject": "computer-networks",
+  "chapter": 6,
+  "front": "Vì sao nói FTP điều khiển out-of-band?",
+  "back": "Lệnh đi trên liên kết cổng 21, tách khỏi liên kết dữ liệu.",
+  "refs": [
+   {
+    "doc": "cn-lec-ch06",
+    "pages": [
+     74
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-cn-ch06-q07",
+  "subject": "computer-networks",
+  "chapter": 6,
+  "front": "Phân giải đệ quy và tương tác khác nhau thế nào?",
+  "back": "Đệ quy: máy được hỏi trả kết quả cuối. Tương tác: chỉ trả về máy cần hỏi tiếp.",
+  "refs": [
+   {
+    "doc": "cn-lec-ch06",
+    "pages": [
+     32,
+     33
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-cn-ch06-01t",
+  "subject": "computer-networks",
+  "chapter": 6,
+  "front": "Client/server là gì?",
+  "back": "Mô hình client gửi yêu cầu, server luôn sẵn sàng đáp ứng",
+  "refs": [
+   {
+    "doc": "cn-lec-ch06",
+    "pages": [
+     8
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch06-02t",
+  "subject": "computer-networks",
+  "chapter": 6,
+  "front": "P2P (ngang hàng) là gì?",
+  "back": "Mô hình các máy vai trò ngang nhau, liên lạc trực tiếp",
+  "refs": [
+   {
+    "doc": "cn-lec-ch06",
+    "pages": [
+     11
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch06-03t",
+  "subject": "computer-networks",
+  "chapter": 6,
+  "front": "Super-peer là gì?",
+  "back": "Nút giữ chỉ mục tài nguyên trong mạng ngang hàng lai",
+  "refs": [
+   {
+    "doc": "cn-lec-ch06",
+    "pages": [
+     18
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch06-04t",
+  "subject": "computer-networks",
+  "chapter": 6,
+  "front": "DNS là gì?",
+  "back": "Hệ thống máy chủ quản lý tên miền và phân giải sang địa chỉ IP",
+  "refs": [
+   {
+    "doc": "cn-lec-ch06",
+    "pages": [
+     21
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch06-05t",
+  "subject": "computer-networks",
+  "chapter": 6,
+  "front": "DNS Resolver là gì?",
+  "back": "Máy chủ chỉ làm nhiệm vụ phân giải, chuyển tiếp truy vấn tới máy chủ khác",
+  "refs": [
+   {
+    "doc": "cn-lec-ch06",
+    "pages": [
+     26
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch06-06t",
+  "subject": "computer-networks",
+  "chapter": 6,
+  "front": "Phân giải đệ quy là gì?",
+  "back": "Máy được hỏi tự hỏi tiếp thay client và trả kết quả cuối cùng",
+  "refs": [
+   {
+    "doc": "cn-lec-ch06",
+    "pages": [
+     32
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch06-07t",
+  "subject": "computer-networks",
+  "chapter": 6,
+  "front": "Phân giải tương tác (lặp) là gì?",
+  "back": "Máy được hỏi trả về địa chỉ của máy cần hỏi tiếp",
+  "refs": [
+   {
+    "doc": "cn-lec-ch06",
+    "pages": [
+     33
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch06-08t",
+  "subject": "computer-networks",
+  "chapter": 6,
+  "front": "URL là gì?",
+  "back": "Địa chỉ định vị tài nguyên và cách truy cập tài nguyên trên mạng",
+  "refs": [
+   {
+    "doc": "cn-lec-ch06",
+    "pages": [
+     36
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch06-09t",
+  "subject": "computer-networks",
+  "chapter": 6,
+  "front": "Stateless là gì?",
+  "back": "Server không ghi nhớ trạng thái giữa các yêu cầu HTTP",
+  "refs": [
+   {
+    "doc": "cn-lec-ch06",
+    "pages": [
+     49
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch06-10t",
+  "subject": "computer-networks",
+  "chapter": 6,
+  "front": "Cookie là gì?",
+  "back": "Dữ liệu trạng thái do ứng dụng Web tạo, trình duyệt lưu và gửi kèm yêu cầu sau",
+  "refs": [
+   {
+    "doc": "cn-lec-ch06",
+    "pages": [
+     51
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch06-11t",
+  "subject": "computer-networks",
+  "chapter": 6,
+  "front": "Proxy server là gì?",
+  "back": "Máy trung gian chuyển tiếp yêu cầu HTTP và lưu đệm nội dung",
+  "refs": [
+   {
+    "doc": "cn-lec-ch06",
+    "pages": [
+     60
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch06-12t",
+  "subject": "computer-networks",
+  "chapter": 6,
+  "front": "CDN là gì?",
+  "back": "Mạng phân phối bản sao nội dung tới máy chủ biên gần người dùng",
+  "refs": [
+   {
+    "doc": "cn-lec-ch06",
+    "pages": [
+     61
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch06-13t",
+  "subject": "computer-networks",
+  "chapter": 6,
+  "front": "MIME là gì?",
+  "back": "Chuẩn biểu diễn dữ liệu đa phương tiện trong thư điện tử",
+  "refs": [
+   {
+    "doc": "cn-lec-ch06",
+    "pages": [
+     72
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch06-01f",
+  "subject": "computer-networks",
+  "chapter": 6,
+  "front": "Công thức: Thời gian tải trang HTTP/1.0",
+  "back": "$$T=(n+1)\\left(2RTT+\\frac LR\\right)$$\n\nĐiều kiện: Tải tuần tự, trang có n đối tượng cùng kích thước L, bỏ qua thời gian xử lý; suy ra từ sơ đồ, slide không ghi công thức",
+  "refs": [
+   {
+    "doc": "cn-lec-ch06",
+    "pages": [
+     46
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-cn-ch06-02f",
+  "subject": "computer-networks",
+  "chapter": 6,
+  "front": "Công thức: Thời gian tải trang HTTP/1.1 không pipeline",
+  "back": "$$T=RTT+(n+1)\\left(RTT+\\frac LR\\right)$$\n\nĐiều kiện: Một liên kết TCP, cùng giả thiết trên; suy ra từ sơ đồ, slide không ghi công thức",
+  "refs": [
+   {
+    "doc": "cn-lec-ch06",
+    "pages": [
+     47
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ }
+]

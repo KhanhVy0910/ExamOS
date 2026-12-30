@@ -1,0 +1,328 @@
+@doc os-ol-tuluan
+Q|1|1,2|4|Phân đoạn
+(2 điểm) Cho hệ thống phân đoạn có bảng đoạn như sau:
+| Segmentation | Base (Starting Address) | Limit (Length) (bytes) |
+|---|---|---|
+| 0 | 600 | 256 |
+| 1 | 1600 | 422 |
+| 2 | 200 | 198 |
+| 3 | 900 | 604 |
+a) Hãy vẽ vùng nhớ vật lý ứng với bảng đoạn trên.
+b) Hãy cho biết các địa chỉ logic dưới đây sẽ chuyển thành địa chỉ vật lý nào và lỗi bảo vệ có xảy ra không: (0, 198), (2, 156), (1, 530), (3, 444), (0, 222).
+ans=(0,198) → 798; (2,156) → 356; (1,530) → lỗi; (3,444) → 1344; (0,222) → 822|src=solution
+exp=a) Đoạn 2 chiếm 200–397, đoạn 0 chiếm 600–855, đoạn 3 chiếm 900–1503, đoạn 1 chiếm 1600–2021. b) Địa chỉ vật lý = Base + độ lệch nếu độ lệch < Limit: 600 + 198 = 798; 200 + 156 = 356; 530 > 422 nên lỗi truy cập ngoài phân đoạn; 900 + 444 = 1344; 600 + 222 = 822.
+note=Lời giải gốc ghi (0,222) → 600 + 256 = 856 là nhầm (cộng Limit thay vì độ lệch); đã sửa thành 822.
+Q|2|2|4|Phân trang
+(2 điểm) Một hệ thống máy tính với bộ nhớ chính có kích thước 800MB. Hệ thống sử dụng địa chỉ logic 32 bit. Kích thước trang được sử dụng là 16KB. Xác định:
+a. Số bit dùng cho địa chỉ offset.
+b. Số khung trang vật lý.
+c. Số trang logic trong không gian tiến trình.
+d. Cho địa chỉ logic 23032, đổi sang dạng <p, d>.
+ans=a) 14 bit; b) 51200 khung; c) 2^18 trang; d) <1, 6648>|src=solution
+exp=a) 16KB = 2^4·2^10 = 2^14 B nên offset 14 bit. b) 800·2^20 / (16·2^10) = 50·2^10 = 51200 khung. c) 2^32 / 2^14 = 2^18 trang. d) 23032 = 1·16384 + 6648 nên p = 1, d = 6648.
+Q|3|2,3|4|Thay thế trang
+(2 điểm) Hãy thực hiện các giải thuật thay thế trang LRU (trang lâu nhất chưa sử dụng bị thay ra) và giải thuật tối ưu (trang lâu được dùng lại nhất trong tương lai bị thay ra) cho chuỗi truy xuất trang 2 5 2 7 3 6 4 6 5 4 2 3 1 với k = 3 khung trang. Tính số lỗi trang.
+ans=LRU: 10 lỗi trang; tối ưu: 9 lỗi trang|src=solution
+exp=LRU: lỗi ở 2, 5, 7, 3, 6, 4, 5, 2, 3, 1 (trúng ở lần truy xuất thứ 3, 8 và 10); trạng thái cuối {2, 3, 1}. Tối ưu: lỗi ở 2, 5, 7, 3, 6, 4, 2, 3, 1; so với LRU chỉ khác ở lần truy xuất thứ 9 (trang 5) được trúng. Đã kiểm tra lại bằng chương trình.
+Q|4.1|3|2|Điều phối CPU có vào ra
+(2 điểm) Hãy vẽ sơ đồ điều phối CPU (sử dụng chiến lược SJF không độc quyền), và tài nguyên R1, R2 (sử dụng chiến lược FIFO) cho các tiến trình.
+| Tiến trình | Vào Ready list | CPU lần 1 | IO lần 1 | CPU lần 2 | IO lần 2 |
+|---|---|---|---|---|---|
+| P1 | 0 | 6 | 5 (R1) | 2 | 2 (R1) |
+| P2 | 2 | 1 | 7 (R2) | 3 | 4 (R1) |
+| P3 | 8 | 4 | 3 (R1) | 2 | 3 (R2) |
+| P4 | 11 | 2 | 7 (R2) | 1 | 4 (R2) |
+ans=P1 kết thúc t = 18, P3 t = 24, P2 t = 25, P4 t = 28|src=solution
+exp=CPU: P1 0–2, P2 2–3, P1 3–7, (rỗi 7–8), P3 8–12, P4 12–14, P1 14–16, P3 16–18, P2 18–21, P4 21–22. R1: P1 7–12, P3 12–15, P1 16–18, P2 21–25. R2: P2 3–10, P4 14–21, P3 21–24, P4 24–28. Khi hai tiến trình có thời gian còn lại bằng nhau, tiến trình vào hàng đợi trước được chọn. Đã mô phỏng lại bằng chương trình, khớp lời giải gốc.
+Q|4.2|4|2|Điều phối CPU có vào ra
+(2 điểm) Hãy vẽ sơ đồ điều phối CPU (sử dụng chiến lược SJF không độc quyền), và tài nguyên R1, R2 (sử dụng chiến lược FIFO) cho các tiến trình.
+| Tiến trình | Vào Ready list | CPU lần 1 | IO lần 1 | CPU lần 2 | IO lần 2 |
+|---|---|---|---|---|---|
+| P1 | 0 | 9 | 5 (R1) | 2 | 2 (R1) |
+| P2 | 2 | 1 | 8 (R2) | 3 | 0 (không) |
+| P3 | 6 | 5 | 4 (R1) | 2 | 3 (R1) |
+| P4 | 12 | 2 | 7 (R2) | 1 | 4 (R2) |
+ans=P2 kết thúc t = 14, P1 t = 20, P4 t = 28, P3 t = 31|src=derived
+exp=CPU: P1 0–2, P2 2–3, P1 3–10, P3 10–11, P2 11–14, P4 14–16, P1 16–18, P3 18–22, (rỗi 22–23), P4 23–24, (rỗi 24–26), P3 26–28. R1: P1 10–15, P1 18–20, P3 22–26, P3 28–31. R2: P2 3–11, P4 16–23, P4 24–28. Tính bằng chương trình mô phỏng đã khớp với bài tập 1; hai tiến trình bằng nhau thì giữ tiến trình đang chạy.
+Q|5.1|4,5|3|Thuật toán Banker
+(2 điểm) Một hệ thống có 3 loại tài nguyên (A, B, C) và 5 tiến trình (P1…P5) với các thông số:
+| | Allocation A B C | Max A B C |
+|---|---|---|
+| P1 | 3 0 1 | 9 7 4 |
+| P2 | 3 2 1 | 8 5 3 |
+| P3 | 2 1 3 | 6 3 4 |
+| P4 | 0 3 2 | 9 6 3 |
+| P5 | 1 1 2 | 7 4 5 |
+Available = (6, 2, 2). Giả sử tiến trình P2 yêu cầu thêm tài nguyên là (1, 0, 1). Sử dụng giải thuật Banker, cho biết có thể thực hiện yêu cầu cấp phát này hay không?
+ans=Có thể cấp phát; dãy an toàn P3, P5, P2, P4, P1|src=solution
+exp=Request (1,0,1) ≤ Available (6,2,2) và ≤ Need(P2). Cấp thử: Work = (5,2,1), Allocation(P2) = (4,2,2). Need: P1 (6,7,3), P2 (4,3,1), P3 (4,2,1), P4 (9,3,1), P5 (6,3,3). P3 chạy được → Work (7,3,4); P5 → (8,4,6); P2 → (12,6,8); P4 → (12,9,10); P1 (6,7,3) chạy được. Hệ thống an toàn nên chấp nhận yêu cầu.
+Q|5.2|5|3|Thuật toán Banker
+(2 điểm) Một hệ thống có 3 loại tài nguyên (A, B, C) và 5 tiến trình (P1…P5) với các thông số:
+| | Allocation A B C | Max A B C |
+|---|---|---|
+| P1 | 2 1 0 | 7 5 3 |
+| P2 | 3 0 2 | 9 0 2 |
+| P3 | 0 0 2 | 4 3 3 |
+| P4 | 1 0 0 | 3 2 2 |
+| P5 | 1 1 1 | 2 2 2 |
+Available = (3, 3, 2). Tiến trình P3 yêu cầu tài nguyên là (A:3, B:1, C:0). Sử dụng giải thuật Banker, cho biết có thể thực hiện yêu cầu cấp phát tài nguyên này cho P3 hay không? Tại sao?
+ans=Không thể cấp phát ngay, vì cấp xong hệ thống không an toàn|src=derived
+exp=Need(P3) = (4,3,1) nên yêu cầu (3,1,0) hợp lệ và ≤ Available (3,3,2). Cấp thử: Work = (0,2,2), Need(P3) = (1,2,1). Need của các tiến trình khác: P1 (5,4,3), P2 (6,0,0), P4 (2,2,2), P5 (1,1,1). Mọi tiến trình đều cần ít nhất 1 đơn vị A trong khi A còn 0, nên không tiến trình nào chạy tiếp được. Trạng thái không an toàn, P3 phải đợi.
+Q|6.1|5,6|3|Đồng bộ bằng semaphore
+Đồng bộ hoạt động của một xưởng sản xuất ô tô sử dụng nhiều tiểu trình đồng thời như sau:
+```c
+TaoBanhXe()  { printf("Banh xe \n"); }   // tạo 1 bánh xe
+TaoKhungXe() { printf("Khung xe \n"); }  // tạo 1 khung xe
+LapRap()     { printf("Chiec xe \n"); }  // tạo 1 chiếc xe khi chờ đủ 4 bánh xe và 1 khung xe
+```
+ans=Dùng 3 semaphore: mutexBanhXe = 4, mutexKhungXe = 1, mutexLapRap = 0|src=solution
+exp=TaoBanhXe: while(1){ down(mutexBanhXe); in "Banh xe"; up(mutexLapRap); }. TaoKhungXe: while(1){ down(mutexKhungXe); in "Khung xe"; up(mutexLapRap); }. LapRap: while(1){ down(mutexLapRap) 5 lần; in "Chiec xe"; up(mutexBanhXe) 4 lần; up(mutexKhungXe) 1 lần; }.
+note=Lời giải gốc khai báo semaphore nhưng không ghi giá trị khởi tạo; các giá trị 4, 1, 0 được suy ra từ cách dùng.
+Q|6.2|6,7|3|Đồng bộ bằng semaphore
+Một chiếc thuyền chỉ đưa khách qua sông khi có đủ 4 người trên thuyền. Hãy đồng bộ hoạt động đưa khách qua sông dựa vào nhiều tiểu trình khách lên thuyền:
+```c
+KhachLenThuyen() { printf("LenThuyen \n"); }        // một khách lên thuyền
+QuaSong()        { printf("Dua khach qua song \n"); } // thuyền đưa khách qua sông
+```
+ans=Dùng 2 semaphore: mutexLT = 4, mutexQS = 0|src=solution
+exp=KhachLenThuyen: while(1){ down(mutexLT); in "LenThuyen"; up(mutexQS); }. QuaSong: while(1){ down(mutexQS) 4 lần; in "Dua khach qua song"; up(mutexLT) 4 lần; }.
+note=Lời giải gốc không ghi giá trị khởi tạo; các giá trị 4 và 0 được suy ra từ cách dùng.
+@doc os-note-hai
+Q|TL-dachuongtrinh|3|1|Phân loại hệ điều hành
+(Tự luận) Hãy cho biết sự khác nhau cơ bản giữa hệ thống đa chương trình và hệ thống phân chia thời gian.
+ans=Đa chương trình chỉ chuyển processor khi tiến trình yêu cầu vào ra; phân chia thời gian còn chuyển sau mỗi khoảng thời gian xác định.|src=solution
+exp=Giống nhau: cho phép thực hiện nhiều chương trình đồng thời, nạp một phần mã và dữ liệu vào bộ nhớ để tiết kiệm bộ nhớ. Khác nhau: hệ đa chương trình nhằm hạn chế thời gian rảnh của processor; hệ phân chia thời gian có thời gian hoán đổi nhỏ, tạo cảm giác các chương trình chạy song song và tăng tính đáp ứng với người dùng. Bài giảng: os-lec-ch01 trang 67–68.
+Q|TL-phandoanngoai|5|4|Phân mảnh bộ nhớ
+(Tự luận) Thế nào là hiện tượng phân đoạn ngoài?
+ans=Vùng nhớ tự do được quản lý đầy đủ nhưng nằm rải rác nên không thể sử dụng được.|src=solution
+exp=Tổng dung lượng trống có thể đủ cho một yêu cầu nhưng không có vùng liên tục nào đủ lớn. Phân biệt với phân đoạn trong: vùng nhớ đã dành cho chương trình nhưng chương trình không dùng tới. Bài giảng: os-lec-ch04 trang 127.
+Q|20|9|6|Vùng đệm
+Đặc trưng nào dưới đây KHÔNG thuộc về vùng đệm (Buffer) gắn với file.
+A) Là tài nguyên găng của hệ thống
+B) Không phải tạo/ xóa vùng đệm nhiều lần
+C) Được xây dựng riêng cho từng thiết bị
+D) Vùng đệm bị xóa đi khi xóa file/thiết bị
+E) Tồn tại trong quá trình hoạt động của hệ thống
+ans=A,B,E|src=student|sel=A,B,E
+Q|TL-vungdem|14,15|6|Vùng đệm
+(Tự luận) Vùng đệm là gì? Trong hệ thống có những loại vùng đệm nào? Tại sao phải đóng file đã mở trước khi kết thúc một chương trình?
+ans=Vùng đệm là vùng nhớ trung gian lưu thông tin trong các thao tác vào ra; phải đóng file để đẩy nốt dữ liệu trong vùng đệm ra thiết bị và giải phóng vùng đệm.|src=solution
+exp=Phân loại: (1) vùng đệm vào và vùng đệm ra; (2) gắn với thiết bị và gắn với hệ thống; (3) trung chuyển, xử lý và vòng tròn. Dữ liệu ghi chỉ được đưa ra thiết bị khi vùng đệm đầy, nên nếu kết thúc mà không đóng file thì phần còn trong vùng đệm có thể mất. Đóng file cũng trả vùng đệm cho tiến trình khác. Bài giảng: os-lec19-ch05 trang 21–24.
+Q|TL-openclose|17|5|Thao tác với file
+(Tự luận) Hãy trình bày các thao tác cơ bản liên quan tới hệ thống file. Các thao tác Open và Close File đóng vai trò gì trong cài đặt một hệ thống file?
+ans=Các thao tác: tạo, ghi, đọc, xóa, đóng/mở, thay đổi vị trí trong file, thu gọn file. Open đưa thông tin file vào bảng file mở để không phải duyệt thư mục nhiều lần; Close loại phần tử đó khỏi bảng.|src=solution
+exp=Các thao tác với file đều phải duyệt thư mục file để tìm phần tử tương ứng, gây lãng phí thời gian. Khi mở file, hệ điều hành tìm một lần rồi chép phần tử vào bảng file mở, các thao tác sau chỉ tra bảng này. Khi không dùng nữa phải đóng file để giải phóng phần tử. Bài giảng: os-lec-ch05 trang 27–51.
+Q|46|20|4|Thay thế trang
+Một chương trình theo chiến lược phân trang có các yêu cầu truy cập trang như sau: 1, 2, 3, 4, 2, 5, 4, 1, 3, 5, 3, 2, 3, 2. Hãy cho biết hệ thống có bao nhiêu lần gặp lỗi trang khi sử dụng Thuật toán FIFO với 3 trang vật lý
+A) Không có câu trả lời đúng
+B) 7
+C) 5
+D) 6
+E) 8
+ans=E|src=student|sel=E
+Q|TL-context|25|2|Chuyển ngữ cảnh
+(Tự luận) Giả sử có 3 tiến trình sử dụng nhiều CPU, với các yêu cầu lần lượt là 10, 20 và 30 đơn vị thời gian. Thời gian xuất hiện của các tiến trình lần lượt là 0, 2 và 6. Cần bao nhiêu lần chuyển ngữ cảnh (không đếm ở điểm 0 và cuối)?
+ans=2 lần|src=derived
+exp=Với SRTF: P1 còn 8 lúc t = 2 (< 20) và còn 4 lúc t = 6 (< 30) nên chạy hết 0–10, rồi P2 10–30, P3 30–60. Có 2 lần chuyển: P1 → P2 và P2 → P3.
+note=Nguồn chép thiếu tên thuật toán; giả thiết là SRTF như câu tương tự os-bank-ontap:182. Với FCFS hoặc SJF kết quả cũng là 2.
+Q|68|26,27|3|Thuật toán Banker
+(Tự luận) Xét hệ thống gồm 5 tiến trình P1, P2, P3, P4, P5 và 3 tài nguyên R0, R1, R2. R0 có 10 đơn vị, R1 có 5 đơn vị, R2 có 7 đơn vị. Lượng tài nguyên yêu cầu lớn nhất (MAX) và đã cấp (ALLOCATION):
+| | MAX R0 R1 R2 | ALLOCATION R0 R1 R2 |
+|---|---|---|
+| P1 | 7 5 3 | 0 1 0 |
+| P2 | 3 2 2 | 2 0 0 |
+| P3 | 9 0 2 | 3 0 2 |
+| P4 | 2 2 2 | 2 1 1 |
+| P5 | 4 3 3 | 0 0 1 |
+Tiến trình P2 yêu cầu thêm 1 đơn vị R0 và 2 đơn vị R2. Hệ thống có an toàn không? Đưa ra chuỗi an toàn.
+ans=An toàn, chuỗi P2, P4, P5, P1, P3|src=solution
+exp=Đã cấp (7,2,4) nên còn (3,3,3). Sau khi cấp cho P2 thêm (1,0,2): còn (2,3,1), Need(P2) = (0,2,0). Need khác: P1 (7,4,3), P3 (6,0,0), P4 (0,1,1), P5 (4,3,2). P2 chạy → (5,3,3); P4 → (7,4,4); P5 → (7,4,5); P1 → (7,5,5); P3 → (10,5,7). Mọi tiến trình hoàn thành nên an toàn.
+note=Nguồn ghi "tiến trình P1 yêu cầu" (đánh số P0–P4), trong bảng P1–P5 đó là P2 vì yêu cầu chỉ vừa với Need của P2; đã chỉnh theo bảng.
+Q|99|36|5|Trường ngày tháng trong FAT
+Trường ngày tạo file trong phần tử ROOT có hai byte 47 4A (đọc theo thứ tự lưu, giá trị 4A47h). Hãy cho biết ngày tạo file.
+ans=07/02/2017|src=solution
+exp=4A47h = 0100101 0010 00111. Năm = 1980 + 37 = 2017; tháng = 2; ngày = 7. Bài giảng: os-lec-ch05 trang 210, 220.
+note=Nguồn ghi "474A → 4A47".
+Q|TL-bkos|36,37|1|Tính chất cơ bản của hệ điều hành
+Giả thiết anh/chị nằm trong nhóm xây dựng hệ điều hành BKOS, hệ điều hành đã được đưa vào sử dụng tới phiên bản 2.0. Để nâng cấp lên phiên bản 3.0, một thành viên của nhóm đề nghị thêm vào mọi lời gọi hệ thống một tham số để chứa mã trả về của dịch vụ. (Hiện tại, hệ thống đang sử dụng mã trả về với giá trị -1 khi gặp lỗi, 0 khi thành công.) Với phương pháp thêm tham số này, sử dụng lời gọi hệ thống sẽ linh hoạt hơn. Tuy nhiên nhiều thành viên trong nhóm đã phản đối ý kiến này.
+a. Dựa trên các tính chất của hệ điều hành, hãy cho biết tại sao ý kiến này bị phản đối?
+b. Nếu vẫn muốn áp dụng sáng kiến trên, cần thực hiện như thế nào? Hệ quả (nếu có)?
+ans=a) Vi phạm tính kế thừa (tổng quát theo thời gian). b) Giữ lời gọi cũ, thêm lời gọi mới và hướng dẫn chuyển đổi; hệ quả là hệ điều hành cồng kềnh hơn.|src=solution
+exp=a) Ứng dụng đang dùng lời gọi hệ thống của bản 2.0 sẽ không chạy được trên bản 3.0 và buộc phải nâng cấp theo. b) Thông báo và hướng dẫn người dùng cách để chương trình trên bản 2.0 vẫn chạy được trên bản 3.0; giữ cái cũ, thêm cái mới. Bài giảng: os-lec-ch01 trang 80.
+Q|TL-dothi|37|3|Đồ thị cung cấp tài nguyên
+Cho một đồ thị cung cấp tài nguyên như hình vẽ.
+a. Hãy mô tả trạng thái hiện tại của hệ thống (bao nhiêu tiến trình, tài nguyên, tiến trình nào đang sử dụng tài nguyên nào).
+b. Hãy cho biết hệ thống có đang ở trong tình trạng bế tắc hay không?
+c. Nếu tiến trình P1 giải phóng tài nguyên R3 và hệ thống cung cấp tài nguyên R3 cho P4. Hệ thống có an toàn không? Giải thích.
+fig=37:.32,.285,.68,.52
+ans=b) Không bế tắc; c) An toàn, ví dụ dãy P1, P3, P4, P2|src=derived
+exp=a) 4 tiến trình P1–P4, 5 kiểu tài nguyên: R1, R2, R4, R5 có 1 đơn vị, R3 có 3 đơn vị. P1 giữ R1, R2, R3; P2 giữ R3; P3 giữ R3, R4; P4 giữ R5. Yêu cầu: P2 cần R2, R5; P3 cần R1; P4 cần R3, R4. b) P1 không yêu cầu gì nên kết thúc và trả R1, R2, R3; P3 nhận R1 rồi kết thúc, trả R4; P4 nhận R3, R4 rồi kết thúc, trả R5; P2 nhận R2, R5. Không bế tắc. c) Sau khi R3 chuyển từ P1 sang P4, P1 vẫn kết thúc được, tiếp theo P3 nhận R1, P4 nhận R4, P2 nhận R2, R5 nên hệ thống an toàn.
+@doc os-ol-3f
+Q|I-1|10|1|Tính chất cơ bản của hệ điều hành
+Nêu các tính chất của HĐH? Vì sao HĐH phải là một hệ thống mở và phải tích hợp nhiều hình thái giao tiếp? Nguyên lý xây dựng một hệ thống mở?
+ans=5 tính chất: tin cậy, an toàn, hiệu quả, tổng quát theo thời gian, thuận tiện; xây dựng theo nguyên tắc môđun và nguyên tắc sinh.|src=solution
+exp=Hệ mở để dễ nâng cấp và thích nghi, đáp ứng 5 tính chất trên. Tích hợp nhiều hình thái giao tiếp vì người dùng có yêu cầu và trình độ khác nhau (người dùng cuối dùng biểu tượng, quản trị hệ thống dùng dòng lệnh), mỗi hình thái có ưu nhược điểm riêng. Nguyên tắc môđun: hệ thống gồm các môđun độc lập, quan hệ qua dữ liệu vào ra, có quy tắc liên kết. Nguyên tắc sinh: có môđun khởi sinh hệ điều hành. Bài giảng: os-lec-ch01 trang 73–82.
+Q|I-2|10,11|1|Khái niệm hệ điều hành
+Định nghĩa và chức năng của HĐH?
+ans=Về kiến trúc là hệ thống chương trình; về chức năng là giúp khai thác phần cứng dễ dàng, hiệu quả hơn và quản lý tài nguyên hệ thống tính toán.|src=solution
+exp=Hệ điều hành đảm bảo giao tiếp giữa người và máy, đồng thời quản lý tài nguyên. Bài giảng: os-lec-ch01 trang 13–19.
+Q|I-3|11|1|Cấu trúc và phân loại hệ điều hành
+Nêu các kiến trúc và phân loại HĐH.
+ans=Kiến trúc: phân lớp, vi nhân, đa nhân, máy ảo. Phân loại: đơn chương, đa chương, xử lý theo lô, tập trung/phân tán, phân chia thời gian, thời gian thực.|src=solution
+exp=Phần phân loại ở trang 4 cùng tài liệu. Bài giảng: os-lec-ch01 trang 65–71 (phân loại), 105–112 (cấu trúc).
+Q|I-4|11,12|1|Thành phần của hệ điều hành
+Nêu các thành phần của HĐH.
+ans=Điều khiển hệ thống (quản lý CPU, bộ nhớ, tiến trình, vào ra, chương trình monitor, điều phối công việc) và phục vụ hệ thống (nhật ký, soạn thảo hệ thống, tiện ích).|src=solution
+exp=Quản lý bộ nhớ: cấp phát/thu hồi, ghi nhận trạng thái, bảo vệ, chọn tiến trình nạp vào. Quản lý tiến trình: tạo/hủy, tạm dừng/kích hoạt lại, thông tin liên lạc, đồng bộ. Quản lý vào ra: gửi lệnh điều khiển, nhận ngắt, phát hiện và xử lý lỗi, tối ưu thời gian trao đổi. Bài giảng: os-lec-ch01 trang 84–100.
+Q|II-1|27|2|Quản lý tiến trình
+Vì sao phải quản lý tiến trình? Nhiệm vụ và mục tiêu của quản lý tiến trình?
+ans=Vì nhiều tiến trình cùng muốn dùng các tài nguyên có khả năng phục vụ hữu hạn, dễ xung đột và bế tắc.|src=solution
+exp=Nhiệm vụ: tạo lập/hủy bỏ, tạm dừng/tái kích hoạt, cung cấp cơ chế liên lạc và đồng bộ giữa các tiến trình. Mục tiêu: hạn chế tối đa xung đột, bế tắc và có giải pháp nếu xảy ra; tận dụng tối đa CPU (bài toán lập lịch).
+Q|II-2|27|3|Công cụ điều độ tiến trình
+Giải pháp quản lý (điều độ) tiến trình và yêu cầu đối với giải pháp đó?
+ans=Khóa trong, Test and Set, semaphore, công cụ điều độ cấp cao; phải bảo đảm loại trừ lẫn nhau, tiến triển và chờ đợi hữu hạn.|src=solution
+exp=Đề cương liệt kê bốn kỹ thuật. Phần yêu cầu bổ sung theo os-lec-ch03 trang 28: loại trừ lẫn nhau, tiến triển, chờ đợi hữu hạn.
+Q|II-5|27|3|Xử lý bế tắc
+(Đề giữa kỳ) Trong trường hợp khả năng xảy ra bế tắc là lớn, hậu quả gây ra nghiêm trọng thì cần sử dụng kỹ thuật nào?
+ans=Phòng ngừa bế tắc|src=derived
+exp=os-lec-ch03 trang 176: phòng ngừa áp dụng cho hệ hay xảy ra bế tắc và tổn thất do bế tắc gây ra lớn; thực hiện bằng cách loại bỏ ít nhất một trong bốn điều kiện gây bế tắc.
+Q|II-7|27,28|1|Lời gọi hệ thống
+Thế nào là lời gọi hệ thống (System Call)? Phân biệt Shell và System Call.
+ans=Lời gọi hệ thống là giao tiếp giữa chương trình và HĐH; Shell là môi trường giao tiếp giữa người sử dụng và HĐH.|src=solution
+exp=Chương trình dùng lời gọi hệ thống để yêu cầu dịch vụ của hệ điều hành; người dùng nhập lệnh qua Shell, Shell lại dùng lời gọi hệ thống để thực hiện. Bài giảng: os-lec-ch01 trang 55–58.
+note=Nguồn viết "là lời gọi từ HĐH đến chương trình"; chiều đúng là chương trình gọi hệ điều hành.
+Q|II-8|28|2|Ngắt và quản lý ngắt
+Công cụ để quản lý tiến trình là gì? Quản lý công cụ đó như thế nào?
+ans=Ngắt (Interrupt), xử lý theo quy trình 5 bước.|src=solution
+exp=Dựa vào dấu hiệu ngắt, số hiệu ngắt và bảng ngắt để tìm địa chỉ chương trình con xử lý. 5 bước: (1) lưu đặc trưng của ngắt, xác định chương trình con ngắt; (2) lưu trạng thái tiến trình bị ngắt; (3) gọi chương trình con ngắt; (4) thực hiện; (5) phục hồi tiến trình bị ngắt và thực hiện tiếp.
+Q|III-1|42|4|Quản lý bộ nhớ
+Vì sao phải quản lý bộ nhớ? Nhiệm vụ, mục tiêu của quản lý bộ nhớ?
+ans=Vì bộ nhớ hữu hạn, mọi chương trình muốn chạy phải nạp vào bộ nhớ và hệ điều hành muốn giữ nhiều tiến trình cùng lúc.|src=solution
+exp=Mục tiêu: hiệu suất cao (nạp được nhiều chương trình, ít phụ thuộc giới hạn vật lý) và tránh xung đột khi chia sẻ. Nhiệm vụ cụ thể: tái định vị, bảo vệ, chia sẻ, tổ chức bộ nhớ logic, tổ chức bộ nhớ vật lý (luồng thông tin giữa bộ nhớ chính và phụ).
+Q|III-3|42|1|Đa nhiệm và thường trú
+Phân biệt môi trường đa nhiệm và hệ thống thường trú.
+ans=Giống: đều có các chương trình hoạt động song song. Khác: đa nhiệm do HĐH khởi tạo, kết thúc và cấp tài nguyên, một chương trình có thể có nhiều phiên bản; thường trú do người dùng đảm nhiệm, chỉ có một phiên bản trong bộ nhớ.|src=solution
+Q|IV-1|50|5|Thao tác với file
+Khi nào có lỗi "Too many Files Opened"? Nguyên nhân, khắc phục?
+ans=Khi số tệp mở đồng thời vượt giới hạn của HĐH; khắc phục bằng cách đóng tệp không cần thiết hoặc sửa tham số files= trong config.sys.|src=solution
+exp=Với Windows XP tệp cấu hình là config.nt. Nội dung này theo hệ DOS/Windows cũ.
+Q|IV-2|50|5|Thao tác với file
+Tại sao cặp lệnh mở và đóng tệp lại là cặp lệnh P, V?
+ans=Vì khối FCB cấp cho mỗi tệp mở là tài nguyên găng: mở tệp xin một khối (P), đóng tệp trả khối đó (V).|src=solution
+exp=Số khối FCB hữu hạn, được khai báo khi nạp hệ điều hành (dòng FCBS= trong config.sys), trong khi nhiều tiến trình cùng yêu cầu. Khi hết khối FCB sẽ có lỗi "Too many files open".
+Q|IV-3|50|6|Quản lý vào ra
+Quản lý vào ra là gì? Nhiệm vụ? Vấn đề tối ưu hóa trong quản lý vào ra?
+ans=Nhiệm vụ: gửi lệnh điều khiển, tiếp nhận ngắt, phát hiện và xử lý lỗi, tối ưu thời gian trao đổi; tối ưu bằng kết khối dữ liệu và kỹ thuật vùng đệm.|src=solution
+exp=Bài giảng: os-lec19-ch05 trang 21–24 (vùng đệm).
+Q|IV-7|50,51|5|An toàn tệp
+Virus là gì? Cơ chế tồn tại, ẩn mình và phá hoại của virus. Phân biệt spyware với virus.
+ans=Virus là đoạn mã tự nhân bản, sao chép chính nó vào đối tượng khác và phá hoại; spyware chủ yếu thu thập thông tin.|src=solution
+exp=Tồn tại: tự nhân bản. Phá hoại: lây vào đối tượng khác, chiếm quyền điều khiển, làm cạn bộ nhớ, hỏng chương trình và dữ liệu. Giống nhau: đều có mục đích xấu. Khác nhau: spyware thu thập thông tin vì mục đích thương mại, virus phá hoại máy tính.
+note=Nguồn bỏ trống phần "cơ chế ẩn mình".
+Q|IV-8|51|6|Kỹ thuật SPOOL
+Khi in tài liệu thì đường kẻ bảng bị mờ đi hoặc một phần của ảnh bị mờ đi. Giải thích nguyên nhân và cho cách xử lý.
+ans=Tệp in đòi hỏi quá nhiều bộ nhớ nên không đưa hết được vào vùng spool; cần giải phóng bộ nhớ và chỗ trống trên đĩa.|src=solution
+exp=Windows ghi tạm dữ liệu in vào thư mục spool trên đĩa để trả điều khiển ngay cho chương trình. Cách xử lý: đóng các ứng dụng và tài liệu khác, khởi động lại máy, kiểm tra và dọn dung lượng đĩa.
+@doc os-note-hai
+~|@os-bank-ontap:022|1|1
+~|@os-bank-ontap:038|1|2
+~|@os-bank-ontap:010|2|3
+~|@os-bank-ontap:133|2|4
+~|@os-bank-ontap:026|2|5
+~|@os-bank-ontap:005|3|6
+~|@os-bank-ontap:036|3|7
+~|@os-bank-ontap:043|4|8
+~|@os-bank-ontap:023|4|9
+~|@os-bank-ontap:006|5|10
+~|@os-bank-ontap:009|5|11
+~|@os-bank-ontap:012|6|12
+~|@os-bank-ontap:008|6|13
+~|@os-bank-ontap:040|7|14
+~|@os-bank-ontap:030|7|15
+~|@os-bank-ontap:034|7|16
+~|@os-bank-ontap:032|8|17
+~|@os-bank-ontap:028|8|18
+~|@os-bank-ontap:001|9|19
+~|@os-bank-ontap:039|10|21
+~|@os-bank-ontap:041|10|22
+~|@os-bank-ontap:033|10|23
+~|@os-bank-ontap:002|11|24
+~|@os-bank-ontap:024|11|25
+~|@os-bank-ontap:037|11|26
+~|@os-bank-ontap:004|11|27
+~|@os-bank-ontap:019|12|28
+~|@os-bank-ontap:014|12|32
+~|@os-bank-ontap:011|12|29
+~|@os-bank-ontap:018|13|30
+~|@os-bank-ontap:015|13|31
+~|@os-bank-ontap:017|13|32b
+~|@os-bank-ontap:027|14|33
+~|@os-bank-ontap:035|15|34
+~|@os-bank-ontap:020|15|35
+~|@os-bank-ontap:003|16|36
+~|@os-bank-ontap:021|16|37
+~|@os-bank-ontap:031|16|38
+~|@os-bank-ontap:013|17|39
+~|@os-bank-ontap:042|17|40
+~|@os-bank-ontap:007|18|41
+~|@os-bank-ontap:016|18|42
+~|@os-bank-ontap:029|19|43
+=|os-exam-ck20241:6f54c4|19|44
+=|os-exam-gk-hai:D1-16|20|45
+=|os-exam-gk-hai:T-29|21|47
+=|os-exam-ck20221:busywait|21|48
+~|@os-bank-ontap:122|21|49
+~|@os-bank-ontap:123|22|50
+~|@os-bank-ontap:252|22|51
+~|@os-bank-ontap:082|22|52
+~|@os-bank-ontap:103|22|53
+~|@os-exam-gk-tanh:030|23|54
+~|@os-bank-ontap:248|23|55
+~|@os-bank-ontap:107|23|56
+~|@os-bank-ontap:255|23|57
+~|@os-bank-ontap:250|23|58
+~|@os-bank-ontap:249|24|59
+~|@os-bank-ontap:113|24|60
+~|@os-bank-ontap:185|24|61
+~|@os-bank-ontap:247|25|62
+~|@os-bank-ontap:257|25|63
+~|@os-bank-ontap:242|25|64
+~|@os-bank-ontap:256|25|65
+~|@os-bank-ontap:105|26|66
+~|@os-bank-300:135|26|67
+~|@os-bank-ontap:109|27|69
+~|@os-bank-ontap:110|27|70
+=|os-quiz-hai:07|27|71
+~|@os-bank-ontap:059|27|72
+~|@os-bank-ontap:031|28|73
+=|os-quiz-hai:03|28|74
+=|os-exam-ck20241:f34ca1|28|75
+=|os-quiz-hai:06|29|76
+~|@os-bank-ontap:036|29|77
+~|@os-bank-ontap:118|29|78
+=|os-exam-gk-hai:T-11|30|79
+=|os-exam-gk-hai:D1-13|30|80
+=|os-exam-gk-hai:T-21|30|81
+~|@os-bank-ontap:008|31|82
+=|os-exam-gk-hai:T-45|31|83
+=|os-exam-gk-hai:D1-06|32|84
+=|os-exam-gk-hai:D1-05|32|85
+=|os-exam-gk-hai:T-17|32|86
+~|@os-bank-ontap:121|32|87
+=|os-exam-gk-hai:T-26|32|88
+=|os-exam-ck20221:deadlock|33|89
+=|os-exam-gk-hai:T-42|33|90
+=|os-exam-ck20221:thread|33|91
+=|os-exam-gk-hai:D1-07|33|92
+=|os-exam-gk-hai:D1-14|34|93
+=|os-exam-ck20241:555aed|34|94
+~|@os-bank-ontap:120|34|95
+~|@os-bank-ontap:119|34|96
+~|@os-bank-ontap:054|9,10|SCAN
+~|@os-bank-ontap:034|36|98b
+~|@os-bank-ontap:040|36|100
+~|@os-bank-ontap:037|36|101
+~|@os-bank-ontap:038|36|102
+~|@os-bank-ontap:106|26|util
+~|@os-bank-ontap:011|18|RR
+=|os-exam-thu20202:21|15|TL-jobcpu

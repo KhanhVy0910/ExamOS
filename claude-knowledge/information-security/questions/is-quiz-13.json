@@ -1,0 +1,463 @@
+{
+ "doc": "is-quiz-13",
+ "source": "information-security/exercises/Quiz 13 - Lỗ hổng truy cập bộ nhớ _ Quiz 13 - Lỗ hổng truy cập bộ nhớ (1) _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+ "questions": [
+  {
+   "id": "is-quiz-13:01",
+   "subject": "information-security",
+   "chapter": 7,
+   "topic": "Lỗ hổng truy cập bộ nhớ (1)",
+   "type": "multiple",
+   "stem": "Địa chỉ các vùng nhớ nào là thay đổi khi tiến trình thực thi?",
+   "options": [
+    {
+     "key": "A",
+     "text": "text"
+    },
+    {
+     "key": "B",
+     "text": "data"
+    },
+    {
+     "key": "C",
+     "text": "stack"
+    },
+    {
+     "key": "D",
+     "text": "heap"
+    }
+   ],
+   "answer": [
+    "C",
+    "D"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-13",
+     "pages": [
+      1
+     ],
+     "no": 1,
+     "platform_id": "#931cae"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-13:02",
+   "subject": "information-security",
+   "chapter": 7,
+   "topic": "Lỗ hổng truy cập bộ nhớ (1)",
+   "type": "multiple",
+   "stem": "Khi chương trình có lỗ hổng tràn bộ đệm, rủi ro an toàn bảo mật nào có thể xảy ra?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Dữ liệu trên bộ nhớ máy tính có thể bị ghi đè"
+    },
+    {
+     "key": "B",
+     "text": "Luồng thực thi của chương trình bị thay đổi"
+    },
+    {
+     "key": "C",
+     "text": "Kẻ tấn công có thể thực thi được một chương trình tùy ý"
+    },
+    {
+     "key": "D",
+     "text": "Chương trình bị kết thúc bất thường"
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-13",
+     "pages": [
+      1
+     ],
+     "no": 2,
+     "platform_id": "#6d0bcc"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-13:03",
+   "subject": "information-security",
+   "chapter": 7,
+   "topic": "Lỗ hổng truy cập bộ nhớ (1)",
+   "type": "single",
+   "stem": "Khi tấn công tràn bộ đệm xảy ra trong bộ nhớ stack, những vùng nhớ nào có thể bị ghi đè dữ liệu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tất cả ô nhớ trong stack có địa chỉ lớn hơn địa chỉ bộ đệm"
+    },
+    {
+     "key": "B",
+     "text": "Tất cả ô nhớ trong stack có địa chỉ nhỏ hơn địa chỉ bộ đệm"
+    },
+    {
+     "key": "C",
+     "text": "Tất cả ô nhớ trong bộ nhớ có địa chỉ lớn hơn địa chỉ bộ đệm"
+    },
+    {
+     "key": "D",
+     "text": "Tất cả ô nhớ trong bộ nhớ có địa chỉ nhỏ hơn địa chỉ bộ đệm"
+    },
+    {
+     "key": "E",
+     "text": "Tất cả vùng nhớ stack"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-13",
+     "pages": [
+      1
+     ],
+     "no": 3,
+     "platform_id": "#66eb8c"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-13:04",
+   "subject": "information-security",
+   "chapter": 7,
+   "topic": "Lỗ hổng truy cập bộ nhớ (1)",
+   "type": "multiple",
+   "stem": "Trong đoạn chương trình viết bằng ngôn ngữ C như sau. Lỗ hổng tràn bộ đệm có thể nằm ở dòng mã nguồn nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "2"
+    },
+    {
+     "key": "C",
+     "text": "3"
+    },
+    {
+     "key": "D",
+     "text": "4"
+    }
+   ],
+   "answer": [
+    "C",
+    "D"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-13",
+     "pages": [
+      1,
+      2
+     ],
+     "no": 4,
+     "platform_id": "#e42703"
+    }
+   ],
+   "images": [
+    "assets/questions/is-quiz-13_04.webp"
+   ]
+  },
+  {
+   "id": "is-quiz-13:05",
+   "subject": "information-security",
+   "chapter": 7,
+   "topic": "Lỗ hổng truy cập bộ nhớ (1)",
+   "type": "multiple",
+   "stem": "Trong hàm viết bắt ngôn ngữ C dưới đây, nếu lỗi tràn bộ đệm xảy ra với biến cục bộ buff1 thì các giá trị nào sẽ bị ghi đè?",
+   "options": [
+    {
+     "key": "A",
+     "text": "arg1"
+    },
+    {
+     "key": "B",
+     "text": "arg2"
+    },
+    {
+     "key": "C",
+     "text": "loc1"
+    },
+    {
+     "key": "D",
+     "text": "buff2"
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-13",
+     "pages": [
+      2
+     ],
+     "no": 5,
+     "platform_id": "#5ca6ac"
+    }
+   ],
+   "images": [
+    "assets/questions/is-quiz-13_05.webp"
+   ]
+  },
+  {
+   "id": "is-quiz-13:06",
+   "subject": "information-security",
+   "chapter": 7,
+   "topic": "Lỗ hổng truy cập bộ nhớ (1)",
+   "type": "single",
+   "stem": "Trong hàm viết bằng ngôn ngữ C dưới đây, lỗi tràn bộ đệm xảy ra khi nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "buff2 có kích thước lớn hơn 1024 byte"
+    },
+    {
+     "key": "B",
+     "text": "buff1 có kích thước nhỏ hơn 1023 byte và buff1 có kích thước nhỏ hơn buff2"
+    },
+    {
+     "key": "C",
+     "text": "buff1 có kích thước nhỏ hơn 1024 byte"
+    },
+    {
+     "key": "D",
+     "text": "buff2 có kích thước nhỏ hơn 1024 byte và buff1 có kích thước nhỏ hơn buff2"
+    },
+    {
+     "key": "E",
+     "text": "Hàm này không có lỗ hổng tràn bộ đệm"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-13",
+     "pages": [
+      2
+     ],
+     "no": 6,
+     "platform_id": "#4ca4be"
+    }
+   ],
+   "images": [
+    "assets/questions/is-quiz-13_06.webp"
+   ]
+  },
+  {
+   "id": "is-quiz-13:07",
+   "subject": "information-security",
+   "chapter": 7,
+   "topic": "Lỗ hổng truy cập bộ nhớ (1)",
+   "type": "multiple",
+   "stem": "Kích hoạt chế độ non-executable stack không thể phòng chống được các hành vi tấn công tràn bộ đệm nào sau đây?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thực thi mã nguồn trong vùng nhớ stack"
+    },
+    {
+     "key": "B",
+     "text": "Thực thi hàm thư viện chuẩn cung cấp lời gọi hệ thống"
+    },
+    {
+     "key": "C",
+     "text": "Thực thi các đoạn mã nguồn đã có sẵn trong bộ nhớ"
+    },
+    {
+     "key": "D",
+     "text": "Ghi đè dữ liệu vào vùng nhớ khác"
+    },
+    {
+     "key": "E",
+     "text": "Thực thi mã nguồn trong vùng nhớ heap"
+    }
+   ],
+   "answer": [
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-13",
+     "pages": [
+      2
+     ],
+     "no": 7,
+     "platform_id": "#33448f"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-13:08",
+   "subject": "information-security",
+   "chapter": 7,
+   "topic": "Lỗ hổng truy cập bộ nhớ (1)",
+   "type": "multiple",
+   "stem": "Cho hàm viết bằng chương trình C như sau. Khai báo biến canh giữ đặt ở dòng nào để phòng chống được các hành vi tấn công khai thác lỗ hổng tràn bộ đệm?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "3"
+    },
+    {
+     "key": "C",
+     "text": "5"
+    },
+    {
+     "key": "D",
+     "text": "7"
+    },
+    {
+     "key": "E",
+     "text": "9"
+    }
+   ],
+   "answer": [
+    "C",
+    "D"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-13",
+     "pages": [
+      3
+     ],
+     "no": 8,
+     "platform_id": "#e1eb83"
+    }
+   ],
+   "images": [
+    "assets/questions/is-quiz-13_08.webp"
+   ]
+  },
+  {
+   "id": "is-quiz-13:09",
+   "subject": "information-security",
+   "chapter": 7,
+   "topic": "Lỗ hổng truy cập bộ nhớ (1)",
+   "type": "single",
+   "stem": "Cho hàm viết bằng chương trình C như sau. Lỗ hổng tràn bộ đệm có thể sửa như thế nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Xóa dòng lệnh số 3"
+    },
+    {
+     "key": "B",
+     "text": "Xóa dòng lệnh số 2"
+    },
+    {
+     "key": "C",
+     "text": "Sửa điều kiện dòng lệnh số 4 thành if (strlen(buff1) > strlen(buff2))"
+    },
+    {
+     "key": "D",
+     "text": "Sửa điều kiện dòng lệnh số 4 thành if (n <= 1024)"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-13",
+     "pages": [
+      3
+     ],
+     "no": 9,
+     "platform_id": "#f1c0a3"
+    }
+   ],
+   "images": [
+    "assets/questions/is-quiz-13_09.webp"
+   ]
+  },
+  {
+   "id": "is-quiz-13:10",
+   "subject": "information-security",
+   "chapter": 7,
+   "topic": "Lỗ hổng truy cập bộ nhớ (1)",
+   "type": "single",
+   "stem": "Giả sử khai báo biến canh giữ cannary được khai báo là kiểu số nguyên 4 byte. Kẻ tấn công phải thử trung bình bao nhiêu trường hợp để có thể tấn công thành công?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$2^{31}$"
+    },
+    {
+     "key": "B",
+     "text": "4"
+    },
+    {
+     "key": "C",
+     "text": "32"
+    },
+    {
+     "key": "D",
+     "text": "$2^{32}$"
+    },
+    {
+     "key": "E",
+     "text": "256"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-13",
+     "pages": [
+      3
+     ],
+     "no": 10,
+     "platform_id": "#5cb4af"
+    }
+   ]
+  }
+ ]
+}

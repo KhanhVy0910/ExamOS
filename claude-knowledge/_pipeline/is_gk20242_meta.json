@@ -1,0 +1,173 @@
+{
+ "1": {
+  "chapter": 1,
+  "topic": "Khái niệm cơ bản về ATTT"
+ },
+ "2": {
+  "chapter": 1,
+  "topic": "Khái niệm cơ bản về ATTT"
+ },
+ "40": {
+  "chapter": 1,
+  "topic": "Nguyên tắc ATBM"
+ },
+ "42": {
+  "chapter": 1,
+  "topic": "Nguyên tắc ATBM"
+ },
+ "3": {
+  "chapter": 2,
+  "topic": "Cơ bản về mật mã"
+ },
+ "4": {
+  "chapter": 2,
+  "topic": "Cơ bản về mật mã"
+ },
+ "5": {
+  "chapter": 2,
+  "topic": "Mật mã cổ điển"
+ },
+ "21": {
+  "chapter": 2,
+  "topic": "Mật mã cổ điển"
+ },
+ "22": {
+  "chapter": 2,
+  "topic": "Mật mã cổ điển"
+ },
+ "23": {
+  "chapter": 2,
+  "topic": "Mật mã cổ điển"
+ },
+ "24": {
+  "chapter": 2,
+  "topic": "Mật mã cổ điển"
+ },
+ "25": {
+  "chapter": 2,
+  "topic": "Mật mã cổ điển"
+ },
+ "26": {
+  "chapter": 2,
+  "topic": "Mật mã cổ điển"
+ },
+ "27": {
+  "chapter": 2,
+  "topic": "Mật mã cổ điển"
+ },
+ "28": {
+  "chapter": 2,
+  "topic": "Mật mã cổ điển"
+ },
+ "29": {
+  "chapter": 2,
+  "topic": "Mật mã cổ điển"
+ },
+ "30": {
+  "chapter": 2,
+  "topic": "Mật mã cổ điển"
+ },
+ "31": {
+  "chapter": 2,
+  "topic": "Mật mã cổ điển"
+ },
+ "6": {
+  "chapter": 2,
+  "topic": "Mật mã khóa công khai"
+ },
+ "7": {
+  "chapter": 3,
+  "topic": "Mã xác thực thông điệp (MAC)"
+ },
+ "8": {
+  "chapter": 3,
+  "topic": "Mã xác thực thông điệp (MAC)"
+ },
+ "9": {
+  "chapter": 4,
+  "topic": "Phân phối khóa công khai"
+ },
+ "12": {
+  "chapter": 4,
+  "topic": "Phân phối khóa công khai"
+ },
+ "10": {
+  "chapter": 4,
+  "topic": "Giao thức phân phối khóa"
+ },
+ "11": {
+  "chapter": 4,
+  "topic": "Giao thức phân phối khóa"
+ },
+ "13": {
+  "chapter": 4,
+  "topic": "Giao thức phân phối khóa"
+ },
+ "14": {
+  "chapter": 4,
+  "topic": "PKI và chứng thư số"
+ },
+ "15": {
+  "chapter": 4,
+  "topic": "PKI và chứng thư số"
+ },
+ "16": {
+  "chapter": 4,
+  "topic": "PKI và chứng thư số"
+ },
+ "17": {
+  "chapter": 2,
+  "topic": "Chế độ mật mã khối"
+ },
+ "18": {
+  "chapter": 2,
+  "topic": "Chế độ mật mã khối"
+ },
+ "19": {
+  "chapter": 2,
+  "topic": "Chế độ mật mã khối"
+ },
+ "20": {
+  "chapter": 2,
+  "topic": "Chế độ mật mã khối"
+ },
+ "33": {
+  "chapter": 2,
+  "topic": "Chế độ mật mã khối"
+ },
+ "32": {
+  "chapter": 2,
+  "topic": "Mật mã khóa đối xứng"
+ },
+ "34": {
+  "chapter": 2,
+  "topic": "Mật mã khóa đối xứng"
+ },
+ "35": {
+  "chapter": 2,
+  "topic": "Mật mã khóa đối xứng"
+ },
+ "36": {
+  "chapter": 2,
+  "topic": "Mật mã khóa đối xứng"
+ },
+ "37": {
+  "chapter": 3,
+  "topic": "Hàm băm",
+  "type": "essay",
+  "stem": "Một giao thức bảo mật sử dụng hàm băm H để tạo mã xác thực HMAC(k, m), nhưng H chỉ có tính kháng đụng độ yếu. Tại sao HMAC vẫn có thể bảo vệ hệ thống tốt hơn so với việc chỉ dùng hàm băm H(k || m)? Hãy trình bày phương án tấn công mở rộng kích thước giao thức này.",
+  "answer": "Tấn công mở rộng độ dài vào H(k || m): các hàm băm kiểu lặp (MD5, SHA-1, SHA-2) có giá trị băm chính là trạng thái trong cuối cùng. Biết h1 = H(k || m1), length(k) và length(m1), kẻ tấn công đặt trạng thái đầu bằng h1 rồi băm tiếp m2, thu được H(k || m1 || đệm || m2) mà không cần biết k; đó là mã xác thực hợp lệ của thông điệp dài hơn. HMAC(k, m) = H((k ⊕ opad) || H((k ⊕ ipad) || m)): giá trị băm trong không lộ ra và phải qua lần băm ngoài có khóa, nên không nối thêm được. Ngoài ra độ an toàn của HMAC dựa vào tính giả ngẫu nhiên của hàm nén có khóa, không dựa trực tiếp vào tính kháng đụng độ của H (kẻ tấn công không tự tính được giá trị băm trong vì thiếu k), nên điểm yếu về đụng độ của H ít ảnh hưởng hơn.",
+  "answer_source": "derived",
+  "explanation": "Bài giảng: is-lec-b03 trang 52–55.",
+  "student_answer": "Có thể tính được H(k||(m1||m2)) nếu biết length(k), length(m1) và h1 = H(k||m1). Kẻ tấn công có thể thay m1 bằng m1||m2 và tính được mã băm dù không biết k. Các hàm băm bị ảnh hưởng: MD5, SHA-1, SHA-2. Thay đổi: H(m||k). An toàn hơn: Sử dụng HMAC. HMAC an toàn hơn, bảo vệ hệ thống tốt hơn so với việc chỉ dùng hàm băm H(k||m) là vì HMAC là xây dựng MAC dựa trên hàm băm. Nó có tính đụng độ chắc chắn hơn, có thể chống lại length extension attack. Thêm vào đó, tốc độ tính toán của HMAC nhanh hơn và kích thước giá trị tag được tạo bởi HMAC lớn hơn nên sẽ an toàn hơn trước các tấn công."
+ },
+ "38": {
+  "chapter": 3,
+  "topic": "Hàm băm",
+  "type": "short",
+  "stem": "Giả sử một kẻ tấn công mất 47 năm để tìm ra 2 bản tin đụng độ của một hàm băm an toàn khi sử dụng tấn công dựa trên nghịch lý ngày sinh. Để hắn phải mất 81475 năm mới có thể làm được điều tương tự thì hàm băm phải thay đổi để kích thước mã băm tăng lên tối thiểu bao nhiêu bit?",
+  "answer": "22",
+  "answer_source": "student",
+  "explanation": "Công sức tấn công ngày sinh tỉ lệ với 2^(n/2). Cần 2^(Δn/2) ≥ 81475/47 ≈ 1733,5 → Δn ≥ 2·log2(1733,5) ≈ 21,52 → tối thiểu 22 bit. Tính lại độc lập, khớp đáp án thí sinh đã điền. Bài giảng: is-lec-b03 trang 57–59."
+ }
+}

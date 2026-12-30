@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 326" width="420" height="326" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="openTri" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="11" markerHeight="11" orient="auto">
+      <path d="M1,1 L13,7 L1,13 Z" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+    </marker>
+    <marker id="openV" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto">
+      <path d="M1,1 L11,6 L1,11" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+    </marker>
+    <marker id="openVBlue" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto">
+      <path d="M1,1 L11,6 L1,11" fill="none" stroke="#1d4ed8" stroke-width="1.8"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M1,2 L11,6 L1,10 Z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M1,2 L11,6 L1,10 Z" fill="#65a30d"/>
+    </marker>
+    <marker id="hollowDiamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="18" markerHeight="11" orient="auto">
+      <path d="M1,6 L10,1 L19,6 L10,11 Z" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+    </marker>
+    <marker id="filledDiamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="18" markerHeight="11" orient="auto">
+      <path d="M1,6 L10,1 L19,6 L10,11 Z" fill="#1e293b" stroke="#1e293b" stroke-width="1.2"/>
+    </marker>
+  </defs>
+  <rect width="420" height="326" fill="#ffffff" rx="8" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="210.0" y="26" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0f172a">Đề cuối kỳ 20221 — Câu 35: Sơ đồ mô hình chế thử</text>
+  <rect x="75" y="54" width="270" height="42" fill="#f8fafc" stroke="#0f172a" stroke-width="2" rx="4"/>
+  <text x="210" y="80" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Initial Requirements</text>
+  <line x1="210" y1="96" x2="210" y2="120" stroke="#65a30d" stroke-width="2.5" marker-end="url(#arrowGreen)"/>
+  <rect x="75" y="122" width="270" height="42" fill="#fef3c7" stroke="#0f172a" stroke-width="2" rx="4"/>
+  <text x="210" y="148" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Rapid Prototype</text>
+  <line x1="210" y1="164" x2="210" y2="188" stroke="#65a30d" stroke-width="2.5" marker-end="url(#arrowGreen)"/>
+  <rect x="75" y="190" width="270" height="42" fill="#f8fafc" stroke="#0f172a" stroke-width="2" rx="4"/>
+  <text x="210" y="216" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Client Feedback</text>
+  <line x1="210" y1="232" x2="210" y2="256" stroke="#65a30d" stroke-width="2.5" marker-end="url(#arrowGreen)"/>
+  <rect x="75" y="258" width="270" height="42" fill="#dcfce7" stroke="#0f172a" stroke-width="2" rx="4"/>
+  <text x="210" y="284" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Specify Final Requirements</text>
+</svg>

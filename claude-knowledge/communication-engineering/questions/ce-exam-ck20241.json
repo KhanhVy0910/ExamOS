@@ -1,0 +1,1180 @@
+{
+ "doc": "ce-exam-ck20241",
+ "source": "communication-engineering/past-exams/Bản sao của Kỹ thuật truyền thông - cuối kì 20241.pdf",
+ "questions": [
+  {
+   "id": "ce-exam-ck20241:fc3285",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Không gian tín hiệu",
+   "type": "essay",
+   "stem": "Cho chòm sao điều chế $M=\\{s_1(t)=AP_T(t)\\sin(2\\pi f_0t),\\ s_2(t)=-AP_T(t)\\cos(2\\pi f_0t),\\ s_3(t)=AP_T(t)\\cos(2\\pi f_0t+\\frac{\\pi}{2})\\}$.\na) Xây dựng cơ sở trực chuẩn cho chòm sao điều chế M\nb) Biểu diễn chòm sao điều chế dưới dạng véc-tơ\nc) Vẽ chòm sao điều chế dạng véc-tơ lên không gian Euclid\nd) Định nghĩa không gian tín hiệu S\ne) Tính năng lượng của mỗi ký tự $E_s$ và năng lượng của mỗi bit $E_b$",
+   "options": [],
+   "answer": null,
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20241",
+     "pages": [
+      1
+     ],
+     "no": "fc3285"
+    }
+   ],
+   "explanation": "Chọn $b_1(t)=\\sqrt{2/T}\\,P_T(t)\\cos(2\\pi f_0t)$, $b_2(t)=\\sqrt{2/T}\\,P_T(t)\\sin(2\\pi f_0t)$ (trực chuẩn khi $f_0T$ nguyên hoặc $f_0\\gg1/T$). Vì $\\cos(x+\\pi/2)=-\\sin x$: $s_1=(0,\\,A\\sqrt{T/2})$, $s_2=(-A\\sqrt{T/2},\\,0)$, $s_3=(0,\\,-A\\sqrt{T/2})$. $S=\\{a_1b_1(t)+a_2b_2(t)\\mid a_1,a_2\\in\\mathbb R\\}$. $E_s=A^2T/2$ (ba điểm cùng năng lượng, đồng xác suất); $E_b=E_s/\\log_2 3$.",
+   "note": "Phần tự luận, làm ra giấy. Biên độ/pha đọc từ ảnh nghiêng."
+  },
+  {
+   "id": "ce-exam-ck20241:9fcc80",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Điều chế PAM",
+   "type": "single",
+   "stem": "Điều chế biên độ xung (PAM) sẽ làm",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thay đổi biên độ của tín hiệu điều chế với tần số dao động $f_0=0$"
+    },
+    {
+     "key": "B",
+     "text": "Cố định biên độ của tín hiệu điều chế $f_0\\neq0$"
+    },
+    {
+     "key": "C",
+     "text": "Thay đổi biên độ của tín hiệu điều chế với tần số dao động $f_0\\neq0$"
+    },
+    {
+     "key": "D",
+     "text": "Cố định biên độ của tín hiệu điều chế $f_0=0$"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20241",
+     "pages": [
+      2,
+      10,
+      11,
+      12,
+      13
+     ],
+     "no": "9fcc80"
+    }
+   ],
+   "student_selected": [
+    "A"
+   ],
+   "explanation": "PAM là điều chế băng cơ sở: thông tin nằm ở biên độ xung, không có sóng mang ($f_0=0$)."
+  },
+  {
+   "id": "ce-exam-ck20241:8f7d5a",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Biểu đồ mắt",
+   "type": "single",
+   "stem": "Biểu đồ mắt (eye diagram) cho biết thông tin",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tỉ số tín hiệu trên nhiễu"
+    },
+    {
+     "key": "B",
+     "text": "Phương pháp điều chế thông tin"
+    },
+    {
+     "key": "C",
+     "text": "Tất cả các phương án đều đúng"
+    },
+    {
+     "key": "D",
+     "text": "Clock jitter (Sai khác về thời gian giữa các tín hiệu)"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20241",
+     "pages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "no": "8f7d5a"
+    },
+    {
+     "doc": "ce-exam-ck20231",
+     "pages": [
+      20
+     ],
+     "no": null
+    },
+    {
+     "doc": "ce-exam-ck20232",
+     "pages": [
+      2,
+      10
+     ],
+     "no": null
+    }
+   ],
+   "student_selected": [
+    "C"
+   ],
+   "explanation": "Độ mở mắt theo chiều dọc phản ánh nhiễu/SNR, số mức phản ánh kiểu điều chế, độ nhoè theo chiều ngang phản ánh jitter."
+  },
+  {
+   "id": "ce-exam-ck20241:x-spectral-unit",
+   "subject": "communication-engineering",
+   "chapter": 7,
+   "topic": "Hiệu suất sử dụng phổ",
+   "type": "single",
+   "stem": "(Câu bị khuất phần đề) Phát biểu đúng về đơn vị của hiệu suất sử dụng phổ",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hiệu suất sử dụng phổ là một đơn vị không thứ nguyên"
+    },
+    {
+     "key": "B",
+     "text": "Hiệu suất sử dụng phổ có đơn vị là bps/Hz (số bit mỗi giây trên một đơn vị tần số)"
+    },
+    {
+     "key": "C",
+     "text": "Hiệu suất sử dụng phổ có đơn vị bps/symbol (số bit mỗi giây trên một ký hiệu)"
+    },
+    {
+     "key": "D",
+     "text": "Hiệu suất sử dụng phổ có đơn vị bps/W (số bit mỗi giây trên một đơn vị công suất)"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20241",
+     "pages": [
+      3,
+      5
+     ],
+     "no": "x-spectral-unit"
+    }
+   ],
+   "student_selected": [
+    "B"
+   ],
+   "partial": true,
+   "explanation": "$\\eta=R_b/B$ có đơn vị bit/s/Hz.",
+   "note": "Đề bài và chữ của các phương án được phục dựng từ ảnh mờ."
+  },
+  {
+   "id": "ce-exam-ck20241:c8ae9b",
+   "subject": "communication-engineering",
+   "chapter": 5,
+   "topic": "Tiêu chuẩn ML",
+   "type": "single",
+   "stem": "Câu nào sau đây đúng về phương pháp cực đại hóa tương đồng (ML criterion)",
+   "options": [
+    {
+     "key": "A",
+     "text": "Phương pháp ML có thể cho nghiệm tối ưu hóa cục bộ nếu hệ thống truyền thông quá phức tạp"
+    },
+    {
+     "key": "B",
+     "text": "Phương pháp ML chỉ áp dụng được trong trường hợp kênh truyền AWGN"
+    },
+    {
+     "key": "C",
+     "text": "Phương pháp ML xác định xác suất lỗi bit nhỏ nhất mà một hệ thống có thể đạt được"
+    },
+    {
+     "key": "D",
+     "text": "Tùy vào hệ thống thực tế và điều kiện kênh truyền, có thể tồn tại phương pháp cho kết quả tốt hơn phương pháp ML"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20241",
+     "pages": [
+      7,
+      8,
+      9
+     ],
+     "no": "c8ae9b"
+    }
+   ],
+   "explanation": "Khi xác suất tiên nghiệm không đều, tiêu chuẩn MAP cho xác suất lỗi nhỏ hơn ML; ML chỉ tương đương MAP khi các ký hiệu đồng xác suất."
+  },
+  {
+   "id": "ce-exam-ck20241:413836",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Công suất nhiễu",
+   "type": "single",
+   "stem": "Nhiễu trắng có mật độ phổ công suất nhiễu là $2.5\\times10^{-3}$ Watt per Hz và băng thông của hệ thống là $B=4$ kHz. Công suất của nhiễu là",
+   "options": [
+    {
+     "key": "A",
+     "text": "10 Watt"
+    },
+    {
+     "key": "B",
+     "text": "5 Watt"
+    },
+    {
+     "key": "C",
+     "text": "10 mW"
+    },
+    {
+     "key": "D",
+     "text": "5 mW"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20241",
+     "pages": [
+      11,
+      12,
+      13,
+      47,
+      48
+     ],
+     "no": "413836"
+    }
+   ],
+   "explanation": "$N=N_0B=2.5\\cdot10^{-3}\\cdot4\\cdot10^3=10$ W. (Nếu số mũ là $10^{-6}$ thì kết quả là 10 mW.)",
+   "note": "Số mũ của mật độ phổ rất mờ trong ảnh; cần đối chiếu trang 48. Các phương án lấy từ trang 11–13 (cùng vị trí câu liền trước #9fcc80)."
+  },
+  {
+   "id": "ce-exam-ck20241:872d18",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Nhiễu liên ký hiệu",
+   "type": "single",
+   "stem": "Một hệ thống thu sử dụng bộ lọc kết hợp (matched filter) để giải mã tín hiệu. Giả sử bộ lọc phối hợp bị trễ và hệ thống là không nhân quả. Phát biểu nào sau đây đúng",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tiêu chuẩn Nyquist để triệt tiêu nhiễu liên ký tự trong miền tần số luôn thỏa mãn"
+    },
+    {
+     "key": "B",
+     "text": "Tiêu chuẩn Nyquist để triệt tiêu nhiễu liên ký tự trong miền thời gian luôn thỏa mãn"
+    },
+    {
+     "key": "C",
+     "text": "Hệ thống bị ảnh hưởng bởi nhiễu liên ký tự"
+    },
+    {
+     "key": "D",
+     "text": "Hệ thống không bị ảnh hưởng bởi nhiễu liên ký tự vì thời gian lấy mẫu có thể được chọn"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20241",
+     "pages": [
+      14
+     ],
+     "no": "872d18"
+    }
+   ],
+   "explanation": "Độ trễ của bộ lọc phối hợp có thể bù bằng cách dời thời điểm lấy mẫu, nên không tự nó sinh ra ISI.",
+   "note": "Độ tin cậy trung bình: nguồn không có đáp án."
+  },
+  {
+   "id": "ce-exam-ck20241:16029a",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Điều chế PAM",
+   "type": "single",
+   "stem": "Điều chế PAM (Pulse-amplitude modulation) có tần số dao động của các tín hiệu",
+   "options": [
+    {
+     "key": "A",
+     "text": "$f_0=0$"
+    },
+    {
+     "key": "B",
+     "text": "$f_0=5$ Hz"
+    },
+    {
+     "key": "C",
+     "text": "$f_0=10$ Hz"
+    },
+    {
+     "key": "D",
+     "text": "$f_0=50$ Hz"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20241",
+     "pages": [
+      14,
+      17
+     ],
+     "no": "16029a"
+    }
+   ],
+   "student_selected": [
+    "A"
+   ],
+   "explanation": "PAM là điều chế băng cơ sở, không dùng sóng mang.",
+   "note": "Giá trị phương án B mờ."
+  },
+  {
+   "id": "ce-exam-ck20241:fc4853",
+   "subject": "communication-engineering",
+   "chapter": 8,
+   "topic": "Gán nhãn Gray",
+   "type": "single",
+   "stem": "Mã Gray được sử dụng ở đâu",
+   "options": [
+    {
+     "key": "A",
+     "text": "Gán nhãn nhị phân (binary labelling)"
+    },
+    {
+     "key": "B",
+     "text": "Ánh xạ các ký hiệu trong quá trình giải mã tín hiệu"
+    },
+    {
+     "key": "C",
+     "text": "Ánh xạ các ký hiệu lên chòm sao điều chế"
+    },
+    {
+     "key": "D",
+     "text": "Xác định khoảng cách Hamming"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20241",
+     "pages": [
+      15,
+      16,
+      20
+     ],
+     "no": "fc4853"
+    }
+   ],
+   "explanation": "Gray labeling là một cách gán nhãn nhị phân sao cho hai ký hiệu lân cận chỉ khác nhau 1 bit."
+  },
+  {
+   "id": "ce-exam-ck20241:88c018",
+   "subject": "communication-engineering",
+   "chapter": 6,
+   "topic": "Bộ lọc phối hợp",
+   "type": "single",
+   "stem": "Nhận xét nào sau đây đúng về hệ thống truyền thông $r(t)=s(t)+n(t)$ sử dụng bộ lọc kết hợp (matched filter)",
+   "options": [
+    {
+     "key": "A",
+     "text": "Không có đáp án đúng"
+    },
+    {
+     "key": "B",
+     "text": "Bộ lọc kết hợp không phải là bộ lọc tối ưu cho hệ thống truyền thông trên"
+    },
+    {
+     "key": "C",
+     "text": "Bộ lọc kết hợp cực đại hóa tỉ số tín hiệu trên nhiễu"
+    },
+    {
+     "key": "D",
+     "text": "Bộ lọc kết hợp cực tiểu hóa công suất của nhiễu"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20241",
+     "pages": [
+      17
+     ],
+     "no": "88c018"
+    }
+   ],
+   "explanation": "Bộ lọc phối hợp là bộ lọc tuyến tính cực đại hoá SNR tại thời điểm lấy mẫu trên kênh AWGN."
+  },
+  {
+   "id": "ce-exam-ck20241:2827c6",
+   "subject": "communication-engineering",
+   "chapter": 7,
+   "topic": "Hiệu suất sử dụng phổ",
+   "type": "single",
+   "stem": "Hiệu suất sử dụng phổ dùng để đánh giá",
+   "options": [
+    {
+     "key": "A",
+     "text": "Số bit thông tin truyền đi ở một đơn vị thời gian trên một đơn vị tần số ứng với một phương pháp điều chế tín hiệu cho trước"
+    },
+    {
+     "key": "B",
+     "text": "Số bit thông tin truyền đi ở một đơn vị thời gian"
+    },
+    {
+     "key": "C",
+     "text": "Số bit thông tin truyền đi trên một đơn vị tần số"
+    },
+    {
+     "key": "D",
+     "text": "Số bit thông tin truyền đi ở một đơn vị thời gian trên một đơn vị tần số"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20241",
+     "pages": [
+      18,
+      19,
+      21,
+      22,
+      23,
+      24,
+      25
+     ],
+     "no": "2827c6"
+    }
+   ],
+   "student_selected": [
+    "A"
+   ],
+   "explanation": "$\\eta=R_b/B$ [bps/Hz], gắn với một chòm sao điều chế cụ thể.",
+   "note": "A và D gần tương đương; A đầy đủ hơn."
+  },
+  {
+   "id": "ce-exam-ck20241:e3b14e",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Băng tần cơ sở",
+   "type": "single",
+   "stem": "Điều chế tín hiệu tại băng tần cơ sở có tần số sóng mang (tần số của bộ giao động)",
+   "options": [
+    {
+     "key": "A",
+     "text": "$f_0=0$ Hz"
+    },
+    {
+     "key": "B",
+     "text": "$f_0\\neq0$ Hz"
+    },
+    {
+     "key": "C",
+     "text": "$f_0=10$ Hz"
+    },
+    {
+     "key": "D",
+     "text": "$f_0=50$ Hz"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20241",
+     "pages": [
+      18,
+      19,
+      21,
+      22,
+      23,
+      24,
+      25
+     ],
+     "no": "e3b14e"
+    }
+   ],
+   "explanation": "Băng cơ sở nghĩa là không dời phổ lên sóng mang, $f_0=0$.",
+   "note": "Giá trị phương án C, D mờ."
+  },
+  {
+   "id": "ce-exam-ck20241:x-rise-time",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Dạng sóng / mã đường truyền",
+   "type": "single",
+   "stem": "(Đề bài không chụp được) Nhận định về thời gian chuyển giao mức điện áp trong thực tế",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thời gian chuyển giao mức điện áp là lý tưởng và có thể dễ dàng triển khai trong thực tế"
+    },
+    {
+     "key": "B",
+     "text": "Thời gian chuyển giao mức điện áp ở sườn dương và sườn âm là như nhau và khác 0"
+    },
+    {
+     "key": "C",
+     "text": "Thời gian chuyển giao mức điện áp bằng 0"
+    },
+    {
+     "key": "D",
+     "text": "Thời gian chuyển giao mức điện áp khác 0"
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20241",
+     "pages": [
+      20
+     ],
+     "no": "x-rise-time"
+    }
+   ],
+   "partial": true,
+   "note": "Ảnh chỉ có các phương án; không đủ căn cứ để chọn đáp án."
+  },
+  {
+   "id": "ce-exam-ck20241:1ae01b",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tín hiệu năng lượng và công suất",
+   "type": "single",
+   "stem": "Câu nào sau đây đúng về tín hiệu công suất và tín hiệu năng lượng",
+   "options": [
+    {
+     "key": "A",
+     "text": "Một tín hiệu chỉ có thể là tín hiệu công suất hoặc tín hiệu năng lượng"
+    },
+    {
+     "key": "B",
+     "text": "Một tín hiệu năng lượng có thể có năng lượng bằng 0"
+    },
+    {
+     "key": "C",
+     "text": "Một tín hiệu năng lượng có thể là một tín hiệu công suất"
+    },
+    {
+     "key": "D",
+     "text": "Một tín hiệu có thể không là tín hiệu công suất và không là tín hiệu năng lượng"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20241",
+     "pages": [
+      26,
+      54
+     ],
+     "no": "1ae01b"
+    }
+   ],
+   "student_selected": [
+    "A"
+   ],
+   "explanation": "Có tín hiệu như $g(t)=t$ có cả năng lượng và công suất vô hạn nên không thuộc loại nào; tín hiệu năng lượng có $0<E<\\infty$ và $P=0$.",
+   "note": "Thí sinh trong ảnh chọn A; theo định nghĩa chuẩn D mới đúng."
+  },
+  {
+   "id": "ce-exam-ck20241:7daab",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Biến ngẫu nhiên Gaussian",
+   "type": "single",
+   "stem": "Cho biến ngẫu nhiên $X$ tuân theo phân phối Gaussian, $X\\sim\\mathcal N(\\mu,\\sigma^2)$. Đặt $Z=3X$. Kỳ vọng và phương sai của $Z$ là",
+   "options": [
+    {
+     "key": "A",
+     "text": "Kỳ vọng $3\\mu$ và phương sai $9\\sigma^2$"
+    },
+    {
+     "key": "B",
+     "text": "Kỳ vọng $3\\mu$ và phương sai $3\\sigma^2$"
+    },
+    {
+     "key": "C",
+     "text": "Kỳ vọng $\\mu$ và phương sai $3\\sigma^2$"
+    },
+    {
+     "key": "D",
+     "text": "Kỳ vọng $\\mu$ và phương sai $9\\sigma^2$"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20241",
+     "pages": [
+      26,
+      54
+     ],
+     "no": "7daab"
+    }
+   ],
+   "explanation": "$E[aX]=aE[X]$, $\\mathrm{Var}(aX)=a^2\\mathrm{Var}(X)$ với $a=3$.",
+   "note": "Các hệ số trong phương án mờ, phục dựng theo mẫu đáp án."
+  },
+  {
+   "id": "ce-exam-ck20241:b08d",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Bộ lọc cos nâng",
+   "type": "single",
+   "stem": "Nhận xét nào sau đây đúng về bộ lọc cos nâng",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bộ lọc cos nâng có hiệu suất sử dụng phổ luôn tốt hơn bộ lọc thông thấp lý tưởng"
+    },
+    {
+     "key": "B",
+     "text": "Bộ lọc cos nâng có hiệu suất sử dụng phổ tương đương bộ lọc thông thấp lý tưởng khi $\\alpha=0$"
+    },
+    {
+     "key": "C",
+     "text": "Bộ lọc cos nâng có hiệu suất sử dụng phổ tương đương bộ lọc thông thấp lý tưởng khi $\\alpha=1$"
+    },
+    {
+     "key": "D",
+     "text": "Bộ lọc cos nâng có hiệu suất sử dụng phổ tương đương bộ lọc thông thấp lý tưởng khi $\\alpha=1/2$"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20241",
+     "pages": [
+      27,
+      37,
+      39,
+      40
+     ],
+     "no": "b08d"
+    }
+   ],
+   "explanation": "Băng thông cos nâng $B=\\frac{R_s}{2}(1+\\alpha)$; $\\alpha=0$ trùng với bộ lọc thông thấp lý tưởng."
+  },
+  {
+   "id": "ce-exam-ck20241:39e",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Công suất nhiễu",
+   "type": "single",
+   "stem": "Cho mật độ công suất của nhiễu Gaussian là $N_0$ và hệ thống hoạt động trong dải tần từ $f_1$ Hz đến $f_2$ Hz với $f_2\\ge f_1$. Công suất nhiễu $N$ được xác định như sau",
+   "options": [
+    {
+     "key": "A",
+     "text": "$N=2(f_2-f_1)N_0$"
+    },
+    {
+     "key": "B",
+     "text": "$N=(f_2-f_1)N_0/2$"
+    },
+    {
+     "key": "C",
+     "text": "$N=(f_2-f_1)/N_0$"
+    },
+    {
+     "key": "D",
+     "text": "$N=(f_2-f_1)N_0$"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20241",
+     "pages": [
+      28,
+      29,
+      30,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+     ],
+     "no": "39e"
+    }
+   ],
+   "explanation": "Mật độ phổ công suất một phía $N_0$ không đổi theo tần số nên $N=N_0\\cdot B$ với $B=f_2-f_1$."
+  },
+  {
+   "id": "ce-exam-ck20241:4f",
+   "subject": "communication-engineering",
+   "chapter": 5,
+   "topic": "Khôi phục dữ liệu tại bộ thu",
+   "type": "single",
+   "stem": "Cho một bộ thu lý tưởng về phần cứng. Quá trình khôi phục dữ liệu tại bộ thu xảy ra lỗi ở đâu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Quá trình xảy ra lỗi khi khôi phục lại tín hiệu điều chế đã gửi đi"
+    },
+    {
+     "key": "B",
+     "text": "Quá trình xảy ra lỗi khi sử dụng ánh xạ ngược của không gian Hamming"
+    },
+    {
+     "key": "C",
+     "text": "Quá trình xảy ra lỗi khi khôi phục lại tín hiệu điều chế đã gửi đi và khi sử dụng ánh xạ ngược của không gian Hamming"
+    },
+    {
+     "key": "D",
+     "text": "Do bộ thu lý tưởng về phần cứng nên hệ thống không có lỗi"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20241",
+     "pages": [
+      29,
+      30,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+     ],
+     "no": "4f"
+    }
+   ],
+   "student_selected": [
+    "C"
+   ],
+   "explanation": "Lỗi phát sinh ở bước quyết định ký hiệu do nhiễu kênh; ánh xạ ngược nhãn nhị phân là song ánh nên tự nó không sinh lỗi (cùng lập luận với câu \"quá trình gán nhãn nhị phân không xảy ra lỗi\").",
+   "note": "Thí sinh trong ảnh chọn C."
+  },
+  {
+   "id": "ce-exam-ck20241:f-gs",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Gram-Schmidt",
+   "type": "essay",
+   "stem": "Câu nào sau đây đúng về thuật toán Gram-Schmidt (các phương án bị che; đọc được: \"… các véc-tơ khác trực chuẩn, S là độc lập tuyến tính\")",
+   "options": [],
+   "answer": null,
+   "answer_source": null,
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20241",
+     "pages": [
+      41,
+      42
+     ],
+     "no": "f-gs"
+    }
+   ],
+   "partial": true,
+   "note": "Chỉ chụp được phần đầu câu hỏi."
+  },
+  {
+   "id": "ce-exam-ck20241:cedc7d",
+   "subject": "communication-engineering",
+   "chapter": 7,
+   "topic": "Xác suất lỗi",
+   "type": "single",
+   "stem": "Cho hệ thống truyền thông $r=hs+n$ với $h$ là đặc trưng kênh truyền, $n$ là kênh AWGN $n\\sim\\mathcal N(0,N_0/2)$, và $s$ là tín hiệu có mức năng lượng mỗi bit $E_b$. Gọi $|h|^2$ là độ suy giảm của kênh truyền. Xác suất lỗi của hệ thống khi sử dụng phương pháp ML (maximum likelihood)",
+   "options": [
+    {
+     "key": "A",
+     "text": "$P_e=\\frac12\\mathrm{erfc}\\left(\\sqrt{\\frac{E_b}{N_0|h|^2}}\\right)$"
+    },
+    {
+     "key": "B",
+     "text": "$P_e=\\frac12\\mathrm{erfc}\\left(\\sqrt{\\frac{E_b|h|^2}{N_0}}\\right)$"
+    },
+    {
+     "key": "C",
+     "text": "$P_e=\\frac{|h|^2}{2}\\mathrm{erfc}\\left(\\sqrt{\\frac{E_b}{N_0}}\\right)$"
+    },
+    {
+     "key": "D",
+     "text": "$P_e=\\frac12\\mathrm{erfc}\\left(|h|^2\\sqrt{\\frac{E_b}{N_0}}\\right)$"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20241",
+     "pages": [
+      31,
+      32,
+      33,
+      34
+     ],
+     "no": "cedc7d"
+    }
+   ],
+   "explanation": "Năng lượng bit thu được là $|h|^2E_b$, thay vào công thức đối cực $P_e=\\frac12\\mathrm{erfc}(\\sqrt{E_b/N_0})$."
+  },
+  {
+   "id": "ce-exam-ck20241:9d7bc8",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Biến ngẫu nhiên Gaussian",
+   "type": "short",
+   "stem": "Cho $X$ là một biến ngẫu nhiên tuân theo phân phối Gaussian, $X\\sim\\mathcal N(\\mu,\\sigma^2)$. Đặt $Y=X+c$. Hàm mật độ xác suất của $Y$ là (các phương án bị che, chỉ thấy phần đuôi $\\exp\\left(-\\frac{(y-\\mu\\,\\ldots)^2}{2\\sigma^2}\\right)$)",
+   "options": [],
+   "answer": "$f_Y(y)=\\frac{1}{\\sqrt{2\\pi\\sigma^2}}\\exp\\left(-\\frac{(y-\\mu-c)^2}{2\\sigma^2}\\right)$",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20241",
+     "pages": [
+      31,
+      32,
+      33,
+      34
+     ],
+     "no": "9d7bc8"
+    }
+   ],
+   "partial": true,
+   "explanation": "Cộng hằng số chỉ dời kỳ vọng: $Y\\sim\\mathcal N(\\mu+c,\\sigma^2)$."
+  },
+  {
+   "id": "ce-exam-ck20241:35f7c0",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "Băng thông PAM và PSK",
+   "type": "single",
+   "stem": "Mối quan hệ về băng thông của điều chế PAM và PSK",
+   "options": [
+    {
+     "key": "A",
+     "text": "Băng thông sử dụng cho PAM bằng một phần ba của PSK"
+    },
+    {
+     "key": "B",
+     "text": "Băng thông sử dụng cho PAM gấp đôi PSK"
+    },
+    {
+     "key": "C",
+     "text": "Băng thông sử dụng cho PAM bằng một nửa của PSK"
+    },
+    {
+     "key": "D",
+     "text": "Băng thông sử dụng cho PAM gấp ba PSK"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20241",
+     "pages": [
+      43,
+      44,
+      45,
+      46,
+      53
+     ],
+     "no": "35f7c0"
+    }
+   ],
+   "explanation": "Cùng tốc độ ký hiệu: PAM băng cơ sở cần $B\\ge R_s/2$, PSK thông dải cần $B\\ge R_s$."
+  },
+  {
+   "id": "ce-exam-ck20241:x-white-noise",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Nhiễu trắng",
+   "type": "single",
+   "stem": "Nhiễu trắng",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tín hiệu năng lượng với năng lượng của tín hiệu bằng nhau ở mọi tần số"
+    },
+    {
+     "key": "B",
+     "text": "Tín hiệu công suất với công suất của tín hiệu được tính bằng $N=N_0B$"
+    },
+    {
+     "key": "C",
+     "text": "Tín hiệu năng lượng với năng lượng của tín hiệu phụ thuộc vào tần số"
+    },
+    {
+     "key": "D",
+     "text": "Tín hiệu công suất với công suất của tín hiệu phụ thuộc vào khoảng băng tần đang xem xét"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20241",
+     "pages": [
+      47,
+      49
+     ],
+     "no": "x-white-noise"
+    }
+   ],
+   "student_selected": [
+    "A"
+   ],
+   "explanation": "Nhiễu trắng tồn tại vô hạn theo thời gian nên là tín hiệu công suất; công suất đo được tỉ lệ với băng thông xét.",
+   "note": "B cũng mô tả đúng công thức với PSD một phía; ảnh p47 và p49 cho thấy phương án được chọn khác nhau."
+  },
+  {
+   "id": "ce-exam-ck20241:0cd592",
+   "subject": "communication-engineering",
+   "chapter": 7,
+   "topic": "Xác suất lỗi",
+   "type": "single",
+   "stem": "Cho hệ thống sử dụng mã nhị phân hai mức $r=s+n$ với $s\\in\\{\\pm E_b\\}$. Nếu $E_b\\to0$, xác suất lỗi của hệ thống là",
+   "options": [
+    {
+     "key": "A",
+     "text": "$P_e=1$"
+    },
+    {
+     "key": "B",
+     "text": "$P_e=1/2$"
+    },
+    {
+     "key": "C",
+     "text": "$P_e=1/4$"
+    },
+    {
+     "key": "D",
+     "text": "$P_e=1/8$"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20241",
+     "pages": [
+      47,
+      48,
+      49
+     ],
+     "no": "0cd592"
+    }
+   ],
+   "explanation": "$P_e=\\frac12\\mathrm{erfc}(0)=\\frac12$: khi không còn năng lượng tín hiệu, bộ thu chỉ đoán ngẫu nhiên."
+  },
+  {
+   "id": "ce-exam-ck20241:x-labeling-error",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Gán nhãn nhị phân",
+   "type": "single",
+   "stem": "Quá trình gán nhãn nhị phân là quá trình",
+   "options": [
+    {
+     "key": "A",
+     "text": "Không xảy ra lỗi (error-free)"
+    },
+    {
+     "key": "B",
+     "text": "Xảy ra lỗi với xác suất nhỏ hơn xác suất lỗi của phương pháp ML (Maximum likelihood)"
+    },
+    {
+     "key": "C",
+     "text": "Xảy ra lỗi với xác suất lớn hơn xác suất lỗi của phương pháp ML (Maximum likelihood)"
+    },
+    {
+     "key": "D",
+     "text": "Xảy ra lỗi với xác suất tương đương xác suất lỗi của phương pháp ML (Maximum likelihood)"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20241",
+     "pages": [
+      50
+     ],
+     "no": "x-labeling-error"
+    }
+   ],
+   "explanation": "Gán nhãn nhị phân là một song ánh giữa từ bit và ký hiệu nên không sinh lỗi."
+  },
+  {
+   "id": "ce-exam-ck20241:f7909c",
+   "subject": "communication-engineering",
+   "chapter": 7,
+   "topic": "Hiệu suất sử dụng phổ",
+   "type": "single",
+   "stem": "Nhận định nào sau đây là đúng về hiệu suất sử dụng phổ (spectral efficiency)",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hiệu suất xác định số bit truyền trong một giây qua một đơn vị băng thông (bps/Hz)"
+    },
+    {
+     "key": "B",
+     "text": "Hiệu suất sử dụng phổ định nghĩa độ hao phí băng thông của hệ thống khi dữ liệu truyền qua kênh truyền"
+    },
+    {
+     "key": "C",
+     "text": "Hiệu suất sử dụng phổ là một đại lượng không có thứ nguyên"
+    },
+    {
+     "key": "D",
+     "text": "Đáp án khác"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20241",
+     "pages": [
+      50
+     ],
+     "no": "f7909c"
+    }
+   ],
+   "student_selected": [
+    "A"
+   ],
+   "explanation": "Định nghĩa $\\eta=R_b/B$."
+  },
+  {
+   "id": "ce-exam-ck20241:557841",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Biến ngẫu nhiên Gaussian",
+   "type": "single",
+   "stem": "Cho hai biến ngẫu nhiên độc lập $X,Y$ tuân theo phân phối Gaussian, $X,Y\\sim\\mathcal N(\\mu,1)$. Đặt $Z=0.5(X+iY)$ với $i^2=-1$. Phương sai của $Z$ là",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.25"
+    },
+    {
+     "key": "B",
+     "text": "0.5"
+    },
+    {
+     "key": "C",
+     "text": "1"
+    },
+    {
+     "key": "D",
+     "text": "2"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20241",
+     "pages": [
+      52
+     ],
+     "no": "557841"
+    }
+   ],
+   "explanation": "$\\mathrm{Var}(Z)=|0.5|^2(\\mathrm{Var}X+\\mathrm{Var}Y)=0.25\\cdot2=0.5$."
+  }
+ ],
+ "shared_question_refs": []
+}

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" width="860" height="440" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arr-dark" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-blue" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-green" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#059669"/>
+    </marker>
+  </defs>
+
+  <rect width="860" height="440" fill="#f8fafc" rx="12"/>
+  <rect x="0" y="0" width="860" height="58" fill="#0f172a" rx="12"/>
+  <rect x="0" y="38" width="860" height="20" fill="#0f172a"/>
+  <text x="430" y="28" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="700">Kiến trúc MVC (Model – View – Controller)</text>
+  <text x="430" y="48" text-anchor="middle" fill="#cbd5e1" font-size="12">Tách biệt dữ liệu/nghiệp vụ (Model), giao diện hiển thị (View) và điều phối tương tác (Controller)</text>
+
+  <!-- User -->
+  <circle cx="88" cy="180" r="18" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+  <line x1="88" y1="198" x2="88" y2="238" stroke="#b45309" stroke-width="2.5"/>
+  <line x1="65" y1="214" x2="111" y2="214" stroke="#b45309" stroke-width="2.5"/>
+  <line x1="88" y1="238" x2="70" y2="264" stroke="#b45309" stroke-width="2.5"/>
+  <line x1="88" y1="238" x2="106" y2="264" stroke="#b45309" stroke-width="2.5"/>
+  <text x="88" y="286" text-anchor="middle" fill="#92400e" font-size="13" font-weight="700">User</text>
+
+  <!-- View -->
+  <rect x="200" y="100" width="210" height="110" rx="10" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+  <text x="305" y="130" text-anchor="middle" fill="#064e3b" font-size="17" font-weight="700">VIEW</text>
+  <text x="305" y="152" text-anchor="middle" fill="#065f46" font-size="12">Giao diện người dùng (UI)</text>
+  <text x="305" y="172" text-anchor="middle" fill="#047857" font-size="11">• Hiển thị dữ liệu từ Model</text>
+  <text x="305" y="190" text-anchor="middle" fill="#047857" font-size="11">• Nhận sự kiện / input từ User</text>
+
+  <!-- Controller -->
+  <rect x="200" y="268" width="210" height="110" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="305" y="298" text-anchor="middle" fill="#1e3a8a" font-size="17" font-weight="700">CONTROLLER</text>
+  <text x="305" y="320" text-anchor="middle" fill="#1e40af" font-size="12">Bộ điều phối (Logic điều khiển)</text>
+  <text x="305" y="340" text-anchor="middle" fill="#1d4ed8" font-size="11">• Xử lý yêu cầu từ User/View</text>
+  <text x="305" y="358" text-anchor="middle" fill="#1d4ed8" font-size="11">• Gọi Model cập nhật &amp; chọn View</text>
+
+  <!-- Model -->
+  <rect x="530" y="182" width="220" height="116" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="640" y="212" text-anchor="middle" fill="#78350f" font-size="17" font-weight="700">MODEL</text>
+  <text x="640" y="234" text-anchor="middle" fill="#92400e" font-size="12">Dữ liệu &amp; Logic nghiệp vụ</text>
+  <text x="640" y="254" text-anchor="middle" fill="#b45309" font-size="11">• Quản lý trạng thái &amp; quy tắc</text>
+  <text x="640" y="272" text-anchor="middle" fill="#b45309" font-size="11">• Độc lập với giao diện (View)</text>
+
+  <!-- Database -->
+  <ellipse cx="808" cy="218" rx="34" ry="11" fill="#e2e8f0" stroke="#475569" stroke-width="1.8"/>
+  <path d="M774,218 L774,264 A34,11 0 0,0 842,264 L842,218" fill="#cbd5e1" stroke="#475569" stroke-width="1.8"/>
+  <ellipse cx="808" cy="218" rx="34" ry="11" fill="#e2e8f0" stroke="#475569" stroke-width="1.8"/>
+  <text x="808" y="250" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="700">DB</text>
+  <line x1="750" y1="242" x2="773" y2="242" stroke="#475569" stroke-width="1.8" marker-end="url(#arr-dark)"/>
+
+  <!-- Arrows -->
+  <!-- User -> Controller -->
+  <path d="M112,240 L198,312" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <text x="128" y="294" fill="#1e40af" font-size="11" font-weight="600">1. Request /</text>
+  <text x="135" y="308" fill="#1e40af" font-size="11" font-weight="600">Action</text>
+
+  <!-- Controller -> Model -->
+  <path d="M410,322 L528,266" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <text x="444" y="314" fill="#1e40af" font-size="11" font-weight="600">2. Update / Query</text>
+
+  <!-- Model -> View (notify/state) -->
+  <path d="M528,216 L412,158" fill="none" stroke="#059669" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arr-green)"/>
+  <text x="434" y="168" fill="#065f46" font-size="11" font-weight="600">3. Notify / Data</text>
+
+  <!-- Controller -> View (select/render) -->
+  <path d="M305,268 L305,212" fill="none" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arr-dark)"/>
+  <text x="314" y="244" fill="#334155" font-size="11">Chọn / cập nhật View</text>
+
+  <!-- View -> User -->
+  <path d="M198,150 L114,192" fill="none" stroke="#059669" stroke-width="2" marker-end="url(#arr-green)"/>
+  <text x="122" y="156" fill="#065f46" font-size="11" font-weight="600">4. Response</text>
+
+  <!-- Footer -->
+  <rect x="28" y="394" width="804" height="32" rx="6" fill="#e2e8f0"/>
+  <text x="430" y="415" text-anchor="middle" fill="#334155" font-size="12">Ưu điểm: Dễ bảo trì, hỗ trợ nhiều View cho cùng 1 Model, dễ phân công phát triển song song (Frontend/Backend) và viết Unit Test.</text>
+</svg>

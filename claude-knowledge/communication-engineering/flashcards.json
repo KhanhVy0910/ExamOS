@@ -1,0 +1,3323 @@
+[
+ {
+  "id": "fc-ce-ch01-q01",
+  "subject": "communication-engineering",
+  "chapter": 1,
+  "front": "Ba bước số hóa tín hiệu tương tự theo thứ tự?",
+  "back": "Lấy mẫu → lượng tử hóa → mã hóa.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     14,
+     16
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch01-q02",
+  "subject": "communication-engineering",
+  "chapter": 1,
+  "front": "Mã hóa nguồn khác mã hóa kênh ở điểm nào?",
+  "back": "Mã hóa nguồn bỏ dư thừa để giảm bit; mã hóa kênh thêm dư thừa để phát hiện và sửa lỗi.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     17
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch01-q03",
+  "subject": "communication-engineering",
+  "chapter": 1,
+  "front": "Vệ tinh nào có độ trễ thấp nhất và vì sao cần nhiều vệ tinh?",
+  "back": "LEO (200–2.000 km, dưới 50 ms); quỹ đạo thấp nên mỗi vệ tinh phủ sóng hẹp.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     24
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch01-q04",
+  "subject": "communication-engineering",
+  "chapter": 1,
+  "front": "Bluetooth dùng kỹ thuật trải phổ nào?",
+  "back": "FHSS (nhảy tần) với 79 kênh, mỗi kênh 1 MHz, băng 2,4 GHz.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     23
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch01-q05",
+  "subject": "communication-engineering",
+  "chapter": 1,
+  "front": "Tăng SNR gấp đôi có làm dung lượng gấp đôi không?",
+  "back": "Không. C tỉ lệ với log2(1+SNR); còn tăng B (giữ SNR) thì C tăng tuyến tính.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     19
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch01-01t",
+  "subject": "communication-engineering",
+  "chapter": 1,
+  "front": "Dữ liệu (data) là gì?",
+  "back": "Tập hợp các giá trị rời rạc hoặc liên tục mô tả sự vật, sự việc",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     14
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch01-02t",
+  "subject": "communication-engineering",
+  "chapter": 1,
+  "front": "Tín hiệu (signal) là gì?",
+  "back": "Sự thay đổi của đại lượng vật lý theo thời gian, dùng để mang dữ liệu",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     14
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch01-03t",
+  "subject": "communication-engineering",
+  "chapter": 1,
+  "front": "Lấy mẫu (sampling) là gì?",
+  "back": "Đọc giá trị tín hiệu liên tục tại các thời điểm rời rạc cách đều nhau",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     15
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch01-04t",
+  "subject": "communication-engineering",
+  "chapter": 1,
+  "front": "Lượng tử hóa (quantization) là gì?",
+  "back": "Làm tròn giá trị mẫu về một trong số hữu hạn mức định trước",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     15,
+     16
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch01-05t",
+  "subject": "communication-engineering",
+  "chapter": 1,
+  "front": "Aliasing là gì?",
+  "back": "Méo do lấy mẫu dưới 2f_max, làm tín hiệu khôi phục bị sai",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     15
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch01-06t",
+  "subject": "communication-engineering",
+  "chapter": 1,
+  "front": "Mã hóa nguồn (source coding) là gì?",
+  "back": "Loại bỏ dư thừa để giảm số bit biểu diễn dữ liệu",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     17
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch01-07t",
+  "subject": "communication-engineering",
+  "chapter": 1,
+  "front": "Mã hóa kênh (channel coding) là gì?",
+  "back": "Thêm bit dư thừa để phát hiện và sửa lỗi do kênh",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     17
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch01-08t",
+  "subject": "communication-engineering",
+  "chapter": 1,
+  "front": "Fading diện rộng (large-scale fading) là gì?",
+  "back": "Suy hao theo khoảng cách và che khuất bởi vật thể lớn",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     18
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch01-09t",
+  "subject": "communication-engineering",
+  "chapter": 1,
+  "front": "Fading diện hẹp (small-scale fading) là gì?",
+  "back": "Biến đổi ngẫu nhiên do kết hợp nhiều đường truyền từ phát tới thu",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     18
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch01-10t",
+  "subject": "communication-engineering",
+  "chapter": 1,
+  "front": "Dung lượng Shannon là gì?",
+  "back": "Giới hạn lý thuyết của tốc độ dữ liệu trên kênh có nhiễu mà vẫn truyền không lỗi",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     19
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch01-01f",
+  "subject": "communication-engineering",
+  "chapter": 1,
+  "front": "Công thức: Điều kiện lấy mẫu Nyquist–Shannon",
+  "back": "$$f_s \\ge 2f_{max}$$\n\nĐiều kiện: Tín hiệu có phổ giới hạn tới f_max",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     15
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     33
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch01-02f",
+  "subject": "communication-engineering",
+  "chapter": 1,
+  "front": "Công thức: Tỉ số tín hiệu trên nhiễu",
+  "back": "$$SNR=\\frac{P}{N_0B}$$\n\nĐiều kiện: Nhiễu trắng có mật độ phổ N0 trong băng thông B",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     19
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch01-03f",
+  "subject": "communication-engineering",
+  "chapter": 1,
+  "front": "Công thức: Dung lượng kênh Shannon",
+  "back": "$$C=B\\log_2(1+SNR)$$\n\nĐiều kiện: Kênh AWGN; SNR tính theo số lần, không phải dB",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     19
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch02-q01",
+  "subject": "communication-engineering",
+  "chapter": 2,
+  "front": "Tín hiệu A cos(ω₀t+θ) là loại gì, công suất bao nhiêu?",
+  "back": "Tín hiệu công suất, P = A²/2, năng lượng vô hạn.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     39,
+     40
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch02-q02",
+  "subject": "communication-engineering",
+  "chapter": 2,
+  "front": "Có tín hiệu nào vừa là năng lượng vừa là công suất không?",
+  "back": "Không.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     39
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch02-q03",
+  "subject": "communication-engineering",
+  "chapter": 2,
+  "front": "Tín hiệu số khác tín hiệu rời rạc ở đâu?",
+  "back": "Tín hiệu số còn rời rạc cả biên độ (hữu hạn mức), tín hiệu rời rạc chỉ rời rạc theo thời gian.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     32,
+     34
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch02-q04",
+  "subject": "communication-engineering",
+  "chapter": 2,
+  "front": "y(t) = x(2t) là nén hay giãn?",
+  "back": "Nén 2 lần theo thời gian (k > 1).",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     42
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch02-01t",
+  "subject": "communication-engineering",
+  "chapter": 2,
+  "front": "Tín hiệu rời rạc (discrete-time signal) là gì?",
+  "back": "Tín hiệu chỉ xác định tại các thời điểm rời rạc",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     32
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch02-02t",
+  "subject": "communication-engineering",
+  "chapter": 2,
+  "front": "Tín hiệu số (digital signal) là gì?",
+  "back": "Rời rạc theo thời gian và biên độ chỉ nhận một tập hữu hạn giá trị",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     34
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch02-03t",
+  "subject": "communication-engineering",
+  "chapter": 2,
+  "front": "Nhiễu lượng tử (quantization noise) là gì?",
+  "back": "Sai lệch giữa giá trị thật của mẫu và mức lượng tử gần nhất",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     35
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch02-04t",
+  "subject": "communication-engineering",
+  "chapter": 2,
+  "front": "Tín hiệu tuần hoàn là gì?",
+  "back": "Tín hiệu lặp lại sau mỗi chu kỳ T0",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     35,
+     36
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch02-05t",
+  "subject": "communication-engineering",
+  "chapter": 2,
+  "front": "Tín hiệu năng lượng (energy signal) là gì?",
+  "back": "Có tổng năng lượng hữu hạn, công suất trung bình bằng 0",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     36,
+     37
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch02-06t",
+  "subject": "communication-engineering",
+  "chapter": 2,
+  "front": "Tín hiệu công suất (power signal) là gì?",
+  "back": "Có năng lượng vô hạn nhưng công suất trung bình hữu hạn, khác 0",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     37,
+     39
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch02-07t",
+  "subject": "communication-engineering",
+  "chapter": 2,
+  "front": "Tín hiệu ngẫu nhiên (random signal) là gì?",
+  "back": "Tín hiệu không dự đoán trước được, chỉ mô tả bằng xác suất",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     40,
+     41
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch02-08t",
+  "subject": "communication-engineering",
+  "chapter": 2,
+  "front": "Hàm tự tương quan (autocorrelation) là gì?",
+  "back": "Mức liên hệ giữa giá trị tín hiệu tại hai thời điểm khác nhau",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     41
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch02-09t",
+  "subject": "communication-engineering",
+  "chapter": 2,
+  "front": "Time scaling là gì?",
+  "back": "Nén hoặc giãn tín hiệu theo trục thời gian, y(t) = x(kt)",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     42
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch02-01f",
+  "subject": "communication-engineering",
+  "chapter": 2,
+  "front": "Công thức: Năng lượng tín hiệu",
+  "back": "$$E_g=\\int_{-\\infty}^{\\infty}|g(t)|^2dt$$\n\nĐiều kiện: Tín hiệu liên tục; tín hiệu rời rạc thay tích phân bằng tổng",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     36,
+     37
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch02-02f",
+  "subject": "communication-engineering",
+  "chapter": 2,
+  "front": "Công thức: Công suất trung bình",
+  "back": "$$P_g=\\lim_{T\\to\\infty}\\frac1T\\int_{-T/2}^{T/2}|g(t)|^2dt$$\n\nĐiều kiện: Tín hiệu tuần hoàn chỉ cần lấy trung bình trên một chu kỳ",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     38,
+     39
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch02-03f",
+  "subject": "communication-engineering",
+  "chapter": 2,
+  "front": "Công thức: Sai số lượng tử tối đa",
+  "back": "$$e_{max}=\\frac{x_{max}-x_{min}}{2^{n+1}}$$\n\nĐiều kiện: Lượng tử đều với n bit, làm tròn về mức gần nhất",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     35
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch02-04f",
+  "subject": "communication-engineering",
+  "chapter": 2,
+  "front": "Công thức: Tín hiệu lấy mẫu",
+  "back": "$$s_\\delta(t)=s(t)\\sum_{n}\\delta(t-nT)=\\sum_n s(nT)\\delta(t-nT)$$\n\nĐiều kiện: Lấy mẫu lý tưởng, chu kỳ T = 1/f_s",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     32,
+     33
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch03-q01",
+  "subject": "communication-engineering",
+  "chapter": 3,
+  "front": "Hai điều kiện của chuỗi nhị phân ngẫu nhiên lý tưởng?",
+  "back": "Các bit độc lập thống kê; bit 0 và 1 có xác suất bằng nhau 0,5.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     54
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch03-q02",
+  "subject": "communication-engineering",
+  "chapter": 3,
+  "front": "Chùm 8 tín hiệu, R_b = 3 Mbps. Tốc độ ký hiệu?",
+  "back": "k = 3 nên R = 1 Msymbol/s.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     56
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch03-q03",
+  "subject": "communication-engineering",
+  "chapter": 3,
+  "front": "Gán nhãn nhị phân phải là loại ánh xạ nào?",
+  "back": "Song ánh (1–1), để bên thu ánh xạ ngược được.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     58
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch03-q04",
+  "subject": "communication-engineering",
+  "chapter": 3,
+  "front": "Thông tin của ASK, PSK, FSK nằm ở đâu?",
+  "back": "Lần lượt ở biên độ, pha và tần số của sóng mang.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     61,
+     63
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch03-01t",
+  "subject": "communication-engineering",
+  "chapter": 3,
+  "front": "Tốc độ bit (bit rate) là gì?",
+  "back": "Số bit truyền qua kênh trong một giây, ký hiệu R_b",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     51
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch03-02t",
+  "subject": "communication-engineering",
+  "chapter": 3,
+  "front": "Tỉ lệ lỗi bit (BER) là gì?",
+  "back": "Tỉ lệ bit bị sai trong dãy bit nhận được",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     52
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch03-03t",
+  "subject": "communication-engineering",
+  "chapter": 3,
+  "front": "Chùm tín hiệu (signal set) là gì?",
+  "back": "Tập hữu hạn m tín hiệu dùng để biểu diễn dữ liệu, thường m = 2^k",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     56
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch03-04t",
+  "subject": "communication-engineering",
+  "chapter": 3,
+  "front": "Không gian Hamming H_k là gì?",
+  "back": "Tập tất cả véc-tơ nhị phân dài k bit, gồm 2^k phần tử",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     57
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch03-05t",
+  "subject": "communication-engineering",
+  "chapter": 3,
+  "front": "Khoảng cách Hamming là gì?",
+  "back": "Số vị trí mà hai chuỗi nhị phân cùng độ dài khác nhau",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     57,
+     58
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch03-06t",
+  "subject": "communication-engineering",
+  "chapter": 3,
+  "front": "Gán nhãn nhị phân (binary labelling) là gì?",
+  "back": "Ánh xạ 1–1 giữa véc-tơ k bit và các tín hiệu trong chùm",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     58
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch03-07t",
+  "subject": "communication-engineering",
+  "chapter": 3,
+  "front": "Dạng sóng truyền (transmitted waveform) là gì?",
+  "back": "Tín hiệu s(t) tạo bằng cách ghép nối các tín hiệu ứng với từng nhóm bit",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     59
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch03-08t",
+  "subject": "communication-engineering",
+  "chapter": 3,
+  "front": "NRZ là gì?",
+  "back": "Mã giữ nguyên mức điện áp suốt chu kỳ bit, không trở về 0",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     60
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch03-09t",
+  "subject": "communication-engineering",
+  "chapter": 3,
+  "front": "RZ là gì?",
+  "back": "Mã trở về mức 0 ở nửa sau chu kỳ bit",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     61
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch03-01f",
+  "subject": "communication-engineering",
+  "chapter": 3,
+  "front": "Công thức: Thời gian bit và ký hiệu",
+  "back": "$$T_b=\\frac1{R_b},\\quad T=kT_b,\\quad R=\\frac{R_b}{k}$$\n\nĐiều kiện: Mỗi ký hiệu mang k bit",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     53
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     56
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch03-02f",
+  "subject": "communication-engineering",
+  "chapter": 3,
+  "front": "Công thức: Số tín hiệu trong chùm",
+  "back": "$$m=2^k\\iff k=\\log_2m$$\n\nĐiều kiện: Dùng hết các nhóm k bit",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     56
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch03-03f",
+  "subject": "communication-engineering",
+  "chapter": 3,
+  "front": "Công thức: Khoảng cách Hamming",
+  "back": "$$d_H(x,y)=\\sum_{i=1}^{n}|x_i-y_i|$$\n\nĐiều kiện: Hai chuỗi nhị phân cùng độ dài",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     58
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch04-q01",
+  "subject": "communication-engineering",
+  "chapter": 4,
+  "front": "Vì sao mô hình nhiễu dùng phân phối Gauss?",
+  "back": "Nhiễu là tổng của rất nhiều nguồn độc lập, theo định lý giới hạn trung tâm tổng này xấp xỉ Gauss.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     73
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch04-q02",
+  "subject": "communication-engineering",
+  "chapter": 4,
+  "front": "Trong Gram–Schmidt, b_i*(t) = 0 nghĩa là gì?",
+  "back": "s_i phụ thuộc tuyến tính vào các véc-tơ trước, không thêm véc-tơ cơ sở mới.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     75
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch04-q03",
+  "subject": "communication-engineering",
+  "chapter": 4,
+  "front": "Cơ sở trực chuẩn của một chùm tín hiệu có duy nhất không?",
+  "back": "Không, phụ thuộc tín hiệu chọn khởi tạo.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     76
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch04-q04",
+  "subject": "communication-engineering",
+  "chapter": 4,
+  "front": "Số chiều d so với số tín hiệu m?",
+  "back": "d ≤ m. Ví dụ tín hiệu đối cực có m = 2 nhưng d = 1.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     74,
+     77
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch04-01t",
+  "subject": "communication-engineering",
+  "chapter": 4,
+  "front": "Quá trình ergodic là gì?",
+  "back": "Quá trình ngẫu nhiên có trung bình theo thời gian bằng trung bình theo tập hợp",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     71
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch04-02t",
+  "subject": "communication-engineering",
+  "chapter": 4,
+  "front": "Kênh AWGN là gì?",
+  "back": "Mô hình kênh cộng nhiễu trắng phân phối Gauss vào tín hiệu, r(t) = s(t) + n(t)",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     72
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch04-03t",
+  "subject": "communication-engineering",
+  "chapter": 4,
+  "front": "Định lý giới hạn trung tâm là gì?",
+  "back": "Tổng của nhiều biến ngẫu nhiên độc lập cùng phân phối tiến tới phân phối Gauss",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     73
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch04-04t",
+  "subject": "communication-engineering",
+  "chapter": 4,
+  "front": "Cơ sở trực chuẩn (orthonormal basis) là gì?",
+  "back": "Tập tín hiệu đôi một trực giao, năng lượng đơn vị, đủ biểu diễn mọi tín hiệu của chùm",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     73,
+     74
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch04-05t",
+  "subject": "communication-engineering",
+  "chapter": 4,
+  "front": "Thuật toán Gram–Schmidt là gì?",
+  "back": "Cách dựng cơ sở trực chuẩn từ chùm tín hiệu bằng chiếu, trừ và chuẩn hóa",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     74,
+     76
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch04-06t",
+  "subject": "communication-engineering",
+  "chapter": 4,
+  "front": "Versor là gì?",
+  "back": "Véc-tơ cơ sở đã chuẩn hóa về năng lượng đơn vị",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     74
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch04-07t",
+  "subject": "communication-engineering",
+  "chapter": 4,
+  "front": "Không gian tín hiệu là gì?",
+  "back": "Tập mọi tín hiệu là tổ hợp tuyến tính của các tín hiệu cơ sở",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     77
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch04-01f",
+  "subject": "communication-engineering",
+  "chapter": 4,
+  "front": "Công thức: Mô hình kênh AWGN",
+  "back": "$$r(t)=s(t)+n(t)$$\n\nĐiều kiện: H(f) = 1; n(t) Gauss, kỳ vọng 0, mật độ phổ N0/2",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     72
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch04-02f",
+  "subject": "communication-engineering",
+  "chapter": 4,
+  "front": "Công thức: Hệ số chiếu lên cơ sở",
+  "back": "$$s_{ij}=\\int_0^Ts_i(t)b_j(t)dt$$\n\nĐiều kiện: b_j thuộc cơ sở trực chuẩn trên [0, T)",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     77,
+     78
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch04-03f",
+  "subject": "communication-engineering",
+  "chapter": 4,
+  "front": "Công thức: Khôi phục tín hiệu từ véc-tơ",
+  "back": "$$s_i(t)=\\sum_{j=1}^{d}s_{ij}b_j(t)$$\n\nĐiều kiện: s_i thuộc không gian sinh bởi cơ sở",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     74
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     78
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch04-04f",
+  "subject": "communication-engineering",
+  "chapter": 4,
+  "front": "Công thức: Bước Gram–Schmidt",
+  "back": "$$b_i^*(t)=s_i(t)-\\sum_{j=1}^{i-1}s_{ij}b_j(t),\\quad b_i(t)=\\frac{b_i^*(t)}{\\sqrt{E(b_i^*)}}$$\n\nĐiều kiện: Chỉ chuẩn hóa khi b_i^* khác 0",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     74,
+     75
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch04-05f",
+  "subject": "communication-engineering",
+  "chapter": 4,
+  "front": "Công thức: Bảo toàn năng lượng",
+  "back": "$$E=\\int_0^Ts^2(t)dt=\\sum_{j=1}^{d}s_j^2=\\|\\mathbf s\\|^2$$\n\nĐiều kiện: s(t) thuộc không gian tín hiệu, cơ sở trực chuẩn",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     79
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch04-06f",
+  "subject": "communication-engineering",
+  "chapter": 4,
+  "front": "Công thức: Năng lượng trung bình",
+  "back": "$$E_s=\\frac1m\\sum_{i=1}^{m}\\|\\mathbf s_i\\|^2,\\quad E_b=\\frac{E_s}{k}$$\n\nĐiều kiện: Các tín hiệu đồng xác suất; k = log2 m",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     79,
+     80
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch05-q01",
+  "subject": "communication-engineering",
+  "chapter": 5,
+  "front": "Khi nào ML và MAP cho cùng kết quả?",
+  "back": "Khi các tín hiệu phát đồng xác suất.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     96
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch05-q02",
+  "subject": "communication-engineering",
+  "chapter": 5,
+  "front": "Trong kênh AWGN, ML tương đương quy tắc nào?",
+  "back": "Chọn tín hiệu có khoảng cách Euclid nhỏ nhất tới véc-tơ nhận.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     98
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch05-q03",
+  "subject": "communication-engineering",
+  "chapter": 5,
+  "front": "Vì sao được bỏ e(t)?",
+  "back": "e(t) nằm ngoài không gian tín hiệu, độc lập thống kê với s(t) và n_S(t) nên không chứa thông tin có ích.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     91
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch05-q04",
+  "subject": "communication-engineering",
+  "chapter": 5,
+  "front": "Phương sai của mỗi thành phần nhiễu?",
+  "back": "N0/2.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     89
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch05-01t",
+  "subject": "communication-engineering",
+  "chapter": 5,
+  "front": "Thống kê đầy đủ (sufficient statistic) là gì?",
+  "back": "Phần r_S(t) của tín hiệu nhận chứa đủ thông tin để quyết định s(t)",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     91
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch05-02t",
+  "subject": "communication-engineering",
+  "chapter": 5,
+  "front": "Xác suất tiên nghiệm (a priori) là gì?",
+  "back": "Xác suất phát của mỗi tín hiệu trước khi quan sát, Pr(X = x)",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     93
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch05-03t",
+  "subject": "communication-engineering",
+  "chapter": 5,
+  "front": "Khả năng xảy ra (likelihood) là gì?",
+  "back": "Xác suất quan sát được y khi biết đã phát x, Pr(Y = y | X = x)",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     93
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch05-04t",
+  "subject": "communication-engineering",
+  "chapter": 5,
+  "front": "Tiêu chuẩn MAP là gì?",
+  "back": "Chọn x làm cực đại xác suất hậu nghiệm Pr(X = x | Y = y)",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     94,
+     95
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch05-05t",
+  "subject": "communication-engineering",
+  "chapter": 5,
+  "front": "Tiêu chuẩn ML là gì?",
+  "back": "Chọn x làm cực đại khả năng Pr(Y = y | X = x)",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     95,
+     96
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch05-06t",
+  "subject": "communication-engineering",
+  "chapter": 5,
+  "front": "Vùng Voronoi là gì?",
+  "back": "Tập các điểm gần một tín hiệu hơn mọi tín hiệu khác trong chùm",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     99
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch05-01f",
+  "subject": "communication-engineering",
+  "chapter": 5,
+  "front": "Công thức: Thành phần nhiễu trên cơ sở",
+  "back": "$$n_j\\sim\\mathcal N\\left(0,\\frac{N_0}2\\right)$$\n\nĐiều kiện: Kênh AWGN, cơ sở trực chuẩn; các n_j độc lập",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     89,
+     90
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch05-02f",
+  "subject": "communication-engineering",
+  "chapter": 5,
+  "front": "Công thức: Tiêu chuẩn MAP",
+  "back": "$$\\hat x=\\arg\\max_x\\Pr(Y=y|X=x)\\Pr(X=x)$$\n\nĐiều kiện: Biết xác suất tiên nghiệm",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     94,
+     96
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch05-03f",
+  "subject": "communication-engineering",
+  "chapter": 5,
+  "front": "Công thức: Tiêu chuẩn ML",
+  "back": "$$\\hat x=\\arg\\max_x\\Pr(Y=y|X=x)$$\n\nĐiều kiện: Tương đương MAP khi các x đồng xác suất",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     95,
+     96
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch05-04f",
+  "subject": "communication-engineering",
+  "chapter": 5,
+  "front": "Công thức: Khoảng cách tối thiểu",
+  "back": "$$\\mathbf s_R=\\arg\\min_{\\mathbf s_i\\in\\mathcal M}\\sum_{j=1}^{d}(\\rho_j-s_{ij})^2$$\n\nĐiều kiện: Tiêu chuẩn ML trên kênh AWGN",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     98
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch05-05f",
+  "subject": "communication-engineering",
+  "chapter": 5,
+  "front": "Công thức: Vùng Voronoi",
+  "back": "$$V(\\mathbf s_i)=\\{\\rho\\in\\mathbb R^d: d_E(\\rho,\\mathbf s_i)\\le d_E(\\rho,\\mathbf s),\\ \\forall\\mathbf s\\in\\mathcal M\\}$$\n\nĐiều kiện: ML với nhiễu Gauss",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     99
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch06-q01",
+  "subject": "communication-engineering",
+  "chapter": 6,
+  "front": "Bộ lọc phối hợp tối ưu theo tiêu chí nào?",
+  "back": "Cực đại SNR tại thời điểm lấy mẫu, với nhiễu Gauss trắng.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     109
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch06-q02",
+  "subject": "communication-engineering",
+  "chapter": 6,
+  "front": "Chu kỳ n lấy mẫu bộ lọc phối hợp lúc nào?",
+  "back": "t = (n+1)T.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     112
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch06-q03",
+  "subject": "communication-engineering",
+  "chapter": 6,
+  "front": "Bộ thu tương quan cần mấy nhánh? Bộ thu theo cơ sở cần mấy nhánh?",
+  "back": "m nhánh và d nhánh.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     105,
+     116
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch06-q04",
+  "subject": "communication-engineering",
+  "chapter": 6,
+  "front": "Vì sao bộ lọc phối hợp giảm hiệu quả khi có fading?",
+  "back": "Dạng xung nhận không còn khớp đáp ứng xung đã thiết kế, và nhiễu/biến dạng không còn là Gauss trắng.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     114
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch06-01t",
+  "subject": "communication-engineering",
+  "chapter": 6,
+  "front": "Bộ lọc phối hợp (matched filter) là gì?",
+  "back": "Bộ lọc có h(t) = b_j(T − t), cực đại hóa SNR tại thời điểm lấy mẫu",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     108,
+     109
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch06-02t",
+  "subject": "communication-engineering",
+  "chapter": 6,
+  "front": "Đồng bộ ký hiệu (symbol synchronization) là gì?",
+  "back": "Khôi phục tốc độ và pha ký hiệu để lấy mẫu đúng thời điểm t = (n+1)T",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     112,
+     113
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch06-03t",
+  "subject": "communication-engineering",
+  "chapter": 6,
+  "front": "Bộ thu tương quan (correlation receiver) là gì?",
+  "back": "Bộ thu tính tương quan của tín hiệu nhận với từng tín hiệu mẫu rồi chọn giá trị lớn nhất",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     114,
+     116
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch06-04t",
+  "subject": "communication-engineering",
+  "chapter": 6,
+  "front": "Ánh xạ ngược là gì?",
+  "back": "Phép đổi tín hiệu đã quyết định thành nhóm bit, e^{-1}(s_R)",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     106
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch06-01f",
+  "subject": "communication-engineering",
+  "chapter": 6,
+  "front": "Công thức: Đáp ứng xung bộ lọc phối hợp",
+  "back": "$$h(t)=b_j(T-t)$$\n\nĐiều kiện: Lấy mẫu đầu ra tại t = T, xung dài T",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     108
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch06-02f",
+  "subject": "communication-engineering",
+  "chapter": 6,
+  "front": "Công thức: Đầu ra tại thời điểm lấy mẫu",
+  "back": "$$y(T)=\\int_0^T\\rho(\\tau)b_j(\\tau)d\\tau=\\rho_j$$\n\nĐiều kiện: Bộ lọc phối hợp với b_j",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     108,
+     109
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch06-03f",
+  "subject": "communication-engineering",
+  "chapter": 6,
+  "front": "Công thức: Quyết định của bộ thu tương quan",
+  "back": "$$\\mathbf s_R=\\arg\\max_i\\left(\\int_0^T\\rho(t)s_i(t)dt-\\frac{E_{s_i}}2\\right)$$\n\nĐiều kiện: ML trên kênh AWGN",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     115,
+     116
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch07-q01",
+  "subject": "communication-engineering",
+  "chapter": 7,
+  "front": "erfc(0) bằng bao nhiêu, erfc tăng hay giảm?",
+  "back": "erfc(0) = 1, giảm đơn điệu về 0.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     130
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch07-q02",
+  "subject": "communication-engineering",
+  "chapter": 7,
+  "front": "Hai cách tính SER?",
+  "back": "Phần bù của xác suất rơi đúng vùng Voronoi, hoặc tổng xác suất rơi vào các vùng sai.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     128,
+     129
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch07-q03",
+  "subject": "communication-engineering",
+  "chapter": 7,
+  "front": "Vì sao BER ≤ SER?",
+  "back": "Một ký hiệu sai làm sai ít nhất 1 và nhiều nhất k trong k bit, nên SER/k ≤ BER ≤ SER.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     129,
+     130
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch07-q04",
+  "subject": "communication-engineering",
+  "chapter": 7,
+  "front": "Tăng Eb/N0 thì BER thay đổi thế nào?",
+  "back": "Giảm rất nhanh, theo dạng hàm mũ.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     135,
+     136
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch07-01t",
+  "subject": "communication-engineering",
+  "chapter": 7,
+  "front": "Hiệu suất sử dụng phổ (spectral efficiency) là gì?",
+  "back": "Số bit truyền mỗi giây trên một Hz băng thông, η = R_b/B",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     127
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch07-02t",
+  "subject": "communication-engineering",
+  "chapter": 7,
+  "front": "Tỉ lệ lỗi ký hiệu (SER) là gì?",
+  "back": "Xác suất bên thu quyết định sai ký hiệu",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     127,
+     129
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch07-03t",
+  "subject": "communication-engineering",
+  "chapter": 7,
+  "front": "Tỉ lệ lỗi bit (BER) là gì?",
+  "back": "Tỉ lệ bit sai trung bình, phụ thuộc cả SER lẫn cách gán nhãn",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     129,
+     130
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch07-04t",
+  "subject": "communication-engineering",
+  "chapter": 7,
+  "front": "Hàm erfc là gì?",
+  "back": "Hàm lỗi bù, dùng để tính xác suất của biến Gauss vượt một ngưỡng",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     130
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch07-05t",
+  "subject": "communication-engineering",
+  "chapter": 7,
+  "front": "Tín hiệu đối cực (antipodal) là gì?",
+  "back": "Chùm hai tín hiệu đối xứng qua gốc, s1 = −s2",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     131
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     135
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch07-01f",
+  "subject": "communication-engineering",
+  "chapter": 7,
+  "front": "Công thức: Quan hệ SNR và Eb/N0",
+  "back": "$$\\frac SN=\\frac{E_b}{N_0}\\cdot\\frac{R_b}{B}=\\frac{E_b}{N_0}\\eta$$\n\nĐiều kiện: Nhiễu trắng trong băng thông B",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     126,
+     127
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch07-02f",
+  "subject": "communication-engineering",
+  "chapter": 7,
+  "front": "Công thức: Hiệu suất phổ",
+  "back": "$$\\eta=\\frac{R_b}{B}$$\n\nĐiều kiện: Mọi hệ thống truyền số",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     127
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch07-03f",
+  "subject": "communication-engineering",
+  "chapter": 7,
+  "front": "Công thức: Xác suất Gauss vượt ngưỡng",
+  "back": "$$\\Pr(n>x)=\\frac12\\mathrm{erfc}\\left(\\frac{x-\\mu}{\\sqrt2\\,\\sigma}\\right)$$\n\nĐiều kiện: n ~ N(μ, σ²); với AWGN: μ = 0, σ² = N0/2 thì bằng ½erfc(x/√N0)",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     130,
+     131
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch07-04f",
+  "subject": "communication-engineering",
+  "chapter": 7,
+  "front": "Công thức: Lỗi theo khoảng cách hai tín hiệu",
+  "back": "$$\\Pr{}_s(e)=\\frac12\\mathrm{erfc}\\left(\\frac{d}{2\\sqrt{N_0}}\\right)$$\n\nĐiều kiện: Hai tín hiệu đồng xác suất, AWGN, quyết định ML",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     134
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch07-05f",
+  "subject": "communication-engineering",
+  "chapter": 7,
+  "front": "Công thức: BER tín hiệu đối cực",
+  "back": "$$\\Pr{}_b(e)=\\frac12\\mathrm{erfc}\\sqrt{\\frac{E_b}{N_0}}$$\n\nĐiều kiện: Hai tín hiệu ±√Eb đồng xác suất, AWGN, ML",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     134,
+     135
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch07-06f",
+  "subject": "communication-engineering",
+  "chapter": 7,
+  "front": "Công thức: BER trung bình theo gán nhãn",
+  "back": "$$\\Pr{}_b(e)=\\frac1m\\sum_{i=1}^{m}\\sum_{j\\ne i}\\frac{d_H(v_j,v_i)}{k}\\Pr(\\rho\\in V(s_j)|s_T=s_i)$$\n\nĐiều kiện: Các ký hiệu đồng xác suất",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     129,
+     130
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch08-q01",
+  "subject": "communication-engineering",
+  "chapter": 8,
+  "front": "Đối cực hơn trực giao bao nhiêu dB, vì sao?",
+  "back": "3 dB. Cùng E_b, bình phương khoảng cách của đối cực (4E_b) gấp đôi trực giao (2E_b).",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     143,
+     144
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch08-q02",
+  "subject": "communication-engineering",
+  "chapter": 8,
+  "front": "Điều kiện để A_min = w_min?",
+  "back": "Gán nhãn Gray: mọi láng giềng gần nhất chỉ khác 1 bit.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     147
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch08-q03",
+  "subject": "communication-engineering",
+  "chapter": 8,
+  "front": "Búp chính của A²T sinc²(fT) rộng bao nhiêu?",
+  "back": "2/T, từ −1/T đến 1/T.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     153
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch08-q04",
+  "subject": "communication-engineering",
+  "chapter": 8,
+  "front": "SER và BER của 4-PSK gán nhãn Gray quan hệ thế nào khi SNR cao?",
+  "back": "SER ≈ 2·BER.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     147
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch08-01t",
+  "subject": "communication-engineering",
+  "chapter": 8,
+  "front": "Tín hiệu trực giao là gì?",
+  "back": "Hai tín hiệu có tích phân của tích bằng 0 trên một chu kỳ",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     143
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch08-02t",
+  "subject": "communication-engineering",
+  "chapter": 8,
+  "front": "Khoảng cách tối thiểu d_min là gì?",
+  "back": "Khoảng cách Euclid nhỏ nhất giữa hai tín hiệu trong chùm",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     145
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch08-03t",
+  "subject": "communication-engineering",
+  "chapter": 8,
+  "front": "A_min là gì?",
+  "back": "Số tín hiệu láng giềng nằm ở khoảng cách d_min",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     145
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch08-04t",
+  "subject": "communication-engineering",
+  "chapter": 8,
+  "front": "w_min là gì?",
+  "back": "Tổng khoảng cách Hamming từ nhãn đang xét tới nhãn các láng giềng ở khoảng cách d_min",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     145
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch08-05t",
+  "subject": "communication-engineering",
+  "chapter": 8,
+  "front": "Gán nhãn Gray là gì?",
+  "back": "Cách gán nhãn để hai tín hiệu kề nhau khác đúng một bit",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     147
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch08-06t",
+  "subject": "communication-engineering",
+  "chapter": 8,
+  "front": "Mật độ phổ công suất (PSD) là gì?",
+  "back": "Phân bố công suất trung bình của tín hiệu theo tần số",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     148
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch08-07t",
+  "subject": "communication-engineering",
+  "chapter": 8,
+  "front": "Hệ LTI là gì?",
+  "back": "Hệ tuyến tính bất biến theo thời gian, đặc trưng bởi đáp ứng tần số H(f)",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     153,
+     154
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch08-01f",
+  "subject": "communication-engineering",
+  "chapter": 8,
+  "front": "Công thức: BER tín hiệu trực giao",
+  "back": "$$\\Pr{}_b(e)=\\frac12\\mathrm{erfc}\\sqrt{\\frac{E_b}{2N_0}}$$\n\nĐiều kiện: Hai tín hiệu trực giao cùng năng lượng, AWGN, ML",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     143
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch08-02f",
+  "subject": "communication-engineering",
+  "chapter": 8,
+  "front": "Công thức: SER tiệm cận",
+  "back": "$$\\Pr{}_s(e)\\approx\\frac12A_{min}\\mathrm{erfc}\\sqrt{\\frac{d_{min}^2}{4N_0}}$$\n\nĐiều kiện: SNR cao",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     145
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch08-03f",
+  "subject": "communication-engineering",
+  "chapter": 8,
+  "front": "Công thức: BER tiệm cận",
+  "back": "$$\\Pr{}_b(e)\\approx\\frac12\\frac{w_{min}}{k}\\mathrm{erfc}\\sqrt{\\frac{d_{min}^2}{4N_0}}$$\n\nĐiều kiện: SNR cao",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     145
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch08-04f",
+  "subject": "communication-engineering",
+  "chapter": 8,
+  "front": "Công thức: PSD từ tự tương quan",
+  "back": "$$G_s(f)=\\int_{-\\infty}^{\\infty}R_s(\\tau)e^{-j2\\pi f\\tau}d\\tau$$\n\nĐiều kiện: Quá trình dừng",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     148
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch08-05f",
+  "subject": "communication-engineering",
+  "chapter": 8,
+  "front": "Công thức: PSD của tín hiệu điều chế tuyến tính",
+  "back": "$$G_s(f)=\\sigma_a^2\\frac{|P(f)|^2}{T}$$\n\nĐiều kiện: a[n] độc lập, kỳ vọng 0, phương sai σ_a²",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     152
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch08-06f",
+  "subject": "communication-engineering",
+  "chapter": 8,
+  "front": "Công thức: PSD xung đối cực chữ nhật",
+  "back": "$$G_s(f)=A^2T\\left(\\frac{\\sin\\pi fT}{\\pi fT}\\right)^2$$\n\nĐiều kiện: Biên độ ±A đồng xác suất, xung chữ nhật dài T",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     153
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch08-07f",
+  "subject": "communication-engineering",
+  "chapter": 8,
+  "front": "Công thức: PSD khi nhân sóng mang",
+  "back": "$$G_{s'}(f)=\\frac14\\left[G_s(f-f_0)+G_s(f+f_0)\\right]$$\n\nĐiều kiện: s'(t) = s(t)cos(2πf0t), f0 lớn hơn băng thông",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     156
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch08-08f",
+  "subject": "communication-engineering",
+  "chapter": 8,
+  "front": "Công thức: PSD qua hệ LTI",
+  "back": "$$G_r(f)=|H(f)|^2G_s(f)$$\n\nĐiều kiện: Hệ tuyến tính bất biến theo thời gian",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     154
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch09-q01",
+  "subject": "communication-engineering",
+  "chapter": 9,
+  "front": "Băng thông tối thiểu (băng cơ sở) để truyền R ký hiệu/s không ISI?",
+  "back": "R/2 = 1/(2T).",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     175,
+     176
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch09-q02",
+  "subject": "communication-engineering",
+  "chapter": 9,
+  "front": "α tăng thì được gì, mất gì?",
+  "back": "Được đuôi xung tắt nhanh, dễ đồng bộ; mất hiệu suất phổ vì băng thông tăng (1+α) lần.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     178,
+     179
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch09-q03",
+  "subject": "communication-engineering",
+  "chapter": 9,
+  "front": "Vì sao dùng RRC ở hai đầu thay vì RC ở một đầu?",
+  "back": "RRC × RRC = RC nên vẫn thỏa Nyquist, đồng thời bộ lọc thu phối hợp với bộ lọc phát.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     180,
+     181
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch09-q04",
+  "subject": "communication-engineering",
+  "chapter": 9,
+  "front": "Xung hữu hạn trong [0,T] kèm bộ lọc phối hợp có ISI không?",
+  "back": "Không (kênh lý tưởng).",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     170,
+     172
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch09-q05",
+  "subject": "communication-engineering",
+  "chapter": 9,
+  "front": "Có triệt được ISI khi f_max < 1/(2T) không?",
+  "back": "Không, tổng các bản sao phổ luôn có khoảng trống.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     175
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch09-01t",
+  "subject": "communication-engineering",
+  "chapter": 9,
+  "front": "Nhiễu liên ký hiệu (ISI) là gì?",
+  "back": "Ký hiệu nhận được bị ảnh hưởng bởi các ký hiệu trước và sau nó",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     166,
+     170
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch09-02t",
+  "subject": "communication-engineering",
+  "chapter": 9,
+  "front": "Tiêu chuẩn Nyquist (không ISI) là gì?",
+  "back": "Điều kiện để đáp ứng tổng hợp bằng 0 tại mọi thời điểm lấy mẫu khác 0",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     173
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch09-03t",
+  "subject": "communication-engineering",
+  "chapter": 9,
+  "front": "Bộ lọc thông thấp lý tưởng là gì?",
+  "back": "Bộ lọc phổ chữ nhật, băng thông 1/(2T), không ISI nhưng không thực hiện được chính xác",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     176,
+     178
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch09-04t",
+  "subject": "communication-engineering",
+  "chapter": 9,
+  "front": "Bộ lọc cốt nâng (raised cosine) là gì?",
+  "back": "Bộ lọc thỏa Nyquist, có vùng chuyển tiếp mượt điều khiển bởi α",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     178
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch09-05t",
+  "subject": "communication-engineering",
+  "chapter": 9,
+  "front": "Hệ số cuốn (roll-off) là gì?",
+  "back": "Tham số α từ 0 đến 1, quyết định phần băng thông vượt quá mức Nyquist",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     178,
+     179
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch09-06t",
+  "subject": "communication-engineering",
+  "chapter": 9,
+  "front": "Bộ lọc căn cốt nâng (RRC) là gì?",
+  "back": "Bộ lọc có phổ là căn bậc hai của RC, đặt ở cả phát và thu",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     181
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch09-01f",
+  "subject": "communication-engineering",
+  "chapter": 9,
+  "front": "Công thức: Đáp ứng tổng hợp",
+  "back": "$$x(t)=p(t)\\otimes q(t)$$\n\nĐiều kiện: Kênh lý tưởng H(f) = 1",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     168,
+     169
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch09-02f",
+  "subject": "communication-engineering",
+  "chapter": 9,
+  "front": "Công thức: Mẫu nhận có ISI",
+  "back": "$$\\rho[n]=x[0]a[n]+\\sum_{i\\ne0}x[i]a[n-i]$$\n\nĐiều kiện: Không xét nhiễu",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     169
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch09-03f",
+  "subject": "communication-engineering",
+  "chapter": 9,
+  "front": "Công thức: Nyquist miền thời gian",
+  "back": "$$x(t_0+iT)=\\begin{cases}1&i=0\\\\0&i\\ne0\\end{cases}$$\n\nĐiều kiện: Không có ISI",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     173
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch09-04f",
+  "subject": "communication-engineering",
+  "chapter": 9,
+  "front": "Công thức: Nyquist miền tần số",
+  "back": "$$\\sum_{n=-\\infty}^{\\infty}X\\left(f-\\frac nT\\right)=T$$\n\nĐiều kiện: Tương đương điều kiện miền thời gian",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     173
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch09-05f",
+  "subject": "communication-engineering",
+  "chapter": 9,
+  "front": "Công thức: Xung cốt nâng",
+  "back": "$$x(t)=\\frac{\\sin(\\pi t/T)}{\\pi t/T}\\cdot\\frac{\\cos(\\alpha\\pi t/T)}{1-(2\\alpha t/T)^2}$$\n\nĐiều kiện: 0 ≤ α ≤ 1",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     178
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch09-06f",
+  "subject": "communication-engineering",
+  "chapter": 9,
+  "front": "Công thức: Băng thông băng cơ sở với RC/RRC",
+  "back": "$$B=\\frac{1+\\alpha}{2T}=\\frac R2(1+\\alpha)$$\n\nĐiều kiện: Tín hiệu băng cơ sở; α = 0 cho băng thông Nyquist tối thiểu",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     181
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch10-q01",
+  "subject": "communication-engineering",
+  "chapter": 10,
+  "front": "Mắt mở theo chiều dọc và chiều ngang nói lên điều gì?",
+  "back": "Dọc: sức chống nhiễu (SNR). Ngang: sức chịu lệch thời điểm lấy mẫu.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     196
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch10-q02",
+  "subject": "communication-engineering",
+  "chapter": 10,
+  "front": "Vì sao Manchester không có thành phần một chiều?",
+  "back": "Mỗi bit có nửa chu kỳ dương và nửa âm nên trung bình bằng 0, phổ bằng 0 tại f = 0.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     202,
+     204
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch10-q03",
+  "subject": "communication-engineering",
+  "chapter": 10,
+  "front": "4-PAM kém 2-PAM bao nhiêu dB?",
+  "back": "Khoảng 4 dB, từ 10log(5/2).",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     214
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch10-q04",
+  "subject": "communication-engineering",
+  "chapter": 10,
+  "front": "Hiệu suất phổ lý tưởng của m-PAM và m-ASK?",
+  "back": "2k và k bit/s/Hz.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     211
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     218
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch10-q05",
+  "subject": "communication-engineering",
+  "chapter": 10,
+  "front": "Với kênh SNR thấp nên chọn m lớn hay nhỏ?",
+  "back": "Nhỏ, vì khoảng cách giữa các mức lớn hơn nên BER thấp hơn.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     215,
+     216
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch10-01t",
+  "subject": "communication-engineering",
+  "chapter": 10,
+  "front": "2-PAM là gì?",
+  "back": "Điều chế biên độ xung hai mức đối xứng qua gốc",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     188,
+     189
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch10-02t",
+  "subject": "communication-engineering",
+  "chapter": 10,
+  "front": "Băng thông −3 dB là gì?",
+  "back": "Dải tần tới mức công suất còn một nửa giá trị cực đại",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     190,
+     191
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch10-03t",
+  "subject": "communication-engineering",
+  "chapter": 10,
+  "front": "Biểu đồ mắt (eye diagram) là gì?",
+  "back": "Hình chồng các đoạn tín hiệu sau bộ lọc thu, dùng đánh giá nhiễu, ISI và đồng bộ",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     195,
+     196
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch10-04t",
+  "subject": "communication-engineering",
+  "chapter": 10,
+  "front": "Mã Manchester là gì?",
+  "back": "Mã đổi mức điện áp giữa mỗi chu kỳ bit, không có thành phần một chiều",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     202,
+     204
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch10-05t",
+  "subject": "communication-engineering",
+  "chapter": 10,
+  "front": "Mã đơn cực (unipolar) là gì?",
+  "back": "Mã dùng một mức điện áp và mức 0",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     204,
+     207
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch10-06t",
+  "subject": "communication-engineering",
+  "chapter": 10,
+  "front": "m-PAM là gì?",
+  "back": "Điều chế biên độ xung m mức, mỗi ký hiệu mang log2 m bit",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     208
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch10-07t",
+  "subject": "communication-engineering",
+  "chapter": 10,
+  "front": "Điều chế tuyến tính là gì?",
+  "back": "Nhân tín hiệu băng cơ sở với sóng mang để dịch phổ lên quanh f0",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     216,
+     217
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch10-08t",
+  "subject": "communication-engineering",
+  "chapter": 10,
+  "front": "m-ASK là gì?",
+  "back": "Điều chế có được khi áp dụng điều chế tuyến tính cho m-PAM",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     217,
+     218
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch10-01f",
+  "subject": "communication-engineering",
+  "chapter": 10,
+  "front": "Công thức: Hiệu suất phổ m-PAM",
+  "back": "$$\\eta=\\frac{2k}{1+\\alpha}$$\n\nĐiều kiện: Băng cơ sở, bộ lọc RRC; α = 0 cho 2k",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     211
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch10-02f",
+  "subject": "communication-engineering",
+  "chapter": 10,
+  "front": "Công thức: Hiệu suất phổ m-ASK",
+  "back": "$$\\eta=\\frac{k}{1+\\alpha}$$\n\nĐiều kiện: Thông dải, bộ lọc RRC; α = 0 cho k",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     218
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch10-03f",
+  "subject": "communication-engineering",
+  "chapter": 10,
+  "front": "Công thức: BER tiệm cận m-PAM",
+  "back": "$$\\Pr{}_b(e)\\approx\\frac{m-1}{mk}\\mathrm{erfc}\\sqrt{\\frac{3k}{m^2-1}\\frac{E_b}{N_0}}$$\n\nĐiều kiện: Gán nhãn Gray, SNR cao, AWGN",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     214
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch10-04f",
+  "subject": "communication-engineering",
+  "chapter": 10,
+  "front": "Công thức: Phổ mã lưỡng cực NRZ",
+  "back": "$$G_s(f)=A^2T\\,\\mathrm{sinc}^2(fT)$$\n\nĐiều kiện: Bit độc lập, đồng xác suất",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     199
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch10-05f",
+  "subject": "communication-engineering",
+  "chapter": 10,
+  "front": "Công thức: Phổ mã Manchester",
+  "back": "$$G_s(f)=A^2T\\frac{\\sin^4(\\pi fT/2)}{(\\pi fT/2)^2}$$\n\nĐiều kiện: Bit độc lập, đồng xác suất, biên độ ±A",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     203
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch10-06f",
+  "subject": "communication-engineering",
+  "chapter": 10,
+  "front": "Công thức: Phổ mã đơn cực NRZ",
+  "back": "$$G_s(f)=\\frac{A^2}4T\\,\\mathrm{sinc}^2(fT)+\\frac{A^2}4\\delta(f)$$\n\nĐiều kiện: a[n] ∈ {A, 0} đồng xác suất",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     205,
+     206
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch10-07f",
+  "subject": "communication-engineering",
+  "chapter": 10,
+  "front": "Công thức: Băng thông với RRC",
+  "back": "$$B_{cs}=\\frac{R_b}{2k}(1+\\alpha),\\quad B_{td}=\\frac{R_b}{k}(1+\\alpha)$$\n\nĐiều kiện: cs: băng cơ sở (m-PAM); td: thông dải (m-ASK, m-PSK)",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     211
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     218
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch11-q01",
+  "subject": "communication-engineering",
+  "chapter": 11,
+  "front": "Vì sao 4-PSK có BER bằng 2-PSK?",
+  "back": "Mỗi nhánh I, Q là một 2-PSK độc lập với cùng năng lượng bit.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     250
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch11-q02",
+  "subject": "communication-engineering",
+  "chapter": 11,
+  "front": "4-PSK hơn 2-PSK ở điểm nào khi cùng BER?",
+  "back": "Hiệu suất phổ gấp đôi, 2 so với 1 bit/s/Hz.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     228
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     244
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch11-q03",
+  "subject": "communication-engineering",
+  "chapter": 11,
+  "front": "2-PSK và 2-ASK (đối cực) khác nhau không?",
+  "back": "Không, là hai tên của cùng một điều chế.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     226
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     235
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch11-q04",
+  "subject": "communication-engineering",
+  "chapter": 11,
+  "front": "Vai trò của bộ lọc sau phép nhân cos ở bên thu 2-PSK?",
+  "back": "Bỏ thành phần quanh 2f0, giữ tín hiệu băng cơ sở và cực đại SNR.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     234
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch11-q05",
+  "subject": "communication-engineering",
+  "chapter": 11,
+  "front": "Bên thu PSK cần những loại đồng bộ nào?",
+  "back": "Đồng bộ sóng mang (tần số, pha) và đồng bộ ký hiệu (thời điểm lấy mẫu).",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     232,
+     233
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch11-01t",
+  "subject": "communication-engineering",
+  "chapter": 11,
+  "front": "2-PSK (BPSK) là gì?",
+  "back": "Khóa dịch pha hai mức, hai tín hiệu lệch pha π",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     226
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch11-02t",
+  "subject": "communication-engineering",
+  "chapter": 11,
+  "front": "Đồng bộ sóng mang là gì?",
+  "back": "Khôi phục đúng tần số và pha của sóng mang ở bên thu",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     232
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch11-03t",
+  "subject": "communication-engineering",
+  "chapter": 11,
+  "front": "Điều chế cầu phương là gì?",
+  "back": "Truyền hai thành phần I và Q trên hai sóng mang trực giao cos và sin",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     235,
+     238
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch11-04t",
+  "subject": "communication-engineering",
+  "chapter": 11,
+  "front": "Thành phần I / Q là gì?",
+  "back": "Thành phần cùng pha (nhân cos) và vuông pha (nhân sin)",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     238
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch11-05t",
+  "subject": "communication-engineering",
+  "chapter": 11,
+  "front": "Đường bao phức (complex envelope) là gì?",
+  "back": "Biểu diễn băng cơ sở i(t) − jq(t) của tín hiệu thông dải",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     238
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch11-06t",
+  "subject": "communication-engineering",
+  "chapter": 11,
+  "front": "4-PSK (QPSK) là gì?",
+  "back": "Khóa dịch pha bốn mức, mỗi ký hiệu mang 2 bit",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     240,
+     242
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch11-07t",
+  "subject": "communication-engineering",
+  "chapter": 11,
+  "front": "Chòm sao điều chế là gì?",
+  "back": "Hình biểu diễn các tín hiệu dưới dạng điểm trong mặt phẳng I–Q",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     242
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch11-01f",
+  "subject": "communication-engineering",
+  "chapter": 11,
+  "front": "Công thức: Tín hiệu m-PSK",
+  "back": "$$s_i(t)=A\\,p(t)\\cos(2\\pi f_0t-\\varphi_i),\\quad\\varphi_i=\\Phi+(i-1)\\frac{2\\pi}m$$\n\nĐiều kiện: i = 1,…,m; các tín hiệu cùng năng lượng",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     241
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     252
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch11-02f",
+  "subject": "communication-engineering",
+  "chapter": 11,
+  "front": "Công thức: Tín hiệu cầu phương",
+  "back": "$$s(t)=i(t)\\cos(2\\pi f_0t)+q(t)\\sin(2\\pi f_0t)=\\mathrm{Re}\\{[i(t)-jq(t)]e^{j2\\pi f_0t}\\}$$\n\nĐiều kiện: Quy ước dấu theo giáo trình",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     238,
+     239
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch11-03f",
+  "subject": "communication-engineering",
+  "chapter": 11,
+  "front": "Công thức: BER 2-PSK và 4-PSK",
+  "back": "$$\\Pr{}_b(e)=\\frac12\\mathrm{erfc}\\sqrt{\\frac{E_b}{N_0}}$$\n\nĐiều kiện: AWGN, ML; 4-PSK gán nhãn Gray",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     235
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     250
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch11-04f",
+  "subject": "communication-engineering",
+  "chapter": 11,
+  "front": "Công thức: SER 4-PSK",
+  "back": "$$\\Pr{}_s(e)=1-\\left(1-\\frac12\\mathrm{erfc}\\sqrt{\\frac{E_b}{N_0}}\\right)^2$$\n\nĐiều kiện: AWGN, ML, hai nhánh độc lập",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     250
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch11-05f",
+  "subject": "communication-engineering",
+  "chapter": 11,
+  "front": "Công thức: BER tiệm cận m-PSK",
+  "back": "$$\\Pr{}_b(e)\\approx\\frac1k\\mathrm{erfc}\\sqrt{k\\frac{E_b}{N_0}\\sin^2\\frac\\pi m}$$\n\nĐiều kiện: m ≥ 4, gán nhãn Gray, SNR cao",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     259
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch11-06f",
+  "subject": "communication-engineering",
+  "chapter": 11,
+  "front": "Công thức: Hiệu suất phổ m-PSK",
+  "back": "$$\\eta=\\frac{k}{1+\\alpha},\\quad B=\\frac{R_b}k(1+\\alpha)$$\n\nĐiều kiện: Thông dải, bộ lọc RRC",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     229
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     244
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     255,
+     256
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch12-q01",
+  "subject": "communication-engineering",
+  "chapter": 12,
+  "front": "Trong mô phỏng AWGN, đặt phương sai nhiễu bằng bao nhiêu?",
+  "back": "N0/2 mỗi chiều, với N0 = Eb/(Eb/N0 theo số lần).",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     278
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch12-q02",
+  "subject": "communication-engineering",
+  "chapter": 12,
+  "front": "Mô phỏng QPSK quyết định ký hiệu thế nào?",
+  "back": "Tính tương quan với từng sóng mang tham chiếu, chọn pha có tương quan lớn nhất.",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     277
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-ce-ch12-01t",
+  "subject": "communication-engineering",
+  "chapter": 12,
+  "front": "Mô phỏng Monte Carlo (đếm lỗi) là gì?",
+  "back": "Truyền nhiều bit ngẫu nhiên qua mô hình kênh rồi lấy tỉ lệ bit sai làm ước lượng BER",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     270
+    ]
+   },
+   {
+    "doc": "ce-lec",
+    "pages": [
+     278
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-ce-ch12-01f",
+  "subject": "communication-engineering",
+  "chapter": 12,
+  "front": "Công thức: Ước lượng kỳ vọng và phương sai",
+  "back": "$$\\hat\\mu=\\frac1N\\sum_{i=1}^NX_i,\\quad\\hat\\sigma^2=\\frac1N\\sum_{i=1}^N(X_i-\\hat\\mu)^2$$\n\nĐiều kiện: Các mẫu độc lập cùng phân phối; N lớn",
+  "refs": [
+   {
+    "doc": "ce-lec",
+    "pages": [
+     267
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ }
+]

@@ -1,0 +1,416 @@
+#1 01 q100-p2-036 
+Bên mời thầu yêu cầu bên dự thầu phải : “chỉ rõ phần cứng, phần mềm và các dịch vụ cụ thể cần được cung cấp
+*A Yêu cầu về kỹ thuật.
+ B Yêu cầu về sản phẩm.
+ C Yêu cầu về tài nguyên phải đáp ứng.
+ D Yêu cầu về phần mềm.
+#2 01 maianh-p1-022 
+Bước nào sau đây không phải là một bước của yêu cầu kỹ thuật phần mềm ?
+*A thiết kế
+ B phân tích
+ C tài liệu
+ D khơi gợi yêu cầu (elicitation)
+#3 01 lms-w01-02-017 [HÌNH lms-w01-02-11] 
+Chi phí nào là tốn kém nhất trong phát triển phần mềm?
+*A Hỗ trợ, bảo trì
+ B Quảng cáo, marketing
+ C Các công cụ phát triển phần mềm
+ D Chi phí phần cứng cho nhóm phát triển
+#4 01 exam20221-005 ?
+Chọn phát biểu đúng nhất về dự án:
+ A Một dự án là một tập công việc có thời hạn nhằm tạo ra một sản phẩm, dịch vụ hay kết quả duy nhất.
+ B Dự án là quá trình làm ra sản phẩm là phần mềm.
+ C Một dự án là một tập công việc có thời hạn nhằm tạo ra một sản phẩm, dịch vụ hay kết quả duy nhất và luôn thành công.
+ D Một dự án là một tập công việc nhằm tạo ra một sản phẩm, dịch vụ hay kết quả duy nhất thỏa mãn các ràng buộc về chất lượng, thời hạn và kinh phí
+#5 01 lms-w01-02-014 [HÌNH lms-w01-02-09] 
+Các công việc được thực hiện trong pha hỗ trợ...
+ A Xác định các yêu cầu chính của hệ thống và phần mềm
+ B Xác định các chức năng, dữ liệu, giao diện... được xây dựng như thế nào
+*C Tương ứng với các thay đổi theo yêu cầu của bối cảnh và khách hàng
+ D Tất cả các công việc
+#6 01 q100-p2-073 
+Các dự án phần mềm có đặc trưng nào cơ bản nhất?
+ A Các thành viên trong đội dự án phải có cùng ý tưởng.
+*B Phức tạp và sản phẩm ít hữu hình.
+ C Rất khó tiêu tiền nên thường không giải ngân được.
+ D Người quản lý không cần chuyên môn.
+#7 01 lms-w01-02-007 [HÌNH lms-w01-02-04] 
+Các giai đoạn (các pha) trong công nghệ phần mềm bao gồm
+ A Pha bắt đầu, pha thực hiện và pha kết thúc
+ B Pha thực hiện, pha đánh giá và pha nâng cấp
+*C Pha định nghĩa, pha phát triển và pha hỗ trợ
+ D Pha tìm hiểu, pha phân tích và pha thực thi
+#8 01 q100-p1-023 
+Các minh họa (mockup) của 3 màn hình trong một ứng dụng sau mắc phải lỗi thiết kế giao diện nào?
+ A Đáp ứng kém
+*B Thiếu nhất quán
+ C Không có hướng dẫn / giúp đỡ
+ D Quá nhiều ghi nhớ
+#9 01 lms-pr09-002 
+Các phương thức như addKhoanThu(), showAllKhoanThu()... cần phải
+*A Nằm bên ngoài lớp KhoanThu
+ B Nằm trong lớp KhoanThu nếu lớp đó là trừu tượng
+ C Nằm trong lớp KhoanThu
+ D Phải được viết trong phương thức main()
+#10 01 lms-w01-02-011 [HÌNH lms-w01-02-07] 
+Có rất ít dự án phần mềm thất bại vì người phát triển phần mềm xây dựng sai phần mềm
+*A Sai
+ B Đúng
+#11 01 exam20221-012 ?
+Công nghệ phần mềm được hiểu là một lĩnh vực ...... nhằm phát triển phần mềm.
+ A Nghiên cứu các quy trình mới, các phương pháp và kỹ thuật liên quan
+ B Áp dụng các phương pháp luận và các kỹ thuật
+ C Áp dụng các quy trình một cách có hệ thống
+ D Tất cả các đáp án
+#12 01 lms-w01-02-016 [HÌNH lms-w01-02-10] ≈11 
+   A A=Tất cả các đáp B=Nghiên cứu các C=Áp dụng các qu D=Áp dụng các ph
+#13 01 lms-pr08-005 
+Cần lập hướng dẫn phong cách thiết kế ứng dụng để đảm bảo tính nhất quán của các phần tử giao diện.
+*A Đúng
+ B Sai
+#14 01 lms-w01-02-003 [HÌNH lms-w01-02-02] 
+Giá thành của phần mềm ngày càng giảm?
+ A Đúng
+*B Sai
+#15 01 exam20221m-009 [HÌNH exam20221-mock-p004,exam20221-mock-p010] ?
+Hãy lựa chọn phát biểu đúng cho biểu đồ sau đây.
+ A A và B cùng thực hiện Y cùng nhau
+ B A và B có thể thực hiện Y nhưng chỉ có A thực hiện được Z
+ C A và B có thể thực hiện Z một cách riêng biệt
+ D A và B thực hiện Z đồng thời
+#16 01 lms-pr06-004 [HÌNH lms-pr06-p003-01] ≈15 
+   A A=A và B có thể  B=A và B có thể  C=A và B cùng th D=A và B thực hi
+#17 01 q100-p1-068 
+Hình sau thuộc loại biểu đồ nào trong UML?
+ A State Transition Diagram
+ B Activity Diagram
+ C Object Diagram
+*D Communication Diagram
+#18 01 q100-p2-079 
+Hệ thống phần mềm phải tuân thủ các ràng buộc về: thời gian, tốc độ xử
+*A Phi chức năng
+ B Chức năng
+ C Chức năng và phi chức năng
+ D Hệ thống phần cứng
+#19 01 lms-pr08-004 
+Khi thiết kế luồng duyệt tin trong mỗi màn hình, cần lưu ý kiểm tra lại thứ tự các nhóm thông tin và điều chỉnh nếu cần.
+*A Đúng
+ B Sai
+#20 01 q100-p2-078 
+Khái niệm "Đặc tả thiết kế", nghĩa là
+ A "Yêu cầu được đặc tả bởi các biểu đồ ngữ cảnh, đồ thị và lược đồ quan hệ,... "
+*B "Yêu cầu được viết bằng ngôn ngữ chuyên ngành để mô tả chi tiết phần mềm".
+ C "Các dịch vụ được đặc tả một cách chi tiết, chính xác để có thể dùng làm cơ sở hợp đồng giữa hai bên."
+ D "Yêu cầu được viết bằng ngôn ngữ tự nhiên về các dịch cụ mà hệ thống phải cung cấp"
+#21 01 q100-p2-085 
+Khái niệm "Định ra yêu cầu", nghĩa là:
+ A "Các dịch vụ được đặc tả bằng ngôn ngữ tự nhiên, có thể dùng làm cơ sở hợp đồng" giữa hai bên
+ B "Yêu cầu được viết bằng ngôn ngữ chuyên ngành để mô tả chi tiết phần mềm."
+ C "Yêu cầu được đặc tả bởi các biểu đồ ngữ cảnh, đồ thị và lược đồ quan hệ,... "
+*D "Yêu cầu được viết bằng ngôn ngữ tự nhiên về các dịch cụ mà hệ thống phải cung cấp
+#22 01 q100-p1-003 
+Lựa chọn nào không phải là quy tắc được chú trọng khi thiết kế giao diện người dùng?
+ A Giao diện cần nhất quán
+ B Đặt người dùng làm trung tâm
+*C Cung cấp khả tăng tương tác đa dạng cho người dùng
+ D Giảm tải bộ nhớ cho người dùng
+#23 01 lms-w01-02-018 [HÌNH lms-w01-02-12] 
+Lựa chọn nào sau đây không phải là một trong những yếu tố của công nghệ phần mềm?
+ A Công cụ (tools)
+ B Phương pháp (methods)
+ C Quy trình (process)
+*D Chế tạo (manufactoring)
+#24 01 exam20221m-011 [HÌNH exam20221-mock-p005,exam20221-mock-p012] ?
+Lựa chọn nào sau đây không phải là đặc trưng của sản phẩm phần mềm?
+ A Phần mềm có chi phí phát triển rất cao
+ B Phần mềm không bị thoái hoá như phần cứng và các thiết bị vật lý khác
+ C Phần mềm là hàng hoá vô hình, được phát triển theo nhóm
+ D Phần mềm thường xuyên phải đối mặt với sự thay đổi
+#25 01 q100-p1-037 
+Lựa chọn nào sau đây KHÔNG được ngụ ý bởi sơ đồ lớp được đưa ra dưới đây?
+*A Một giáo viên chỉ dạy hai khóa học
+ B Một số giáo viên có thể không dạy bất kỳ khóa học nào
+ C Mỗi khóa học được giảng dạy bởi chính xác hai giáo viên
+ D Một số giáo viên có thể dạy ba khóa học
+#26 01 q100-p1-090 
+Minh họa màn hình trong một ứng dụng sau mắc phải lỗi thiết kế giao diện nào?
+*A Phức tạp / không thân thiện
+ B Không nhạy cảm với ngữ cảnh
+ C Không có hướng dẫn / giúp đỡ
+ D Thiếu nhất quán
+#27 01 q100-p1-052 
+Minh họa thiết kế nhập dữ liệu trên màn hình trong một ứng dụng di động sau mắc phải lỗi thiết kế giao diện nào?
+ A Quá nhiều ghi nhớ
+ B Không có hướng dẫn / giúp đỡ
+ C Thiếu nhất quán
+*D Không nhạy cảm với ngữ cảnh
+#28 01 lms-pr08-002 
+Màn hình trang chính của ứng dụng cần chứa các phần tử giao diện cho phép điều hướng (trực tiếp hoặc gián tiếp) đến tất cả các chức năng của ứng dụng.
+*A Đúng
+ B Sai
+#29 01 lms-pr07-005 
+Mô tả về chữ ký cho các phương thức trong lớp, gồm các thông tin nào?
+ A Kiểu dữ liệu trả về (return type)
+ B Giới hạn truy cập của phương phức (public / protected / private)
+*C Tên phương thức và danh sách tham số (kiểu dữ liệu và thứ tự của tham số)
+ D Phạm vi của phương thức (static / non-static)
+#30 01 lms-w01-02-004 [HÌNH lms-w01-02-02] 
+Một kỹ sư phần mềm (software engineer) phải làm được...?
+ A tạo ra các ứng dụng có thể sử dụng được, thu được lợi nhuận từ việc bán phần mềm.
+ B Có khả năng viết mã nguồn.
+ C Có khả năng cài đặt các giải thuật để giải quyết vấn đề.
+*D Thiết kế giải pháp, xây dựng các hệ thống và viết mã nguồn để xây dựng các ứng dụng có khả năng mở rộng.
+#31 01 q100-p2-093 
+Một node trên biểu đồ deployment có thể là những lựa chọn nào sau đây?
+*A Thiết bị (device)
+*B Môi trường thực thi
+*C Máy tính
+*D Các tệp mã máy (binary files)
+ E Không lựa chọn nào đúng cả
+#32 01 q100-p2-067 
+Mục đích của tham chiếu chéo những yêu cầu (ma trận) trong tài liệu thiết kế là nhằm:
+ A Cho phép người quản lý theo dõi năng suất của nhóm thiết kế
+*B Xác minh là tất cả các yêu cầu đã được xem xét trong thiết kế
+ C Chỉ ra chi phí kết hợp với mỗi yêu cầu
+ D Cung cấp cho việc thực thi tên của những nhà thiết kế cho mỗi yêu cầu
+#33 01 lms-w01-02-008 [HÌNH lms-w01-02-05] 
+Người mua sản phẩm trên chợ ứng dụng (vd. Google Play) là ....... của nhóm phát triển?
+ A Người mua (Customer)
+ B Người sử dụng (User)
+ C Khách hàng (Client)
+*D Cả người mua và người sử dụng (Customer và User)
+#34 01 exam20211-005 [HÌNH exam20211-scan-p006] ?
+Nhóm phát triển phần mềm cần phải hiểu .......
+ A Mong đợi của khách hàng, tổ chức của khách hàng, của người dùng cuối sản phẩm phần mềm về phần mềm
+ B Mong đợi của khách hàng và tổ chức của khách hàng nơi họ làm việc về phần mềm
+ C Mong đợi của người dùng về phần mềm
+ D Mong đợi của khách hàng về phần mềm
+#35 01 exam20221-044 ≈34 ?
+   - A=Mong đợi của n B=Mong đợi của k C=Mong đợi của k D=Mong đợi của k
+#36 01 lms-pr08-001 
+Nên cung cấp cho người dùng nhiều mẫu thử giao diện để họ lựa chọn.
+*A Đúng
+ B Sai
+#37 01 q100-p2-066 
+Nếu phần mềm thoả mãn yêu cầu các chức năng không gây mâu thuẫn, có nghĩa phần mềm đã đáp ứng được nguyên tắc
+ A Đầy đủ
+*B Tráng kiện
+ C Hợp lý
+ D -Không mâu thuẫn
+#38 01 lms-w01-02-020 [HÌNH lms-w01-02-13] 
+Phát biểu nào sau đây không phải là đặc trưng cho một sản phẩm phần mềm?
+ A Phát triển sản phẩm phần mềm vô cùng tốn kém
+*B Các yếu tố về thay đổi yêu cầu của phần mềm không được xem xét một khi phát hành sản phẩm phần mềm
+ C Phần mềm không bị hao mòn
+ D Phần mềm được hỗ trợ trong suốt toàn bộ vòng đời của nó
+#39 01 maianh-p1-001 
+Phát biểu nào sau đây là đúng nhất về Kỹ nghệ phần mềm (Software engineering)?
+ A Làm thế nào để viết mã chính xác
+*B Làm thế nào để phát triển phần mềm thông qua cách tiếp cận có hệ thống
+ C Làm thế nào để giải quyết các yêu cầu của khách hàng
+ D Tất cả các tùy chọn trên
+#40 01 lms-w01-02-010 [HÌNH lms-w01-02-06] 
+Phần mềm bao gồm
+ A Các lệnh (chương trình máy tính) cung cấp những chức năng và kết quả mong muốn khi được thực hiện.
+ B Các tài liệu mô tả thao tác và cách sử dụng chương trình.
+*C Tất cả các thành phần trên
+ D Các cấu trúc dữ liệu làm cho chương trình thao tác với các thông tin tương ứng.
+#41 01 q100-p1-071 
+Phần mềm dự báo thời tiết thu thập các số liệu về nhiệt độ, độ ẩm, … xử lý tính toán để cho ra các dự báo thời tiết là 1 ví dụ của loại phần mềm:
+ A Phần mềm hệ thống (System software)
+ B Phần mềm nghiệp vụ (Business software)
+ C Phần mềm trí tuệ nhân tạo (Artificial Intelligence Software)
+*D Phần mềm thời gian thực (Real time software)
+#42 01 lms-pr01-001 
+Phần mềm là gì?
+*A Phần mềm là tập hợp các chương trình, tài liệu và dữ liệu phục vụ cho nó
+ B Phần mềm là tài liệu và dữ liệu đã được cấu trúc
+ C Phần mềm là tập hợp các chương trình
+ D Không có điều nào được đề cập
+#43 01 lms-w01-02-019 [HÌNH lms-w01-02-12] 
+Phần mềm nào dưới đây là phần mềm hệ thống
+ A Phần mềm kế toán
+ B Ứng dụng nhắc lịch công việc
+*C Hệ điều hành
+ D Hệ thống quản lý nhà hàng
+#44 01 exam20211-020 [HÌNH exam20211-scan-p023] ?
+Phần mềm được phát triển theo thời gian và liên tục có những thay đổi. Thay đổi đó là:
+ A Thay đổi tổng kế hoạch phát triển PM
+ B Thay đổi về yêu cầu người dùng dẫn tới thay đổi về chương trình, dữ liệu và tài liệu
+ C Thay đổi về yêu cầu nghiệp vụ, về công nghệ sử dụng
+ D Tất cả các thành phần trên
+#45 01 exam20221-039 ?
+Theo Pressman, công nghệ phần mềm là bộ môn tích hợp … để phát triển phần mềm máy tính.
+ A các kỹ thuật, phương pháp luận công nghệ học
+ B quy trình, các phương pháp, các công cụ
+ C các nguyên tắc công nghệ
+ D các phương pháp tiếp cận có hệ thống
+#46 01 lms-w01-02-001 [HÌNH lms-w01-02-01] ≈45 
+   D A=các kỹ thuật,  B=các phương phá C=các nguyên tắc D=quy trình, các
+#47 01 lms-pr10-005 
+Thẻ (tag) nào là bắt buộc đối với phương thức có kiểu trả về trong Javadoc
+*A @return
+ B @param
+ C @author và @version
+ D @author, @version, @param và @return
+#48 01 exam20211-017 [HÌNH exam20211-scan-p020] ?
+Thế nào là một mẫu thử?
+ A Các tác vụ cần được hoàn thành đúng hạn
+ B Là một phần mềm mới được tạo ra cho một mục đích đặc biệt nào đó
+ C được coi là một phần giả lập của một phần mềm hoặc một giải pháp cho một vấn đề nào đó
+ D Một tác vụ trong dự án phải được hoàn thành trước khi tác vụ khác được bắt đầu
+#49 01 exam20221m-020 [HÌNH exam20221-mock-p008,exam20221-mock-p011] ?
+Thời gian muộn nhất có thể mà một hoạt động có thể hoàn thành mà không làm chậm dự án được gọi là:
+ A EFT
+ B LST
+ C EST
+ D LFT
+#50 01 exam20221-021 ?
+Trong các liệt kê sau, liệt kê nào chỉ chứa các ứng dụng hệ thống?
+ A MySQL, Access, Python
+ B Windows, Office, Unikey
+ C Windows, Partition Magic, Antivirus, File Management
+ D Tất cả các lựa chọn trên đều đúng
+#51 01 exam20221m-004 [HÌNH exam20221-mock-p002] ≈50 ?
+   - A=Windows, Offic B=MySQL, Access, C=Tất cả các lựa D=Windows, Parti
+#52 01 maianh-p1-003 
+Trong các liệt kê sau, liệt kê nào chỉ chứa các ứng dụng hệ thống (system application)?
+ A Windows, Office, Unikey
+*B Windows, Partion Magic, BK Antivirus
+ C MySQL, Access, Python
+ D Tất cả các câu trả lời đều đúng
+#53 01 maianh-p1-015 
+Trong các lựa chọn dưới đây, đâu là các phần trong báo cáo khả thi?
+ A Tính khả thi về kỹ thuật
+ B Nền kinh tế khả thi
+ C Khả năng hoạt động
+*D Tất cả những thứ ở đây
+#54 01 q100-p2-057 
+Trong các thành phần sau, thành phần nào không chính xác trong các giai đoạn gọi thầu: 1/Đưa thông báo mời thầu lên các phương tiện thông tin đại chúng 2/Lập ra các yêu cầu và chọn thứ tự ưu tiên giữa chúng 3/Lập danh mục các hạng mục và dự tính chi phí 4/Xây dựng các yêu cầu dự thầu 5/Nhận đơn dự thầu 6/Đánh giá và lựa chọn đơn dự thầu. 7/Ký hợp đồng
+ A 1 và 5
+ B 1 và 3
+*C 1 và 7
+ D 2 và 3
+#55 01 lms-w01-02-006 [HÌNH lms-w01-02-04] 
+Trong các yếu tố sau, yếu tố nào không góp phần giảm thiểu rủi ro trong quá trình phát triển phần mềm?
+*A Phát triển ứng dụng nhanh
+ B Kiểm thử
+ C Báo cáo tiến độ
+ D Nghiên cứu tiền khả thi
+#56 01 maianh-p1-014 
+Trong DFDs, các tương tác giữa người dùng với hệ thống được biểu thị bằng
+*A Khoanh tròn
+ B Mũi tên
+ C Hình chữ nhật
+ D Tam giác
+#57 01 exam20211-018 [HÌNH exam20211-scan-p021] ≈56 ?
+   - A=Khoanh tròn B=Mũi tên C=Hình chữ nhật D=Tam giác
+#58 01 exam20221m-002 [HÌNH exam20221-mock-p001,exam20221-mock-p014] ≈56 ?
+   - A=Mũi tên B=Hình chữ nhật C=Tam giác D=Khoanh tròn
+#59 01 q100-p2-023 
+Trong quá trình bàn giao sản phẩm, yêu cầu về "đào tạo" nghĩa là:
+*A Bên trúng thầu phải hướng dẫn sử dụng phần mềm cho người sử dụng.
+ B Bên mời thầu đã phải được đào tạo để sử dụng tốt phần mềm.
+ C Bên mời thầu phải hướng dẫn các chức năng cụ thể về phần mềm cho bên trúng thầu.
+ D Bên trúng thầu phải hướng dẫn các nhân viên kỹ thuật về cách vận hành phần mềm.
+#60 01 lms-pr08-003 
+Trong số những mẫu thử đưa ra cho người dùng xem và thảo luận, người thiết kế chủ động chọn lấy một mẫu thử để dùng làm bản thiết kế chính thức, mà không cần chỉnh sửa theo góp ý của người dùng.
+ A Đúng
+*B Sai
+#61 01 q100-p1-040 
+Trong thiết kế dữ liệu quan hệ khi gặp quan hệ nhiều - nhiều, giải pháp thường thực hiện là?
+ A Gộp hai tập thực thể thành một tập thực thể
+ B Giữ nguyên không cần thay đổi
+*C Tách thành hai quan hệ một - nhiều và nhiều - một
+ D Xoá đi một quan hệ
+#62 01 maianh-p2-017 [HÌNH maianh-gf-p026-01,maianh-gf-p026-02] ?
+Tình huống sau đây có thể được biểu diễn như thế nào? Mỗi một Talk chỉ được phép thực hiện bởi 1 Professor hoặc 1 trợ giảng. Ghi chú: Toán tử xor thể hiện quan hệ hoặc là ... hoặc là.
+ A Option 1
+ B Option 2
+ C Option 3
+#63 01 maianh-p2-011 [HÌNH maianh-gf-p020-01,maianh-gf-p020-02] ?
+Tình huống sau đây được mô phỏng như thế nào? Một Team có thể bao gồm nhiều Team khác (các team nhỏ hơn trong một team)
+ A Option 1
+ B Option 2
+ C Option 3
+ D Option 4
+#64 01 q100-p2-013 
+Tính khả thi của phần mềm dựa vào các yếu tố sau:
+ A Nghiệp vụ và tiếp thị
+ B Phạm vi, ràng buộc và thị trường
+*C Công nghệ, tiền bạc, thời gian và tài nguyên
+ D Kỹ năng và năng lực của nhà phát triển
+#65 01 lms-w01-02-002 [HÌNH lms-w01-02-01] 
+Việc không áp dụng các kỹ thuật công nghệ phần mềm có thể khiến
+*A Tất cả các yếu tố này
+ B Phần mềm khó bảo trì và đáp ứng với các thay đổi
+ C Phần mềm thiếu chắc chắn, ổn định
+ D Quy trình không tái sử dụng và khó quản lý
+#66 01 lms-w01-02-015 [HÌNH lms-w01-02-10] 
+Việc phát triển phần mềm hướng đến...
+*A Cân bằng giữa tính năng, chi phí và thời gian
+ B Bảo đảm sản phẩm hoạt động như mong đợi
+ C Sớm nhất có thể
+ D Ngân sách tối thiểu
+#67 01 lms-w01-02-009 [HÌNH lms-w01-02-06] 
+Vì sao giá thành phần mềm ngày càng cao?
+ A Phần mềm có thể giúp khách hàng tiết kiệm tiền
+ B Một số phần mềm là không thể thay thế
+ C Sản xuất phần mềm rất đắt đỏ
+*D Tất cả các đáp án
+#68 01 maianh-s007 [HÌNH maianh-slide-p038] ?
+Which of the following statements about the given diagram clipping are true?
+ A A and B execute Y together.
+ B A and B can execute Z seperately.
+ C A and B execute Z together.
+ D A and B can execute Y separately.
+#69 01 maianh-s015 [HÌNH maianh-slide-p046] ?
+Which of the following statements about the given diagram clipping are true?
+ A A and B execute Y together.
+ B A or B can execute Z.
+ C A and B can execute Y seperately.
+ D Z inherits from Y, it is a specialised Y and can be executed by sub actors (descendants) of X. A and B inherit the behavior of X, they are specialised X and can execute Y.
+#70 01 exam20231gk-005 [HÌNH exam20231-gk-p003] ?
+Which of the following statements about the given diagram clipping are true? 1) Y and Z can execute A separately. 2) Y or Z can execute B. 3) B inherits from A, it is a specialized A and can be executed by sub actors (descendants) of X. 4) Y and Z inherit the behavior of X, they are specialized X and can execute A. 5) Y and Z can execute A together. 6) Y and Z can execute B together. 7) X can execute either A or B.
+ A 1 and 2
+ B 1,2,3 and 4
+ C 3 and 4
+ D 5 and 6
+ E 3, 4 and 7
+ F 4 and 7
+#71 01 q100-p2-035 
+Yếu tố nào trong kỹ nghệ phần mềm "cung cấp sự hỗ trợ tự động hay bán tự động cho các phương pháp".
+*A Công cụ
+ B Thủ tục
+ C Kỹ thuật
+ D Phương pháp
+#72 01 lms-w01-02-005 [HÌNH lms-w01-02-03] 
+Đâu không là đặc trưng của phần mềm?
+ A Phần mềm có quy mô càng lớn thì khả năng chứa lỗi càng cao
+ B Là hàng hóa vô hình, không nhìn thấy được
+ C Chức năng của phần mềm thường biến hóa thay đổi theo thời gian
+*D Chất lượng phần mềm có xu hướng kém dần vì các lỗi được phát hiện bởi người dùng
+#73 01 lms-w01-02-013 [HÌNH lms-w01-02-08] 
+Đâu không phải là định nghĩa của công nghệ phần mềm?
+ A Là lĩnh vực liên quan đến lý thuyết, phương pháp và công cụ dùng cho phát triển phần mềm
+ B Là việc xây dựng phần mềm nhiều phiên bản bởi nhiều người
+ C Là lĩnh vực khoa học về các phương pháp luận, kỹ thuật và công cụ tích hợp trong quy trình sản xuất và vận hành phần mềm nhằm tạo ra phần mềm với những chất lượng mong muốn
+*D Là lĩnh vực khoa học để tạo ra chương trình máy tính, dữ liệu và các tài liệu liên quan
+#74 01 q100-p2-083 
+Đâu là các loại yêu cầu phần mềm?
+ A Tính sẵn có
+ B Độ tin cậy
+ C Tính khả dụng
+*D Tất cả các đáp án trên
+#75 01 exam20221m-024 [HÌNH exam20221-mock-p014] ?
+Đâu là mô tả đúng về qui trình đánh giá giao diện người dùng?
+ A Tuần tự và lặp kiểu tăng trưởng
+ B Đánh giá bởi các kỹ thuật khác nhau tùy theo giai đoạn xây dựng giao diện người dùng
+ C Đánh giá tuần tự
+ D Giao diện người dùng được đánh giá lặp qua nhiều vòng
+#76 01 q100-p2-008 
+Đặc điểm của giao diện dòng lệnh?
+*A Giao diện đơn giản, thao tác thực hiện tuần tự
+ B Có nhiều cửa sổ, có thể tương tác song song
+ C Sử dụng cửa sổ, menu, icon,...bàn phím, chuột
+ D Giao diện đơn giản, có thể tương tác song song

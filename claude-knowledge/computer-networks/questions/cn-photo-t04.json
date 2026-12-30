@@ -1,0 +1,52 @@
+{
+ "doc": "cn-photo-t04",
+ "source": "computer-networks/past-exams/đề chụp/4.jpg",
+ "questions": [
+  {
+   "id": "cn-photo-t04:b1a",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Mạng LAN: Ethernet, không dây, WAN",
+   "type": "short",
+   "stem": "(Đề 2, 03/06/2015 – Bài 1a, 1 điểm) Hãy tính khả thông lớn nhất (max. throughput) của dịch vụ chuyển tiếp khung ở lớp liên kết dữ liệu sử dụng công nghệ Ethernet (10 Mbps)?",
+   "options": [],
+   "answer": "≈ 9,75 Mbps",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t04",
+     "pages": [
+      1
+     ],
+     "no": "b1a"
+    }
+   ],
+   "explanation": "Khung lớn nhất mang 1500 byte dữ liệu; mỗi khung chiếm trên đường truyền 1518 + 8 (preamble/SFD) + 12 (khoảng cách liên khung) = 1538 byte. Khả thông = 10·1500/1538 ≈ 9,75 Mbps.",
+   "note": "Đề không ghi giả thiết về phần phụ trội; đáp án suy ra theo tham số chuẩn 802.3."
+  },
+  {
+   "id": "cn-photo-t04:b1b",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Điều khiển truy nhập đường truyền",
+   "type": "short",
+   "stem": "(Đề 2, 03/06/2015 – Bài 1b, 2 điểm) Trong một liên kết dữ liệu sử dụng kỹ thuật Ethernet (10 Mbps), băng thông vật lý của liên kết sẽ bị lãng phí do va chạm xảy ra khi nhiều hơn hai máy cùng gửi dữ liệu. Giả thiết hoạt động của thuật toán điều khiển truy nhập ở đây chia trục thời gian thành các khe rời rạc và giả thiết mạng có 10 máy trạm trên liên kết này. Hãy tính phần trăm băng thông lãng phí nếu xác suất một máy trạm sẽ phát dữ liệu vào liên kết là P (với xác suất P phân bố độc lập và đồng nhất)?",
+   "options": [],
+   "answer": "$1-(1-P)^{10}-10P(1-P)^9$",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t04",
+     "pages": [
+      1
+     ],
+     "no": "b1b"
+    }
+   ],
+   "explanation": "Va chạm khi có từ 2 máy trở lên cùng phát trong một khe: 1 − P(không máy nào) − P(đúng 1 máy)."
+  }
+ ],
+ "shared_question_refs": []
+}

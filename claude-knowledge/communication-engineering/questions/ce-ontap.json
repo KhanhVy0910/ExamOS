@@ -1,0 +1,809 @@
+{
+ "doc": "ce-ontap",
+ "source": "communication-engineering/exercises/Bản sao của Kỹ thuật truyền thông - ôn tập.pdf",
+ "questions": [
+  {
+   "id": "ce-ontap:I.1",
+   "subject": "communication-engineering",
+   "chapter": 6,
+   "topic": "Tích chập",
+   "type": "single",
+   "stem": "Đầu vào và đầu ra của bộ lọc tuyến tính liên hệ với nhau bằng:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Phép nghịch đảo"
+    },
+    {
+     "key": "B",
+     "text": "Thông dải"
+    },
+    {
+     "key": "C",
+     "text": "Phép chập"
+    },
+    {
+     "key": "D",
+     "text": "Biến đổi Fourier"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-ontap",
+     "pages": [
+      1
+     ],
+     "no": "I.1"
+    }
+   ]
+  },
+  {
+   "id": "ce-ontap:I.2",
+   "subject": "communication-engineering",
+   "chapter": 8,
+   "topic": "Nhiễu trắng",
+   "type": "single",
+   "stem": "Phát biểu đúng về mật độ phổ (spectral density) của nhiễu trắng:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mật độ phổ của nhiễu trắng thay đổi theo tần số"
+    },
+    {
+     "key": "B",
+     "text": "Mật độ phổ của nhiễu trắng là một hằng số"
+    },
+    {
+     "key": "C",
+     "text": "Mật độ phổ của nhiễu trắng thay đổi theo biên độ nhiễu"
+    },
+    {
+     "key": "D",
+     "text": "Mật độ phổ của nhiễu trắng thay đổi theo băng thông"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-ontap",
+     "pages": [
+      1
+     ],
+     "no": "I.2"
+    }
+   ]
+  },
+  {
+   "id": "ce-ontap:I.3",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tín hiệu công suất",
+   "type": "single",
+   "stem": "Tín hiệu $x(t)=A\\exp(j(2\\pi f_0t+\\Theta))$ là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tín hiệu năng lượng với năng lượng $A^2$"
+    },
+    {
+     "key": "B",
+     "text": "Tín hiệu công suất với công suất $A^2$"
+    },
+    {
+     "key": "C",
+     "text": "Tín hiệu x(t) là tín hiệu năng lượng với năng lượng $0.5A^2$"
+    },
+    {
+     "key": "D",
+     "text": "Tín hiệu x(t) không phải là tín hiệu công suất do nó không tuần hoàn"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-ontap",
+     "pages": [
+      1
+     ],
+     "no": "I.3"
+    }
+   ]
+  },
+  {
+   "id": "ce-ontap:I.4",
+   "subject": "communication-engineering",
+   "chapter": 5,
+   "topic": "Phân phối Gauss",
+   "type": "single",
+   "stem": "Với hai mẫu rời rạc $X_1,X_2$ tuân theo phân phối Gauss với trung bình 0 và phương sai lần lượt là $\\sigma_1^2$ và $\\sigma_2^2$. Hơn nữa, $X_1,X_2$ độc lập với nhau. Ta định nghĩa $X=X_1X_2$ thì phân phối của nó là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Phân phối Gauss với phương sai $\\sigma^2=\\sigma_1^2+\\sigma_2^2$"
+    },
+    {
+     "key": "B",
+     "text": "Không phải phân phối Gauss với phương sai $\\sigma^2=\\sigma_1^2+\\sigma_2^2$"
+    },
+    {
+     "key": "C",
+     "text": "Không phải phân phối Gauss với phương sai $\\sigma^2=\\sigma_1^2\\sigma_2^2$"
+    },
+    {
+     "key": "D",
+     "text": "Phân phối Gauss với phương sai $\\sigma^2=\\sigma_1^2\\sigma_2^2$"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-ontap",
+     "pages": [
+      1
+     ],
+     "no": "I.4"
+    }
+   ]
+  },
+  {
+   "id": "ce-ontap:I.5",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Băng thông m-PAM",
+   "type": "single",
+   "stem": "Đối với một hệ thống truyền thông kỹ thuật số với tốc độ bit $M$ kbps và mức điều chế 8-PAM, băng thông hệ thống là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "$M$ kHz"
+    },
+    {
+     "key": "B",
+     "text": "$M/2$ kHz"
+    },
+    {
+     "key": "C",
+     "text": "$2M$ kHz"
+    },
+    {
+     "key": "D",
+     "text": "$M/3$ kHz"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-ontap",
+     "pages": [
+      1
+     ],
+     "no": "I.5"
+    }
+   ],
+   "note": "Nguồn không có đáp án. Theo quy ước băng cơ sở của bài giảng ($B_{id}=R/2$) kết quả là $M/6$ kHz, không có trong các phương án; D dùng quy ước $B=R$."
+  },
+  {
+   "id": "ce-ontap:I.6",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "Điều chế 2-PSK",
+   "type": "single",
+   "stem": "Phát biểu nào sau đây về BPSK là đúng",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nó có thể bao gồm cả điều chế khoá dịch pha và điều chế biên độ xung"
+    },
+    {
+     "key": "B",
+     "text": "Nó là một điều chế biên độ xung điển hình"
+    },
+    {
+     "key": "C",
+     "text": "Nó là một điều chế khoá dịch pha điển hình"
+    },
+    {
+     "key": "D",
+     "text": "Không có đáp án đúng"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-ontap",
+     "pages": [
+      1
+     ],
+     "no": "I.6"
+    }
+   ]
+  },
+  {
+   "id": "ce-ontap:I.7",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Điều chế m-PAM",
+   "type": "single",
+   "stem": "m-PAM là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Điều chế cấm dải"
+    },
+    {
+     "key": "B",
+     "text": "Điều chế thông dải"
+    },
+    {
+     "key": "C",
+     "text": "Điều chế thông thấp"
+    },
+    {
+     "key": "D",
+     "text": "Điều chế thông cao"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-ontap",
+     "pages": [
+      1
+     ],
+     "no": "I.7"
+    }
+   ]
+  },
+  {
+   "id": "ce-ontap:I.8",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Cân bằng phổ và xác suất lỗi",
+   "type": "single",
+   "stem": "Một lợi ích của việc tăng chỉ số điều chế m-PAM là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tăng hiệu quả sử dụng phổ và giảm tỷ số tín hiệu trên nhiễu"
+    },
+    {
+     "key": "B",
+     "text": "Giảm hiệu quả sử dụng phổ và giảm tỷ số tín hiệu trên nhiễu"
+    },
+    {
+     "key": "C",
+     "text": "Tăng hiệu quả sử dụng phổ và tăng tỷ số tín hiệu trên nhiễu"
+    },
+    {
+     "key": "D",
+     "text": "Giảm hiệu quả sử dụng phổ và tăng tỷ số tín hiệu trên nhiễu"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-ontap",
+     "pages": [
+      1
+     ],
+     "no": "I.8"
+    }
+   ],
+   "note": "Nguồn không có đáp án. Đề không nói rõ \"tỷ số tín hiệu trên nhiễu\" là giá trị cần có hay giá trị đạt được; ở đây hiểu là giá trị cần có để giữ nguyên xác suất lỗi, theo bài giảng trang 215."
+  },
+  {
+   "id": "ce-ontap:I.10",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "Điều chế m-PSK",
+   "type": "single",
+   "stem": "m-PSK là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Điều chế thông cao"
+    },
+    {
+     "key": "B",
+     "text": "Điều chế thông dải"
+    },
+    {
+     "key": "C",
+     "text": "Điều chế chặn dải"
+    },
+    {
+     "key": "D",
+     "text": "Điều chế thông thấp"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-ontap",
+     "pages": [
+      1,
+      2
+     ],
+     "no": "I.10"
+    }
+   ]
+  },
+  {
+   "id": "ce-ontap:I.13",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "Xác suất lỗi m-PSK",
+   "type": "single",
+   "stem": "Trong phương thức điều chế m-PSK, xác suất lỗi tăng lên khi m tăng vì:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Đối với năng lượng hữu hạn, các vùng Voronoi giảm"
+    },
+    {
+     "key": "B",
+     "text": "Nhiễu nhiệt tăng"
+    },
+    {
+     "key": "C",
+     "text": "Bộ phát hiện maximum likelihood không hoạt động tốt"
+    },
+    {
+     "key": "D",
+     "text": "Không có đáp án đúng"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-ontap",
+     "pages": [
+      2
+     ],
+     "no": "I.13"
+    }
+   ]
+  },
+  {
+   "id": "ce-ontap:I.14",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "Băng thông m-PSK",
+   "type": "single",
+   "stem": "Đối với một hệ thống truyền thông kỹ thuật số với tốc độ bit $M$ kbps, mức điều chế 16-PSK, và bộ lọc RRC với hệ số roll-off $\\alpha$, băng thông hệ thống là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "$M(1+\\alpha)$ kHz"
+    },
+    {
+     "key": "B",
+     "text": "$2M(1+\\alpha)/3$ kHz"
+    },
+    {
+     "key": "C",
+     "text": "$2M(1+\\alpha)$ kHz"
+    },
+    {
+     "key": "D",
+     "text": "$M(1+\\alpha)/2$ kHz"
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-ontap",
+     "pages": [
+      2
+     ],
+     "no": "I.14"
+    }
+   ],
+   "note": "Tính ra $M(1+\\alpha)/4$ kHz, không có trong các phương án ở tài liệu này. Câu ce-exam-ck20231:45c9d2 cùng đề có phương án $M(1+\\alpha)/4$, nên nhiều khả năng D bị chép sai mẫu số."
+  },
+  {
+   "id": "ce-ontap:I.15",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "Xác suất lỗi m-PSK",
+   "type": "single",
+   "stem": "Trong m-PSK, khi m tăng, lỗi sẽ:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tăng hoặc giảm"
+    },
+    {
+     "key": "B",
+     "text": "Giảm"
+    },
+    {
+     "key": "C",
+     "text": "Tăng"
+    },
+    {
+     "key": "D",
+     "text": "Không có đáp án đúng"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-ontap",
+     "pages": [
+      2
+     ],
+     "no": "I.15"
+    }
+   ]
+  },
+  {
+   "id": "ce-ontap:I.16",
+   "subject": "communication-engineering",
+   "chapter": 5,
+   "topic": "Thống kê đầy đủ",
+   "type": "single",
+   "stem": "Nếu tín hiệu nhận được liên tục tuân theo phân phối chuẩn, thì phiên bản rời rạc của nó thu được bằng cách chiếu lên một vecto cơ sở sẽ tuân theo:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Phân phối đều"
+    },
+    {
+     "key": "B",
+     "text": "Phân phối mũ"
+    },
+    {
+     "key": "C",
+     "text": "Phân phối chuẩn"
+    },
+    {
+     "key": "D",
+     "text": "Không có đáp án đúng"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-ontap",
+     "pages": [
+      2
+     ],
+     "no": "I.16"
+    }
+   ]
+  },
+  {
+   "id": "ce-ontap:I.17",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tần số lấy mẫu",
+   "type": "single",
+   "stem": "Tần số Nyquist còn được gọi là",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tần số góc"
+    },
+    {
+     "key": "B",
+     "text": "Tần số lấy mẫu"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-ontap",
+     "pages": [
+      2
+     ],
+     "no": "I.17"
+    }
+   ],
+   "note": "Nguồn chỉ có hai phương án."
+  },
+  {
+   "id": "ce-ontap:I.18",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Bộ lọc root raised cosine",
+   "type": "single",
+   "stem": "So với hệ thống truyền thông khai thác bộ lọc thông thấp lý tưởng, bộ lọc root raised cosine:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tăng băng thông hệ thống với hệ số $1+\\alpha$"
+    },
+    {
+     "key": "B",
+     "text": "Giảm băng thông hệ thống với hệ số $1+\\alpha$"
+    },
+    {
+     "key": "C",
+     "text": "Giữ nguyên băng thông hệ thống"
+    },
+    {
+     "key": "D",
+     "text": "Giảm băng thông hệ thống với hệ số $\\alpha$"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-ontap",
+     "pages": [
+      2
+     ],
+     "no": "I.18"
+    }
+   ]
+  },
+  {
+   "id": "ce-ontap:I.19",
+   "subject": "communication-engineering",
+   "chapter": 8,
+   "topic": "So sánh tỉ lệ lỗi bit",
+   "type": "single",
+   "stem": "Đối với một xác suất lỗi nhất định, 2-FSK nhỏ hơn 2-PSK",
+   "options": [
+    {
+     "key": "A",
+     "text": "1 lần"
+    },
+    {
+     "key": "B",
+     "text": "0 lần"
+    },
+    {
+     "key": "C",
+     "text": "2 lần"
+    },
+    {
+     "key": "D",
+     "text": "3 lần"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-ontap",
+     "pages": [
+      2,
+      3
+     ],
+     "no": "I.19"
+    }
+   ],
+   "note": "Đề chép thiếu đại lượng so sánh; hiểu là hiệu quả năng lượng ($E_b/N_0$)."
+  },
+  {
+   "id": "ce-ontap:I.20",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Tiêu chuẩn Nyquist",
+   "type": "single",
+   "stem": "Biểu thức nào sau đây là tiêu chí Nyquist thoả mãn không có ISI trong miền tần số?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\sum_nX(f-\\frac nT)=T$"
+    },
+    {
+     "key": "B",
+     "text": "$\\sum_nX(f-\\frac{2n}T)=T$"
+    },
+    {
+     "key": "C",
+     "text": "$\\sum_nX(f-\\frac nT)=0.5T$"
+    },
+    {
+     "key": "D",
+     "text": "$\\sum_nX(f-\\frac n{2T})=T$"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-ontap",
+     "pages": [
+      3
+     ],
+     "no": "I.20"
+    }
+   ]
+  },
+  {
+   "id": "ce-ontap:I.21",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Lấy mẫu",
+   "type": "single",
+   "stem": "Điều nào sau đây là hiện tượng aliasing?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chồng đỉnh"
+    },
+    {
+     "key": "B",
+     "text": "Chồng biên độ"
+    },
+    {
+     "key": "C",
+     "text": "Chồng phổ"
+    },
+    {
+     "key": "D",
+     "text": "Chồng pha"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-ontap",
+     "pages": [
+      3
+     ],
+     "no": "I.21"
+    }
+   ]
+  },
+  {
+   "id": "ce-ontap:I.22",
+   "subject": "communication-engineering",
+   "chapter": 5,
+   "topic": "Phân phối Gauss",
+   "type": "single",
+   "stem": "Với hai mẫu rời rạc $X_1,X_2$ tuân theo phân phối Gauss với trung bình 0 và phương sai lần lượt là $\\sigma_1^2$ và $\\sigma_2^2$. Hơn nữa, $X_1,X_2$ độc lập với nhau. Ta định nghĩa $X=X_1X_2$ thì phân phối của nó là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Phân phối Gauss với phương sai $\\sigma^2=\\max(\\sigma_1^2,\\sigma_2^2)$"
+    },
+    {
+     "key": "B",
+     "text": "Phân phối Gauss với phương sai $\\sigma^2=\\sigma_1^2+\\sigma_2^2$"
+    },
+    {
+     "key": "C",
+     "text": "Không phải phân phối Gauss với phương sai $\\sigma^2=\\min(\\sigma_1^2,\\sigma_2^2)$"
+    },
+    {
+     "key": "D",
+     "text": "Phân phối Gauss với phương sai $\\sigma^2=\\min(\\sigma_1^2,\\sigma_2^2)$"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-ontap",
+     "pages": [
+      3
+     ],
+     "no": "I.22"
+    }
+   ],
+   "note": "Đề in $X=X_1X_2$, theo đó không phương án nào đúng. Các phương án chỉ hợp với $X=X_1+X_2$ (đáp án B); nhiều khả năng dấu cộng bị rơi khi chép."
+  },
+  {
+   "id": "ce-ontap:II",
+   "subject": "communication-engineering",
+   "chapter": 7,
+   "topic": "Câu hỏi ngắn tổng hợp",
+   "type": "essay",
+   "stem": "Trắc nghiệm không có đáp án (nguồn chỉ ghi tên câu hỏi):\n1. Tính băng thông\n2. Lợi ích của điều chế PAM\n3. Bộ lọc phối hợp là gì\n4. M-PAM là điều chế gì\n5. Nhiễu liên kí hiệu xảy ra ở miền nào\n6. Chu kì lấy mẫu Nyquist\n7. Vì sao 4-PAM xác suất lỗi cao hơn 2-PAM\n8. 2-PAM thì sử dụng bộ lọc gì",
+   "options": [],
+   "answer": null,
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-ontap",
+     "pages": [
+      3
+     ],
+     "no": "II"
+    }
+   ],
+   "explanation": "1) Băng cơ sở: $B=\\frac R2(1+\\alpha)$; thông dải: $B=R(1+\\alpha)$, với $R=R_b/\\log_2m$ (tr. 194, 218). 2) Đơn giản, không cần sóng mang, hiệu suất phổ cao $\\eta_{id}=2k$ (tr. 215, 218). 3) Bộ lọc có $h(t)=b_j(T-t)$, cho SNR cực đại tại thời điểm lấy mẫu trong AWGN (tr. 108). 4) Điều chế băng cơ sở, một chiều (tr. 208, 218). 5) Miền thời gian (tr. 168). 6) $T_s\\le\\frac1{2f_{max}}$ (tr. 33). 7) Cùng $E_b$ nhưng các mức gần nhau hơn, $d_{min}$ nhỏ hơn (tr. 215). 8) Bộ lọc thông thấp lý tưởng hoặc RRC, phía thu dùng bộ lọc phối hợp (tr. 188–194)."
+  },
+  {
+   "id": "ce-ontap:III",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Không gian tín hiệu",
+   "type": "short",
+   "stem": "Cho chòm sao điều chế $M=\\{s_1(t)=AP_T(t)\\sin(2\\pi f_0t),\\ s_2(t)=-AP_T(t)\\cos(2\\pi f_0t)\\}$\na) Xây dựng cơ sở trực chuẩn cho chòm sao điều chế M\nb) Biểu diễn chòm sao điều chế dưới dạng vecto\nc) Vẽ chòm sao điều chế dạng vecto lên không gian Euclid\nd) Định nghĩa không gian tín hiệu S\ne) Tính năng lượng của mỗi ký tự $E_S$ và năng lượng của mỗi bit $E_b$",
+   "options": [],
+   "answer": "$E_s=E_b=A^2T/2$",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-ontap",
+     "pages": [
+      3
+     ],
+     "no": "III"
+    }
+   ],
+   "explanation": "Giả thiết $f_0T\\in\\mathbb Z$. a) $b_1(t)=\\sqrt{2/T}\\,P_T(t)\\sin(2\\pi f_0t)$, $b_2(t)=\\sqrt{2/T}\\,P_T(t)\\cos(2\\pi f_0t)$. b) $s_1=(A\\sqrt{T/2},0)$, $s_2=(0,-A\\sqrt{T/2})$. c) Hai điểm trên hai trục vuông góc, cách gốc $A\\sqrt{T/2}$, cách nhau $A\\sqrt T$. d) $S=\\{a_1b_1(t)+a_2b_2(t)\\mid a_1,a_2\\in\\mathbb R\\}$. e) $E_s=A^2T/2$; $m=2$ nên $E_b=E_s$. Hai tín hiệu trực giao."
+  }
+ ],
+ "shared_question_refs": []
+}

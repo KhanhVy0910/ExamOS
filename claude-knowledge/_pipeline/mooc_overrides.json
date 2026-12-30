@@ -1,0 +1,1954 @@
+{
+ "is-quiz-12:08": {
+  "stem": "Trong mô hình Bell-Lapadula, có các nhãn bảo mật cho người dùng như sau (TS,{An, Bình}), (S,{Cường}). Các nhãn bảo mật cho dữ liệu là (TS, {File1, File2}), (S, {File3}). Ma trận điều khiển truy cập nào sau đây mô tả đúng quyền truy cập của người dùng theo các nhãn này. Kí hiệu r là quyền đọc, w là quyền ghi. Quyền truy cập của mỗi người dùng (An, Bình, Cường) trên File 1 là gì?",
+  "answer": "An: rw; Bình: rw; Cường: w",
+  "answer_source": "graded"
+ },
+ "is-quiz-12:09": {
+  "stem": "Trong mô hình Biba, có các nhãn bảo mật cho người dùng như sau (Crucial,{An}), (Very Important,{Cường}), (Important,{Bình}). Các nhãn bảo mật cho dữ liệu là (Crucial, {File1, File2}), (Very Important, {File3}). Ma trận điều khiển truy cập nào sau đây mô tả đúng quyền truy cập của người dùng theo các nhãn này. Kí hiệu r là quyền đọc, w là quyền ghi. Quyền truy cập của mỗi người dùng (An, Bình, Cường) trên File 3 là gì?",
+  "answer": "An: w; Bình: r; Cường: rw",
+  "answer_source": "graded"
+ },
+ "cn-quiz-12:01": {
+  "answer": [
+   "B",
+   "C"
+  ],
+  "answer_source": "derived",
+  "explanation": "Bên nhận quảng bá phần bộ đệm còn trống (lượng tối đa có thể nhận), nhờ đó giới hạn lượng dữ liệu bên gửi được gửi khi chưa có ACK.",
+  "type": "multiple",
+  "note": "Độ tin cậy trung bình: đề chỉ in bản trống."
+ },
+ "cn-quiz-12:02": {
+  "answer": [
+   "B",
+   "C"
+  ],
+  "answer_source": "derived",
+  "explanation": "Không còn chỗ chứa nên gói bị loại; bên nhận gửi lại ACK cho dữ liệu đã nhận trước đó và báo Receive Window = 0.",
+  "type": "multiple"
+ },
+ "cn-quiz-12:03": {
+  "answer": [
+   "B",
+   "C"
+  ],
+  "answer_source": "derived",
+  "explanation": "Giai đoạn tránh tắc nghẽn vẫn tăng cwnd 1 MSS sau mỗi RTT; khi time-out thì quay về Slow Start chứ không phải tránh tắc nghẽn.",
+  "type": "multiple"
+ },
+ "cn-quiz-12:04": {
+  "answer": "11200",
+  "answer_source": "derived",
+  "explanation": "cwnd = 5600 < ssthresh = 28000 nên đang Slow Start: cwnd tăng gấp đôi thành 11200; min(11200, 65000) = 11200 byte."
+ },
+ "cn-quiz-12:05": {
+  "answer": "11200",
+  "answer_source": "derived",
+  "explanation": "cwnd = 19600 ≥ ssthresh nên tăng 1 MSS thành 21000; giới hạn bởi rwnd: min(21000, 11200) = 11200 byte."
+ },
+ "cn-quiz-12:06": {
+  "answer": "4200",
+  "answer_source": "derived",
+  "explanation": "Nhận 3 ACK trùng lặp: ssthresh = cwnd = 8400/2 = 4200 byte; min(4200, 65000) = 4200 byte.",
+  "note": "Theo quy ước của bài giảng (cwnd giảm còn một nửa); TCP Reno đầy đủ còn cộng 3 MSS trong Fast Recovery."
+ },
+ "cn-quiz-12:08": {
+  "answer": "18",
+  "answer_source": "derived",
+  "explanation": "Sau lượt 18 cwnd giảm từ 20 xuống 10 (một nửa) → dấu hiệu 3 ACK trùng. Sau lượt 9 và 22 cwnd về 1 → time-out."
+ },
+ "cn-quiz-12:09": {
+  "answer": [
+   "B",
+   "C",
+   "D"
+  ],
+  "answer_source": "derived",
+  "explanation": "TCP tin cậy, có kiểm soát tắc nghẽn và kiểm soát luồng; TCP không nhanh hơn UDP.",
+  "type": "multiple"
+ },
+ "cn-quiz-12:11": {
+  "answer": [
+   "D"
+  ],
+  "answer_source": "derived",
+  "explanation": "Bước 1 của bắt tay 3 bước: SYN."
+ },
+ "cn-quiz-12:12": {
+  "answer": [
+   "B",
+   "E"
+  ],
+  "answer_source": "derived",
+  "explanation": "Bước 2 của bắt tay 3 bước: SYN + ACK.",
+  "type": "multiple"
+ },
+ "cn-quiz-12:13": {
+  "answer": [
+   "D"
+  ],
+  "answer_source": "derived",
+  "explanation": "FIN báo bên gửi đã hết dữ liệu."
+ },
+ "cn-quiz-12:14": {
+  "answer": [
+   "B",
+   "C"
+  ],
+  "answer_source": "derived",
+  "explanation": "Gói báo nhận bật cờ ACK và ACK Number chứa số thứ tự byte tiếp theo mong nhận.",
+  "type": "multiple"
+ },
+ "cn-quiz-12:15": {
+  "answer": "8",
+  "answer_source": "derived",
+  "explanation": "Gửi 0,1,2,3,4 (5 gói), phát lại 2,3,4 (3 gói) → 8.",
+  "note": "Câu này trùng với cn-quiz-11 câu 11, đã được hệ thống chấm đúng với đáp án 8."
+ },
+ "cn-quiz-12:07": {
+  "type": "multiple",
+  "options": [
+   {
+    "key": "A",
+    "text": "10"
+   },
+   {
+    "key": "B",
+    "text": "14"
+   },
+   {
+    "key": "C",
+    "text": "19"
+   },
+   {
+    "key": "D",
+    "text": "23"
+   }
+  ],
+  "answer": [
+   "A",
+   "D"
+  ],
+  "answer_source": "derived",
+  "explanation": "cwnd rơi về 1 ở lượt 10 và lượt 23 (sau time-out), từ đó bắt đầu Slow Start. Lượt 19 chỉ giảm còn một nửa → tránh tắc nghẽn.",
+  "images": [
+   "assets/questions/cn-quiz-12_08.webp"
+  ]
+ },
+ "cn-quiz-12:10": {
+  "type": "multiple",
+  "answer": [
+   "B",
+   "C",
+   "E"
+  ],
+  "answer_source": "derived",
+  "explanation": "Truyền tin cậy dựa trên phát hiện lỗi (checksum), báo nhận (ACK) và phát lại; kiểm soát luồng/tắc nghẽn là chức năng khác."
+ },
+ "is-quiz-12:04": {
+  "options": [
+   {
+    "key": "A",
+    "text": "Biểu diễn cột của ma trận điều khiển truy cập"
+   },
+   {
+    "key": "B",
+    "text": "Biểu diễn hàng của ma trận điều khiển truy cập"
+   },
+   {
+    "key": "C",
+    "text": "Khi người dùng truy cập vào một đối tượng tài nguyên nào đó, tìm kiếm định danh của người dùng trong ACL để xác định quyền của người dùng với tài nguyên."
+   },
+   {
+    "key": "D",
+    "text": "Khi người dùng truy cập vào một đối tượng tài nguyên nào đó, tìm kiếm định danh của tài nguyên trong ACL để xác định quyền của người dùng với tài nguyên."
+   }
+  ],
+  "answer": [
+   "A",
+   "C"
+  ]
+ },
+ "is-quiz-12:05": {
+  "options": [
+   {
+    "key": "A",
+    "text": "Được gắn với một đối tượng tài nguyên cụ thể"
+   },
+   {
+    "key": "B",
+    "text": "Được gắn với một người dùng cụ thể"
+   },
+   {
+    "key": "C",
+    "text": "Khi người dùng truy cập vào một đối tượng tài nguyên nào đó, tìm kiếm định danh của tài nguyên trong C-List để xác định quyền của người dùng với tài nguyên."
+   },
+   {
+    "key": "D",
+    "text": "Không hỗ trợ chia sẻ quyền truy cập từ người dùng này sang người dùng khác"
+   }
+  ],
+  "answer": [
+   "B",
+   "C"
+  ]
+ },
+ "is-quiz-13:04": {
+  "images": [
+   "assets/questions/is-quiz-13_04.webp"
+  ]
+ },
+ "ce-quiz-c1:09": {
+  "stem": "Một kênh truyền sử dụng băng thông B = 10 [MHz] với công suất tín hiệu truyền là P = 100 [mW], nhiễu trắng có mật độ phổ công suất $N_0=10^{-9}$ [W/Hz]. Tính dung lượng kênh theo công thức Shannon.",
+  "options": [
+   {
+    "key": "A",
+    "text": "132.88 [Mbps]"
+   },
+   {
+    "key": "B",
+    "text": "34.59 [Mbps]"
+   },
+   {
+    "key": "C",
+    "text": "132.88 [bps]"
+   },
+   {
+    "key": "D",
+    "text": "34.59 [bps]"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "type": "single"
+ },
+ "ce-quiz-c1:18": {
+  "stem": "Giả sử trong quá trình lượng tử hoá sử dụng n bit, tín hiệu có giá trị nằm trong khoảng $[x_{\\min};x_{\\max}]$ với $B=x_{\\max}-x_{\\min}$. Khi đó sai số lượng tử tối đa là:",
+  "options": [
+   {
+    "key": "A",
+    "text": "$\\frac{B}{2^n}$"
+   },
+   {
+    "key": "B",
+    "text": "$\\frac{B}{2n}$"
+   },
+   {
+    "key": "C",
+    "text": "$\\frac{B}{n^2}$"
+   },
+   {
+    "key": "D",
+    "text": "$\\frac{B}{2^{n+1}}$"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "type": "single"
+ },
+ "ce-quiz-c2:01": {
+  "stem": "Đặc điểm nào sau đây mô tả chính xác một tín hiệu liên tục theo thời gian (continuous-time signal)?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Tín hiệu chỉ được xác định tại những thời điểm rời rạc."
+   },
+   {
+    "key": "B",
+    "text": "Tín hiệu chỉ được mô tả bằng chuỗi bit nhị phân."
+   },
+   {
+    "key": "C",
+    "text": "Tín hiệu có giá trị xác định tại mọi thời điểm trong một khoảng thời gian liên tục."
+   },
+   {
+    "key": "D",
+    "text": "Biên độ của tín hiệu chỉ nhận một tập hợp hữu hạn các giá trị."
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "type": "single"
+ },
+ "ce-quiz-c2:02": {
+  "stem": "Khác biệt chính giữa tín hiệu tương tự (analog) và tín hiệu số (digital) nằm ở yếu tố nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Tín hiệu tương tự có miền thời gian liên tục; tín hiệu số có miền thời gian rời rạc."
+   },
+   {
+    "key": "B",
+    "text": "Tín hiệu tương tự có biên độ liên tục; tín hiệu số có biên độ chỉ nhận một tập hợp hữu hạn các giá trị."
+   },
+   {
+    "key": "C",
+    "text": "Tín hiệu tương tự dễ xử lý bằng máy tính hơn."
+   },
+   {
+    "key": "D",
+    "text": "Tín hiệu số không bị ảnh hưởng bởi nhiễu."
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "type": "single"
+ },
+ "ce-quiz-c2:04": {
+  "stem": "Đặc điểm nào sau đây là ưu điểm nổi bật của kênh có dây (wired channel) so với kênh không dây?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Linh hoạt, dễ triển khai, phạm vi rộng."
+   },
+   {
+    "key": "B",
+    "text": "Độ tin cậy cao và khả năng truyền tải dữ liệu với băng thông rất lớn (ví dụ: cáp quang)."
+   },
+   {
+    "key": "C",
+    "text": "Dễ bị nhiễu từ các nguồn sóng khác và các yếu tố môi trường."
+   },
+   {
+    "key": "D",
+    "text": "Dễ bị nghe trộm hoặc đánh cắp dữ liệu."
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "type": "single"
+ },
+ "ce-quiz-c2:05": {
+  "stem": "Một tín hiệu $x(t)=\\cos(8\\pi t)+\\cos(14\\pi t)+\\cos^2(8\\pi t)$. Tần số lấy mẫu tối thiểu theo định lý Nyquist là bao nhiêu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "8 Hz."
+   },
+   {
+    "key": "B",
+    "text": "7 Hz."
+   },
+   {
+    "key": "C",
+    "text": "14 Hz."
+   },
+   {
+    "key": "D",
+    "text": "16 Hz."
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "type": "single"
+ },
+ "ce-quiz-c2:06": {
+  "stem": "Phát biểu nào sau đây là đúng về tín hiệu công suất:",
+  "options": [
+   {
+    "key": "A",
+    "text": "Tín hiệu công suất là tín hiệu tuần hoàn."
+   },
+   {
+    "key": "B",
+    "text": "Công suất của tín hiệu công suất được tính bằng công thức $P_T=\\lim_{T\\to\\infty}\\frac1T\\int_{-T/2}^{T/2}|g^2(t)|\\,dt$"
+   },
+   {
+    "key": "C",
+    "text": "Tín hiệu tuần hoàn là tín hiệu công suất"
+   },
+   {
+    "key": "D",
+    "text": "Một tín hiệu vừa có thể là tín hiệu năng lượng vừa có thể là tín hiệu công suất."
+   }
+  ],
+  "answer": [
+   "B",
+   "C"
+  ],
+  "type": "multiple"
+ },
+ "ce-quiz-c2:07": {
+  "stem": "Tín hiệu nào dưới đây là tín hiệu công suất?",
+  "options": [
+   {
+    "key": "A",
+    "text": "$s(t)=2\\cos^2(2\\pi f_0t)$"
+   },
+   {
+    "key": "B",
+    "text": "$s(t)=\\text{const}$ (hằng số khác 0)"
+   },
+   {
+    "key": "C",
+    "text": "$s(t)=e^{j2\\pi f_0t}$"
+   },
+   {
+    "key": "D",
+    "text": "$s(t)=P_T(t)$"
+   }
+  ],
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "type": "multiple"
+ },
+ "ce-quiz-c2:08": {
+  "stem": "Một hệ thống truyền thông số đang truyền một chuỗi dữ liệu nhị phân với tốc độ bit $R_b=8\\,\\text{Mbps}$. Tính khoảng thời gian tồn tại $T_b$ của mỗi bit trong quá trình truyền.",
+  "options": [
+   {
+    "key": "A",
+    "text": "$0.125\\,\\mu\\text{s}$"
+   },
+   {
+    "key": "B",
+    "text": "$0.125\\,\\text{s}$"
+   },
+   {
+    "key": "C",
+    "text": "$125\\,\\text{ns}$"
+   },
+   {
+    "key": "D",
+    "text": "$125\\,\\text{ps}$"
+   }
+  ],
+  "answer": [
+   "A",
+   "C"
+  ],
+  "type": "multiple"
+ },
+ "ce-quiz-c2:09": {
+  "stem": "Một tín hiệu tương tự có tần số cao nhất là $f_{\\max}=16\\,\\text{kHz}$. Nếu tần số lấy mẫu là $f_s=16\\,\\text{kHz}$ thì điều gì sẽ xảy ra?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Tín hiệu đầu ra khôi phục được bình thường."
+   },
+   {
+    "key": "B",
+    "text": "Đầu ra không thu được gì cả."
+   },
+   {
+    "key": "C",
+    "text": "Không thể khôi phục được tín hiệu gốc."
+   },
+   {
+    "key": "D",
+    "text": "Xảy ra hiện tượng chồng phổ."
+   }
+  ],
+  "answer": [
+   "C",
+   "D"
+  ],
+  "type": "multiple"
+ },
+ "ce-quiz-c2:10": {
+  "stem": "Xác định và tính năng lượng/công suất của tín hiệu $x(t)=Ae^{-at},\\ A>0,\\ a>0$.",
+  "options": [
+   {
+    "key": "A",
+    "text": "$\\frac{A^2}{a}$"
+   },
+   {
+    "key": "B",
+    "text": "$\\frac{A^2}{2a}$"
+   },
+   {
+    "key": "C",
+    "text": "Là tín hiệu năng lượng."
+   },
+   {
+    "key": "D",
+    "text": "Là tín hiệu công suất."
+   }
+  ],
+  "answer": [
+   "B",
+   "C"
+  ],
+  "type": "multiple"
+ },
+ "ce-quiz-c2:11": {
+  "stem": "Cho tín hiệu $x(t)=\\mathrm{rect}(t)=1$ nếu $-\\frac12\\le t\\le\\frac12$; $0$ ngược lại. Phổ biên độ $|X(f)|$ của tín hiệu $x(t)$ là",
+  "options": [
+   {
+    "key": "A",
+    "text": "$|X(f)|=\\frac{\\sin(\\pi f)}{\\pi f}$"
+   },
+   {
+    "key": "B",
+    "text": "$|X(f)|=\\frac{\\sin(\\pi f)}{\\pi f},f\\ne0;\\ 1,f=0$"
+   },
+   {
+    "key": "C",
+    "text": "$|X(f)|=\\left|\\frac{\\sin(\\pi f)}{\\pi f}\\right|,f\\ne0;\\ 1,f=0$"
+   },
+   {
+    "key": "D",
+    "text": "$|X(f)|=1$"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "type": "multiple"
+ },
+ "ce-quiz-c2:12": {
+  "stem": "Trong các tín hiệu sau đây, những tín hiệu nào là tín hiệu năng lượng?",
+  "options": [
+   {
+    "key": "A",
+    "text": "$x_1(t)=\\sin(2\\pi t)$"
+   },
+   {
+    "key": "B",
+    "text": "$x_2(t)=\\sin(2\\pi t)\\,e^{-|t|}$"
+   },
+   {
+    "key": "C",
+    "text": "$x_3(t)=e^{-t^2}$"
+   },
+   {
+    "key": "D",
+    "text": "$x_4(t)=t\\,e^{-|t|}$"
+   }
+  ],
+  "answer": [
+   "B",
+   "C",
+   "D"
+  ],
+  "type": "multiple"
+ },
+ "ce-quiz-c2:13": {
+  "stem": "Giả sử ta muốn lưu trữ một tín hiệu liên tục $x(t)$ trên máy tính. Ta thực hiện quá trình lấy mẫu với chu kỳ lấy mẫu $T_s>0$, thu được dãy $x[n]=x(nT_s),\\ n\\in\\mathbb Z$. Trong các phát biểu dưới đây, những phát biểu nào là chính xác?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Nếu $x(t)$ là một tín hiệu tuần hoàn thì $x[n]$ cũng là một tín hiệu tuần hoàn."
+   },
+   {
+    "key": "B",
+    "text": "Nếu tần số lớn nhất trong phổ của $x(t)$ là $f_{\\max}$ thì tần số lấy mẫu nhỏ nhất để tránh hiện tượng nhiễu lấy mẫu (aliasing) là $2f_{\\max}$."
+   },
+   {
+    "key": "C",
+    "text": "Nếu $x(t)$ là một tín hiệu năng lượng thì $x[n]$ cũng là một tín hiệu năng lượng."
+   },
+   {
+    "key": "D",
+    "text": "Nếu $x[n]$ là một tín hiệu tuần hoàn thì $x(t)$ cũng là một tín hiệu tuần hoàn."
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "type": "single"
+ },
+ "ce-quiz-c2:14": {
+  "stem": "Cho tín hiệu năng lượng $x(t)$ có năng lượng là $E$. Năng lượng của tín hiệu $y(t)=x(2t-3)$ là:",
+  "options": [
+   {
+    "key": "A",
+    "text": "$E$"
+   },
+   {
+    "key": "B",
+    "text": "$\\frac E2$"
+   },
+   {
+    "key": "C",
+    "text": "$\\frac E4$"
+   },
+   {
+    "key": "D",
+    "text": "$2E$"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "type": "single"
+ },
+ "ce-quiz-c2:15": {
+  "stem": "Cho hai tín hiệu năng lượng $x(t)$ và $y(t)$ thỏa mãn $x(t),y(t)>0,\\forall t\\in\\mathbb R$. Trong các tín hiệu sau đây, những tín hiệu nào là tín hiệu năng lượng?",
+  "options": [
+   {
+    "key": "A",
+    "text": "$x(t)+y(t)$"
+   },
+   {
+    "key": "B",
+    "text": "$2x(t)+3y(t)\\cdot e^{-2|t|}$"
+   },
+   {
+    "key": "C",
+    "text": "$x(t)\\cdot\\sin(2\\pi t)$"
+   },
+   {
+    "key": "D",
+    "text": "$3x(t)+1$"
+   }
+  ],
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "type": "multiple"
+ },
+ "ce-quiz-c2:16": {
+  "stem": "Trong các phát biểu sau đây, những phát biểu nào là chính xác?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Tín hiệu tuần hoàn là tín hiệu công suất."
+   },
+   {
+    "key": "B",
+    "text": "Tín hiệu tuần hoàn là tín hiệu năng lượng."
+   },
+   {
+    "key": "C",
+    "text": "Nếu $x(t)$ là một tín hiệu công suất thì $x(2t)$ cũng là một tín hiệu công suất."
+   },
+   {
+    "key": "D",
+    "text": "Tồn tại tín hiệu năng lượng $x(t)$ thỏa mãn $\\lim_{t\\to+\\infty}x(t)=L>0$."
+   }
+  ],
+  "answer": [
+   "A",
+   "C"
+  ],
+  "type": "multiple"
+ },
+ "ce-quiz-c2:17": {
+  "stem": "Cho tín hiệu $x(t)=3\\cos(2\\pi t)+4\\sin(3\\pi t)-\\cos\\left(4\\pi t+\\frac\\pi6\\right)$. Tần số lấy mẫu tối thiểu cần thiết theo định lý Nyquist là bao nhiêu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "1"
+   },
+   {
+    "key": "B",
+    "text": "1.5"
+   },
+   {
+    "key": "C",
+    "text": "4"
+   },
+   {
+    "key": "D",
+    "text": "2"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "type": "single"
+ },
+ "ce-quiz-c2:18": {
+  "stem": "Trong các tín hiệu sau đây, những tín hiệu nào là tín hiệu tuần hoàn?",
+  "options": [
+   {
+    "key": "A",
+    "text": "$x(t)=2\\cos(2t)+3\\sin(2t),\\ \\forall t\\in\\mathbb R$"
+   },
+   {
+    "key": "B",
+    "text": "$x[n]=2\\cos(2n)-\\sin(2n),\\ \\forall n\\in\\mathbb Z$"
+   },
+   {
+    "key": "C",
+    "text": "$x(t)=\\cos^2(2\\pi t),\\ \\forall t\\in\\mathbb R$"
+   },
+   {
+    "key": "D",
+    "text": "$x[n]=\\cos^3\\left(\\frac{n\\pi}2+\\frac\\pi3\\right),\\ \\forall n\\in\\mathbb Z$"
+   }
+  ],
+  "answer": [
+   "A",
+   "C",
+   "D"
+  ],
+  "type": "multiple"
+ },
+ "ce-quiz-c3:01": {
+  "stem": "Trong hệ thống truyền thông kỹ thuật số, chuỗi dữ liệu nhị phân được đặc trưng bởi tốc độ truyền dòng bit $R_b$. Thời gian tồn tại của mỗi bit $T_b$ được xác định như thế nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "$T_b=R_b$"
+   },
+   {
+    "key": "B",
+    "text": "$T_b=\\frac1{R_b}$"
+   },
+   {
+    "key": "C",
+    "text": "$T_b=\\frac{R_b}2$"
+   },
+   {
+    "key": "D",
+    "text": "$T_b=\\frac2{R_b}$"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "type": "single"
+ },
+ "ce-quiz-c3:02": {
+  "stem": "Cho một chùm tín hiệu $M$ gồm $m$ tín hiệu được sử dụng để truyền $k$ bit dữ liệu đồng thời. Mối quan hệ giữa số lượng tín hiệu $m$ và số bit $k$ là gì, và khoảng thời gian tồn tại của mỗi ký hiệu $T$ là bao nhiêu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "$m=k^2,\\ T=k$"
+   },
+   {
+    "key": "B",
+    "text": "$m=2^k,\\ T=\\frac{T_b}k$"
+   },
+   {
+    "key": "C",
+    "text": "$m=2^k,\\ T=kT_b$"
+   },
+   {
+    "key": "D",
+    "text": "$m=kT_b,\\ T=2^k$"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "type": "single"
+ },
+ "ce-quiz-c3:03": {
+  "stem": "Trong không gian Hamming, khoảng cách Hamming $d_H(u,v)$ giữa hai véc-tơ nhị phân $u$ và $v$ có cùng độ dài được định nghĩa là gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Tổng bình phương các phần tử khác nhau"
+   },
+   {
+    "key": "B",
+    "text": "Số lượng vị trí mà tại đó hai chuỗi có cùng giá trị"
+   },
+   {
+    "key": "C",
+    "text": "Số lượng vị trí mà tại đó hai chuỗi khác nhau"
+   },
+   {
+    "key": "D",
+    "text": "Khoảng cách Euclid giữa hai véc-tơ"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "type": "single"
+ },
+ "ce-quiz-c3:04": {
+  "stem": "Đại lượng nào sau đây là một trong những chỉ số quan trọng được sử dụng để đánh giá chất lượng của hệ thống truyền thông kỹ thuật số, đo lường tỷ lệ bit bị sai trong một dãy bit được truyền qua kênh truyền dẫn?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Tốc độ truyền dòng bit $R_b$"
+   },
+   {
+    "key": "B",
+    "text": "Băng thông kênh $B$"
+   },
+   {
+    "key": "C",
+    "text": "Độ phức tạp (Complexity)"
+   },
+   {
+    "key": "D",
+    "text": "Tỷ lệ lỗi bit (BER)"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "type": "single"
+ },
+ "ce-quiz-c3:05": {
+  "stem": "Điều chế biên độ xung $m$-PAM (Pulse Amplitude Modulation) có đặc điểm cơ bản nào sau đây về không gian tín hiệu và miền tần số?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Điều chế thông dải 2 chiều"
+   },
+   {
+    "key": "B",
+    "text": "Điều chế thông dải 1 chiều"
+   },
+   {
+    "key": "C",
+    "text": "Điều chế băng tần cơ sở (Baseband) 1 chiều"
+   },
+   {
+    "key": "D",
+    "text": "Điều chế băng tần cơ sở (Baseband) 2 chiều"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "type": "single"
+ },
+ "ce-quiz-c3:06": {
+  "stem": "Chuỗi dữ liệu nhị phân ngẫu nhiên lý tưởng được đặc trưng bởi hai điều kiện cơ bản. Điều kiện nào sau đây mô tả đúng chuỗi dữ liệu nhị phân lý tưởng?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Các bit độc lập thống kê với nhau"
+   },
+   {
+    "key": "B",
+    "text": "$P_r(u[i]=0)=P_r(u[i]=1)=0.5$"
+   },
+   {
+    "key": "C",
+    "text": "$P_r(u[i]=1)=1,\\ P_r(u[i]=0)=0$"
+   },
+   {
+    "key": "D",
+    "text": "Chuỗi bit phải có chu kỳ xác định"
+   }
+  ],
+  "answer": [
+   "A",
+   "B"
+  ],
+  "type": "multiple"
+ },
+ "ce-quiz-c3:07": {
+  "stem": "Trong kiến trúc hệ thống truyền thông số, quá trình \"Gán nhãn nhị phân\" $(e:H_k\\leftrightarrow M)$ và \"Bộ tạo xung\" đóng vai trò gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Gán nhãn nhị phân sử dụng gán nhãn Gray để giảm số bit sai khi nhầm lẫn giữa các ký hiệu lân cận"
+   },
+   {
+    "key": "B",
+    "text": "Gán nhãn nhị phân là một quá trình ánh xạ 1-1 giữa các véc-tơ nhị phân k-bit trong không gian Hamming $H_k$ và $m$ tín hiệu trong chùm tín hiệu $M$"
+   },
+   {
+    "key": "C",
+    "text": "Bộ tạo dạng xung sinh ra dạng sóng truyền có băng thông phù hợp"
+   },
+   {
+    "key": "D",
+    "text": "Bộ tạo dạng xung mã hóa dữ liệu nhị phân thành các tín hiệu tương tự"
+   }
+  ],
+  "answer": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "type": "multiple"
+ },
+ "ce-quiz-c3:08": {
+  "stem": "Cho hai véc-tơ nhị phân $u=(10110)$ và $v=(11011)$. Hãy xác định khoảng cách Hamming $d_H(u,v)$ và ứng dụng của khái niệm này.",
+  "options": [
+   {
+    "key": "A",
+    "text": "Khoảng cách Hamming $d_H(u,v)$ là số lượng vị trí mà hai chuỗi giống nhau"
+   },
+   {
+    "key": "B",
+    "text": "Khoảng cách Hamming $d_H(u,v)$ là số lượng vị trí mà hai chuỗi khác nhau"
+   },
+   {
+    "key": "C",
+    "text": "$d_H(u,v)=3$"
+   },
+   {
+    "key": "D",
+    "text": "Khoảng cách Hamming được sử dụng trong lý thuyết mã hoá để xác định khả năng phát hiện và sửa lỗi của các mã"
+   }
+  ],
+  "answer": [
+   "B",
+   "C",
+   "D"
+  ],
+  "type": "multiple"
+ },
+ "ce-quiz-c3:09": {
+  "stem": "Cho chùm tín hiệu $M=\\{s_1(t)=VP_T\\cos(2\\pi f_0t),\\ s_2(t)=VP_T\\sin(2\\pi f_0t),\\ s_3(t)=-VP_T\\cos(2\\pi f_0t),\\ s_4(t)=-VP_T\\cos(2\\pi f_0t+\\frac\\pi2)\\}$. Cách gán nhãn Hamming nào sau đây là đúng?",
+  "options": [
+   {
+    "key": "A",
+    "text": "$s_1\\leftrightarrow1,\\ s_2\\leftrightarrow0,\\ s_3\\leftrightarrow10,\\ s_4\\leftrightarrow01$"
+   },
+   {
+    "key": "B",
+    "text": "$s_1\\leftrightarrow10,\\ s_2\\leftrightarrow11,\\ s_3\\leftrightarrow01,\\ s_4\\leftrightarrow00$"
+   },
+   {
+    "key": "C",
+    "text": "$s_1\\leftrightarrow00,\\ s_2\\leftrightarrow01,\\ s_3\\leftrightarrow10,\\ s_4\\leftrightarrow11$"
+   },
+   {
+    "key": "D",
+    "text": "$s_1\\leftrightarrow10,\\ s_2\\leftrightarrow01,\\ s_3\\leftrightarrow10,\\ s_4\\leftrightarrow11$"
+   }
+  ],
+  "answer": [
+   "B",
+   "C"
+  ],
+  "type": "multiple"
+ },
+ "ce-quiz-c3:10": {
+  "stem": "Quá trình Gán nhãn nhị phân $(e:H_k\\leftrightarrow M)$ và vai trò của Gán nhãn Gray trong hệ thống truyền thông số là gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Gán nhãn nhị phân là quá trình chuyển chuỗi nhị phân $u_T$ thành tín hiệu tương tự $s(t)$"
+   },
+   {
+    "key": "B",
+    "text": "Gán nhãn Gray đảm bảo rằng tất cả các ký hiệu trong chùm tín hiệu $M$ có cùng năng lượng"
+   },
+   {
+    "key": "C",
+    "text": "Gán nhãn nhị phân là một phép ánh xạ 1-1 giữa các véc-tơ nhị phân $k$-bit và tín hiệu trong chùm"
+   },
+   {
+    "key": "D",
+    "text": "Gán nhãn Gray thường được sử dụng để giảm số bit sai khi có sự nhầm lẫn (quyết định sai) giữa các ký hiệu lân cận ở phía thu"
+   }
+  ],
+  "answer": [
+   "C",
+   "D"
+  ],
+  "type": "multiple"
+ },
+ "ce-quiz-c3:11": {
+  "stem": "Xét một chuỗi dữ liệu nhị phân ngẫu nhiên lý tưởng $\\mathbf{u_T}=(u_T[0],u_T[1],u_T[2],\\ldots,u_T[i],\\ldots)$, trong đó mỗi $u_T[i]\\in\\{0,1\\}$ và các phần tử độc lập nhau. Trong các phát biểu sau đây, những phát biểu nào là chính xác?",
+  "options": [
+   {
+    "key": "A",
+    "text": "$\\mathbb E[u_T[i]]=\\frac12,\\ \\forall i$"
+   },
+   {
+    "key": "B",
+    "text": "$\\mathbb E[u_T[i]^2]=\\frac14,\\ \\forall i$"
+   },
+   {
+    "key": "C",
+    "text": "Trong miền tần số, phổ năng lượng của chuỗi phân bố đều trên toàn dải"
+   },
+   {
+    "key": "D",
+    "text": "Xác suất xuất hiện của một bit tại vị trí $i$ không phụ thuộc vào giá trị của bất kỳ bit nào khác tại vị trí $j$ với $j\\ne i$"
+   }
+  ],
+  "answer": [
+   "A",
+   "C",
+   "D"
+  ],
+  "type": "multiple"
+ },
+ "ce-quiz-c3:12": {
+  "stem": "Xét không gian Hamming $\\mathbb H_k=\\{(u_0,u_1,\\ldots,u_{k-1})\\mid u_i\\in\\mathbb Z_2\\}$. Trong các phát biểu sau đây, những phát biểu nào là chính xác?",
+  "options": [
+   {
+    "key": "A",
+    "text": "$\\forall u,v\\in\\mathbb H_k,\\ d_H(u,v)=d_H(v,u)$"
+   },
+   {
+    "key": "B",
+    "text": "$\\forall u,v\\in\\mathbb H_k,\\ d_H(u,v)=0\\Leftrightarrow u=v$"
+   },
+   {
+    "key": "C",
+    "text": "$\\forall u\\in\\mathbb H_k,\\ d_H(u,u)=0$"
+   },
+   {
+    "key": "D",
+    "text": "$\\forall u,v,w\\in\\mathbb H_k,\\ d_H(u,v)\\le d_H(u,w)+d_H(w,v)$"
+   }
+  ],
+  "answer": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "type": "multiple"
+ },
+ "ce-quiz-c3:13": {
+  "stem": "Xét không gian Hamming $\\mathbb H_k=\\{(u_0,u_1,\\ldots,u_{k-1})\\mid u_i\\in\\mathbb Z_2\\}$. Có bao nhiêu bộ hai vector $u$ và $v$ thoả mãn $d_H(u,v)=1$?",
+  "options": [
+   {
+    "key": "A",
+    "text": "$2^k$"
+   },
+   {
+    "key": "B",
+    "text": "$k2^{k-1}$"
+   },
+   {
+    "key": "C",
+    "text": "$2^{k-1}$"
+   },
+   {
+    "key": "D",
+    "text": "$k$"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "type": "single"
+ },
+ "ce-quiz-c3:14": {
+  "stem": "Một hệ thống truyền thông đã sử dụng chùm tín hiệu $M=\\{s_1(t)=+3VP_T(t)\\cos(2\\pi f_0t),\\ s_2(t)=+VP_T(t)\\cos(2\\pi f_0t),\\ s_3(t)=-VP_T(t)\\cos(2\\pi f_0t),\\ s_4(t)=-3VP_T(t)\\cos(2\\pi f_0t)\\}$. Hệ thống truyền thông này đã sử dụng phương pháp điều chế nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Điều chế biên độ xung (PAM)"
+   },
+   {
+    "key": "B",
+    "text": "Điều chế dịch pha (PSK)"
+   },
+   {
+    "key": "C",
+    "text": "Điều chế dịch biên độ (ASK)"
+   },
+   {
+    "key": "D",
+    "text": "Điều chế dịch tần số (FSK)"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "type": "single"
+ },
+ "ce-quiz-c4:01": {
+  "stem": "Xét không gian tín hiệu $\\mathcal S$ được sinh bởi chùm tín hiệu $\\mathcal M=\\{s_1(t)=3VP_T(t)\\cos(2\\pi f_0t),\\ s_2(t)=VP_T(t)\\cos(2\\pi f_0t),\\ s_3(t)=-VP_T(t)\\cos(2\\pi f_0t),\\ s_4(t)=-3VP_T(t)\\cos(2\\pi f_0t)\\}$. Số chiều của không gian tín hiệu $\\mathcal S$ là bao nhiêu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "4"
+   },
+   {
+    "key": "B",
+    "text": "2"
+   },
+   {
+    "key": "C",
+    "text": "1"
+   },
+   {
+    "key": "D",
+    "text": "3"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "type": "single"
+ },
+ "ce-quiz-c4:02": {
+  "stem": "Xét không gian tín hiệu $\\mathcal S$ với một cơ sở trực chuẩn là $\\mathcal B=\\{b_1(t),b_2(t)\\}$. Năng lượng của tín hiệu $s(t)=b_1(t)+2b_2(t)$ là bao nhiêu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "5"
+   },
+   {
+    "key": "B",
+    "text": "$\\sqrt5$"
+   },
+   {
+    "key": "C",
+    "text": "3"
+   },
+   {
+    "key": "D",
+    "text": "$\\sqrt3$"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "type": "single"
+ },
+ "ce-quiz-c4:03": {
+  "stem": "Xét không gian tín hiệu $\\mathcal S$ với một cơ sở trực chuẩn là $\\mathcal B=\\{b_1(t),b_2(t)\\}$. Biểu diễn vector của tín hiệu $s(t)=3b_1(t)-4b_2(t)$ là gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "$\\vec s=(4,3)$"
+   },
+   {
+    "key": "B",
+    "text": "$\\vec s=(-3,4)$"
+   },
+   {
+    "key": "C",
+    "text": "$\\vec s=(3,-4)$"
+   },
+   {
+    "key": "D",
+    "text": "$\\vec s=(-4,-3)$"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "type": "single"
+ },
+ "ce-quiz-c4:04": {
+  "stem": "Xét không gian tín hiệu $\\mathcal S$ được sinh bởi chùm tín hiệu $\\mathcal M=\\{s_1(t)=VP_T(t)\\cos(2\\pi f_0t),\\ s_2(t)=VP_T(t)\\sin(2\\pi f_0t),\\ s_3(t)=-VP_T(t)\\cos(2\\pi f_0t),\\ s_4(t)=-3VP_T(t)\\sin(2\\pi f_0t)\\}$. Biết rằng $f_0=\\frac1T$. Một cơ sở trực chuẩn của không gian tín hiệu $\\mathcal S$ là:",
+  "options": [
+   {
+    "key": "A",
+    "text": "$\\left\\{\\sqrt{\\frac2T}P_T(t)\\cos(2\\pi f_0t),\\ \\sqrt{\\frac2T}P_T(t)\\sin(2\\pi f_0t)\\right\\}$"
+   },
+   {
+    "key": "B",
+    "text": "$\\{VP_T(t)\\cos(2\\pi f_0t),\\ VP_T(t)\\sin(2\\pi f_0t)\\}$"
+   },
+   {
+    "key": "C",
+    "text": "$\\{P_T(t)\\cos(2\\pi f_0t),\\ 2P_T(t)\\sin(2\\pi f_0t)\\}$"
+   },
+   {
+    "key": "D",
+    "text": "$\\{VP_T(t)\\cos(2\\pi f_0t),\\ -VP_T(t)\\cos(2\\pi f_0t)\\}$"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "type": "single"
+ },
+ "ce-quiz-c4:06": {
+  "stem": "Xét không gian tín hiệu $\\mathcal S$ được sinh bởi hệ $\\{s_1(t),s_2(t),s_3(t),s_4(t)\\}$. Sau khi thực hiện chuẩn trực Gram–Schmidt, ta thu được cơ sở trực chuẩn $\\{\\phi_1(t),\\phi_2(t)\\}$. Trong các phát biểu dưới đây, những phát biểu nào là chính xác?",
+  "options": [
+   {
+    "key": "A",
+    "text": "$\\mathcal S=\\{\\alpha_1\\phi_1(t)+\\alpha_2\\phi_2(t)\\mid\\alpha_i\\in\\mathbb R\\}$"
+   },
+   {
+    "key": "B",
+    "text": "$\\mathcal S=\\{\\alpha_1^2\\phi_1(t)+\\alpha_2^2\\phi_2(t)\\mid\\alpha_i\\in\\mathbb R\\}$"
+   },
+   {
+    "key": "C",
+    "text": "$\\mathcal S=\\{\\alpha_1s_1(t)+\\alpha_2s_2(t)\\mid\\alpha_i\\in\\mathbb R\\}$"
+   },
+   {
+    "key": "D",
+    "text": "$\\mathcal S=\\{\\alpha_1s_1(t)+\\alpha_2s_2(t)+\\alpha_3s_3(t)+\\alpha_4s_4(t)\\mid\\alpha_i\\in\\mathbb R\\}$"
+   }
+  ],
+  "answer": [
+   "A",
+   "D"
+  ],
+  "type": "multiple"
+ },
+ "ce-quiz-c4:08": {
+  "stem": "Xét một không gian tín hiệu $\\mathcal S$ được sinh bởi hệ tín hiệu $\\{s_1(t),s_2(t),s_3(t),s_4(t)\\}$. Giả sử ta đã tìm được cơ sở trực chuẩn $\\{\\phi_1(t),\\phi_2(t)\\}$. Trong các hệ tín hiệu sau đây, những hệ tín hiệu nào cũng có thể được sử dụng làm cơ sở trực chuẩn của không gian tín hiệu $\\mathcal S$?",
+  "options": [
+   {
+    "key": "A",
+    "text": "$\\{\\phi_1(t)-\\phi_2(t),\\ \\phi_1(t)+\\phi_2(t)\\}$"
+   },
+   {
+    "key": "B",
+    "text": "$\\{\\phi_1(t)-\\phi_2(t),\\ \\phi_1(t)+2\\phi_2(t)\\}$"
+   },
+   {
+    "key": "C",
+    "text": "$\\left\\{\\frac1{\\sqrt5}(\\phi_1(t)+2\\phi_2(t)),\\ \\frac1{\\sqrt5}(2\\phi_1(t)-\\phi_2(t))\\right\\}$"
+   },
+   {
+    "key": "D",
+    "text": "$\\{\\phi_2(t),\\ \\phi_1(t)\\}$"
+   }
+  ],
+  "answer": [
+   "C",
+   "D"
+  ],
+  "type": "multiple"
+ },
+ "ce-quiz-c4:09": {
+  "stem": "Xét tiến trình ngẫu nhiên $\\{X(t)\\}=\\{x_1(t),x_2(t),\\ldots,x_n(t),\\ldots\\}$. Tiến trình ngẫu nhiên này là tiến trình ergodic khi nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Mọi mẫu của tiến trình ngẫu nhiên này đều là độc lập với nhau"
+   },
+   {
+    "key": "B",
+    "text": "Các đặc trưng thống kê của tiến trình ngẫu nhiên này có thể được suy ra từ một chuỗi các mẫu đủ dài của nó"
+   },
+   {
+    "key": "C",
+    "text": "Mọi mẫu của tiến trình ngẫu nhiên này đều có cùng phân phối xác suất"
+   },
+   {
+    "key": "D",
+    "text": "Với mọi mẫu $x_n(t)$ của tiến trình, ta đều có $\\overline{X_n}=\\overline X$"
+   }
+  ],
+  "answer": [
+   "B",
+   "D"
+  ],
+  "type": "multiple"
+ },
+ "ce-quiz-c4:10": {
+  "stem": "Cơ sở trực chuẩn $B=\\{b_1(t),b_2(t),\\ldots,b_d(t)\\}$ của không gian tín hiệu có đặc điểm gì về mặt năng lượng?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Tích phân bình phương của $b_j(t)$ trên chu kỳ $T$ bằng 0"
+   },
+   {
+    "key": "B",
+    "text": "Tích phân tích của hai tín hiệu bất kỳ $b_i(t)b_j(t)$ bằng 1"
+   },
+   {
+    "key": "C",
+    "text": "Mỗi cơ sở $b_j(t)$ phải có năng lượng đơn vị, tức $\\int_0^Tb_j^2(t)\\,dt=1$"
+   },
+   {
+    "key": "D",
+    "text": "Tổng năng lượng của tất cả các tín hiệu cơ sở bằng $m$"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "type": "single"
+ },
+ "ce-quiz-c4:12": {
+  "stem": "Quá trình rời rạc hóa tín hiệu (Signal Discretization), tức ánh xạ tín hiệu liên tục $a(t)$ sang tín hiệu rời rạc $a_j$, được thực hiện bằng cách nào?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Tính biến đổi Fourier của tín hiệu"
+   },
+   {
+    "key": "B",
+    "text": "Nhân tín hiệu $a(t)$ với chuỗi xung Dirac"
+   },
+   {
+    "key": "C",
+    "text": "Tính hàm tự tương quan $R_S(\\tau)$"
+   },
+   {
+    "key": "D",
+    "text": "Chiếu tín hiệu $a(t)$ lên các thành phần của cơ sở trực chuẩn $b_j(t)$ để tìm hệ số $a_j=\\int_0^Ta(t)b_j(t)\\,dt$"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "type": "single"
+ },
+ "ce-quiz-c4:13": {
+  "stem": "Năng lượng của tín hiệu $a(t)$ trong miền liên tục $(E_a(t))$ và năng lượng của vector $\\mathbf a$ trong không gian Euclid $(E_a)$ có mối quan hệ gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "$E_a(t)=\\sqrt{E_a}$"
+   },
+   {
+    "key": "B",
+    "text": "$E_a(t)=E_a$"
+   },
+   {
+    "key": "C",
+    "text": "$E_a(t)=2E_a$"
+   },
+   {
+    "key": "D",
+    "text": "$E_a(t)=dE_a$"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "type": "single"
+ },
+ "ce-quiz-c4:14": {
+  "stem": "Nếu một chùm tín hiệu $M$ có $m=16$ tín hiệu và mỗi tín hiệu mang $k$ bit, năng lượng trên bit $(E_b)$ được tính như thế nào? (Giả sử chuỗi dữ liệu nhị phân ngẫu nhiên lý tưởng, các vector nhị phân $v\\in\\mathbb H_k$)",
+  "options": [
+   {
+    "key": "A",
+    "text": "$E_b=\\frac{E_s}4$"
+   },
+   {
+    "key": "B",
+    "text": "$E_b=E_s$"
+   },
+   {
+    "key": "C",
+    "text": "$E_b=\\frac{E_s}{16}$"
+   },
+   {
+    "key": "D",
+    "text": "$E_b=kE_s$"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "type": "single"
+ },
+ "ce-quiz-c4:15": {
+  "stem": "Mô hình Kênh Nhiễu Trắng Cộng Gaussian (AWGN) được thảo luận trong Chương 4 có những đặc tính gì?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Tính tuyến tính và bất biến theo thời gian"
+   },
+   {
+    "key": "B",
+    "text": "Đáp ứng tần số lý tưởng $H(f)=1$ (không gây suy hao)"
+   },
+   {
+    "key": "C",
+    "text": "Nhiễu Gaussian $n(t)$ có tính cộng, tức $r(t)=s(t)+n(t)$"
+   },
+   {
+    "key": "D",
+    "text": "Nhiễu $n(t)$ có mật độ phổ công suất $G_n(f)$ không đều theo tần số"
+   }
+  ],
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "type": "multiple"
+ },
+ "ce-quiz-c4:16": {
+  "stem": "Các tính chất nào sau đây là yêu cầu đối với các tín hiệu trong Cơ sở Trực chuẩn $B=\\{b_1(t),b_2(t),\\ldots,b_d(t)\\}$?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Các tín hiệu phải đôi một vuông góc nhau (trực giao), tức $\\int_0^Tb_j(t)b_i(t)\\,dt=0$"
+   },
+   {
+    "key": "B",
+    "text": "Mỗi tín hiệu phải có năng lượng đơn vị, tức $\\int_0^Tb_j^2(t)\\,dt=1$"
+   },
+   {
+    "key": "C",
+    "text": "Số phần tử $d$ phải luôn bằng số tín hiệu $m$ trong chùm $M$"
+   },
+   {
+    "key": "D",
+    "text": "Các tín hiệu cơ sở không nhất thiết phải là duy nhất khi sử dụng Thuật toán Gram–Schmidt"
+   }
+  ],
+  "answer": [
+   "A",
+   "B",
+   "D"
+  ],
+  "type": "multiple"
+ },
+ "ce-quiz-c5:01": {
+  "stem": "Trong hệ thống truyền thông số qua kênh nhiễu $r(t)=s(t)+n(t)$ tuân theo phân phối Gaussian $N(0,\\sigma^2)$ với $\\sigma^2=\\frac{N_0}2$, bộ thu có nhiệm vụ khôi phục tín hiệu truyền đi $s(t)$. Khi phân tích trong không gian tín hiệu $S$ sinh bởi cơ sở trực chuẩn $B=\\{b_j(t)\\}_{j=1}^d$, điều nào sau đây là ĐÚNG?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Tín hiệu nhận được $r(t)$ thường không thuộc không gian tín hiệu $S$ $(r(t)\\notin S)$"
+   },
+   {
+    "key": "B",
+    "text": "Bộ thu có thể chiếu nhiễu $n(t)$ lên cơ sở trực chuẩn $B$ để thu được thành phần nhiễu $n_S(t)\\in S$, độc lập thống kê với thành phần nhiễu $e(t)$ không thuộc $S$"
+   },
+   {
+    "key": "C",
+    "text": "Véc-tơ nhận được $r$ (sau khi chiếu $r(t)$ lên $B$) chứa thống kê đầy đủ để khôi phục tín hiệu truyền $s_T$"
+   },
+   {
+    "key": "D",
+    "text": "Các thành phần nhiễu rời rạc $n_j$ của $n$ độc lập thống kê với nhau và có phương sai $\\sigma^2=\\frac{N_0}2$"
+   }
+  ],
+  "answer": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "type": "multiple"
+ },
+ "ce-quiz-c5:02": {
+  "stem": "Tiêu chuẩn Cực đại Hậu nghiệm (MAP) và Cực đại Khả năng xảy ra (ML) là hai nguyên lý cơ bản trong lý thuyết ra quyết định tại bộ thu. Chọn những phát biểu ĐÚNG:",
+  "options": [
+   {
+    "key": "A",
+    "text": "Tiêu chuẩn MAP luôn cho cùng lời giải với bài toán tối thiểu hóa xác suất xảy ra lỗi xác định ký hiệu $P_r(s_R\\ne s_T)$"
+   },
+   {
+    "key": "B",
+    "text": "Tiêu chuẩn ML chỉ được sử dụng khi bộ thu biết chính xác phân phối tiên nghiệm $P_r(X=x)$ của các tín hiệu truyền đi"
+   },
+   {
+    "key": "C",
+    "text": "Hai tiêu chuẩn MAP và ML là tương đương và đưa ra cùng một quyết định nếu giả định rằng tất cả các tín hiệu truyền đi $s_i$ có xác suất xuất hiện $P_r(s_T=s_i)$ bằng nhau"
+   },
+   {
+    "key": "D",
+    "text": "Tiêu chuẩn ML tìm kiếm tín hiệu $s_R$ cực đại hóa xác suất điều kiện $P_r(r=\\rho|s_T=s_i)$"
+   }
+  ],
+  "answer": [
+   "A",
+   "C",
+   "D"
+  ],
+  "type": "multiple"
+ },
+ "ce-quiz-c5:03": {
+  "stem": "Trong hệ thống truyền thông số sử dụng chùm tín hiệu $M$ qua kênh nhiễu trắng cộng Gaussian (AWGN), Tiêu chuẩn Cực đại Khả năng xảy ra (ML) trở nên đơn giản hơn. Điều nào sau đây là ĐÚNG về Tiêu chuẩn ML trong trường hợp này?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Tiêu chuẩn ML tương đương với việc chọn tín hiệu $s_R$ có khoảng cách Euclid ngắn nhất tới tín hiệu nhận được $\\rho$"
+   },
+   {
+    "key": "B",
+    "text": "Công thức tính khoảng cách Euclid giữa tín hiệu nhận $\\rho=(\\rho_1,\\rho_2,\\ldots,\\rho_d)$ và tín hiệu mẫu $s_i=(s_{i1},s_{i2},\\ldots,s_{id})$ là $d_E^2(\\rho-s_i)=\\sum_{j=1}^d(\\rho_j-s_{ij})^2$"
+   },
+   {
+    "key": "C",
+    "text": "Tiêu chuẩn ML được tối ưu hóa thành $s_R=\\arg\\min_{s_i\\in M}d_E^2(\\rho-s_i)$"
+   },
+   {
+    "key": "D",
+    "text": "Các thành phần nhiễu rời rạc $n_j$ tuân theo phân phối Gaussian với kỳ vọng $\\mu=0$ và phương sai $\\sigma^2=\\frac{N_0}2$"
+   }
+  ],
+  "answer": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "type": "multiple"
+ },
+ "ce-quiz-c5:04": {
+  "stem": "Sau khi chiếu tín hiệu nhận $r(t)$ lên cơ sở trực chuẩn, ta thu được vector $r=s_T+n$, trong đó $s_T$ là vector tín hiệu truyền đi (đã biết) và $n$ là vector nhiễu Gaussian. Giả sử $s_T=s_i$, các thành phần vector nhiễu $n_j$ có đặc điểm nào sau đây?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Thành phần $n_j$ là biến ngẫu nhiên Gaussian với kỳ vọng $E[r_j]=s_{ij}$ và phương sai $\\sigma_j^2=\\frac{N_0}2$"
+   },
+   {
+    "key": "B",
+    "text": "Hai thành phần tín hiệu nhiễu $r_i$ và $r_j$ (với $i\\ne j$) là độc lập thống kê"
+   },
+   {
+    "key": "C",
+    "text": "Nếu ta biểu diễn tín hiệu nhận $\\rho$ theo xác suất có mật độ chuẩn hóa điều kiện, thì $f_r(\\rho\\mid s_T=s_i)$ có mật độ xác suất Gaussian đơn biến"
+   },
+   {
+    "key": "D",
+    "text": "Mật độ xác suất $f_r(\\rho\\mid s_T=s_i)$ tỷ lệ thuận với $d_E^2(\\rho-s_i)$"
+   }
+  ],
+  "answer": [
+   "A",
+   "B"
+  ],
+  "type": "multiple"
+ },
+ "ce-quiz-c5:05": {
+  "stem": "Vùng Voronoi $V(s_i)$ là một khái niệm hình học được ứng dụng để trực quan hóa quá trình ra quyết định dựa trên tiêu chuẩn khoảng cách ngắn nhất. Điều nào sau đây là ĐÚNG về Vùng Voronoi trong bối cảnh này?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Vùng Voronoi $V(s_i)$ là tập hợp các điểm $\\rho$ trong không gian $\\mathbb R^2$ mà tại đó bộ thu ra quyết định chọn $s_R=s_i$"
+   },
+   {
+    "key": "B",
+    "text": "Vùng Voronoi $V(s_i)$ là tập hợp các điểm $\\rho$ có khoảng cách Euclid đến tín hiệu mẫu $s_i$ lớn hơn hoặc bằng khoảng cách đến bất kỳ tín hiệu mẫu nào khác $s_j$, với $j\\ne i$"
+   },
+   {
+    "key": "C",
+    "text": "Ranh giới (boundary) của các vùng Voronoi được xác định bởi các điểm có khoảng cách bằng nhau đến hai hoặc nhiều tín hiệu mẫu $s_i$ lân cận"
+   },
+   {
+    "key": "D",
+    "text": "Tiêu chuẩn quyết định dựa trên Vùng Voronoi có thể được viết gọn là: Với $r=\\rho$, nếu $\\rho\\in V(s_i)$, ta chọn $s_R=s_i$."
+   }
+  ],
+  "answer": [
+   "A",
+   "C",
+   "D"
+  ],
+  "type": "multiple"
+ },
+ "ce-quiz-c5:06": {
+  "stem": "Giả sử tập tín hiệu $M=(-1,0),(1,0),(0,1),(0,-1)$, phương sai nhiễu $N_0=0.5$, và tín hiệu nhận được $r=(0.5,0.4)$. Hãy xác định tín hiệu quyết định theo tiêu chuẩn ML.",
+  "options": [
+   {
+    "key": "A",
+    "text": "$(-1,0)$"
+   },
+   {
+    "key": "B",
+    "text": "$(1,0)$"
+   },
+   {
+    "key": "C",
+    "text": "$(0,1)$"
+   },
+   {
+    "key": "D",
+    "text": "$(0,-1)$"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "type": "single"
+ },
+ "ce-quiz-c5:07": {
+  "stem": "Điều nào sau đây mô tả ĐÚNG nhất về vai trò của đường biên Voronoi và ảnh hưởng của nhiễu Gaussian trong quá trình ra quyết định ở bộ thu sử dụng tiêu chuẩn khoảng cách ngắn nhất?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Đường biên Voronoi dịch chuyển theo độ lớn của nhiễu để đảm bảo tỷ lệ lỗi bit (BER) luôn ở mức tối thiểu."
+   },
+   {
+    "key": "B",
+    "text": "Đường biên Voronoi là ranh giới cố định được xác định bởi vị trí hình học của các điểm tín hiệu mẫu; khi nhiễu tăng, xác suất tín hiệu thu vượt qua đường biên này sẽ tăng."
+   },
+   {
+    "key": "C",
+    "text": "Vùng Voronoi mở rộng ra khi nhiễu tăng, làm tăng khoảng cách tối thiểu $d_{\\min}$ giữa các tín hiệu mẫu."
+   },
+   {
+    "key": "D",
+    "text": "Đường biên Voronoi là tập hợp các điểm có xác suất hậu nghiệm $Pr(s_T|r)$ bằng nhau, và nó luôn bằng không khi nhiễu AWGN tăng lên."
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "type": "single"
+ },
+ "ce-quiz-c5:08": {
+  "stem": "Đối với mô hình kênh truyền AWGN, đâu là đại lượng thống kê đầy đủ giúp chúng ta có thể xác định được tín hiệu $s(t)$ từ tín hiệu $r(t)$?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Bản thân tín hiệu thu được $r(t)$"
+   },
+   {
+    "key": "B",
+    "text": "Hình chiếu trực giao của $r(t)$ lên không gian tín hiệu $S$"
+   },
+   {
+    "key": "C",
+    "text": "Cả hai đáp án trên"
+   },
+   {
+    "key": "D",
+    "text": "Không có đáp án đúng"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "type": "single"
+ },
+ "ce-quiz-c5:09": {
+  "stem": "Xét tập tín hiệu sau đây trên không gian tín hiệu 2 chiều $\\mathcal M=\\{s_1=(1,0),\\ s_2=(1,1),\\ s_3=(0,1),\\ s_4=(-1,1),\\ s_5=(-1,0),\\ s_6=(-1,-1),\\ s_7=(0,-1),\\ s_8=(1,-1)\\}$. Phát biểu nào sau đây là chính xác?",
+  "options": [
+   {
+    "key": "A",
+    "text": "$V(s_4)\\subseteq\\{(x,y)\\in\\mathbb R^2:x\\le-\\frac12,\\ y\\ge\\frac12\\}$"
+   },
+   {
+    "key": "B",
+    "text": "$V(s_2)\\subseteq\\{(x,y)\\in\\mathbb R^2:x\\ge0,\\ y\\ge0\\}$"
+   },
+   {
+    "key": "C",
+    "text": "$V(s_4)\\subseteq\\{(x,y)\\in\\mathbb R^2:-1\\le x\\le0,\\ 0\\le y\\le1\\}$"
+   },
+   {
+    "key": "D",
+    "text": "$V(s_4)\\subseteq\\{(x,y)\\in\\mathbb R^2:(x+1)^2+(y-1)^2\\le1\\}$"
+   }
+  ],
+  "answer": [
+   "A",
+   "B"
+  ],
+  "type": "multiple"
+ },
+ "ce-quiz-c5:10": {
+  "stem": "Giả sử tín hiệu gửi đi nằm trong tập tín hiệu $\\overline M=\\{s_1=(1,0),\\ s_2=(\\frac{\\sqrt2}2,\\frac{\\sqrt2}2),\\ s_3=(0,1),\\ s_4=(-\\frac{\\sqrt2}2,\\frac{\\sqrt2}2),\\ s_5=(-1,0),\\ s_6=(-\\frac{\\sqrt2}2,-\\frac{\\sqrt2}2),\\ s_7=(0,-1),\\ s_8=(\\frac{\\sqrt2}2,-\\frac{\\sqrt2}2)\\}$. Tín hiệu được gửi đi qua kênh AWGN, phương sai nhiễu $N_0=0.5$ và tín hiệu nhận được là $r=(0.2,0.7)$. Tín hiệu quyết định theo tiêu chuẩn ML là:",
+  "options": [
+   {
+    "key": "A",
+    "text": "$s_3=(0,1)$"
+   },
+   {
+    "key": "B",
+    "text": "$s_2=\\left(\\frac{\\sqrt2}2,\\frac{\\sqrt2}2\\right)$"
+   },
+   {
+    "key": "C",
+    "text": "$s_4=\\left(-\\frac{\\sqrt2}2,\\frac{\\sqrt2}2\\right)$"
+   },
+   {
+    "key": "D",
+    "text": "$s_1=(1,0)$"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "type": "single"
+ },
+ "ce-quiz-c5:11": {
+  "stem": "Xét tập tín hiệu sau đây trên không gian tín hiệu 1 chiều $\\mathcal M=\\{s_1=+\\alpha,\\ s_2=-\\alpha\\},\\ \\alpha>0$. Phát biểu nào sau đây là chính xác?",
+  "options": [
+   {
+    "key": "A",
+    "text": "$V(s_2)\\subseteq\\{x\\in\\mathbb R:x\\ge0\\}$"
+   },
+   {
+    "key": "B",
+    "text": "$V(s_2)\\subseteq\\{x\\in\\mathbb R:x\\le0\\}$"
+   },
+   {
+    "key": "C",
+    "text": "$V(s_2)\\subseteq\\{x\\in\\mathbb R:x\\ge\\alpha\\}$"
+   },
+   {
+    "key": "D",
+    "text": "$V(s_2)\\subseteq\\{x\\in\\mathbb R:x\\le-\\alpha\\}$"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "type": "single"
+ },
+ "ce-quiz-c5:12": {
+  "stem": "Xét mô hình kênh truyền Rayleigh fading đơn giản có dạng $r(t)=h\\cdot s(t)+n(t)$, trong đó $h\\in(0,1)$ là hệ số fading Rayleigh, biểu diễn sự suy hao ngẫu nhiên của tín hiệu do môi trường truyền. Phát biểu nào sau đây là đúng?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Giả sử kênh truyền không có nhiễu, tín hiệu nhận được $r(t)$ có biên độ nhỏ hơn tín hiệu đã truyền $s(t)$"
+   },
+   {
+    "key": "B",
+    "text": "Giả sử kênh truyền không có nhiễu, nếu như tín hiệu $s(t)$ là một tín hiệu năng lượng thì tín hiệu nhận được $r(t)$ cũng là một tín hiệu năng lượng và có năng lượng ít hơn so với $s(t)$"
+   },
+   {
+    "key": "C",
+    "text": "Giả sử $n(t)$ là nhiễu Gaussian với kỳ vọng bằng 0 và phương sai bằng $\\frac{N_0}2$, khi đó tiêu chuẩn ML vẫn tương đương với việc tìm tín hiệu $s$ sao cho $d_E(r,s)$ nhỏ nhất"
+   },
+   {
+    "key": "D",
+    "text": "Tỷ lệ nhiễu trên tín hiệu (SNR) của mô hình kênh truyền Rayleigh fading này luôn lớn hơn tỷ lệ nhiễu trên tín hiệu (SNR) của kênh truyền AWGN với cùng loại nhiễu"
+   }
+  ],
+  "answer": [
+   "A",
+   "B"
+  ],
+  "type": "multiple"
+ },
+ "ce-quiz-c7:01": {
+  "stem": "Cho hệ thống có chòm sao điều chế $M=s_1(t),s_2(t),s_3(t),s_4(t)$, $u_T=(00011011)$, $u_R=(01011110)$. Xác suất lỗi ký hiệu là:",
+  "options": [
+   {
+    "key": "A",
+    "text": "$\\frac34$"
+   },
+   {
+    "key": "B",
+    "text": "$\\frac38$"
+   },
+   {
+    "key": "C",
+    "text": "$\\frac14$"
+   },
+   {
+    "key": "D",
+    "text": "$\\frac58$"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "type": "single"
+ },
+ "ce-quiz-c7:02": {
+  "stem": "Cho $P_b(e)|_{\\text{orthogonal}}=\\frac12\\mathrm{erfc}\\left(\\sqrt{\\frac{E_b}{2N_0}}\\right)$ và $P_b(e)|_{\\text{antipodal}}=\\frac12\\mathrm{erfc}\\left(\\sqrt{\\frac{E_b}{N_0}}\\right)$. Phát biểu nào sau đây là ĐÚNG?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Cố định BER, hệ thống với không gian tín hiệu trực giao sẽ yêu cầu $\\frac{E_b}{N_0}$ bằng 2 lần so với hệ thống với không gian tín hiệu đối cực."
+   },
+   {
+    "key": "B",
+    "text": "Cố định $\\frac{E_b}{N_0}$, hệ thống với không gian tín hiệu đối cực sẽ có xác suất lỗi bit lớn hơn so với hệ thống với không gian tín hiệu trực giao."
+   },
+   {
+    "key": "C",
+    "text": "Cố định $\\frac{E_b}{N_0}$, hệ thống với không gian tín hiệu đối cực sẽ có xác suất lỗi bit thấp hơn so với hệ thống với không gian tín hiệu trực giao."
+   },
+   {
+    "key": "D",
+    "text": "Cố định BER, hệ thống với không gian tín hiệu trực giao sẽ yêu cầu $\\frac{E_b}{N_0}$ bằng một nửa so với hệ thống với không gian tín hiệu đối cực."
+   }
+  ],
+  "answer": [
+   "A",
+   "C"
+  ],
+  "type": "multiple"
+ },
+ "ce-quiz-c7:03": {
+  "stem": "Công thức tính hàm $\\mathrm{erfc}(x)$ là:",
+  "options": [
+   {
+    "key": "A",
+    "text": "$\\frac1{\\sqrt{2\\pi\\sigma^2}}e^{-\\frac{(x-\\mu)^2}{2\\sigma^2}}$"
+   },
+   {
+    "key": "B",
+    "text": "$\\frac2{\\sqrt\\pi}\\int_x^\\infty e^{-z^2}dz$"
+   },
+   {
+    "key": "C",
+    "text": "$\\frac1{\\sqrt\\pi}\\int_{-x}^\\infty e^{-z^2}dz$"
+   },
+   {
+    "key": "D",
+    "text": "$\\frac1{\\sqrt{\\pi\\sigma^2}}e^{-\\frac{(x-\\mu)^2}{2\\sigma^2}}$"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "type": "single"
+ },
+ "ce-quiz-c7:04": {
+  "stem": "Công thức tính xác suất lỗi ký hiệu $P_s(e)$ là (giả sử tất cả $s_i$ đều có xác suất xuất hiện như nhau):",
+  "options": [
+   {
+    "key": "A",
+    "text": "$P_s(e)=\\sum_{i=1}^mP_s(e\\mid s_T=s_i)\\,P(s_T=s_i)$"
+   },
+   {
+    "key": "B",
+    "text": "$P_s(e)=\\frac1m\\sum_{i=1}^mP_s(e\\mid s_T=s_i)$"
+   },
+   {
+    "key": "C",
+    "text": "$P_s(e)=P(s_R\\ne s_T\\mid s_T=s_i)$"
+   },
+   {
+    "key": "D",
+    "text": "$P_s(e)=\\sum_{j\\ne i}P(\\rho\\in V(s_j)\\mid s_T=s_i)$"
+   }
+  ],
+  "answer": [
+   "A",
+   "B"
+  ],
+  "type": "multiple"
+ },
+ "ce-quiz-c7:05": {
+  "stem": "Tính xác suất lỗi của hệ thống biết hệ thống có chòm sao điều chế $M=\\{s_1(t)=5P_T(t),\\ s_2(t)=-5P_T(t)\\}$, nhiễu tuân theo phân phối Gaussian $n\\sim N(0,N_0)$. Phát biểu nào sau đây là đúng?",
+  "options": [
+   {
+    "key": "A",
+    "text": "$P_b(e)=\\frac12\\mathrm{erfc}\\left(\\sqrt{\\frac{25T}{2N_0}}\\right)$"
+   },
+   {
+    "key": "B",
+    "text": "$P_s(e)=\\frac12\\mathrm{erfc}\\left(\\sqrt{\\frac{25T}{2N_0}}\\right)$"
+   },
+   {
+    "key": "C",
+    "text": "$P_b(e)=\\frac12\\mathrm{erfc}\\left(\\sqrt{\\frac{25}{2N_0}}\\right)$"
+   },
+   {
+    "key": "D",
+    "text": "$P_s(e)=\\frac12\\mathrm{erfc}\\left(\\sqrt{\\frac{25}{2N_0}}\\right)$"
+   }
+  ],
+  "answer": [
+   "A",
+   "B"
+  ],
+  "type": "multiple"
+ },
+ "ce-quiz-c7:06": {
+  "stem": "Cho biến ngẫu nhiên $X\\sim\\mathcal N(\\mu,\\sigma)$. Trong những phát biểu sau đây, phát biểu nào là đúng về hàm mật độ xác suất (pdf) của $X$?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Hàm mật độ xác suất của $X$ được cho bởi $f_X(x)=\\frac1{\\sigma\\sqrt{2\\pi}}\\exp\\left(-\\frac{(x-\\mu)^2}{2\\sigma^2}\\right)$."
+   },
+   {
+    "key": "B",
+    "text": "Hàm mật độ xác suất của $X$ có giá trị lớn nhất tại $x=\\mu+\\sigma$."
+   },
+   {
+    "key": "C",
+    "text": "Hàm mật độ xác suất của $X$ là một hàm đa thức bậc hai."
+   },
+   {
+    "key": "D",
+    "text": "Hàm mật độ xác suất của $X$ không phụ thuộc vào giá trị của $\\sigma$."
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "type": "single"
+ },
+ "ce-quiz-c7:07": {
+  "stem": "Cho hàm $\\mathrm{erfc}(x)$ được định nghĩa như sau: $\\mathrm{erfc}(x)=\\frac2{\\sqrt\\pi}\\int_x^\\infty e^{-t^2}dt$. Xét biến ngẫu nhiên $X\\sim\\mathcal N(\\mu,\\sigma)$. Xác suất $P(X>x)$ được biểu diễn như thế nào dưới dạng hàm $\\mathrm{erfc}(\\cdot)$?",
+  "options": [
+   {
+    "key": "A",
+    "text": "$P(X>x)=\\mathrm{erfc}\\left(\\frac{x-\\mu}{\\sigma\\sqrt2}\\right)$"
+   },
+   {
+    "key": "B",
+    "text": "$P(X>x)=1-\\frac12\\mathrm{erfc}\\left(\\frac{x-\\mu}{\\sigma\\sqrt2}\\right)$"
+   },
+   {
+    "key": "C",
+    "text": "$P(X>x)=1-\\mathrm{erfc}\\left(\\frac{x-\\mu}{\\sigma\\sqrt2}\\right)$"
+   },
+   {
+    "key": "D",
+    "text": "$P(X>x)=\\frac12\\mathrm{erfc}\\left(\\frac{x-\\mu}{\\sigma\\sqrt2}\\right)$"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "type": "single"
+ },
+ "ce-quiz-c7:08": {
+  "stem": "Xét một hệ thống có chùm tín hiệu trong cơ sở trực chuẩn một chiều ($d=1$) gồm bốn tín hiệu ($m=4$), đối xứng qua gốc tọa độ: $\\overline M=\\{s_1=-3\\alpha,\\ s_2=-\\alpha,\\ s_3=\\alpha,\\ s_4=3\\alpha\\}$, trong đó $\\alpha>0$. Khi gửi tín hiệu $s_T\\in\\overline M$ qua kênh AWGN với mật độ phổ công suất nhiễu $N_0/2$, nhận được tín hiệu $r=s_T+n$, trong đó $n$ là nhiễu Gaussian với phương sai $\\sigma^2=N_0/2$. Sử dụng tiêu chuẩn ML, xác suất lỗi ký hiệu $P_s(e)$ được biểu diễn dưới dạng hàm của $\\alpha$ và $N_0$ là bao nhiêu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "$P_s(e)=2\\,\\mathrm{erfc}\\left(\\frac{2\\alpha}{\\sqrt{N_0}}\\right)$"
+   },
+   {
+    "key": "B",
+    "text": "$P_s(e)=\\frac34\\,\\mathrm{erfc}\\left(\\frac{2\\alpha}{\\sqrt{N_0}}\\right)$"
+   },
+   {
+    "key": "C",
+    "text": "$P_s(e)=\\frac34\\,\\mathrm{erfc}\\left(\\frac{\\alpha}{\\sqrt{N_0}}\\right)$"
+   },
+   {
+    "key": "D",
+    "text": "$P_s(e)=3\\,\\mathrm{erfc}\\left(\\frac{2\\alpha}{\\sqrt{N_0}}\\right)$"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "type": "single"
+ },
+ "ce-quiz-c7:09": {
+  "stem": "Xét một hệ thống có chùm tín hiệu trong cơ sở trực chuẩn một chiều ($d=1$) gồm 16 tín hiệu ($m=16$), đối xứng qua gốc tọa độ: $\\overline M=\\{s_k=(2k-1-m)\\alpha,\\ k=1,2,\\ldots,m\\}$, trong đó $\\alpha>0$. Khi gửi tín hiệu $s_T\\in\\overline M$ qua kênh AWGN với mật độ phổ công suất nhiễu $N_0/2$, nhận được $r=s_T+n$, với $n$ là nhiễu Gaussian có phương sai $\\sigma^2=N_0/2$. Sử dụng tiêu chuẩn ML, xác suất lỗi ký hiệu $P_s(e)$ dưới dạng hàm của tỉ số $E_b/N_0$ là bao nhiêu?",
+  "options": [
+   {
+    "key": "A",
+    "text": "$P_s(e)=\\frac{15}8\\mathrm{erfc}\\left(\\sqrt{\\frac{2E_b}{5N_0}}\\right)$"
+   },
+   {
+    "key": "B",
+    "text": "$P_s(e)=\\frac{15}{16}\\mathrm{erfc}\\left(\\sqrt{\\frac{4E_b}{85N_0}}\\right)$"
+   },
+   {
+    "key": "C",
+    "text": "$P_s(e)=\\frac{15}{16}\\mathrm{erfc}\\left(\\sqrt{\\frac{E_b}{85N_0}}\\right)$"
+   },
+   {
+    "key": "D",
+    "text": "$P_s(e)=\\frac{15}8\\mathrm{erfc}\\left(\\sqrt{\\frac{4E_b}{5N_0}}\\right)$"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "type": "single"
+ },
+ "ce-quiz-c7:10": {
+  "stem": "Xét một hệ thống có chùm tín hiệu trong cơ sở trực chuẩn hai chiều ($d=2$) gồm bốn tín hiệu ($m=4$), được biểu diễn như sau: $\\overline M=\\{s_1=(\\alpha,0),\\ s_2=(0,\\alpha),\\ s_3=(-\\alpha,0),\\ s_4=(0,-\\alpha)\\}$, trong đó $\\alpha>0$. Khi gửi tín hiệu $s_T\\in\\overline M$ qua kênh AWGN với mật độ phổ công suất nhiễu $N_0/2$, nhận được $r=s_T+n$, với $n$ là nhiễu Gaussian có phương sai $\\sigma^2=N_0/2$ trên mỗi trục. Sử dụng tiêu chuẩn ML, xác suất lỗi ký hiệu $P_s(e)$ biểu diễn dưới dạng hàm của tỉ số $E_b/N_0$ là bao nhiêu khi $E_b/N_0\\to+\\infty$?",
+  "options": [
+   {
+    "key": "A",
+    "text": "$P_s(e)=\\mathrm{erfc}\\left(\\sqrt{\\frac{E_b}{N_0}}\\right)$"
+   },
+   {
+    "key": "B",
+    "text": "$P_s(e)=\\frac34\\mathrm{erfc}\\left(\\sqrt{\\frac{E_b}{N_0}}\\right)$"
+   },
+   {
+    "key": "C",
+    "text": "$P_s(e)=\\frac32\\mathrm{erfc}\\left(\\sqrt{\\frac{E_b}{N_0}}\\right)$"
+   },
+   {
+    "key": "D",
+    "text": "$P_s(e)=2\\,\\mathrm{erfc}\\left(\\sqrt{\\frac{E_b}{N_0}}\\right)$"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "type": "single"
+ },
+ "ce-quiz-c4:11": {
+  "stem": "Thuật toán nào được sử dụng để xây dựng cơ sở trực chuẩn $B$ một cách tổng quát từ một chùm tín hiệu $M$ cho trước?"
+ }
+}

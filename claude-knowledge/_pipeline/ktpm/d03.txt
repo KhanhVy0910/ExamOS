@@ -1,0 +1,434 @@
+143 02 maianh-p1-027 
+Ưu điểm chính của việc sử dụng Mô hình tăng dần (Incremental Model) là gì?
+ A Khách hàng có thể phản hồi trên từng bản gia tăng phần mềm
+*B Được sử dụng khi có nhu cầu muốn đưa sản phẩm ra thị trường một cách nhanh chóng
+ C Các yêu cầu có thể được thay đổi ở bất kỳ giai đoạn phát triển nào
+ D Dễ bảo trì hơn
+#144 03 lms-0302-003 
+Agile hoan nghênh các yêu cầu thay đổi, thậm chí ở giai đoạn phát triển muộn?
+ A Sai
+*B Đúng
+#145 03 lms-0301-003 
+Agile là được hiểu là gì?
+ A Mã số
+*B Phương pháp luận
+ C Framework
+ D Phần mềm
+#146 03 lms-pr02-003 
+Ai nên hiểu/biết nhất về mục tiêu kinh doanh hoặc giá trị bản phát hành và có thể giải thích các lựa chọn một cách rõ ràng nhất?
+ A Người quản lý
+*B Product Owner
+ C Nhóm phát triển
+ D Scrum Master
+#147 03 q100-p1-060 
+Burndown chart thể hiện thông tin gì?
+ A Biên bản của các cuộc họp đứng hàng ngày
+*B Biểu diễn trực quan của công việc còn tồn đọng lại phải làm theo thời gian
+ C Danh sách đầy đủ các yêu cầu — bao gồm lỗi, yêu cầu nâng cao, cải tiến khả năng sử dụng và hiệu suất — hiện không có trong bản phát hành sản phẩm
+ D Danh sách các hạng mục tồn đọng được chỉ định cho một sprint, nhưng chưa hoàn thành
+#148 03 lms-pr02-004 
+Danh sách các nhiệm vụ ưu tiên mà nhóm dự án cần thực hiện trong phạm vi quản lý dự án
+*A Product backlog
+ B Sprint backlog
+ C Nhiệm vụ được định nghĩa “Xong”
+#149 03 lms-ch03-end-009 
+Hai mô hình phần mềm cho phép các yêu cầu phần mềm chưa cần xác định rõ ràng ở các giai đoạn sớm của dự án?
+ A Waterfall & RAD
+*B Spiral & Prototype
+ C Incremental & Prototype
+ D Waterfall & Spiral
+#150 03 lms-ch03-end-016 [HÌNH lms-ch03-end-p008-01] 
+Hình vẽ sau mô tả loại mô hình chế thử nào?
+ A Incremental Prototype
+ B Evolutionary Prototype
+ C Requirement Prototype
+*D Throwaway Prototype
+#151 03 lms-ch03-end-015 [HÌNH lms-ch03-end-p007-01] ≈150 
+   A A=Evolutionary P B=Throwaway Prot C=Incremental Pr D=Requirement Pr
+#152 03 lms-0304-002 
+Khi nào một Sprint được coi là kết thúc?
+*A Khi thời gian hết hạn
+ B Khi Product Owner cho biết nó đã hoàn thành
+ C Khi tất cả các hạng mục Product Backlog được định nghĩa đã hoàn thành
+ D Khi tất cả các nhiệm vụ được hoàn thành
+#153 03 lms-0304-003 
+Khung thời gian cho Daily Scrum là:
+ A 15 phút cho mỗi tuần trong sprint.
+ B Hai phút mỗi người.
+*C 15 phút.
+ D 1 giờ.
+#154 03 lms-0302-004 
+Khách hàng và nhóm phát triển phải làm việc cùng nhau ...
+ A Mã giờ
+*B Hàng ngày
+ C Hàng tháng
+ D Hàng tuần
+#155 03 lms-0303-003 
+Khái niệm chính đằng sau Agile là gì?
+ A Áp dụng theo lô lớn
+*B Định hướng giá trị và chất lượng
+ C Kiểm tra vào cuối
+ D Định hướng theo kế hoạch
+#156 03 lms-ch03-end-011 
+Lựa chọn nào chỉ ra ưu điểm quan trọng nhất của mô hình tăng dần?
+*A Dễ dàng kiểm thử và sửa lỗi, nhanh chóng đẩy sản phẩm ra thị trường
+ B Dễ dàng kiểm thử và sửa lỗi
+ C Mô hình này thường được dùng khi muốn phát triển một sản phẩm nhanh chóng đẩy ra thị trường
+ D Khách hàng có thể phản hồi về từng phiên bản ”tăng dần”
+#157 03 q100-p1-016 
+Lựa chọn nào sau đây một trong những cơ hội để kiểm tra và thích ứng trong phương pháp Scrum?
+ A Cuộc họp đánh giá vận tốc
+ B Cuộc họp rủi ro Sprint
+ C Cuộc họp lập kế hoạch hồi cứu
+*D Cuộc họp đứng hàng ngày
+#158 03 exam20221-017 ?
+Lựa chọn nào sau đây đúng là một giá trị trong những Tuyên ngôn về Agile?
+ A Đáp ứng sự thay đổi dựa trên tài liệu toàn diện
+ B Các cá nhân và tương tác giữa các cá nhân để tuân thủ kế hoạch
+ C Cộng tác với khách hàng trong quá trình đàm phán hợp
+ D Phần mềm làm việc dựa trên các quy trình và công cụ
+#159 03 lms-ch03-end-018 
+Mô hình nào dưới đây cho phép người dùng tham gia vào mọi pha trong quá trình phát triển phần mềm?
+ A Mô hình tăng dần (gia tăng)
+ B Mô hình thác nước
+*C Mô hình nguyên mẫu
+ D Mô hình nguyên mẫu và mô hình gia tăng
+#160 03 lms-ch03-end-008 
+Mô hình phần mềm nào sau đây nên được lựa chọn nếu đội phát triển có ít kinh nghiệm về dự án tương tự?
+ A Prototype
+*B Spiral
+ C Waterfall
+ D RAD
+#161 03 lms-ch03-end-019 
+Mô hình tăng dần (incremental) khác với mô hình xoáy ốc (spiral) ở điểm nào?
+*A Tiến độ dự án có thể ước tính được với mô hình tăng dần
+ B Thay đổi yêu cầu phần mềm có thể được thêm vào trong mô hình tăng dần
+ C Khách hàng có thể nhìn thấy toàn bộ hệ thống từ các pha sớm trong mô hình tăng dần
+ D Tất cả các lựa chọn trên đều đúng
+#162 03 lms-ch03-end-010 
+Mô hình Tăng dần là kết quả của việc kết hợp các yếu tố của các mô hình nào sau đây?
+*A Linear & Prototype
+ B Linear & RAD
+ C Linear & Iterative
+ D Prototype & Iterative
+#163 03 lms-ch03-end-012 
+Mô hình xoáy ốc (Spiral) có hai chiều (dimensions) là .... và .....?
+*A radial và angular
+ B đường chéo (diagonal) và góc (angular)
+ C tia xuất phát từ tâm (radial) và các đường vuông góc (perpendicular)
+ D diagonal và perpendicular
+#164 03 lms-ch03-end-020 
+Mô hình xoắn ốc có sự tham gia của khách hàng trong tất cả các pha của dự án.
+ A Đúng
+*B Sai
+#165 03 exam20191-mcq-004 ?
+Mô tả nào phù hợp nhất với mô hình Agile?
+ A Công việc được thực hiện theo trình tự: lập kế hoạch cơ bản, thiết kế ngoài, thiết kế trong, thiết kế chương trình, lâp trình, kiểm thử.
+ B Tập trung vào xây dựng các tài liệu trong tiến trình phát triển.
+ C Nhấn mạnh đặc điểm toán học của yêu cầu.
+ D Dễ dàng thích nghi với các thay đổi xảy ra.
+#166 03 q100-p2-034 ≈165 
+   D A=Tập trung vào  B=Nhấn mạnh đặc  C=Công việc được D=Dễ dàng thích 
+#167 03 lms-pr02-005 
+Mục tiêu của Sprint là tạo ra một Phần tăng trưởng có giá trị (có giá trị) và hữu ích (hữu ích) cho sản phẩm công nghệ?
+*A Đúng
+ B Sai
+#168 03 lms-0303-005 
+Mục tiêu của sprint/lặp trong Agile là gì?
+ A Hoàn thành mọi nhiệm vụ theo kế hoạch
+ B Tối đa hóa năng suất của nhóm
+ C Đáp ứng mọi thời hạn của dự án
+*D Cung cấp sản phẩm có khả dụng sớm
+#169 03 exam20221-028 ?
+Mục đích của lược đồ Burndown Chart là gì?
+ A Hiển thị tiến độ của dự án
+ B Đánh giá lượng công việc còn lại theo thời gian
+ C Tốc độ hoàn thành công việc của các thành viên trong Sprint
+ D Đánh giá mức độ hoàn thành công việc theo thời gian
+#170 03 lms-ch03-end-013 
+Nhược điểm lớn nhất của mô hình xoắn ốc là gì?
+ A Tài liệu hoá mỗi giai đoạn và đảm bảo sự đồng thuận giữa các bên liên quan
+ B Phân tích rủi ro quá nhiều mà đây là một hoạt động tương đối phức tạp
+*C Làm việc không tốt lắm với các dự án vừa và nhỏ
+ D Các chức năng mới có thể được thêm vào dự án ở các pha muộn
+#171 03 lms-0302-005 
+Những kiến trúc, yêu cầu và thiết kế tốt nhất xuất hiện từ các nhóm tự tổ chức
+*A Đúng
+ B Sai
+#172 03 lms-0301-004 
+Những ý nào sau đây là đúng về Agile?
+*A Tất cả những ý trên
+ B Linh hoạt trong phân tích và viết mã chương trình
+ C Chu kỳ phản hồi ngắn
+ D Rà soát/đánh giá theo các mốc thời gian
+#173 03 lms-ch03-end-004 
+Phát biểu nào sau đây đúng cho mô hình thác nước?
+ A Vòng đời phát triển là một chuỗi các giai đoạn tuyến tính , trong đó đầu ra của giai đoạn trước được sử dụng làm đầu vào của giai đoạn hiện tại và có thể quay lại các giai đoạn trước để sửa đổi hoặc sửa lỗi (nếu có)
+ B Một ứng dụng được chia thành nhiều phần khác nhau, mỗi phần được phát triển độc lập với nhau, các bản phát hành của sản phẩm được taọ ra bởi sự tích hợp dần dần của các bộ phận này
+*C Việc phát triển phần mềm được thực hiện tuần tự, kết quả của giai đoạn trước được sử dụng làm đầu vào cho giai đoạn tiếp theo và không thể quay lại các giai đoạn trước
+ D Vòng đời phát triển liên quan đến khách hàng để cải thiện năng suất và giảm rủi ro thay đổi
+#174 03 exam20221m-007 [HÌNH exam20221-mock-p003,exam20221-mock-p015] ?
+Phát biểu nào sau đây đúng về Scrum Master trong mô hình Agile Scrum khi phát triển phần mềm
+ A Là người quản lý dự án (PM)
+ B Là QA Leader
+ C Là một thành viên của đội dự án, có am hiểu về quy trình Agile Scrum, đóng vai trò điều phối, tương tác với các thành viên khác để hoàn thành kế hoạch
+ D Là đại diện từ phía khách hàng
+#175 03 lms-ch03-end-005 ≈174 
+   B A=Là đại diện từ B=Là một thành v C=Là người quản  D=Là QA Leader
+#176 03 lms-0303-002 
+Phát triển lặp đi lặp lại KHÔNG phải là một ý tưởng hay cho?
+*A Phát triển front-end
+ B Phát triển back-end
+ C Phát triển phần mềm
+ D Phát triển phần mềm trung gian
+#177 03 maianh-p1-023 
+Phát triển phần mềm Agile dựa trên
+ A Phát triển gia tăng
+ B Phát triển lặp đi lặp lại
+ C Phát triển tuyến tính
+*D Cả phát triển tăng dần và lặp đi lặp lại
+#178 03 lms-0301-002 
+Phương pháp Agile có bao nhiều ý trong tuyên ngôn?
+*A 4
+ B 1
+ C 3
+ D 2
+#179 03 exam20211-012 [HÌNH exam20211-scan-p015] ?
+Product Backlog là gì?
+ A Biên bản của các cuộc họp đứng hàng ngày.
+ B Danh sách đầy đủ các yêu cầu — bao gồm lỗi, yêu cầu nâng cao, cải tiến khả năng sử dụng và hiệu suất — hiện không có trong bản phát hành sản phẩm.
+ C Biểu đồ được cập nhật mỗi ngày, cho thấy công việc còn lại trong sprint.
+ D Danh sách các hạng mục tồn đọng được chỉ định cho một sprint, nhưng chưa hoàn thành
+#180 03 lms-0304-004 
+Product Backlog là gì?
+*A Danh sách yêu cầu đối với sản phẩm
+ B Danh sách các thành viên trong nhóm
+ C Danh sách các ý tưởng tiếp thị
+ D Danh sách các chuyên gia scrum tiềm năng
+#181 03 lms-ch03-end-006 ≈179 
+   C A=Biểu đồ được c B=Danh sách các  C=Danh sách đầy  D=Biên bản của c
+#182 03 lms-pr02-001 
+Product Backlog nên được sắp xếp dựa trên cơ sở?
+ A Kích thước của các item
+ B Rủi ro liên quan đến item
+*C Giá trị của item
+ D Sự phức tạp của item
+#183 03 lms-0304-001 
+Scrum là một phương pháp phát triển phần mềm
+ A Đúng
+*B Sai
+#184 03 exam20221m-014 [HÌNH exam20221-mock-p006,exam20221-mock-p015] ?
+Sản phẩm nào được bàn giao vào cuối mỗi sprint trong mô hình Agile?
+ A Một thành phần gia tăng của phần mềm đang phát triển
+ B Một tài liệu chứa các trường hợp kiểm thử của sprint hiện tại
+ C Một tài liệu kiến trúc giải pháp
+ D Các wireframes thiết kế giao diện người dùng
+#185 03 q100-p1-010 
+Theo Tuyên ngôn Agile, cách truyền đạt thông tin hiệu quả nhất là:
+ A Qua tin nhắn riêng
+ B Thông qua các cuộc họp công cộng
+ C Thông qua email an toàn
+*D Thông qua các cuộc trò chuyện trực tiếp
+#186 03 lms-ch03-end-017 
+Thế nào là một mẫu thử?
+ A Là một phần mềm mới được tạo ra cho một mục đích đặc biệt nào đó
+ B Một tác vụ trong dự án phải được hoàn thành trước khi tác vụ khác được bắt đầu
+ C Các tác vụ cần được hoàn thành đúng hạn
+*D được coi là một phần giả lập của một phần mềm hoặc một giải pháp cho một vấn đề nào đó
+#187 03 lms-0303-001 
+Trong Agile, trách nhiệm chính của người kiểm thử là gì?
+ A Tạo kịch bản thử nghiệm và trường hợp thử nghiệm
+ B Tìm lỗi
+*C Không có vai trò là Người kiểm thử
+ D Tạo tập lệnh tự động hóa
+#188 03 exam20221-011 ?
+Trong mô hình Agile Scrum, đâu là vai trò của kĩ sư kiểm thử phần mềm?
+ A Tạo kịch bản kiểm thử tự động
+ B Trong Scrum không có vai trò Kĩ sư kiểm thử (Tester)
+ C Gửi báo cáo thực hiện kiểm thử cho các bên liên quan (người phát triển, quản lý dự án, khách hàng, đối tác,...)
+ D Tìm lỗi của thành phần phát triển trong sprint hiện tại
+#189 03 q100-p1-027 
+Trong Scrum, ai chịu trách nhiệm đo lường hiệu suất của dự án?
+ A Development Team
+*B Product Owner
+ C Scrum Master
+ D Delivery Manager
+#190 03 q100-p1-089 
+Trách nhiệm chính của Scrum Master là gì?
+ A Thu hẹp khoảng cách giữa Team và Customer
+*B Loại bỏ các trở ngại
+*C Tạo điều kiện cho cuộc họp khi và khi được yêu cầu
+*D Tư vấn cho Development Team và Product Owner
+ E Giúp Product Owner đặt hàng Product Backlog
+#191 03 lms-pr02-002 
+Việc tồn đọng của sprint là trách nhiệm của ....
+ A Scrum Master
+*B Nhóm phát triển
+ C Mọi người
+ D Product Owner
+#192 03 lms-0302-002 
+Vòng lặp trong Agile thường kéo dài?
+ A 4 đến 8 tuần
+ B 1 đến 4 ngày
+*C 1 đến 3 tuần
+ D 1 đến 4 tháng
+#193 03 lms-0301-005 
+Ý tưởng phát triển lặp lại (iterative development) trong Agile là gì?.
+ A Phần mềm được phát triển tại chỗ với khách hàng với đội ngũ phát triển
+*B Phần mềm được phát triển có tính đến phản hồi của khách hàng
+ C Phần mềm được phát triển có tính đến các quyết định quản lý
+ D Phần mềm được phát triển với sự tiếp xúc hàng ngày với khách hàng
+#194 03 q100-p1-034 
+Điều nào sau đây không phải là một trong các giá trị của Agile?
+ A Cá nhân & Tương tác
+ B Phần mềm làm việc
+ C Hợp tác khách hàng
+*D Lập kế hoạch và Họp hành
+#195 03 lms-0302-001 
+Điều nào sau đây là nhược điểm của mô hình Agile?
+ A Yêu cầu mới có thể xung đột với kiến trúc hiện tại
+ B Nhóm phát triển phải có tính chuyên nghiệp cao và hướng tới khách hàng.
+ C Có thể khó ước tính được chi phí cuối cùng của dự án do sự lặp lại liên tục
+*D Tất cả những điều trên
+#196 03 lms-0304-005 
+Điều nào sau đây mô tả đúng nhất về Scrum?
+ A Một tập hợp các phương pháp hay nhất cho dự án
+ B Một tiêu chuẩn quản lý dự án thực tế và hiện đại
+ C Một phương pháp phát triển phần mềm
+*D Một framework để phát triển các sản phẩm phức tạp
+#197 03 lms-0303-004 
+Đâu KHÔNG phải là lợi thế của quản lý dự án theo Agile?
+*A Tài liệu hạn chế
+ B Tính linh hoạt để thích ứng với những thay đổi
+ C Tuân thủ nghiêm ngặt các mốc thời gian
+ D Giao tiếp và hợp tác rõ ràng
+#198 03 lms-0301-001 
+Đâu là lý do để chuyển sang phương pháp Agile?
+ A Trao quyền cho nhóm và ít trách nhiệm quản lý trách nhiệm
+ B Có khả năng thích ứng và luân chuyển nhóm tốt hơn
+ C Có sự linh hoạt hơn và luân chuyển nhóm
+*D Có tính linh hoạt và khả năng thích ứng cao hơn
+#199 03 lms-ch03-end-007 
+Đâu là điểm nổi bật nhất của mô hình xoắn ốc?
+ A Hoạt động quản lý chất lượng.
+ B Hoạt động lập kế hoạch.
+ C Hoạt động quản lý hiệu suất.
+*D Hoạt động phân tích rủi ro.
+#200 03 lms-ch03-end-003 
+Định nghĩa nào mô tả đúng nhất về vòng đời phần mềm?
+ A Là khoảng thời gian phần mềm được phát triển
+ B Là một quá trình phân tích và thiết kế phần mềm
+*C Là một giai đoạn bắt đầu từ ý tưởng ban đầu về sản phẩm phần mềm đến việc vận hành và bảo trì phần mềm và kết thúc nếu phần mềm không được hỗ trợ
+ D Là khoảng thời gian phần mềm được vận hành và bảo trì
+#201 03 lms-ch03-end-014 
+Định nghĩa về mô hình chế thử nhanh (rapid/throwable prototype).
+*A Mẫu chế thử đầu tiên được tạo ra cho khách hàng xem xét càng sớm càng tốt, sau đó các quyết định sẽ được đưa ra dựa trên phản hồi của khách hàng để tạo ra một giải pháp cuối cùng.
+ B Mẫu chế thử đầu tiên được tạo ra, xem xét, cải tiến dựa trên phản hồi của khách hàng và quá trình cứ vậy tiếp diễn.
+#202 03 q100-p1-018 
+Đối với các nhóm Agile, thước đo tiến độ chính là:
+ A Biểu đồ Burndown
+ B Bảng Kanban
+*C Phần mềm làm việc
+ D Sự hài lòng của khách hàng
+#203 03 q100-p1-042 
+Ưu tiên cao nhất của phát triển phần mềm Agile là gì?
+ A Bảo trì phần mềm liên tục
+ B Sự tích hợp phần mềm liên tục
+*C Cung cấp / phân phối phần mềm liên tục
+ D Việc triển khai phần mềm liên tục
+#204 04 lms-0401-005 
+Ai không phải là thành viên của một đội phát triển dự án phần mềm ?
+ A Kiến trúc sư phần mềm (Software architect)
+ B Kỹ sư phát triển / triển khai (DevOps Engineer)
+*C Người dùng cuối (End user)
+ D Người phân tích nghiệp vụ (Business analyst)
+#205 04 q100-p2-100 
+Bên mời thầu yêu cầu bên dự thầu phải: "Liệt kê các thông tin mà người bán phải cung cấp để đảm bảo tính chắc chắn của hợp đồng". Là nội dung của:
+ A Yêu cầu về phần mềm.
+ B Yêu cầu về hợp đồng.
+*C Yêu cầu về thông tin của bên dự thầu.
+ D Yêu cầu về thông tin của công ty mời thầu.
+#206 04 q100-p2-043 
+Bên mời thầu yêu cầu bên dự thầu phải : "xác định chi tiết lịch trình làm việc, kế hoạch nhân sự, quản lý nhân viên". Là nội dung của:
+ A Yêu cầu về phần mềm.
+ B Yêu cầu về công ty.
+ C Yêu cầu về kế hoạch nhân sự
+*D Yêu cầu về quản lý.
+#207 04 lms04-scan-010 [HÌNH lms04-scan-p004] 
+Chỉ đạo và quản lý các công việc của dự án là quy trình thuộc nhóm nào ?
+ A Nhóm quy trình giám sát và kiểm soát
+ B Nhóm quy trình lập kế hoạch
+ C Nhóm quy trình khởi tạo
+*D Nhóm quy trình thực thi
+#208 04 lms-pr03-002 
+Các hành động sau đây: - Tổ chức các cuộc họp giữa các bên liên quan để gỡ rối các vấn đề hiện tại, xem xét và tiếp nhận các ý kiến đóng góp của thành viên - Xây dựng và gợi ý về tình huống sử dụng giả định cho khách hàng - Thiết lập thêm kênh trao đổi trực tiếp giữa khách hàng với nhóm phát triển (qua Zalo, điện thoại) là các hành động ngăn ngừa rủi ro ”Thiếu sự tương tác, trao đổi đa chiều dẫn đến hiểu lầm, bất đồng quan điểm”
+*A Đúng
+ B Sai
+#209 04 maianh-p1-007 
+Cái nào trong số này không phải là một trong những ràng buộc của một dự án?
+ A Phạm vi
+ B Tài nguyên
+*C Đội nhóm
+ D Ngân sách
+#210 04 lms-0404-005 
+Câu hỏi nào sau đây không cho phép xác định rủi ro về khách hàng / bên liên quan?
+*A Dự án có sử dụng các công nghệ mới không?
+ B Khách hàng có được tham gia hoàn toàn trong việc định ra các yêu cầu hay không?
+ C Người quản lý phần mềm và khách hàng cấp cao có chính thức cam kết hỗ trợ dự án hay không?
+ D Người dùng cuối có những mong muốn mang tính thực tế hay không?
+#211 04 lms04-scan-020 [HÌNH lms04-scan-p007] ≈210 
+   D A=Người dùng cuố B=Người quản lý  C=Khách hàng có  D=Dự án có sử dụ
+#212 04 lms-pr03-003 
+Cấu trúc phân cấp công việc hướng quy trình sẽ phân chia phạm vi dự án thành các quy trình cần thiết để hoàn thành nó. Những quy trình này sẽ ở cấp đầu tiên trong cấu trúc. Đến một cấp nào đó, các nút trong cấu trúc phân cấp công việc theo quy trình sẽ giống các nút trong cấu trúc phân cấp công việc theo sản phẩm.
+*A Đúng
+ B Sai
+#213 04 lms-0401-002 
+Dự án nào sau đây không phải dự án phần mềm ?
+ A Dự án xây dựng một phần mềm mới.
+*B Dự án chuyển đổi nhà cung cấp dịch vụ công nghệ thông tin.
+ C Dự án tích hợp một tập hợp các thành phần phần mềm hiện có.
+ D Dự án chỉnh sửa một phần mềm có sẵn.
+#214 04 lms04-scan-002 [HÌNH lms04-scan-p001] ≈213 
+   A A=Dự án chuyển đ B=Dự án xây dựng C=Dự án chỉnh sử D=Dự án tích hợp
+#215 04 lms-0403-001 
+Hoạt động nào sau đây không thuộc về kế hoạch quản lý thời gian ?
+ A Xâu chuỗi các hoạt động
+ B Xác định các hoạt động
+ C Lập lịch thực hiện các hoạt động
+*D Ước tính chi phí của từng hoạt động
+#216 04 lms04-scan-005 [HÌNH lms04-scan-p002] ≈215 
+   A A=Ước tính chi p B=Xác định các h C=Xâu chuỗi các  D=Lập lịch thực 
+#217 04 exam20221-031 ?
+Kĩ thuật cho phép tính toán ngày bắt đầu sớm và ngày kết thúc sớm trong mạng lịch trình?
+ A Forward Pass - thực hiện từ node đầu tiên đến node cuối cùng trong mạng
+ B Kỹ thuật phân tích
+ C Backward Pass - thực hiện ngược từ node cuối cùng trở về node đầu tiên trong mạng
+ D Kỹ thuật ước lượng 3 điểm
+#218 04 maianh-p1-021 
+Lựa chọn một mô hình phù hợp cho 1 dự án phần mềm cần dựa trên:
+ A Yêu cầu
+ B Nhóm phát triển và người dùng
+ C Loại dự án và rủi ro liên quan
+*D Tất cả những điều đã đề cập
+#219 04 exam20211-019 [HÌNH exam20211-scan-p022] ?
+Lựa chọn đáp án không phải là ràng buộc của một dự án.
+ A Đội nhóm phát triển
+ B Phạm vi dự án
+ C Ngân sách dự án
+ D Tài nguyên dự án
+#220 04 exam20221m-019 [HÌNH exam20221-mock-p008] ≈219 ?
+   - A=Đội nhóm phát  B=Phạm vi dự án C=Ngân sách dự á D=Tài nguyên dự 
+#221 04 q100-p1-075 
+Mô hình quy trình phần mềm dựa trên mẫu thử là?
+*A Một phương pháp hữu ích khi khách hàng không thể xác định yêu cầu một cách rõ ràng
+ B Một mô hình rất rủi ro, khó đưa ra được một sản phẩm tốt
+ C Một phương pháp thích hợp được sử dụng khi các yêu cầu đã được xác định rõ ràng
+ D Phương pháp tốt nhất được sử dụng trong các dự án có nhiều thành viên
+#222 04 lms-0402-004 
+Mô tả nào sau đây không phải là một phân mục kiến thức về quản lý dự án ?
+ A Quản lý phạm vi
+ B Quản lý nguồn lực
+ C Quản lý rủi ro
+*D Quản lý chiến lược
+#223 04 lms04-scan-014 [HÌNH lms04-scan-p005] ≈222 
+   B A=Quản lý phạm v B=Quản lý chiến  C=Quản lý rủi ro D=Quản lý nguồn 

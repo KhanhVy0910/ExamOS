@@ -1,0 +1,142 @@
+{
+ "doc": "is-exam-gk20231",
+ "source": "information-security/past-exams/An-toàn-thông-tin-giữa-kì-20231.pdf",
+ "questions": [
+  {
+   "id": "is-exam-gk20231:1-1",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã cổ điển",
+   "type": "short",
+   "stem": "(Đề 1) Cryptanalysis. A language has an alphabet of only 4 letters with frequencies as follow: $P_a$=40%, $P_b$=20%, $P_c$=10% and $P_d$=30%. Create an encryption function from this alphabet {a,b,c,d} into the set of numbers 0-9 to make this encryption scheme become the hardest to cryptanalyze. Explain your idea.",
+   "options": [],
+   "answer": "Mã thế đồng âm (homophonic): gán số ký hiệu tỉ lệ với tần suất: a → 4 chữ số, b → 2, c → 1, d → 3; mỗi lần mã hoá chọn ngẫu nhiên đều một chữ số trong nhóm. Ví dụ a → {0,3,5,8}, b → {1,6}, c → {4}, d → {2,7,9}.",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20231",
+     "pages": [
+      2
+     ],
+     "no": "1-1"
+    }
+   ],
+   "explanation": "Mỗi chữ số xuất hiện với xác suất 40%/4 = 20%/2 = 10%/1 = 30%/3 = 10%, phân bố bản mã đều nên phân tích tần suất đơn ký tự không có thông tin. Giải mã vẫn duy nhất vì các nhóm rời nhau. Bảng gán là khoá bí mật và nên gán ngẫu nhiên. Vẫn còn có thể dựa vào tần suất cặp ký tự."
+  },
+  {
+   "id": "is-exam-gk20231:1-2",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa công khai",
+   "type": "short",
+   "stem": "(Đề 1; Y = X mod 4, X là hai chữ số cuối của mã số sinh viên) RSA cryptosystem. Let k be Y*2+1. You are asked to construct an RSA public key through the following steps\n1) Construct public key for e being the minimum appropriate natural number and n=p*q where p and q are selected from the range (10+k, 20+k)\n2) Find the corresponding private key d (use the extended GCD algorithm for higher grade)\n3) Find the ciphertext of M = 00010001 ⊕ (Y mod 16)\n4) How can you send message M securely as well as authentically.",
+   "options": [],
+   "answer": "Một lựa chọn cho mỗi Y — Y=0: p=13, q=17, n=221, e=5, d=77, M=17, C=153. Y=1: 17, 19, n=323, e=5, d=173, M=16, C=118. Y=2: 17, 19, n=323, e=5, d=173, M=19, C=304. Y=3: 19, 23, n=437, e=5, d=317, M=18, C=417. Ý 4: ký M bằng khoá cá nhân của người gửi rồi mã hoá bằng khoá công khai của người nhận.",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20231",
+     "pages": [
+      2
+     ],
+     "no": "1-2"
+    }
+   ],
+   "explanation": "Các bước: φ(n) = (p−1)(q−1); e nhỏ nhất > 1 với gcd(e, φ) = 1 (φ = 192, 288, 288, 396 đều chia hết cho 2 và 3 nên e = 5); d = e⁻¹ mod φ; C = M^e mod n. Có thể chọn cặp p, q khác trong khoảng nên kết quả số không duy nhất. Đã kiểm tra C^d mod n = M cho cả bốn trường hợp. Bài giảng: is-lec-b02 trang 55; is-lec-b03 trang 71."
+  },
+  {
+   "id": "is-exam-gk20231:1-3",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Mã xác thực thông điệp (MAC)",
+   "type": "short",
+   "stem": "(Đề 1; Y = X mod 4, X là hai chữ số cuối của mã số sinh viên) MAC code. Assume that H is a cryptographic hash function with output size (Y+2)*16 bits. Assume that Scorpion-i (i=1-9) is a specifically designed line of hardware chips for computing H, where Scorpion-i can create $10^i$ * 1000 hash values a second (e.g. Scorpion-2 can do 100,000 hashes/sec). This product line is the best, fastest and affordable, in the market, priced at $i^{i/2}$ *\\$1000 (e.g \\$2000 for i=2, \\$16000 for i=4).\nThe computer host of a bank center is connected to 100 branches which have to constantly report to the host by sending numerous datafiles of 3 specialized formats A, B and C with fixed sizes of 1200, 1500 and 1800 bytes, respectively. The data is sent in packets of size 128 bytes, including a MAC code computed using the Scorpion chips mentioned. The bank host is expected to receive up to (Y+1)*100Gbytes data per hour with at least 50% in C-datafiles. At least how much the bank needs to invest on the Scorpion chips ?",
+   "options": [],
+   "answer": "Y = 0, 1, 2: một chip Scorpion-3, khoảng \\$5196. Y = 3: khoảng \\$6196 (một Scorpion-3 và một Scorpion-1) trong trường hợp xấu nhất.",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20231",
+     "pages": [
+      3
+     ],
+     "no": "1-3"
+    }
+   ],
+   "explanation": "MAC dài 2(Y+2) byte nên mỗi gói chứa 128 − 2(Y+2) byte dữ liệu: 124, 122, 120, 118 byte ứng với Y = 0..3. Số gói mỗi tệp A/B/C: 10/13/15 (Y = 0, 1, 2) và 11/13/16 (Y = 3). Trường hợp xấu nhất với ≥ 50% dung lượng là tệp C: Y = 0, 1, 2: nửa C nửa B, (15/1800 + 13/1500)/2 = 0,0085 gói/byte; Y = 3: nửa C nửa A, (16/1800 + 11/1200)/2 ≈ 0,00903 gói/byte. Số gói (= số lần băm) mỗi giây: Y = 0: 10¹¹/3600·0,0085 ≈ 236.000; Y = 1: 472.000; Y = 2: 708.000; Y = 3: ≈ 1.003.000. Giá chip: S1 \\$1000 (10⁴/s), S2 \\$2000 (10⁵/s), S3 = 3^{1,5}·1000 ≈ \\$5196 (10⁶/s). Với Y = 0, ba chip S2 giá \\$6000 nên một S3 rẻ hơn.",
+   "note": "Lời giải theo giả định: 100 GB là dữ liệu tệp (chưa tính MAC và đệm), mỗi gói một lần băm, 1 GB = 10⁹ byte, phần 50% tính theo dung lượng. Y = 3 rất sát ngưỡng 10⁶ nên kết quả phụ thuộc giả định."
+  },
+  {
+   "id": "is-exam-gk20231:2-1",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã cổ điển",
+   "type": "short",
+   "stem": "(Đề 2) Cryptanalysis. An affine cipher combines additive and multiplicative ciphers such that $Y = X \\cdot Z_1 + Z_2 \\bmod n$ where Y, X and $(Z_1, Z_2)$ are the ciphertext, plaintext and the key. If the plaintexts are in a language of an alphabet of size n=30 then how many different possible key are there for this affine cipher?",
+   "options": [],
+   "answer": "240",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20231",
+     "pages": [
+      5
+     ],
+     "no": "2-1"
+    }
+   ],
+   "explanation": "Để giải mã được, $Z_1$ phải khả nghịch mod 30: φ(30) = 8 giá trị (1, 7, 11, 13, 17, 19, 23, 29). $Z_2$ tuỳ ý: 30 giá trị. Tổng 8·30 = 240 khoá (239 nếu bỏ khoá đồng nhất $Z_1 = 1, Z_2 = 0$)."
+  },
+  {
+   "id": "is-exam-gk20231:2-2",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa công khai",
+   "type": "short",
+   "stem": "(Đề 2; Y = X mod 4, X là hai chữ số cuối của mã số sinh viên) RSA cryptosystem. You are asked to construct an RSA cryptosystem through the following steps. Set e=Y*2+3 then follow these steps below\n1) Select p and q from the range (10, 20) and construct public key (e, n=p*q) accordingly.\n2) Find the corresponding private key d (use the extended GCD algorithm for higher grade)\n3) Find the ciphertext of M = 00010010 ⊕ (N mod 16)\n4) How can you send message M securely as well as authentically.",
+   "options": [],
+   "answer": "Một lựa chọn cho mỗi Y — Y=0: e=3, p=11, q=17, n=187, d=107, M=25, C=104. Y=1: e=5, p=13, q=17, n=221, d=77, M=31, C=148. Y=2: e=7, p=11, q=13, n=143, d=103, M=29, C=94. Y=3: e=9, p=11, q=17, n=187, d=89, M=25, C=59. Ý 4: ký M bằng khoá cá nhân của người gửi rồi mã hoá bằng khoá công khai của người nhận.",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20231",
+     "pages": [
+      5
+     ],
+     "no": "2-2"
+    }
+   ],
+   "explanation": "Cần gcd(e, (p−1)(q−1)) = 1. Với e = 3 và e = 9 chỉ có cặp (11, 17) thoả; e = 5: (13,17), (13,19), (17,19); e = 7: mọi cặp trong {11, 13, 17, 19}. d = e⁻¹ mod φ(n), C = M^e mod n. Đã kiểm tra C^d mod n = M cho cả bốn trường hợp. Bài giảng: is-lec-b02 trang 55; is-lec-b03 trang 71.",
+   "note": "Đề viết \"N mod 16\"; ở đây hiểu N là n = p·q."
+  },
+  {
+   "id": "is-exam-gk20231:2-3",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Hàm băm",
+   "type": "short",
+   "stem": "(Đề 2; Y = X mod 4, X là hai chữ số cuối của mã số sinh viên) Birthday Attack. Assume that H is a cryptographic hash function with output size (Y+9)*8 bits. Assume that Scorpion-i (i=1-9) is a specifically designed line of hardware chips for computing H, where Scorpion-i can create $10^i$ * 1000 hash values a second (e.g. Scorpion-2 can do 100,000 hashes/sec). This product line is the best, fastest and affordable, in the market, priced at $i^{i/2}$ *\\$1000 (e.g \\$2000 for i=2, \\$16000 for i=4).\nMallory wants to cheat Alice for digitally signing an important document that bears some conditions unfavorable to Alice. Having just learned that Alice uses H for producing her digital signature Mallory has only 24 hours to prepare for the cheating. Mallory already created MultiplyText, a software that can create a million of digitally different documents per second from the same document A given as input, all of which still contains exactly the same content as in A. Given such condition, how much money Mallory need to spend in order to cheat Alice with probability of success 75% (by faking another document that contains Alice favorable conditions and making her to sign on it instead)? Explain carefully by analyzing the probability of Mallory success.",
+   "options": [],
+   "answer": "Y = 0: 2 chip Scorpion-3, khoảng \\$10.392. Y = 1: 3 chip Scorpion-4, \\$48.000. Y = 2: 1 chip Scorpion-6, \\$216.000. Y = 3: 1 chip Scorpion-7, khoảng \\$907.493.",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20231",
+     "pages": [
+      6
+     ],
+     "no": "2-3"
+    }
+   ],
+   "explanation": "Mallory tạo n biến thể của văn bản có lợi và n biến thể của văn bản bất lợi, tìm một cặp (một bên mỗi loại) có cùng giá trị băm m bit. Xác suất thành công $P \\approx 1 - e^{-n^2/2^m}$. P = 0,75 → $n = \\sqrt{2^m \\ln 4} \\approx 1{,}177 \\cdot 2^{m/2}$, tổng số lần băm 2n trong 86.400 giây. Y = 0 (m = 72): n ≈ 8,09·10¹⁰, tốc độ 1,87·10⁶/s. Y = 1 (m = 80): 1,295·10¹², 2,997·10⁷/s. Y = 2 (m = 88): 2,07·10¹³, 4,8·10⁸/s. Y = 3 (m = 96): 3,31·10¹⁴, 7,7·10⁹/s. Chọn tổ hợp chip rẻ nhất đạt tốc độ đó. Bài giảng: is-lec-b03 trang 57–59.",
+   "note": "Giả định chạy được nhiều bản MultiplyText song song (một bản chỉ tạo 10⁶ văn bản/giây, tức 8,64·10¹⁰ trong 24 giờ, chưa đủ ngay cả với Y = 0) và chỉ tính tiền chip băm."
+  }
+ ],
+ "shared_question_refs": []
+}

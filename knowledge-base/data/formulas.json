@@ -1,0 +1,4744 @@
+[
+ {
+  "id": "formula-ce-ch01-01",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch01",
+  "lesson_id": "lesson-ce-ch01",
+  "name": "Điều kiện lấy mẫu Nyquist–Shannon",
+  "latex": "f_s \\ge 2f_{max}",
+  "conditions": "Tín hiệu có phổ giới hạn tới f_max",
+  "variables": [
+   "f_s: tần số lấy mẫu",
+   "f_max: tần số cao nhất trong phổ"
+  ],
+  "example": "f_max = 4 kHz cần f_s ≥ 8 kHz",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     15
+    ]
+   },
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     33
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch01"
+  ]
+ },
+ {
+  "id": "formula-ce-ch01-02",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch01",
+  "lesson_id": "lesson-ce-ch01",
+  "name": "Tỉ số tín hiệu trên nhiễu",
+  "latex": "SNR=\\frac{P}{N_0B}",
+  "conditions": "Nhiễu trắng có mật độ phổ N0 trong băng thông B",
+  "variables": [
+   "P: công suất tín hiệu [W]",
+   "N_0: mật độ phổ nhiễu [W/Hz]",
+   "B: băng thông [Hz]"
+  ],
+  "example": "P = 100 mW, N0 = 10^-9 W/Hz, B = 10 MHz cho SNR = 10",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     19
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch01"
+  ]
+ },
+ {
+  "id": "formula-ce-ch01-03",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch01",
+  "lesson_id": "lesson-ce-ch01",
+  "name": "Dung lượng kênh Shannon",
+  "latex": "C=B\\log_2(1+SNR)",
+  "conditions": "Kênh AWGN; SNR tính theo số lần, không phải dB",
+  "variables": [
+   "C: dung lượng [bit/s]",
+   "B: băng thông [Hz]"
+  ],
+  "example": "B = 20 MHz, SNR = 30 dB cho C ≈ 199,3 Mbps",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     19
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch01"
+  ]
+ },
+ {
+  "id": "formula-ce-ch02-01",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch02",
+  "lesson_id": "lesson-ce-ch02",
+  "name": "Năng lượng tín hiệu",
+  "latex": "E_g=\\int_{-\\infty}^{\\infty}|g(t)|^2dt",
+  "conditions": "Tín hiệu liên tục; tín hiệu rời rạc thay tích phân bằng tổng",
+  "variables": [
+   "g(t): tín hiệu"
+  ],
+  "example": "Xung biên độ A dài T có E = A²T",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     36,
+     37
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch02"
+  ]
+ },
+ {
+  "id": "formula-ce-ch02-02",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch02",
+  "lesson_id": "lesson-ce-ch02",
+  "name": "Công suất trung bình",
+  "latex": "P_g=\\lim_{T\\to\\infty}\\frac1T\\int_{-T/2}^{T/2}|g(t)|^2dt",
+  "conditions": "Tín hiệu tuần hoàn chỉ cần lấy trung bình trên một chu kỳ",
+  "variables": [
+   "T: độ dài khoảng quan sát"
+  ],
+  "example": "A cos(ω₀t+θ) có P = A²/2",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     38,
+     39
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch02"
+  ]
+ },
+ {
+  "id": "formula-ce-ch02-03",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch02",
+  "lesson_id": "lesson-ce-ch02",
+  "name": "Sai số lượng tử tối đa",
+  "latex": "e_{max}=\\frac{x_{max}-x_{min}}{2^{n+1}}",
+  "conditions": "Lượng tử đều với n bit, làm tròn về mức gần nhất",
+  "variables": [
+   "n: số bit mỗi mẫu",
+   "x_max, x_min: biên của dải"
+  ],
+  "example": "Dải 8 V, n = 3 cho sai số tối đa 0,5 V",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     35
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch02"
+  ]
+ },
+ {
+  "id": "formula-ce-ch02-04",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch02",
+  "lesson_id": "lesson-ce-ch02",
+  "name": "Tín hiệu lấy mẫu",
+  "latex": "s_\\delta(t)=s(t)\\sum_{n}\\delta(t-nT)=\\sum_n s(nT)\\delta(t-nT)",
+  "conditions": "Lấy mẫu lý tưởng, chu kỳ T = 1/f_s",
+  "variables": [
+   "T: chu kỳ lấy mẫu"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     32,
+     33
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch02"
+  ]
+ },
+ {
+  "id": "formula-ce-ch03-01",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch03",
+  "lesson_id": "lesson-ce-ch03",
+  "name": "Thời gian bit và ký hiệu",
+  "latex": "T_b=\\frac1{R_b},\\quad T=kT_b,\\quad R=\\frac{R_b}{k}",
+  "conditions": "Mỗi ký hiệu mang k bit",
+  "variables": [
+   "R_b: tốc độ bit",
+   "R: tốc độ ký hiệu",
+   "T: chu kỳ ký hiệu"
+  ],
+  "example": "R_b = 1000 bps cho T_b = 1 ms",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     53
+    ]
+   },
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     56
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch03"
+  ]
+ },
+ {
+  "id": "formula-ce-ch03-02",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch03",
+  "lesson_id": "lesson-ce-ch03",
+  "name": "Số tín hiệu trong chùm",
+  "latex": "m=2^k\\iff k=\\log_2m",
+  "conditions": "Dùng hết các nhóm k bit",
+  "variables": [
+   "m: số tín hiệu",
+   "k: số bit mỗi ký hiệu"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     56
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch03"
+  ]
+ },
+ {
+  "id": "formula-ce-ch03-03",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch03",
+  "lesson_id": "lesson-ce-ch03",
+  "name": "Khoảng cách Hamming",
+  "latex": "d_H(x,y)=\\sum_{i=1}^{n}|x_i-y_i|",
+  "conditions": "Hai chuỗi nhị phân cùng độ dài",
+  "variables": [
+   "x, y: hai chuỗi nhị phân"
+  ],
+  "example": "d_H(101,111) = 1",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     58
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch03"
+  ]
+ },
+ {
+  "id": "formula-ce-ch04-01",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch04",
+  "lesson_id": "lesson-ce-ch04",
+  "name": "Mô hình kênh AWGN",
+  "latex": "r(t)=s(t)+n(t)",
+  "conditions": "H(f) = 1; n(t) Gauss, kỳ vọng 0, mật độ phổ N0/2",
+  "variables": [
+   "s: tín hiệu phát",
+   "n: nhiễu",
+   "r: tín hiệu thu"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     72
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch04"
+  ]
+ },
+ {
+  "id": "formula-ce-ch04-02",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch04",
+  "lesson_id": "lesson-ce-ch04",
+  "name": "Hệ số chiếu lên cơ sở",
+  "latex": "s_{ij}=\\int_0^Ts_i(t)b_j(t)dt",
+  "conditions": "b_j thuộc cơ sở trực chuẩn trên [0, T)",
+  "variables": [
+   "s_ij: tọa độ thứ j của s_i"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     77,
+     78
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch04"
+  ]
+ },
+ {
+  "id": "formula-ce-ch04-03",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch04",
+  "lesson_id": "lesson-ce-ch04",
+  "name": "Khôi phục tín hiệu từ véc-tơ",
+  "latex": "s_i(t)=\\sum_{j=1}^{d}s_{ij}b_j(t)",
+  "conditions": "s_i thuộc không gian sinh bởi cơ sở",
+  "variables": [
+   "d: số chiều"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     74
+    ]
+   },
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     78
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch04"
+  ]
+ },
+ {
+  "id": "formula-ce-ch04-04",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch04",
+  "lesson_id": "lesson-ce-ch04",
+  "name": "Bước Gram–Schmidt",
+  "latex": "b_i^*(t)=s_i(t)-\\sum_{j=1}^{i-1}s_{ij}b_j(t),\\quad b_i(t)=\\frac{b_i^*(t)}{\\sqrt{E(b_i^*)}}",
+  "conditions": "Chỉ chuẩn hóa khi b_i^* khác 0",
+  "variables": [
+   "b_i^*: phần của s_i vuông góc với các cơ sở trước"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     74,
+     75
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch04"
+  ]
+ },
+ {
+  "id": "formula-ce-ch04-05",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch04",
+  "lesson_id": "lesson-ce-ch04",
+  "name": "Bảo toàn năng lượng",
+  "latex": "E=\\int_0^Ts^2(t)dt=\\sum_{j=1}^{d}s_j^2=\\|\\mathbf s\\|^2",
+  "conditions": "s(t) thuộc không gian tín hiệu, cơ sở trực chuẩn",
+  "variables": [
+   "s_j: tọa độ"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     79
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch04"
+  ]
+ },
+ {
+  "id": "formula-ce-ch04-06",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch04",
+  "lesson_id": "lesson-ce-ch04",
+  "name": "Năng lượng trung bình",
+  "latex": "E_s=\\frac1m\\sum_{i=1}^{m}\\|\\mathbf s_i\\|^2,\\quad E_b=\\frac{E_s}{k}",
+  "conditions": "Các tín hiệu đồng xác suất; k = log2 m",
+  "variables": [
+   "E_s: năng lượng ký hiệu",
+   "E_b: năng lượng bit"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     79,
+     80
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch04"
+  ]
+ },
+ {
+  "id": "formula-ce-ch05-01",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch05",
+  "lesson_id": "lesson-ce-ch05",
+  "name": "Thành phần nhiễu trên cơ sở",
+  "latex": "n_j\\sim\\mathcal N\\left(0,\\frac{N_0}2\\right)",
+  "conditions": "Kênh AWGN, cơ sở trực chuẩn; các n_j độc lập",
+  "variables": [
+   "n_j: hình chiếu của nhiễu lên b_j"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     89,
+     90
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch05"
+  ]
+ },
+ {
+  "id": "formula-ce-ch05-02",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch05",
+  "lesson_id": "lesson-ce-ch05",
+  "name": "Tiêu chuẩn MAP",
+  "latex": "\\hat x=\\arg\\max_x\\Pr(Y=y|X=x)\\Pr(X=x)",
+  "conditions": "Biết xác suất tiên nghiệm",
+  "variables": [
+   "x: tín hiệu phát",
+   "y: quan sát"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     94,
+     96
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch05"
+  ]
+ },
+ {
+  "id": "formula-ce-ch05-03",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch05",
+  "lesson_id": "lesson-ce-ch05",
+  "name": "Tiêu chuẩn ML",
+  "latex": "\\hat x=\\arg\\max_x\\Pr(Y=y|X=x)",
+  "conditions": "Tương đương MAP khi các x đồng xác suất",
+  "variables": [
+   "x: tín hiệu phát",
+   "y: quan sát"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     95,
+     96
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch05"
+  ]
+ },
+ {
+  "id": "formula-ce-ch05-04",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch05",
+  "lesson_id": "lesson-ce-ch05",
+  "name": "Khoảng cách tối thiểu",
+  "latex": "\\mathbf s_R=\\arg\\min_{\\mathbf s_i\\in\\mathcal M}\\sum_{j=1}^{d}(\\rho_j-s_{ij})^2",
+  "conditions": "Tiêu chuẩn ML trên kênh AWGN",
+  "variables": [
+   "ρ: véc-tơ nhận"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     98
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch05"
+  ]
+ },
+ {
+  "id": "formula-ce-ch05-05",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch05",
+  "lesson_id": "lesson-ce-ch05",
+  "name": "Vùng Voronoi",
+  "latex": "V(\\mathbf s_i)=\\{\\rho\\in\\mathbb R^d: d_E(\\rho,\\mathbf s_i)\\le d_E(\\rho,\\mathbf s),\\ \\forall\\mathbf s\\in\\mathcal M\\}",
+  "conditions": "ML với nhiễu Gauss",
+  "variables": [
+   "d_E: khoảng cách Euclid"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     99
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch05"
+  ]
+ },
+ {
+  "id": "formula-ce-ch06-01",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch06",
+  "lesson_id": "lesson-ce-ch06",
+  "name": "Đáp ứng xung bộ lọc phối hợp",
+  "latex": "h(t)=b_j(T-t)",
+  "conditions": "Lấy mẫu đầu ra tại t = T, xung dài T",
+  "variables": [
+   "b_j: tín hiệu cơ sở"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     108
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch06"
+  ]
+ },
+ {
+  "id": "formula-ce-ch06-02",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch06",
+  "lesson_id": "lesson-ce-ch06",
+  "name": "Đầu ra tại thời điểm lấy mẫu",
+  "latex": "y(T)=\\int_0^T\\rho(\\tau)b_j(\\tau)d\\tau=\\rho_j",
+  "conditions": "Bộ lọc phối hợp với b_j",
+  "variables": [
+   "ρ_j: hình chiếu của tín hiệu nhận"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     108,
+     109
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch06"
+  ]
+ },
+ {
+  "id": "formula-ce-ch06-03",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch06",
+  "lesson_id": "lesson-ce-ch06",
+  "name": "Quyết định của bộ thu tương quan",
+  "latex": "\\mathbf s_R=\\arg\\max_i\\left(\\int_0^T\\rho(t)s_i(t)dt-\\frac{E_{s_i}}2\\right)",
+  "conditions": "ML trên kênh AWGN",
+  "variables": [
+   "E_{s_i}: năng lượng của s_i"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     115,
+     116
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch06"
+  ]
+ },
+ {
+  "id": "formula-ce-ch07-01",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch07",
+  "lesson_id": "lesson-ce-ch07",
+  "name": "Quan hệ SNR và Eb/N0",
+  "latex": "\\frac SN=\\frac{E_b}{N_0}\\cdot\\frac{R_b}{B}=\\frac{E_b}{N_0}\\eta",
+  "conditions": "Nhiễu trắng trong băng thông B",
+  "variables": [
+   "η: hiệu suất phổ",
+   "E_b: năng lượng bit"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     126,
+     127
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch07"
+  ]
+ },
+ {
+  "id": "formula-ce-ch07-02",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch07",
+  "lesson_id": "lesson-ce-ch07",
+  "name": "Hiệu suất phổ",
+  "latex": "\\eta=\\frac{R_b}{B}",
+  "conditions": "Mọi hệ thống truyền số",
+  "variables": [
+   "R_b: tốc độ bit",
+   "B: băng thông"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     127
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch07"
+  ]
+ },
+ {
+  "id": "formula-ce-ch07-03",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch07",
+  "lesson_id": "lesson-ce-ch07",
+  "name": "Xác suất Gauss vượt ngưỡng",
+  "latex": "\\Pr(n>x)=\\frac12\\mathrm{erfc}\\left(\\frac{x-\\mu}{\\sqrt2\\,\\sigma}\\right)",
+  "conditions": "n ~ N(μ, σ²); với AWGN: μ = 0, σ² = N0/2 thì bằng ½erfc(x/√N0)",
+  "variables": [
+   "μ: kỳ vọng",
+   "σ²: phương sai"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     130,
+     131
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch07"
+  ]
+ },
+ {
+  "id": "formula-ce-ch07-04",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch07",
+  "lesson_id": "lesson-ce-ch07",
+  "name": "Lỗi theo khoảng cách hai tín hiệu",
+  "latex": "\\Pr{}_s(e)=\\frac12\\mathrm{erfc}\\left(\\frac{d}{2\\sqrt{N_0}}\\right)",
+  "conditions": "Hai tín hiệu đồng xác suất, AWGN, quyết định ML",
+  "variables": [
+   "d: khoảng cách Euclid giữa hai tín hiệu"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     134
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch07"
+  ]
+ },
+ {
+  "id": "formula-ce-ch07-05",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch07",
+  "lesson_id": "lesson-ce-ch07",
+  "name": "BER tín hiệu đối cực",
+  "latex": "\\Pr{}_b(e)=\\frac12\\mathrm{erfc}\\sqrt{\\frac{E_b}{N_0}}",
+  "conditions": "Hai tín hiệu ±√Eb đồng xác suất, AWGN, ML",
+  "variables": [
+   "E_b: năng lượng bit",
+   "N_0: mật độ phổ nhiễu"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     134,
+     135
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch07"
+  ]
+ },
+ {
+  "id": "formula-ce-ch07-06",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch07",
+  "lesson_id": "lesson-ce-ch07",
+  "name": "BER trung bình theo gán nhãn",
+  "latex": "\\Pr{}_b(e)=\\frac1m\\sum_{i=1}^{m}\\sum_{j\\ne i}\\frac{d_H(v_j,v_i)}{k}\\Pr(\\rho\\in V(s_j)|s_T=s_i)",
+  "conditions": "Các ký hiệu đồng xác suất",
+  "variables": [
+   "d_H: khoảng cách Hamming",
+   "k: số bit mỗi ký hiệu"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     129,
+     130
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch07"
+  ]
+ },
+ {
+  "id": "formula-ce-ch08-01",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch08",
+  "lesson_id": "lesson-ce-ch08",
+  "name": "BER tín hiệu trực giao",
+  "latex": "\\Pr{}_b(e)=\\frac12\\mathrm{erfc}\\sqrt{\\frac{E_b}{2N_0}}",
+  "conditions": "Hai tín hiệu trực giao cùng năng lượng, AWGN, ML",
+  "variables": [
+   "E_b: năng lượng bit"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     143
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch08"
+  ]
+ },
+ {
+  "id": "formula-ce-ch08-02",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch08",
+  "lesson_id": "lesson-ce-ch08",
+  "name": "SER tiệm cận",
+  "latex": "\\Pr{}_s(e)\\approx\\frac12A_{min}\\mathrm{erfc}\\sqrt{\\frac{d_{min}^2}{4N_0}}",
+  "conditions": "SNR cao",
+  "variables": [
+   "A_min: số láng giềng gần nhất",
+   "d_min: khoảng cách nhỏ nhất"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     145
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch08"
+  ]
+ },
+ {
+  "id": "formula-ce-ch08-03",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch08",
+  "lesson_id": "lesson-ce-ch08",
+  "name": "BER tiệm cận",
+  "latex": "\\Pr{}_b(e)\\approx\\frac12\\frac{w_{min}}{k}\\mathrm{erfc}\\sqrt{\\frac{d_{min}^2}{4N_0}}",
+  "conditions": "SNR cao",
+  "variables": [
+   "w_min: tổng khoảng cách Hamming",
+   "k = log2 m"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     145
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch08"
+  ]
+ },
+ {
+  "id": "formula-ce-ch08-04",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch08",
+  "lesson_id": "lesson-ce-ch08",
+  "name": "PSD từ tự tương quan",
+  "latex": "G_s(f)=\\int_{-\\infty}^{\\infty}R_s(\\tau)e^{-j2\\pi f\\tau}d\\tau",
+  "conditions": "Quá trình dừng",
+  "variables": [
+   "R_s(τ) = E{s(t)s(t+τ)}"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     148
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch08"
+  ]
+ },
+ {
+  "id": "formula-ce-ch08-05",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch08",
+  "lesson_id": "lesson-ce-ch08",
+  "name": "PSD của tín hiệu điều chế tuyến tính",
+  "latex": "G_s(f)=\\sigma_a^2\\frac{|P(f)|^2}{T}",
+  "conditions": "a[n] độc lập, kỳ vọng 0, phương sai σ_a²",
+  "variables": [
+   "P(f): phổ của xung p(t)",
+   "T: chu kỳ ký hiệu"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     152
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch08"
+  ]
+ },
+ {
+  "id": "formula-ce-ch08-06",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch08",
+  "lesson_id": "lesson-ce-ch08",
+  "name": "PSD xung đối cực chữ nhật",
+  "latex": "G_s(f)=A^2T\\left(\\frac{\\sin\\pi fT}{\\pi fT}\\right)^2",
+  "conditions": "Biên độ ±A đồng xác suất, xung chữ nhật dài T",
+  "variables": [
+   "A: biên độ"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     153
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch08"
+  ]
+ },
+ {
+  "id": "formula-ce-ch08-07",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch08",
+  "lesson_id": "lesson-ce-ch08",
+  "name": "PSD khi nhân sóng mang",
+  "latex": "G_{s'}(f)=\\frac14\\left[G_s(f-f_0)+G_s(f+f_0)\\right]",
+  "conditions": "s'(t) = s(t)cos(2πf0t), f0 lớn hơn băng thông",
+  "variables": [
+   "f_0: tần số sóng mang"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     156
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch08"
+  ]
+ },
+ {
+  "id": "formula-ce-ch08-08",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch08",
+  "lesson_id": "lesson-ce-ch08",
+  "name": "PSD qua hệ LTI",
+  "latex": "G_r(f)=|H(f)|^2G_s(f)",
+  "conditions": "Hệ tuyến tính bất biến theo thời gian",
+  "variables": [
+   "H(f): đáp ứng tần số"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     154
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch08"
+  ]
+ },
+ {
+  "id": "formula-ce-ch09-01",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch09",
+  "lesson_id": "lesson-ce-ch09",
+  "name": "Đáp ứng tổng hợp",
+  "latex": "x(t)=p(t)\\otimes q(t)",
+  "conditions": "Kênh lý tưởng H(f) = 1",
+  "variables": [
+   "p: bộ lọc phát",
+   "q: bộ lọc thu",
+   "⊗: tích chập"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     168,
+     169
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch09"
+  ]
+ },
+ {
+  "id": "formula-ce-ch09-02",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch09",
+  "lesson_id": "lesson-ce-ch09",
+  "name": "Mẫu nhận có ISI",
+  "latex": "\\rho[n]=x[0]a[n]+\\sum_{i\\ne0}x[i]a[n-i]",
+  "conditions": "Không xét nhiễu",
+  "variables": [
+   "x[i] = x(t0 + iT)"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     169
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch09"
+  ]
+ },
+ {
+  "id": "formula-ce-ch09-03",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch09",
+  "lesson_id": "lesson-ce-ch09",
+  "name": "Nyquist miền thời gian",
+  "latex": "x(t_0+iT)=\\begin{cases}1&i=0\\\\0&i\\ne0\\end{cases}",
+  "conditions": "Không có ISI",
+  "variables": [
+   "T: chu kỳ ký hiệu",
+   "t_0: thời điểm lấy mẫu đầu"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     173
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch09"
+  ]
+ },
+ {
+  "id": "formula-ce-ch09-04",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch09",
+  "lesson_id": "lesson-ce-ch09",
+  "name": "Nyquist miền tần số",
+  "latex": "\\sum_{n=-\\infty}^{\\infty}X\\left(f-\\frac nT\\right)=T",
+  "conditions": "Tương đương điều kiện miền thời gian",
+  "variables": [
+   "X(f): phổ của x(t)"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     173
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch09"
+  ]
+ },
+ {
+  "id": "formula-ce-ch09-05",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch09",
+  "lesson_id": "lesson-ce-ch09",
+  "name": "Xung cốt nâng",
+  "latex": "x(t)=\\frac{\\sin(\\pi t/T)}{\\pi t/T}\\cdot\\frac{\\cos(\\alpha\\pi t/T)}{1-(2\\alpha t/T)^2}",
+  "conditions": "0 ≤ α ≤ 1",
+  "variables": [
+   "α: hệ số cuốn"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     178
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch09"
+  ]
+ },
+ {
+  "id": "formula-ce-ch09-06",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch09",
+  "lesson_id": "lesson-ce-ch09",
+  "name": "Băng thông băng cơ sở với RC/RRC",
+  "latex": "B=\\frac{1+\\alpha}{2T}=\\frac R2(1+\\alpha)",
+  "conditions": "Tín hiệu băng cơ sở; α = 0 cho băng thông Nyquist tối thiểu",
+  "variables": [
+   "R: tốc độ ký hiệu"
+  ],
+  "example": "R = 1 Msymbol/s, α = 0,5 cho B = 0,75 MHz",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     181
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch09"
+  ]
+ },
+ {
+  "id": "formula-ce-ch10-01",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch10",
+  "lesson_id": "lesson-ce-ch10",
+  "name": "Hiệu suất phổ m-PAM",
+  "latex": "\\eta=\\frac{2k}{1+\\alpha}",
+  "conditions": "Băng cơ sở, bộ lọc RRC; α = 0 cho 2k",
+  "variables": [
+   "k = log2 m",
+   "α: hệ số cuốn"
+  ],
+  "example": "4-PAM, α = 0,5 cho η ≈ 2,67 bit/s/Hz",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     211
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch10"
+  ]
+ },
+ {
+  "id": "formula-ce-ch10-02",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch10",
+  "lesson_id": "lesson-ce-ch10",
+  "name": "Hiệu suất phổ m-ASK",
+  "latex": "\\eta=\\frac{k}{1+\\alpha}",
+  "conditions": "Thông dải, bộ lọc RRC; α = 0 cho k",
+  "variables": [
+   "k = log2 m"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     218
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch10"
+  ]
+ },
+ {
+  "id": "formula-ce-ch10-03",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch10",
+  "lesson_id": "lesson-ce-ch10",
+  "name": "BER tiệm cận m-PAM",
+  "latex": "\\Pr{}_b(e)\\approx\\frac{m-1}{mk}\\mathrm{erfc}\\sqrt{\\frac{3k}{m^2-1}\\frac{E_b}{N_0}}",
+  "conditions": "Gán nhãn Gray, SNR cao, AWGN",
+  "variables": [
+   "m: số mức",
+   "k = log2 m"
+  ],
+  "example": "4-PAM: (3/8)erfc√(0,4·Eb/N0)",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     214
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch10"
+  ]
+ },
+ {
+  "id": "formula-ce-ch10-04",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch10",
+  "lesson_id": "lesson-ce-ch10",
+  "name": "Phổ mã lưỡng cực NRZ",
+  "latex": "G_s(f)=A^2T\\,\\mathrm{sinc}^2(fT)",
+  "conditions": "Bit độc lập, đồng xác suất",
+  "variables": [
+   "A: biên độ",
+   "T: chu kỳ bit"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     199
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch10"
+  ]
+ },
+ {
+  "id": "formula-ce-ch10-05",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch10",
+  "lesson_id": "lesson-ce-ch10",
+  "name": "Phổ mã Manchester",
+  "latex": "G_s(f)=A^2T\\frac{\\sin^4(\\pi fT/2)}{(\\pi fT/2)^2}",
+  "conditions": "Bit độc lập, đồng xác suất, biên độ ±A",
+  "variables": [
+   "T: chu kỳ bit"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     203
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch10"
+  ]
+ },
+ {
+  "id": "formula-ce-ch10-06",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch10",
+  "lesson_id": "lesson-ce-ch10",
+  "name": "Phổ mã đơn cực NRZ",
+  "latex": "G_s(f)=\\frac{A^2}4T\\,\\mathrm{sinc}^2(fT)+\\frac{A^2}4\\delta(f)",
+  "conditions": "a[n] ∈ {A, 0} đồng xác suất",
+  "variables": [
+   "δ(f): thành phần một chiều"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     205,
+     206
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch10"
+  ]
+ },
+ {
+  "id": "formula-ce-ch10-07",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch10",
+  "lesson_id": "lesson-ce-ch10",
+  "name": "Băng thông với RRC",
+  "latex": "B_{cs}=\\frac{R_b}{2k}(1+\\alpha),\\quad B_{td}=\\frac{R_b}{k}(1+\\alpha)",
+  "conditions": "cs: băng cơ sở (m-PAM); td: thông dải (m-ASK, m-PSK)",
+  "variables": [
+   "R_b: tốc độ bit"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     211
+    ]
+   },
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     218
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch10"
+  ]
+ },
+ {
+  "id": "formula-ce-ch11-01",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch11",
+  "lesson_id": "lesson-ce-ch11",
+  "name": "Tín hiệu m-PSK",
+  "latex": "s_i(t)=A\\,p(t)\\cos(2\\pi f_0t-\\varphi_i),\\quad\\varphi_i=\\Phi+(i-1)\\frac{2\\pi}m",
+  "conditions": "i = 1,…,m; các tín hiệu cùng năng lượng",
+  "variables": [
+   "Φ: pha ban đầu"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     241
+    ]
+   },
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     252
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch11"
+  ]
+ },
+ {
+  "id": "formula-ce-ch11-02",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch11",
+  "lesson_id": "lesson-ce-ch11",
+  "name": "Tín hiệu cầu phương",
+  "latex": "s(t)=i(t)\\cos(2\\pi f_0t)+q(t)\\sin(2\\pi f_0t)=\\mathrm{Re}\\{[i(t)-jq(t)]e^{j2\\pi f_0t}\\}",
+  "conditions": "Quy ước dấu theo giáo trình",
+  "variables": [
+   "i: cùng pha",
+   "q: vuông pha"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     238,
+     239
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch11"
+  ]
+ },
+ {
+  "id": "formula-ce-ch11-03",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch11",
+  "lesson_id": "lesson-ce-ch11",
+  "name": "BER 2-PSK và 4-PSK",
+  "latex": "\\Pr{}_b(e)=\\frac12\\mathrm{erfc}\\sqrt{\\frac{E_b}{N_0}}",
+  "conditions": "AWGN, ML; 4-PSK gán nhãn Gray",
+  "variables": [
+   "E_b: năng lượng bit"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     235
+    ]
+   },
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     250
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch11"
+  ]
+ },
+ {
+  "id": "formula-ce-ch11-04",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch11",
+  "lesson_id": "lesson-ce-ch11",
+  "name": "SER 4-PSK",
+  "latex": "\\Pr{}_s(e)=1-\\left(1-\\frac12\\mathrm{erfc}\\sqrt{\\frac{E_b}{N_0}}\\right)^2",
+  "conditions": "AWGN, ML, hai nhánh độc lập",
+  "variables": [
+   "E_b: năng lượng bit"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     250
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch11"
+  ]
+ },
+ {
+  "id": "formula-ce-ch11-05",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch11",
+  "lesson_id": "lesson-ce-ch11",
+  "name": "BER tiệm cận m-PSK",
+  "latex": "\\Pr{}_b(e)\\approx\\frac1k\\mathrm{erfc}\\sqrt{k\\frac{E_b}{N_0}\\sin^2\\frac\\pi m}",
+  "conditions": "m ≥ 4, gán nhãn Gray, SNR cao",
+  "variables": [
+   "k = log2 m"
+  ],
+  "example": "8-PSK: (1/3)erfc√(0,439·Eb/N0); 16-PSK: (1/4)erfc√(0,152·Eb/N0)",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     259
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch11"
+  ]
+ },
+ {
+  "id": "formula-ce-ch11-06",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch11",
+  "lesson_id": "lesson-ce-ch11",
+  "name": "Hiệu suất phổ m-PSK",
+  "latex": "\\eta=\\frac{k}{1+\\alpha},\\quad B=\\frac{R_b}k(1+\\alpha)",
+  "conditions": "Thông dải, bộ lọc RRC",
+  "variables": [
+   "α: hệ số cuốn"
+  ],
+  "example": "R_b = 10 Mbps, 4-PSK, α = 0,25 cho B = 6,25 MHz",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     229
+    ]
+   },
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     244
+    ]
+   },
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     255,
+     256
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch11"
+  ]
+ },
+ {
+  "id": "formula-ce-ch12-01",
+  "subject_id": "ce",
+  "chapter_id": "ce-ch12",
+  "lesson_id": "lesson-ce-ch12",
+  "name": "Ước lượng kỳ vọng và phương sai",
+  "latex": "\\hat\\mu=\\frac1N\\sum_{i=1}^NX_i,\\quad\\hat\\sigma^2=\\frac1N\\sum_{i=1}^N(X_i-\\hat\\mu)^2",
+  "conditions": "Các mẫu độc lập cùng phân phối; N lớn",
+  "variables": [
+   "N: số mẫu"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "ce-lec",
+    "pages": [
+     267
+    ]
+   }
+  ],
+  "tags": [
+   "ce",
+   "ce-ch12"
+  ]
+ },
+ {
+  "id": "formula-cn-ch01-01",
+  "subject_id": "cn",
+  "chapter_id": "cn-ch01",
+  "lesson_id": "lesson-cn-ch01",
+  "name": "Trễ truyền tin",
+  "latex": "d_{trans}=\\frac LR",
+  "conditions": "Tính cho một gói trên một liên kết",
+  "variables": [
+   "L: kích thước gói [bit]",
+   "R: băng thông [bps]"
+  ],
+  "example": "1000 byte trên 10 Mbps mất 0,8 ms",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "cn-lec-ch01",
+    "pages": [
+     79
+    ]
+   }
+  ],
+  "tags": [
+   "cn",
+   "cn-ch01"
+  ]
+ },
+ {
+  "id": "formula-cn-ch01-02",
+  "subject_id": "cn",
+  "chapter_id": "cn-ch01",
+  "lesson_id": "lesson-cn-ch01",
+  "name": "Trễ lan truyền",
+  "latex": "d_{prop}=\\frac ds",
+  "conditions": "Một liên kết; cáp thường lấy s ≈ 2·10^8 m/s",
+  "variables": [
+   "d: độ dài đường truyền",
+   "s: tốc độ lan truyền"
+  ],
+  "example": "1000 km mất 5 ms",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "cn-lec-ch01",
+    "pages": [
+     79
+    ]
+   }
+  ],
+  "tags": [
+   "cn",
+   "cn-ch01"
+  ]
+ },
+ {
+  "id": "formula-cn-ch01-03",
+  "subject_id": "cn",
+  "chapter_id": "cn-ch01",
+  "lesson_id": "lesson-cn-ch01",
+  "name": "Tổng trễ tại một nút",
+  "latex": "d_{nodal}=d_{proc}+d_{queue}+d_{trans}+d_{prop}",
+  "conditions": "Cộng qua từng nút trên đường đi",
+  "variables": [
+   "proc: xử lý",
+   "queue: hàng đợi",
+   "trans: truyền tin",
+   "prop: lan truyền"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "cn-lec-ch01",
+    "pages": [
+     79,
+     80
+    ]
+   }
+  ],
+  "tags": [
+   "cn",
+   "cn-ch01"
+  ]
+ },
+ {
+  "id": "formula-cn-ch01-04",
+  "subject_id": "cn",
+  "chapter_id": "cn-ch01",
+  "lesson_id": "lesson-cn-ch01",
+  "name": "Cường độ lưu lượng",
+  "latex": "\\rho=\\frac{La}R",
+  "conditions": "ρ gần 0: trễ hàng đợi nhỏ; ρ → 1: trễ rất lớn; ρ > 1: hàng đợi tràn, mất gói",
+  "variables": [
+   "a: tốc độ gói đến [gói/s]",
+   "L: kích thước gói",
+   "R: băng thông"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "cn-lec-ch01",
+    "pages": [
+     81
+    ]
+   }
+  ],
+  "tags": [
+   "cn",
+   "cn-ch01"
+  ]
+ },
+ {
+  "id": "formula-cn-ch01-05",
+  "subject_id": "cn",
+  "chapter_id": "cn-ch01",
+  "lesson_id": "lesson-cn-ch01",
+  "name": "Thông lượng qua nhiều liên kết",
+  "latex": "T=\\min(R_1,R_2,\\dots,R_n)",
+  "conditions": "Các liên kết nối tiếp, không chia sẻ với luồng khác",
+  "variables": [
+   "R_i: băng thông liên kết i"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "cn-lec-ch01",
+    "pages": [
+     77
+    ]
+   }
+  ],
+  "tags": [
+   "cn",
+   "cn-ch01"
+  ]
+ },
+ {
+  "id": "formula-cn-ch01-06",
+  "subject_id": "cn",
+  "chapter_id": "cn-ch01",
+  "lesson_id": "lesson-cn-ch01",
+  "name": "Xác suất đúng k trong n người dùng cùng truyền",
+  "latex": "P(k)=C_n^kp^k(1-p)^{n-k}",
+  "conditions": "Các người dùng độc lập, mỗi người hoạt động với xác suất p",
+  "variables": [
+   "n: số người dùng",
+   "p: xác suất hoạt động"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "cn-lec-ch01",
+    "pages": [
+     67,
+     68
+    ]
+   }
+  ],
+  "tags": [
+   "cn",
+   "cn-ch01"
+  ]
+ },
+ {
+  "id": "formula-cn-ch01-07",
+  "subject_id": "cn",
+  "chapter_id": "cn-ch01",
+  "lesson_id": "lesson-cn-ch01",
+  "name": "Tỉ lệ mất gói",
+  "latex": "\\frac{\\text{số gói mất}}{\\text{tổng số gói truyền}}",
+  "conditions": "Trong một khoảng quan sát",
+  "variables": [],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "cn-lec-ch01",
+    "pages": [
+     75
+    ]
+   }
+  ],
+  "tags": [
+   "cn",
+   "cn-ch01"
+  ]
+ },
+ {
+  "id": "formula-cn-ch02-01",
+  "subject_id": "cn",
+  "chapter_id": "cn-ch02",
+  "lesson_id": "lesson-cn-ch02",
+  "name": "Tốc độ dữ liệu và tốc độ tín hiệu",
+  "latex": "R=D\\cdot\\log_2M",
+  "conditions": "M là số trạng thái của mỗi đơn vị tín hiệu; mã NRZ có R = D, mã Manchester có R = D/2",
+  "variables": [
+   "R: tốc độ dữ liệu [bit/s]",
+   "D: tốc độ tín hiệu [baud]"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "cn-lec-ch02",
+    "pages": [
+     34
+    ]
+   }
+  ],
+  "tags": [
+   "cn",
+   "cn-ch02"
+  ]
+ },
+ {
+  "id": "formula-cn-ch02-02",
+  "subject_id": "cn",
+  "chapter_id": "cn-ch02",
+  "lesson_id": "lesson-cn-ch02",
+  "name": "Hiệu suất mã khối nB/mB",
+  "latex": "\\eta=\\frac nm",
+  "conditions": "Tỉ lệ bit dữ liệu trên bit truyền",
+  "variables": [
+   "n: số bit dữ liệu",
+   "m: số bit mã"
+  ],
+  "example": "4B/5B có hiệu suất 80%",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "cn-lec-ch02",
+    "pages": [
+     33
+    ]
+   }
+  ],
+  "tags": [
+   "cn",
+   "cn-ch02"
+  ]
+ },
+ {
+  "id": "formula-cn-ch03-01",
+  "subject_id": "cn",
+  "chapter_id": "cn-ch03",
+  "lesson_id": "lesson-cn-ch03",
+  "name": "Tính CRC",
+  "latex": "R=(F\\cdot2^k)\\bmod P,\\quad T=F\\cdot2^k+R",
+  "conditions": "Phép chia modulo 2 (XOR không nhớ); k là bậc đa thức sinh",
+  "variables": [
+   "F: dữ liệu",
+   "P: chuỗi ứng với đa thức sinh",
+   "T: chuỗi truyền"
+  ],
+  "example": "F = 1010010001, G = x^4+x+1 cho R = 0101",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "cn-lec-ch03",
+    "pages": [
+     15,
+     16
+    ]
+   }
+  ],
+  "tags": [
+   "cn",
+   "cn-ch03"
+  ]
+ },
+ {
+  "id": "formula-cn-ch03-02",
+  "subject_id": "cn",
+  "chapter_id": "cn-ch03",
+  "lesson_id": "lesson-cn-ch03",
+  "name": "Hiệu suất tối đa của ALOHA",
+  "latex": "\\eta_{pure}=\\frac1{2e}\\approx18{,}4\\%,\\quad\\eta_{slotted}=\\frac1e\\approx36{,}8\\%",
+  "conditions": "Nhiều nút, tải tối ưu",
+  "variables": [
+   "e: cơ số logarit tự nhiên"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "cn-lec-ch03",
+    "pages": [
+     29,
+     30
+    ]
+   }
+  ],
+  "tags": [
+   "cn",
+   "cn-ch03"
+  ]
+ },
+ {
+  "id": "formula-cn-ch03-03",
+  "subject_id": "cn",
+  "chapter_id": "cn-ch03",
+  "lesson_id": "lesson-cn-ch03",
+  "name": "Kích thước khung tối thiểu của CSMA/CD",
+  "latex": "L_{min}=2\\cdot d_{prop}\\cdot R",
+  "conditions": "Điều kiện để phát hiện được đụng độ khi còn đang truyền; suy ra từ nguyên lý vừa truyền vừa nghe, slide không ghi công thức",
+  "variables": [
+   "d_prop: trễ lan truyền giữa hai nút xa nhất",
+   "R: băng thông"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "cn-lec-ch03",
+    "pages": [
+     31,
+     33
+    ]
+   }
+  ],
+  "tags": [
+   "cn",
+   "cn-ch03"
+  ]
+ },
+ {
+  "id": "formula-cn-ch04-01",
+  "subject_id": "cn",
+  "chapter_id": "cn-ch04",
+  "lesson_id": "lesson-cn-ch04",
+  "name": "Số địa chỉ máy trạm của mạng /n",
+  "latex": "N=2^{32-n}-2",
+  "conditions": "IPv4; trừ địa chỉ mạng và địa chỉ quảng bá",
+  "variables": [
+   "n: số bit phần mạng"
+  ],
+  "example": "/27 có 30 địa chỉ",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "cn-lec-ch04",
+    "pages": [
+     21
+    ]
+   }
+  ],
+  "tags": [
+   "cn",
+   "cn-ch04"
+  ]
+ },
+ {
+  "id": "formula-cn-ch04-02",
+  "subject_id": "cn",
+  "chapter_id": "cn-ch04",
+  "lesson_id": "lesson-cn-ch04",
+  "name": "Chia mạng con",
+  "latex": "2^k\\ge S,\\quad n'=n+k",
+  "conditions": "Chia mạng /n thành S mạng con bằng nhau",
+  "variables": [
+   "k: số bit mượn",
+   "n': mặt nạ mới"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "cn-lec-ch04",
+    "pages": [
+     27
+    ]
+   }
+  ],
+  "tags": [
+   "cn",
+   "cn-ch04"
+  ]
+ },
+ {
+  "id": "formula-cn-ch04-03",
+  "subject_id": "cn",
+  "chapter_id": "cn-ch04",
+  "lesson_id": "lesson-cn-ch04",
+  "name": "Kích thước header IPv4",
+  "latex": "L_{header}=4\\cdot HLEN\\ \\text{byte}",
+  "conditions": "HLEN từ 5 đến 15, tức 20–60 byte",
+  "variables": [
+   "HLEN: giá trị trường Header length"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "cn-lec-ch04",
+    "pages": [
+     32
+    ]
+   }
+  ],
+  "tags": [
+   "cn",
+   "cn-ch04"
+  ]
+ },
+ {
+  "id": "formula-cn-ch04-04",
+  "subject_id": "cn",
+  "chapter_id": "cn-ch04",
+  "lesson_id": "lesson-cn-ch04",
+  "name": "Dữ liệu tối đa mỗi mảnh",
+  "latex": "D=8\\left\\lfloor\\frac{MTU-20}8\\right\\rfloor,\\quad \\text{offset}_i=\\frac{(i-1)D}8",
+  "conditions": "Header 20 byte không có tùy chọn; mảnh cuối mang phần còn lại",
+  "variables": [
+   "D: số byte dữ liệu",
+   "i: thứ tự mảnh từ 1"
+  ],
+  "example": "MTU 1500 cho D = 1480",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "cn-lec-ch04",
+    "pages": [
+     38,
+     39
+    ]
+   }
+  ],
+  "tags": [
+   "cn",
+   "cn-ch04"
+  ]
+ },
+ {
+  "id": "formula-cn-ch04-05",
+  "subject_id": "cn",
+  "chapter_id": "cn-ch04",
+  "lesson_id": "lesson-cn-ch04",
+  "name": "Phương trình Bellman–Ford",
+  "latex": "d_x(y)=\\min_v\\{c(x,v)+d_v(y)\\}",
+  "conditions": "v chạy qua mọi hàng xóm của x",
+  "variables": [
+   "c(x,v): chi phí tới hàng xóm",
+   "d_v(y): khoảng cách từ v tới y"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "cn-lec-ch04",
+    "pages": [
+     93
+    ]
+   }
+  ],
+  "tags": [
+   "cn",
+   "cn-ch04"
+  ]
+ },
+ {
+  "id": "formula-cn-ch04-06",
+  "subject_id": "cn",
+  "chapter_id": "cn-ch04",
+  "lesson_id": "lesson-cn-ch04",
+  "name": "Cập nhật trong Dijkstra",
+  "latex": "d[v]=\\min(d[v],\\ d[u]+c(u,v))",
+  "conditions": "Chi phí không âm; u vừa được đưa vào tập đã xét",
+  "variables": [
+   "d[v]: chi phí hiện thời từ nguồn tới v"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "cn-lec-ch04",
+    "pages": [
+     107
+    ]
+   }
+  ],
+  "tags": [
+   "cn",
+   "cn-ch04"
+  ]
+ },
+ {
+  "id": "formula-cn-ch04-07",
+  "subject_id": "cn",
+  "chapter_id": "cn-ch04",
+  "lesson_id": "lesson-cn-ch04",
+  "name": "Chi phí mặc định OSPF",
+  "latex": "cost=\\frac{100\\ \\text{Mbps}}{\\text{băng thông cổng}}",
+  "conditions": "Làm tròn, giá trị nhỏ nhất là 1; quản trị viên có thể đặt lại",
+  "variables": [],
+  "example": "Ethernet 10 Mbps có chi phí 10",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "cn-lec-ch04",
+    "pages": [
+     112,
+     113
+    ]
+   }
+  ],
+  "tags": [
+   "cn",
+   "cn-ch04"
+  ]
+ },
+ {
+  "id": "formula-cn-ch05-01",
+  "subject_id": "cn",
+  "chapter_id": "cn-ch05",
+  "lesson_id": "lesson-cn-ch05",
+  "name": "Hiệu năng stop-and-wait",
+  "latex": "U=\\frac{L/R}{RTT+L/R}",
+  "conditions": "Không lỗi, bỏ qua thời gian truyền ACK",
+  "variables": [
+   "L: kích thước gói [bit]",
+   "R: băng thông"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "cn-lec-ch05",
+    "pages": [
+     27
+    ]
+   }
+  ],
+  "tags": [
+   "cn",
+   "cn-ch05"
+  ]
+ },
+ {
+  "id": "formula-cn-ch05-02",
+  "subject_id": "cn",
+  "chapter_id": "cn-ch05",
+  "lesson_id": "lesson-cn-ch05",
+  "name": "Hiệu năng pipeline",
+  "latex": "U=\\frac{n\\cdot L/R}{RTT+L/R}",
+  "conditions": "n gói gửi liên tục, giá trị không vượt quá 1",
+  "variables": [
+   "n: số gói trong cửa sổ"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "cn-lec-ch05",
+    "pages": [
+     29
+    ]
+   }
+  ],
+  "tags": [
+   "cn",
+   "cn-ch05"
+  ]
+ },
+ {
+  "id": "formula-cn-ch05-03",
+  "subject_id": "cn",
+  "chapter_id": "cn-ch05",
+  "lesson_id": "lesson-cn-ch05",
+  "name": "Số báo nhận TCP",
+  "latex": "Ack\\#=Seq\\#+\\text{số byte dữ liệu}",
+  "conditions": "Segment nhận đúng thứ tự; SYN/FIN tính như 1 byte",
+  "variables": [
+   "Seq#: số hiệu byte đầu tiên"
+  ],
+  "example": "Seq = 92, 8 byte cho Ack = 100",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "cn-lec-ch05",
+    "pages": [
+     42
+    ]
+   }
+  ],
+  "tags": [
+   "cn",
+   "cn-ch05"
+  ]
+ },
+ {
+  "id": "formula-cn-ch05-04",
+  "subject_id": "cn",
+  "chapter_id": "cn-ch05",
+  "lesson_id": "lesson-cn-ch05",
+  "name": "Lượng dữ liệu gửi tối đa",
+  "latex": "W=\\min(Rwnd,Cwnd)",
+  "conditions": "Tổng dữ liệu đã gửi mà chưa được báo nhận",
+  "variables": [
+   "Rwnd: cửa sổ nhận",
+   "Cwnd: cửa sổ tắc nghẽn"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "cn-lec-ch05",
+    "pages": [
+     63
+    ]
+   }
+  ],
+  "tags": [
+   "cn",
+   "cn-ch05"
+  ]
+ },
+ {
+  "id": "formula-cn-ch05-05",
+  "subject_id": "cn",
+  "chapter_id": "cn-ch05",
+  "lesson_id": "lesson-cn-ch05",
+  "name": "Cửa sổ nhận",
+  "latex": "Rwnd=RcvBuffer-(LastByteRcvd-LastByteRead)",
+  "conditions": "Tính ở bên nhận",
+  "variables": [
+   "RcvBuffer: kích thước bộ đệm nhận"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "cn-lec-ch05",
+    "pages": [
+     64
+    ]
+   }
+  ],
+  "tags": [
+   "cn",
+   "cn-ch05"
+  ]
+ },
+ {
+  "id": "formula-cn-ch05-06",
+  "subject_id": "cn",
+  "chapter_id": "cn-ch05",
+  "lesson_id": "lesson-cn-ch05",
+  "name": "Ước lượng RTT",
+  "latex": "EstRTT_i=\\alpha\\,EstRTT_{i-1}+(1-\\alpha)\\,SampleRTT_{i-1}",
+  "conditions": "0 < α < 1, Jacobson đề nghị α = 0,875",
+  "variables": [
+   "SampleRTT: RTT đo được"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "cn-lec-ch05",
+    "pages": [
+     56
+    ]
+   }
+  ],
+  "tags": [
+   "cn",
+   "cn-ch05"
+  ]
+ },
+ {
+  "id": "formula-cn-ch05-07",
+  "subject_id": "cn",
+  "chapter_id": "cn-ch05",
+  "lesson_id": "lesson-cn-ch05",
+  "name": "Độ lệch và timeout",
+  "latex": "DevRTT_i=(1-\\beta)DevRTT_{i-1}+\\beta|SampleRTT_{i-1}-EstRTT_{i-1}|,\\quad Timeout_i=EstRTT_i+4\\,DevRTT_i",
+  "conditions": "β = 0,25",
+  "variables": [
+   "DevRTT: độ lệch RTT"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "cn-lec-ch05",
+    "pages": [
+     57
+    ]
+   }
+  ],
+  "tags": [
+   "cn",
+   "cn-ch05"
+  ]
+ },
+ {
+  "id": "formula-cn-ch05-08",
+  "subject_id": "cn",
+  "chapter_id": "cn-ch05",
+  "lesson_id": "lesson-cn-ch05",
+  "name": "Phản ứng khi tắc nghẽn",
+  "latex": "ssthresh=\\frac{Cwnd}2;\\quad Cwnd=\\begin{cases}1\\ MSS&\\text{timeout}\\\\ssthresh&\\text{3 ACK trùng}\\end{cases}",
+  "conditions": "Dùng Cwnd tại thời điểm xảy ra sự kiện",
+  "variables": [
+   "MSS: kích thước segment tối đa"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "cn-lec-ch05",
+    "pages": [
+     69
+    ]
+   }
+  ],
+  "tags": [
+   "cn",
+   "cn-ch05"
+  ]
+ },
+ {
+  "id": "formula-cn-ch06-01",
+  "subject_id": "cn",
+  "chapter_id": "cn-ch06",
+  "lesson_id": "lesson-cn-ch06",
+  "name": "Thời gian tải trang HTTP/1.0",
+  "latex": "T=(n+1)\\left(2RTT+\\frac LR\\right)",
+  "conditions": "Tải tuần tự, trang có n đối tượng cùng kích thước L, bỏ qua thời gian xử lý; suy ra từ sơ đồ, slide không ghi công thức",
+  "variables": [
+   "n: số đối tượng nhúng",
+   "L: kích thước đối tượng",
+   "R: băng thông"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "cn-lec-ch06",
+    "pages": [
+     46
+    ]
+   }
+  ],
+  "tags": [
+   "cn",
+   "cn-ch06"
+  ]
+ },
+ {
+  "id": "formula-cn-ch06-02",
+  "subject_id": "cn",
+  "chapter_id": "cn-ch06",
+  "lesson_id": "lesson-cn-ch06",
+  "name": "Thời gian tải trang HTTP/1.1 không pipeline",
+  "latex": "T=RTT+(n+1)\\left(RTT+\\frac LR\\right)",
+  "conditions": "Một liên kết TCP, cùng giả thiết trên; suy ra từ sơ đồ, slide không ghi công thức",
+  "variables": [
+   "RTT đầu: bắt tay TCP"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "cn-lec-ch06",
+    "pages": [
+     47
+    ]
+   }
+  ],
+  "tags": [
+   "cn",
+   "cn-ch06"
+  ]
+ },
+ {
+  "id": "formula-is-ch01-01",
+  "subject_id": "is",
+  "chapter_id": "is-ch01",
+  "lesson_id": "lesson-is-ch01",
+  "name": "Tỉ lệ cảnh báo sai và bỏ sót",
+  "latex": "FPR=\\frac{FP}{FP+TN},\\quad FNR=\\frac{FN}{FN+TP}",
+  "conditions": "Slide chỉ nêu định nghĩa bằng lời; công thức là dạng chuẩn do Claude viết",
+  "variables": [
+   "FP: báo sai",
+   "FN: bỏ sót",
+   "TP: phát hiện đúng",
+   "TN: bình thường, không báo"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "is-lec-b01",
+    "pages": [
+     21
+    ]
+   }
+  ],
+  "tags": [
+   "is",
+   "is-ch01"
+  ]
+ },
+ {
+  "id": "formula-is-ch02-01",
+  "subject_id": "is",
+  "chapter_id": "is-ch02",
+  "lesson_id": "lesson-is-ch02",
+  "name": "Mã dịch vòng",
+  "latex": "c=(m+k)\\bmod26,\\quad m=(c-k)\\bmod26",
+  "conditions": "1 ≤ k ≤ 25, ký tự đánh số 0–25",
+  "variables": [
+   "m: ký tự rõ",
+   "c: ký tự mã",
+   "k: khóa"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "is-lec-b02",
+    "pages": [
+     28
+    ]
+   }
+  ],
+  "tags": [
+   "is",
+   "is-ch02"
+  ]
+ },
+ {
+  "id": "formula-is-ch02-02",
+  "subject_id": "is",
+  "chapter_id": "is-ch02",
+  "lesson_id": "lesson-is-ch02",
+  "name": "Điều kiện hệ mật hoàn hảo",
+  "latex": "\\Pr(M=m\\mid C=c)=\\Pr(M=m)",
+  "conditions": "Với mọi m và mọi c có Pr(C = c) > 0",
+  "variables": [
+   "M: bản rõ",
+   "C: bản mã"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "is-lec-b02",
+    "pages": [
+     15
+    ]
+   }
+  ],
+  "tags": [
+   "is",
+   "is-ch02"
+  ]
+ },
+ {
+  "id": "formula-is-ch02-03",
+  "subject_id": "is",
+  "chapter_id": "is-ch02",
+  "lesson_id": "lesson-is-ch02",
+  "name": "Khoảng cách unicity",
+  "latex": "u=\\frac{l_K\\log_2N}{\\log_2N-H(m)}",
+  "conditions": "Khóa và bản mã ngẫu nhiên, chung bảng chữ cái N ký tự",
+  "variables": [
+   "l_K: độ dài khóa",
+   "H(m): entropy mỗi ký tự bản rõ"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "is-lec-b02",
+    "pages": [
+     19
+    ]
+   }
+  ],
+  "tags": [
+   "is",
+   "is-ch02"
+  ]
+ },
+ {
+  "id": "formula-is-ch02-04",
+  "subject_id": "is",
+  "chapter_id": "is-ch02",
+  "lesson_id": "lesson-is-ch02",
+  "name": "Entropy của ký tự bản rõ",
+  "latex": "H(m)=-\\sum_ip(m_i)\\log_2p(m_i)",
+  "conditions": "Biết phân bố xác suất của các ký tự",
+  "variables": [
+   "p(m_i): xác suất ký tự m_i"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "is-lec-b02",
+    "pages": [
+     19
+    ]
+   }
+  ],
+  "tags": [
+   "is",
+   "is-ch02"
+  ]
+ },
+ {
+  "id": "formula-is-ch02-05",
+  "subject_id": "is",
+  "chapter_id": "is-ch02",
+  "lesson_id": "lesson-is-ch02",
+  "name": "Dùng lại khóa OTP",
+  "latex": "c_1\\oplus c_2=m_1\\oplus m_2",
+  "conditions": "Hai bản tin mã cùng khóa k",
+  "variables": [
+   "c_i = m_i ⊕ k"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "is-lec-b02",
+    "pages": [
+     35
+    ]
+   }
+  ],
+  "tags": [
+   "is",
+   "is-ch02"
+  ]
+ },
+ {
+  "id": "formula-is-ch02-06",
+  "subject_id": "is",
+  "chapter_id": "is-ch02",
+  "lesson_id": "lesson-is-ch02",
+  "name": "Mã hóa và giải mã CBC",
+  "latex": "c_i=E(k,m_i\\oplus c_{i-1}),\\quad m_i=D(k,c_i)\\oplus c_{i-1}",
+  "conditions": "c_0 = IV ngẫu nhiên, bản tin đã padding",
+  "variables": [
+   "i: số thứ tự khối"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "is-lec-b02",
+    "pages": [
+     42,
+     43
+    ]
+   }
+  ],
+  "tags": [
+   "is",
+   "is-ch02"
+  ]
+ },
+ {
+  "id": "formula-is-ch02-07",
+  "subject_id": "is",
+  "chapter_id": "is-ch02",
+  "lesson_id": "lesson-is-ch02",
+  "name": "Mã hóa CTR",
+  "latex": "c_i=m_i\\oplus E(k,IV+i)",
+  "conditions": "IV không lặp lại với cùng khóa",
+  "variables": [
+   "IV: nonce ghép bộ đếm"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "is-lec-b02",
+    "pages": [
+     44
+    ]
+   }
+  ],
+  "tags": [
+   "is",
+   "is-ch02"
+  ]
+ },
+ {
+  "id": "formula-is-ch02-08",
+  "subject_id": "is",
+  "chapter_id": "is-ch02",
+  "lesson_id": "lesson-is-ch02",
+  "name": "Giới hạn an toàn CBC",
+  "latex": "\\frac{q^2L^2}{X}\\le2^{-80}",
+  "conditions": "Chống CPA, IV ngẫu nhiên",
+  "variables": [
+   "q: số bản tin cùng khóa",
+   "L: số khối dài nhất",
+   "X = 2^n với n là số bit của khối"
+  ],
+  "example": "AES: qL ≤ 2^24 khối, tức 256 MB",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "is-lec-b02",
+    "pages": [
+     45
+    ]
+   }
+  ],
+  "tags": [
+   "is",
+   "is-ch02"
+  ]
+ },
+ {
+  "id": "formula-is-ch02-09",
+  "subject_id": "is",
+  "chapter_id": "is-ch02",
+  "lesson_id": "lesson-is-ch02",
+  "name": "Số khóa của hệ khóa đối xứng",
+  "latex": "\\frac{n(n-1)}2",
+  "conditions": "Mỗi cặp trong n bên có một khóa riêng",
+  "variables": [
+   "n: số bên"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "is-lec-b02",
+    "pages": [
+     52
+    ]
+   }
+  ],
+  "tags": [
+   "is",
+   "is-ch02"
+  ]
+ },
+ {
+  "id": "formula-is-ch02-10",
+  "subject_id": "is",
+  "chapter_id": "is-ch02",
+  "lesson_id": "lesson-is-ch02",
+  "name": "Tham số khóa RSA",
+  "latex": "n=pq,\\quad\\Phi(n)=(p-1)(q-1),\\quad ed\\equiv1\\pmod{\\Phi(n)}",
+  "conditions": "p, q nguyên tố ngẫu nhiên; UCLN(e, Φ(n)) = 1",
+  "variables": [
+   "e: số mũ công khai",
+   "d: số mũ riêng"
+  ],
+  "example": "p = 5, q = 11, e = 7 cho d = 23",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "is-lec-b02",
+    "pages": [
+     54
+    ]
+   }
+  ],
+  "tags": [
+   "is",
+   "is-ch02"
+  ]
+ },
+ {
+  "id": "formula-is-ch02-11",
+  "subject_id": "is",
+  "chapter_id": "is-ch02",
+  "lesson_id": "lesson-is-ch02",
+  "name": "Mã hóa và giải mã RSA",
+  "latex": "c=m^e\\bmod n,\\quad m=c^d\\bmod n",
+  "conditions": "m < n",
+  "variables": [
+   "(e, n): khóa công khai người nhận",
+   "(d, n): khóa riêng"
+  ],
+  "example": "6^7 mod 55 = 41",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "is-lec-b02",
+    "pages": [
+     54,
+     55
+    ]
+   }
+  ],
+  "tags": [
+   "is",
+   "is-ch02"
+  ]
+ },
+ {
+  "id": "formula-is-ch03-01",
+  "subject_id": "is",
+  "chapter_id": "is-ch03",
+  "lesson_id": "lesson-is-ch03",
+  "name": "Xác minh MAC",
+  "latex": "V(k,m,t)=\\text{true}\\iff S(k,m)=t",
+  "conditions": "Hai bên cùng khóa k",
+  "variables": [
+   "S: hàm sinh mã",
+   "t: tag"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "is-lec-b03",
+    "pages": [
+     10
+    ]
+   }
+  ],
+  "tags": [
+   "is",
+   "is-ch03"
+  ]
+ },
+ {
+  "id": "formula-is-ch03-02",
+  "subject_id": "is",
+  "chapter_id": "is-ch03",
+  "lesson_id": "lesson-is-ch03",
+  "name": "Chống phát lại",
+  "latex": "t=S(k,m\\,\\|\\,nonce)\\ \\text{hoặc}\\ S(k,m\\,\\|\\,timestamp)",
+  "conditions": "Bên nhận phải kiểm tra nonce chưa dùng hoặc thời gian còn hiệu lực",
+  "variables": [],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "is-lec-b03",
+    "pages": [
+     25
+    ]
+   }
+  ],
+  "tags": [
+   "is",
+   "is-ch03"
+  ]
+ },
+ {
+  "id": "formula-is-ch03-03",
+  "subject_id": "is",
+  "chapter_id": "is-ch03",
+  "lesson_id": "lesson-is-ch03",
+  "name": "Giới hạn an toàn CBC-MAC",
+  "latex": "P\\le\\frac{2q^2}{X}",
+  "conditions": "Cùng khóa cho q bản tin",
+  "variables": [
+   "q: số bản tin",
+   "X: số giá trị có thể của tag"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "is-lec-b03",
+    "pages": [
+     24
+    ]
+   }
+  ],
+  "tags": [
+   "is",
+   "is-ch03"
+  ]
+ },
+ {
+  "id": "formula-is-ch03-04",
+  "subject_id": "is",
+  "chapter_id": "is-ch03",
+  "lesson_id": "lesson-is-ch03",
+  "name": "HMAC",
+  "latex": "H\\big((k\\oplus opad)\\,\\|\\,H((k\\oplus ipad)\\,\\|\\,m)\\big)",
+  "conditions": "H là hàm băm mật mã",
+  "variables": [
+   "ipad, opad: hằng số cố định"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "is-lec-b03",
+    "pages": [
+     53,
+     54
+    ]
+   }
+  ],
+  "tags": [
+   "is",
+   "is-ch03"
+  ]
+ },
+ {
+  "id": "formula-is-ch03-05",
+  "subject_id": "is",
+  "chapter_id": "is-ch03",
+  "lesson_id": "lesson-is-ch03",
+  "name": "Nghịch lý ngày sinh",
+  "latex": "P=1-\\frac{365\\cdot364\\cdots(365-n+1)}{365^n}",
+  "conditions": "Ngày sinh phân bố đều, độc lập",
+  "variables": [
+   "n: số người"
+  ],
+  "example": "n = 23 cho P > 0,5",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "is-lec-b03",
+    "pages": [
+     57
+    ]
+   }
+  ],
+  "tags": [
+   "is",
+   "is-ch03"
+  ]
+ },
+ {
+  "id": "formula-is-ch03-06",
+  "subject_id": "is",
+  "chapter_id": "is-ch03",
+  "lesson_id": "lesson-is-ch03",
+  "name": "Số bản tin để tìm đụng độ",
+  "latex": "2^{n/2}",
+  "conditions": "Xác suất thành công khoảng 0,5",
+  "variables": [
+   "n: số bit của mã băm"
+  ],
+  "example": "128 bit cần khoảng 2^64",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "is-lec-b03",
+    "pages": [
+     59
+    ]
+   }
+  ],
+  "tags": [
+   "is",
+   "is-ch03"
+  ]
+ },
+ {
+  "id": "formula-is-ch03-07",
+  "subject_id": "is",
+  "chapter_id": "is-ch03",
+  "lesson_id": "lesson-is-ch03",
+  "name": "Chữ ký RSA",
+  "latex": "sig=H(m)^d\\bmod n,\\quad H(m)\\stackrel?=sig^e\\bmod n",
+  "conditions": "(d, n) của người ký; (e, n) dùng để thẩm tra",
+  "variables": [
+   "H: hàm băm"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "is-lec-b03",
+    "pages": [
+     71
+    ]
+   }
+  ],
+  "tags": [
+   "is",
+   "is-ch03"
+  ]
+ },
+ {
+  "id": "formula-is-ch03-08",
+  "subject_id": "is",
+  "chapter_id": "is-ch03",
+  "lesson_id": "lesson-is-ch03",
+  "name": "Chữ ký mù RSA",
+  "latex": "m'=H(x)\\,r^e\\bmod n,\\quad s'=(m')^d\\bmod n,\\quad s=s'\\,r^{-1}\\bmod n",
+  "conditions": "r ngẫu nhiên, nguyên tố cùng nhau với n",
+  "variables": [
+   "x: văn bản",
+   "s: chữ ký thật"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "is-lec-b03",
+    "pages": [
+     76
+    ]
+   }
+  ],
+  "tags": [
+   "is",
+   "is-ch03"
+  ]
+ },
+ {
+  "id": "formula-is-ch04-01",
+  "subject_id": "is",
+  "chapter_id": "is-ch04",
+  "lesson_id": "lesson-is-ch04",
+  "name": "Khóa công khai Diffie–Hellman",
+  "latex": "Y_A=g^{X_A}\\bmod p,\\quad Y_B=g^{X_B}\\bmod p",
+  "conditions": "p nguyên tố; g là căn nguyên thủy của p; X < p giữ bí mật",
+  "variables": [
+   "X: khóa riêng",
+   "Y: khóa công khai"
+  ],
+  "example": "7^5 mod 71 = 51",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "is-lec-b04",
+    "pages": [
+     19
+    ]
+   }
+  ],
+  "tags": [
+   "is",
+   "is-ch04"
+  ]
+ },
+ {
+  "id": "formula-is-ch04-02",
+  "subject_id": "is",
+  "chapter_id": "is-ch04",
+  "lesson_id": "lesson-is-ch04",
+  "name": "Khóa chung Diffie–Hellman",
+  "latex": "k_S=Y_B^{X_A}=Y_A^{X_B}=g^{X_AX_B}\\bmod p",
+  "conditions": "Kênh đã được xác thực, nếu không sẽ bị man-in-the-middle",
+  "variables": [
+   "k_S: khóa phiên"
+  ],
+  "example": "4^5 mod 71 = 30",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "is-lec-b04",
+    "pages": [
+     19,
+     20
+    ]
+   }
+  ],
+  "tags": [
+   "is",
+   "is-ch04"
+  ]
+ },
+ {
+  "id": "formula-is-ch04-03",
+  "subject_id": "is",
+  "chapter_id": "is-ch04",
+  "lesson_id": "lesson-is-ch04",
+  "name": "Chứng thư số",
+  "latex": "Cert_A=E(k_{RCA},\\,ID_A\\,\\|\\,k_{UA}\\,\\|\\,Time_A)",
+  "conditions": "Bên kiểm tra có khóa công khai của CA một cách tin cậy",
+  "variables": [
+   "k_RCA: khóa cá nhân của CA",
+   "k_UA: khóa công khai của A",
+   "Time: thời hạn"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "is-lec-b04",
+    "pages": [
+     40,
+     41
+    ]
+   }
+  ],
+  "tags": [
+   "is",
+   "is-ch04"
+  ]
+ },
+ {
+  "id": "formula-is-ch05-01",
+  "subject_id": "is",
+  "chapter_id": "is-ch05",
+  "lesson_id": "lesson-is-ch05",
+  "name": "Xác suất dò mật khẩu thành công",
+  "latex": "P\\ge\\frac{T\\times G}{N}",
+  "conditions": "Dò trực tuyến, mật khẩu chọn trong N khả năng",
+  "variables": [
+   "T: thời gian dò",
+   "G: số lần thử mỗi đơn vị thời gian",
+   "N: số mật khẩu có thể có"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "is-lec-b05",
+    "pages": [
+     6
+    ]
+   }
+  ],
+  "tags": [
+   "is",
+   "is-ch05"
+  ]
+ },
+ {
+  "id": "formula-is-ch05-02",
+  "subject_id": "is",
+  "chapter_id": "is-ch05",
+  "lesson_id": "lesson-is-ch05",
+  "name": "Lưu mật khẩu có salt",
+  "latex": "[salt,\\ Hash(password\\,\\|\\,salt)]",
+  "conditions": "Salt ngẫu nhiên, riêng cho mỗi tài khoản",
+  "variables": [],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "is-lec-b05",
+    "pages": [
+     8
+    ]
+   }
+  ],
+  "tags": [
+   "is",
+   "is-ch05"
+  ]
+ },
+ {
+  "id": "formula-is-ch05-03",
+  "subject_id": "is",
+  "chapter_id": "is-ch05",
+  "lesson_id": "lesson-is-ch05",
+  "name": "Trả lời thách đố CHAP",
+  "latex": "Hash(ID\\,\\|\\,Hash(password)\\,\\|\\,challenge)",
+  "conditions": "Challenge ngẫu nhiên, mới cho mỗi lần",
+  "variables": [
+   "Hash: MD5"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "is-lec-b05",
+    "pages": [
+     13
+    ]
+   }
+  ],
+  "tags": [
+   "is",
+   "is-ch05"
+  ]
+ },
+ {
+  "id": "formula-is-ch05-04",
+  "subject_id": "is",
+  "chapter_id": "is-ch05",
+  "lesson_id": "lesson-is-ch05",
+  "name": "Kiểm tra Feige–Fiat–Shamir",
+  "latex": "y^2\\equiv x\\,v^b\\pmod n",
+  "conditions": "v = s² mod n; x = r² mod n; y = r·s^b mod n",
+  "variables": [
+   "s: bí mật",
+   "r: ngẫu nhiên mỗi vòng",
+   "b: bit thử thách"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "is-lec-b05",
+    "pages": [
+     17
+    ]
+   }
+  ],
+  "tags": [
+   "is",
+   "is-ch05"
+  ]
+ },
+ {
+  "id": "formula-is-ch05-05",
+  "subject_id": "is",
+  "chapter_id": "is-ch05",
+  "lesson_id": "lesson-is-ch05",
+  "name": "Xác suất giả mạo sau n vòng ZKP",
+  "latex": "2^{-n}",
+  "conditions": "Mỗi vòng bit b chọn ngẫu nhiên độc lập",
+  "variables": [
+   "n: số vòng"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "is-lec-b05",
+    "pages": [
+     18
+    ]
+   }
+  ],
+  "tags": [
+   "is",
+   "is-ch05"
+  ]
+ },
+ {
+  "id": "formula-is-ch05-06",
+  "subject_id": "is",
+  "chapter_id": "is-ch05",
+  "lesson_id": "lesson-is-ch05",
+  "name": "Xác minh S/Key",
+  "latex": "Hash(H_{i-1})=H_i",
+  "conditions": "Server đang lưu H_i, client gửi H_{i−1}",
+  "variables": [
+   "H_i: băm i lần giá trị bí mật W"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "is-lec-b05",
+    "pages": [
+     21,
+     22
+    ]
+   }
+  ],
+  "tags": [
+   "is",
+   "is-ch05"
+  ]
+ },
+ {
+  "id": "formula-is-ch05-07",
+  "subject_id": "is",
+  "chapter_id": "is-ch05",
+  "lesson_id": "lesson-is-ch05",
+  "name": "Mã HOTP",
+  "latex": "HOTP=DT(HMAC(K,C))\\bmod10^k",
+  "conditions": "K đã chia sẻ trước, C đồng bộ",
+  "variables": [
+   "DT: trích 4 byte",
+   "k: số chữ số"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "is-lec-b05",
+    "pages": [
+     22,
+     23
+    ]
+   }
+  ],
+  "tags": [
+   "is",
+   "is-ch05"
+  ]
+ },
+ {
+  "id": "formula-is-ch05-08",
+  "subject_id": "is",
+  "chapter_id": "is-ch05",
+  "lesson_id": "lesson-is-ch05",
+  "name": "Bộ đếm TOTP",
+  "latex": "C=\\left\\lfloor\\frac{UnixTime-T_0}{X}\\right\\rfloor",
+  "conditions": "Đồng hồ hai bên lệch trong khoảng cho phép",
+  "variables": [
+   "T_0: mốc thời gian",
+   "X: bước thời gian"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "is-lec-b05",
+    "pages": [
+     24
+    ]
+   }
+  ],
+  "tags": [
+   "is",
+   "is-ch05"
+  ]
+ },
+ {
+  "id": "formula-is-ch06-01",
+  "subject_id": "is",
+  "chapter_id": "is-ch06",
+  "lesson_id": "lesson-is-ch06",
+  "name": "Điều kiện đọc, ghi Bell–LaPadula",
+  "latex": "\\text{đọc}: L(s)\\ge L(o);\\quad\\text{ghi}: L(s)\\le L(o)",
+  "conditions": "Mô hình bí mật nhiều mức",
+  "variables": [
+   "L: mức bí mật",
+   "s: chủ thể",
+   "o: đối tượng"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "is-lec-b06",
+    "pages": [
+     10
+    ]
+   }
+  ],
+  "tags": [
+   "is",
+   "is-ch06"
+  ]
+ },
+ {
+  "id": "formula-is-ch06-02",
+  "subject_id": "is",
+  "chapter_id": "is-ch06",
+  "lesson_id": "lesson-is-ch06",
+  "name": "Điều kiện đọc, ghi Biba",
+  "latex": "\\text{đọc}: I(s)\\le I(o);\\quad\\text{ghi}: I(s)\\ge I(o)",
+  "conditions": "Mô hình toàn vẹn nhiều mức",
+  "variables": [
+   "I: mức toàn vẹn"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "is-lec-b06",
+    "pages": [
+     11
+    ]
+   }
+  ],
+  "tags": [
+   "is",
+   "is-ch06"
+  ]
+ },
+ {
+  "id": "formula-is-ch06-03",
+  "subject_id": "is",
+  "chapter_id": "is-ch06",
+  "lesson_id": "lesson-is-ch06",
+  "name": "Quyền Unix dạng số",
+  "latex": "4r+2w+x",
+  "conditions": "Tính riêng cho chủ sở hữu, nhóm và người khác",
+  "variables": [
+   "r, w, x: bằng 1 nếu có quyền"
+  ],
+  "example": "rw-r----- là 640",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "is-lec-b06",
+    "pages": [
+     17
+    ]
+   }
+  ],
+  "tags": [
+   "is",
+   "is-ch06"
+  ]
+ },
+ {
+  "id": "formula-is-ch07-01",
+  "subject_id": "is",
+  "chapter_id": "is-ch07",
+  "lesson_id": "lesson-is-ch07",
+  "name": "Khoảng cách tới địa chỉ trả về",
+  "latex": "\\Delta=S_{buf}+4",
+  "conditions": "x86 32 bit, bộ đệm nằm sát SFP, không có canary hay byte căn lề",
+  "variables": [
+   "S_buf: kích thước bộ đệm",
+   "4: kích thước SFP"
+  ],
+  "example": "name[20] cần 24 byte",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "is-lec-b07",
+    "pages": [
+     23,
+     25
+    ]
+   }
+  ],
+  "tags": [
+   "is",
+   "is-ch07"
+  ]
+ },
+ {
+  "id": "formula-is-ch07-02",
+  "subject_id": "is",
+  "chapter_id": "is-ch07",
+  "lesson_id": "lesson-is-ch07",
+  "name": "Điều kiện an toàn không gian",
+  "latex": "b\\le p\\le e-s",
+  "conditions": "Mọi thao tác đọc, ghi qua con trỏ",
+  "variables": [
+   "b, e: đầu và cuối vùng nhớ",
+   "p: con trỏ",
+   "s: số byte truy cập"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "is-lec-b07",
+    "pages": [
+     49
+    ]
+   }
+  ],
+  "tags": [
+   "is",
+   "is-ch07"
+  ]
+ },
+ {
+  "id": "formula-is-ch07-03",
+  "subject_id": "is",
+  "chapter_id": "is-ch07",
+  "lesson_id": "lesson-is-ch07",
+  "name": "Số bit phải đoán khi có ASLR",
+  "latex": "n-12",
+  "conditions": "Trang 4 KB nên 12 bit cuối không đổi",
+  "variables": [
+   "n: số bit địa chỉ"
+  ],
+  "example": "32 bit còn 20; 48 bit còn 36",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "is-lec-b07",
+    "pages": [
+     40
+    ]
+   }
+  ],
+  "tags": [
+   "is",
+   "is-ch07"
+  ]
+ },
+ {
+  "id": "formula-is-ch07-04",
+  "subject_id": "is",
+  "chapter_id": "is-ch07",
+  "lesson_id": "lesson-is-ch07",
+  "name": "Dải số nguyên n bit",
+  "latex": "[-2^{n-1},\\,2^{n-1}-1]\\quad\\text{và}\\quad[0,\\,2^n-1]",
+  "conditions": "Có dấu (bù 2) và không dấu",
+  "variables": [
+   "n: số bit"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "is-lec-b07",
+    "pages": [
+     44
+    ]
+   }
+  ],
+  "tags": [
+   "is",
+   "is-ch07"
+  ]
+ },
+ {
+  "id": "formula-is-ch09-01",
+  "subject_id": "is",
+  "chapter_id": "is-ch09",
+  "lesson_id": "lesson-is-ch09",
+  "name": "Hệ số khuếch đại",
+  "latex": "A=\\frac{\\text{kích thước trả lời}}{\\text{kích thước yêu cầu}}",
+  "conditions": "Giao thức có phản hồi, không xác thực địa chỉ nguồn, thường trên UDP",
+  "variables": [
+   "A: hệ số khuếch đại"
+  ],
+  "example": "DNS: 3000/60 = 50 lần",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "is-lec-b09",
+    "pages": [
+     34
+    ]
+   },
+   {
+    "source_id": "is-lec-b09",
+    "pages": [
+     37
+    ]
+   }
+  ],
+  "tags": [
+   "is",
+   "is-ch09"
+  ]
+ },
+ {
+  "id": "formula-os-ch02-01",
+  "subject_id": "os",
+  "chapter_id": "os-ch02",
+  "lesson_id": "lesson-os-ch02",
+  "name": "Thời gian lưu lại trong hệ thống",
+  "latex": "t_{ht}=t_{kết\\,thúc}-t_{đến}",
+  "conditions": "Mọi thuật toán",
+  "variables": [
+   "t_ht: thời gian hoàn thành (turnaround)"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "os-lec-ch02",
+    "pages": [
+     143
+    ]
+   }
+  ],
+  "tags": [
+   "os",
+   "os-ch02"
+  ]
+ },
+ {
+  "id": "formula-os-ch02-02",
+  "subject_id": "os",
+  "chapter_id": "os-ch02",
+  "lesson_id": "lesson-os-ch02",
+  "name": "Thời gian chờ đợi",
+  "latex": "t_{chờ}=t_{ht}-t_{CPU}",
+  "conditions": "Tiến trình chỉ có một chu kỳ CPU, không vào ra (giả thiết của slide)",
+  "variables": [
+   "t_CPU: tổng thời gian dùng CPU"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "os-lec-ch02",
+    "pages": [
+     144
+    ]
+   }
+  ],
+  "tags": [
+   "os",
+   "os-ch02"
+  ]
+ },
+ {
+  "id": "formula-os-ch02-03",
+  "subject_id": "os",
+  "chapter_id": "os-ch02",
+  "lesson_id": "lesson-os-ch02",
+  "name": "Thời gian chờ trung bình",
+  "latex": "\\bar t_{chờ}=\\frac1n\\sum_{i=1}^{n}t_{chờ,i}",
+  "conditions": "Dùng để so sánh các thuật toán",
+  "variables": [
+   "n: số tiến trình"
+  ],
+  "example": "FCFS với 24, 3, 3 cho 17",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "os-lec-ch02",
+    "pages": [
+     144
+    ]
+   }
+  ],
+  "tags": [
+   "os",
+   "os-ch02"
+  ]
+ },
+ {
+  "id": "formula-os-ch02-04",
+  "subject_id": "os",
+  "chapter_id": "os-ch02",
+  "lesson_id": "lesson-os-ch02",
+  "name": "Chờ tối đa giữa hai lượt trong RR",
+  "latex": "t_{max}=(n-1)\\tau",
+  "conditions": "Có n tiến trình trong hàng đợi sẵn sàng, bỏ qua thời gian chuyển ngữ cảnh",
+  "variables": [
+   "n: số tiến trình",
+   "τ: lượng tử"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "os-lec-ch02",
+    "pages": [
+     149
+    ]
+   }
+  ],
+  "tags": [
+   "os",
+   "os-ch02"
+  ]
+ },
+ {
+  "id": "formula-os-ch02-05",
+  "subject_id": "os",
+  "chapter_id": "os-ch02",
+  "lesson_id": "lesson-os-ch02",
+  "name": "Tỉ lệ CPU lãng phí do điều phối",
+  "latex": "\\frac{t_s}{t_s+t_p}",
+  "conditions": "Mỗi lần điều phối mất t_s, sau đó tiến trình chạy t_p",
+  "variables": [
+   "t_s: thời gian điều phối",
+   "t_p: thời gian tiến trình chạy"
+  ],
+  "example": "10/(100+10) ≈ 9%",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "os-lec-ch02",
+    "pages": [
+     37
+    ]
+   }
+  ],
+  "tags": [
+   "os",
+   "os-ch02"
+  ]
+ },
+ {
+  "id": "formula-os-ch03-01",
+  "subject_id": "os",
+  "chapter_id": "os-ch03",
+  "lesson_id": "lesson-os-ch03",
+  "name": "Nhu cầu còn lại",
+  "latex": "Need_{i,j}=Max_{i,j}-Allocation_{i,j}",
+  "conditions": "Biết trước nhu cầu tối đa của mọi tiến trình",
+  "variables": [
+   "i: tiến trình",
+   "j: kiểu tài nguyên"
+  ],
+  "example": "P0: (7,5,3) − (0,1,0) = (7,4,3)",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "os-lec-ch03",
+    "pages": [
+     233,
+     234
+    ]
+   }
+  ],
+  "tags": [
+   "os",
+   "os-ch03"
+  ]
+ },
+ {
+  "id": "formula-os-ch03-02",
+  "subject_id": "os",
+  "chapter_id": "os-ch03",
+  "lesson_id": "lesson-os-ch03",
+  "name": "Tài nguyên còn rỗi",
+  "latex": "Available_j=Total_j-\\sum_i Allocation_{i,j}",
+  "conditions": "Tính tại thời điểm xét",
+  "variables": [
+   "Total: tổng số đơn vị của tài nguyên j"
+  ],
+  "example": "(10,5,7) − (7,2,5) = (3,3,2)",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "os-lec-ch03",
+    "pages": [
+     237
+    ]
+   }
+  ],
+  "tags": [
+   "os",
+   "os-ch03"
+  ]
+ },
+ {
+  "id": "formula-os-ch03-03",
+  "subject_id": "os",
+  "chapter_id": "os-ch03",
+  "lesson_id": "lesson-os-ch03",
+  "name": "Điều kiện chọn tiến trình trong Banker",
+  "latex": "Need_i\\le Work",
+  "conditions": "So sánh theo từng thành phần, mọi loại tài nguyên đều phải thỏa",
+  "variables": [
+   "Work: tài nguyên rỗi giả định"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "os-lec-ch03",
+    "pages": [
+     235,
+     236
+    ]
+   }
+  ],
+  "tags": [
+   "os",
+   "os-ch03"
+  ]
+ },
+ {
+  "id": "formula-os-ch03-04",
+  "subject_id": "os",
+  "chapter_id": "os-ch03",
+  "lesson_id": "lesson-os-ch03",
+  "name": "Cập nhật Work",
+  "latex": "Work\\leftarrow Work+Allocation_i",
+  "conditions": "Sau khi giả định Pi hoàn thành và trả tài nguyên",
+  "variables": [
+   "Allocation_i: tài nguyên Pi đang giữ"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "os-lec-ch03",
+    "pages": [
+     236
+    ]
+   }
+  ],
+  "tags": [
+   "os",
+   "os-ch03"
+  ]
+ },
+ {
+  "id": "formula-os-ch03-05",
+  "subject_id": "os",
+  "chapter_id": "os-ch03",
+  "lesson_id": "lesson-os-ch03",
+  "name": "Số tiến trình đang chờ ở đèn báo",
+  "latex": "n_{chờ}=\\max(0,-S.value)",
+  "conditions": "Cài đặt có block/wakeup, giá trị được phép âm",
+  "variables": [
+   "S.value: giá trị hiện tại của đèn báo"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "os-lec-ch03",
+    "pages": [
+     55,
+     60
+    ]
+   }
+  ],
+  "tags": [
+   "os",
+   "os-ch03"
+  ]
+ },
+ {
+  "id": "formula-os-ch04-01",
+  "subject_id": "os",
+  "chapter_id": "os-ch04",
+  "lesson_id": "lesson-os-ch04",
+  "name": "Địa chỉ vật lý khi phân đoạn",
+  "latex": "ĐCVL=SCB[s].A+d",
+  "conditions": "s hợp lệ, M = 1 và d < SCB[s].L",
+  "variables": [
+   "s: số hiệu đoạn",
+   "d: độ lệch",
+   "A: địa chỉ đầu",
+   "L: độ dài"
+  ],
+  "example": "<3,345> với A = 3200 cho 3545",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "os-lec-ch04",
+    "pages": [
+     163
+    ]
+   }
+  ],
+  "tags": [
+   "os",
+   "os-ch04"
+  ]
+ },
+ {
+  "id": "formula-os-ch04-02",
+  "subject_id": "os",
+  "chapter_id": "os-ch04",
+  "lesson_id": "lesson-os-ch04",
+  "name": "Tách địa chỉ khi phân trang",
+  "latex": "p=\\left\\lfloor\\frac{ĐC}{2^k}\\right\\rfloor,\\quad d=ĐC\\bmod 2^k",
+  "conditions": "Kích thước trang bằng 2^k byte",
+  "variables": [
+   "ĐC: địa chỉ logic",
+   "p: số hiệu trang",
+   "d: độ lệch"
+  ],
+  "example": "Địa chỉ 6, trang 4 byte: p = 1, d = 2",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "os-lec-ch04",
+    "pages": [
+     182,
+     186
+    ]
+   }
+  ],
+  "tags": [
+   "os",
+   "os-ch04"
+  ]
+ },
+ {
+  "id": "formula-os-ch04-03",
+  "subject_id": "os",
+  "chapter_id": "os-ch04",
+  "lesson_id": "lesson-os-ch04",
+  "name": "Địa chỉ vật lý khi phân trang",
+  "latex": "ĐCVL=f\\times2^k+d",
+  "conditions": "Trang p đã nạp (M = 1) vào frame f",
+  "variables": [
+   "f: số hiệu frame"
+  ],
+  "example": "f = 6, d = 2, trang 4 byte cho 26",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "os-lec-ch04",
+    "pages": [
+     182,
+     190
+    ]
+   }
+  ],
+  "tags": [
+   "os",
+   "os-ch04"
+  ]
+ },
+ {
+  "id": "formula-os-ch04-04",
+  "subject_id": "os",
+  "chapter_id": "os-ch04",
+  "lesson_id": "lesson-os-ch04",
+  "name": "Số phần tử của bảng trang",
+  "latex": "\\frac{2^n}{2^k}=2^{n-k}",
+  "conditions": "Bảng trang một mức phủ hết không gian địa chỉ n bit",
+  "variables": [
+   "n: số bit địa chỉ",
+   "k: số bit độ lệch"
+  ],
+  "example": "2^32 / 2^12 = 2^20",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "os-lec-ch04",
+    "pages": [
+     209
+    ]
+   }
+  ],
+  "tags": [
+   "os",
+   "os-ch04"
+  ]
+ },
+ {
+  "id": "formula-os-ch04-05",
+  "subject_id": "os",
+  "chapter_id": "os-ch04",
+  "lesson_id": "lesson-os-ch04",
+  "name": "Phân đoạn trong khi phân trang",
+  "latex": "\\left\\lceil\\frac{S}{2^k}\\right\\rceil2^k-S",
+  "conditions": "Chỉ phát sinh ở trang cuối cùng",
+  "variables": [
+   "S: kích thước chương trình"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "os-lec-ch04",
+    "pages": [
+     209
+    ]
+   }
+  ],
+  "tags": [
+   "os",
+   "os-ch04"
+  ]
+ },
+ {
+  "id": "formula-os-ch04-06",
+  "subject_id": "os",
+  "chapter_id": "os-ch04",
+  "lesson_id": "lesson-os-ch04",
+  "name": "Bộ nhớ cần cho overlay",
+  "latex": "\\sum_{i}\\max_j(S_{i,j})",
+  "conditions": "Mỗi mức chỉ có một modul trong bộ nhớ tại một thời điểm",
+  "variables": [
+   "S_ij: kích thước modul j ở mức i"
+  ],
+  "example": "80 + 80 + 120 = 280K",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "os-lec-ch04",
+    "pages": [
+     61,
+     74
+    ]
+   }
+  ],
+  "tags": [
+   "os",
+   "os-ch04"
+  ]
+ },
+ {
+  "id": "formula-os-ch04-07",
+  "subject_id": "os",
+  "chapter_id": "os-ch04",
+  "lesson_id": "lesson-os-ch04",
+  "name": "Kích thước khối Buddy",
+  "latex": "2^{\\lceil\\log_2 S\\rceil}",
+  "conditions": "Khối nhỏ nhất là lũy thừa của 2 không nhỏ hơn S",
+  "variables": [
+   "S: kích thước yêu cầu"
+  ],
+  "example": "735 byte được 1024; 1205 byte được 2048",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "os-lec-ch04",
+    "pages": [
+     99,
+     123
+    ]
+   }
+  ],
+  "tags": [
+   "os",
+   "os-ch04"
+  ]
+ },
+ {
+  "id": "formula-os-ch04-08",
+  "subject_id": "os",
+  "chapter_id": "os-ch04",
+  "lesson_id": "lesson-os-ch04",
+  "name": "Địa chỉ chế độ thực Intel",
+  "latex": "ĐCVL=Seg\\times16+Ofs",
+  "conditions": "Chế độ thực, thanh ghi 16 bit, địa chỉ tối đa 20 bit",
+  "variables": [
+   "Seg: đoạn",
+   "Ofs: độ lệch"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "os-lec-ch04",
+    "pages": [
+     252
+    ]
+   }
+  ],
+  "tags": [
+   "os",
+   "os-ch04"
+  ]
+ },
+ {
+  "id": "formula-os-ch05-01",
+  "subject_id": "os",
+  "chapter_id": "os-ch05",
+  "lesson_id": "lesson-os-ch05",
+  "name": "Số hiệu sector từ tọa độ",
+  "latex": "\\#=(S-1)+N_S\\,(H+N_H\\,C)",
+  "conditions": "S đánh số từ 1; H, C từ 0; thứ tự Sector → Header → Cylinder",
+  "variables": [
+   "N_S: số sector một rãnh",
+   "N_H: số mặt đĩa"
+  ],
+  "example": "8 sector/rãnh: <1,0,1> cho #8",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "os-lec-ch05",
+    "pages": [
+     121
+    ]
+   },
+   {
+    "source_id": "os-lec-ch05",
+    "pages": [
+     124
+    ]
+   }
+  ],
+  "tags": [
+   "os",
+   "os-ch05"
+  ]
+ },
+ {
+  "id": "formula-os-ch05-02",
+  "subject_id": "os",
+  "chapter_id": "os-ch05",
+  "lesson_id": "lesson-os-ch05",
+  "name": "Truy nhập khối i khi phân phối liên tục",
+  "latex": "khối=b+i-1",
+  "conditions": "i tính từ 1, 1 ≤ i ≤ số khối của file",
+  "variables": [
+   "b: khối bắt đầu"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "os-lec-ch05",
+    "pages": [
+     75
+    ]
+   }
+  ],
+  "tags": [
+   "os",
+   "os-ch05"
+  ]
+ },
+ {
+  "id": "formula-os-ch05-03",
+  "subject_id": "os",
+  "chapter_id": "os-ch05",
+  "lesson_id": "lesson-os-ch05",
+  "name": "Sector đầu vùng dữ liệu FAT12/16",
+  "latex": "D=R+n_F\\,S_F+\\frac{32\\,E}{B}",
+  "conditions": "Tính từ đầu phân vùng",
+  "variables": [
+   "R: số sector để dành",
+   "n_F: số bảng FAT",
+   "S_F: số sector một FAT",
+   "E: số phần tử ROOT",
+   "B: byte một sector"
+  ],
+  "example": "1 + 2·2513 + 32 = 5059",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "os-lec-ch05",
+    "pages": [
+     144
+    ]
+   },
+   {
+    "source_id": "os-lec-ch05",
+    "pages": [
+     147
+    ]
+   }
+  ],
+  "tags": [
+   "os",
+   "os-ch05"
+  ]
+ },
+ {
+  "id": "formula-os-ch05-04",
+  "subject_id": "os",
+  "chapter_id": "os-ch05",
+  "lesson_id": "lesson-os-ch05",
+  "name": "Sector đầu của cluster N",
+  "latex": "s=D+(N-2)\\,S_C",
+  "conditions": "N ≥ 2",
+  "variables": [
+   "D: sector đầu vùng dữ liệu",
+   "S_C: số sector một cluster"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "os-lec-ch05",
+    "pages": [
+     144,
+     147
+    ]
+   },
+   {
+    "source_id": "os-lec-ch05",
+    "pages": [
+     205
+    ]
+   }
+  ],
+  "tags": [
+   "os",
+   "os-ch05"
+  ]
+ },
+ {
+  "id": "formula-os-ch05-05",
+  "subject_id": "os",
+  "chapter_id": "os-ch05",
+  "lesson_id": "lesson-os-ch05",
+  "name": "Trường thời gian",
+  "latex": "T=h\\cdot2^{11}+m\\cdot2^5+\\left\\lfloor\\frac{s}{2}\\right\\rfloor",
+  "conditions": "Số 16 bit: 5 bit giờ, 6 bit phút, 5 bit giây/2",
+  "variables": [
+   "h: giờ",
+   "m: phút",
+   "s: giây"
+  ],
+  "example": "15:34:45 cho 7C56h",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "os-lec-ch05",
+    "pages": [
+     219
+    ]
+   }
+  ],
+  "tags": [
+   "os",
+   "os-ch05"
+  ]
+ },
+ {
+  "id": "formula-os-ch05-06",
+  "subject_id": "os",
+  "chapter_id": "os-ch05",
+  "lesson_id": "lesson-os-ch05",
+  "name": "Trường ngày tháng",
+  "latex": "D=(Y-1980)\\cdot2^9+M\\cdot2^5+d",
+  "conditions": "Số 16 bit: 7 bit năm, 4 bit tháng, 5 bit ngày",
+  "variables": [
+   "Y: năm",
+   "M: tháng",
+   "d: ngày"
+  ],
+  "example": "17/5/2011 cho 3EB1h",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "os-lec-ch05",
+    "pages": [
+     220
+    ]
+   }
+  ],
+  "tags": [
+   "os",
+   "os-ch05"
+  ]
+ },
+ {
+  "id": "formula-os-ch05-07",
+  "subject_id": "os",
+  "chapter_id": "os-ch05",
+  "lesson_id": "lesson-os-ch05",
+  "name": "Số khối tối đa của file UNIX",
+  "latex": "12+k+k^2+k^3",
+  "conditions": "Có đủ gián tiếp đơn, đôi, ba",
+  "variables": [
+   "k: số địa chỉ trong một khối, bằng kích thước khối chia kích thước địa chỉ"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "os-lec-ch05",
+    "pages": [
+     92
+    ]
+   }
+  ],
+  "tags": [
+   "os",
+   "os-ch05"
+  ]
+ },
+ {
+  "id": "formula-os-ch05-08",
+  "subject_id": "os",
+  "chapter_id": "os-ch05",
+  "lesson_id": "lesson-os-ch05",
+  "name": "Số cluster của file",
+  "latex": "\\left\\lceil\\frac{kích\\ thước\\ file}{kích\\ thước\\ cluster}\\right\\rceil",
+  "conditions": "Cluster cuối có thể dùng không hết",
+  "variables": [],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "os-lec-ch05",
+    "pages": [
+     143
+    ]
+   }
+  ],
+  "tags": [
+   "os",
+   "os-ch05"
+  ]
+ },
+ {
+  "id": "formula-os-ch06-01",
+  "subject_id": "os",
+  "chapter_id": "os-ch06",
+  "lesson_id": "lesson-os-ch06",
+  "name": "Thời gian truy nhập đĩa",
+  "latex": "t=t_{seek}+t_{quay}",
+  "conditions": "Chưa kể thời gian truyền dữ liệu",
+  "variables": [
+   "t_seek: thời gian định vị",
+   "t_quay: trễ quay"
+  ],
+  "example": null,
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "os-lec19-ch05",
+    "pages": [
+     35
+    ]
+   }
+  ],
+  "tags": [
+   "os",
+   "os-ch06"
+  ]
+ },
+ {
+  "id": "formula-os-ch06-02",
+  "subject_id": "os",
+  "chapter_id": "os-ch06",
+  "lesson_id": "lesson-os-ch06",
+  "name": "Tổng dịch chuyển đầu từ",
+  "latex": "\\sum_{i=1}^{n}|c_i-c_{i-1}|",
+  "conditions": "c_0 là vị trí đầu từ ban đầu; SCAN và C-SCAN phải tính cả điểm biên",
+  "variables": [
+   "c_i: cylinder phục vụ thứ i"
+  ],
+  "example": "SSTF với ví dụ trang 38 cho 236",
+  "origin": "curated_from_source",
+  "source_refs": [
+   {
+    "source_id": "os-lec19-ch05",
+    "pages": [
+     36,
+     41
+    ]
+   }
+  ],
+  "tags": [
+   "os",
+   "os-ch06"
+  ]
+ },
+ {
+  "id": "formula-ttud-001",
+  "subject_id": "ttud",
+  "chapter_id": "ttud-ch02",
+  "lesson_id": "lesson-ttud-ch02-ctdl-nang-cao",
+  "name": "Mảng cộng dồn 1D (Prefix Sum)",
+  "latex": "S[k] = S[k-1] + a[k], \\quad \\sum_{t=i}^{j} a[t] = S[j] - S[i-1]",
+  "variables": [
+   "S[k]: tổng tiền tố đến k",
+   "S[0] = 0"
+  ],
+  "conditions": "Xây O(n), mỗi truy vấn tổng đoạn O(1).",
+  "example": "Dùng long long để tránh tràn số khi giá trị lớn.",
+  "origin": "curated_from_source",
+  "source_refs": [],
+  "tags": [
+   "ttud",
+   "ttud-ch02"
+  ]
+ },
+ {
+  "id": "formula-ttud-002",
+  "subject_id": "ttud",
+  "chapter_id": "ttud-ch02",
+  "lesson_id": "lesson-ttud-ch02-ctdl-nang-cao",
+  "name": "Mảng cộng dồn 2D (2D Prefix Sum)",
+  "latex": "S[i,j] = S[i-1,j] + S[i,j-1] - S[i-1,j-1] + a[i,j]",
+  "variables": [
+   "(a,b): góc trên trái",
+   "(c,d): góc dưới phải"
+  ],
+  "conditions": "Truy vấn HCN: S[c,d] - S[c,b-1] - S[a-1,d] + S[a-1,b-1] trong O(1).",
+  "example": "Tiền xử lý O(nm). Slide gốc W2 s7 ghi nhầm cận lặp j.",
+  "origin": "curated_from_source",
+  "source_refs": [],
+  "tags": [
+   "ttud",
+   "ttud-ch02"
+  ]
+ },
+ {
+  "id": "formula-ttud-003",
+  "subject_id": "ttud",
+  "chapter_id": "ttud-ch02",
+  "lesson_id": "lesson-ttud-ch02-ctdl-nang-cao",
+  "name": "RMQ — Sparse Table (Xây bảng & Truy vấn)",
+  "latex": "M[k,j] = \\arg\\min(a[M[k-1,j]],\\; a[M[k-1,j+2^{k-1}]]), \\quad k = \\lfloor \\log_2(j-i+1) \\rfloor",
+  "variables": [
+   "M[k,j]: chỉ số min trên đoạn [j, j+2^k-1]"
+  ],
+  "conditions": "Mảng tĩnh (không cập nhật điểm). Tiền xử lý O(N log N), truy vấn O(1).",
+  "example": "ans = argmin(a[M[k,i]], a[M[k, j - 2^k + 1]]).",
+  "origin": "curated_from_source",
+  "source_refs": [],
+  "tags": [
+   "ttud",
+   "ttud-ch02"
+  ]
+ },
+ {
+  "id": "formula-ttud-004",
+  "subject_id": "ttud",
+  "chapter_id": "ttud-ch02",
+  "lesson_id": "lesson-ttud-ch02-ctdl-nang-cao",
+  "name": "Fenwick Tree (BIT) — Bit thấp nhất",
+  "latex": "\\text{lowbit}(i) = i \\ \\& \\ (-i)",
+  "variables": [
+   "i: chỉ số 1-based (1 ≤ i ≤ n)"
+  ],
+  "conditions": "Cập nhật: i += lowbit(i); truy vấn prefix: i -= lowbit(i). Cả hai O(log n).",
+  "example": "Bắt buộc đánh số từ 1 (i=0 gây lặp vô hạn).",
+  "origin": "curated_from_source",
+  "source_refs": [],
+  "tags": [
+   "ttud",
+   "ttud-ch02"
+  ]
+ },
+ {
+  "id": "formula-ttud-005",
+  "subject_id": "ttud",
+  "chapter_id": "ttud-ch02",
+  "lesson_id": "lesson-ttud-ch02-ctdl-nang-cao",
+  "name": "Segment Tree — Kích thước & Con",
+  "latex": "\\text{size} \\le 4n, \\quad \\text{left}(id)=2\\cdot id, \\quad \\text{right}(id)=2\\cdot id+1",
+  "variables": [
+   "id: chỉ số nút gốc = 1"
+  ],
+  "conditions": "Cập nhật điểm/đoạn (lazy) và truy vấn đoạn đều O(log n).",
+  "example": "Chú ý truyền Lazy Propagation xuống nút con trước khi đệ quy.",
+  "origin": "curated_from_source",
+  "source_refs": [],
+  "tags": [
+   "ttud",
+   "ttud-ch02"
+  ]
+ },
+ {
+  "id": "formula-ttud-006",
+  "subject_id": "ttud",
+  "chapter_id": "ttud-ch04b",
+  "lesson_id": "lesson-ttud-ch04b-chia-de-tri",
+  "name": "Định lý thợ (Master Theorem)",
+  "latex": "T(n) = aT\\!\\left(\\frac{n}{b}\\right) + f(n)",
+  "variables": [
+   "a ≥ 1: số bài toán con",
+   "b > 1: hệ số chia nhỏ",
+   "f(n): chi phí chia & trộn"
+  ],
+  "conditions": "So sánh f(n) với n^{log_b a}: Case 1 nhỏ hơn đa thức → Θ(n^{log_b a}); Case 2 bằng → Θ(n^{log_b a} log n); Case 3 lớn hơn đa thức → Θ(f(n)).",
+  "example": "Merge Sort: a=2, b=2, f(n)=n → Θ(n log n).",
+  "origin": "curated_from_source",
+  "source_refs": [],
+  "tags": [
+   "ttud",
+   "ttud-ch04b"
+  ]
+ },
+ {
+  "id": "formula-ttud-007",
+  "subject_id": "ttud",
+  "chapter_id": "ttud-ch04b",
+  "lesson_id": "lesson-ttud-ch04b-chia-de-tri",
+  "name": "Lũy thừa nhanh (Binary Exponentiation)",
+  "latex": "a^n = \\begin{cases} 1 & n=0 \\\\ (a^{n/2})^2 & n \\text{ chẵn} \\\\ a \\cdot (a^{\\lfloor n/2 \\rfloor})^2 & n \\text{ lẻ} \\end{cases}",
+  "variables": [
+   "a: cơ số",
+   "n: số mũ nguyên không âm"
+  ],
+  "conditions": "Tính a^n mod M trong O(log n).",
+  "example": "Nhớ lấy mod sau mỗi phép nhân tránh tràn số.",
+  "origin": "curated_from_source",
+  "source_refs": [],
+  "tags": [
+   "ttud",
+   "ttud-ch04b"
+  ]
+ },
+ {
+  "id": "formula-ttud-008",
+  "subject_id": "ttud",
+  "chapter_id": "ttud-ch04c",
+  "lesson_id": "lesson-ttud-ch04c-quy-hoach-dong",
+  "name": "Dãy con chung dài nhất (LCS)",
+  "latex": "dp[i][j] = \\begin{cases} dp[i-1][j-1] + 1 & x_i = y_j \\\\ \\max(dp[i-1][j], dp[i][j-1]) & x_i \\ne y_j \\end{cases}",
+  "variables": [
+   "dp[i][j]: độ dài LCS của x[1..i] và y[1..j]"
+  ],
+  "conditions": "Thời gian O(nm), bộ nhớ O(nm) (tối ưu O(min(n,m)) nếu chỉ cần độ dài).",
+  "example": "Cơ sở: dp[0][j] = dp[i][0] = 0.",
+  "origin": "curated_from_source",
+  "source_refs": [],
+  "tags": [
+   "ttud",
+   "ttud-ch04c"
+  ]
+ },
+ {
+  "id": "formula-ttud-009",
+  "subject_id": "ttud",
+  "chapter_id": "ttud-ch04c",
+  "lesson_id": "lesson-ttud-ch04c-quy-hoach-dong",
+  "name": "Cái túi 0/1 (0/1 Knapsack)",
+  "latex": "dp[w] = \\max(dp[w],\\; dp[w - w_i] + v_i) \\quad (w: W \\downarrow w_i)",
+  "variables": [
+   "w_i: trọng lượng",
+   "v_i: giá trị",
+   "W: sức chứa"
+  ],
+  "conditions": "Duyệt ngược w từ W về w_i để mỗi đồ chỉ chọn tối đa 1 lần. O(nW).",
+  "example": "Duyệt xuôi từ w_i đến W sẽ thành cái túi vô hạn (Unbounded).",
+  "origin": "curated_from_source",
+  "source_refs": [],
+  "tags": [
+   "ttud",
+   "ttud-ch04c"
+  ]
+ },
+ {
+  "id": "formula-ttud-010",
+  "subject_id": "ttud",
+  "chapter_id": "ttud-ch04c",
+  "lesson_id": "lesson-ttud-ch04c-quy-hoach-dong",
+  "name": "Dãy con tăng dài nhất (LIS — O(n log n))",
+  "latex": "\\text{tail}[k] = \\min\\text{ phần tử cuối của dãy tăng độ dài } k",
+  "variables": [
+   "tail: mảng luôn tăng chặt"
+  ],
+  "conditions": "Dùng lower_bound cho tăng chặt, upper_bound cho không giảm. O(n log n).",
+  "example": "tail không nhất thiết là dãy con hợp lệ thực tế — chỉ có độ dài là chính xác.",
+  "origin": "curated_from_source",
+  "source_refs": [],
+  "tags": [
+   "ttud",
+   "ttud-ch04c"
+  ]
+ },
+ {
+  "id": "formula-ttud-011",
+  "subject_id": "ttud",
+  "chapter_id": "ttud-ch04c",
+  "lesson_id": "lesson-ttud-ch04c-quy-hoach-dong",
+  "name": "TSP với QHĐ Bitmask (Held-Karp)",
+  "latex": "dp[mask][u] = \\min_{v \\notin mask} \\big(dp[mask \\cup \\{v\\}][v] + c[u][v]\\big)",
+  "variables": [
+   "mask: tập đỉnh đã thăm",
+   "u: đỉnh hiện tại"
+  ],
+  "conditions": "Khởi tạo tại đỉnh 0: O(n² · 2ⁿ) thời gian, O(n · 2ⁿ) bộ nhớ.",
+  "example": "Thực tế chạy tốt khi n ≤ 20.",
+  "origin": "curated_from_source",
+  "source_refs": [],
+  "tags": [
+   "ttud",
+   "ttud-ch04c"
+  ]
+ },
+ {
+  "id": "formula-ttud-012",
+  "subject_id": "ttud",
+  "chapter_id": "ttud-ch05a",
+  "lesson_id": "lesson-ttud-ch05a-do-thi-dfs-cay",
+  "name": "Phân loại cạnh DFS theo thời gian thăm",
+  "latex": "\\text{Back edge: } tin[v] < tin[u] < tout[u] < tout[v]",
+  "variables": [
+   "tin[u]: thời điểm vào u",
+   "tout[u]: thời điểm rời u"
+  ],
+  "conditions": "Đồ thị có hướng có chu trình ⇔ tồn tại Back Edge.",
+  "example": "Vô hướng chỉ có Tree Edge và Back Edge.",
+  "origin": "curated_from_source",
+  "source_refs": [],
+  "tags": [
+   "ttud",
+   "ttud-ch05a"
+  ]
+ },
+ {
+  "id": "formula-ttud-013",
+  "subject_id": "ttud",
+  "chapter_id": "ttud-ch05a",
+  "lesson_id": "lesson-ttud-ch05a-do-thi-dfs-cay",
+  "name": "Tarjan — Cầu, Khớp & SCC",
+  "latex": "\\text{Bridge }(u,v): low[v] > num[u]; \\quad \\text{SCC root}: low[u] = num[u]",
+  "variables": [
+   "num[u]: thứ tự thăm DFS",
+   "low[u]: num nhỏ nhất chạm được từ cây con u"
+  ],
+  "conditions": "Khớp (u không phải gốc): tồn tại con v với low[v] ≥ num[u]. O(V + E).",
+  "example": "Gốc cây DFS là khớp ⇔ có ≥ 2 con trong cây DFS.",
+  "origin": "curated_from_source",
+  "source_refs": [],
+  "tags": [
+   "ttud",
+   "ttud-ch05a"
+  ]
+ },
+ {
+  "id": "formula-ttud-014",
+  "subject_id": "ttud",
+  "chapter_id": "ttud-ch05a",
+  "lesson_id": "lesson-ttud-ch05a-do-thi-dfs-cay",
+  "name": "Đường đi ngắn nhất — Độ phức tạp",
+  "latex": "\\text{Dijkstra: } O((V+E)\\log V), \\quad \\text{Bellman-Ford: } O(VE), \\quad \\text{Floyd: } O(V^3)",
+  "variables": [
+   "V: số đỉnh",
+   "E: số cạnh"
+  ],
+  "conditions": "Dijkstra yêu cầu trọng số không âm (w ≥ 0). Bellman-Ford phát hiện chu trình âm.",
+  "example": "BFS cho đồ thị không trọng số: O(V + E).",
+  "origin": "curated_from_source",
+  "source_refs": [],
+  "tags": [
+   "ttud",
+   "ttud-ch05a"
+  ]
+ },
+ {
+  "id": "formula-ttud-015",
+  "subject_id": "ttud",
+  "chapter_id": "ttud-ch05b",
+  "lesson_id": "lesson-ttud-ch05b-luong-cuc-dai-cap-ghep",
+  "name": "Định lý Max-Flow = Min-Cut",
+  "latex": "|f^*| = \\min_{(S,T)} c(S,T) = \\min_{(S,T)} \\sum_{u \\in S,\\, v \\in T} c(u,v)",
+  "variables": [
+   "s ∈ S, t ∈ T",
+   "c(u,v): sức chứa cạnh"
+  ],
+  "conditions": "Không còn đường tăng luồng s ⇝ t trên G_f ⇔ luồng cực đại.",
+  "example": "Cạnh phần dư: c_f(u,v) = c(u,v) - f(u,v), c_f(v,u) = f(u,v).",
+  "origin": "curated_from_source",
+  "source_refs": [],
+  "tags": [
+   "ttud",
+   "ttud-ch05b"
+  ]
+ },
+ {
+  "id": "formula-ttud-016",
+  "subject_id": "ttud",
+  "chapter_id": "ttud-ch05b",
+  "lesson_id": "lesson-ttud-ch05b-luong-cuc-dai-cap-ghep",
+  "name": "Độ phức tạp Ford-Fulkerson / Edmonds-Karp",
+  "latex": "\\text{FF: } O(E \\cdot |f^*|), \\quad \\text{EK (BFS): } O(V E^2), \\quad \\text{Dinic: } O(V^2 E)",
+  "variables": [
+   "|f^*|: giá trị luồng cực đại"
+  ],
+  "conditions": "Trên mạng đơn vị (cặp ghép cực đại đồ thị hai phía), Dinic chạy O(E √V).",
+  "example": "Theo định lý Kőnig: Max Matching = Min Vertex Cover trên đồ thị 2 phía.",
+  "origin": "curated_from_source",
+  "source_refs": [],
+  "tags": [
+   "ttud",
+   "ttud-ch05b"
+  ]
+ },
+ {
+  "id": "formula-ttud-017",
+  "subject_id": "ttud",
+  "chapter_id": "ttud-ch06",
+  "lesson_id": "lesson-ttud-ch06-hinh-hoc",
+  "name": "Tích có hướng (Cross Product) 2D",
+  "latex": "\\overrightarrow{AB} \\times \\overrightarrow{AC} = (x_B - x_A)(y_C - y_A) - (y_B - y_A)(x_C - x_A)",
+  "variables": [
+   "A, B, C: 3 điểm 2D"
+  ],
+  "conditions": "> 0: rẽ trái (CCW); < 0: rẽ phải (CW); = 0: thẳng hàng.",
+  "example": "Dùng số nguyên 64-bit (__int128 nếu tọa độ ~10^9) để tránh sai số dấu phẩy động.",
+  "origin": "curated_from_source",
+  "source_refs": [],
+  "tags": [
+   "ttud",
+   "ttud-ch06"
+  ]
+ },
+ {
+  "id": "formula-ttud-018",
+  "subject_id": "ttud",
+  "chapter_id": "ttud-ch06",
+  "lesson_id": "lesson-ttud-ch06-hinh-hoc",
+  "name": "Diện tích đa giác (Công thức Shoelace)",
+  "latex": "S = \\frac{1}{2} \\left| \\sum_{i=0}^{n-1} (x_i y_{i+1} - x_{i+1} y_i) \\right|",
+  "variables": [
+   "(x_n, y_n) = (x_0, y_0)"
+  ],
+  "conditions": "Áp dụng cho mọi đa giác đơn (lồi hoặc lõm), đánh số theo thứ tự vòng quanh.",
+  "example": "Tính 2S bằng số nguyên trước khi chia 2.",
+  "origin": "curated_from_source",
+  "source_refs": [],
+  "tags": [
+   "ttud",
+   "ttud-ch06"
+  ]
+ },
+ {
+  "id": "formula-ttud-019",
+  "subject_id": "ttud",
+  "chapter_id": "ttud-ch06",
+  "lesson_id": "lesson-ttud-ch06-hinh-hoc",
+  "name": "Kiểm tra điểm trong đa giác lồi",
+  "latex": "O(\\log n): \\text{binary search } i \\text{ sao cho } \\text{cross}(P_0, P_i, T) \\ge 0",
+  "variables": [
+   "P0..Pn-1 xếp CCW"
+  ],
+  "conditions": "Kiểm tra nằm trong góc [P0P1, P0Pn-1], sau đó kiểm tra cross(Pi, Pi+1, T) ≥ 0.",
+  "example": "Xử lý riêng biên khi n < 3 hoặc điểm nằm trên cạnh.",
+  "origin": "curated_from_source",
+  "source_refs": [],
+  "tags": [
+   "ttud",
+   "ttud-ch06"
+  ]
+ },
+ {
+  "id": "formula-ttud-020",
+  "subject_id": "ttud",
+  "chapter_id": "ttud-ch07",
+  "lesson_id": "lesson-ttud-ch07-xu-ly-xau",
+  "name": "Polynomial Rolling Hash",
+  "latex": "H(s[0..k]) = \\left(\\sum_{i=0}^{k} c(s_i) \\cdot B^{k-i}\\right) \\bmod M",
+  "variables": [
+   "B: cơ số (vd 31, 131, 256)",
+   "M: số nguyên tố lớn (vd 10^9+7)"
+  ],
+  "conditions": "Hash đoạn con [l..r]: (H[r+1] - H[l] · B^{r-l+1}) mod M trong O(1).",
+  "example": "Dùng double-hash để giảm tối đa xác suất đụng độ (collision).",
+  "origin": "curated_from_source",
+  "source_refs": [],
+  "tags": [
+   "ttud",
+   "ttud-ch07"
+  ]
+ },
+ {
+  "id": "formula-ttud-021",
+  "subject_id": "ttud",
+  "chapter_id": "ttud-ch07",
+  "lesson_id": "lesson-ttud-ch07-xu-ly-xau",
+  "name": "KMP — Hàm tiền tố π[i]",
+  "latex": "\\pi[i] = \\max\\{k < i+1 : s[0..k-1] = s[i-k+1..i]\\}",
+  "variables": [
+   "π[i]: độ dài prefix dài nhất đồng thời là suffix thực sự của s[0..i]"
+  ],
+  "conditions": "Tìm mẫu P độ dài m trong văn bản T độ dài n: O(n + m).",
+  "example": "Cũng dùng để tìm chu kỳ nhỏ nhất của xâu: p = n - π[n-1] nếu p | n.",
+  "origin": "curated_from_source",
+  "source_refs": [],
+  "tags": [
+   "ttud",
+   "ttud-ch07"
+  ]
+ },
+ {
+  "id": "formula-ktpm-001",
+  "subject_id": "ktpm",
+  "chapter_id": "ktpm-ch04",
+  "lesson_id": "lesson-ktpm-ch04-quan-ly-du-an",
+  "name": "Giá trị phơi nhiễm rủi ro (Risk Exposure)",
+  "latex": "RE = P \\times I",
+  "variables": [
+   "P: xác suất xảy ra rủi ro",
+   "I: mức độ tác động / thiệt hại"
+  ],
+  "conditions": "Dùng để xếp hạng ưu tiên rủi ro trong kế hoạch quản lý rủi ro.",
+  "example": "Bộ bài tập IT3180 Ch.4 dùng thang điểm 1–3 cho cả P và I.",
+  "origin": "curated_from_source",
+  "source_refs": [],
+  "tags": [
+   "ktpm",
+   "ktpm-ch04"
+  ]
+ },
+ {
+  "id": "formula-ktpm-002",
+  "subject_id": "ktpm",
+  "chapter_id": "ktpm-ch04",
+  "lesson_id": "lesson-ktpm-ch04-quan-ly-du-an",
+  "name": "Ước lượng 3 điểm PERT",
+  "latex": "E = \\frac{O + 4M + P}{6}, \\quad \\sigma = \\frac{P - O}{6}",
+  "variables": [
+   "O: lạc quan (Optimistic)",
+   "M: khả dĩ nhất (Most likely)",
+   "P: bi quan (Pessimistic)"
+  ],
+  "conditions": "Ước lượng thời lượng công việc khi có yếu tố bất định trong lập lịch.",
+  "example": "Phương sai: Var = σ² = ((P - O)/6)².",
+  "origin": "curated_from_source",
+  "source_refs": [],
+  "tags": [
+   "ktpm",
+   "ktpm-ch04"
+  ]
+ },
+ {
+  "id": "formula-ktpm-003",
+  "subject_id": "ktpm",
+  "chapter_id": "ktpm-ch04",
+  "lesson_id": "lesson-ktpm-ch04-quan-ly-du-an",
+  "name": "CPM — Forward Pass, Backward Pass & Slack",
+  "latex": "EF = ES + D, \\quad LS = LF - D, \\quad \\text{Slack} = LS - ES = LF - EF",
+  "variables": [
+   "ES/EF: bắt đầu/kết thúc sớm",
+   "LS/LF: bắt đầu/kết thúc muộn",
+   "D: thời lượng"
+  ],
+  "conditions": "Công việc trên đường găng (Critical Path) có Slack = 0.",
+  "example": "Chậm bất kỳ task nào trên đường găng sẽ làm chậm toàn bộ dự án.",
+  "origin": "curated_from_source",
+  "source_refs": [],
+  "tags": [
+   "ktpm",
+   "ktpm-ch04"
+  ]
+ },
+ {
+  "id": "formula-ktpm-004",
+  "subject_id": "ktpm",
+  "chapter_id": "ktpm-ch09",
+  "lesson_id": "lesson-ktpm-ch09-dam-bao-chat-luong-kiem-thu",
+  "name": "Độ phức tạp Cyclomatic (McCabe)",
+  "latex": "V(G) = E - N + 2P = D + 1",
+  "variables": [
+   "E: số cạnh CFG",
+   "N: số nút",
+   "P: số thành phần liên thông (thường P=1)",
+   "D: số nút rẽ nhánh"
+  ],
+  "conditions": "Cho biết số lượng đường đi độc lập tuyến tính tối thiểu cần kiểm thử (Branch/Basis Path).",
+  "example": "Dùng trong kiểm thử hộp trắng (White-box testing).",
+  "origin": "curated_from_source",
+  "source_refs": [],
+  "tags": [
+   "ktpm",
+   "ktpm-ch09"
+  ]
+ },
+ {
+  "id": "formula-ktpm-005",
+  "subject_id": "ktpm",
+  "chapter_id": "ktpm-ch09",
+  "lesson_id": "lesson-ktpm-ch09-dam-bao-chat-luong-kiem-thu",
+  "name": "Độ sẵn sàng hệ thống (Availability)",
+  "latex": "A = \\frac{MTBF}{MTBF + MTTR}",
+  "variables": [
+   "MTBF: thời gian trung bình giữa các lỗi",
+   "MTTR: thời gian trung bình để khôi phục"
+  ],
+  "conditions": "Đo lường yêu cầu phi chức năng về độ tin cậy / vận hành liên tục.",
+  "example": "Ví dụ SLA 99.9% tương ứng ~8.76 giờ downtime/năm.",
+  "origin": "curated_from_source",
+  "source_refs": [],
+  "tags": [
+   "ktpm",
+   "ktpm-ch09"
+  ]
+ },
+ {
+  "id": "formula-ktpm-006",
+  "subject_id": "ktpm",
+  "chapter_id": "ktpm-ch09",
+  "lesson_id": "lesson-ktpm-ch09-dam-bao-chat-luong-kiem-thu",
+  "name": "Mật độ lỗi (Defect Density)",
+  "latex": "DD = \\frac{\\text{Số lỗi}}{\\text{Kích thước phần mềm (KLOC hoặc FP)}}",
+  "variables": [
+   "KLOC: nghìn dòng mã lệnh",
+   "FP: điểm chức năng (Function Point)"
+  ],
+  "conditions": "Đánh giá chất lượng phần mềm và so sánh hiệu quả giữa các module/dự án.",
+  "example": "Nên chuẩn hóa cùng một định nghĩa đếm LOC/FP khi so sánh.",
+  "origin": "curated_from_source",
+  "source_refs": [],
+  "tags": [
+   "ktpm",
+   "ktpm-ch09"
+  ]
+ }
+]

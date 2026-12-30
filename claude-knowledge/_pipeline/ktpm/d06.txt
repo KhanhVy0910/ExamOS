@@ -1,0 +1,375 @@
+354 06 maianh-s024 [HÌNH maianh-slide-p055] ?
+How do you model the following situation with a UML2 use case diagram: The lab director does a lab test together with his assistant. The assistant always has to write a protocol during the lab test.
+ A [Diagram A] Actors 'lab director' and 'assistant' both associate with 'do lab test'; 'assistant' also associates with 'write protocol'. Dashed arrow labeled «include» from 'write protocol' pointing up to 'do lab test'.
+ B [Diagram B] Actors 'lab director' and 'assistant' both associate with 'do lab test'; 'assistant' also associates with 'write protocol'. Dashed arrow labeled «extend» from 'do lab test' pointing down to 'write protocol'.
+ C [Diagram C] Actors 'lab director' and 'assistant' both associate with 'do lab test'; 'assistant' also associates with 'write protocol'. Dashed arrow labeled «include» from 'do lab test' pointing down to 'write protocol'.
+ D [Diagram D] Actors 'lab director' and 'assistant' both associate with 'do lab test'; 'assistant' also associates with 'write protocol'. Dashed arrow labeled «extend» from 'write protocol' pointing up to 'do lab test'.
+#355 06 q100-p1-053 
+Hoàn chỉnh phát biểu sau về mối quan hệ giữa các usecases: "Sử dụng ...... khi chúng ta muốn tạo một use case mới bằng cách thêm một số bước vào một use case có sẵn."
+*A extend
+ B delegation
+ C generalization
+ D include
+#356 06 lms-0608-001 [HÌNH lms-0608-p001-01] 
+Hãy lựa chọn phát biểu đúng cho biểu đồ sau đây.
+*A Z kế thừa từ Y, do đó kế thừa cả quan hệ của Y và được coi là một trường hợp đặc biệt của Y, do vậy có thể được thực thi bởi bất kỳ một hậu duệ (con) của . A và B là hậu duệ của X, cho nên có thể thay thế X và thực hiện .
+ B A và B có thể thực hiện Y một cách riêng biệt nhưng không thể thực hiện Z
+ C A và B có thể thực hiện Z cùng nhau
+ D A và B cùng thực hiện Y cùng nhau
+#357 06 lms-0608-002 [HÌNH lms-0608-p002-01] 
+Hãy lựa chọn phát biểu đúng cho biểu đồ sau đây.
+*A A và B có thể thực hiện Z một cách riêng biệt
+ B A và B cùng thực hiện Y cùng nhau
+ C A và B thực hiện Z đồng thời
+ D A và B có thể thực hiện Y nhưng chỉ có A thực hiện được Z
+#358 06 lms-ch06-end-012 [HÌNH lms-ch06-end-p007-01] ≈357 
+   D A=A và B cùng th B=A và B thực hi C=A và B có thể  D=A và B có thể 
+#359 06 lms-ch06-end-013 [HÌNH lms-ch06-end-p007-02] ≈356 
+   A A=Z kế thừa từ Y B=A và B có thể  C=A và B cùng th D=A và B có thể 
+#360 06 exam20221-036 [HÌNH exam20221-p015-01,exam20221-p015-02] ?
+Hãy mô hình hoá tình huống sau đây bằng biểu đồ UML usecase (2.0): *A mother cooks dinner together with her daughter. In the course of that, the mother always has to mix the cocktail - Một người mẹ nấu bữa tối cùng với con gái, trong quá trình thực hiện điều đó, người mẹ luôn luôn là người thực hiện việc pha chế cốc-tai*.
+ A [Xem hình lựa chọn A]
+ B [Xem hình lựa chọn B]
+ C [Xem hình lựa chọn C]
+ D [Xem hình lựa chọn D]
+#361 06 lms-0608-003 [HÌNH lms-0608-p003-01,lms-0608-p003-02] ?
+Hãy mô hình hoá tình huống sau đây bằng biểu đồ UML usecase (2.0): *A mother cooks dinner together with her daughter. In the course of that, the mother always has to mix the cocktail - Một người mẹ nấu bữa tối cùng với con gái, trong quá trình thực hiện điều đó, người mẹ luôn luôn là người thực hiện việc pha chế cốc-tai*.
+ A b.
+ C d.
+#362 06 lms-ch06-end-010 [HÌNH lms-ch06-end-p005-01,lms-ch06-end-p005-02] 
+Hãy mô hình hoá tình huống sau đây bằng biểu đồ UML usecase (2.0): *A mother cooks dinner together with her daughter. In the course of that, the mother always has to mix the cocktail - Một người mẹ nấu bữa tối cùng với con gái, trong quá trình thực hiện điều đó, người mẹ luôn luôn là người thực hiện việc pha chế cốc-tai*.
+*A 
+ B c. d.
+#363 06 lms-ch06-end-011 [HÌNH lms-ch06-end-p006-01,lms-ch06-end-p006-02] ?
+Hãy mô hình hoá tình huống sau đây bằng biểu đồ UML usecase (2.0): *A teacher is conducting the interview with her student, in the course of that the teacher always has to grade the student - Một giáo viên thực hiện cuộc phỏng vấn cùng với sinh viên của mình, trong quá trình thực hiện điều đó, người giáo viên luôn luôn là người phải cho điểm sinh viên*.
+ A b.
+ C d.
+#364 06 exam20211-010 [HÌNH exam20211-scan-p012,exam20211-scan-p013] ?
+Hãy mô hình hoá tình huống sau đây bằng biểu đồ UML usecase (2.0): (\it A teacher is conducting the interview with her student, in the course of that the teacher always has to grade the student - Một giáo viên thực hiện cuộc phỏng vấn cùng với sinh viên của mình, trong quá trình thực hiện điều đó, người giáo viên luôn luôn là người phải cho điểm sinh viên).
+ A [UML Use Case diagram] Mũi tên nét đứt từ "conduct interview" đến "grade" có nhãn «extend»
+ B [UML Use Case diagram] Mũi tên tổng quát hoá (tam giác rỗng) từ "grade" hướng lên "conduct interview"
+ C [UML Use Case diagram] Mũi tên nét đứt không nhãn từ "conduct interview" đến "grade"
+ D [UML Use Case diagram] Mũi tên nét đứt từ "conduct interview" đến "grade" có nhãn «include»
+#365 06 lms-0608-004 [HÌNH lms-0608-p004-01,lms-0608-p004-02] 
+Hãy mô hình hoá tình huống sau đây bằng biểu đồ UML usecase (2.0): Một giáo viên thực hiện cuộc phỏng vấn cùng với sinh viên của mình, trong quá trình thực hiện điều đó, người giáo viên luôn luôn là người phải cho điểm sinh viên.
+ A b.
+*C d.
+#366 06 lms-0605-004 [HÌNH lms-0605-p003-01,lms-0605-p003-02] ?
+Hãy mô hình hoá tình huống sau đây bằng biểu đồ UML usecase (2.0): *The director or his secretary are allowed to make an appointment, but nobydy else - Chỉ giám đốc và thư ký của anh ta là có thể được phép đặt hẹn ngoài ra không có người nào khác có thể*.
+ A b.
+ C d.
+#367 06 lms-ch06-end-014 [HÌNH lms-ch06-end-p008-01,lms-ch06-end-p008-02] 
+Hãy mô hình hoá tình huống sau đây bằng biểu đồ UML usecase (2.0): *The director or his secretary are allowed to make an appointment, but nobydy else - Chỉ giám đốc và thư ký của anh ta là có thể được phép đặt hẹn ngoài ra không có người nào khác có thể*.
+*A 
+ B c. d.
+#368 06 q100-p1-086 
+Hướng tiếp cận nào để những phân tích tác vụ của người dùng trong thiết kế giao diện người dùng?
+*A Quan sát thao tác người dùng
+ B Nghiên cứu những hệ thống tự động liên quan
+ C Người dùng cho biết những ưa thích qua bảng câu hỏi
+ D Dựa vào ý kiến của những lập trình viên có kinh nghiệm
+#369 06 q100-p2-015 
+Khái niệm "Đặc tả yêu cầu", nghĩa là
+ A "Yêu cầu được viết bằng ngôn ngữ tự nhiên về các dịch cụ mà hệ thống phải cung cấp".
+ B "Yêu cầu được viết bằng ngôn ngữ chuyên ngành để mô tả chi tiết phần mềm"
+ C "Yêu cầu được đặc tả bởi các biểu đồ ngữ cảnh, đồ thị và lược đồ quan hệ,... "
+*D "Các dịch vụ được đặc tả một cách chi tiết, chính xác để có thể dùng làm cơ sở hợp đồng giữa hai bên."
+#370 06 q100-p1-044 
+Khám phá yêu cầu hay làm rõ yêu cầu (eliciting requirements) là?
+ A Các yêu cầu được tổng hợp lại theo nhiều hình thức
+ B Các yêu cầu được ghi nhận lại theo nhiều hình thức
+ C Xem xét các yêu cầu không thực tế, không thể đạt được
+*D Giao tiếp với khách hàng và người sử dụng để xác định các yêu cầu của họ
+#371 06 q100-p1-033 
+Loại biểu đồ nhằm diễn tả một quá trình xử lý thông tin ở mức logic, nhằm trả lời câu hỏi "Làm gì?" mà bỏ qua câu hỏi là "Làm như thế nào"… là?
+ A Biểu đồ phân tích
+*B Biểu đồ luồng dữ liệu
+ C Tất cả các lựa chọn còn lại
+ D Biểu đồ thực thể quan hệ
+#372 06 q100-p1-015 
+Loại mô hình nào được tạo ra trong phân tích yêu cầu phần mềm?
+ A Giải thuật và cấu trúc dữ liệu
+ B Kiến trúc và cấu trúc
+ C Tính tin cậy và tính sử dụng
+*D Chức năng và hành vi
+#373 06 maianh-p1-028 [HÌNH maianh-p009-01] 
+Làm thế nào để bạn mô hình hóa tình huống sau với sơ đồ use case UML 2: Giám đốc (director) hoặc thư ký (secretary) của ông ta được phép tạo cuộc hẹn nhưng không ai khác có thể làm điều đó
+ A Hình 1
+*B Hình 2
+ C Hình 3
+ D Hình 4
+#374 06 q100-p2-017 ≈373 
+   B A=Hình 1 B=Hình 2 C=Hình 3 D=Hình 4
+#375 06 lms-0605-005 [HÌNH lms-0605-p004-01] 
+∨ Lựa chọn các kết hợp có thể có của các actor có thể thực hiện use case B. Lưu ý: ký hiệu thể hiện toán tử logic {\bf or} và ∧ ký hiệu thể hiện toán tử logic {\bf and}.
+ A X
+ B Y
+*C X ∧ Y
+ D X ∨ (Y ∧ Y)
+#376 06 lms-ch06-end-015 [HÌNH lms-ch06-end-p009-01] ≈375 
+   D A=X B=Y ∨ ∧ C=X (Y Y) ∧ D=X Y ∧
+#377 06 lms-ch06-end-016 [HÌNH lms-ch06-end-p010-01] 
+∨ Lựa chọn các kết hợp có thể có của các actor có thể thực hiện use case B. Lưu ý: ký hiệu thể hiện toán tử logic {\bf or} và ∧ ký hiệu thể hiện toán tử logic {\bf and}.
+ A X ∨ Y
+ B Y
+*C X ∧ Y
+ D X
+#378 06 lms-0601-001 
+Lựa chọn nào dưới đây để chỉ một yêu cầu chức năng của hệ thống?
+ A Khả năng bảo trì được
+ B Tính khả chuyển của hệ thống
+ C Tính đúng đắn của hệ thống
+*D Không lựa chọn nào đúng
+#379 06 lms-0602-003 
+Lựa chọn nào sau đây không phải là một nội dung của kỹ nghệ yêu cầu phần mềm?
+ A Đánh giá (Validation)
+ B Đặc tả (Specification)
+ C Khám phá (Elicitation)
+*D Thiết kế (Design)
+#380 06 q100-p1-022 
+Lựa chọn nào sau đây mô tả một yêu cầu chức năng?
+ A Hệ thống phải có khả năng trả lời tất cả các truy vấn trong 5 giây
+*B Hệ thống phải cho phép chủ cửa hàng nhập vào các chi tiết của sản phẩm mới
+ C Các người sử dụng của hệ thống sẽ gây ra ít lỗi hơn 50% so với hệ thống hiện tại
+ D Hàng tháng, báo cáo phải nộp lên giám đốc trước ngày 5 của tháng sau đó
+#381 06 lms-0603-001 
+Mô hình hoá các hệ thống phức tạp là gì?
+ A Là trực quan hoá một hệ thống theo các chiều không gian
+ B Là việc thể hiện các yêu cầu của một hệ thống bằng các biểu đồ
+*C Là việc đơn giản hoá một hệ thống phức tạp bằng nhiều mô hình khác nhau, mỗi mô hình thể hiện một khía cạnh của hệ thống
+ D Xây dựng bản thiết kế của hệ thống
+#382 06 lms-0607-005 
+Mỗi ca sử dụng trong biểu đồ ca sử dụng được đặc tả chi tiết bằng nhiều luồng sự kiện chính?
+ A Đúng
+*B Sai
+#383 06 lms-0607-003 
+Mỗi ca sử dụng được đặt tên bằng một danh từ
+ A Đúng
+*B Sai
+#384 06 lms-0607-004 
+Mỗi tác nhân thể hiện một vai trò cụ thể đối với hệ thống phần mềm.
+*A Đúng
+ B Sai
+#385 06 lms-0606-005 
+Một biểu đồ hoạt động chỉ có thể có 1 nút bắt đầu và 1 nút kết thúc
+ A Đúng
+*B Sai
+#386 06 lms-0602-004 
+Một trong các đầu ra của bước phát hiện yêu cầu phần mềm?
+*A Bảng kê (statement) các đòi hỏi và chức năng khả thi của phần mềm
+ B Hướng dẫn triển khai cài đặt của phần mềm
+ C Thiết kế chi tiết của phần mềm
+ D Kế hoạch thực hiện dự án phần mềm
+#387 06 lms-0606-002 
+Mục đích của biểu đồ hoạt động trong mô hình hoá phần mềm?
+ A Mô hình hoá thuật toán
+ B Biểu diễn các tương tác giữa các thành phần khác nhau trong hệ thống
+ C Biểu diễn khía cạnh động trong đó tác nhân tương tác với nhau và tương tác với hệ thống phần mềm
+*D Mô hình hoá nghiệp vụ của hệ thống phần mềm và giúp đặc tả trực quan luồng sự kiện của các ca sử dụng
+#388 06 lms-0606-004 
+Mục đích của sự phân làn trong biểu đồ hoạt động là gì
+ A Giúp phân biệt một cách cụ thể sự tham gia của từng thành phần khác nhau của hệ thống
+*B Giúp trực quan hoá từng đối tượng cụ thể với các hoạt động riêng biệt
+ C Giúp phân định một cách rõ ràng giữa hệ thống và các tác nhân
+ D Giúp cấu trúc hoá biểu đồ hoạt động thành các thành phần khác nhau
+#389 06 lms-0602-002 
+Mục đích của việc phỏng vấn khách hàng khi phân tích yêu cầu phần mềm?
+*A Để làm rõ các mong đợi của khách hàng đối với dự án phần mềm
+ B Để chưng cầu ý kiến của khách hàng về giao diện của hệ thống
+ C Để hiểu khách hàng muốn phát triển hệ thống dựa trên nền tảng kỹ thuật nào
+ D Để yêu cầu khách hàng lựa chọn những yêu cầu cụ thể do đội dự án đưa ra
+#390 06 lms-0603-002 
+Mục đích của việc sử dụng ngôn ngữ mô hình hoá UML trong quá trình mô hình hoá hệ thống phần mềm là gì?
+ A Giúp tương tác giữa các đối tượng tham gia dự án
+ B Giúp xây dựng tài liệu hệ thống
+*C Tất cả các đáp án
+ D Giúp mô hình hoá yêu cầu phần mềm và các thành phần của hệ thống bằng một hệ thống các biểu đồ trực quan ở nhiều mức độ chi tiết khác nhau
+#391 06 q100-p1-008 
+Những lựa chọn nào sau đây là phát biểu thích hợp trong một tài liệu đặc tả yêu cầu?
+ A Chương trình sẽ không có bất kỳ lỗi nào
+*B Nhiều người dùng sẽ có thể đăng nhập mà không gặp xung đột hoặc thời gian tải chậm
+*C Nếu hệ thống gặp phải một vấn đề nghiêm trọng, nó sẽ lưu trạng thái và khởi động lại
+ D Hệ thống sẽ ngắt kết nối và trừng phạt người dùng nếu họ nhập giá trị không hợp lệ vào bất kỳ phần nào
+#392 06 q100-p1-047 
+Phát biểu "Các danh sách dữ liệu cần hiển thị để thuận tiện cho việc quản lý với không quá 20 mục trên một trang màn hình và thời gian tải mỗi trang không quá 0.5 giây" là?
+*A Yêu cầu phi chức năng
+ B Yêu cầu chức năng
+ C Yêu cầu phần cứng
+ D Tất cả các lựa chọn còn lại
+#393 06 exam20191-mcq-008 ?
+Phát biểu nào là phù hợp nhất cho usecases?
+ A Mô tả sự biến đổi trạng thái của hệ thống.
+ B Nguyên mẫu được phát triển để xác định yêu cầu tốt hơn.
+ C Tậ p hợp các kịch bản mô tả việc sử dụng hệ thống dưới góc nhìn của tác nhân.
+ D Mô tả về môi trường kĩ thuật của hệ thống.
+#394 06 q100-p2-091 
+Phát biểu nào là phù hợp nhất cho usecases?
+ A Nguyên mẫu được phát triển để xác định yêu cầu tốt hơn.
+*B Tập hợp các kịch bản mô tả việc sử dụng hệ thống dưới góc nhìn của tác nhân.
+ C Mô tả sự biến đổi trạng thái của hệ thống.
+ D Mô tả về môi trường kĩ thuật của hệ thống.
+#395 06 q100-p1-004 
+Phát biểu nào sau đây là không đúng khi nói đến kỹ nghệ yêu cầu phần mềm?
+ A Yêu cầu phải luôn thống nhất
+ B Yêu cầu rất dễ bị thay đổi
+ C Yêu cầu rất khó phát hiện
+*D Yêu cầu luôn được biết một cách chính xác
+#396 06 q100-p1-097 
+Phát biểu nào sau đây là đúng khi nói về sơ đồ luồng dữ liệu (DFD)?
+ A DFD có thể chứa tham số về thời gian
+ B DFD không cho biết chi tiết về dữ liệu trong các dòng dữ liệu cũng như kho dữ liệu
+*C DFD là một trong những phương pháp thông dụng để cấu trúc các yêu cầu của một hệ thống
+ D DFD chỉ ra các mối quan hệ giữa các thực thể
+#397 06 q100-p1-062 
+Phát biểu đúng về biểu đồ thực thể - quan hệ (ER diagram)?
+ A Chỉ ra những quyết định logic chính khi chúng xuất hiện
+ B Chỉ ra sự tương tác của hệ thống với sự kiện bên ngoài
+*C Đưa ra hình ảnh quan hệ giữa các đối tượng dữ liệu
+ D Đưa ra hình ảnh những chức năng biến đổi luồng dữ liệu
+#398 06 q100-p1-049 
+SRS là viết tắt của cụm từ nào?
+ A Solution Requirement Specification
+ B Solve Requirement Specification
+ C Studying Requirement Specification
+*D Software Requirement Specification
+#399 06 maianh-s029 [HÌNH maianh-slide-p060] ?
+The association between an actor and a use case...
+ A ...is modeled with a directed edge with the arrowhead pointing to the use case.
+ B ...is modeled with a dashed line.
+ C ...might have multiplicities.
+ D ...is binary.
+ E ...might be ternary.
+#400 06 maianh-s022 [HÌNH maianh-slide-p053] ?
+The following <<extend>>-relationship means, that ...
+ A ... B can extend A.
+ B ... A might or might not invoke B.
+ C ... B might or might not invoke A.
+ D ... A can extend B.
+ E ... A cannot be executed without B.
+ F ... B always has to invoke A.
+ G ... B can be executed instead of A.
+#401 06 exam20231gk-003 [HÌNH exam20231-gk-p002] ?
+The following <<extend>> relationship means that … 1) … A might or might not invoke B. 2) … B can extend A. 3) … A can extend B. 4) … B always has to invoke A. 5) … A cannot be executed without B. 6) … B might or might not invoke A 7) … B can be executed instead of A. 8) … A can be executed instead of B.
+ A 1 and 2
+ B 2 and 6
+ C 3 and 5
+ D 4 and 7
+ E 1 and 6
+ F 3 and 6
+ G 1 and 8
+ H None of the above
+#402 06 maianh-s016 [HÌNH maianh-slide-p047] ?
+The following <<include>>-relationship means, that ...
+ A ... B cannot be executed without A.
+ B ... the behavior of A might or might not be inserted into the behavior of B.
+ C ... the behavior of B always has to be inserted into the behavior of A.
+ D ... the behavior of A always has to be inserted into the behavior of B.
+ E ... A cannot be executed without B.
+ F ... A might or might not invoke use case B.
+ G ... B can be executed instead of A.
+ H ... the behavior of B might or might not be inserted into the behavior of A.
+#403 06 exam20231gk-002 [HÌNH exam20231-gk-p001,exam20231-gk-p002] ?
+The following <<include>> relationship means that … 1) … B cannot be executed without A. 2) … the behavior of A might or might not be inserted into the behavior of B. 3) … the behavior of B always has to be inserted into the behavior of A. 4) … the behavior of A always has to be inserted into the behavior of B. 5) … A cannot be executed without B. 6) … A might or might not invoke use case B. 7) … B can be executed instead of A. 8) … the behavior of B might or might not be inserted into the behavior of A.
+ A 1 and 4
+ B 2 and 6
+ C 3 and 5
+ D 4 and 5
+ E 1 and 6
+ F 2 and 7
+ G 1 and 8
+ H None of the above
+#404 06 maianh-s001 [HÌNH maianh-slide-p032] 
+The following Use Case Diagram was modeled according to UML2 standard. Which combinations of actors communicate with Use Case A?
+ A Y ∧ Y
+*B X ∧ Y
+ C X ∧ Y ∧ Y
+ D Y
+*E X ∧ X ∧ Y
+ F X
+ G X ∧ X ∧ X
+ H X ∧ X
+ I Y ∧ Y ∧ Y
+#405 06 maianh-s006 [HÌNH maianh-slide-p037] ≈404 ?
+   - A=Y ∧ Y B=X ∧ Y C=X ∧ Y ∧ Y D=Y E=X ∧ X ∧ Y F=X G=X ∧ X ∧ X H=X ∧ X I=Y ∧ Y ∧ Y
+#406 06 maianh-s026 [HÌNH maianh-slide-p057] ?
+The following Use Case Diagram was modeled according to UML2 standard. Which combinations of actors communicate with Use Case A?
+ A R ∧ S
+ B R ∧ U
+ C S ∧ S
+ D R ∧ R
+ E R
+ F U
+ G S
+#407 06 maianh-s027 [HÌNH maianh-slide-p058] ≈404 ?
+   - A=X ∧ X B=X C=Y ∧ Y ∧ Y D=Y E=X ∧ X ∧ Y F=X ∧ X ∧ X G=X ∧ Y ∧ Y H=Y ∧ Y I=X ∧ Y
+#408 06 maianh-s030 [HÌNH maianh-slide-p061] ≈404 
+   BEH A=Y ∧ Y B=X ∧ Y C=Y ∧ Y ∧ Y D=X ∧ Y ∧ Y E=X ∧ X ∧ Y F=X ∧ X G=X ∧ X ∧ X H=Y I=X
+#409 06 maianh-s003 [HÌNH maianh-slide-p034] 
+The following Use Case Diagram was modeled according to UML2 standard. Which combinations of actors communicate with Use Case B?
+ A S ∧ S
+ B U
+*C R
+ D U ∧ R
+ E S ∧ S ∧ S
+ F S ∧ U
+ G U ∧ R ∧ S
+ H R ∧ S
+*I S
+#410 06 maianh-s011 [HÌNH maianh-slide-p042] ≈405 ?
+   - A=X ∧ X ∧ Y B=Y ∧ Y C=X ∧ X ∧ X D=X E=X ∧ Y F=Y G=X ∧ Y ∧ Y H=X ∧ X I=Y ∧ Y ∧ Y
+#411 06 maianh-s013 [HÌNH maianh-slide-p044] ?
+The following Use Case Diagram was modeled according to UML2 standard. Which combinations of actors communicate with Use Case B?
+ A X
+ B Y ∧ Y ∧ Y
+ C X ∧ X ∧ X
+ D X ∧ Y
+ E Y ∧ Y
+ F X ∨ (Y ∧ Y)
+ G (X ∨ Y) ∧ Y
+ H X ∧ X
+ I X ∧ (X ∨ Y)
+ J Y
+#412 06 maianh-s018 [HÌNH maianh-slide-p049] ≈407 ?
+   - A=Y ∧ Y ∧ Y B=X ∧ X ∧ Y C=X ∧ Y D=X E=X ∧ X ∧ X F=Y ∧ Y G=X ∧ X H=X ∧ Y ∧ Y I=Y
+#413 06 maianh-s012 [HÌNH maianh-slide-p043] ?
+The following Use Case Diagram was modeled according to UML2 standard. Which combinations of actors communicate with Use Case C?
+ A R
+ B S
+ C U
+ D S ∧ U
+ E U ∧ T
+ F U ∧ R ∧ S
+ G T
+ H U ∧ R
+ I T ∧ T
+#414 06 maianh-s014 [HÌNH maianh-slide-p045] ?
+The following Use Case Diagram was modeled according to UML2 standard. Which combinations of actors communicate with Use Case E?
+ A T ∧ T
+ B S
+ C T ∧ S
+ D S ∧ S
+ E R ∧ T
+ F R
+ G R ∧ R
+ H R ∧ S
+ I T
+#415 06 maianh-s005 [HÌNH maianh-slide-p036] ?
+The following Use Case Diagram was modeled according to UML2 standard. Which combinations of actors communicate with Use Case H?
+ A U ∧ R
+ B R ∧ U ∧ U
+ C S ∧ U ∧ U
+ D U ∧ U
+ E S
+ F U
+ G R
+ H U ∧ S
+#416 06 maianh-s028 [HÌNH maianh-slide-p059] ?
+The following Use Case Diagram was modeled according to UML2 standard. Which combinations of actors communicate with Use Case J?
+ A T ∧ U ∧ U
+ B T ∧ T
+ C U ∧ T
+ D T
+ E (T ∨ U) ∧ U
+ F T ∧ T ∧ U
+ G U
+ H U ∧ U

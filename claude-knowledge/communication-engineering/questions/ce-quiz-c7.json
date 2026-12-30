@@ -1,0 +1,451 @@
+{
+ "doc": "ce-quiz-c7",
+ "source": "communication-engineering/exercises/Quiz C7 _ Quiz luyện tập _ Chương trình học của IT4593 _ MOOC daotao.ai.pdf",
+ "questions": [
+  {
+   "id": "ce-quiz-c7:01",
+   "subject": "communication-engineering",
+   "chapter": 7,
+   "topic": "Hiệu năng bộ thu",
+   "type": "single",
+   "stem": "Cho hệ thống có chòm sao điều chế $M=s_1(t),s_2(t),s_3(t),s_4(t)$, $u_T=(00011011)$, $u_R=(01011110)$. Xác suất lỗi ký hiệu là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac34$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac38$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac14$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac58$"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c7",
+     "pages": [
+      1
+     ],
+     "no": 1,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c7_01.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c7:02",
+   "subject": "communication-engineering",
+   "chapter": 7,
+   "topic": "Hiệu năng bộ thu",
+   "type": "multiple",
+   "stem": "Cho $P_b(e)|_{\\text{orthogonal}}=\\frac12\\mathrm{erfc}\\left(\\sqrt{\\frac{E_b}{2N_0}}\\right)$ và $P_b(e)|_{\\text{antipodal}}=\\frac12\\mathrm{erfc}\\left(\\sqrt{\\frac{E_b}{N_0}}\\right)$. Phát biểu nào sau đây là ĐÚNG?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cố định BER, hệ thống với không gian tín hiệu trực giao sẽ yêu cầu $\\frac{E_b}{N_0}$ bằng 2 lần so với hệ thống với không gian tín hiệu đối cực."
+    },
+    {
+     "key": "B",
+     "text": "Cố định $\\frac{E_b}{N_0}$, hệ thống với không gian tín hiệu đối cực sẽ có xác suất lỗi bit lớn hơn so với hệ thống với không gian tín hiệu trực giao."
+    },
+    {
+     "key": "C",
+     "text": "Cố định $\\frac{E_b}{N_0}$, hệ thống với không gian tín hiệu đối cực sẽ có xác suất lỗi bit thấp hơn so với hệ thống với không gian tín hiệu trực giao."
+    },
+    {
+     "key": "D",
+     "text": "Cố định BER, hệ thống với không gian tín hiệu trực giao sẽ yêu cầu $\\frac{E_b}{N_0}$ bằng một nửa so với hệ thống với không gian tín hiệu đối cực."
+    }
+   ],
+   "answer": [
+    "A",
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c7",
+     "pages": [
+      1
+     ],
+     "no": 2,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c7_02.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c7:03",
+   "subject": "communication-engineering",
+   "chapter": 7,
+   "topic": "Hiệu năng bộ thu",
+   "type": "single",
+   "stem": "Công thức tính hàm $\\mathrm{erfc}(x)$ là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac1{\\sqrt{2\\pi\\sigma^2}}e^{-\\frac{(x-\\mu)^2}{2\\sigma^2}}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac2{\\sqrt\\pi}\\int_x^\\infty e^{-z^2}dz$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac1{\\sqrt\\pi}\\int_{-x}^\\infty e^{-z^2}dz$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac1{\\sqrt{\\pi\\sigma^2}}e^{-\\frac{(x-\\mu)^2}{2\\sigma^2}}$"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c7",
+     "pages": [
+      1,
+      2
+     ],
+     "no": 3,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c7_03.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c7:04",
+   "subject": "communication-engineering",
+   "chapter": 7,
+   "topic": "Hiệu năng bộ thu",
+   "type": "multiple",
+   "stem": "Công thức tính xác suất lỗi ký hiệu $P_s(e)$ là (giả sử tất cả $s_i$ đều có xác suất xuất hiện như nhau):",
+   "options": [
+    {
+     "key": "A",
+     "text": "$P_s(e)=\\sum_{i=1}^mP_s(e\\mid s_T=s_i)\\,P(s_T=s_i)$"
+    },
+    {
+     "key": "B",
+     "text": "$P_s(e)=\\frac1m\\sum_{i=1}^mP_s(e\\mid s_T=s_i)$"
+    },
+    {
+     "key": "C",
+     "text": "$P_s(e)=P(s_R\\ne s_T\\mid s_T=s_i)$"
+    },
+    {
+     "key": "D",
+     "text": "$P_s(e)=\\sum_{j\\ne i}P(\\rho\\in V(s_j)\\mid s_T=s_i)$"
+    }
+   ],
+   "answer": [
+    "A",
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c7",
+     "pages": [
+      2
+     ],
+     "no": 4,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c7_04.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c7:05",
+   "subject": "communication-engineering",
+   "chapter": 7,
+   "topic": "Hiệu năng bộ thu",
+   "type": "multiple",
+   "stem": "Tính xác suất lỗi của hệ thống biết hệ thống có chòm sao điều chế $M=\\{s_1(t)=5P_T(t),\\ s_2(t)=-5P_T(t)\\}$, nhiễu tuân theo phân phối Gaussian $n\\sim N(0,N_0)$. Phát biểu nào sau đây là đúng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$P_b(e)=\\frac12\\mathrm{erfc}\\left(\\sqrt{\\frac{25T}{2N_0}}\\right)$"
+    },
+    {
+     "key": "B",
+     "text": "$P_s(e)=\\frac12\\mathrm{erfc}\\left(\\sqrt{\\frac{25T}{2N_0}}\\right)$"
+    },
+    {
+     "key": "C",
+     "text": "$P_b(e)=\\frac12\\mathrm{erfc}\\left(\\sqrt{\\frac{25}{2N_0}}\\right)$"
+    },
+    {
+     "key": "D",
+     "text": "$P_s(e)=\\frac12\\mathrm{erfc}\\left(\\sqrt{\\frac{25}{2N_0}}\\right)$"
+    }
+   ],
+   "answer": [
+    "A",
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c7",
+     "pages": [
+      2
+     ],
+     "no": 5,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c7_05.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c7:06",
+   "subject": "communication-engineering",
+   "chapter": 7,
+   "topic": "Hiệu năng bộ thu",
+   "type": "single",
+   "stem": "Cho biến ngẫu nhiên $X\\sim\\mathcal N(\\mu,\\sigma)$. Trong những phát biểu sau đây, phát biểu nào là đúng về hàm mật độ xác suất (pdf) của $X$?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hàm mật độ xác suất của $X$ được cho bởi $f_X(x)=\\frac1{\\sigma\\sqrt{2\\pi}}\\exp\\left(-\\frac{(x-\\mu)^2}{2\\sigma^2}\\right)$."
+    },
+    {
+     "key": "B",
+     "text": "Hàm mật độ xác suất của $X$ có giá trị lớn nhất tại $x=\\mu+\\sigma$."
+    },
+    {
+     "key": "C",
+     "text": "Hàm mật độ xác suất của $X$ là một hàm đa thức bậc hai."
+    },
+    {
+     "key": "D",
+     "text": "Hàm mật độ xác suất của $X$ không phụ thuộc vào giá trị của $\\sigma$."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c7",
+     "pages": [
+      2
+     ],
+     "no": 6,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c7_06.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c7:07",
+   "subject": "communication-engineering",
+   "chapter": 7,
+   "topic": "Hiệu năng bộ thu",
+   "type": "single",
+   "stem": "Cho hàm $\\mathrm{erfc}(x)$ được định nghĩa như sau: $\\mathrm{erfc}(x)=\\frac2{\\sqrt\\pi}\\int_x^\\infty e^{-t^2}dt$. Xét biến ngẫu nhiên $X\\sim\\mathcal N(\\mu,\\sigma)$. Xác suất $P(X>x)$ được biểu diễn như thế nào dưới dạng hàm $\\mathrm{erfc}(\\cdot)$?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$P(X>x)=\\mathrm{erfc}\\left(\\frac{x-\\mu}{\\sigma\\sqrt2}\\right)$"
+    },
+    {
+     "key": "B",
+     "text": "$P(X>x)=1-\\frac12\\mathrm{erfc}\\left(\\frac{x-\\mu}{\\sigma\\sqrt2}\\right)$"
+    },
+    {
+     "key": "C",
+     "text": "$P(X>x)=1-\\mathrm{erfc}\\left(\\frac{x-\\mu}{\\sigma\\sqrt2}\\right)$"
+    },
+    {
+     "key": "D",
+     "text": "$P(X>x)=\\frac12\\mathrm{erfc}\\left(\\frac{x-\\mu}{\\sigma\\sqrt2}\\right)$"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c7",
+     "pages": [
+      3
+     ],
+     "no": 7,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c7_07.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c7:08",
+   "subject": "communication-engineering",
+   "chapter": 7,
+   "topic": "Hiệu năng bộ thu",
+   "type": "single",
+   "stem": "Xét một hệ thống có chùm tín hiệu trong cơ sở trực chuẩn một chiều ($d=1$) gồm bốn tín hiệu ($m=4$), đối xứng qua gốc tọa độ: $\\overline M=\\{s_1=-3\\alpha,\\ s_2=-\\alpha,\\ s_3=\\alpha,\\ s_4=3\\alpha\\}$, trong đó $\\alpha>0$. Khi gửi tín hiệu $s_T\\in\\overline M$ qua kênh AWGN với mật độ phổ công suất nhiễu $N_0/2$, nhận được tín hiệu $r=s_T+n$, trong đó $n$ là nhiễu Gaussian với phương sai $\\sigma^2=N_0/2$. Sử dụng tiêu chuẩn ML, xác suất lỗi ký hiệu $P_s(e)$ được biểu diễn dưới dạng hàm của $\\alpha$ và $N_0$ là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$P_s(e)=2\\,\\mathrm{erfc}\\left(\\frac{2\\alpha}{\\sqrt{N_0}}\\right)$"
+    },
+    {
+     "key": "B",
+     "text": "$P_s(e)=\\frac34\\,\\mathrm{erfc}\\left(\\frac{2\\alpha}{\\sqrt{N_0}}\\right)$"
+    },
+    {
+     "key": "C",
+     "text": "$P_s(e)=\\frac34\\,\\mathrm{erfc}\\left(\\frac{\\alpha}{\\sqrt{N_0}}\\right)$"
+    },
+    {
+     "key": "D",
+     "text": "$P_s(e)=3\\,\\mathrm{erfc}\\left(\\frac{2\\alpha}{\\sqrt{N_0}}\\right)$"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c7",
+     "pages": [
+      3
+     ],
+     "no": 8,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c7_08.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c7:09",
+   "subject": "communication-engineering",
+   "chapter": 7,
+   "topic": "Hiệu năng bộ thu",
+   "type": "single",
+   "stem": "Xét một hệ thống có chùm tín hiệu trong cơ sở trực chuẩn một chiều ($d=1$) gồm 16 tín hiệu ($m=16$), đối xứng qua gốc tọa độ: $\\overline M=\\{s_k=(2k-1-m)\\alpha,\\ k=1,2,\\ldots,m\\}$, trong đó $\\alpha>0$. Khi gửi tín hiệu $s_T\\in\\overline M$ qua kênh AWGN với mật độ phổ công suất nhiễu $N_0/2$, nhận được $r=s_T+n$, với $n$ là nhiễu Gaussian có phương sai $\\sigma^2=N_0/2$. Sử dụng tiêu chuẩn ML, xác suất lỗi ký hiệu $P_s(e)$ dưới dạng hàm của tỉ số $E_b/N_0$ là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$P_s(e)=\\frac{15}8\\mathrm{erfc}\\left(\\sqrt{\\frac{2E_b}{5N_0}}\\right)$"
+    },
+    {
+     "key": "B",
+     "text": "$P_s(e)=\\frac{15}{16}\\mathrm{erfc}\\left(\\sqrt{\\frac{4E_b}{85N_0}}\\right)$"
+    },
+    {
+     "key": "C",
+     "text": "$P_s(e)=\\frac{15}{16}\\mathrm{erfc}\\left(\\sqrt{\\frac{E_b}{85N_0}}\\right)$"
+    },
+    {
+     "key": "D",
+     "text": "$P_s(e)=\\frac{15}8\\mathrm{erfc}\\left(\\sqrt{\\frac{4E_b}{5N_0}}\\right)$"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c7",
+     "pages": [
+      3,
+      4
+     ],
+     "no": 9,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c7_09.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c7:10",
+   "subject": "communication-engineering",
+   "chapter": 7,
+   "topic": "Hiệu năng bộ thu",
+   "type": "single",
+   "stem": "Xét một hệ thống có chùm tín hiệu trong cơ sở trực chuẩn hai chiều ($d=2$) gồm bốn tín hiệu ($m=4$), được biểu diễn như sau: $\\overline M=\\{s_1=(\\alpha,0),\\ s_2=(0,\\alpha),\\ s_3=(-\\alpha,0),\\ s_4=(0,-\\alpha)\\}$, trong đó $\\alpha>0$. Khi gửi tín hiệu $s_T\\in\\overline M$ qua kênh AWGN với mật độ phổ công suất nhiễu $N_0/2$, nhận được $r=s_T+n$, với $n$ là nhiễu Gaussian có phương sai $\\sigma^2=N_0/2$ trên mỗi trục. Sử dụng tiêu chuẩn ML, xác suất lỗi ký hiệu $P_s(e)$ biểu diễn dưới dạng hàm của tỉ số $E_b/N_0$ là bao nhiêu khi $E_b/N_0\\to+\\infty$?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$P_s(e)=\\mathrm{erfc}\\left(\\sqrt{\\frac{E_b}{N_0}}\\right)$"
+    },
+    {
+     "key": "B",
+     "text": "$P_s(e)=\\frac34\\mathrm{erfc}\\left(\\sqrt{\\frac{E_b}{N_0}}\\right)$"
+    },
+    {
+     "key": "C",
+     "text": "$P_s(e)=\\frac32\\mathrm{erfc}\\left(\\sqrt{\\frac{E_b}{N_0}}\\right)$"
+    },
+    {
+     "key": "D",
+     "text": "$P_s(e)=2\\,\\mathrm{erfc}\\left(\\sqrt{\\frac{E_b}{N_0}}\\right)$"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c7",
+     "pages": [
+      4
+     ],
+     "no": 10,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c7_10.webp"
+   ]
+  }
+ ]
+}

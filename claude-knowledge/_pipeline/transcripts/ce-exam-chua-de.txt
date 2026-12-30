@@ -1,0 +1,506 @@
+@doc ce-exam-chua-de
+Q|c0c15d|1,8|1|Hệ thống truyền thông
+Một hệ thống truyền thông hoàn chỉnh bao gồm?
+A) Nguồn tin, Kênh truyền, Bộ thu, Bộ chuyển đổi đầu ra
+B) Bản tin, Bộ phát, Kênh truyền, Bộ thu
+C) Bộ chuyển đổi đầu vào, Bộ phát, Kênh truyền, Bộ thu, Bộ chuyển đổi đầu ra
+D) Bộ phát, Kênh truyền, Bộ thu
+ans=C|src=solution
+Q|439329|1,7|2|Miền thời gian và miền tần số
+Phát biểu nào sau đây là đúng (chọn đáp án đúng nhất)?
+A) Biểu diễn miền thời gian và biểu diễn miền tần số cho chúng ta thông tin về thông lượng của kênh truyền
+B) Biểu diễn miền thời gian và biểu diễn miền tần số cho chúng ta hiểu biết đầy đủ về tính chất của tín hiệu
+C) Biểu diễn miền thời gian và biểu diễn miền tần số cho chúng ta thông tin về tính chất của nguồn tin và kênh truyền
+D) Biểu diễn miền thời gian và biểu diễn miền tần số cho chúng ta thông tin về phổ của tín hiệu, phục vụ thiết kế bộ thu
+ans=D|src=solution
+Q|ff02cb|1,7|1|Băng thông
+Băng thông của tín hiệu là gì?
+A) Vùng tần số được Cục tần số cấp phép cho kênh truyền
+B) Tốc độ truyền dữ liệu của nguồn tin
+C) Vùng tần số mà phần lớn năng lượng của tín hiệu tập trung ở đó
+D) Tốc độ truyền tối đa của kênh truyền
+ans=C|src=solution|sel=B
+Q|x-2psk|1|11|Điều chế 2-PSK
+2-PSK?
+A) Dữ liệu nhị phân được biểu diễn theo 2 giá trị thay đổi của góc pha tín hiệu cosine
+B) Dữ liệu nhị phân được biểu diễn theo 2 giá trị thay đổi của góc pha
+C) Dữ liệu nhị phân được biểu diễn theo 2 giá trị thay đổi của tần số
+D) Không có phương án đúng
+ans=A|src=solution|sel=A
+Q|x-white|1,7|4|Nhiễu AWGN
+Tính chất "white" của AWGN là gì?
+A) Không có đáp án đúng
+B) Mật độ công suất phổ tạp âm như nhau ở tần số cao và khác nhau ở tần số thấp
+C) Mật độ công suất phổ tạp âm như nhau trên mọi tần số
+D) Mật độ công suất phổ tạp âm như nhau ở tần số thấp, và khác nhau ở tần số cao
+ans=C|src=solution|sel=B
+Q|441358|1,2,8|4|Gram-Schmidt
+Thuật toán Gram-Schmidt dùng để làm gì?
+A) Xây dựng cơ sở trực giao của chùm tín hiệu
+B) Xây dựng cơ sở trực chuẩn của chùm tín hiệu
+C) Xây dựng các biểu diễn phối hợp tuyến tính của tín hiệu trong chùm
+D) Không có đáp án đúng
+ans=B|src=solution|sel=B
+Q|8eb338|2,9,10|6|Bộ lọc phối hợp
+Bộ lọc phối hợp dùng để làm gì?
+A) Xác định biểu diễn vector
+B) Tính phép chiếu tín hiệu nhận được lên các tín hiệu trong cơ sở trực chuẩn
+C) Tính vùng Voronoi
+D) Chống lại hiện tượng ISI
+ans=B|src=solution
+exp=Ghi chú tay trong nguồn: $h(t)=b_j(T-t)$.
+Q|x-bpsk|2,8|11|Điều chế 2-PSK
+BPSK điều chế với?
+A) 1 bit/ký hiệu
+B) 4 bit/ký hiệu
+C) 2 bit/ký hiệu
+D) Không có đáp án đúng
+ans=A|src=solution|sel=A
+Q|x-isi|2,8,9|9|Nhiễu liên ký hiệu
+Khái niệm ISI là gì?
+A) Inter Signaling Interference
+B) Inter Symbol Interference
+C) Inter Signal Interference
+D) Không có đáp án đúng
+ans=B|src=solution|sel=B
+Q|de6a9f|2,8|10|Điều chế tuyến tính
+Phát biểu nào đúng: Điều chế tuyến tính (linear modulation)?
+A) A và B
+B) B: băng thông tín hiệu băng cơ sở sẽ tập trung quanh tần số sóng mang ($f_0$) và giá trị đối xứng ($-f_0$)
+C) A: là kỹ thuật đưa phổ tín hiệu lên tần số sóng mang tương ứng
+D) Không có đáp án đúng
+ans=A|src=solution
+Q|dde562|3,7|1|Hệ thống truyền thông số tốt
+Điều kiện nào cần thỏa mãn để có một hệ thống truyền thông kỹ thuật số tốt
+A) Tất cả các phương án đều đúng
+B) Độ tin cậy cao
+C) Công suất truyền thấp
+D) Tốc độ truyền cao
+ans=A|src=solution|sel=A
+Q|x-noise|3,8|4|Nhiễu AWGN
+Tạp âm trong chương trình học có tính chất gì?
+A) Trắng, cộng, gaussian và ergodic
+B) Trắng, cộng, gaussian
+C) Trắng, cộng, gaussian và nhân tạo
+D) Trắng, cộng
+ans=A|src=solution|sel=A
+exp=Ghi chú trong nguồn: ergodic — thống kê độc lập với thời gian.
+Q|a30a8f|3|2|Tín hiệu công suất
+Phát biểu nào sau đây đúng với tín hiệu công suất $g(t)$
+A) Tín hiệu công suất hội tụ đến một giá trị dương
+B) Tín hiệu công suất có thể là hàm tuần hoàn
+C) Tín hiệu có thể vừa là tín hiệu năng lượng và tín hiệu công suất tùy thuộc vào khoảng thời gian xem xét
+D) Tín hiệu công suất phân kỳ khi $t\to\infty$
+ans=B|src=solution
+Q|x-conv|3|2|Biến đổi Fourier
+Tích chập trong miền thời gian là phép nhân trong …?
+A) Miền phẳng (Plane domain)
+B) Miền tần số
+C) Miền không gian
+D) Miền thời gian
+ans=B|src=solution|sel=B
+note=Đề bài do người chữa viết tay.
+Q|496b27|3|9|Bộ lọc thông thấp
+Phát biểu nào sau đây về đáp ứng tần số của bộ lọc thông thấp là đúng
+A) Cho qua tất cả tần số dưới tần số cắt
+B) Cho qua tất cả tần số trên tần số đã xác định trước
+C) Cho qua tất cả tần số giống nhau
+D) Cho qua tất cả tần số trên tần số cắt
+ans=A|src=solution|sel=A
+Q|a9670d|3,4|9|Bộ lọc căn cos nâng
+Đáp ứng xung của bộ lọc root-raised cosine được xác định bởi
+A) Một hàm chữ nhật
+B) Một hàm sin
+C) Một hàm root raised cosine
+D) Một hàm raised cosine
+ans=C|src=solution|sel=C
+Q|3d3464|4|9|Bộ lọc căn cos nâng
+Bộ lọc root raised cosine có thể
+A) Giảm nhiễu liên ký tự trong tín hiệu nhận được
+B) Tăng thành phần tần số thấp của tín hiệu mong muốn
+C) Giảm thiểu tất cả nhiễu tần số từ tín hiệu nhận được
+D) Không có đáp án đúng
+ans=A|src=solution
+Q|aa54ce|4|9|Tiêu chuẩn Nyquist
+Ví dụ về các bộ lọc thỏa mãn tiêu chí Nyquist không có ISI
+A) Cả bộ lọc raised và bộ lọc root raised cosine
+B) Bộ lọc Raised
+C) Bộ lọc Root raised cosine filter
+D) Bộ lọc Cosine
+ans=A|src=solution|sel=C
+note=Người chữa chọn A (RRC, Raised, RC → No ISI). Chặt chẽ hơn: một bộ lọc RRC đơn lẻ không thoả Nyquist, chỉ cặp RRC phát–thu (tích bằng RC) mới thoả.
+Q|99fd74|4|3|Tốc độ ký hiệu
+Tỷ lệ kí hiệu (symbol rate) cho biết
+A) Tỷ lệ nhận ký tự tối đa có
+B) Tốc độ truyền ký tự tối đa
+C) Băng thông tối đa được phân bổ cho hệ thống
+D) Giá trị ISI tối đa cho phép
+ans=B|src=solution|sel=B
+Q|2c8747|4|2|Định lý lấy mẫu
+Theo định lý lấy mẫu Nyquist-Shannon, hiện tượng aliasing xuất hiện nếu
+A) Tốc độ lấy mẫu phải nhỏ hơn hai lần băng thông hệ thống
+B) Hiệu ứng aliasing được hỗ trợ bởi một định lý khác, không phải định lý Nyquist-Shannon
+C) Tốc độ lấy mẫu ít nhất gấp đôi băng thông hệ thống
+D) Tín hiệu được lấy mẫu thưa
+ans=A|src=solution
+exp=Điều kiện không chồng phổ: $f_s\ge2f_{max}$.
+Q|x-snr|4,5|1|SNR
+SNR đề cập đến
+A) Serial to notch ratio
+B) Tỷ số tín hiệu trên nhiễu
+C) Serial to noise ratio
+D) Tỷ số tín hiệu trên notch
+ans=B|src=solution
+Q|x-mf-shape|5|6|Bộ lọc phối hợp
+Xét dạng xung của tín hiệu $s(t)$ như hình (tăng tuyến tính từ 0 tại $t=0$ đến 1 tại $t=T$). Đáp ứng xung của bộ lọc phối hợp (matched filter) cho tín hiệu này là
+A) Xung tam giác: tăng từ 0 đến 1 rồi giảm về 0
+B) Xung răng cưa tăng từ 0 (tại 0) đến 1 (tại T), giống s(t)
+C) Xung răng cưa giảm từ 1 (tại 0) về 0 (tại T)
+D) Xung răng cưa tăng từ 0 (tại -T) đến 1 (tại 0)
+ans=C|src=solution|sel=A
+exp=$h(t)=s(T-t)$: lật tín hiệu theo thời gian rồi dịch $T$.
+fig=5:0.0,0.22,0.55,0.53
+Q|d4d4f6|5|6|Bộ lọc phối hợp
+Phát biểu nào sau đây đúng về bộ lọc phối hợp (matched filter)
+A) Nó đo lường mối tương quan giữa tín hiệu nhận được và đáp ứng xung của nó
+B) Các đặc tính của bộ lọc phối hợp (matched filter) phù hợp với tín hiệu đầu vào
+C) Đáp ứng xung của bộ lọc phối hợp (matched filter) phụ thuộc vào hình dạng tín hiệu
+D) Tất cả đáp án trên
+ans=D|src=solution
+Q|3b6d0f|5,6|6|Bộ lọc phối hợp
+Đối với một tín hiệu truyền đi $s(t)$ được định nghĩa như sau $s(t)=A$ nếu $0\le t\le1$ và $2\le t\le4$, ngược lại $s(t)=0$. Tín hiệu nhận được $r(t)=s(t)+n(t)$ trong đó $n(t)$ là nhiễu với mật độ phổ công suất $N_0/2$ [W/Hz]. Tỷ số tín hiệu trên nhiễu tối đa tại đầu ra của bộ lọc thích nghi là
+A) $6A^2/N_0$
+B) $2A^2/N_0$
+C) $4A^2/N_0$
+D) $A^2/N_0$
+ans=A|src=solution
+exp=$E=\int_0^1A^2dt+\int_2^4A^2dt=3A^2$; $SNR_{max}=\frac{E}{N_0/2}=\frac{6A^2}{N_0}$.
+Q|a48bea|6|6|Bộ lọc phối hợp
+Nếu tín hiệu đầu vào $s(t)=e^{-|t|}$ được đưa đến bộ lọc thích nghi, tín hiệu đầu ra sẽ có phổ biên độ là
+A) $\frac{2}{1+\omega^2}$
+B) $\frac{2}{(1+\omega^2)^2}$
+C) $\frac{4}{(1+\omega^2)^2}$
+D) $\frac{1}{1+\omega^2}$
+ans=C|src=derived
+exp=$S(\omega)=\frac{2}{1+\omega^2}$. Bộ lọc thích nghi có $|H(\omega)|=|S(\omega)|$ nên đầu ra $|Y(\omega)|=|S(\omega)|^2=\frac{4}{(1+\omega^2)^2}$.
+note=Người chữa trong nguồn khoanh A (đó là phổ của tín hiệu vào, chưa nhân với bộ lọc).
+Q|x-rx-process|6|5|Quyết định tại bộ thu
+Quy trình xác định bit nhận được tại bộ thu?
+A) Sử dụng Voronoi và Maximum Likelihood, kết hợp ánh xạ ngược
+B) Chiếu tín hiệu nhận được lên các tín hiệu trong cơ sở trực chuẩn, xác định biểu diễn vector của tín hiệu "gần nhất", ánh xạ ngược xác định bit truyền
+C) Không có đáp án đúng
+D) Sử dụng tiêu chí Maximum Likelihood
+ans=B|src=solution
+Q|x-digital-adv|6|1|Ưu nhược điểm truyền thông số
+Đâu là ưu điểm của truyền thông kỹ thuật số so với truyền thông tương tự (chọn đáp án đúng nhất)?
+A) Kháng tạp âm và tạo thuận lợi cho việc ứng dụng các kỹ thuật tiên tiến trong xử lý tín hiệu
+B) Chi phí và độ phức tạp thấp hơn
+C) Kháng tạp âm và nâng cao độ trung thực của bản tin nhận được so với bản tin gốc
+D) Kháng tạp âm và tăng an toàn, bảo mật thông tin
+ans=A|src=solution
+Q|x-ortho-basis|6|4|Cơ sở trực chuẩn
+Cơ sở trực chuẩn được xây dựng từ một chùm tín hiệu là?
+A) Tập hợp các tín hiệu trực giao lẫn nhau, có năng lượng hữu hạn, với số phần tử nhỏ nhất đủ để biểu diễn các tín hiệu trong chùm
+B) Không có đáp án đúng
+C) Tập hợp các tín hiệu trực giao
+D) Tập hợp các tín hiệu trực giao lẫn nhau và có năng lượng đơn vị, với số phần tử nhỏ nhất đủ để biểu diễn các tín hiệu trong chùm
+ans=D|src=solution
+Q|x-digital-dis|7|1|Ưu nhược điểm truyền thông số
+Nhược điểm của truyền thông kỹ thuật số
+A) Chi phí thấp hơn
+B) Phức tạp hơn
+C) Cần nhiều băng thông và phức tạp hơn
+D) Cần nhiều băng thông
+ans=C|src=solution
+Q|x-eye|7|10|Biểu đồ mắt
+Công dụng của eye diagram?
+A) Không có đáp án đúng
+B) Xác định thời điểm lấy mẫu tối ưu xác định đầu ra bộ lọc phối hợp
+C) Xác định tần suất lấy mẫu xác định đầu ra bộ lọc phối hợp
+D) Xác định thời điểm truyền tín hiệu
+ans=B|src=solution
+Q|x-mpsk|7|11|Điều chế m-PSK
+M-PSK là gì?
+A) Dữ liệu nhị phân được biểu diễn theo m giá trị thay đổi của góc pha tín hiệu cosine
+B) Dữ liệu nhị phân được biểu diễn theo m giá trị thay đổi của góc pha
+C) Không có phương án đúng
+D) Dữ liệu nhị phân được biểu diễn theo m giá trị thay đổi của tần số
+ans=A|src=solution
+Q|x-why-isi|7|9|Nhiễu liên ký hiệu
+Tại sao xuất hiện ISI?
+A) Do lọc tín hiệu phù hợp kênh truyền
+B) Do tần số quá cao
+C) Do biên độ tín hiệu lớn
+D) Do truyền dữ liệu quá nhanh
+ans=A|src=solution
+exp=Hiện tượng ISI xảy ra bên miền thời gian sau lọc bên miền tần số.
+Q|x-tcpip|7,8|1|Hệ thống truyền thông
+Kỹ thuật truyền thông nằm chủ yếu ở tầng nào trong mô hình TCP/IP
+A) Tầng Vật lý
+B) Tầng Liên kết dữ liệu
+C) Không có đáp án đúng
+D) Tất cả các tầng, trừ tầng ứng dụng
+ans=A|src=solution
+Q|x-why-basis|8|4|Cơ sở trực chuẩn
+Tại sao phải biểu diễn tín hiệu qua cơ sở trực chuẩn?
+A) Để đưa bài toán xác định bit dữ liệu truyền đi thông qua xác định dạng biểu diễn vector tương ứng trên không gian tọa độ
+B) Để đưa bài toán xác định bit dữ liệu truyền đi thông qua xác định dạng sóng tín hiệu tương ứng
+C) Để dễ dàng nhận dòng bit
+D) Để truyền dòng bit hiệu quả hơn
+ans=A|src=solution
+Q|x-4ask|8|10|Điều chế ASK
+4-ASK là phương pháp mã hóa tín hiệu mà?
+A) Dữ liệu nhị phân được biểu diễn theo 4 mức biên độ tín hiệu
+B) Dữ liệu nhị phân được biểu diễn theo 4 mức biên độ tín hiệu cosine
+C) Dữ liệu nhị phân được biểu diễn theo 4 mức tần số tín hiệu
+D) Dữ liệu nhị phân được biểu diễn theo 4 mức giá trị tín hiệu
+ans=B|src=solution
+Q|x-digitize|8|1|Số hóa
+Quy trình chuyển mẫu tín hiệu tương tự sang dạng số được gọi là?
+A) Rời rạc hóa
+B) Lượng tử hóa
+C) Số hóa
+D) Điều chế
+ans=C|src=solution
+Q|x-diff|8|1|Tạp âm
+Điều gì làm tín hiệu nhận được khác với tín hiệu đã được truyền đi (chọn đáp án đúng nhất)?
+A) Do xuất hiện của các hiện tượng gây nhiễu nhân tạo
+B) Do xuất hiện của tạp âm
+C) Do xuất hiện của các hiện tượng gây nhiễu tự nhiên
+D) Do xuất hiện của tạp âm và các nguồn nhiễu
+ans=B|src=solution
+note=Phương án C, D bổ sung từ đề cuối kỳ 20211 câu 15 (thứ tự gốc ở đó khác). D cũng hợp lý theo nghĩa rộng; người chữa chọn B.
+Q|x-fsk|9|11|Các loại điều chế
+Hai giá trị nhị phân được biểu diễn bởi hai tần số khác nhau trong?
+A) PSK
+B) ASK
+C) FSK
+D) Không có phương án nào đúng
+ans=C|src=solution
+Q|x-env|9|1|Ưu nhược điểm truyền thông số
+Truyền thông số thì …… với thay đổi của môi trường
+A) không phụ thuộc
+B) ít mẫn cảm
+C) không có đáp án đúng
+D) mẫn cảm
+ans=B|src=solution
+Q|x-power-sig|9|2|Tín hiệu công suất
+Tín hiệu công suất là tín hiệu?
+A) là tín hiệu tuần hoàn và có năng lượng hữu hạn
+B) là tín hiệu tuần hoàn và tồn tại trong khoảng thời gian xác định
+C) không có đáp án đúng
+D) là tín hiệu có năng lượng không hữu hạn
+ans=D|src=solution
+Q|x-ser-ber|9|7|Tỉ lệ lỗi ký hiệu và lỗi bit
+Khi nào thì SER tương ứng với BER?
+A) Không có đáp án đúng
+B) Thời gian truyền ký hiệu gấp m lần thời gian truyền dòng bit
+C) Tốc độ truyền ký hiệu và tốc độ truyền dòng bit là như nhau
+D) Thời gian truyền dòng bit gấp m lần thời gian truyền ký hiệu
+ans=C|src=solution
+Q|x-digital-msg|9|1|Dữ liệu số
+Bản tin nào sau đây là bản tin số (digital)?
+A) File nhạc
+B) Bản ghi hình
+C) Đo đạc của nhiệt kế phòng làm việc
+D) Bản ghi âm thanh
+ans=A|src=solution
+exp=Người chữa đánh dấu: file nhạc là D (digital); bản ghi hình (băng đen), nhiệt kế, bản ghi âm thanh là A (analog).
+Q|x-temp|9|1|Tạp âm
+Nhiệt độ hoạt động của bộ thu phải:
+A) Không ảnh hưởng đến khả năng thu nhận
+B) Thấp
+C) Cao
+D) Không có đáp án đúng
+ans=B|src=derived
+exp=Công suất tạp âm nhiệt $N=kTB$ tăng theo nhiệt độ, nên bộ thu cần nhiệt độ thấp để giảm nhiễu.
+note=Người chữa trong nguồn khoanh A; hai kết quả mâu thuẫn, cần hỏi giảng viên.
+Q|x-awgn|9|4|Nhiễu AWGN
+Kênh AWGN là viết tắt của gì?
+A) Add White Gauss Noise
+B) Additive White Gauss Noise
+C) Additive White Gaussian Noise
+D) Additional White Gaussian Noise
+ans=C|src=solution
+Q|x-bitrate|10|3|Tốc độ bit
+Số lượng bit truyền trong một giây được gọi là?
+A) Tốc độ mã hóa
+B) Tốc độ điều chế
+C) Tốc độ truyền dữ liệu
+D) Không có đáp án đúng
+ans=C|src=derived
+exp=Đó là tốc độ bit $R_b$ (tốc độ truyền dữ liệu, bit/s).
+note=Người chữa chỉ ghi "$R_b$ ???", không chốt đáp án.
+Q|x-ergodic|10|4|Quá trình ergodic
+Thế nào là một tiến trình ergodic?
+A) Thuộc tính thời thống kê có thể được nghiên cứu từ thuộc tính thời gian
+B) Thuộc tính thời gian có thể được nghiên cứu từ thuộc tính thống kê
+C) Thuộc tính thời gian và thuộc tính thống kê tương tự nhau
+D) Tất cả đều đúng
+ans=C|src=solution
+Q|x-cycle|10|3|Tốc độ bit
+Nếu tần số tín hiệu bằng m lần tốc độ truyền dòng bit R thì trong một chu kỳ tín hiệu sẽ truyền được?
+A) (1/m)·R (bit)
+B) 1/(mR) (bit)
+C) mR (bit)
+D) (1/m) (bit)
+ans=D|src=solution
+exp=$f=mR_b\Rightarrow\frac1T=mR_b\Rightarrow R_bT=\frac1m$.
+Q|gk2-01|11|9|Tiêu chuẩn Nyquist
+(Bài kiểm tra giữa kỳ số 2 – Đề 02) 1) Bộ lọc thông thấp lý tưởng có thoả mãn tiêu chuẩn Nyquist trong miền tần số không?
+A) Có
+B) Không
+ans=A|src=solution
+Q|gk2-02|11|9|Nhiễu liên ký hiệu
+Cho không gian tín hiệu M được sinh bởi vector trực chuẩn $p(t)$ trong miền thời gian $[0,T]$. Giả sử sử dụng bộ lọc phối hợp với đáp ứng xung $h(t)=p(T-t)$. Khi đó, nếu phổ tần số $X(f)$ của $x(t)=p(t)*h(t)$ có thành phần tần số lớn nhất lớn hơn $1/T$ thì phát biểu nào sau đây là đúng?
+A) Hệ thống chắc chắn bị hiện tượng nhiễu ISI với bất kỳ lựa chọn hàm x(t) nào
+B) Luôn lựa chọn được hàm x(t) để hệ thống loại bỏ được hiện tượng nhiễu ISI
+C) Cả A và B đều không đúng
+D) Cả A và B đều đúng
+ans=B|src=solution
+Q|gk2-03|11|9|Bộ lọc cos nâng
+Một bộ lọc cos nâng (raised cosine) với hệ số uốn là 0.01 có thoả mãn tiêu chuẩn Nyquist trong miền thời gian không?
+A) Không kết luận được
+B) Không
+C) Có
+ans=C|src=solution
+Q|gk2-04|11|9|Bộ lọc căn cos nâng
+Hệ số uốn của bộ lọc RRC càng lớn thì hiệu suất phổ càng giảm, đúng hay sai?
+A) Đúng
+B) Sai
+ans=A|src=solution
+exp=Với 2-PAM: $\eta=\frac{2}{1+\alpha}$ bps/Hz.
+Q|gk2-05|11|10|Điều chế băng tần dải qua
+Phương án nào sau đây chỉ gồm các kỹ thuật điều chế băng tần dải qua?
+A) M-PSK, M-QAM, M-PAM
+B) 2-QAM, BPSK, 2-PAM
+C) 4-PSK, 4-QAM, 4-FSK
+D) Không có đáp án
+ans=C|src=solution
+exp=PAM là điều chế băng cơ sở nên A, B bị loại.
+Q|gk2-06|11|10|Điều chế băng tần dải qua
+Phát biểu nào sau đây là đúng?
+A) Điều chế băng tần dải qua có mật độ phổ công suất tập trung xung quanh tần số $f_0\neq0$
+B) Điều chế băng tần dải qua có mật độ phổ công suất tập trung xung quanh tần số $nf_0$ (với $n\in N, f_0\neq0$)
+C) Điều chế băng tần dải qua có mật độ phổ công suất tập trung xung quanh tần số $f_0=0$
+D) Không có đáp án
+ans=A|src=solution
+Q|gk2-07|11|10|Điều chế 2-PAM
+Trong không gian tín hiệu 2-PAM mỗi dạng sóng tín hiệu được truyền đi tương ứng với bao nhiêu bit?
+A) 1 bit
+B) 2 bit
+C) 3 bit
+D) 4 bit
+ans=A|src=solution
+Q|gk2-08|11|10|Hiệu suất phổ PAM
+Phương pháp điều chế số 2-PAM sử dụng bộ lọc thông thấp lý tưởng, có tốc độ truyền bit là 5 kbps thì hiệu suất phổ là bao nhiêu?
+ans=2 bps/Hz|src=solution
+exp=$\eta=2\log_2M=2$ bps/Hz với bộ lọc thông thấp lý tưởng.
+Q|gk2-09|11|10|Hiệu suất phổ PAM
+Cho một kênh với băng thông 1 kHz và tín hiệu truyền qua kênh này với sử dụng không gian 2-PAM và bộ lọc thông thấp lý tưởng. Tốc độ truyền bit lớn nhất có thể đạt được là bao nhiêu?
+ans=2000 bps|src=solution
+exp=$R_b=2B=2\cdot1000=2000$ bps.
+Q|gk2-10|11|10|Biểu đồ mắt
+Biểu đồ mắt (eye diagram) dùng để làm gì?
+ans=Xác định thời điểm lấy mẫu tối ưu ở đầu ra bộ lọc phối hợp|src=solution
+Q|gk2-11|11|10|Xác suất lỗi PAM
+Hệ thống truyền thông số dùng không gian 2-PAM có thể cung cấp năng lượng truyền cho mỗi bit là $10^{-6}$ [Watt.s]. Biết rằng công suất tạp âm trắng Gauss là $10^{-7}$ [Watt/Hz], xác suất lỗi bit của hệ thống là bao nhiêu? (Tham khảo bảng tra cứu hàm erfc)
+ans=≈ 3.87·10⁻⁶|src=derived
+exp=$P_b=\frac12\mathrm{erfc}\sqrt{E_b/N_0}=\frac12\mathrm{erfc}(\sqrt{10})\approx3.87\cdot10^{-6}$ (hiểu $10^{-7}$ là $N_0$).
+Q|gk2-12|11|7|So sánh xác suất lỗi
+Hệ thống A sử dụng không gian 2-PAM và hệ thống B sử dụng không gian 2-FSK, trong cùng điều kiện nhiễu trắng Gauss thì xác suất lỗi bit của hệ thống A so với hệ thống B là:
+A) Bằng nhau
+B) Lớn hơn
+C) Nhỏ hơn
+D) Không kết luận được
+ans=C|src=derived
+exp=2-PAM (đối cực): $\frac12\mathrm{erfc}\sqrt{E_b/N_0}$; 2-FSK (trực giao): $\frac12\mathrm{erfc}\sqrt{E_b/2N_0}$, kém 3 dB.
+Q|gk2-13|11|10|Điều chế m-PAM
+Không gian tín hiệu 8-PAM có tốc độ truyền bit là 8 kbps. Thời gian tồn tại của mỗi dạng sóng truyền là bao nhiêu?
+ans=0.375 ms|src=derived
+exp=$T=\log_2 8/R_b=3/8000=0.375$ ms.
+Q|gk2-14|11|10|Gán nhãn Gray
+Trong chòm sao (constellation) của không gian tín hiệu 16-PAM, khoảng giữa 2 vector sóng truyền có mã Gray lần lượt là 0010 và 1010 là bao nhiêu? Giả sử các dạng sóng truyền có dạng $s(t)=\sum_na[n]p(t-nT)$, với $a[n]=\{+\alpha,-\alpha\}$.
+ans=18α|src=derived
+exp=Thứ tự Gray phản xạ: 0000,0001,0011,0010,0110,0111,0101,0100,1100,1101,1111,1110,1010,1011,1001,1000. 0010 ở vị trí 3, 1010 ở vị trí 12 → 9 bước × $2\alpha=18\alpha$.
+note=Giả định mã Gray phản xạ chuẩn và hai mức kề nhau cách $2\alpha$.
+Q|gk2-15|11|10|Gán nhãn Gray
+Trong chòm sao (constellation) của không gian tín hiệu 16-PAM, khoảng giữa 2 vector sóng truyền có mã Gray lần lượt là 1100 và 1011 là bao nhiêu? Giả sử các dạng sóng truyền có dạng $s(t)=\sum_na[n]p(t-nT)$, với $a[n]=\{+\alpha,-\alpha\}$.
+ans=10α|src=derived
+exp=1100 ở vị trí 8, 1011 ở vị trí 13 → 5 bước × $2\alpha=10\alpha$.
+note=Cùng giả định với câu 14.
+Q|gk2-16|11|11|Điều chế PSK
+Trong điều chế PSK thì các bit thông tin được liên hệ với đại lượng nào?
+A) Tần số sóng mang
+B) Pha của sóng mang
+C) Biên độ sóng mang
+D) Cả pha và biên độ sóng mang
+ans=B|src=solution
+Q|gk2-17|11|10|Hiệu suất phổ PAM
+Không gian tín hiệu 16-PAM có tốc độ truyền bit là 16 kbps. Trong trường hợp bộ lọc thông thấp lý tưởng, hiệu suất phổ là bao nhiêu?
+ans=8 bps/Hz|src=derived
+exp=$\eta=2\log_2 16=8$ bps/Hz ($R_s=4$ kbaud, $B=2$ kHz).
+Q|gk2-18|11|9|Băng thông với bộ lọc RRC
+Không gian tín hiệu 4-PAM có tốc độ truyền bit là 8 kbps. Băng thông tổng trong trường hợp sử dụng bộ lọc thông thấp lý tưởng so với sử dụng bộ lọc RRC có hệ số uốn 0.25 như thế nào?
+ans=Nhỏ hơn 1.25 lần (2 kHz so với 2.5 kHz)|src=derived
+exp=$R_s=4$ kbaud; lý tưởng $B=R_s/2=2$ kHz; RRC $B=\frac{R_s}{2}(1+0.25)=2.5$ kHz.
+Q|gk2-19|11|10|Xác suất lỗi PAM
+Không gian tín hiệu 256-PAM có xác suất lỗi bit xấp xỉ bao nhiêu, giả sử năng lượng để truyền một bit $5\cdot10^{-6}$ [Watt.s] và công suất tạp âm trắng Gauss $10^{-7}$ [Watt/Hz]. (Tham khảo bảng tra cứu hàm erfc)
+ans=≈ 0.106|src=derived
+exp=$P_b\approx\frac{M-1}{M\log_2M}\mathrm{erfc}\sqrt{\frac{3\log_2M}{M^2-1}\frac{E_b}{N_0}}$ với $E_b/N_0=50$: đối số $\approx0.135$, $\mathrm{erfc}\approx0.848$, $P_b\approx0.106$.
+Q|gk2-20|11|10|Điều chế m-PAM
+Trong phương pháp điều chế PAM, nếu tăng số lượng sóng mang thì tốc độ truyền bit sẽ thế nào?
+A) Tăng
+B) Giảm
+C) Không đổi
+D) Chưa kết luận được
+ans=C|src=solution
+Q|gk2-21|11|10|So sánh xác suất lỗi
+Xác suất lỗi bit của phương pháp điều chế 2-PAM so với 2-ASK như thế nào?
+A) Giống nhau
+B) Nhỏ hơn
+C) Lớn hơn
+D) Chưa kết luận được
+ans=A|src=solution
+Q|gk2-22|11|10|Điều chế ASK
+Phổ tín hiệu của phương pháp điều chế 4-ASK tập trung chính ở vùng nào?
+A) Xung quanh tần số $f_0\ (f_0=0)$ Hz
+B) Xung quanh tần số $+f_0\ (f_0\neq0)$ Hz
+C) Xung quanh tần số $\pm f_0\ (f_0\neq0)$ Hz
+D) Không có đáp án đúng
+ans=C|src=solution
+Q|gk2-23|11|10|Điều chế ASK
+Trong trường hợp sử dụng bộ lọc thông thấp lý tưởng, băng thông tổng của phương pháp điều chế 128-ASK là bao nhiêu?
+A) 1 Hz
+B) 2 Hz
+C) 7 Hz
+D) Không xác định được
+ans=D|src=derived
+exp=$B=R_s=R_b/7$ phụ thuộc tốc độ truyền, đề không cho nên không xác định được.
+Q|gk2-24|11|11|Điều chế 2-PSK
+Cho một kênh truyền với băng thông B, được tập trung xung quanh tần số 1 GHz. Nếu sử dụng phương pháp điều chế 2-PSK với bộ lọc thông thấp lý tưởng thì kênh truyền có thể truyền tối đa bao nhiêu bit trên giây?
+ans=B bps|src=derived
+exp=Điều chế thông dải: $B=R_s$, 2-PSK có 1 bit/ký hiệu nên $R_b=B$.
+Q|gk2-25|11|11|Điều chế 2-PSK
+Đầu ra của bộ lọc thông thấp trong sơ đồ thiết kế của bộ giải điều chế 2-PSK phải được lấy mẫu vào thời điểm nào?
+A) Đầu mỗi chu kỳ T
+B) Chính giữa mỗi chu kỳ T
+C) Cuối mỗi chu kỳ T
+D) Tại thời điểm bất kỳ trong chu kỳ T
+ans=C|src=solution
+Q|gk2-26|11|11|Điều chế 4-PSK
+Trong điều chế 4-PSK, giả sử pha ban đầu của tín hiệu sóng truyền $s_1$ là $\pi/6$ thì pha của các tín hiệu còn lại là bao nhiêu?
+ans=2π/3, 7π/6, 5π/3|src=derived
+exp=Các pha cách đều $\pi/2$.
+Q|gk2-27|11,12|11|So sánh xác suất lỗi
+Xác suất lỗi bit của phương pháp điều chế 2-PSK so với 4-PSK như thế nào?
+A) Nhỏ hơn
+B) Bằng nhau
+C) Lớn hơn
+D) Chưa kết luận được
+ans=B|src=solution
+exp=4-PSK có cùng BER với 2-PSK (với gán nhãn Gray).
+Q|gk2-tl|11,12|9|Tiêu chuẩn Nyquist
+PHẦN II: TỰ LUẬN. Giải thích tại sao thành phần tần số lớn nhất $f_{max}$ của phổ tín hiệu $X(f)$ cần phải tối thiểu bằng $1/2T$ để có thể loại bỏ hiện tượng nhiễu ISI. Chú thích: $X(f)$ là biến đổi Fourier của $x(t)=p(t)*q(t)$, với $p(t)$ là vector trực chuẩn trong miền thời gian $[0,T]$ và $q(t)=p(T-t)$ là đáp ứng xung của bộ lọc phối hợp.
+src=derived
+exp=Không ISI khi $\sum_kX(f-k/T)=T$ với mọi $f$. Các bản sao của $X(f)$ cách nhau $1/T$, mỗi bản rộng $2f_{max}$. Nếu $f_{max}<\frac{1}{2T}$ thì $2f_{max}<1/T$, giữa hai bản sao có khoảng trống nên tổng không thể là hằng số. Vì vậy cần $f_{max}\ge\frac1{2T}$; dấu bằng ứng với bộ lọc thông thấp lý tưởng.

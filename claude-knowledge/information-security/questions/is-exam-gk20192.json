@@ -1,0 +1,240 @@
+{
+ "doc": "is-exam-gk20192",
+ "source": "information-security/past-exams/An-toàn-thông-tin-giữa-kì-20192.pdf",
+ "questions": [
+  {
+   "id": "is-exam-gk20192:01",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Số học đồng dư",
+   "type": "short",
+   "stem": "Hãy dùng thuật toán Euclid mở rộng để tính $18^{-1} \\bmod 799$. Hãy mô tả chi tiết từng bước trong quá trình tính toán.",
+   "options": [],
+   "answer": "222",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20192",
+     "pages": [
+      1
+     ],
+     "no": "01"
+    }
+   ],
+   "explanation": "Các phép chia: 799 = 44·18 + 7; 18 = 2·7 + 4; 7 = 1·4 + 3; 4 = 1·3 + 1. Hệ số của 18 theo từng bước: 7 ↔ −44; 4 ↔ 1 − 2·(−44) = 89; 3 ↔ −44 − 89 = −133; 1 ↔ 89 + 133 = 222. Vậy $18^{-1} \\equiv 222 \\pmod{799}$. Kiểm tra: 18·222 = 3996 = 5·799 + 1."
+  },
+  {
+   "id": "is-exam-gk20192:02",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Số học đồng dư",
+   "type": "short",
+   "stem": "Hãy dùng thuật toán tính luỹ thừa nhanh để tính $976^{3532} \\bmod 11413$.",
+   "options": [],
+   "answer": "4603",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20192",
+     "pages": [
+      1
+     ],
+     "no": "02"
+    }
+   ],
+   "explanation": "3532 = 2048 + 1024 + 256 + 128 + 64 + 8 + 4 (nhị phân 110111001100). Bình phương liên tiếp mod 11413: 976^1 = 976; ^2 = 5297; ^4 = 5055; ^8 = 10731; ^16 = 8604; ^32 = 4098; ^64 = 5081; ^128 = 355; ^256 = 482; ^512 = 4064; ^1024 = 1485; ^2048 = 2516. Nhân dồn: 5055 → (·10731) 10629 → (·5081) 11046 → (·355) 6671 → (·482) 8369 → (·1485) 10621 → (·2516) 4603.",
+   "note": "Số mũ đọc lại từ ảnh trang gốc; văn bản trích tự động dính thành \"9763532\"."
+  },
+  {
+   "id": "is-exam-gk20192:03",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "Diffie-Hellman",
+   "type": "short",
+   "stem": "Xét nhóm $\\mathbb{Z}_{23}^*$ với 5 là một phần tử sinh. Hãy tính logarit rời rạc $\\mathrm{Dlog}_5(17)$ trong nhóm này; và dùng nó để tính giá trị của hàm Diffie-Hellman $\\mathrm{DH}_5(17, 15)$.",
+   "options": [],
+   "answer": "$\\mathrm{Dlog}_5(17) = 7$; $\\mathrm{DH}_5(17,15) = 11$",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20192",
+     "pages": [
+      1
+     ],
+     "no": "03"
+    }
+   ],
+   "explanation": "Luỹ thừa của 5 mod 23: 5, 2, 10, 4, 20, 8, 17, … nên $5^7 = 17$. $\\mathrm{DH}_5(5^a, 5^b) = 5^{ab} = (5^b)^a$ nên $\\mathrm{DH}_5(17,15) = 15^7 \\bmod 23 = 11$. Sơ đồ Diffie-Hellman: is-lec-b04 trang 19–20."
+  },
+  {
+   "id": "is-exam-gk20192:04",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Trường hữu hạn (AES)",
+   "type": "short",
+   "stem": "Tính đa thức $(x^6 + x^4 + x + 1)/(x^7 + x^6 + x^3 + x^2 + 1)$, trong $GF(2^8)$ với đa thức bất khả quy là $P(x) = x^8 + x^4 + x^3 + x + 1$ (đa thức AES).",
+   "options": [],
+   "answer": "$x^5 + x^4 + x^3 + 1$",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20192",
+     "pages": [
+      2
+     ],
+     "no": "04"
+    }
+   ],
+   "explanation": "Dạng hexa: tử 0x53, mẫu 0xCD. Dùng Euclid mở rộng trên đa thức: nghịch đảo của 0xCD là 0xFC, tức $x^7+x^6+x^5+x^4+x^3+x^2$ (kiểm tra: 0xCD·0xFC = 1 mod P). Nhân: 0x53·0xFC mod P = 0x39 = $x^5 + x^4 + x^3 + 1$."
+  },
+  {
+   "id": "is-exam-gk20192:05",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "Diffie-Hellman trên đường cong elliptic",
+   "type": "short",
+   "stem": "Xét đường cong Elliptic $E: y^2 = x^3 + 2x + 2 \\bmod 17$ và điểm $P = (13,10)$. Alice và Bob sẽ thiết lập khoá chia sẻ dùng giao thức Diffie-Hellman trên đường cong E. Cụ thể, Alice sẽ thực hiện:\n- Chọn giá trị $a = 4$ và gửi điểm $aP$ cho Bob;\n- Nhận được điểm $bP = (16,13)$ từ Bob.\nHãy tính khoá chia sẻ $abP$ giữa Alice và Bob.",
+   "options": [],
+   "answer": "$abP = 4 \\cdot (16,13) = (9,16)$",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20192",
+     "pages": [
+      2
+     ],
+     "no": "05"
+    }
+   ],
+   "explanation": "Alice tính a·(bP) = 4·(16,13) bằng hai lần nhân đôi. Nhân đôi: $s = (3x^2 + 2)/(2y)$, $x' = s^2 - 2x$, $y' = s(x - x') - y$ (mod 17). 2·(16,13) = (0,11); 2·(0,11) = (9,16). Đối chiếu bảng bội của G = (5,1) (đề gk20222 trang 3): (16,13) = 6G, 4·6G = 24G = 5G = (9,16) vì nhóm có cấp 19."
+  },
+  {
+   "id": "is-exam-gk20192:06",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa công khai",
+   "type": "single",
+   "stem": "Trong các bài toán dưới đây, ta giả sử N là tích của hai số nguyên tố lớn p và q, và e nguyên tố cùng nhau với φ(N). Nếu bài toán RSA là khó, vậy những bài toán nào dưới đây cũng khó? Hãy giải thích.",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cho trước N, e, và lấy ngẫu nhiên $y \\in \\mathbb{Z}_N^*$, tìm x sao cho $x^e = y \\bmod N$."
+    },
+    {
+     "key": "B",
+     "text": "Cho trước N và e, tìm x, y sao cho $x^e = y \\bmod N$."
+    },
+    {
+     "key": "C",
+     "text": "Cho trước N và e, tìm x sao cho $x^e = 8 \\bmod N$."
+    },
+    {
+     "key": "D",
+     "text": "Cho trước N, e, và lấy ngẫu nhiên $x \\in \\mathbb{Z}_N^*$, tìm y sao cho $x^e = y \\bmod N$."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20192",
+     "pages": [
+      2
+     ],
+     "no": "06"
+    },
+    {
+     "doc": "is-exam-gk20222",
+     "pages": [
+      3
+     ],
+     "no": "11"
+    }
+   ],
+   "note": "Phương án trong đề đánh số 1–4. Ý 3 (y = 8 cố định): giả thiết RSA chỉ nói về y ngẫu nhiên nên không suy ra được ý này khó; với e = 3 nó dễ (x = 2). Với e lớn hơn, bài toán được tin là khó nhưng không có chứng minh từ giả thiết RSA."
+  },
+  {
+   "id": "is-exam-gk20192:07",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Chế độ mật mã khối",
+   "type": "short",
+   "stem": "Xét hệ mã khối BkExam chuyên dùng cho thi giữa kỳ. Nó có kích thước khối là 4 bit và độ dài khoá là 64 bit. Mỗi khối được viết như một số hexa, ví dụ 5 ⊕ 9 = c. Hàm mã hoá BkExam với khoá cụ thể K được cho bởi bảng sau:\n| m | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | a | b | c | d | e | f |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| $E_K(m)$ | c | 8 | 2 | 7 | d | 0 | 6 | 1 | a | e | f | 4 | b | 9 | 5 | 3 |\nBiết rằng thông điệp được mã hoá dùng các mode như dưới đây. Hãy giải mã nó.\n(a) ECB mode với bản mã c994f88\n(b) CBC mode với bản mã b144f",
+   "options": [],
+   "answer": "(a) 0ddba11; (b) cafe",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20192",
+     "pages": [
+      3
+     ],
+     "no": "07"
+    }
+   ],
+   "explanation": "(a) ECB: tra ngược bảng từng khối: c→0, 9→d, 9→d, 4→b, f→a, 8→1, 8→1. (b) CBC: khối đầu b là IV, $m_i = D_K(c_i) \\oplus c_{i-1}$: D(1) = 7, 7⊕b = c; D(4) = b, b⊕1 = a; D(4) = b, b⊕4 = f; D(f) = a, a⊕4 = e. Bài giảng: is-lec-b02 trang 41–42."
+  },
+  {
+   "id": "is-exam-gk20192:08",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Mã xác thực thông điệp (MAC)",
+   "type": "short",
+   "stem": "Người ta muốn xây dựng hệ MAC $\\mathcal{I}$ dùng hai hệ MAC $\\mathcal{I}_1 = (S_1, V_1)$ và $\\mathcal{I}_2 = (S_2, V_2)$, sao cho tại một thời điểm nào đó một trong hai hệ $\\mathcal{I}_1$ hoặc $\\mathcal{I}_2$ bị phá (nhưng không phải cả hai cùng bị phá) thì $\\mathcal{I}$ vẫn an toàn. Định nghĩa $\\mathcal{I} = (S, V)$ trong đó $S((k_1,k_2), m) := (S_1(k_1,m), S_2(k_2,m))$, và V định nghĩa bởi: trên input $((k_1,k_2), m, (t_1,t_2))$, V chấp nhận nếu và chỉ nếu cả $V_1(k_1,m,t_1)$ và $V_2(k_2,m,t_2)$ đều chấp nhận. Hãy chứng minh rằng $\\mathcal{I}$ an toàn nếu $\\mathcal{I}_1$ an toàn hoặc $\\mathcal{I}_2$ an toàn.",
+   "options": [],
+   "answer": "Chứng minh phản chứng bằng quy dẫn: nếu có kẻ tấn công A giả mạo được $\\mathcal{I}$ thì dựng được kẻ tấn công phá cả $\\mathcal{I}_1$ và $\\mathcal{I}_2$.",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20192",
+     "pages": [
+      3
+     ],
+     "no": "08"
+    },
+    {
+     "doc": "is-exam-gk20222",
+     "pages": [
+      5
+     ],
+     "no": "16"
+    }
+   ],
+   "explanation": "Giả sử A phá được $\\mathcal{I}$ với xác suất ε không nhỏ không đáng kể. Dựng $B_1$ phá $\\mathcal{I}_1$: $B_1$ tự sinh $k_2$. Mỗi khi A hỏi tag của m, $B_1$ hỏi thử thách của mình để lấy $t_1 = S_1(k_1,m)$, tự tính $t_2 = S_2(k_2,m)$, trả $(t_1,t_2)$ cho A; A thấy đúng như môi trường thật. Khi A đưa ra $(m^*, (t_1^*,t_2^*))$ hợp lệ với $m^*$ chưa từng hỏi, thì $V_1(k_1,m^*,t_1^*)$ chấp nhận và $m^*$ cũng chưa từng được $B_1$ hỏi, nên $(m^*, t_1^*)$ là giả mạo cho $\\mathcal{I}_1$ với xác suất ≥ ε. Dựng $B_2$ đối xứng (tự sinh $k_1$). Vậy $\\mathcal{I}$ bị phá thì cả hai hệ đều bị phá; tức là chỉ cần một hệ an toàn thì $\\mathcal{I}$ an toàn. (Ở đây xét giả mạo trên thông điệp mới; nếu tính cả tag mới cho thông điệp đã hỏi thì kết luận không còn đúng.) Khái niệm an toàn của MAC: is-lec-b03 trang 14–15.",
+   "note": "Ký hiệu tên hệ MAC bị mất khi trích tự động, đã phục hồi theo ngữ cảnh ($\\mathcal{I}$, $\\mathcal{I}_1$, $\\mathcal{I}_2$)."
+  },
+  {
+   "id": "is-exam-gk20192:09",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa công khai",
+   "type": "short",
+   "stem": "Máy chủ email BK Mail mã hoá mọi email gửi tới Bob bằng khoá công khai $pk_{bob}$ của Bob. Khi Bob đi nghỉ mát, Bob ra lệnh BK Mail: với tất cả email được gửi tới Bob, hãy chuyển tiếp cho đồng nghiệp Alice xử lý. Khóa công khai của Alice là $pk_{alice}$. Để làm điều này, BK Mail cần một cách để **dịch** một email được mã hóa theo khoá công khai $pk_{bob}$ thành một email được mã hóa theo khoá công khai $pk_{alice}$ của Alice. Việc này có thể thực hiện dễ dàng nếu BK Mail có $sk_{bob}$, nhưng vấn đề là, sau đó BK Mail có thể đọc tất cả email gửi tới Bob, đây là điều Bob không muốn!\nXét $\\mathbb{G}$ là một nhóm cấp nguyên tố q và $g \\in \\mathbb{G}$ là một phần tử sinh. Ta xét một biến thể của hệ mật ElGamal trong đó khoá công khai là $pk := u = g^{\\alpha} \\in \\mathbb{G}$ và hàm mã hoá định nghĩa như sau:\n$E(pk, m) = \\{\\beta \\leftarrow \\mathbb{Z}_q,\\ v = g^{\\beta},\\ k = H(u^{\\beta}),\\ c = E_{sym}(k, m),\\ \\text{output } (v, c)\\}$\nvới $E_{sym}$ là hệ mã khoá đối xứng với không gian khoá $\\mathcal{K}_{sym}$, và H là một hàm băm $H: \\mathbb{G} \\to \\mathcal{K}_{sym}$.\nGiả sử rằng $pk_{bob}$ và $pk_{alice}$ là khoá công khai trong sơ đồ mã hoá trên với khoá bí mật tương ứng là $sk_{bob} = \\alpha \\in \\mathbb{Z}_q$ và $sk_{alice} = \\alpha' \\in \\mathbb{Z}_q$. Để cho phép dịch bản mã từ $pk_{bob}$ cho $pk_{alice}$, Alice và Bob cùng nhau tính $\\tau := \\alpha/\\alpha' \\in \\mathbb{Z}_q$. Họ gửi τ tới máy chủ BK Mail.\n(a) Hãy giải thích cách mà máy chủ BK Mail dùng τ để dịch bản mã $c \\leftarrow E(pk_{bob}, m)$ thành bản mã c′ cho $pk_{alice}$ cho cùng thông điệp m.\n(b) Hãy giải thích cách mà BK Mail dùng τ để dịch bản mã theo hướng ngược lại. Tức là, nếu $c \\leftarrow E(pk_{alice}, m)$ thì BK Mail có thể xây dựng bản mã c′ cho $pk_{bob}$ cho cùng thông điệp m.\n(c) Khi Bob quay về sau kỳ nghỉ mát, anh ta phải làm gì để từ nay Alice không còn đọc được email của anh ta nữa?",
+   "options": [],
+   "answer": "(a) Đổi (v, c) thành $(v^{\\tau}, c)$. (b) Đổi (v, c) thành $(v^{1/\\tau}, c)$. (c) Bob phải sinh cặp khoá mới và công bố khoá công khai mới, thu hồi khoá cũ.",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20192",
+     "pages": [
+      4
+     ],
+     "no": "09"
+    }
+   ],
+   "explanation": "(a) Alice giải mã bằng $k = H(v'^{\\alpha'})$. Với $v' = v^{\\tau} = g^{\\beta\\alpha/\\alpha'}$ thì $v'^{\\alpha'} = g^{\\alpha\\beta} = u^{\\beta}$, đúng khoá đối xứng ban đầu nên c giữ nguyên. (b) Bản mã cho Alice có $k = H(g^{\\alpha'\\beta})$. Với $v' = v^{1/\\tau} = g^{\\beta\\alpha'/\\alpha}$ thì Bob tính $v'^{\\alpha} = g^{\\alpha'\\beta}$, đúng khoá. (1/τ tính mod q.) (c) Yêu cầu BK Mail ngừng dịch chưa đủ: nếu Alice có τ (hoặc thông đồng với máy chủ) thì tính được $\\alpha = \\tau\\alpha'$, tức khoá bí mật của Bob. Vì vậy Bob phải đổi khoá."
+  }
+ ],
+ "shared_question_refs": []
+}

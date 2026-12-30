@@ -1,0 +1,1006 @@
+@doc ce-bt01
+Q|1|3|1|Dung lượng kênh Shannon
+Cho hệ thống có băng thông $B=20$ [MHz] và tỉ số tín hiệu trên nhiễu $SNR=12$ [dB].
+1) Tính dung lượng kênh Shannon $C$.
+2) Nếu SNR tăng thêm 3 [dB] (giữ nguyên $B$), dung lượng tăng bao nhiêu phần trăm?
+3) Nếu băng thông tăng gấp đôi nhưng SNR giữ nguyên 12 [dB], dung lượng thay đổi thế nào? So sánh với câu b) và rút ra nhận xét.
+ans=1) ≈ 81,5 Mbps; 2) tăng ≈ 23,4% (100,6 Mbps); 3) tăng gấp đôi (≈ 163 Mbps)|src=derived
+exp=$SNR=10^{1,2}=15{,}85$; $C=20\log_2(16{,}85)=81{,}5$ Mbps. Ở 15 dB: $20\log_2(32{,}62)=100{,}6$ Mbps. Dung lượng tỉ lệ thuận với $B$ (khi SNR cố định) nhưng chỉ tăng theo logarit của SNR, nên tăng băng thông hiệu quả hơn tăng công suất. Công thức: ce-lec tr. 18–19.
+Q|2|4|1|Dung lượng kênh Shannon
+Một kênh truyền sử dụng băng thông $B=8$ [MHz], công suất tín hiệu thu $P=20$ [mW]. Nhiễu trắng có mật độ phổ công suất $N_0=2\cdot10^{-10}$ [W/Hz].
+1) Tính công suất nhiễu trong băng $N=N_0B$.
+2) Tính SNR (dạng tuyến tính và dạng dB).
+3) Tính dung lượng kênh theo công thức Shannon.
+Lưu ý: $SNR=P/(N_0B)$; $N_0$ là mật độ phổ [W/Hz], không phải công suất [W].
+ans=1) 1,6 mW; 2) 12,5 ≈ 10,97 dB; 3) ≈ 30,0 Mbps|src=derived
+exp=$N=2\cdot10^{-10}\cdot8\cdot10^6=1{,}6$ mW; $SNR=20/1{,}6=12{,}5$; $C=8\log_2(13{,}5)=30{,}04$ Mbps.
+Q|3|5|1|Dung lượng kênh Shannon
+So sánh tốc độ truyền dữ liệu lý thuyết tối đa của ba hệ thống:
+| Hệ thống | B [MHz] | SNR [dB] |
+|---|---|---|
+| A | 40 | 6 |
+| B | 10 | 25 |
+| C | 20 | 15 |
+1) Tính dung lượng của từng hệ thống và sắp xếp theo thứ tự giảm dần.
+2) Tính hiệu suất phổ $C/B$ [bit/s/Hz] của từng hệ thống.
+3) Hệ thống có hiệu suất phổ cao nhất có phải là hệ thống có dung lượng lớn nhất không? Giải thích.
+ans=C (100,6 Mbps) > A (92,7 Mbps) > B (83,1 Mbps); C/B: A 2,32; B 8,31; C 5,03; không|src=derived
+exp=$C_A=40\log_2(1+10^{0,6})=92{,}7$; $C_B=10\log_2(1+10^{2,5})=83{,}1$; $C_C=20\log_2(1+10^{1,5})=100{,}6$ Mbps. B có hiệu suất phổ cao nhất nhưng dung lượng nhỏ nhất vì băng thông hẹp: dung lượng là tích của băng thông và hiệu suất phổ.
+Q|4|6|1|Dung lượng kênh Shannon
+Một nhóm sinh viên thiết kế liên kết backhaul vô tuyến cho trạm 5G với tốc độ dữ liệu mục tiêu 2 [Gbps].
+1) Giả sử $SNR=25$ [dB], tính băng thông tối thiểu cần thiết.
+2) Nếu nhà mạng chỉ được cấp phép $B=100$ [MHz], SNR tối thiểu (dB) phải là bao nhiêu?
+3) Kết quả câu b) có khả thi trong thực tế không? Đề xuất hai hướng giải quyết.
+ans=1) ≈ 240,7 MHz; 2) ≈ 60,2 dB; 3) không khả thi|src=derived
+exp=$B=2\cdot10^9/\log_2(1+10^{2,5})=240{,}7$ MHz. $SNR=2^{20}-1\approx10^6$, tức 60,2 dB, quá cao với liên kết vô tuyến. Hướng giải quyết: dùng băng rộng hơn (sóng milimet, gộp sóng mang); dùng nhiều ăng-ten (MIMO) để truyền song song nhiều luồng; hoặc rút ngắn chặng/dùng cáp quang.
+Q|5|7|1|Dung lượng kênh Shannon
+Cho hệ thống có dung lượng kênh $R(B)=B\log_2\left(1+\frac S{BN_0}\right)$, $\frac S{N_0}=2\cdot10^7$ [Hz] cố định.
+1) Chứng minh $R(B)$ đồng biến theo $B$. Từ đó, với $B\in[B_{min},B_{max}]$, chọn $B$ tối ưu.
+2) Tính $R$ tại $B=1$, 10 và 100 [MHz].
+3) Tìm giới hạn $R_\infty=\lim_{B\to\infty}R(B)$. Gợi ý: $\log_2(1+x)\approx x\log_2e$ khi $x$ đủ nhỏ ($x\to0$).
+4) Vì sao tăng băng thông mãi không làm dung lượng tăng vô hạn?
+ans=1) $B=B_{max}$; 2) 4,39; 15,85; 26,30 Mbps; 3) $R_\infty=\frac S{N_0}\log_2e\approx28{,}85$ Mbps|src=derived
+exp=Đặt $x=\frac S{BN_0}$: $R'(B)=\log_2e\left[\ln(1+x)-\frac x{1+x}\right]>0$ vì $\ln(1+x)>\frac x{1+x}$ với $x>0$. Khi $B\to\infty$, $x\to0$ nên $R\to B\cdot x\log_2e=\frac S{N_0}\log_2e$. Tăng $B$ thì công suất nhiễu $N_0B$ cũng tăng, SNR giảm, hai tác động bù nhau.
+Q|6|8|1|Thông số hệ thống số
+Xây dựng hệ thống số với yêu cầu: tốc độ bit $R_b=34$ [Mbps], băng thông $B=20$ [MHz], tần số trung tâm $f_c=18$ [GHz], độ trễ tối đa $D=500$ [ms].
+1) Tính hiệu suất phổ yêu cầu $\eta=R_b/B$ [bit/s/Hz].
+2) Theo Shannon, SNR tối thiểu (dB) để có thể đạt $R_b$ là bao nhiêu?
+3) Giả sử mỗi ký hiệu chiếm băng thông xấp xỉ bằng tốc độ ký hiệu $R_s=R_b/k$. Xác định số tín hiệu $m=2^k$ nhỏ nhất của chùm tín hiệu.
+4) Nếu liên kết đi qua một vệ tinh GEO (độ cao 35 786 [km]), độ trễ lan truyền trạm → vệ tinh → trạm là bao nhiêu? Yêu cầu $D$ có được đáp ứng không?
+ans=1) 1,7; 2) ≈ 3,52 dB; 3) m = 4; 4) ≈ 238,6 ms, đáp ứng|src=derived
+exp=$SNR_{min}=2^{1,7}-1=2{,}25$. $R_b/k\le B$ cho $k\ge1{,}7$ nên $k=2$. Trễ một chiều $\frac{2\cdot35786}{3\cdot10^5}=238{,}6$ ms < 500 ms. Nếu cần khứ hồi hỏi–đáp thì khoảng 477 ms, chỉ còn dự trữ rất nhỏ cho xử lý.
+Q|7|9|1|Sơ đồ hệ thống truyền thông
+Phần 1. Xét một cuộc gọi video trên điện thoại qua mạng 4G. Với mỗi khối: nguồn tin, mã hóa nguồn, mã hóa kênh, điều chế, kênh truyền, giải điều chế, giải mã kênh, giải mã nguồn, nơi nhận tin, hãy:
+1) Mô tả chức năng của khối.
+2) Chỉ ra một công nghệ/thuật toán cụ thể tương ứng (ví dụ: H.264 cho mã hóa nguồn video).
+Phần 2. Một nhà mạng triển khai mạng ở vùng núi, kênh truyền có SNR ≈ 5 [dB].
+3) Tính hiệu suất phổ tối đa $C/B$. Vì sao dung lượng ở đây bị hạn chế (liên hệ fading diện rộng/diện hẹp)?
+4) Đề xuất ít nhất 3 giải pháp kỹ thuật hoặc kiến trúc để cải thiện hiệu năng.
+ans=3) $C/B=\log_2(1+10^{0,5})\approx2{,}06$ bit/s/Hz|src=derived
+exp=1–2) Nguồn tin: camera, micro. Mã hóa nguồn: nén bỏ dư thừa (H.264, AMR). Mã hóa kênh: thêm dư thừa có kiểm soát để sửa lỗi (mã Turbo của 4G). Điều chế: ánh xạ bit thành dạng sóng (QPSK, 16-QAM trên OFDM). Kênh truyền: môi trường vô tuyến, gây suy hao, nhiễu, fading. Giải điều chế, giải mã kênh, giải mã nguồn: các phép ngược lại ở phía thu. Nơi nhận: màn hình, loa. 3) Núi che khuất và khoảng cách xa gây fading diện rộng (suy hao, bóng che); đa đường do phản xạ gây fading diện hẹp; cả hai làm SNR thấp. 4) Đặt thêm trạm/trạm lặp để rút ngắn khoảng cách; ăng-ten định hướng hoặc MIMO; băng tần thấp truyền xa; điều chế bậc thấp kèm mã sửa lỗi mạnh; dùng vệ tinh. Sơ đồ khối: ce-lec tr. 16–18.
+Q|8|10|2|Phân loại tín hiệu
+Phân loại các tín hiệu sau theo 5 tiêu chí (liên tục/rời rạc, tương tự/số, tuần hoàn, năng lượng/công suất, tất định/ngẫu nhiên):
+1) Điện áp điện tâm đồ (ECG) tại đầu ra cảm biến, trước bộ ADC.
+2) File âm thanh WAV lấy mẫu 44,1 [kHz], 16 bit/mẫu.
+3) $x(t)=3\cos(100\pi t)+2\sin(60\pi t)$.
+4) Nhiễu nhiệt tại đầu vào bộ khuếch đại máy thu.
+5) $x[n]=(0,5)^n$ với $n\ge0$, và $x[n]=0$ với $n<0$.
+src=derived
+exp=1) Liên tục, tương tự, gần tuần hoàn (không tuần hoàn chặt chẽ), công suất, ngẫu nhiên. 2) Rời rạc, số, không tuần hoàn, năng lượng (độ dài hữu hạn), ngẫu nhiên. 3) Liên tục, tương tự, tuần hoàn (50 Hz và 30 Hz nên $f_0=10$ Hz, $T_0=0{,}1$ s), công suất $P=\frac92+\frac42=6{,}5$, tất định. 4) Liên tục, tương tự, không tuần hoàn, công suất, ngẫu nhiên. 5) Rời rạc theo thời gian, biên độ không lượng tử hóa nên không phải tín hiệu số, không tuần hoàn, năng lượng $E=\sum0{,}25^n=\frac43$, tất định. Bài giảng: ce-lec tr. 30–41.
+Q|9|11|2|Lấy mẫu và lượng tử hóa
+Cho tín hiệu $x(t)=\cos(2\pi\cdot3000\,t)+0,5\cos(2\pi\cdot7000\,t)$.
+1) Xác định $f_{max}$ và tần số lấy mẫu tối thiểu theo định lý Nyquist–Shannon.
+2) Lấy mẫu với $f_s=10$ [kHz]: thành phần 7 [kHz] sẽ "hiện" ở tần số nào sau khi khôi phục? Hậu quả đối với thành phần 3 [kHz] là gì?
+3) Lấy mẫu với $f_s=16$ [kHz] và lượng tử hóa mỗi mẫu bằng 12 bit. Tính số mức lượng tử $L$ và tốc độ bit $R_b$.
+4) Để giảm $R_b$ xuống còn 128 [kbps] mà vẫn không xảy ra aliasing, cần thay đổi tham số nào và thay đổi thế nào?
+ans=1) 7 kHz, 14 kHz; 2) hiện ở 3 kHz; 3) L = 4096, 192 kbps; 4) giảm còn 8 bit/mẫu|src=derived
+exp=2) $|7-10|=3$ kHz, trùng thành phần 3 kHz: sau khôi phục thành $1{,}5\cos(2\pi3000t)$, biên độ sai và không tách ra được. 3) $L=2^{12}=4096$; $R_b=16\cdot12=192$ kbps. 4) Giữ $f_s=16$ kHz và giảm xuống 8 bit/mẫu; hoặc $f_s\ge14$ kHz với 9 bit/mẫu ($14\cdot9=126$ kbps). Không được giảm $f_s$ dưới 14 kHz. Đổi lại, nhiễu lượng tử tăng.
+Q|10|12|2|Tín hiệu năng lượng và công suất
+Cho $A>0,\ a>0$. Với mỗi tín hiệu dưới đây, xác định đó là tín hiệu năng lượng, tín hiệu công suất hay không thuộc loại nào. Tính năng lượng hoặc công suất (nếu có).
+1) $x_1(t)=Ae^{-at}u(t)$, trong đó $u(t)$ là hàm bước đơn vị (Heaviside): $u(t)=0$ khi $t<0$, $u(t)=1$ khi $t>0$.
+2) $x_2(t)=Ae^{-a|t|}$
+3) $x_3(t)=Ae^{-at}$, với mọi $t\in\mathbb R$
+4) $x_4(t)=A[u(t)-u(t-\tau)]$ lặp lại tuần hoàn với chu kỳ $T_0>\tau$
+5) $x_5(t)=Ae^{j(2\pi f_0t+\theta)}$
+ans=1) năng lượng, $\frac{A^2}{2a}$; 2) năng lượng, $\frac{A^2}a$; 3) không thuộc loại nào; 4) công suất, $\frac{A^2\tau}{T_0}$; 5) công suất, $A^2$|src=derived
+exp=1) $\int_0^\infty A^2e^{-2at}dt=\frac{A^2}{2a}$. 2) Gấp đôi câu 1 do đối xứng. 3) Khi $t\to-\infty$ tín hiệu tăng theo hàm mũ nên cả năng lượng lẫn công suất đều vô hạn. 4) Trung bình của $A^2$ trên phần $\tau$ của chu kỳ. 5) $|x_5|^2=A^2$ không đổi. Bài giảng: ce-lec tr. 36–39.
+Q|11|13|2|Tín hiệu năng lượng và công suất
+Các tín hiệu sau là tín hiệu năng lượng, tín hiệu công suất, hay không thuộc loại nào? Chứng minh.
+1) $x_1(t)=Kt^{-1/3}$ khi $t>0$; $0$ khi $t\le0$
+2) $x_2(t)=K/t$ khi $t\ge1$; $0$ khi $t<1$
+3) $x_3(t)=Kt^{-1/2}$ khi $t>0$; $0$ khi $t\le0$
+ans=1) không thuộc loại nào; 2) tín hiệu năng lượng, $E=K^2$; 3) không thuộc loại nào|src=derived
+exp=1) $\int_0^\tau K^2t^{-2/3}dt=3K^2\tau^{1/3}\to\infty$ nên không phải tín hiệu năng lượng; công suất $\frac1{2\tau}3K^2\tau^{1/3}\to0$ nên cũng không phải tín hiệu công suất. 2) $\int_1^\infty\frac{K^2}{t^2}dt=K^2$. 3) $\int K^2\frac{dt}t$ phân kỳ ngay tại $t=0$, nên năng lượng trên mọi khoảng chứa 0 đều vô hạn, công suất cũng vô hạn.
+Q|12|14|2|Tín hiệu năng lượng và công suất
+Xác định đại lượng đặc trưng phù hợp (năng lượng hay công suất) cho các tín hiệu trong hình và tính giá trị của đại lượng đó.
+(a) $g_1(t)=3$ trên $[-2,0)$, $g_1(t)=3e^{-t/3}$ với $t\ge0$, bằng 0 khi $t<-2$.
+(b) $g_2(t)$: sóng răng cưa tuần hoàn chu kỳ 4, $g_2(t)=t$ trên $(-2,2)$.
+fig=14:.43,.24,.9,.76
+ans=(a) năng lượng E = 31,5; (b) công suất P = 4/3|src=derived
+exp=(a) $9\cdot2+\int_0^\infty9e^{-2t/3}dt=18+13{,}5=31{,}5$. (b) $P=\frac14\int_{-2}^2t^2dt=\frac14\cdot\frac{16}3=\frac43$.
+Q|13|15|2|Tín hiệu năng lượng và công suất
+Trong các tín hiệu sau, tín hiệu nào là tín hiệu năng lượng? (Có thể chọn nhiều đáp án)
+A) $x_1(t)=\cos(4\pi t)\,u(t)$
+B) $x_2(t)=e^{-2|t|}\cos(10\pi t)$
+C) $x_3(t)=\dfrac1{1+t^2}$
+D) $x_4(t)=t\,e^{-t^2}$
+E) $x_5(t)=u(t)$
+F) $x_6(t)=e^{-t},\ t\in\mathbb R$
+ans=B,C,D|src=derived
+!ref=ce-lec:36-39
+!why=Cả ba có $\int|x|^2dt$ hữu hạn: B bị chặn bởi $\int e^{-4|t|}dt=\frac12$; C cho $\int\frac{dt}{(1+t^2)^2}=\frac\pi2$; D cho $\int t^2e^{-2t^2}dt=\frac{\sqrt{2\pi}}8$.
+!A=Dao động mãi với $t>0$: năng lượng vô hạn, công suất $\frac14$, là tín hiệu công suất.
+!E=Năng lượng vô hạn, công suất $\frac12$, là tín hiệu công suất.
+!F=Tăng vô hạn khi $t\to-\infty$ nên không là tín hiệu năng lượng, cũng không là tín hiệu công suất.
+Q|14|16|2|Phép toán với tín hiệu
+Cho tín hiệu $x(t)$ như hình. Vẽ dạng các tín hiệu sau (ghi rõ các điểm mốc trên trục thời gian):
+1) $x(-t)$; b) $x(t-1)$; 3) $x(2t+2)$; d) $x(1-t/2)$
+5) Viết biểu thức giải tích từng đoạn của $x(2t+2)$.
+fig=16:.5,.28,.92,.68
+ans=5) $x(2t+2)=2t+2$ khi $-1\le t\le0$; $=2$ khi $0<t\le\frac12$; $=0$ khác|src=derived
+exp=Từ hình: $x(t)=t$ trên $[0,2]$, $x(t)=2$ trên $[2,3]$, 0 khác. $x(-t)$: bằng 2 trên $[-3,-2]$, $-t$ trên $[-2,0]$. $x(t-1)$: $t-1$ trên $[1,3]$, bằng 2 trên $[3,4]$. $x(2t+2)$: dịch trái 2 rồi co 2 lần, mốc $-1,\ 0,\ \frac12$. $x(1-t/2)$: bằng 2 trên $[-4,-2]$, $1-\frac t2$ trên $[-2,2]$. Bài giảng: ce-lec tr. 41–43.
+Q|15|17|2|Phép toán với tín hiệu
+Cho tín hiệu $g(t)$ như hình. Vẽ các phiên bản biến đổi: a) $g(t-3)$; b) $g(t+2)$; c) $g(2t)$; d) $g(4-t)$.
+fig=17:.09,.4,.86,.72
+src=derived
+exp=Các mốc của $g$: nhảy từ 0 xuống −1 tại $t=2$, tăng tuyến tính qua 0 tại $t=6$ tới 0,5 tại $t=8$, giảm về 0 tại $t=12$. a) Mốc 5, 9, 11, 15. b) Mốc 0, 4, 6, 10. c) Mốc 1, 3, 4, 6. d) Lật và dịch: mốc $t=4-u$, tức −8 (bằng 0), −4 (đỉnh 0,5), −2 (qua 0), 2 (bằng −1 rồi nhảy về 0).
+Q|16|18|3|Mã đường truyền
+Cho chuỗi bit $u_T=(01101100\ldots)$ với tốc độ bit $R_b=2$ [Mbps], mức điện áp $V$.
+1) Tính $T_b$. Vẽ $s(t)$ sử dụng: NRZ lưỡng cực, NRZ đơn cực, RZ lưỡng cực, RZ đơn cực (quy ước bit 1 → mức dương).
+2) Tính năng lượng của mỗi tín hiệu trong chùm và năng lượng trung bình mỗi bit $E_b$ cho cả 4 dạng sóng (giả thiết bit 0/1 đồng xác suất).
+fig=18:.14,.56,.84,.84
+ans=$T_b=0{,}5$ µs; $E_b$: NRZ lưỡng cực $V^2T_b$, NRZ đơn cực $\frac{V^2T_b}2$, RZ lưỡng cực $\frac{V^2T_b}2$, RZ đơn cực $\frac{V^2T_b}4$|src=derived
+exp=Mức từng bit 0 1 1 0 1 1 0 0: NRZ lưỡng cực $-V,+V,+V,-V,+V,+V,-V,-V$ suốt chu kỳ; NRZ đơn cực $0,V,V,0,V,V,0,0$; hai loại RZ có cùng mức nhưng chỉ giữ nửa đầu chu kỳ, nửa sau về 0. Năng lượng tín hiệu (bit 1; bit 0): $V^2T_b;V^2T_b$ — $V^2T_b;0$ — $\frac{V^2T_b}2;\frac{V^2T_b}2$ — $\frac{V^2T_b}2;0$. Bài giảng: ce-lec tr. 60–63.
+Q|17|19|3|Dạng sóng truyền
+Cho $u_T=(01101100\ldots)$, $R_b=2$ [Mbps]. Gán nhãn tự nhiên ($m=2$: $0\to s_1$, $1\to s_2$; $m=4$: $00\to s_1$, $01\to s_2$, $10\to s_3$, $11\to s_4$). Vẽ dạng sóng truyền cho:
+- 2-PSK: $s_{1,2}(t)=\pm VP_T(t)\cos(2\pi f_0t)$, $f_0=4$ [MHz]
+- 4-ASK: $\{+3V,+V,-V,-3V\}\cdot P_T(t)\sin(2\pi f_0t)$, $f_0=4$ [MHz]
+- 4-PSK: $\{\cos,\sin,-\cos,-\sin\}$ như (3.22), $f_0=4$ [MHz]
+- 2-FSK: $f_1=4$ [MHz] cho bit 0, $f_2=6$ [MHz] cho bit 1
+1) Với mỗi sơ đồ, xác định $T$ và số chu kỳ sóng mang trong một ký hiệu.
+2) Liệt kê dãy tín hiệu $s_i(t)$ được phát.
+ans=2-PSK: T = 0,5 µs, 2 chu kỳ; 4-ASK và 4-PSK: T = 1 µs, 4 chu kỳ; 2-FSK: T = 0,5 µs, 2 chu kỳ (bit 0) và 3 chu kỳ (bit 1)|src=derived
+exp=2-PSK: $s_1s_2s_2s_1s_2s_2s_1s_1$. 4-ASK (nhóm 01 10 11 00): $s_2s_3s_4s_1$, tức biên độ $+V,-V,-3V,+3V$. 4-PSK: $s_2s_3s_4s_1$, tức $\sin,-\cos,-\sin,\cos$. 2-FSK: $f_1f_2f_2f_1f_2f_2f_1f_1$. Bài giảng: ce-lec tr. 59–63.
+Q|18|20|3|Gán nhãn và năng lượng 4-PAM
+Xét chùm 4-PAM: $M=\{s_1=-3VP_T(t),\ s_2=-VP_T(t),\ s_3=+VP_T(t),\ s_4=+3VP_T(t)\}$, $R_b=2$ [Mbps].
+1) Tính $k$, chu kỳ ký hiệu $T$ và tốc độ ký hiệu $R_s$.
+2) Với gán nhãn tự nhiên $00\to s_1$, $01\to s_2$, $10\to s_3$, $11\to s_4$, vẽ $s(t)$ cho $u_T=(01101100\ldots)$.
+3) Đề xuất gán nhãn Gray cho chùm trên và vẽ lại $s(t)$.
+4) Bộ thu thường nhầm một ký hiệu sang ký hiệu lân cận. Với mỗi cách gán nhãn, nếu $s_2$ bị nhầm thành $s_3$ thì có bao nhiêu bit lỗi? Gán nhãn nào tốt hơn? Vì sao?
+5) Tính năng lượng trung bình mỗi ký hiệu $E_s$ và mỗi bit $E_b$.
+ans=1) k = 2, T = 1 µs, $R_s$ = 1 Msym/s; 4) tự nhiên 2 bit, Gray 1 bit; 5) $E_s=5V^2T$, $E_b=2{,}5V^2T$|src=derived
+exp=2) Nhóm 01 10 11 00: mức $-V,+V,+3V,-3V$. 3) Gray $00\to s_1,01\to s_2,11\to s_3,10\to s_4$: mức $-V,+3V,+V,-3V$. 4) Gray tốt hơn vì lỗi sang ký hiệu kề chỉ sai 1 bit. 5) $E_s=\frac{9+1+1+9}4V^2T$; $E_b=E_s/2$.
+Q|19|21|3|Gán nhãn Gray
+Hình bên là chùm 4-PSK với cách gán nhãn trong bài giảng (Hình 3.8).
+1) Tính khoảng cách Hamming giữa các cặp nhãn của các điểm kề nhau trên đường tròn. Cách gán nhãn này có phải gán nhãn Gray không?
+2) Đề xuất gán nhãn Gray. Kiểm tra lại câu a).
+3) Với gán nhãn Gray ở câu b), cho $u_T=(10011100\ldots)$. Liệt kê pha sóng mang của từng ký hiệu (dạng $\cos(2\pi f_0t-\varphi)$).
+4) Có tất cả bao nhiêu cách gán nhãn Gray cho chùm 4 điểm trên đường tròn?
+fig=21:.6,.18,.97,.78
+ans=1) 1, 2, 1, 2: không phải Gray; 2) 00, 01, 11, 10; 3) φ = 3π/2, π/2, π, 0; 4) 8 cách|src=derived
+exp=Theo vòng $s_1(00),s_2(01),s_3(10),s_4(11)$: $d_H(00,01)=1$, $d_H(01,10)=2$, $d_H(10,11)=1$, $d_H(11,00)=2$. Với Gray 00→0, 01→π/2, 11→π, 10→3π/2 mọi cặp kề khác 1 bit; dãy 10 01 11 00 cho pha 3π/2, π/2, π, 0. Số cách: chọn nhãn cho $s_1$ (4), chọn hai láng giềng từ hai nhãn khác 1 bit (2), điểm còn lại xác định: $4\cdot2=8$ (đã liệt kê kiểm tra).
+Q|20|22|3|Không gian Hamming
+Cho không gian Hamming $H_4$.
+1) $H_4$ có bao nhiêu véc-tơ? Liệt kê theo thứ tự nhị phân.
+2) Tính khoảng cách Hamming giữa: (0000) và (1111); (1010) và (0101); (1100) và (1010).
+3) Có bao nhiêu cặp véc-tơ trong $H_4$ có $d_H=1$? Có bao nhiêu cặp có $d_H=2$?
+4) Tổng quát hóa: chứng minh số cặp véc-tơ trong $H_k$ có $d_H=d$ là $2^{k-1}\binom kd$. Kiểm tra lại với $H_3$ (bài giảng).
+5) Vì sao có thể coi $H_k$ như các đỉnh của một siêu lập phương $k$ chiều? Cạnh của siêu lập phương ứng với điều gì?
+ans=1) 16; 2) 4, 4, 2; 3) 32 cặp và 48 cặp|src=derived
+exp=1) 0000, 0001, …, 1111. 4) Mỗi véc-tơ có $\binom kd$ véc-tơ cách nó $d$; có $2^k$ véc-tơ, mỗi cặp đếm 2 lần nên được $2^{k-1}\binom kd$. Với $H_3$: 12, 12, 4 cặp cho $d=1,2,3$, tổng $28=\binom82$. 5) Mỗi bit là một tọa độ 0/1; hai đỉnh nối nhau bằng một cạnh khi khác đúng 1 bit ($d_H=1$). Bài giảng: ce-lec tr. 57–58.
+Q|21|23|3|Gán nhãn Gray
+Một hệ thống sử dụng chùm 8-PSK (8 điểm cách đều nhau trên đường tròn) để truyền dữ liệu với $R_b=12$ [Mbps].
+1) Xác định số bit $k$ mỗi ký hiệu, chu kỳ ký hiệu $T$ và tốc độ ký hiệu $R_s$.
+2) Liệt kê không gian Hamming $H_k$ tương ứng.
+3) Đề xuất một gán nhãn nhị phân sao cho mọi cặp điểm kề nhau (kể cả cặp "đầu–cuối" của vòng tròn) chỉ khác nhau 1 bit.
+4) Giả sử thay bằng 16-PSK với cùng $R_s$: tốc độ bit mới là bao nhiêu? Cái giá phải trả là gì?
+ans=1) k = 3, T = 0,25 µs, $R_s$ = 4 Msym/s; 3) 000, 001, 011, 010, 110, 111, 101, 100; 4) 16 Mbps|src=derived
+exp=2) $H_3=\{000,001,010,011,100,101,110,111\}$. 3) Mã Gray phản xạ, nhãn cuối 100 và nhãn đầu 000 cũng khác 1 bit. 4) $R_b=4\cdot4=16$ Mbps; các điểm gần nhau hơn nên cùng năng lượng thì xác suất lỗi cao hơn, muốn giữ BER phải tăng công suất.
+Q|22|24|3|Tốc độ bit và dung lượng
+Ứng dụng truyền nhạc số: tín hiệu âm thanh stereo (2 kênh) có $f_{max}=20$ [kHz] được lấy mẫu ở $f_s=44,1$ [kHz], lượng tử hóa 16 bit/mẫu.
+1) Kiểm tra điều kiện Nyquist. Tính số mức lượng tử $L$ và tốc độ bit $R_b$ của dòng dữ liệu.
+2) Dòng bit được truyền bằng 8-PAM. Tính $T$ và $R_s$.
+3) Kênh truyền có $B=500$ [kHz], $SNR=20$ [dB]. Theo Shannon, có thể truyền dòng bit này không?
+4) Nếu nâng cấp lên chuẩn 48 [kHz]/24 bit (stereo), kênh trên còn đủ không?
+5) Nếu không đủ ở câu d), đề xuất cách xử lý dựa trên các khối của sơ đồ hệ thống truyền thông (Chương 1).
+ans=1) thỏa mãn; L = 65536; 1411,2 kbps; 2) T ≈ 2,126 µs, $R_s$ = 470,4 ksym/s; 3) được, C ≈ 3,33 Mbps; 4) vẫn đủ, 2,304 Mbps|src=derived
+exp=$44{,}1>2\cdot20$. $R_b=2\cdot44{,}1\cdot16=1411{,}2$ kbps. $C=0{,}5\log_2(101)=3{,}33$ Mbps. $2\cdot48\cdot24=2304$ kbps < 3,33 Mbps nên theo Shannon vẫn truyền được. 5) Nếu kênh không đủ: nén ở mã hóa nguồn (AAC, MP3), tăng mức điều chế hoặc tăng SNR, mở rộng băng thông, mã kênh hiệu quả hơn.
+Q|23|25|3|Lỗi bit và mã lặp
+Chuỗi $u_T=(1011001110)$ được truyền qua kênh có nhiễu, phía thu nhận được $\hat u_T=(1001011100)$.
+1) Tính khoảng cách Hamming $d_H(u_T,\hat u_T)$. Xác định vị trí các bit lỗi.
+2) Ước lượng tỉ lệ lỗi bit (BER). Mẫu 10 bit có đủ để đánh giá $BER\approx10^{-6}$ không? Cần khoảng bao nhiêu bit?
+3) Để chống lỗi, mỗi bit được lặp 3 lần (0 → 000, 1 → 111), phía thu quyết định theo đa số. Khoảng cách Hamming tối thiểu giữa hai từ mã là bao nhiêu? Mã này phát hiện được tối đa bao nhiêu lỗi, sửa được bao nhiêu lỗi trong một từ mã?
+4) Giải mã các từ nhận được: 010, 110, 111, 100. Đánh đổi của mã lặp là gì?
+ans=1) $d_H=3$, bit thứ 3, 6, 9; 2) BER ≈ 0,3, cần cỡ $10^7$–$10^8$ bit; 3) d = 3, phát hiện 2, sửa 1; 4) 0, 1, 1, 0|src=derived
+exp=2) Để ước lượng tin cậy cần ít nhất vài chục đến 100 lỗi, tức $100/10^{-6}=10^8$ bit. 3) Phát hiện $d-1=2$, sửa $\lfloor(d-1)/2\rfloor=1$. 4) Đánh đổi: tốc độ mã 1/3, tốn gấp 3 lần băng thông hoặc thời gian.
+Q|MP|26|12|Mô phỏng Monte-Carlo và nhiễu Gauss
+Bài tập mô phỏng. Sử dụng MATLAB/Python (randn, hist, trapz, xcorr, fft, fftshift, mean, var) để thực hiện:
+1) Vẽ PDF lý thuyết của phân phối Gaussian với kỳ vọng $\mu=1$ và phương sai $\sigma^2=0,5$.
+2) Sinh $N=10^5$ mẫu Gaussian. Ước lượng $m=\frac1N\sum_iX_i$ và $s^2=\frac1N\sum_i(X_i-m)^2$, so sánh với $\mu,\sigma^2$.
+3) Vẽ histogram chuẩn hóa chồng lên PDF lý thuyết với $N\in\{10^2,\ldots,10^6\}$. Vẽ $|m-\mu|$ theo $N$ (thang log) và nhận xét tốc độ hội tụ.
+4) Tính và vẽ hàm tự tương quan. Giải thích giá trị tại $\tau=0$ và $\tau\ne0$.
+5) Vẽ mật độ phổ công suất (qua FFT). Vì sao gọi là nhiễu "trắng"?
+6) Sinh $10^4$ bit ngẫu nhiên, tạo dạng sóng NRZ lưỡng cực ($V=1$, 8 mẫu/bit), cộng nhiễu Gaussian với $\sigma^2\in\{0,1;0,5;1\}$. Vẽ dạng sóng phát/thu, quyết định bit theo dấu của mẫu giữa bit và ước lượng BER.
+(Sinh viên sử dụng mã nguồn tham khảo trong lecture note, chạy code và giải thích kết quả.)
+note=Bài thực hành, không có đáp số. Mã tham khảo: ce-lec tr. 266–269.
+Q|VN|27|12|Phân phối xác suất và mã đường truyền
+Bài tập về nhà.
+Phần A – Các phân phối xác suất (cùng $\mu=0,\ \sigma^2=1,\ N=10^5$):
+```matlab
+X_gauss = randn(N,1);
+X_uniform = rand(N,1)*sqrt(12) - sqrt(12)/2;
+X_laplace = sign(rand(N,1)-0.5).*log(rand(N,1))/sqrt(2);
+X_rayl = raylrnd(1/sqrt(2),[N,1]); % kiem tra lai sigma^2
+```
+1) Vẽ PDF thực nghiệm của 4 phân phối trên cùng đồ thị; so sánh hình dạng, tính đối xứng.
+2) Kiểm tra phương sai thực nghiệm của X_rayl: có đúng bằng 1 không? Giải thích.
+3) Tính và so sánh hàm tự tương quan, PSD của 4 quá trình. Nhận xét.
+Phần B – Truyền thông số:
+4) Vẽ $C(B)$ theo Shannon với $S/N_0=2\cdot10^7$ [Hz], $B\in[0,1;500]$ [MHz], kèm tiệm cận $R_\infty$ (Bài 5).
+5) Viết hàm `s = linecode(u, type, Rb, V)` sinh Bi-NRZ, Uni-NRZ, Bi-RZ, Uni-RZ; kiểm tra với $u_T=(01101100)$.
+(Sinh viên nộp báo cáo gồm mã nguồn có chú thích và giải thích kết quả thu được.)
+note=Bài thực hành, không có đáp số. Gợi ý câu 2: Rayleigh tham số $b=1/\sqrt2$ có $E\{X^2\}=2b^2=1$ nhưng phương sai $(2-\frac\pi2)b^2\approx0{,}215$ và kỳ vọng khác 0, nên không bằng 1.
+@doc ce-bt02
+Q|1|3|4|Gram–Schmidt
+Cho hai chùm tín hiệu ($V>0$):
+(i) $M_1=\{s_1(t)=0,\ s_2(t)=+V\,P_T(t)\}$
+(ii) $M_2=\{s_1(t)=+V\,P_T(t),\ s_2(t)=-V\,P_T(t)\}$
+Với mỗi chùm:
+1) Dùng thuật toán Gram–Schmidt xây dựng cơ sở trực chuẩn $B$.
+2) Biểu diễn véc-tơ $s_1,s_2$, tính $E_{s_1},E_{s_2}$ và khoảng cách Euclid $d$.
+ans=Cả hai chùm: $b_1(t)=\frac1{\sqrt T}P_T(t)$; (i) $d=V\sqrt T$; (ii) $d=2V\sqrt T$|src=derived
+exp=(i) $s_1=0$ nên bỏ qua, chuẩn hóa $s_2$: $s_1=(0),\ s_2=(V\sqrt T)$; $E_{s_1}=0,\ E_{s_2}=V^2T$. (ii) $s_2=-s_1$ nên không thêm chiều mới: $s_1=(V\sqrt T),\ s_2=(-V\sqrt T)$; $E_{s_1}=E_{s_2}=V^2T$. Bài giảng: ce-lec tr. 74–79.
+Q|2|4|4|Gram–Schmidt
+Cho chùm $M=\{s_1(t)=+VP_T(t)\cos(2\pi f_0t),\ s_2(t)=-VP_T(t)\cos(2\pi f_0t)\}$ với $T=T_b$, $f_0=nR_b$ ($n\in\mathbb N^*$).
+1) Dùng Gram–Schmidt xây dựng cơ sở trực chuẩn $B$. Số chiều bằng bao nhiêu?
+2) Vì sao đề bài yêu cầu $f_0T\in\mathbb Z$ (mỗi ký hiệu chứa số nguyên chu kỳ sóng mang)?
+Gợi ý: $\int_0^T\cos^2(2\pi f_0t)dt=\frac T2+\frac{\sin(4\pi f_0T)}{8\pi f_0}$.
+ans=1) $b_1(t)=\sqrt{\frac2T}P_T(t)\cos(2\pi f_0t)$, 1 chiều|src=derived
+exp=$E_{s_1}=V^2T/2$; $s_1=(V\sqrt{T/2}),\ s_2=(-V\sqrt{T/2})$. 2) Khi $f_0T$ nguyên thì $\sin(4\pi f_0T)=0$, năng lượng đúng bằng $V^2T/2$, hệ số chuẩn hóa là $\sqrt{2/T}$ và $\cos$, $\sin$ trực giao trên $[0,T]$.
+Q|3|5|4|Không gian tín hiệu
+Cho $T=T_b$, $f_0=nR_b$ ($n\in\mathbb N^*$).
+1) Hệ $B=\{b_1=\frac1{\sqrt T}P_T(t),\ b_2=\frac1{\sqrt T}P_T(t)\cos(2\pi f_0t)\}$ có là cơ sở trực chuẩn không? Nếu không, hãy sửa $b_2$.
+2) Xác định không gian tín hiệu $S$ sinh bởi mỗi cơ sở sau:
+(a) $B=\{b_1=\frac1{\sqrt T}P_T(t)\}$
+(b) $B=\{b_1=\sqrt{\frac2T}P_T(t)\cos(2\pi f_0t)\}$
+(c) $B=\{b_1=\sqrt{\frac2T}P_T\cos(2\pi f_0t),\ b_2=\sqrt{\frac2T}P_T\sin(2\pi f_0t)\}$
+ans=1) Không; sửa thành $b_2=\sqrt{\frac2T}P_T(t)\cos(2\pi f_0t)$|src=derived
+exp=1) $\langle b_1,b_2\rangle=0$ nhưng $E_{b_2}=\frac12\ne1$: trực giao mà chưa chuẩn hóa. 2) (a) $S=\{a_1\frac1{\sqrt T}P_T(t)\}$: các xung chữ nhật biên độ bất kỳ. (b) $S=\{a_1\sqrt{2/T}P_T(t)\cos2\pi f_0t\}$: sóng mang cosin biên độ bất kỳ. (c) $S=\{a_1b_1+a_2b_2\}$: sóng mang $f_0$ có biên độ và pha bất kỳ. ($a_1,a_2\in\mathbb R$.)
+Q|4|6|4|Năng lượng chùm tín hiệu
+Hai mã đường truyền NRZ với $R_b=2$ [Mbps] ($T=T_b$), $V=2$ [V]:
+- NRZ lưỡng cực: $M_A=\{+VP_T(t),-VP_T(t)\}$; NRZ đơn cực: $M_B=\{+VP_T(t),0\}$.
+Với mỗi chùm:
+1) Xây dựng cơ sở trực chuẩn. 2) Biểu diễn dạng véc-tơ của chùm tín hiệu. 3) Vẽ chùm tín hiệu trong không gian Euclid. 4) Xác định không gian tín hiệu $S$. 5) Tính $E_s$ và $E_b$ (ra µJ, chuẩn hóa trên 1 Ω).
+ans=NRZ lưỡng cực: $E_s=E_b=V^2T$ = 2 µJ; NRZ đơn cực: $E_s=E_b=V^2T/2$ = 1 µJ|src=derived
+exp=$T=0{,}5$ µs, $b_1=\frac1{\sqrt T}P_T(t)$, $S=\{a_1b_1(t)\mid a_1\in\mathbb R\}$. $M_A=\{(V\sqrt T),(-V\sqrt T)\}$: hai điểm đối xứng qua gốc, cách nhau $2V\sqrt T$. $M_B=\{(V\sqrt T),(0)\}$: cách nhau $V\sqrt T$.
+Q|5|7|4|Năng lượng chùm tín hiệu
+Với $V$, $T=T_b$ như Bài 4, xét hai mã RZ:
+- RZ lưỡng cực: $M_C=\{+VP_{T/2}(t),-VP_{T/2}(t)\}$;
+- RZ đơn cực: $M_D=\{+VP_{T/2}(t),0\}$.
+1) Xây dựng cơ sở trực chuẩn và biểu diễn véc-tơ của mỗi chùm.
+2) Tính $E_s,E_b$ của mỗi chùm.
+3) So sánh $E_b$ của RZ với NRZ tương ứng ở Bài 4.
+ans=RZ lưỡng cực: $E_b=V^2T/2$ = 1 µJ; RZ đơn cực: $E_b=V^2T/4$ = 0,5 µJ; đều bằng nửa NRZ tương ứng|src=derived
+exp=$b_1(t)=\sqrt{\frac2T}P_{T/2}(t)$. $M_C=\{\pm V\sqrt{T/2}\}$, $M_D=\{V\sqrt{T/2},0\}$. RZ chỉ phát trong nửa chu kỳ nên năng lượng giảm một nửa; khoảng cách giữa hai điểm cũng giảm $\sqrt2$ lần.
+Q|6|8|4|Năng lượng chùm tín hiệu
+Cho $R_b=2$ [Mbps], $T=2T_b$, $V=1$ [V], $f_0=nR_b$ và hai chùm 4 tín hiệu với $a_i\in\{+3,+1,-1,-3\}$:
+- 4-PAM: $s_i(t)=a_iV\,P_T(t)$; 4-ASK: $s_i(t)=a_iV\,P_T(t)\cos(2\pi f_0t)$.
+1) Xây dựng cơ sở trực chuẩn, biểu diễn véc-tơ, vẽ chùm và xác định $S$ cho mỗi chùm.
+2) Tính $E_s,E_b$ (bằng số, đơn vị µJ).
+3) Giải thích vì sao $E_s$ của 4-ASK chỉ bằng một nửa 4-PAM dù cùng $V$.
+ans=4-PAM: $E_s$ = 5 µJ, $E_b$ = 2,5 µJ; 4-ASK: $E_s$ = 2,5 µJ, $E_b$ = 1,25 µJ|src=derived
+exp=$T=1$ µs. 4-PAM: $b_1=\frac1{\sqrt T}P_T$, $s_i=(a_iV\sqrt T)$, $E_s=\frac{9+1+1+9}4V^2T=5V^2T$. 4-ASK: $b_1=\sqrt{2/T}P_T\cos2\pi f_0t$, $s_i=(a_iV\sqrt{T/2})$, $E_s=\frac52V^2T$. Cả hai một chiều, bốn điểm cách đều. 3) Trung bình của $\cos^2$ trên một chu kỳ bằng $\frac12$.
+Q|7|9|4|Năng lượng và khoảng cách PSK
+Cho biên độ $A$, $f_0T\in\mathbb Z$. Xét hai chùm:
+- 2-PSK: $\{\pm AP_T(t)\cos(2\pi f_0t)\}$, $T=T_b$;
+- 4-PSK: $s_i(t)=AP_T(t)\cos(2\pi f_0t+\theta_i)$, $\theta_i=\frac\pi4+(i-1)\frac\pi2$, $i=1,\ldots,4$, $T=2T_b$.
+1) Xây dựng cơ sở trực chuẩn và biểu diễn véc-tơ, vẽ chùm của mỗi chùm.
+2) Tính $E_s,E_b$ và khoảng cách nhỏ nhất $d_{min}$.
+3) Với cùng $A$ và cùng $R_b$, so sánh $E_b$ và $d_{min}$ của hai chùm. Nhận xét.
+Gợi ý: $\cos(x+\theta)=\cos x\cos\theta-\sin x\sin\theta$.
+ans=Cả hai: $E_b=\frac{A^2T_b}2$, $d_{min}=A\sqrt{2T_b}$|src=derived
+exp=2-PSK: $b_1=\sqrt{2/T}P_T\cos2\pi f_0t$, $s_{1,2}=\pm A\sqrt{T_b/2}$, $E_s=E_b=A^2T_b/2$, $d_{min}=2A\sqrt{T_b/2}=A\sqrt{2T_b}$. 4-PSK: $b_1$ như trên, $b_2=-\sqrt{2/T}P_T\sin2\pi f_0t$, $s_i=A\sqrt{T/2}(\cos\theta_i,\sin\theta_i)=A\sqrt{T_b}(\cos\theta_i,\sin\theta_i)$, $E_s=A^2T_b$, $E_b=A^2T_b/2$, $d_{min}=\sqrt2A\sqrt{T_b}$. 3) Bằng nhau cả hai đại lượng, nên cùng BER, nhưng 4-PSK chỉ cần nửa tốc độ ký hiệu, tức nửa băng thông.
+Q|8|10|4|Tín hiệu trực giao 2-FSK
+Cho 2-FSK với $R_b=1$ [Mbps], $T=T_b$, $f_1=2$ [MHz], $f_2=3$ [MHz], $V=1$ [V]:
+- $s_1(t)=VP_T(t)\cos(2\pi f_1t)$, $s_2(t)=VP_T(t)\cos(2\pi f_2t)$.
+1) Chứng minh $s_1\perp s_2$ bằng cách tính $\int_0^Ts_1(t)s_2(t)dt$.
+2) Xây dựng cơ sở trực chuẩn, biểu diễn véc-tơ, vẽ chùm, xác định $S$ và tính $E_s,E_b$ (bằng số).
+ans=$E_s=E_b=V^2T/2$ = 0,5 µJ|src=derived
+exp=1) Tích phân $=\frac{V^2}2\int_0^T[\cos2\pi(f_2-f_1)t+\cos2\pi(f_1+f_2)t]dt=0$ vì $(f_2-f_1)T=1$ và $(f_1+f_2)T=5$ đều nguyên. 2) $b_i=\sqrt{2/T}P_T\cos2\pi f_it$; $s_1=(V\sqrt{T/2},0)$, $s_2=(0,V\sqrt{T/2})$; hai điểm trên hai trục, cách nhau $V\sqrt T$; $S=\{a_1b_1+a_2b_2\}$.
+Q|9|11|4|Gram–Schmidt
+Cho bốn tín hiệu trên $[0,3)$ µs, hằng số trên $[0,1),[1,2),[2,3)$ (biên độ theo V), ghi dưới dạng $(l_1,l_2,l_3)$: $s_1=(1,1,0)$, $s_2=(0,1,1)$, $s_3=(1,1,1)$, $s_4=(1,2,1)$.
+1) Dùng Gram–Schmidt (theo thứ tự $s_1,\ldots,s_4$) tìm cơ sở trực chuẩn.
+2) Biểu diễn véc-tơ $s_1,\ldots,s_4$.
+3) Số chiều của không gian là bao nhiêu? Tín hiệu nào phụ thuộc tuyến tính vào các tín hiệu còn lại?
+ans=3 chiều; $s_4=s_1+s_2$ phụ thuộc tuyến tính|src=derived
+exp=Tính theo đơn vị µs: $b_1=\frac1{\sqrt2}(1,1,0)$, $b_2=\frac1{\sqrt6}(-1,1,2)$, $b_3=\frac1{\sqrt3}(1,-1,1)$. Véc-tơ: $s_1=(\sqrt2,0,0)$; $s_2=(\frac1{\sqrt2},\sqrt{\frac32},0)$; $s_3=(\sqrt2,\sqrt{\frac23},\frac1{\sqrt3})$; $s_4=(\frac3{\sqrt2},\sqrt{\frac32},0)$. Đã kiểm tra bằng chương trình.
+Q|10|12|4|Khoảng cách Euclid
+Cho cơ sở trực chuẩn $B=\{b_1=\sqrt{\frac2T}P_T\cos(2\pi f_0t),\ b_2=\sqrt{\frac2T}P_T\sin(2\pi f_0t)\}$ ($f_0T\in\mathbb Z$) và hai véc-tơ tín hiệu rời rạc $s_1=(1,1)$, $s_2=(-1,1)$.
+1) Viết biểu thức các tín hiệu liên tục $s_1(t)$ và $s_2(t)$.
+2) Tính khoảng cách Euclid giữa hai tín hiệu.
+3) Điều gì xảy ra nếu hoán đổi vị trí của $s_1$ và $s_2$ trên mặt phẳng Euclid?
+ans=2) d = 2|src=derived
+exp=1) $s_{1,2}(t)=\sqrt{\frac2T}P_T(t)[\pm\cos2\pi f_0t+\sin2\pi f_0t]$; tương đương $\frac2{\sqrt T}P_T\cos(2\pi f_0t-\frac\pi4)$ và $\frac2{\sqrt T}P_T\cos(2\pi f_0t-\frac{3\pi}4)$. 2) $\sqrt{2^2+0}=2$. 3) Chỉ đổi tên hai tín hiệu: khoảng cách, năng lượng và xác suất lỗi không đổi; bên thu phải dùng đúng cách gán nhãn mới.
+Q|11|13|4|Năng lượng chùm tín hiệu
+Một sơ đồ điều chế dùng chùm 8 tín hiệu, mỗi tín hiệu là một véc-tơ rời rạc trong $\mathbb R^2$: $M=\{(\pm1,\pm1),(\pm3,\pm1)\}$.
+1) Vẽ chùm tín hiệu trong không gian Euclid 2 chiều.
+2) Tính năng lượng trung bình $E_s$ và năng lượng trên bit $E_b$.
+3) Đây là sơ đồ điều chế nào? (gợi ý: so sánh với 8-PAM, 8-PSK, QAM…)
+ans=$E_s=6$, $E_b=2$; 8-QAM chữ nhật|src=derived
+exp=Bốn điểm có năng lượng 2 và bốn điểm có năng lượng 10: $E_s=\frac{4\cdot2+4\cdot10}8=6$, $k=3$. Các điểm nằm trên lưới 4 × 2, biên độ khác nhau và hai chiều nên không phải PSK hay PAM.
+Q|12|14|4|Khoảng cách Euclid
+Một hệ thống điều chế nhị phân có chùm $M=\{s_1(t),s_2(t)\}$ với năng lượng $E_{s_1}=E_{s_2}=2$ và khoảng cách Euclid giữa chúng bằng 2.
+1) Tìm năng lượng trung bình $E_s$ và năng lượng trên bit $E_b$.
+2) Tính tích trong $\langle s_1,s_2\rangle$. Hai tín hiệu này là đối cực hay trực giao?
+3) Giải thích vì sao khoảng cách Euclid đóng vai trò quan trọng trong việc đánh giá xác suất lỗi.
+Gợi ý: $d^2=E_{s_1}+E_{s_2}-2\langle s_1,s_2\rangle$.
+ans=$E_s=E_b=2$; $\langle s_1,s_2\rangle=0$, trực giao|src=derived
+exp=$4=2+2-2\langle s_1,s_2\rangle$. 3) Trong AWGN, $P(e)=\frac12\mathrm{erfc}\frac d{2\sqrt{N_0}}$: khoảng cách càng lớn thì nhiễu càng khó đẩy điểm thu qua đường biên. Bài giảng: ce-lec tr. 145.
+Q|13|15|4|So sánh năng lượng
+So sánh năng lượng trung bình trên bit $E_b$ của các sơ đồ sau, giả sử cùng khoảng cách nhỏ nhất $d_{min}=2$: 2-PSK; 4-PSK; 4-QAM (các điểm tạo thành lưới vuông).
+1) Vẽ các chùm tín hiệu (có tọa độ).
+2) Tính $E_s,E_b$ của từng sơ đồ và nhận xét về hiệu quả năng lượng.
+ans=2-PSK: $E_s=E_b=1$; 4-PSK và 4-QAM: $E_s=2$, $E_b=1$|src=derived
+exp=2-PSK: $(\pm1)$. 4-PSK: bốn điểm bán kính $\sqrt2$, ví dụ $(\pm\sqrt2,0),(0,\pm\sqrt2)$. 4-QAM: $(\pm1,\pm1)$, chính là 4-PSK quay 45°. Cả ba cùng $E_b$ với cùng $d_{min}$ nên hiệu quả năng lượng như nhau; 4-PSK/4-QAM có hiệu suất phổ gấp đôi.
+Q|MP|16|12|Mô phỏng 2-ASK
+Bài tập mô phỏng. Dựa vào mã nguồn mẫu, mô phỏng điều chế và giải điều chế 2-ASK ($s_1=VP_T\cos(2\pi f_0t),\ s_2=0$):
+1) Sinh chuỗi bit ngẫu nhiên, tạo dạng sóng $s(t)$ và quan sát tín hiệu sau điều chế.
+2) Kênh không tạp âm: giải điều chế bằng phép chiếu lên cơ sở $b_1=\sqrt{2/T}P_T\cos(2\pi f_0t)$, quyết định theo ngưỡng; kiểm tra chuỗi bit thu được.
+3) Kênh có AWGN: thêm nhiễu Gaussian, quan sát dạng sóng thu và so sánh với trường hợp không tạp âm.
+(Sinh viên sử dụng mã nguồn tham khảo trong lecture note, chạy code và giải thích kết quả.)
+note=Bài thực hành, không có đáp số. Mã tham khảo: ce-lec tr. 269–273. Ngưỡng quyết định là trung điểm $\frac12V\sqrt{T/2}$.
+Q|VN|17|12|Gram–Schmidt bằng chương trình
+Bài tập về nhà.
+1) Viết chương trình Matlab/Python áp dụng Gram–Schmidt cho các tín hiệu ở Bài 9 (tín hiệu lấy mẫu): in ra số chiều và các véc-tơ $s_i$; kiểm tra $E_{s_i(t)}=E_{s_i}$.
+2) Vẽ chùm 8 điểm ở Bài 11 và tính $E_s,E_b$ bằng chương trình; đối chiếu với kết quả giải tích.
+3) Sinh $N=10^5$ mẫu Gaussian $\mathcal N(0,\sigma^2)$ và ước lượng lại kỳ vọng, phương sai bằng thực nghiệm (chuẩn bị cho Chương 5).
+(Sinh viên nộp báo cáo gồm mã nguồn có chú thích và giải thích kết quả thu được.)
+note=Bài thực hành; kết quả giải tích để đối chiếu nằm ở bài 9 và bài 11 cùng tài liệu.
+@doc ce-bt02b
+Q|1|3|5|Xác suất hậu nghiệm
+Xét kênh nhị phân với các xác suất tiên nghiệm $P(0)=0,3$, $P(1)=0,7$: $P_{01}=P(\text{thu }1\mid\text{phát }0)=0,01$; $P_{00}=1-P_{01}=0,99$; $P_{10}=P(\text{thu }0\mid\text{phát }1)=0,1$; $P_{11}=1-P_{10}=0,9$.
+1) Xác suất bộ thu nhận được bit 1 là bao nhiêu?
+2) Biết đã thu được bit 1, tính xác suất bit phát là 1 và xác suất bit phát là 0.
+3) Khi thu được bit 1, ta nên quyết định bit phát là gì? Quyết định đó theo tiêu chuẩn nào ở Chương 5?
+ans=1) 0,633; 2) ≈ 0,9953 và ≈ 0,0047; 3) bit 1, tiêu chuẩn MAP|src=derived
+exp=$P(\text{thu }1)=0{,}3\cdot0{,}01+0{,}7\cdot0{,}9=0{,}633$. Bayes: $\frac{0{,}63}{0{,}633}=0{,}9953$; $\frac{0{,}003}{0{,}633}=0{,}0047$. Chọn bit có xác suất hậu nghiệm lớn nhất là MAP; ML ($0{,}9>0{,}01$) ở đây cho cùng kết quả. Bài giảng: ce-lec tr. 93–97.
+Q|2|4|5|Tổng hai biến Gauss
+Cho hai biến ngẫu nhiên Gauss độc lập $X_1\sim\mathcal N(0,9)$ và $X_2\sim\mathcal N(4,81)$. Đặt $X=X_1+X_2$.
+1) Tính kỳ vọng $E\{X\}$.
+2) Tính phương sai $\sigma_X^2$ và moment bậc hai $E\{X^2\}$.
+3) $X$ có phân phối gì? Tính $\Pr(X>10)$ (dùng hàm Q).
+Gợi ý: $E\{X^2\}=\sigma_X^2+(E\{X\})^2$; $\Pr(X>x)=Q\left(\frac{x-\mu}\sigma\right)$.
+ans=1) 4; 2) 90 và 106; 3) $\mathcal N(4,90)$, Q(0,632) ≈ 0,264|src=derived
+exp=$\sigma^2=9+81=90$; $E\{X^2\}=90+16=106$; $\frac{10-4}{\sqrt{90}}=0{,}632$.
+Q|3|5|7|Xác suất lỗi bit BPSK
+Hệ BPSK truyền qua kênh AWGN với $E_b/N_0=7$ [dB]. Xác suất lỗi bit của BPSK là $P_b=Q\left(\sqrt{\frac{2E_b}{N_0}}\right)$, $Q(x)=\frac1{\sqrt{2\pi}}\int_x^\infty e^{-t^2/2}dt$.
+1) Tính xác suất lỗi bit $P_b$.
+2) Truyền 1000 bit (các bit lỗi độc lập). Tính xác suất có ít nhất một bit lỗi.
+3) Tính xác suất có đúng hai bit lỗi trong 1000 bit.
+Gợi ý: số bit lỗi trong $n$ bit có phân phối nhị thức: $\Pr(k)=\binom nkP_b^k(1-P_b)^{n-k}$.
+ans=1) ≈ $7{,}73\cdot10^{-4}$; 2) ≈ 0,538; 3) ≈ 0,138|src=derived
+exp=$E_b/N_0=5{,}01$; $P_b=Q(3{,}166)$. $1-(1-P_b)^{1000}=0{,}538$. $\binom{1000}2P_b^2(1-P_b)^{998}=0{,}138$.
+Q|4|6|5|Định lý giới hạn trung tâm
+Nhiễu tại đầu vào bộ thu là tổng của 100 nguồn nhiễu độc lập, mỗi nguồn phân phối đều trên $[-0,1;0,1]$ [V].
+1) Tính kỳ vọng và phương sai của tổng nhiễu.
+2) Xấp xỉ phân phối của tổng nhiễu bằng một phân phối Gauss (nêu định lý được dùng).
+3) Tính xác suất tổng nhiễu vượt quá 1 [V].
+Gợi ý: biến phân phối đều trên $[a,b]$ có phương sai $(b-a)^2/12$.
+ans=1) 0 và 1/3 V²; 2) $\mathcal N(0,1/3)$; 3) Q(1,732) ≈ 0,042|src=derived
+exp=Mỗi nguồn có phương sai $0{,}2^2/12=1/300$, tổng 100 nguồn được $1/3$. Định lý giới hạn trung tâm cho phân phối xấp xỉ Gauss. $\sigma=0{,}577$ V nên $\Pr(N>1)=Q(1/0{,}577)$. Nếu xét độ lớn $|N|>1$ thì gấp đôi, ≈ 0,083.
+Q|5|7|4|Quá trình ergodic
+Cho quá trình ngẫu nhiên $X(t)=A\cos(2\pi f_ct+\Theta)$, với $A$ là hằng số và $\Theta$ phân phối đều trên $[0,2\pi]$.
+1) Tính trung bình tập hợp (ensemble average) $E\{X(t)\}$.
+2) Tính trung bình theo thời gian $\overline{x(t)}$ của một mẫu $x_n(t)=A\cos(2\pi f_ct+\theta_n)$.
+3) Quá trình này có ergodic không? Giải thích vì sao tính chất này quan trọng trong thực tế.
+ans=1) 0; 2) 0; 3) có, ergodic về giá trị trung bình|src=derived
+exp=1) $\frac A{2\pi}\int_0^{2\pi}\cos(2\pi f_ct+\theta)d\theta=0$. 2) Trung bình của cosin qua nhiều chu kỳ bằng 0. 3) Hai trung bình bằng nhau; hàm tự tương quan theo hai cách cũng bằng $\frac{A^2}2\cos2\pi f_c\tau$. Nhờ ergodic, chỉ cần đo một mẫu đủ dài là ước lượng được thống kê của cả quá trình. Bài giảng: ce-lec tr. 70–71.
+@doc ce-bt03
+Q|1|3|5|Quyết định ML
+Cho chùm tín hiệu trong $\mathbb R^3$: $s_1=(0,0,0),\ s_2=(1,0,1),\ s_3=(1,1,0),\ s_4=(0,1,1)$, kênh AWGN. Bộ thu nhận được $\rho=(0,6;\ 0,5;\ 0,8)$. Ký hiệu nào (thuộc $M$) đã được gửi theo tiêu chuẩn ML?
+ans=$s_2$|src=derived
+exp=$d^2$: $s_1$: 1,25; $s_2$: 0,45; $s_3$: 1,05; $s_4$: 0,65. Nhỏ nhất là $s_2$. Bài giảng: ce-lec tr. 96–99.
+Q|2|4|5|Vùng Voronoi
+Cho chùm $M=\{s_1=(-1,0),\ s_2=(1,0),\ s_3=(0,2)\}$.
+1) Xác định vùng Voronoi của từng ký hiệu (viết các đường biên).
+2) Thu được $\rho=(0,1;\ 0,7)$. Bộ thu quyết định ký hiệu nào?
+Gợi ý: biên giữa $s_i,s_j$ là đường trung trực của hai điểm.
+ans=2) $s_2$|src=derived
+exp=Biên $s_1|s_2$: $x=0$; $s_1|s_3$: $x+2y=1{,}5$; $s_2|s_3$: $-x+2y=1{,}5$; ba đường gặp nhau tại $(0;0{,}75)$. $V(s_1)$: $x\le0,\ x+2y\le1{,}5$. $V(s_2)$: $x\ge0,\ -x+2y\le1{,}5$. $V(s_3)$: $x+2y\ge1{,}5$ và $-x+2y\ge1{,}5$. Với $\rho$: $d^2=1{,}7;\ 1{,}3;\ 1{,}7$ nên chọn $s_2$.
+Q|3|5|5|Vùng Voronoi
+Cho chùm tín hiệu ($f_0T\in\mathbb Z$): $s_1(t)=+VP_T(t)\sin(2\pi f_0t)$, $s_2(t)=-VP_T(t)\cos(2\pi f_0t)$, $s_3(t)=+VP_T(t)\cos(2\pi f_0t)$.
+1) Xây dựng cơ sở trực chuẩn và biểu diễn véc-tơ của các tín hiệu.
+2) Vẽ vùng Voronoi của từng ký hiệu.
+ans=$s_1=(0,a),\ s_2=(-a,0),\ s_3=(a,0)$ với $a=V\sqrt{T/2}$|src=derived
+exp=$b_1=\sqrt{2/T}P_T\cos2\pi f_0t$, $b_2=\sqrt{2/T}P_T\sin2\pi f_0t$. $V(s_1)$: $\rho_2\ge|\rho_1|$; $V(s_3)$: $\rho_1\ge0,\ \rho_2\le\rho_1$; $V(s_2)$: $\rho_1\le0,\ \rho_2\le-\rho_1$. Các biên: $\rho_2=\pm\rho_1$ ở nửa trên và trục $\rho_1=0$ ở nửa dưới.
+Q|4|6|5|Xác suất hậu nghiệm
+Chùm 4 tín hiệu trên một chiều: $\{-3,-1,+1,+3\}\sqrt{E_b}$ ($s_1,s_2,s_3,s_4$), truyền qua kênh AWGN với $\frac{E_b}{N_0}=1$ [dB], các ký hiệu đồng xác suất. Thu được $\rho=1,5\sqrt{E_b}$. Tính xác suất mỗi ký hiệu $s_1,s_2,s_3,s_4$ đã được gửi và cho biết quyết định ML. Gợi ý: $\Pr(s_i|\rho)\propto\exp(-d_E^2(\rho,s_i)/N_0)$, rồi chuẩn hóa.
+ans=≈ $1{,}07\cdot10^{-11}$; $4{,}85\cdot10^{-4}$; 0,925; 0,0746; quyết định $s_3$|src=derived
+exp=$E_b/N_0=1{,}259$; $d^2/E_b=20{,}25;\ 6{,}25;\ 0{,}25;\ 2{,}25$. Lấy $e^{-1{,}259d^2}$ rồi chia cho tổng.
+Q|5|7|5|Xác suất hậu nghiệm
+Chùm 4 tín hiệu trên $\mathbb R^2$: $s_1=(1,0),\ s_2=(0,1),\ s_3=(-1,0),\ s_4=(0,-1)$ (đơn vị $\sqrt{E_b}$), kênh AWGN với $\frac{E_b}{N_0}=1$ [dB], ký hiệu đồng xác suất. Thu được $\rho=(0,5;\ -0,25)\sqrt{E_b}$. Tính xác suất của từng ký hiệu $s_1,\ldots,s_4$ đã được gửi.
+ans=≈ 0,567; 0,086; 0,046; 0,302|src=derived
+exp=$d^2/E_b=0{,}3125;\ 1{,}8125;\ 2{,}3125;\ 0{,}8125$; nhân $-1{,}259$, lấy mũ rồi chuẩn hóa. ML chọn $s_1$.
+Q|6|8|6|Bộ lọc phối hợp
+Cho chùm NRZ lưỡng cực $M=\{s_1(t)=P_T(t),\ s_2(t)=-P_T(t)\}$ (bit $1\to s_1$, bit $0\to s_2$).
+1) Vẽ dạng sóng truyền cho $u_T=110010$.
+2) Xác định bộ lọc phối hợp (MF).
+3) Vẽ đầu ra MF (không nhiễu).
+4) Kiểm chứng giá trị mẫu đầu ra MF tại $t=(n+1)T$ với các ký hiệu đã truyền.
+ans=Mẫu tại $T,2T,\ldots,6T$: $+\sqrt T,+\sqrt T,-\sqrt T,-\sqrt T,+\sqrt T,-\sqrt T$|src=derived
+exp=1) Mức $+1,+1,-1,-1,+1,-1$. 2) $b_1=\frac1{\sqrt T}P_T(t)$, $h(t)=b_1(T-t)=\frac1{\sqrt T}P_T(t)$. 3) Mỗi ký hiệu cho một xung tam giác rộng $2T$ có đỉnh $\pm\sqrt T$ tại $(n+1)T$; tổng là đường gấp khúc nối các mẫu, xuất phát từ 0 tại $t=0$. 4) Dấu của mẫu khớp đúng 110010. Bài giảng: ce-lec tr. 108–113.
+Q|7|9|6|Bộ thu tương quan
+Cho chùm NRZ lưỡng cực $M=\{s_1(t)=P_T(t),\ s_2(t)=-P_T(t)\}$ và chuỗi $u_T=10110110$.
+1) Xác định cơ sở $b_1(t)$ và sơ đồ bộ thu tương quan (bộ nhân + bộ tích phân).
+2) Vẽ đầu ra bộ thu tương quan $z(t)=\int_{nT}^tr(\tau)\,b_1(\tau-nT)\,d\tau$ (không nhiễu) cùng các ký hiệu đã truyền.
+3) Giá trị đầu ra tại $t=(n+1)T$ là bao nhiêu? So sánh với mẫu của bộ lọc phối hợp.
+ans=$\pm\sqrt T$, dấu theo bit; bằng mẫu của bộ lọc phối hợp|src=derived
+exp=$b_1=\frac1{\sqrt T}P_T(t)$. Trong mỗi chu kỳ $z(t)$ đi thẳng từ 0 tới $\pm\sqrt T$ rồi đặt lại về 0 (dạng răng cưa): $+,-,+,+,-,+,+,-$. Giữa các thời điểm lấy mẫu hai dạng sóng khác nhau, nhưng tại $(n+1)T$ thì bằng nhau.
+Q|8|10|6|Bộ lọc phối hợp Manchester
+Cho chùm tín hiệu (Manchester): $s(t)=kA$ khi $0\le t<T/2$; $-kA$ khi $T/2\le t<T$; $0$ còn lại, với $k\in\{+1,-1\}$ ($k=+1$ cho bit 1, $k=-1$ cho bit 0).
+1) Xác định cơ sở trực chuẩn và bộ lọc phối hợp.
+2) Vẽ đầu ra MF (không nhiễu) khi phát một ký hiệu $k=+1$.
+3) Kiểm chứng mẫu tại $t=(n+1)T$ với $u_T=10101001$.
+ans=Mẫu: $+,-,+,-,+,-,-,+$ (nhân $A\sqrt T$)|src=derived
+exp=1) $b_1(t)=\frac1{\sqrt T}$ trên $[0,\frac T2)$ và $-\frac1{\sqrt T}$ trên $[\frac T2,T)$; $h(t)=b_1(T-t)$, tức âm ở nửa đầu, dương ở nửa sau. 2) Đường gấp khúc qua $(0;0)$, $(\frac T2;-\frac{A\sqrt T}2)$, $(T;A\sqrt T)$, $(\frac{3T}2;-\frac{A\sqrt T}2)$, $(2T;0)$. 3) Tại $(n+1)T$ các ký hiệu khác đóng góp 0 nên mẫu bằng $kA\sqrt T$.
+Q|9|11|6|Bộ lọc phối hợp 4-ASK
+Cho chùm 4-ASK ($f_0T\in\mathbb Z$): $M=\{s_i=a_iV\,P_T(t)\cos(2\pi f_0t)\}$ với $a_i\in\{+3,+1,-1,-3\}$, nhãn Gray $10\to+3,\ 11\to+1,\ 01\to-1,\ 00\to-3$.
+1) Xác định bộ lọc phối hợp.
+2) Vẽ đầu ra MF (không nhiễu) và kiểm chứng giá trị mẫu tại $t=(n+1)T$ với $u_T=11001101$.
+ans=Mẫu: $+1,-3,+1,-1$ nhân $V\sqrt{T/2}$|src=derived
+exp=1) $h(t)=b_1(T-t)=\sqrt{2/T}P_T(t)\cos(2\pi f_0t)$ (vì $f_0T$ nguyên). 2) Đầu ra là sóng cosin tần số $f_0$ có đường bao tam giác, đỉnh tại $(n+1)T$. Nhóm bit 11, 00, 11, 01 ứng với $a=+1,-3,+1,-1$.
+Q|10|12|6|Bộ thu tương quan
+Bộ thu tương quan cho chùm $s_1=(2,0),\ s_2=(0,1),\ s_3=(-1,-1)$ (kênh AWGN, đồng xác suất). Thu được $\rho=(0,9;\ 0,8)$.
+1) Tính năng lượng $E_{s_i}$, tương quan $\langle\rho,s_i\rangle$ và thước đo ML $\langle\rho,s_i\rangle-\frac12E_{s_i}$.
+2) Bộ thu quyết định ký hiệu nào? Nếu chỉ chọn tương quan lớn nhất thì kết quả là gì và vì sao sai?
+ans=Thước đo −0,2; 0,3; −2,7: quyết định $s_2$|src=derived
+exp=$E=4,1,2$; tương quan $1{,}8;\ 0{,}8;\ -1{,}7$. Chỉ lấy tương quan lớn nhất sẽ chọn $s_1$, sai vì $s_1$ có năng lượng lớn nên tương quan bị phóng đại; phải trừ $\frac12E_{s_i}$. Kiểm tra: $d^2(\rho,s_1)=1{,}85$, $d^2(\rho,s_2)=0{,}85$. Bài giảng: ce-lec tr. 114–116.
+Q|11|13|7|SER và BER
+Cho chùm NRZ đơn cực $M=\{s_1(t)=+V\,P_T(t),\ s_2(t)=0\}$ trong kênh AWGN, ký hiệu đồng xác suất.
+1) Tính SER và BER theo $E_b/N_0$ (dùng hàm erfc).
+2) Tính $E_b/N_0$ [dB] cần thiết để đạt $BER=10^{-4}$.
+Gợi ý: $\Pr_s(e)=\frac12\mathrm{erfc}\left(\frac d{2\sqrt{N_0}}\right)$; erfc(·) là hàm đơn điệu giảm ($\mathrm{erfc}(2,63)\approx2\cdot10^{-4}$).
+ans=1) SER = BER = $\frac12\mathrm{erfc}\sqrt{\frac{E_b}{2N_0}}$; 2) ≈ 11,4 dB|src=derived
+exp=$d=V\sqrt T$, $E_b=\frac{V^2T}2=\frac{d^2}2$. $\sqrt{E_b/2N_0}=2{,}63$ cho $E_b/N_0=13{,}83$, tức 11,41 dB. Bài giảng: ce-lec tr. 130–135.
+Q|12|14|7|SER và BER 2-PSK
+Cho chùm 2-PSK: $M=\{s_1(t)=+V\,P_T(t)\cos(2\pi f_0t),\ s_2(t)=-V\,P_T(t)\cos(2\pi f_0t)\}$ ($f_0T\in\mathbb Z$).
+1) Tính SER và BER theo $E_b/N_0$.
+2) Tính BER khi $E_b/N_0=4$ [dB] và 8 [dB]; tính $E_b/N_0$ [dB] cần để $BER=10^{-5}$.
+ans=1) SER = BER = $\frac12\mathrm{erfc}\sqrt{\frac{E_b}{N_0}}$; 2) 1,25·10⁻²; 1,91·10⁻⁴; ≈ 9,59 dB|src=derived
+exp=$E_b=\frac{V^2T}2$, $d=2\sqrt{E_b}$ nên $\frac d{2\sqrt{N_0}}=\sqrt{E_b/N_0}$.
+Q|13|15|7|SER và BER 2-FSK
+Cho chùm 2-FSK ($f_2-f_1=1/T$): $M=\{s_1=+VP_T\cos(2\pi f_1t),\ s_2=+VP_T\cos(2\pi f_2t)\}$.
+1) Tính SER và BER theo $E_b/N_0$.
+2) So với 2-PSK (Bài 12): cùng BER thì $E_b/N_0$ của 2-FSK lớn hơn bao nhiêu dB? Tính BER ở 8 [dB].
+ans=1) $\frac12\mathrm{erfc}\sqrt{\frac{E_b}{2N_0}}$; 2) 3 dB; 6,0·10⁻³|src=derived
+exp=Hai tín hiệu trực giao: $d=\sqrt{2E_b}$. Đối số erfc nhỏ hơn 2-PSK $\sqrt2$ lần nên cần gấp đôi năng lượng ($10\lg2=3{,}01$ dB). Bài giảng: ce-lec tr. 142–144.
+Q|14|16|7|SER và BER 4-PAM
+Cho chùm 4-PAM: $M=\{s_i=a_iA\,P_T(t)\},\ a_i\in\{-3,-1,+1,+3\}$, nhãn Gray 00, 01, 11, 10 theo thứ tự tăng dần.
+1) Tính $d_{min},E_s,E_b$ theo $A,T$ và viết SER (tiệm cận hoặc chính xác) theo $E_b/N_0$.
+2) Tính BER (Gray) và giá trị khi $E_b/N_0=10$ [dB].
+Gợi ý: điểm ở rìa có 1 biên, điểm ở giữa có 2 biên; mỗi biên cách điểm $d_{min}/2=A\sqrt T$.
+ans=$d_{min}=2A\sqrt T$, $E_s=5A^2T$, $E_b=2{,}5A^2T$; SER $=\frac34\mathrm{erfc}\sqrt{\frac{2E_b}{5N_0}}$; BER ≈ $\frac38\mathrm{erfc}\sqrt{\frac{2E_b}{5N_0}}$ ≈ 1,75·10⁻³ ở 10 dB|src=derived
+exp=$\frac{A\sqrt T}{\sqrt{N_0}}=\sqrt{\frac{A^2T}{N_0}}=\sqrt{\frac{2E_b}{5N_0}}$. Trung bình số biên là 1,5 nên SER $=1{,}5\cdot\frac12\mathrm{erfc}(\cdot)$. Ở 10 dB: $\mathrm{erfc}(2)=4{,}68\cdot10^{-3}$, SER 3,51·10⁻³.
+Q|15|17|7|SER và BER 16-QAM
+Cho chùm 16-QAM: $s=\pm(2m-1)A\pm(2n-1)A\,j,\ m,n\in\{1,2\}$ (mỗi trục là 4-PAM $\pm A,\pm3A$), nhãn Gray độc lập trên hai trục.
+1) Vẽ vùng Voronoi của chùm. Quyết định có tách theo từng trục không?
+2) Tính SER (tiệm cận) và BER (Gray) theo $E_b/N_0$, biết $E_s=10A^2$ (đã chuẩn hóa $T=1$). So sánh với 4-PAM (Bài 14).
+Gợi ý: $SER=1-(1-p)^2\approx2p$ với $p$ là SER trên một trục.
+ans=SER ≈ $\frac32\mathrm{erfc}\sqrt{\frac{2E_b}{5N_0}}$; BER ≈ $\frac38\mathrm{erfc}\sqrt{\frac{2E_b}{5N_0}}$, bằng 4-PAM|src=derived
+exp=1) Biên là các đường $x,y\in\{-2A,0,2A\}$; các vùng là ô vuông hoặc dải vô hạn nên quyết định tách được theo từng trục. 2) $E_b=\frac{10A^2}4=2{,}5A^2$ nên $\frac{A^2}{N_0}=\frac{2E_b}{5N_0}$; $p=\frac34\mathrm{erfc}(\cdot)$; BER = SER/4. SER gấp đôi 4-PAM nhưng BER như nhau, còn hiệu suất phổ thông dải là 4 bps/Hz.
+Q|MP|18|12|Mô phỏng QPSK
+Bài tập mô phỏng. Dựa vào mã nguồn mẫu, mô phỏng QPSK với bộ lọc phối hợp:
+1) Sinh chuỗi bit ngẫu nhiên, ánh xạ Gray, tạo $s(t)$ và quan sát tín hiệu sau điều chế.
+2) Cho $r(t)$ qua bộ lọc phối hợp (hai nhánh I/Q), lấy mẫu tại $t=(n+1)T$ và quan sát chùm tín hiệu thu: không nhiễu rồi có AWGN ($E_b/N_0=4$ [dB]).
+3) Vẽ BER mô phỏng theo $E_b/N_0$ (0, 2, …, 10 [dB]) và so sánh với BER lý thuyết $\frac12\mathrm{erfc}(\sqrt{E_b/N_0})$.
+(Sinh viên sử dụng mã nguồn tham khảo trong lecture note, chạy code và giải thích kết quả.)
+note=Bài thực hành, không có đáp số. Mã tham khảo: ce-lec tr. 273–280.
+Q|VN|19|12|So sánh đường cong BER
+Bài tập về nhà.
+1) Vẽ trên cùng một đồ thị BER theo $E_b/N_0$ (0–12 [dB], trục tung thang log) cho: 2-PSK (Bài 12), 2-FSK và NRZ đơn cực (Bài 11, 13), 4-PAM/16-QAM Gray (Bài 14, 15). Nhận xét khoảng cách giữa các đường cong.
+2) Mô phỏng Monte-Carlo cho 2-FSK (hai nhánh MF, so sánh $\rho_1$ và $\rho_2$) và so sánh với công thức ở Bài 13.
+3) Viết hàm vẽ vùng quyết định ML bằng cách quét lưới (meshgrid, min theo khoảng cách) cho các chùm ở Bài 2, 3 và 16-QAM.
+(Sinh viên nộp báo cáo gồm mã nguồn có chú thích và giải thích kết quả thu được.)
+note=Bài thực hành. Để đối chiếu: 2-FSK và NRZ đơn cực trùng nhau, kém 2-PSK 3 dB; 4-PAM và 16-QAM trùng nhau, kém 2-PSK khoảng 4 dB.
+@doc ce-bt04
+Q|1|3|8|Xác suất lỗi cặp
+Cho chùm tín hiệu $M=\{s_1,\ldots,s_m\}$ trong kênh AWGN $n\sim\mathcal N(0,N_0/2)$, bộ thu quyết định theo khoảng cách Euclid nhỏ nhất. Với hai ký hiệu $s_i$ (phát) và $s_j$ ($j\ne i$), đặt $d=\|s_j-s_i\|^2$.
+1) Đường biên giữa $V(s_i)$ và $V(s_j)$ cách $s_i$ một khoảng bằng bao nhiêu? Thành phần nhiễu theo phương $s_j-s_i$ có phân phối gì?
+2) Chứng minh: $\Pr(s_R=s_j\mid s_T=s_i)=\frac12\mathrm{erfc}\left(\sqrt{\frac d{4N_0}}\right)$.
+Gợi ý: $\Pr(n>x)=\frac12\mathrm{erfc}(x/\sqrt{N_0})$ với $n\sim\mathcal N(0,N_0/2)$.
+ans=1) $\frac{\sqrt d}2$; $\mathcal N(0,N_0/2)$|src=derived
+exp=Lưu ý $d$ là bình phương khoảng cách. Biên là đường trung trực nên cách $s_i$ đúng $\frac{\sqrt d}2$. Chiếu nhiễu trắng lên một phương đơn vị vẫn được $\mathcal N(0,N_0/2)$. Quyết định nhầm sang $s_j$ khi $n>\frac{\sqrt d}2$, nên xác suất bằng $\frac12\mathrm{erfc}\frac{\sqrt d}{2\sqrt{N_0}}=\frac12\mathrm{erfc}\sqrt{\frac d{4N_0}}$. Bài giảng: ce-lec tr. 145.
+Q|2|4|8|Xác suất lỗi tiệm cận
+Một hệ thống M-PSK dùng nhãn Gray, năng lượng mỗi bit $E_b$, truyền qua kênh AWGN.
+1) 4-PSK: xác định $d_{min},A_{min}$ (số láng giềng gần nhất) và $w_{min}$ (tổng khoảng cách Hamming tới các láng giềng đó). Tính xấp xỉ SER và BER khi $E_b/N_0=12$ [dB].
+2) 8-PSK: viết biểu thức SER tiệm cận theo $E_b/N_0$ và tính SER, BER khi $E_b/N_0=15$ [dB].
+Gợi ý: $P_s\approx\frac12A_{min}\mathrm{erfc}\sqrt{d_{min}^2/4N_0}$, $P_b\approx\frac12\frac{w_{min}}k\mathrm{erfc}\sqrt{d_{min}^2/4N_0}$; $M$ điểm cách đều trên đường tròn bán kính $\sqrt{E_s}$ có $d_{min}=2\sqrt{E_s}\sin(\pi/M)$. Ôn: $E_s=kE_b$ (Chương 4), nhãn Gray (Chương 3).
+ans=1) $d_{min}=2\sqrt{E_b}$, $A_{min}=2$, $w_{min}=2$; SER ≈ 1,8·10⁻⁸, BER ≈ 9,0·10⁻⁹; 2) SER ≈ $\mathrm{erfc}\sqrt{3\sin^2(\pi/8)E_b/N_0}$ ≈ 1,35·10⁻⁷, BER ≈ 4,5·10⁻⁸|src=derived
+exp=1) $d_{min}=2\sqrt{2E_b}\sin45°=2\sqrt{E_b}$; SER $=\mathrm{erfc}\sqrt{E_b/N_0}$, BER bằng một nửa. 2) $A_{min}=2$, $3\sin^2(\pi/8)=0{,}439$; BER ≈ SER/3.
+Q|3|5|8|Mật độ phổ công suất
+Cho chùm đối cực $M=\{\pm A\,P_T(t)\}$, dạng sóng $s(t)=\sum_na[n]p(t-nT)$ với $p(t)=\frac1{\sqrt T}P_T(t)$ và $a[n]\in\{\pm A\sqrt T\}$ đồng xác suất, độc lập.
+1) Tính kỳ vọng $\mu_a$ và phương sai $\sigma_a^2$ của chuỗi ký hiệu.
+2) Xác định mật độ phổ công suất $G_s(f)$, vẽ đồ thị theo $f$. Xác định búp chính và băng thông (null-to-null).
+Gợi ý: $G_s(f)=\sigma_a^2|P(f)|^2/T$ khi $\mu_a=0$ và các ký hiệu độc lập; $F\{P_T\}=T\mathrm{sinc}(fT)e^{-j\pi fT}$.
+ans=$\mu_a=0$, $\sigma_a^2=A^2T$; $G_s(f)=A^2T\,\mathrm{sinc}^2(fT)$; búp chính $|f|\le1/T$|src=derived
+exp=$|P(f)|^2=T\,\mathrm{sinc}^2(fT)$. Đỉnh $A^2T$ tại $f=0$, các điểm không tại $f=\pm\frac nT$. Độ rộng null-to-null $\frac2T$ tính hai phía, tức băng thông một phía $\frac1T$. Bài giảng: ce-lec tr. 149–153.
+Q|4|6|8|Mật độ phổ công suất
+Một hệ điều chế thông dải dùng xung $p(t)=\sqrt{\frac2T}P_T(t)\cos(2\pi f_0t)$ ($f_0\gg1/T$), các ký hiệu $a[n]\in\{\pm A\sqrt T\}$ độc lập, đồng xác suất.
+1) Xác định và vẽ $|P(f)|^2$.
+2) Viết biểu thức $G_s(f)$ và chỉ rõ búp chính (độ rộng, tần số trung tâm), búp phụ, băng thông.
+Gợi ý: $\cos(2\pi f_0t)=\frac12(e^{j2\pi f_0t}+e^{-j2\pi f_0t})$ dịch phổ của $P_T$ đi $\pm f_0$; bỏ qua số hạng chéo vì $f_0\gg1/T$.
+ans=$|P(f)|^2\approx\frac T2[\mathrm{sinc}^2((f-f_0)T)+\mathrm{sinc}^2((f+f_0)T)]$; $G_s(f)=\frac{A^2T}2[\mathrm{sinc}^2((f-f_0)T)+\mathrm{sinc}^2((f+f_0)T)]$; băng thông $\frac2T$|src=derived
+exp=Búp chính tâm $\pm f_0$, từ $f_0-\frac1T$ đến $f_0+\frac1T$; các búp phụ rộng $\frac1T$, thấp dần. Băng thông gấp đôi băng cơ sở cùng xung. Bài giảng: ce-lec tr. 154–156.
+Q|5|7|9|Tiêu chuẩn Nyquist miền thời gian
+Hệ thống dùng bộ lọc phối hợp ở phía thu. Tín hiệu phát $s(t)=\sum_na[n]p(t-nT)$ với $p(t)$ là xung chữ nhật chuẩn hóa: $p(t)=\frac1{\sqrt T}$ khi $0\le t<T$, bằng 0 nơi khác.
+1) Tìm $q(t)$, bộ lọc phối hợp với $p(t)$.
+2) Biểu diễn $x(t)=p(t)\otimes q(t)$.
+3) Vẽ $x(t)$ và cho biết hệ thống có gây ISI không (kiểm tra tiêu chuẩn Nyquist theo thời gian).
+ans=$q(t)=p(T-t)=p(t)$; $x(t)$ là tam giác trên $[0,2T]$, đỉnh 1 tại $T$; không có ISI|src=derived
+exp=$x(t)=\frac tT$ khi $0\le t\le T$; $2-\frac tT$ khi $T<t\le2T$; 0 khác. Mẫu tại $T$ bằng 1, tại 0 và $2T$ bằng 0. Bài giảng: ce-lec tr. 168–173.
+Q|6|8|9|Tiêu chuẩn Nyquist miền thời gian
+Một hệ thống băng tần cơ sở dùng cơ sở trực chuẩn $B=\{b_1(t)=\frac1{\sqrt{2T}}P_{2T}(t)\}$, phía thu dùng bộ lọc phối hợp, nhưng các ký hiệu được phát với chu kỳ $T$ (nghĩa là $s(t)=\sum_na[n]p(t-nT)$, $p(t)=b_1(t)$).
+1) Định nghĩa và vẽ $p(t),q(t)$ và $x(t)$.
+2) Kiểm tra xem hệ thống có thỏa mãn tiêu chuẩn Nyquist theo thời gian không. Nếu không, mức ISI từ ký hiệu lân cận là bao nhiêu?
+ans=Không thỏa mãn; mỗi ký hiệu liền kề gây ISI bằng 0,5 lần biên độ của nó|src=derived
+exp=$p(t)=q(t)=\frac1{\sqrt{2T}}$ trên $[0,2T)$. $x(t)$ là tam giác trên $[0,4T]$, đỉnh 1 tại $2T$. Các mẫu cách đỉnh $\pm T$ bằng $\frac12\ne0$, cách $\pm2T$ bằng 0, nên có ISI từ hai ký hiệu kề. Bài giảng: ce-lec tr. 168–173.
+Q|7|9|9|Bộ lọc thông thấp lý tưởng
+Cho tín hiệu $x(t)=\frac{\sin(\pi t/T)}{\pi t/T}$.
+1) Tính $x(iT)$ với $i\in\mathbb Z$. Tín hiệu này có thỏa mãn điều kiện Nyquist để loại bỏ ISI không?
+2) Tính phổ $X(f)$ và băng thông chiếm dụng của $x(t)$.
+3) Nếu $x(t)=p(t)\otimes q(t)$ với bộ lọc phát và thu giống nhau ($p=q$), hãy tìm $P(f)$ và $p(t)$.
+Gợi ý: $F\{\mathrm{sinc}(t/T)\}=T\,\mathrm{rect}(fT)$; khi $p=q$ chẵn thì $X(f)=P(f)^2$.
+ans=1) $x(0)=1$, $x(iT)=0$ với $i\ne0$: thỏa mãn; 2) $X(f)=T\,\mathrm{rect}(fT)$, $B=\frac1{2T}$; 3) $P(f)=\sqrt T\,\mathrm{rect}(fT)$, $p(t)=\frac1{\sqrt T}\mathrm{sinc}(t/T)$|src=derived
+exp=$\sin(i\pi)=0$ với $i\ne0$; tại 0 lấy giới hạn bằng 1. $P=\sqrt X$; biến đổi ngược $\sqrt T\cdot\frac1T\mathrm{sinc}(t/T)$. Bài giảng: ce-lec tr. 176–181.
+Q|8|10|9|Bộ lọc raised cosine
+Một hệ thống có đáp ứng xung tổng thể $x(t)$ là bộ lọc raised cosine (RC) với hệ số cuốn $\alpha=0,5$ và tốc độ ký hiệu $R=1/T=1$ [MHz].
+1) Tính băng thông chiếm dụng của hệ thống. So sánh với $\alpha=0$ và $\alpha=1$.
+2) Nếu dùng RRC ở cả phía phát và phía thu ($p=q$), viết biểu thức $P(f)$ theo $X(f)$ của RC và nêu băng thông mỗi bên (tính từ $f=0$).
+3) Hệ thống cần không có ISI và băng thông tối đa 0,8 [MHz] với $R=1$ [MHz]: $\alpha$ lớn nhất là bao nhiêu?
+Quy ước (lecture note): băng thông RC/RRC (băng cơ sở, một phía) $B=\frac{1+\alpha}{2T}=\frac{R(1+\alpha)}2$.
+ans=1) 0,75 MHz (α = 0: 0,5 MHz; α = 1: 1 MHz); 2) $P(f)=\sqrt{X(f)}$, 0,75 MHz; 3) α = 0,6|src=derived
+exp=$\frac{1+\alpha}2\cdot1\le0{,}8$ cho $\alpha\le0{,}6$. $P(f)=\sqrt T$ khi $|f|\le\frac{1-\alpha}{2T}$; $\sqrt T\cos\left[\frac{\pi T}{2\alpha}\left(|f|-\frac{1-\alpha}{2T}\right)\right]$ ở vùng chuyển tiếp; 0 khi $|f|>\frac{1+\alpha}{2T}$. Bài giảng: ce-lec tr. 178–181.
+Q|9|11|9|Tiêu chuẩn Nyquist miền tần số
+Cho phổ raised cosine với $\alpha=0,5$, $T=1$: $X(f)=T$ khi $|f|\le\frac{1-\alpha}{2T}$; $\frac T2\left[1+\cos\left(\frac{\pi T}\alpha\left(|f|-\frac{1-\alpha}{2T}\right)\right)\right]$ khi $\frac{1-\alpha}{2T}<|f|\le\frac{1+\alpha}{2T}$; $0$ nơi khác.
+1) Tính $X(0,4)$ và $X(-0,6)$. Kiểm tra tiêu chuẩn Nyquist trong miền tần số $\sum_nX(f-n/T)=T$ tại $f=0,4$.
+2) Nếu phổ bị cắt ở $f_{max}=0,5<\frac{1+\alpha}{2T}$ (bỏ mọi thành phần $|f|>0,5$) thì tổng tại $f=0,4$ bằng bao nhiêu? Kết luận về ISI.
+ans=1) ≈ 0,794 và ≈ 0,206, tổng = 1: thỏa mãn; 2) tổng ≈ 0,794 ≠ 1, có ISI|src=derived
+exp=$X(0{,}4)=\frac12[1+\cos(2\pi\cdot0{,}15)]=0{,}794$; $X(-0{,}6)=\frac12[1+\cos(2\pi\cdot0{,}35)]=0{,}206$. Tại $f=0{,}4$ chỉ hai bản sao $n=0$ và $n=1$ khác 0. Khi cắt, $X(-0{,}6)$ mất nên tổng không còn là hằng số. Bài giảng: ce-lec tr. 173–179.
+Q|MP|12|12|Mô phỏng biểu đồ mắt
+Bài tập mô phỏng. Dựa vào mã nguồn mẫu, mô phỏng biểu đồ mắt (eye diagram) cho 2-PAM ($a[n]\in\{\pm1\}$):
+1) Sinh chuỗi ký hiệu ngẫu nhiên, tạo dạng sóng $s(t)=\sum_na[n]p(t-nT)$ với 8–16 mẫu/ký hiệu; $p(t)$ là xung chữ nhật, rồi $p(t)$ là RRC với $\alpha\in\{0;0,5;1\}$ (phát và thu dùng cùng RRC).
+2) Vẽ biểu đồ mắt: chồng các đoạn dài $2T$ của tín hiệu sau bộ lọc thu. Quan sát độ mở đứng (tại $t=nT$) và độ mở ngang.
+3) Thêm nhiễu AWGN hoặc lệch thời điểm lấy mẫu / dùng bộ lọc không phối hợp; quan sát mắt khép lại và giải thích.
+(Sinh viên sử dụng mã nguồn tham khảo trong lecture note, chạy code và giải thích kết quả.)
+note=Bài thực hành, không có đáp số. Mã tham khảo: ce-lec tr. 280–285.
+Q|VN|13|12|Ước lượng PSD và BER tiệm cận
+Bài tập về nhà.
+1) Ước lượng PSD. Sinh $10^5$ ký hiệu $\pm1$ với xung chữ nhật ($T=1$, 8 mẫu/ký hiệu); ước lượng $G_s(f)$ bằng pwelch và vẽ cùng $A^2T\mathrm{sinc}^2(fT)$ (Bài 3). Lặp lại với xung RRC $\alpha=0,5$ và kiểm tra băng thông $\frac{1+\alpha}{2T}$.
+2) Xác suất lỗi tiệm cận. Vẽ BER tiệm cận của 4-PSK và 8-PSK (Bài 2) theo $E_b/N_0\in[0,15]$ [dB] (thang log) và so sánh độ lệch giữa hai đường.
+(Sinh viên nộp báo cáo gồm mã nguồn có chú thích và giải thích kết quả thu được.)
+note=Bài thực hành. Để đối chiếu câu 2: đối số erfc² của 8-PSK nhỏ hơn 4-PSK 0,439 lần, tức lệch khoảng 3,6 dB.
+@doc ce-bt05
+Q|1|3|10|Tốc độ bit lớn nhất
+Một kênh băng tần cơ sở có băng thông $B=4000$ [Hz]. Tính tốc độ bit lớn nhất $R_b$ có thể truyền qua kênh với điều chế 2-PAM và 256-PAM trong hai trường hợp:
+1) Bộ lọc thông thấp lý tưởng.
+2) Bộ lọc RRC với hệ số cuốn $\alpha=0,25$.
+Quy ước (lecture note): băng cơ sở $B=\frac R2(1+\alpha)$; hiệu suất phổ $\eta=R_b/B$, với $R=R_b/k,\ k=\log_2m$.
+ans=1) 8 kbps và 64 kbps; 2) 6,4 kbps và 51,2 kbps|src=derived
+exp=$R_b=\frac{2kB}{1+\alpha}$ với $k=1$ và $k=8$. Bài giảng: ce-lec tr. 194, 215–216.
+Q|2|4|10|Khoảng cách tối thiểu m-PAM
+Vẽ chùm tín hiệu của hệ thống 4-PAM và 8-PAM (mức $\pm A,\pm3A,\ldots$). Tính khoảng cách Euclid nhỏ nhất $d_{min}$ giữa hai điểm gần nhau nhất khi năng lượng trung bình mỗi bit $E_b=1$, và so sánh với 2-PAM. Gợi ý: chuẩn hóa $T=1$ (đơn vị $\sqrt J$): $E_s=\frac1m\sum a_i^2A^2$, $E_b=E_s/k$.
+ans=2-PAM: 2; 4-PAM: ≈ 1,265; 8-PAM: ≈ 0,756|src=derived
+exp=$E_s=\frac{m^2-1}3A^2$ nên $d_{min}=2A=2\sqrt{\frac{3k}{m^2-1}E_b}$: 4-PAM $E_s=5A^2$, $A^2=0{,}4$; 8-PAM $E_s=21A^2$, $A^2=\frac17$. So với 2-PAM, $d_{min}^2$ kém 3,98 dB và 8,45 dB.
+Q|3|5|10|Xác suất lỗi m-PAM
+Với m-PAM, xác suất lỗi bit tiệm cận là $BER\approx\frac{m-1}{mk}\mathrm{erfc}\left(\sqrt{\frac{3k}{m^2-1}\frac{E_b}{N_0}}\right)$.
+1) Viết công thức cho 2-PAM và 4-PAM.
+2) Tính BER của hai hệ ở $E_b/N_0=10$ [dB] và cho biết 4-PAM cần thêm khoảng bao nhiêu dB để bằng 2-PAM.
+ans=1) $\frac12\mathrm{erfc}\sqrt{\frac{E_b}{N_0}}$; $\frac38\mathrm{erfc}\sqrt{\frac{2E_b}{5N_0}}$; 2) 3,87·10⁻⁶ và 1,75·10⁻³; cần thêm ≈ 4 dB|src=derived
+exp=So đối số erfc: $10\lg2{,}5=3{,}98$ dB. Tính chính xác ở mức BER này (kể cả hệ số đứng trước) là 3,86 dB.
+Q|4|6|10|Mật độ phổ công suất PAM
+Bộ định dạng xung dùng bộ lọc thông thấp lý tưởng $p(t)=\frac1{\sqrt T}\mathrm{sinc}(t/T)$. Vẽ và mô tả mật độ phổ công suất $G(f)$ của tín hiệu 2-PAM ($\pm A\sqrt T$, chu kỳ $T=T_b$) và 4-PAM ($\pm A\sqrt T,\pm3A\sqrt T$, chu kỳ $T=2T_b$). Xác định băng thông và hiệu suất phổ $\eta$ của mỗi hệ. Gợi ý: $G(f)=\sigma_a^2|P(f)|^2/T$ với $|P(f)|^2=T\,\mathrm{rect}(fT)$.
+ans=2-PAM: $G=A^2T\,\mathrm{rect}(fT)$, $B=\frac{R_b}2$, η = 2; 4-PAM: $G=5A^2T\,\mathrm{rect}(fT)$, $B=\frac{R_b}4$, η = 4 bps/Hz|src=derived
+exp=$\sigma_a^2=A^2T$ và $\frac{1+1+9+9}4A^2T=5A^2T$. Cả hai phổ phẳng trong $|f|\le\frac1{2T}$, bằng 0 ngoài khoảng đó; 4-PAM có $T$ gấp đôi nên phổ hẹp bằng một nửa.
+Q|5|7|10|So sánh hai hệ PAM
+So sánh hai hệ thống cùng tốc độ bit $R_b=48$ [kbps]:
+- Hệ A: 2-PAM dùng bộ lọc thông thấp lý tưởng.
+- Hệ B: 8-PAM dùng bộ lọc RRC với $\alpha=0,3$.
+1) Tính tốc độ ký hiệu, băng thông chiếm dụng và hiệu suất phổ $\eta$ của mỗi hệ.
+2) Ở cùng năng lượng bit $E_b$, khoảng cách $d_{min}^2$ của hệ nào lớn hơn và gấp bao nhiêu lần (đổi ra dB)? Nhận xét ưu, nhược điểm của mỗi hệ.
+Gợi ý: $B=\frac R2(1+\alpha),\ \eta=R_b/B$; $d_{min}^2$ ở $E_b$ cho trước lấy từ Bài 2.
+ans=A: R = 48 kBd, B = 24 kHz, η = 2; B: R = 16 kBd, B = 10,4 kHz, η ≈ 4,62; $d_{min}^2$ của A lớn gấp 7 lần (8,45 dB)|src=derived
+exp=$d_{min}^2=4E_b$ và $\frac47E_b$. Hệ A chống nhiễu tốt hơn nhưng tốn băng thông, bộ lọc lý tưởng không thực hiện được. Hệ B tiết kiệm băng thông hơn một nửa và dùng bộ lọc thực tế, đổi lại cần thêm khoảng 8,45 dB.
+Q|6|8|11|Năng lượng bit 2-PSK
+Dạng sóng truyền của 2-PSK: $s(t)=\sum_na[n]\,p(t-nT)\cos(2\pi f_0(t-nT))$ với $a[n]\in\{+A,-A\}$ và $p(t)$ chuẩn hóa năng lượng đơn vị ($\int_0^Tp^2(t)dt=1$), $f_0\gg1/T$.
+1) Tính năng lượng mỗi bit dữ liệu $E_b=\int_0^Ts^2(t)dt$.
+2) Xác định biên độ $A$ để năng lượng mỗi bit bằng $E_b$ (công suất trung bình $E_b/T$).
+ans=1) $E_b=\frac{A^2}2$; 2) $A=\sqrt{2E_b}$|src=derived
+exp=$\int A^2p^2\cos^2=\frac{A^2}2\int p^2(1+\cos4\pi f_0t)dt\approx\frac{A^2}2$ vì $f_0\gg1/T$ làm tích phân của số hạng dao động xấp xỉ 0. Bài giảng: ce-lec tr. 225–228.
+Q|7|9|11|Vùng Voronoi 4-PSK
+Cho 4-PSK có chùm rời rạc $M=\{s_0=(A,0),\ s_1=(0,A),\ s_2=(-A,0),\ s_3=(0,-A)\}$.
+1) Xác định vùng Voronoi của từng tín hiệu trong mặt phẳng tín hiệu.
+2) Tính $E_s,E_b$ và $d_{min}$. Thu được $\rho=(0,3A;\ 0,8A)$: quyết định ký hiệu nào?
+ans=$E_s=A^2$, $E_b=\frac{A^2}2$, $d_{min}=A\sqrt2$; quyết định $s_1$|src=derived
+exp=Biên là hai đường chéo $\rho_2=\pm\rho_1$. $V(s_0)$: $\rho_1\ge|\rho_2|$; $V(s_1)$: $\rho_2\ge|\rho_1|$; $V(s_2)$: $\rho_1\le-|\rho_2|$; $V(s_3)$: $\rho_2\le-|\rho_1|$. $0{,}8A>0{,}3A$ nên $\rho\in V(s_1)$. Bài giảng: ce-lec tr. 240–250.
+Q|8|10|11|Tốc độ bit lớn nhất
+Một hệ thống truyền thông dải có băng thông $B=4000$ [Hz], tần số sóng mang $f_0=2$ [GHz], dùng điều chế m-PSK với $m=8$ hoặc $m=16$. Xác định tốc độ bit lớn nhất $R_b$ trong hai trường hợp:
+1) Bộ lọc thông thấp lý tưởng.
+2) Bộ lọc RRC với hệ số cuốn $\alpha=0,2$.
+Quy ước (lecture note, thông dải): $B_{id}=R,\ B=R(1+\alpha),\ R_b=kR$.
+ans=8-PSK: 12 kbps và 10 kbps; 16-PSK: 16 kbps và ≈ 13,33 kbps|src=derived
+exp=$R_b=\frac{kB}{1+\alpha}$ với $k=3$ và $k=4$. Tần số sóng mang không ảnh hưởng tới kết quả.
+Q|9|11|11|BER 8-PSK và 16-PSK
+Cho hệ thống 8-PSK dùng gán nhãn Gray, năng lượng mỗi bit $E_b=1$, trong kênh AWGN.
+1) Viết bảng ánh xạ giữa các chuỗi 3 bit và các điểm tín hiệu (góc pha, tọa độ).
+2) Tính khoảng cách Euclid nhỏ nhất $d_{min}$ và xấp xỉ BER khi $E_b/N_0=12$ [dB].
+3) Với 16-PSK (Gray) ở cùng $E_b/N_0$, tính xấp xỉ BER và so sánh hiệu suất phổ lý tưởng của hai hệ. Nhận xét.
+Gợi ý: $BER\approx\frac1k\mathrm{erfc}\left(\sqrt{k\sin^2(\pi/m)E_b/N_0}\right)$; PSK thông dải: $\eta_{id}=k$.
+ans=2) $d_{min}$ ≈ 1,326; BER ≈ 6,3·10⁻⁵; 3) BER ≈ 7,0·10⁻³; η = 3 và 4 bps/Hz|src=derived
+exp=$E_s=3$, bán kính $\sqrt3$. Ánh xạ: 000→0°, 001→45°, 011→90°, 010→135°, 110→180°, 111→225°, 101→270°, 100→315°; tọa độ $\sqrt3(\cos\theta,\sin\theta)$. $d_{min}=2\sqrt3\sin(\pi/8)$. 16-PSK lợi 1 bps/Hz nhưng BER kém khoảng 110 lần ở 12 dB. Bài giảng: ce-lec tr. 252–259.
+Q|10|12|11|Chọn sơ đồ điều chế
+Bài tổng hợp. Một kênh thông dải có băng thông $B=1$ [MHz], dùng bộ lọc RRC với $\alpha=0,25$ và điều chế 2-PSK, 4-PSK hoặc 8-PSK (Gray).
+1) Tính tốc độ ký hiệu $R$, tốc độ bit lớn nhất $R_b$ và hiệu suất phổ $\eta$ của mỗi sơ đồ.
+2) Tính BER của mỗi sơ đồ ở $E_b/N_0=10$ [dB].
+3) Cần $R_b\ge2$ [Mbps] và $BER\le2\cdot10^{-3}$: chọn sơ đồ nào?
+ans=1) R = 0,8 MBd; $R_b$ = 0,8; 1,6; 2,4 Mbps; η = 0,8; 1,6; 2,4; 2) 3,87·10⁻⁶; 3,87·10⁻⁶; 1,01·10⁻³; 3) 8-PSK|src=derived
+exp=$R=\frac B{1+\alpha}$, $R_b=kR$. 2-PSK và 4-PSK cùng BER $\frac12\mathrm{erfc}\sqrt{E_b/N_0}$. Chỉ 8-PSK đạt 2,4 ≥ 2 Mbps, và BER 1,01·10⁻³ ≤ 2·10⁻³.
+Q|MP|13|12|Mô phỏng 8-PSK
+Bài tập mô phỏng. Mô phỏng 8-PSK (nhãn Gray) ở mức véc-tơ trong kênh AWGN và so sánh với công thức tiệm cận:
+1) Sinh $10^6$ ký hiệu ngẫu nhiên, ánh xạ nhãn Gray lên chùm $\sqrt{E_s}(\cos\frac{2\pi i}8,\sin\frac{2\pi i}8)$ với $E_b=1$.
+2) Thêm nhiễu $\mathcal N(0,N_0/2)$ vào mỗi thành phần; quyết định ML theo khoảng cách nhỏ nhất (hoặc theo góc); khôi phục bit.
+3) Với $E_b/N_0=4,6,8,10,12$ [dB], vẽ SER và BER mô phỏng và so sánh với $SER\approx\mathrm{erfc}(\sqrt{0,439E_b/N_0})$, $BER\approx SER/3$. Quan sát chùm tín hiệu thu ở 8 [dB].
+(Sinh viên sử dụng mã nguồn tham khảo trong lecture note, chạy code và giải thích kết quả.)
+note=Bài thực hành, không có đáp số. Mã tham khảo: ce-lec tr. 273–280.
+Q|VN|14|12|So sánh PAM và PSK
+Bài tập về nhà.
+1) Vẽ BER tiệm cận của m-PAM ($m=2,4,8$; công thức ở Bài 3) và của m-PSK ($m=4,8,16$) theo $E_b/N_0\in[0,20]$ [dB] (thang log); rút ra $E_b/N_0$ cần để đạt $BER=10^{-5}$ cho từng sơ đồ.
+2) Lập bảng hiệu suất phổ lý tưởng và có RRC $\alpha=0,3$ của m-PAM ($m=2,4,8$) và m-PSK ($m=4,8,16$); nhận xét sơ đồ nào có $\eta$ cao hơn ở cùng $m$ và vì sao.
+(Sinh viên nộp báo cáo gồm mã nguồn có chú thích và giải thích kết quả thu được.)
+note=Để đối chiếu câu 2: m-PAM $\eta=\frac{2k}{1+\alpha}$, m-PSK $\eta=\frac k{1+\alpha}$; cùng $m$ thì PAM gấp đôi vì băng cơ sở chỉ cần $R/2$.
+@doc ce-lec
+Q|BT1.1|25|1|Dung lượng kênh Shannon
+Cho hệ thống có băng thông $B=10$ [MHz], tỉ số tín hiệu trên nhiễu $SNR=15$ [dB]. Tính dung lượng kênh.
+ans=≈ 50,3 Mbps|src=derived
+exp=$C=10\log_2(1+10^{1,5})=50{,}28$ Mbps. Bài giảng: tr. 18–19.
+Q|BT1.2|25|1|Dung lượng kênh Shannon
+Một kênh truyền sử dụng băng thông $B=5$ [MHz] với công suất tín hiệu truyền là $P=10$ [mW], nhiễu trắng có mật độ phổ công suất $N_0=10^{-9}$ [W/Hz]. Tính dung lượng kênh theo công thức Shannon.
+ans=≈ 7,92 Mbps|src=derived
+exp=$SNR=\frac{10^{-2}}{10^{-9}\cdot5\cdot10^6}=2$; $C=5\log_23=7{,}92$ Mbps.
+Q|BT1.3|25|1|Dung lượng kênh Shannon
+So sánh tốc độ truyền dữ liệu lý thuyết tối đa của hai hệ thống truyền thông A và B. Cho biết hệ thống nào có dung lượng lớn hơn?
+- Hệ thống A: băng thông 20 [MHz], SNR = 10 [dB]
+- Hệ thống B: băng thông 10 [MHz], SNR = 20 [dB]
+ans=A ≈ 69,2 Mbps; B ≈ 66,6 Mbps; A lớn hơn|src=derived
+exp=$20\log_2(11)=69{,}19$; $10\log_2(101)=66{,}58$.
+Q|BT1.4|25|1|Dung lượng kênh Shannon
+Một sinh viên nghiên cứu mạng 5G với tốc độ truyền dữ liệu kỳ vọng là 1 [Gbps]. Giả sử $SNR=30$ [dB], hãy tính băng thông tối thiểu cần thiết để đạt tốc độ này.
+ans=≈ 100,3 MHz|src=derived
+exp=$B=\frac{10^9}{\log_2(1001)}=100{,}33$ MHz.
+Q|BT1.5|25|1|Sơ đồ hệ thống truyền thông
+Cho sơ đồ hệ thống truyền thông cơ bản gồm các khối: nguồn, mã hóa nguồn, mã hóa kênh, điều chế, kênh truyền, giải điều chế, giải mã kênh, giải mã nguồn. Hãy thực hiện các yêu cầu sau
+1. Mô tả chức năng của từng khối.
+2. Nêu ví dụ thực tế tương ứng với mỗi khối (ví dụ: MP3 cho mã hóa nguồn, Hamming code cho mã hóa kênh...).
+src=derived
+exp=Nguồn: tạo tin (micro, camera). Mã hóa nguồn: nén bỏ dư thừa (MP3, H.264). Mã hóa kênh: thêm bit dư để phát hiện/sửa lỗi (Hamming, Turbo, LDPC). Điều chế: đổi bit thành dạng sóng hợp với kênh (QPSK, QAM). Kênh truyền: cáp, sợi quang, vô tuyến; gây suy hao và nhiễu. Giải điều chế: từ dạng sóng ra bit. Giải mã kênh: sửa lỗi (Viterbi, giải mã hội chứng). Giải mã nguồn: khôi phục dữ liệu gốc (bộ giải nén MP3). Bài giảng: tr. 16–18.
+Q|BT1.6|25|1|Dung lượng kênh Shannon
+Một công ty viễn thông triển khai mạng truyền dữ liệu ở khu vực miền núi với kênh truyền có SNR thấp (~5 dB). Hãy trả lời:
+1. Vì sao dung lượng kênh tại đây bị hạn chế?
+2. Những giải pháp nào (kỹ thuật hoặc kiến trúc) có thể cải thiện hiệu suất?
+ans=Hiệu suất phổ tối đa chỉ khoảng 2,06 bit/s/Hz|src=derived
+exp=1) $C/B=\log_2(1+10^{0,5})\approx2{,}06$. SNR thấp do khoảng cách xa, núi che khuất và đa đường. 2) Thêm trạm hoặc trạm lặp, ăng-ten định hướng, MIMO, băng tần thấp, mã sửa lỗi mạnh với điều chế bậc thấp, tăng băng thông, dùng vệ tinh.
+Q|BT1.7|25|1|Dung lượng kênh Shannon
+Cho hệ thống truyền thông có dung lượng kênh Shannon được tính như sau $R=B\log_2\left(1+\frac S{BN_0}\right)$ (1.5). Biết băng thông $B\in[B_{min},B_{max}]$, xác định giá trị của băng thông $B$ để dung lượng kênh đạt cực đại.
+ans=$B=B_{max}$|src=derived
+exp=$R(B)$ đồng biến: với $x=\frac S{BN_0}$, $R'(B)=\log_2e\left[\ln(1+x)-\frac x{1+x}\right]>0$.
+Q|BT1.8|25|1|Dung lượng kênh Shannon
+Cho hệ thống truyền thông có dung lượng kênh Shannon được tính như sau $R=B\log_2\left(1+\frac S{BN_0}\right)$ (1.6). Giả sử năng lượng của tín hiệu là hữu hạn, tìm giới hạn của dung lượng kênh theo băng thông. Gợi ý: Sử dụng công thức xấp xỉ $\log_2(1+x)\approx x\log_2e$ nếu $x$ đủ lớn.
+ans=$R_\infty=\frac S{N_0}\log_2e\approx1{,}44\frac S{N_0}$|src=derived
+exp=Khi $B\to\infty$, $x=\frac S{BN_0}\to0$ nên $R\approx B\cdot\frac S{BN_0}\log_2e$.
+note=Gợi ý trong nguồn ghi "x đủ lớn" là nhầm; xấp xỉ này đúng khi $x$ đủ nhỏ (ce-bt01 trang 7 đã sửa).
+Q|BT2.1|43|2|Phân loại tín hiệu
+Phân biệt các khái niệm tín hiệu liên tục, tín hiệu rời rạc (trong miền thời gian) với tín hiệu tương tự - tín hiệu số.
+src=derived
+exp=Liên tục/rời rạc nói về trục thời gian: xác định tại mọi $t$ hay chỉ tại các thời điểm $nT_s$. Tương tự/số nói về trục biên độ: nhận mọi giá trị trong một khoảng hay chỉ một tập hữu hạn mức. Hai cách phân loại độc lập, ví dụ tín hiệu vừa lấy mẫu mà chưa lượng tử hóa là rời rạc nhưng chưa phải số. Bài giảng: tr. 31–35.
+Q|BT2.2|43|2|Phân loại tín hiệu
+Cho các tín hiệu sau, hãy phân loại theo các tiêu chí đã học (liên tục/rời rạc, tương tự/số, tuần hoàn/không tuần hoàn, năng lượng/công suất, tất định/ngẫu nhiên):
+1. Dữ liệu đo nhiệt độ mỗi phút trong ngày.
+2. Sóng hình sin $x(t)=\sin(2\pi t)$.
+3. Chuỗi nhịp tim đo từ cảm biến sinh học.
+4. Dữ liệu nhị phân điều khiển thiết bị: $x[n]=\{0,1,0,1,\ldots\}$.
+src=derived
+exp=1) Rời rạc, số (khi đã ghi theo độ chia hữu hạn), không tuần hoàn, năng lượng (độ dài hữu hạn), ngẫu nhiên. 2) Liên tục, tương tự, tuần hoàn chu kỳ 1 s, công suất $\frac12$, tất định. 3) Dạng chuỗi đo: rời rạc, gần tuần hoàn nhưng không tuần hoàn chặt chẽ, công suất nếu kéo dài, ngẫu nhiên. 4) Rời rạc, số, tuần hoàn chu kỳ 2 mẫu, công suất $\frac12$, tất định.
+Q|BT2.3|43|2|Phép toán với tín hiệu
+Cho tín hiệu $x(t)=\mathrm{rect}(t)$ là hàm hình chữ nhật bằng 1 trong khoảng $[-1,1]$ và bằng 0 ở ngoài khoảng này. Hãy vẽ và mô tả các tín hiệu sau: 1. $x(t-1)$; 2. $x(2t)$; 3. $x(-t+1)$.
+ans=1) bằng 1 trên [0, 2]; 2) bằng 1 trên [−1/2, 1/2]; 3) bằng 1 trên [0, 2]|src=derived
+exp=1) Dịch phải 1. 2) Co thời gian 2 lần. 3) $-1\le1-t\le1\Leftrightarrow0\le t\le2$; trùng câu 1 vì $x$ là hàm chẵn. Bài giảng: tr. 41–43.
+Q|BT2.4|43,44|2|Lấy mẫu
+Một tín hiệu $x(t)$ có thành phần tần số cao nhất là $f_{max}=6$ kHz.
+1. Hỏi tần số lấy mẫu tối thiểu cần thiết theo định lý Nyquist là bao nhiêu?
+2. Nếu lấy mẫu với $f_s=8$ kHz, điều gì xảy ra? Nếu $f_s=4$ kHz thì sao?
+ans=1) 12 kHz; 2) cả hai đều bị chồng phổ|src=derived
+exp=$f_s\ge2f_{max}=12$ kHz. Với 8 kHz, thành phần trên 4 kHz bị gập (6 kHz hiện thành 2 kHz). Với 4 kHz, thành phần trên 2 kHz bị gập, méo nặng hơn (6 kHz hiện thành 2 kHz). Bài giảng: tr. 33.
+Q|BT2.5|44|2|Tín hiệu năng lượng và công suất
+Giải thích sự khác nhau giữa tín hiệu công suất và tín hiệu năng lượng. Cho ví dụ minh họa cụ thể cho từng loại.
+src=derived
+exp=Tín hiệu năng lượng: $0<E<\infty$, công suất trung bình bằng 0, ví dụ $e^{-t}u(t)$ có $E=\frac12$. Tín hiệu công suất: $0<P<\infty$, năng lượng vô hạn, ví dụ $\cos(2\pi t)$ có $P=\frac12$. Một tín hiệu không thể thuộc cả hai loại. Bài giảng: tr. 36–39.
+Q|BT2.6|44|2|Tín hiệu ngẫu nhiên
+Tín hiệu $x(t)=\cos(2\pi t)$ là tín hiệu tất định. Nếu ta cộng thêm nhiễu trắng $n(t)$ vào để tạo thành $y(t)=\cos(2\pi t)+n(t)$ thì $y(t)$ có còn là tín hiệu tất định không? Giải thích.
+ans=Không, y(t) là tín hiệu ngẫu nhiên|src=derived
+exp=Giá trị $n(t)$ không dự đoán được nên $y(t)$ cũng vậy; chỉ biết được thống kê, ví dụ $E\{y(t)\}=\cos(2\pi t)$. Bài giảng: tr. 40.
+Q|BT2.7|44|2|Tín hiệu năng lượng và công suất
+Tín hiệu $x(t)=Ae^{-at}$ với $A>0,\ a>0$. Hãy kiểm tra xem tín hiệu này là tín hiệu năng lượng hay công suất. Tính năng lượng hoặc công suất (nếu có).
+ans=Xét trên toàn trục thời gian: không thuộc loại nào; nếu chỉ xét $t\ge0$: tín hiệu năng lượng, $E=\frac{A^2}{2a}$|src=derived
+exp=Khi $t\to-\infty$, $x(t)\to\infty$ nên cả năng lượng và công suất đều vô hạn. Với $x(t)=Ae^{-at}u(t)$: $\int_0^\infty A^2e^{-2at}dt=\frac{A^2}{2a}$.
+note=Đề không nêu miền thời gian. ce-bt01 bài 10 tách thành hai câu riêng và xác nhận hai trường hợp này.
+Q|BT2.8|44|2|Số hóa tín hiệu
+Bạn đang phát triển một ứng dụng ghi âm và phát lại tiếng nói. Mô tả ngắn gọn quá trình chuyển đổi tín hiệu từ analog → số → lưu trữ → phát lại (digital → analog). Liên hệ với các khái niệm đã học trong chương.
+src=derived
+exp=Micro tạo tín hiệu tương tự liên tục; lọc chống chồng phổ; lấy mẫu $f_s\ge2f_{max}$ (tiếng nói thường 8 kHz) thành tín hiệu rời rạc; lượng tử hóa và mã hóa $n$ bit thành tín hiệu số; nén và lưu. Khi phát: giải nén, DAC, lọc thông thấp khôi phục, khuếch đại ra loa. Sai số lượng tử không khôi phục được, giảm bằng cách tăng số bit. Bài giảng: tr. 14–15, 31–35.
+Q|BT2.9|44|2|Tín hiệu năng lượng và công suất
+Cho $x(t)$ là tín hiệu liên tục. Chứng minh các nhận định sau
+a) Nếu năng lượng của $x(t)$ là hữu hạn, thì công suất trung bình của $x(t)$ bằng 0.
+b) Nếu công suất trung bình của $x(t)$ khác 0, $x(t)$ có năng lượng vô hạn.
+src=derived
+exp=a) $P=\lim_{T\to\infty}\frac1T\int_{-T/2}^{T/2}|x|^2dt\le\lim\frac ET=0$. b) Là mệnh đề phản đảo của a): nếu $E$ hữu hạn thì $P=0$, nên $P\ne0$ kéo theo $E=\infty$.
+Q|BT3.1|64|3|Gán nhãn và dạng sóng truyền
+Cho dữ liệu $u_T=(10011100\ldots)$ với tốc độ bit $R_b=1$ [Mbps] và chùm tín hiệu $M=\{s_1(t)=-3P_T(t),\ s_2(t)=-P_T(t),\ s_3(t)=P_T(t),\ s_4(t)=3P_T(t)\}$ (3.23). Giải quyết các vấn đề sau
+a) Định nghĩa không gian Hamming và thực hiện quá trình gán nhãn dữ liệu.
+b) Xây dựng và vẽ dạng sóng truyền $s(t)$.
+ans=Với nhãn Gray 00, 01, 11, 10: mức +3, −1, +1, −3, mỗi mức kéo dài T = 2 µs|src=derived
+exp=$H_2=\{00,01,10,11\}$, $k=2$, $T=2T_b=2$ µs. Nhóm bit: 10, 01, 11, 00. Nhãn Gray $00\to s_1,01\to s_2,11\to s_3,10\to s_4$. Nếu dùng nhãn tự nhiên ($10\to s_3$, $11\to s_4$) thì mức là +1, −1, +3, −3. Bài giảng: tr. 57–60.
+Q|BT3.2|64|3|Gán nhãn và dạng sóng truyền
+Cho chuỗi bit nhị phân $u_T=(10011100\ldots)$ với tốc độ bit $R_b=1$ [Mbps] và chùm tín hiệu $M=\{s_1(t)=VP_T(t)\cos(2\pi f_0t),\ s_2(t)=VP_T(t)\sin(2\pi f_0t),\ s_3(t)=-VP_T(t)\cos(2\pi f_0t),\ s_4(t)=-VP_T(t)\sin(2\pi f_0t)\}$ (3.24), với $f_0=1$ [MHz]. Giải quyết các vấn đề sau
+a) Định nghĩa không gian Hamming và thực hiện quá trình gán nhãn dữ liệu.
+b) Xây dựng và vẽ dạng sóng truyền $s(t)$.
+ans=Với nhãn của bài giảng (3.16): $s_3,s_2,s_4,s_1$, tức −cos, sin, −sin, cos|src=derived
+exp=$H_2$, $T=2$ µs, mỗi ký hiệu chứa $f_0T=2$ chu kỳ. Nhãn (3.16): $00\to s_1,01\to s_2,10\to s_3,11\to s_4$; nhóm bit 10, 01, 11, 00. Nếu dùng nhãn Gray ($11\to s_3,10\to s_4$) thì dãy là $s_4,s_2,s_3,s_1$.
+Q|BT3.3|65|3|Mã đường truyền
+Cho chuỗi dữ liệu bit nhị phân $u_T=(10011100\ldots)$ với tốc độ bit $R_b=1$ [Mbps]. Giải quyết các vấn đề sau
+a) Xây dựng và vẽ dạng sóng truyền $s(t)$ sử dụng NRZ lưỡng cực.
+b) Xây dựng và vẽ dạng sóng truyền $s(t)$ sử dụng NRZ đơn cực.
+c) Xây dựng và vẽ dạng sóng truyền $s(t)$ sử dụng RZ lưỡng cực.
+d) Xây dựng và vẽ dạng sóng truyền $s(t)$ sử dụng RZ đơn cực.
+src=derived
+exp=$T_b=1$ µs, quy ước bit 1 → $+V$. a) $+,-,-,+,+,+,-,-$ (nhân $V$), giữ suốt $T_b$. b) $V,0,0,V,V,V,0,0$. c) Mức như a) trong nửa đầu $T_b$, nửa sau bằng 0. d) Mức như b) trong nửa đầu, nửa sau bằng 0. Bài giảng: tr. 60–62.
+Q|BT3.4|65|3|Không gian Hamming
+Cho không gian Hamming $H_3$. Hãy:
+a) Liệt kê toàn bộ các véc-tơ trong không gian $H_3$.
+b) Tính khoảng cách Hamming giữa các cặp véc-tơ (000) và (111); (101) và (100); (001) và (011).
+c) Tìm số cặp véc-tơ trong $H_3$ có khoảng cách Hamming bằng 1.
+ans=b) 3, 1, 1; c) 12 cặp|src=derived
+exp=a) 000, 001, 010, 011, 100, 101, 110, 111. c) $2^{3-1}\cdot3=12$, đúng bằng số cạnh của hình lập phương. Bài giảng: tr. 57–58.
+Q|BT3.5|65|3|Gán nhãn Gray
+Một hệ thống truyền thông sử dụng sơ đồ điều chế với chùm tín hiệu gồm $m=8$ tín hiệu. Hãy:
+a) Xác định số bit $k$ cần thiết để ánh xạ vào chùm tín hiệu này.
+b) Liệt kê không gian Hamming $H_k$ tương ứng.
+c) Đề xuất một sơ đồ gán nhãn nhị phân hợp lý cho 8 tín hiệu trong chùm.
+ans=a) k = 3; c) Gray: 000, 001, 011, 010, 110, 111, 101, 100|src=derived
+exp=b) $H_3$ gồm 8 véc-tơ 3 bit. c) Với nhãn Gray, hai tín hiệu kề nhau chỉ khác 1 bit nên lỗi sang ký hiệu lân cận chỉ sai 1 bit.
+Q|BT3.6|65|3|Lấy mẫu và lượng tử hóa
+Một hệ thống truyền dữ liệu sử dụng lấy mẫu và lượng tử hóa để chuyển tín hiệu tương tự sang tín hiệu số. Hãy:
+a) Mô tả vai trò của lấy mẫu và lượng tử hóa trong hệ thống truyền thông số.
+b) Giả sử tín hiệu được lấy mẫu tại tần số $f_s=8$ [kHz] và mỗi mẫu được lượng tử hóa bằng 3 bit. Tính tốc độ dữ liệu (bit rate) của chuỗi nhị phân thu được.
+ans=b) 24 kbps|src=derived
+exp=a) Lấy mẫu rời rạc hóa thời gian, không mất thông tin nếu $f_s\ge2f_{max}$; lượng tử hóa rời rạc hóa biên độ thành $2^n$ mức để biểu diễn bằng bit, có sai số lượng tử. b) $8000\cdot3=24000$ bit/s.
+Q|BT3.7|65|3|Khoảng cách Hamming
+Một chuỗi tín hiệu nhị phân $u_T=(10101010)$ được truyền qua kênh có nhiễu. Tại đầu thu nhận được chuỗi $\hat u_T=(10100010)$. Hãy:
+a) Tính khoảng cách Hamming giữa hai chuỗi.
+b) Cho biết số lỗi truyền xảy ra và đánh giá mức độ sai lệch.
+ans=a) 1; b) 1 bit lỗi (bit thứ 5), tỉ lệ 1/8 = 12,5%|src=derived
+exp=Hai chuỗi chỉ khác ở bit thứ 5. Mẫu 8 bit quá ngắn để suy ra BER thật của kênh.
+=|ce-bt02:1|82|BT4.1
+=|ce-bt02:2|82|BT4.2
+=|ce-bt02:3|82|BT4.3
+Q|BT4.4|82|4|Không gian tín hiệu
+(Bài tập tổng hợp). Thực hiện các yêu cầu sau: a) Xây dựng cơ sở trực chuẩn. b) Biểu diễn dạng vecto của chùm tín hiệu. c) Vẽ trên không gian Euclid. d) Xác định không gian tín hiệu $S$? e) Tính $E_s$ và $E_b$ sử dụng các chùm tín hiệu sau đây
+1. NRZ lưỡng cực $M=\{s_1(t)=+VP_T(t),\ s_2(t)=-VP_T(t)\}$, đơn cực $M=\{s_1(t)=+VP_T(t),\ s_2(t)=0\}$
+2. RZ lưỡng cực, đơn cực
+3. Điều chế biên độ xung 4-PAM
+4. Điều chế dịch biên độ 4-ASK
+5. Điều chế dịch pha 2-PSK, 4-PSK
+6. Điều chế dịch tần số 2-FSK
+src=derived
+exp=Lời giải từng chùm: NRZ ở ce-bt02 bài 4, RZ bài 5, 4-PAM và 4-ASK bài 6, 2-PSK và 4-PSK bài 7, 2-FSK bài 8. Tóm tắt $E_s$: NRZ lưỡng cực $V^2T$, đơn cực $\frac{V^2T}2$; RZ lưỡng cực $\frac{V^2T}2$, đơn cực $\frac{V^2T}4$; 4-PAM $5V^2T$; 4-ASK $\frac52V^2T$; PSK và FSK $\frac{V^2T}2$. $E_b=E_s/\log_2m$.
+Q|BT4.5|82,83|4|Không gian tín hiệu
+Cho chùm tín hiệu $M=\{s_1(t)=VP_T(t)\cos(2\pi f_0t),\ s_2(t)=VP_T(t)\sin(2\pi f_0t)\}$. Thực hiện các yêu cầu sau:
+a) Kiểm tra tính trực giao giữa $s_1(t)$ và $s_2(t)$.
+b) Chuẩn hóa và xây dựng cơ sở trực chuẩn $B$.
+c) Biểu diễn véc-tơ rời rạc của từng tín hiệu.
+d) Tính năng lượng chùm và năng lượng trên bit nếu giả sử mỗi tín hiệu mang 1 bit.
+ans=$E_s=E_b=\frac{V^2T}2$|src=derived
+exp=Giả thiết $f_0T\in\mathbb Z$. a) $\int_0^T\cos\cdot\sin\,dt=0$. b) $b_1=\sqrt{2/T}P_T\cos2\pi f_0t$, $b_2=\sqrt{2/T}P_T\sin2\pi f_0t$. c) $s_1=(V\sqrt{T/2},0)$, $s_2=(0,V\sqrt{T/2})$.
+=|ce-bt02:10|83|BT4.6
+=|ce-bt02:11|83|BT4.7
+Q|BT4.8|83|4|Không gian tín hiệu
+Cho 4 tín hiệu $s_i(t)$ có dạng sau: $s_i(t)=\sqrt{\frac2T}P_T(t)\cos(2\pi f_0t+\theta_i),\ i=1,2,3,4$, với $\theta_i\in\{0,\frac\pi2,\pi,\frac{3\pi}2\}$.
+a) Xác định cơ sở trực chuẩn phù hợp.
+b) Biểu diễn các véc-tơ $s_i$ trên mặt phẳng Euclid.
+c) Tính khoảng cách Euclid giữa các tín hiệu gần nhất.
+d) Sơ đồ trên tương ứng với loại điều chế nào?
+ans=c) $\sqrt2$; d) 4-PSK|src=derived
+exp=a) $b_1=\sqrt{2/T}P_T\cos2\pi f_0t$, $b_2=-\sqrt{2/T}P_T\sin2\pi f_0t$. b) $s_i=(\cos\theta_i,\sin\theta_i)$: $(1,0),(0,1),(-1,0),(0,-1)$.
+=|ce-bt02:12|83,84|BT4.9
+Q|BT5.1|100|5|Tiêu chuẩn MAP và ML
+Trình bày sự khác nhau và mối liên hệ giữa tiêu chuẩn MAP và ML. Trong trường hợp nào hai tiêu chuẩn này cho kết quả giống nhau?
+ans=Giống nhau khi các ký hiệu đồng xác suất|src=derived
+exp=MAP chọn $s_i$ cực đại hóa $\Pr(s_i|\rho)$; ML cực đại hóa $f(\rho|s_i)$. Theo Bayes $\Pr(s_i|\rho)\propto f(\rho|s_i)\Pr(s_i)$, nên MAP là ML có thêm trọng số xác suất tiên nghiệm. MAP tối thiểu hóa xác suất lỗi nhưng cần biết $\Pr(s_i)$. Bài giảng: tr. 93–97.
+Q|BT5.2|100|5|Tiêu chuẩn ML
+Với tín hiệu Gaussian, chứng minh rằng tiêu chuẩn ML tương đương với tiêu chuẩn khoảng cách Euclid ngắn nhất.
+src=derived
+exp=$f(\rho|s_i)=\prod_{j=1}^d\frac1{\sqrt{\pi N_0}}e^{-(\rho_j-s_{ij})^2/N_0}=(\pi N_0)^{-d/2}e^{-d_E^2(\rho,s_i)/N_0}$. Hệ số trước không phụ thuộc $i$, hàm mũ giảm theo $d_E^2$, nên $\arg\max f(\rho|s_i)=\arg\min d_E^2(\rho,s_i)$. Bài giảng: tr. 97–99.
+=|ce-bt02b:2|100|BT5.3
+Q|BT5.4|100|5|Moment của biến Gauss
+Cho biến ngẫu nhiên $X\sim\mathcal N(0,1)$, tính $E\{X^4\}$.
+ans=3|src=derived
+exp=Tích phân từng phần: $E\{X^4\}=3E\{X^2\}=3$.
+Q|BT5.5|100|5|Quyết định ML
+Giả sử tập tín hiệu $M=\{(-1,0),(1,0),(0,1),(0,-1)\}$, phương sai nhiễu $N_0=0.5$, và tín hiệu nhận được $r=(0.2,0.7)$. Hãy xác định tín hiệu quyết định theo tiêu chuẩn ML.
+ans=(0, 1)|src=derived
+exp=$d^2$: 1,93; 1,13; 0,13; 2,93. Kết quả không phụ thuộc $N_0$.
+Q|BT5.6|100|5|Vùng Voronoi
+Vẽ vùng Voronoi trong không gian tín hiệu 2 chiều cho tập tín hiệu $M=\{(-1,-1),(-1,1),(1,-1),(1,1)\}$.
+ans=Bốn góc phần tư, biên là hai trục tọa độ|src=derived
+exp=Đường trung trực giữa các điểm kề là $x=0$ và $y=0$; mỗi điểm ứng với góc phần tư chứa nó. Bài giảng: tr. 99.
+Q|BT5.7|100|12|Mô phỏng ML cho BPSK
+Viết chương trình Matlab/Python mô phỏng việc ra quyết định theo tiêu chuẩn ML cho tín hiệu BPSK trong kênh AWGN. Vẽ đồ thị xác suất lỗi bit (BER) theo $E_b/N_0$ và so sánh với công thức lý thuyết.
+note=Bài lập trình. Công thức đối chiếu: $\frac12\mathrm{erfc}\sqrt{E_b/N_0}$; quyết định ML là lấy dấu của mẫu thu.
+Q|BT5.8|100,101|5|Vùng Voronoi
+Giải thích ý nghĩa của đường biên trong các sơ đồ Voronoi đối với khả năng phân biệt tín hiệu ở bộ thu. Điều gì xảy ra với hình dạng vùng Voronoi khi nhiễu tăng?
+ans=Hình dạng vùng Voronoi không đổi khi nhiễu tăng, chỉ xác suất vượt biên tăng|src=derived
+exp=Đường biên là tập điểm cách đều hai tín hiệu; điểm thu vượt biên thì bộ thu quyết định sai. Vùng Voronoi chỉ phụ thuộc vị trí các tín hiệu (với ký hiệu đồng xác suất). Nhiễu lớn làm đám mây điểm thu rộng ra nên dễ vượt biên hơn.
+Q|BT5.9|101|5|Tiêu chuẩn ML trong kênh fading
+Trong thực tế, chất lượng tín hiệu có thể bị suy hao theo khoảng cách và tán xạ bởi hiệu ứng đa đường được mô tả bằng phân bố Rayleigh. Đối với kênh truyền Rayleigh fading, tiêu chuẩn ML có còn tương đương với khoảng cách Euclid ngắn nhất hay không? Giải thích và đề xuất cách điều chỉnh tiêu chuẩn.
+ans=Không còn tương đương trực tiếp; nếu biết hệ số kênh h thì dùng $\arg\min\|\rho-hs_i\|^2$|src=derived
+exp=Mô hình $\rho=hs_i+n$. Khi biết $h$ (ước lượng bằng tín hiệu hoa tiêu), $\rho$ có điều kiện vẫn là Gauss quanh $hs_i$ nên ML là khoảng cách tới chùm đã nhân $h$, hoặc cân bằng kênh $\rho/h$ rồi so với $s_i$. Nếu không biết $h$, phải lấy trung bình hàm hợp lẽ theo phân bố Rayleigh hoặc dùng điều chế vi sai.
+note=Phần này mở rộng ngoài nội dung bài giảng.
+Q|BT6.1|117,118|6|Bộ lọc phối hợp
+Cho tín hiệu $s(t)$ được định nghĩa như sau $s(t)=1$ nếu $0\le t\le T$; $0$ trường hợp khác (6.22). Hãy thực hiện các yêu cầu sau
+a) Định nghĩa và vẽ bộ lọc phối hợp $h(t)$ cho tín hiệu $s(t)$.
+b) Cho tín hiệu $s(t)$ qua bộ lọc phối hợp $h(t)$. Định nghĩa và vẽ dạng xung của tín hiệu $y(t)$ sau bộ lọc.
+ans=a) $h(t)=s(T-t)=1$ trên [0, T]; b) $y(t)=t$ trên [0, T], $2T-t$ trên [T, 2T]|src=derived
+exp=$y(t)$ là xung tam giác, đỉnh $T$ (bằng năng lượng của $s$) tại $t=T$. Bài giảng: tr. 108–109.
+Q|BT6.2|118|6|Bộ lọc phối hợp
+Cho chùm tín hiệu $M=\{s_1(t)=P_T(t),\ s_2(t)=-P_T(t)\}$, thực hiện các yêu cầu sau:
+a) Vẽ dạng sóng truyền cho chuỗi $u_T=(101010\ldots)$.
+b) Xác định bộ lọc phối hợp.
+c) Vẽ đầu ra bộ lọc phối hợp (trong trường hợp không tạp âm).
+d) Kiểm chứng giá trị mẫu đầu ra MF (tại $t=(n+1)T$) với các ký tự đã truyền.
+ans=Mẫu $+\sqrt T,-\sqrt T,+\sqrt T,-\sqrt T,\ldots$|src=derived
+exp=Quy ước bit 1 → $s_1$. b) $h(t)=\frac1{\sqrt T}P_T(t)$. c) Đường gấp khúc đi từ 0 lên $+\sqrt T$ tại $T$, xuống $-\sqrt T$ tại $2T$, … Bài tương tự với chuỗi 110010: ce-bt03 bài 6.
+Q|BT6.3|118|6|Phép chiếu và quyết định ML
+Giả sử có chùm tín hiệu nhị phân $M=\{s_1(t)=A\cos(2\pi f_ct),\ s_2(t)=-A\cos(2\pi f_ct)\}$ với $0\le t<T$.
+a) Xây dựng cơ sở trực chuẩn $B$.
+b) Tính các hệ số chiếu $\rho_j$ khi tín hiệu nhận được là $s_1(t)$ bị cộng thêm nhiễu trắng Gaussian $n(t)$.
+c) Áp dụng tiêu chuẩn ML để xác định ký tự thu.
+ans=b) $\rho_1=A\sqrt{T/2}+n_1$, $n_1\sim\mathcal N(0,N_0/2)$; c) chọn $s_1$ nếu $\rho_1>0$, ngược lại $s_2$|src=derived
+exp=a) $b_1(t)=\sqrt{2/T}\cos(2\pi f_ct)$ (khi $f_cT$ nguyên). c) Hai điểm $\pm A\sqrt{T/2}$ đối xứng qua 0 nên ngưỡng là 0.
+Q|BT6.4|118|6|Bộ thu QPSK
+Một hệ thống sử dụng điều chế QPSK với $m=4$ tín hiệu trong chùm $M$, mỗi ký hiệu mang $k=2$ bit.
+a) Viết biểu thức toán học của các tín hiệu $s_i(t)$ trong $M$.
+b) Xây dựng sơ đồ bộ thu dùng bộ lọc phối hợp cho hệ thống này.
+c) Mô phỏng tín hiệu thu và đầu ra bộ lọc phối hợp khi có nhiễu AWGN với $E_b/N_0=10$ dB.
+src=derived
+exp=a) $s_i(t)=\sqrt{\frac{2E_s}T}P_T(t)\cos\left(2\pi f_0t+(2i-1)\frac\pi4\right),\ i=1..4$. b) Hai nhánh: bộ lọc phối hợp với $\sqrt{2/T}P_T\cos2\pi f_0t$ và $-\sqrt{2/T}P_T\sin2\pi f_0t$, lấy mẫu tại $(n+1)T$, bộ quyết định theo dấu từng nhánh, giải ánh xạ Gray. c) Phần lập trình; mã tham khảo tr. 273–280, BER lý thuyết ở 10 dB là $3{,}9\cdot10^{-6}$.
+Q|BT6.5|118|6|Đồng bộ ký hiệu
+Trong một hệ thống, tốc độ bit $R_b=1$ Mbps và mỗi ký hiệu mang $k=3$ bit.
+a) Xác định tốc độ ký hiệu $R$ và chu kỳ ký hiệu $T$.
+b) Cho biết tần suất lấy mẫu cần thiết ở đầu ra bộ lọc phối hợp.
+c) Giải thích vì sao việc đồng bộ ký hiệu là quan trọng trong hệ thống này.
+ans=a) R ≈ 333,3 ksym/s, T = 3 µs; b) 333,3 nghìn mẫu/s (1 mẫu mỗi ký hiệu)|src=derived
+exp=c) Mẫu phải lấy đúng $t=(n+1)T$, khi đầu ra bộ lọc đạt đỉnh; lệch thời điểm làm giảm biên độ mẫu và trộn ký hiệu lân cận. Với 8 mức tín hiệu, các điểm gần nhau nên càng nhạy. Bài giảng: tr. 112–113.
+Q|BT6.6|118|6|Bộ thu tương quan
+Một bộ thu tương quan sử dụng $m=3$ tín hiệu trong chùm $M$, mỗi tín hiệu có năng lượng khác nhau: $E_{s_1}=1,\ E_{s_2}=2,\ E_{s_3}=1.5$ (đơn vị: Joule).
+a) Viết tiêu chuẩn quyết định ML dưới dạng giá trị tương quan và năng lượng tín hiệu.
+b) Với các giá trị tương quan đo được lần lượt là $R_{\rho,s_1}=0.9,\ R_{\rho,s_2}=1.5,\ R_{\rho,s_3}=1.0$, xác định tín hiệu được chọn.
+ans=b) $s_2$|src=derived
+exp=a) $s_R=\arg\max_i\left[R_{\rho,s_i}-\frac12E_{s_i}\right]$. b) $0{,}4;\ 0{,}5;\ 0{,}25$. Bài giảng: tr. 115–116.
+Q|BT6.7|119|6|SNR của bộ lọc phối hợp
+Giả sử tín hiệu phát là $s(t)=\sqrt{\frac{2E_b}T}\cos(2\pi f_ct)$, truyền qua kênh AWGN với mật độ phổ công suất $N_0/2$.
+a) Xây dựng bộ lọc phối hợp tối ưu cho tín hiệu này.
+b) Tính tỷ số SNR tại đầu ra bộ lọc phối hợp.
+c) So sánh SNR đầu ra của bộ lọc phối hợp với SNR khi dùng bộ tích phân thông thường.
+ans=b) $\frac{2E_b}{N_0}$; c) bộ tích phân thông thường cho SNR ≈ 0|src=derived
+exp=a) $h(t)=s(T-t)$, tỉ lệ với $\cos(2\pi f_c(T-t))$ trên $[0,T]$. b) Năng lượng của $s$ là $E_b$, $SNR=\frac{E_b}{N_0/2}$. c) Tích phân trực tiếp $\int_0^T\cos(2\pi f_ct)dt=0$ khi $f_cT$ nguyên, nên tín hiệu bị triệt; phải nhân với sóng mang trước khi tích phân, khi đó tương đương bộ lọc phối hợp.
+Q|BT6.8|119|6|Bộ lọc phối hợp
+Cho hệ thống truyền thông $r(t)=s(t)+n(t)$ với $s(t)$ là tín hiệu phát và $n(t)$ là nhiễu AWGN. Chứng minh nếu lựa chọn bộ lọc phối hợp $h(t)=s(T-t)$ (6.23) thì SNR sẽ đạt cực đại.
+ans=$SNR_{max}=\frac{2E_s}{N_0}$|src=derived
+exp=Tại $t=T$: phần tín hiệu $\int s(\tau)h(T-\tau)d\tau$, công suất nhiễu $\frac{N_0}2\int h^2$. Cauchy–Schwarz: $\left(\int s(\tau)h(T-\tau)d\tau\right)^2\le\int s^2\int h^2$ nên $SNR\le\frac{2E_s}{N_0}$, dấu bằng khi $h(T-\tau)=c\,s(\tau)$, tức $h(t)=c\,s(T-t)$.
+Q|BT7.1|137|7|Hàm erfc
+Tại sao trong tính toán xác suất lỗi của hệ thống truyền thông với kênh AWGN chúng ta không quan tâm giá trị của hàm $\mathrm{erfc}(x)$ với miền xác định $x\in(-\infty,0)$?
+src=derived
+exp=Đối số là $\frac d{2\sqrt{N_0}}$ hoặc $\sqrt{cE_b/N_0}$, luôn không âm vì khoảng cách và năng lượng không âm. Nếu $x<0$ thì $\frac12\mathrm{erfc}(x)>\frac12$, nghĩa là quyết định tệ hơn đoán ngẫu nhiên, không xảy ra với bộ thu ML. Bài giảng: tr. 130–131.
+Q|BT7.2|137|7|SER 4-PAM
+Một không gian tín hiệu gồm bốn tín hiệu $M=\{s_1=-3A,\ s_2=-s_3=+A,\ s_4=+3A\}$. Hệ thống truyền thông $r=s+n$ với $s\in M$ và $n\sim\mathcal N(0,N_0/2)$. Định nghĩa vùng Voronoi và xây dựng công thức tính xác suất lỗi ký hiệu SER của hệ thống.
+ans=SER $=\frac34\mathrm{erfc}\left(\frac A{\sqrt{N_0}}\right)$|src=derived
+exp=Bốn điểm $-3A,-A,+A,+3A$, biên tại $-2A,0,2A$. Điểm rìa: lỗi $p=\frac12\mathrm{erfc}\frac A{\sqrt{N_0}}$; điểm giữa: $2p$. Trung bình $\frac{p+2p+2p+p}4=\frac32p$.
+Q|BT7.3|137|7|SER 2-FSK
+Cho chùm tín hiệu gồm 02 tín hiệu trực giao $s_1(t)$ và $s_2(t)$ được định nghĩa như sau $M=\left\{s_1(t)=\sqrt{\frac{2E_b}T}\cos(2\pi f_0t),\ s_2(t)=\sqrt{\frac{2E_b}T}\cos(2\pi f_1t)\right\}$ (7.41), với ràng buộc $f_2-f_1=\frac1T$ để đảm bảo tính trực giao của hai tín hiệu. Giải quyết các vấn đề sau đây:
+1. Tính năng lượng của hai tín hiệu trong một chu kỳ.
+2. Xây dựng cơ sở trực chuẩn và định nghĩa không gian tín hiệu.
+3. Rời rạc hóa hai tín hiệu $s_1(t)$ và $s_2(t)$ dạng véc-tơ.
+4. Cho hệ thống $r=s+n$ với $s$ là tín hiệu trực giao dạng rời rạc và $n\sim\mathcal N(0,N_0/2)$. Tính xác suất lỗi của hệ thống.
+ans=1) $E_b$; 3) $(\sqrt{E_b},0),(0,\sqrt{E_b})$; 4) $\frac12\mathrm{erfc}\sqrt{\frac{E_b}{2N_0}}$|src=derived
+exp=2) $b_1=\sqrt{2/T}\cos2\pi f_0t$, $b_2=\sqrt{2/T}\cos2\pi f_1t$; $S=\{a_1b_1+a_2b_2\}$. 4) $d=\sqrt{2E_b}$, $\frac d{2\sqrt{N_0}}=\sqrt{\frac{E_b}{2N_0}}$. Bài giảng: tr. 142–144.
+note=Đề gọi hai tần số là $f_0,f_1$ nhưng ràng buộc viết $f_2-f_1$; hiểu là $f_1-f_0=1/T$.
+Q|BT7.4|137|7|Hàm erfc
+Chứng minh rằng với phân phối Gaussian chuẩn $n\sim\mathcal N(0,\sigma^2)$, xác suất $\Pr(n>x)$ có thể viết dưới dạng hàm $\mathrm{erfc}(x)$ như đã trình bày trong chương, và giải thích ý nghĩa vật lý của kết quả này trong bối cảnh kênh AWGN.
+ans=$\Pr(n>x)=\frac12\mathrm{erfc}\left(\frac x{\sqrt2\sigma}\right)$|src=derived
+exp=$\int_x^\infty\frac1{\sqrt{2\pi}\sigma}e^{-u^2/2\sigma^2}du$, đặt $t=\frac u{\sqrt2\sigma}$ được $\frac1{\sqrt\pi}\int_{x/\sqrt2\sigma}^\infty e^{-t^2}dt$. Với $\sigma^2=\frac{N_0}2$ thành $\frac12\mathrm{erfc}\frac x{\sqrt{N_0}}$: xác suất nhiễu vượt khoảng cách $x$ từ ký hiệu tới đường biên. Bài giảng: tr. 130–131.
+Q|BT7.5|137|7|Eb/N0 cần thiết
+Một hệ thống điều chế nhị phân đối cực có BER được cho bởi công thức: $\Pr_b(e)=\frac12\mathrm{erfc}\sqrt{\frac{E_b}{N_0}}$ (7.42). Tính giá trị $E_b/N_0$ (theo đơn vị dB) cần thiết để đạt $BER=10^{-5}$. So sánh kết quả này với trường hợp yêu cầu $BER=10^{-3}$ và nhận xét.
+ans=≈ 9,59 dB; với 10⁻³ là ≈ 6,79 dB|src=derived
+exp=Chỉ cần thêm 2,8 dB để giảm BER 100 lần, vì erfc giảm theo hàm mũ. Bài giảng: tr. 135–136.
+Q|BT7.6|137,138|12|Mô phỏng BER BPSK
+Viết chương trình Matlab hoặc Python để vẽ đường cong BER lý thuyết của hệ thống BPSK trong kênh AWGN và so sánh với kết quả BER thu được từ mô phỏng Monte Carlo. Chú ý:
+- Trục hoành: $E_b/N_0$ từ 0 đến 12 [dB].
+- Trục tung: BER trên thang logarit.
+- Nhận xét sự khớp giữa kết quả mô phỏng và công thức lý thuyết.
+note=Bài lập trình. Ở 12 dB, BER lý thuyết là 9,0·10⁻⁹ nên mô phỏng cần trên 10¹⁰ bit; thường chỉ mô phỏng tới khoảng 8–10 dB.
+=|ce-bt03:14|138|BT7.7
+=|ce-bt04:1|158|BT8.1
+=|ce-bt04:2|158,159|BT8.2, BT8.5
+=|ce-bt04:3|158|BT8.3
+=|ce-bt04:4|158,159|BT8.4
+Q|BT8.6|159|8|Mật độ phổ công suất
+Một tín hiệu tắt dần trong miền thời gian có dạng $p(t)=\frac{\sin(\pi t/T)}{\pi t/T}$. Hãy xác định các yêu cầu sau
+1. Tìm biến đổi Fourier $P(f)$ của $p(t)$ và biểu diễn dưới dạng hàm rect.
+2. Xác định và vẽ hàm mật độ phổ công suất $G_s(f)$ khi $A=1$ và $T=1$ [s].
+ans=1) $P(f)=T\,\mathrm{rect}(fT)$; 2) $G_s(f)=\mathrm{rect}(f)$, bằng 1 trên |f| ≤ 0,5 Hz|src=derived
+exp=Với ký hiệu $\pm A$: $G_s=\frac{A^2}T|P(f)|^2=A^2T\,\mathrm{rect}(fT)$. Bài giảng: tr. 156–157.
+=|ce-bt04:6|182|BT9.1
+=|ce-bt04:7|182,183|BT9.2, BT9.5
+Q|BT9.3|182|9|Bộ lọc root raised cosine
+Cho bộ lọc raised cosine định nghĩa trong (9.28). Biết bộ lọc bên phát và bên thu là giống nhau $p(t)=q(t)$. Tìm $p(t)$.
+ans=$p(t)$ là root raised cosine: $p(t)=\dfrac{4\alpha}{\pi\sqrt T}\cdot\dfrac{\cos((1+\alpha)\pi t/T)+\frac T{4\alpha t}\sin((1-\alpha)\pi t/T)}{1-(4\alpha t/T)^2}$|src=derived
+exp=$P(f)=\sqrt{X(f)}$ rồi biến đổi Fourier ngược. Bài giảng: tr. 178–181.
+=|ce-bt04:5|182,183|BT9.4
+=|ce-bt04:8|183|BT9.6
+Q|BT9.7|183|9|Bộ lọc raised cosine
+Một hệ thống truyền được yêu cầu không gây nhiễu liên ký hiệu và sử dụng băng thông không vượt quá 2.5 MHz. Nếu tốc độ ký hiệu $R=1/T=1$ MHz, hãy giải quyết các vấn đề sau
+1. Xác định giá trị $\alpha$ tối đa mà hệ thống raised cosine có thể sử dụng.
+2. Nếu sử dụng bộ lọc RRC tại cả phía phát và thu, hãy viết công thức tính $P(f)$ và xác định băng thông mỗi bên.
+ans=1) α = 1; 2) $P(f)=\sqrt{X(f)}$, băng thông 1 MHz với α = 1|src=derived
+exp=$B=\frac{1+\alpha}2R\le2{,}5$ cho $\alpha\le4$, nhưng $\alpha$ chỉ nằm trong $[0,1]$ nên lấy $\alpha=1$, $B=1$ MHz. (Tính theo thông dải $B=(1+\alpha)R=2$ MHz cũng vẫn thỏa mãn.) Với $\alpha=1$: $P(f)=\sqrt T\cos\frac{\pi|f|T}2$ khi $|f|\le\frac1T$.
+Q|BT9.8|183|9|Bộ lọc raised cosine
+Giả sử tín hiệu $x(t)$ có dạng $x(t)=\frac{\sin(\pi t/T)}{\pi t/T}\cdot\frac{\cos(\pi t/T)}{1-(2t/T)^2}$. Hãy giải quyết các yêu cầu sau
+1. Tìm phổ của tín hiệu $x(t)$, ký hiệu là $X(f)$.
+2. Kiểm tra tiêu chuẩn Nyquist trong miền tần số với các lựa chọn $f_{max}<\frac1{2T}$, $f_{max}=\frac1{2T}$, và $f_{max}>\frac1{2T}$.
+ans=1) $X(f)=\frac T2[1+\cos(\pi fT)]$ khi $|f|\le\frac1T$, 0 khác (raised cosine với α = 1)|src=derived
+exp=2) Phổ thật kéo tới $\frac1T$. Giữ nguyên phổ ($f_{max}=\frac1T>\frac1{2T}$): $X(f)+X(f-\frac1T)=T$, thỏa mãn. Nếu cắt ở $f_{max}<\frac1{2T}$ thì tổng có khoảng trống; cắt đúng $\frac1{2T}$ thì tổng bằng $X(f)$, không phải hằng số. Cả hai trường hợp cắt đều gây ISI. Bài giảng: tr. 174–179.
+Q|BT9.9|184|9|Bộ lọc raised cosine
+Giả sử tín hiệu $x(t)$ có dạng $x(t)=\frac{\sin(\pi t/T)}{\pi t/T}\cdot\frac{\cos(\alpha\pi t/T)}{1-(2\alpha t/T)^2}$. Hãy giải quyết các yêu cầu sau
+1. Tìm phổ của tín hiệu $x(t)$, ký hiệu là $X(f)$.
+2. Kiểm tra tiêu chuẩn Nyquist trong miền tần số với các lựa chọn $f_{max}<\frac{1+\alpha}{2T}$, $f_{max}=\frac{1+\alpha}{2T}$, và $f_{max}>\frac{1+\alpha}{2T}$.
+ans=1) $X(f)=T$ khi $|f|\le\frac{1-\alpha}{2T}$; $\frac T2\left[1-\sin\left(\frac{\pi T}\alpha\left(|f|-\frac1{2T}\right)\right)\right]$ khi $\frac{1-\alpha}{2T}<|f|\le\frac{1+\alpha}{2T}$; 0 khác|src=derived
+exp=2) $f_{max}\ge\frac{1+\alpha}{2T}$: giữ đủ phổ, phần chuyển tiếp của hai bản sao kề nhau bù nhau, tổng bằng $T$, không có ISI. $f_{max}<\frac{1+\alpha}{2T}$: mất phần đuôi, tổng nhỏ hơn $T$ ở vùng chuyển tiếp, có ISI (ví dụ số ở ce-bt04 bài 9). Bài giảng: tr. 178–179.
+Q|BT10.1|219|10|Tốc độ bit lớn nhất
+Cho một kênh băng tần cơ sở với băng thông $B=4000$ [Hz], hãy tính tốc độ truyền bit lớn nhất $R_b$ chúng ta có thể truyền qua kênh này với không gian 2-PAM trong hai trường hợp:
+1. Bộ lọc thông thấp lý tưởng.
+2. Bộ lọc RRC filter với $\alpha=0.25$.
+ans=1) 8 kbps; 2) 6,4 kbps|src=derived
+exp=$R_b=\frac{2B}{1+\alpha}$. Cùng dữ kiện với ce-bt05 bài 1.
+Q|BT10.2|219|10|Tốc độ bit lớn nhất
+Cho một kênh băng tần cơ sở với băng thông $B=4000$ [Hz], hãy tính tốc độ truyền bit lớn nhất $R_b$ chúng ta có thể truyền qua kênh này với không gian 256-PAM trong hai trường hợp:
+1. Bộ lọc thông thấp.
+2. Bộ lọc RRC với hệ số cuốn $\alpha=0.2$.
+ans=1) 64 kbps; 2) ≈ 53,3 kbps|src=derived
+exp=$k=8$: $R_b=\frac{2\cdot8\cdot4000}{1+\alpha}$. Bài giảng: tr. 215–216.
+=|ce-bt05:2|219|BT10.3
+Q|BT10.4|219|10|BER 2-PAM
+Xét hệ thống sử dụng điều chế 2-PAM trên kênh AWGN với $E_b/N_0=8$ [dB]. Tính xác suất lỗi bit lý thuyết và giải thích ý nghĩa kết quả.
+ans=≈ 1,91·10⁻⁴|src=derived
+exp=$\frac12\mathrm{erfc}\sqrt{10^{0,8}}$. Trung bình khoảng 5200 bit truyền đi có 1 bit lỗi. Bài giảng: tr. 198.
+Q|BT10.5|219,220|10|Năng lượng m-PAM
+Cho không gian tín hiệu PAM một chiều với cơ sở trực chuẩn $b_1(t)=\frac1{\sqrt T}P_T(t)$. Tính năng lượng của từng tín hiệu trong hệ thống 2-PAM và 4-PAM. Hệ số điều chế $k=\log_2m$.
+ans=2-PAM (±A): $A^2$ mỗi tín hiệu, $E_b=A^2$; 4-PAM (±A, ±3A): $A^2$ và $9A^2$, $E_s=5A^2$, $E_b=2{,}5A^2$|src=derived
+exp=Với $s_i=a_iA\,b_1(t)$ thì $E_{s_i}=a_i^2A^2$ vì $b_1$ có năng lượng 1.
+=|ce-bt05:4|220|BT10.6
+Q|BT10.7|220|10|Băng thông 8-PAM
+Một hệ thống truyền sử dụng 8-PAM và bộ lọc RRC với $\alpha=0.3$. Tính băng thông chiếm dụng và hiệu quả sử dụng phổ của hệ thống nếu tốc độ bit $R_b=48$ [kbps].
+ans=B = 10,4 kHz; η ≈ 4,62 bps/Hz|src=derived
+exp=$R=\frac{48}3=16$ kBd; $B=\frac{16}2\cdot1{,}3=10{,}4$ kHz; $\eta=\frac{2\cdot3}{1{,}3}$.
+Q|BT10.8|220|10|Điều chế tuyến tính
+Xét hệ thống điều chế tuyến tính sử dụng tín hiệu $p(t)\cos(2\pi f_0t)$ với $p(t)$ là bộ lọc thông thấp lý tưởng. Hãy xác định phổ công suất tín hiệu truyền đi. Giải thích tại sao BER không đổi nếu thực hiện giải điều chế đúng tại phía thu.
+ans=$G'(f)=\frac14[G(f-f_0)+G(f+f_0)]$, hai khối chữ nhật rộng $\frac1T$ quanh $\pm f_0$|src=derived
+exp=$G(f)$ là phổ băng cơ sở, phẳng trong $|f|\le\frac1{2T}$. BER chỉ phụ thuộc khoảng cách giữa các điểm tín hiệu so với $N_0$; nhân sóng mang chỉ đổi véc-tơ cơ sở, với cùng $E_b$ thì chùm tín hiệu không đổi. Giải điều chế đúng tần số và pha đưa tín hiệu về nguyên trạng. Bài giảng: tr. 216–218.
+Q|BT10.9|220|10|So sánh hai hệ PAM
+So sánh hiệu quả sử dụng phổ $\eta$ và độ nhạy với nhiễu của hai hệ thống sử dụng cùng tốc độ bit:
+- Hệ thống A: 2-PAM sử dụng bộ lọc thông thấp lý tưởng.
+- Hệ thống B: 8-PAM sử dụng bộ lọc RRC với $\alpha=0.5$.
+Thảo luận ưu nhược điểm của mỗi hệ thống trong thực tế.
+ans=$\eta_A=2$, $\eta_B=4$ bps/Hz; hệ B cần thêm ≈ 8,45 dB|src=derived
+exp=$\eta_B=\frac{2\cdot3}{1{,}5}$. $d_{min}^2$ của A gấp 7 lần B ở cùng $E_b$. A chống nhiễu tốt nhưng bộ lọc lý tưởng không thực hiện được; B tiết kiệm nửa băng thông, bộ lọc khả thi, nhưng cần SNR cao. Tính tương tự với $\alpha=0{,}3$: ce-bt05 bài 5.
+Q|BT11.1|261|11|Tốc độ bit lớn nhất
+Cho một hệ thống truyền thông với băng thông $B=4000$ [Hz], tập trung vào tần số $f_0=2$ GHz, xác định tốc độ bit tối đa $R_b$ sử dụng điều chế 2-PSK trong hai trường hợp sau:
+1. Bộ lọc thông thấp lý tưởng.
+2. Bộ lọc RRC với hệ số cuốn $\alpha=0.2$.
+ans=1) 4 kbps; 2) ≈ 3,33 kbps|src=derived
+exp=Thông dải: $R=\frac B{1+\alpha}$, $k=1$.
+=|ce-bt05:6|261|BT11.2
+=|ce-bt05:7|261|BT11.3
+=|ce-bt05:8|261|BT11.4
+=|ce-bt05:9|261|BT11.5
+Q|BT11.6|261|11|BER 16-PSK
+Một hệ thống truyền dữ liệu sử dụng điều chế 16-PSK trên kênh AWGN với tỷ lệ $E_b/N_0=12$ [dB]. Hãy tính xấp xỉ xác suất lỗi bit sử dụng biểu thức gần đúng trong chương.
+ans=≈ 7,0·10⁻³|src=derived
+exp=$\frac14\mathrm{erfc}\sqrt{4\sin^2(\pi/16)\cdot15{,}85}$. Bài giảng: tr. 259.

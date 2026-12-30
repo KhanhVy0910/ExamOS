@@ -1,0 +1,518 @@
+@doc cn-bank-c
+Q|s01|32|3|Kiểm soát luồng
+Trong kỹ thuật Cửa sổ trượt (Sliding windows), cửa sổ nhận phản ánh gì?
+A) Lượng dữ liệu mà bên nhận đã báo nhận
+B) Lượng dữ liệu mà bên nhận có thể nhận
+C) Không có đáp án đúng
+D) Lượng dữ liệu mà bên nhận đã nhận
+ans=B|src=marked
+Q|s02|32|4|Địa chỉ IP
+Địa chỉ nào sau đây chỉ được dùng trong mạng LAN?
+A) 11.22.10.1
+B) 172.20.10.1
+C) 202.191.10.1
+D) 192.168.10.1
+E) 10.20.10.1
+ans=B,D,E|src=derived|sel=B,D
+exp=Dải địa chỉ riêng: 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16. Người làm chỉ đánh dấu B, D nhưng 10.20.10.1 cũng thuộc dải riêng.
+Q|s03|32|3|Phát hiện lỗi
+Mã CRC được sử dụng để làm gì?
+A) Biểu diễn dữ liệu thành tín hiệu
+B) Phát hiện lỗi phát sinh do quá trình truyền dữ liệu
+C) Báo hiệu cho bên gửi dữ liệu rằng dữ liệu có lỗi
+D) Bảo mật cho dữ liệu
+ans=B|src=marked
+Q|s04|32|1|Kiến trúc phân tầng
+Trong mô hình TCP/IP, tầng ứng dụng thực hiện những chức năng tầng nào trong mô hình tham chiếu OSI? (Chọn 3 đáp án)
+A) Tầng liên kết dữ liệu (Data-link Layer)
+B) Tầng ứng dụng (Application Layer)
+C) Tầng trình diễn (Presentation Layer)
+D) Tầng liên mạng (Internetwork Layer)
+E) Tầng vật lý (Physical Layer)
+F) Tầng phiên (Session Layer)
+G) Tầng giao vận (Transport Layer)
+ans=B,C,F|src=marked
+Q|s05|32|3|Kiểm soát luồng
+Mục tiêu của chức năng kiểm soát luồng (flow control) thực hiện trên tầng liên kết dữ liệu là gì?
+A) Điều khiển hai nút cùng truyền với tốc độ như nhau
+B) Điều khiển nút gửi không truyền với tốc độ quá nhanh, làm quá tải nút nhận
+C) Điều khiển để tránh xung đột giữa các luồng dữ liệu
+D) Điều khiển hai nút truyền theo thứ tự của giao thức mạng
+ans=B|src=marked
+Q|s06|33|4|Định tuyến
+Có 6 mạng đang kết nối với nhau sử dụng 5 router, hỏi có bao nhiêu bảng định tuyến được sử dụng?
+A) 11
+B) 5
+C) 1
+D) 6
+ans=B|src=marked
+exp=Mỗi router duy trì một bảng định tuyến riêng.
+Q|s07|33|3|Điều khiển truy nhập đường truyền
+Ánh xạ các phương pháp sau về các loại tương ứng: TDMA, FDMA, CSMA, Token Ring.
+ans=TDMA: chia kênh; FDMA: chia kênh; CSMA: truy nhập ngẫu nhiên; Token Ring: thẻ bài (lần lượt)|src=marked
+Q|s08|33|3|Điều khiển truy nhập đường truyền
+Tại sao trong phương pháp điều khiển truy cập đường truyền (media access control) sử dụng thẻ bài (Token Passing) không xảy ra xung đột?
+A) Các nút truy nhập đường truyền trên các khe thời gian được phân bổ
+B) Các nút kiểm tra trạng thái đường truyền trước khi gửi
+C) Các nút truy nhập đường truyền trên các băng tần con được phân bổ
+D) Các nút lần lượt sử dụng đường truyền
+ans=D|src=marked
+note=Phần cuối câu hỏi bị cắt trong ảnh ("không xả…"), được khôi phục theo ngữ cảnh.
+Q|s09|33|3|Chuyển mạch LAN
+Bảng MAC/CAM của một switch có nội dung như sau. Switch thực hiện các xử lý nào khi trên cổng e2 nhận được một khung tin có địa chỉ nguồn là 55-55-55-ee-ee-ee và địa chỉ đích là 11-11-11-aa-aa-aa? (Chọn 2 đáp án)
+
+| Host | Interface |
+|---|---|
+| 11-11-11-aa-aa-aa | e1 |
+| 22-22-22-bb-bb-bb | e2 |
+| 33-33-33-cc-cc-cc | e3 |
+| 44-44-44-dd-dd-dd | e1 |
+A) Hủy khung tin
+B) Gửi khung tin ra cổng e1
+C) Gửi khung tin ra cổng e2
+D) Gửi báo lỗi cho nút nguồn
+E) Gửi khung tin ra tất cả các cổng trừ cổng e2
+F) Thêm địa chỉ 55-55-55-ee-ee-ee vào bảng MAC/CAM với cổng chuyển tiếp là e2
+ans=B,F|src=marked
+Q|s10|34|3|Kiểm soát luồng
+Trong kỹ thuật Cửa sổ trượt (Sliding windows), phía gửi được phép truyền lượng dữ liệu tối đa là bao nhiêu?
+A) Bằng kích thước vùng đệm của bên nhận
+B) Bằng kích thước vùng đệm còn trống của bên nhận
+C) Bằng kích thước cửa sổ phát của bên gửi
+D) Một gói tin
+ans=B|src=marked
+Q|s11|34|5|Tổng quan tầng giao vận
+Hoạt động nào sau đây diễn ra ở tầng giao vận?
+A) Tìm đường đi tốt nhất để truyền dữ liệu
+B) Vận chuyển dữ liệu từ ứng dụng tới ứng dụng
+C) Vận chuyển dữ liệu từ nút mạng tới nút mạng trên liên kết vật lý
+D) Chuyển chuỗi bit cần truyền thành tín hiệu
+E) Chuyển tiếp gói tin sang mạng khác
+ans=B|src=marked
+Q|s12|34|5|TCP
+Trong hoạt động của giao thức TCP, bên nhận KHÔNG thực hiện hoạt động nào?
+A) Đưa các gói tin không đúng thứ tự vào bộ đệm
+B) Kiểm tra lỗi bit trên gói tin
+C) Sửa lỗi bit trên gói tin
+D) Gửi báo nhận
+E) Chuyển dữ liệu tới đúng ứng dụng
+ans=C|src=marked
+Q|s13|34|1|Kiến trúc phân tầng
+Trong kiến trúc phân tầng, tại bên nhận, hoạt động nào sau đây có thể được thực hiện trong xử lý ở mỗi tầng?
+A) Thêm tiêu đề mới và chuyển xuống tầng dưới
+B) Thay thế tiêu đề của gói tin bằng tiêu đề mới và chuyển lên tầng trên
+C) Bóc tách tiêu đề và chuyển phần thân của gói tin lên tầng trên
+D) Phân nhỏ gói tin
+ans=C|src=marked
+Q|s14|34|1|Hình trạng mạng
+Đâu là hình trạng mạng sử dụng một đường truyền dùng chung cho mọi nút?
+A) Hình lưới (Mesh)
+B) Hình trục (Bus)
+C) Hình vòng (Ring)
+D) Hình sao (Star)
+ans=B|src=marked
+Q|s15|35|1|Kiến trúc phân tầng
+Trong mô hình OSI, chức năng để xác định con đường vận chuyển gói tin từ nguồn đến đích qua các nút trung gian được thực hiện ở tầng nào?
+A) Tầng vật lý
+B) Tầng giao vận
+C) Tầng mạng
+D) Tầng liên kết dữ liệu
+E) Tầng ứng dụng
+ans=C|src=marked
+Q|s16|35|1|Kiến trúc phân tầng
+Giả thiết gói tin từ máy A đến máy B phải đi qua 2 router. Gói tin đi qua tầng mạng bao nhiêu lần?
+ans=4|src=marked
+exp=Máy A (1) + 2 router (2) + máy B (1) = 4 lần.
+Q|s17|35|4|Địa chỉ IP
+Cho mạng có địa chỉ 206.73.35.0/28, hỏi địa chỉ quảng bá của mạng đó là địa chỉ nào? (Nhập địa chỉ IP dạng thập phân)
+ans=206.73.35.15|src=marked
+exp=/28 có 4 bit host → 16 địa chỉ, từ .0 đến .15; địa chỉ cuối là quảng bá.
+Q|s18|35|6|DNS
+Phát biểu nào sau đây là đúng về máy chủ tên miền gốc (root server) trong hệ thống DNS? (Chọn 2 đáp án)
+A) Quản lý thông tin các máy chủ tên miền cấp 1 (TLD Server)
+B) Lưu trữ thông tin của toàn bộ tên miền trên Internet
+C) Không trả lời các thông điệp DNS Query truy vấn tên miền
+D) Triển khai ở nhiều vị trí khác nhau trên Internet
+ans=A,D|src=marked
+Q|s19|35|2|Mã hóa đường truyền
+Cho một đường truyền có thể phát được $2^{20}$ xung/s (pulse/s), khi áp dụng phương pháp mã hoá NRZ-L, tốc độ dữ liệu sinh ra là bao nhiêu?
+A) 10 Mbps
+B) 1 Mbps
+C) 0.5 Mbps
+D) 100 Mbps
+ans=B|src=marked
+exp=NRZ-L: mỗi xung biểu diễn 1 bit → $2^{20}$ bit/s ≈ 1 Mbps.
+Q|s20|35|5|Kiểm soát tắc nghẽn TCP
+Hai tiến trình thực hiện truyền tin theo giao thức TCP. Tiến trình gửi đang sử dụng cửa sổ kiểm soát tắc nghẽn (congestion window) là 11.200 byte và ngưỡng kiểm soát tắc nghẽn (ssthreshold) là 14.000 byte. Tiến trình gửi nhận được 3 gói tin ACK giống nhau, trong đó giá trị Receive Window là 65.535. Giả sử các bên đã thỏa thuận 1 MSS = 1.400 byte. Trong lượt tiếp theo, tiến trình gửi có thể gửi tối đa bao nhiêu byte? (Chỉ ghi đáp án số, không kèm đơn vị)
+ans=5600|src=marked
+exp=3 ACK trùng: cwnd giảm còn một nửa = 5600; min(5600, 65535) = 5600.
+Q|s21|36|2|Mã hóa đường truyền
+Các phương pháp mã hoá như Manchester, NRZ-L, AMI Bipolar được sử dụng để làm gì?
+A) Kiểm soát luồng
+B) Kiểm soát lỗi của khi truyền dữ liệu trên đường truyền
+C) Biểu diễn dữ liệu thành tín hiệu
+D) Bảo mật cho dữ liệu
+ans=C|src=marked
+Q|s22|36|4|Định tuyến
+Khi truyền dữ liệu từ máy A đến máy B, giả thiết gói tin đi qua 13 router trong mạng, số cạc mạng gói tin đi qua là bao nhiêu?
+A) 13
+B) 1
+C) 24
+D) 28
+ans=D|src=marked
+exp=Mỗi router có 2 cạc (vào, ra): 13×2 = 26, cộng cạc của A và của B = 28.
+Q|s23|36|4|Định tuyến
+Quá trình định tuyến được thực hiện để làm gì?
+A) Tìm đường đi giữa 2 switch
+B) Tìm đường đi tới router mặc định
+C) Tìm đường đi giữa 2 máy tính trong cùng mạng
+D) Tìm đường đi giữa 2 router
+ans=D|src=marked
+Q|s24|36|4|ICMP
+Nếu có lỗi xảy ra khi chuyển tiếp một gói tin IP, giao thức nào được sử dụng để gửi thông điệp báo lỗi?
+A) DHCP
+B) ARP
+C) OSPF
+D) ICMP
+ans=D|src=marked
+Q|s25|36|6|DNS
+Khi nhận yêu cầu phân giải tên miền hust.edu.vn, máy chủ phân giải tên miền DNS Resolver có một bộ đệm trống và không biết thông tin gì về tên miền này. Thông điệp yêu cầu phân giải tên miền hust.edu.vn được gửi tới máy chủ nào trước tiên?
+A) Máy chủ tên miền cấp 1 của zone .vn
+B) Máy chủ gốc (root server)
+C) Máy chủ tên miền của sub-zone .edu.vn
+D) Máy chủ tên miền của Đại học Bách khoa Hà Nội
+ans=B|src=marked
+note=Mép phải ảnh bị cắt; phần thiếu bổ sung theo cùng câu hỏi trong đề cn-exam-ck20241 (trang 15).
+Q|s26|36|4|Chia mạng con
+Mạng đang sử dụng địa chỉ 172.20.0.0/16 có thể có bao nhiêu mạng con nếu dùng mặt nạ mạng 255.255.255.128? (Nhập số mạng con, ví dụ: 2)
+ans=512|src=marked
+exp=/25 − /16 = 9 bit mạng con → $2^9 = 512$.
+Q|s27|37|4|Phân mảnh IP
+Một gói tin IP với kích thước payload là 4213 byte đi vào mạng có MTU = 1160 byte, biết tiêu đề IP có kích thước 20 byte, hỏi lượng dữ liệu ở mảnh cuối là bao nhiêu? (Nhập số nguyên, không nhập đơn vị, ví dụ: 52)
+ans=805|src=derived
+exp=Dữ liệu mỗi mảnh (trừ mảnh cuối) phải là bội của 8: ⌊1140/8⌋·8 = 1136. Ba mảnh đầu 3×1136 = 3408, mảnh cuối 4213 − 3408 = 805 byte; offset lần lượt 0, 142, 284, 426.
+note=Người làm ghi: dữ liệu 1140/1140/1140/793, offset 143/286/429/572 — không đúng vì 1140 không chia hết cho 8. Mép phải ảnh bị cắt nên đại lượng được hỏi khôi phục theo câu tương tự (s30); nguồn có hai câu cùng số liệu này.
+Q|s28|37|5|Cổng ứng dụng
+Phát biểu nào sau đây là SAI về số hiệu cổng ứng dụng?
+A) Là một số nguyên 16 bit
+B) Các chương trình ứng dụng trên một nút mạng phải đăng ký số hiệu cổng ứng dụng khác nhau
+C) Được sử dụng trong quá trình truyền tin giữa các ứng dụng tại tầng giao vận
+D) Được sử dụng để xác định đường đi khi chuyển tiếp gói tin
+ans=D|src=marked
+Q|s29|37|1|Chuyển mạch
+Đâu là ưu điểm của phương pháp chuyển mạch kênh khi so sánh với chuyển mạch gói? (Chọn 2 đáp án)
+A) Cung cấp chất lượng dịch vụ tốt hơn
+B) Hầu như không có trễ trung gian sau khi kênh truyền được thiết lập
+C) Hiệu quả sử dụng kênh truyền tốt hơn
+D) Giảm chi phí vận hành một hệ thống mạng
+ans=A,B|src=marked
+Q|s30|37|4|Phân mảnh IP
+Một gói tin IP với kích thước payload là 5354 byte đi vào mạng có MTU = 1224 byte, biết tiêu đề IP có kích thước 20 byte, hỏi lượng dữ liệu ở mảnh IP cuối là bao nhiêu? (Nhập số nguyên, không nhập đơn vị, ví dụ: 52)
+ans=554|src=derived
+exp=1224 − 20 = 1204, làm tròn xuống bội của 8 → 1200. Bốn mảnh đầu 4800 byte, mảnh cuối 5354 − 4800 = 554 byte.
+note=Người làm ghi 538 (= 5354 − 4×1204), bỏ qua yêu cầu bội của 8.
+Q|s31|37|5|TCP
+Các gói tin TCP nào sau đây được sử dụng để đóng liên kết? (Chọn 2 đáp án)
+A) SYN
+B) ACK
+C) FIN
+D) SYN/ACK
+ans=B,C|src=marked
+Q|s32|37|4|Địa chỉ IP
+Cho mạng có địa chỉ 222.17.188.0/25, hỏi địa chỉ quảng bá của mạng đó là địa chỉ nào? (Nhập địa chỉ IP dạng thập phân, ví dụ: 192.168.1.0)
+ans=222.17.188.127|src=marked
+Q|s33|38|6|Tổng quan tầng ứng dụng
+Phát biểu nào sau đây là đúng về các chương trình trên tầng ứng dụng? (Chọn 2 đáp án)
+A) Sử dụng socket để truyền dữ liệu
+B) Chỉ cần triển khai trên hệ thống đầu cuối
+C) Phải cài đặt các cơ chế để đảm bảo truyền thông tin cậy
+D) Chọn đường đi tốt nhất để truyền dữ liệu
+ans=A,B|src=marked
+Q|s34|38|3|Chuyển mạch LAN
+Cơ chế tự học của switch được dùng để làm gì?
+A) Giúp chuyển tiếp dữ liệu giữa các mạng
+B) Giúp chuyển tiếp dữ liệu trong một mạng LAN có topo dạng trục
+C) Giúp chuyển tiếp dữ liệu trong một mạng LAN không dây.
+D) Giúp chuyển tiếp dữ liệu trong một mạng LAN có topo dạng điểm-điểm
+ans=D|src=marked
+Q|s35|38|6|HTTP
+Khi không tìm thấy tài nguyên được yêu cầu, máy chủ Web gửi thông điệp HTTP Response với mã trả lời là bao nhiêu?
+ans=404|src=marked
+Q|s36|38|4|Định tuyến
+Phát biểu nào sau đây là đúng về giao thức định tuyến (routing protocol) dạng link-state? (Chọn 2 đáp án)
+A) Các router trao đổi với nhau thông tin khoảng cách đường đi
+B) Các router trao đổi với nhau thông tin về các liên kết (links)
+C) Mỗi router có thể nhận thông tin từ tất cả các router khác
+D) Các router hợp tác với nhau để tính toán đường đi
+ans=B,C|src=marked
+Q|s37|38|4|DHCP
+Thông điệp DHCP nào được server gửi đi ngay khi nhận được yêu cầu xin cấp phát địa chỉ IP mới?
+A) DHCP ACK
+B) DHCP Discover
+C) DHCP Request
+D) DHCP Offer
+ans=D|src=marked
+Q|s38|39|3|Điều khiển truy nhập đường truyền
+What problem does media access control address?
+A) Controlling the order of transmission between two nodes according to the network protocol
+B) Controlling the use of a shared transmission medium when multiple nodes want to transmit data at the same time
+C) Controlling the sender node from transmitting too fast and overloading the receiver node
+D) Controlling data transmission between network nodes connected by switches
+ans=B|src=marked
+Q|s39|39|2|Mã hóa đường truyền
+What are Manchester, NRZ-L, and AMI Bipolar encoding methods used for?
+A) Flow control
+B) Error control during data transmission on the communication channel
+C) Representing data as signals
+D) Securing data
+ans=C|src=marked
+Q|s40|39|5|Cổng ứng dụng
+Which of the following statements about application port numbers is FALSE?
+A) It is used to determine the path when forwarding packets.
+B) It is a 16-bit integer.
+C) Different application programs on a network node must register different application port numbers.
+D) It is used during communication between applications at the transport layer.
+ans=A|src=marked
+Q|s41|39|2|Mã hóa đường truyền
+Given a transmission line capable of transmitting $2^{20}$ pulses/s, what is the data rate generated when using NRZ-L encoding method?
+A) 10 Mbps
+B) 100 Mbps
+C) 1 Mbps
+D) 0.5 Mbps
+ans=C|src=derived
+exp=Bản tiếng Anh của câu s19: NRZ-L dùng 1 xung cho 1 bit → ≈ 1 Mbps.
+Q|s42|39|5|TCP
+Which of the following TCP packets are used to close a connection? (Choose 2 answers)
+A) SYN
+B) ACK
+C) FIN
+D) SYN/ACK
+ans=B,C|src=marked
+Q|s43|39|5|TCP
+In the operation of the TCP protocol, what does the sender do? (Choose 3 answers)
+A) Requests to establish a connection before sending
+B) Waits for acknowledgement
+C) Retransmits data when there are errors
+D) Sends data at the fastest rate.
+ans=A,B,C|src=marked
+Q|s44|40|6|HTTP
+When the requested resource is not found, the web server sends an HTTP Response message with a response code of what?
+ans=404|src=marked
+Q|s45|40|4|Định tuyến
+Phát biểu nào sau đây là đúng về giao thức định tuyến theo vec-tơ khoảng cách? (Chọn 2 đáp án)
+A) Các router trao đổi với nhau thông tin khoảng cách đường đi
+B) Các router trao đổi với nhau thông tin về các liên kết (links)
+C) Các router tính toán đường đi độc lập
+D) Các router chỉ nhận thông tin từ router hàng xóm
+ans=A,D|src=marked
+Q|s46|40|4|Địa chỉ IP
+Given a network with subnet address 199.31.101.0/25, what is the broadcast address of that network? (Enter the IP address in decimal format, for example: 192.168.1.0)
+ans=199.31.101.127|src=marked
+Q|s47|40|3|Điều khiển truy nhập đường truyền
+Loại mạng nào sau đây có thể cần đến cơ chế điều khiển đa truy nhập? (Chọn 2 đáp án)
+A) Mạng LAN không dây sử dụng Access point
+B) Mạng LAN có dây sử dụng switch
+C) Mạng LAN có dây kết nối hình trục
+D) Mạng LAN có dây sử dụng router
+ans=A,C|src=marked
+Q|s48|40|3|Chuyển mạch LAN
+Bảng chuyển tiếp của switch chứa thông tin gì?
+A) Danh sách các địa chỉ IP của các router và các cổng ra
+B) Danh sách các địa chỉ MAC và cổng ra
+C) Danh sách các địa chỉ mạng đích và next hop
+D) Ánh xạ địa chỉ IP công cộng và IP riêng
+ans=B|src=marked
+Q|s49|40|3|Điều khiển truy nhập đường truyền
+What is a characteristic of the CSMA method? (Choose 2 answers)
+A) Nodes use the transmission medium randomly
+B) Listen to the carrier signal on the transmission medium before transmitting
+C) Nodes use the transmission medium simultaneously, each network node using a code to transmit information
+D) There is no correct answer
+ans=A,B|src=marked
+Q|s50|41|5|UDP
+Advantages of UDP compared to TCP are (Choose 2 answers)
+A) Faster transmission speed
+B) Simpler
+C) More reliable
+D) Does not cause congestion on the transmission line
+ans=A,B|src=marked
+Q|s51|41|4|Chia mạng con
+Mạng đang sử dụng địa chỉ 172.31.0.0/16 có thể có bao nhiêu mạng con nếu dùng mặt nạ mạng 255.255.128.0? (Nhập số mạng con, ví dụ: 2)
+ans=2|src=marked
+exp=/17 − /16 = 1 bit → 2 mạng con.
+Q|s52|41|1|Phân loại mạng
+The WIFI network that laptops, mobile phones connect to in a coffee shop belongs to what kind of network?
+A) Wide area network (WAN)
+B) Local area network (LAN)
+C) PAN
+D) Metro area network (MAN)
+ans=B|src=marked
+Q|s53|41|6|DNS
+What is correct statement about Top level domain (TLD) server in the DNS system?
+A) Store all information about the domain belongs to it (example: .vn)
+B) Manage the information about Authoritative servers
+C) Do not answer DNS Query asking for domain name resolution but only response to Root server
+D) Independent, TLD server is not in the DNS hierarchy
+ans=B|src=marked
+Q|s54|41|1|Truyền thông hướng liên kết
+Why the connection-oriented transmission is more reliable than connectionless transmission?
+A) Data cannot be lost
+B) Connection-oriented transmission makes sure that the receiver is not overloaded.
+C) Connection-oriented transmission makes sure that the receiver is ready to receive data
+D) Data follows the same path
+ans=B,C|src=marked
+Q|s55|41|2|Mã hóa đường truyền
+Given a fixed pulse generation speed, how NRZ-L, Manchester, Bipolar AMI encodings provide data speed (bit/s)
+A) The 3 methods result in identical data speeds
+B) Manchester and Bipolar AMI result in higher data speeds than NRZ-L
+C) NRZ-L and Bipolar AMI result in higher data speeds than Manchester
+D) NRZ-L and Manchester result in higher data speeds than Bipolar AMI
+ans=C|src=marked
+exp=Manchester cần 2 xung cho 1 bit nên tốc độ dữ liệu chỉ bằng một nửa.
+Q|s56|41|3|Kiểm soát luồng
+Sliding windows control flows between a transmitter and a receiver by
+A) Do not allow the transmitter to send more data than its buffer size
+B) Do not allow the transmitter to send more data than the receiver's buffer size
+C) Do not allow the transmitter to send data in the same time with the receiver.
+D) Do not allow the transmitter to send more data than the free space of the receiver buffer
+ans=D|src=marked
+Q|s57|42|3|Kiểm soát luồng
+Assume that the window size in the Sliding window mechanism is equivalent N packets. Choose the correct statement about the efficiency of Sliding widow in comparison with Stop-and-wait
+A) Data transmission efficiency of Sliding windows is N times higher
+B) Data transmission efficiency of Sliding windows is N 2 times higher
+C) Data transmission efficiency of the 2 methods are identical.
+D) Data transmission efficiency of Sliding windows is 2N times higher
+ans=A|src=marked
+Q|s58|42|1|Giao thức
+What information is not defined in a network protocol
+A) Procedure to send and receive data
+B) No correct answer
+C) How data packet should be processed by participants
+D) Packet format to be used during the transmission
+ans=B|src=derived|sel=C
+exp=Giao thức quy định khuôn dạng thông điệp, thứ tự gửi/nhận và hành động (cách xử lý) khi gửi/nhận thông điệp, nên cả A, C, D đều được định nghĩa.
+note=Người làm chọn C; độ tin cậy của đáp án suy ra: trung bình.
+Q|s59|42|1|Kiến trúc phân tầng
+In the layering model, when a packet arrives to an intermediate node, how it is processed?
+A) Forward from physical to application later
+B) Forward from application layer to lower layers then physical layer.
+C) Forward from upper layers to physical layer then from physical layer to upper layers
+D) Forward from the physical layer to upper layers and then from the upper layers to the physical layer.
+ans=D|src=marked
+Q|s60|42|3|Phát hiện lỗi
+Sort the error detection codes Parity, Checksum, CRC in decreasing order of their error detection capacity
+A) Parity, Checksum 8 bit, CRC-12
+B) CRC-12, Checksum 8 bit, Parity
+C) CRC-12, Parity, Checksum 8 bit
+D) Checksum 8 bit, CRC-12, Parity
+ans=B|src=marked
+Q|s61|42|4|Định tuyến
+When a router receives a packet whose destination address matches several rows in the routing table, what the router does?
+A) No answer is correct
+B) Router reports error because the destination address matches with more than one rows in routing table
+C) Router forwards the packet to the interface (port) corresponding to the destination network that has the largest mask
+D) Router forwards the packet to the interface (port) with the smallest index
+ans=C|src=marked
+exp=Quy tắc so khớp tiền tố dài nhất (longest prefix match).
+Q|s62|42|6|Mô hình ứng dụng
+What is (are) the characteristic(s) of application using P2P model?
+A) All participant nodes must be online all the time.
+B) Do not need to centrally manage resources
+C) Scale up easily because the participant nodes contribute to provide application services
+D) Having bottleneck point
+ans=B,C|src=marked
+Q|s63|43|4|BGP
+Choose the correct statement(s) about interdomain routing protocol BGP.
+A) BGP routing prioritizes management policies over performance
+B) BGP does not have a mechanism to avoid loops in routing paths
+C) BGP uses path-vector routing instead of link-state or distance-vector routing
+D) BGP selects best paths based on bandwidth metric to achieve the best performance
+ans=A,C|src=marked
+Q|s64|43|5|Kiểm soát tắc nghẽn TCP
+Which statement(s) are FALSE about congestion control mechanism of TCP
+A) Ssthreshold (Slow-start threshold) changes depending on the network bandwidth and it is updated periodically
+B) Ssthreshold is updated when congestion happens
+C) cwnd window reduces to 1 MSS when receiver receives 3 ACKs segment of the same index.
+D) cwnd window reduces to 1 MSS when a timeout occurs for one segment
+E) slow-start period stop when the number of segments to be sent in the cycle meets the slow start threshold
+F) After receiving 3 ACKs with the same index, sender move to slow-start state
+ans=A,C,F|src=marked
+Q|s65|43|1|Tham số đường truyền
+Compare two communication lines whose BERs are $5\cdot10^{-6}$ and $10^{-6}$ respectively, which one is better in terms of quality?
+A) The line with BER $5\cdot10^{-6}$ is better
+B) The line with BER $10^{-6}$ is better
+C) Two lines have similar quality
+D) Impossible to compare
+ans=B|src=marked
+Q|s66|43|1|Hình trạng mạng
+Which statement(s) is/are correct?
+A) In point-to-point topology, all network nodes must connect to a common node
+B) In point-to-point topology, a link connects only two nodes
+C) In point-to-multipoint topology, all nodes must connect to a common bus
+D) In point-to-multipoint topology, all nodes must share a common transmission medium.
+ans=B,D|src=marked
+Q|s67|43|3|Điều khiển truy nhập đường truyền
+Given a network with bus topology, the data transmission between two nodes can be performed by which methods?
+A) CSMA
+B) Using MAC table (forwarding table) and self-learning mechanism of switch
+C) FDMA
+D) Token bus
+ans=A,C,D|src=marked
+Q|s68|44|4|NAT
+Choose the correct answer(s) about NAT Overloading (PAT), a mechanism to convert from internal to public addresses
+A) Each private address is converted STATICALLY to a separate public address
+B) Each private address is converted DYNAMICALLY (change over time) to a separate public address
+C) All local addresses are converted to an UNIQUE public address
+D) Each application in a local network is referred to by a separate port of the public address
+E) All of the above statements are false
+ans=C,D|src=derived|sel=B,D
+exp=PAT ánh xạ nhiều địa chỉ riêng vào cùng một địa chỉ công cộng và phân biệt bằng số hiệu cổng. "Mỗi địa chỉ riêng ứng với một địa chỉ công cộng riêng, thay đổi theo thời gian" là Dynamic NAT.
+note=Người làm chọn B, D.
+Q|s69|44|6|HTTP
+Choose the correct statement(s) about HTTP Cookie?
+A) HTTP Cookie deals with the problem that HTTP does not keep track of the state of the session
+B) HTTP Cookie helps to access to data faster when using HTTP protocol
+C) HTTP Cookie is used for applications that require authentication like email and e-commerce.
+D) HTTP Cookie is used uniquely on web server
+ans=A,C|src=derived|sel=A,C,D
+exp=Cookie do server sinh ra nhưng được trình duyệt phía client lưu và gửi kèm ở các yêu cầu sau, nên không "chỉ dùng trên web server".
+Q|s70|44|3|Kiểm soát lỗi ARQ
+Sending host A and receiving host B use ARQ Go-back-N with window size is 5. A sends packets numbered pk0, pk1, pk2, pk3, pk4 but pk2 gets errors on the transmission line. What is (are) the FALSE statement(s) about ARQ Go-back-N protocol?
+A) Receiver sends acknowledgements ack0, ack1, ack3 and ack4 corresponding to the packets it received successfully
+B) Receiver sends ack0 and (several times) ack1
+C) Sender sends again pk2
+D) Sender sends again packets pk2, pk3, pk4
+ans=A,C|src=derived|sel=A
+exp=Go-back-N báo nhận tích lũy và phát lại từ gói lỗi trở đi (pk2, pk3, pk4). A mô tả Selective Repeat; C (chỉ phát lại pk2) cũng là Selective Repeat.
+note=Người làm chỉ chọn A; nếu hiểu C là "có phát lại pk2" thì C không sai.
+Q|s71|44|4|ICMP
+Choose the correct statement(s) about application traceroute
+A) traceroute is used to measure the propagation latency from the source to the destination through IP networks.
+B) traceroute is used to display the list of intermediate nodes between the source and the destination in IP networks
+C) traceroute uses TCP for communication
+D) traceroute command stops after 3 seconds without reply (error "Time exceeded")
+E) traceroute command works only with domain name
+ans=A,B|src=marked
+Q|s72|44|4|DHCP
+When a DHCP server sends DHCP ACK message(s) to a client?
+A) When the client asks to be assigned an IP address
+B) When the client registers an IP address after receiving an offer from the server
+C) When the client needs to extend the validation of and IP address it has been assigned
+D) When the server confirms that there is no error in data received from the client
+E) All statements are incorrect
+ans=B,C|src=derived|sel=A,B,C
+exp=Yêu cầu cấp mới (DHCP Discover) được trả lời bằng Offer; ACK chỉ được gửi để xác nhận DHCP Request khi đăng ký địa chỉ hoặc gia hạn.
+Q|s73|45|5|UDP
+Why video steaming applications tend to use UDP instead of TCP?
+A) TCP is more complicated so more error-prone
+B) UDP has smaller header than TCP so the transmission efficiency is better
+C) UDP can transmit data with larger bandwidth on the same transmission line
+D) Video streaming application does not need the transmission accuracy 100%
+ans=B,C,D|src=marked
+Q|s74|45|3|Địa chỉ MAC
+In which scope MAC address is used to forward data?
+A) To forward data between network nodes that connect directly to each other
+B) To forward data between network nodes of two LANs
+C) To forward data between network nodes connected to each other through switches
+D) To forward data between network nodes on the Internet
+ans=C|src=marked

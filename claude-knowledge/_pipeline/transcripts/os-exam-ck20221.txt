@@ -1,0 +1,151 @@
+@doc os-exam-ck20221
+Q|deadlock|1,21,32|3|Nhận biết bế tắc
+Hệ thống gồm 5 tiến trình, 3 tài nguyên với số lượng lần lượt là (3, 9, 12). Trạng thái cung cấp tài nguyên và yêu cầu tài nguyên của từng tiến trình cho trong các bảng sau.
+| | ALLOCATION A B C | REQUEST A B C |
+|---|---|---|
+| P1 | 0 0 1 | 0 0 5 |
+| P2 | 1 0 0 | 1 0 0 |
+| P3 | 1 3 5 | 1 3 5 |
+| P4 | 0 6 3 | 3 0 3 |
+| P5 | 0 0 1 | 2 0 1 |
+Hãy chọn câu trả lời đúng.
+A) Hệ thống bế tắc với các tiến trình: P2, P3, P5
+B) Hệ thống không bế tắc
+C) Hệ thống bế tắc với các tiến trình: P1, P3, P4
+D) Hệ thống bế tắc với các tiến trình: P1, P4, P5
+E) Hệ thống bế tắc với các tiến trình: P2, P3, P4
+ans=C|src=derived
+note=Người làm bài chọn khác nhau giữa các ảnh: trang 1 chọn E, trang 32 chọn C.
+Q|repl|1,28|4|Thuật toán đổi trang
+Trong các chiến lược đổi trang, hãy chỉ ra thuật ngữ không nằm cùng nhóm với các thuật ngữ còn lại
+A) OPT
+B) MFU
+C) LRU
+D) FIFO
+E) LFU
+ans=A|src=derived|sel=A
+Q|buddy|2,7,32|4|Phân chương động – Buddy
+Giả thiết hệ thống có bộ nhớ kích thước 256K và được quản lý theo phương pháp phân chương động với thuật toán cung cấp nhớ Buddy allocation. Hãy cho biết tổng phí tổn bộ nhớ gây ra do hiện tượng phân đoạn trong là bao nhiêu sau khi chuỗi yêu cầu bộ nhớ 14, 26K, 9K và 44K được đáp ứng.
+A) 35K
+B) 160k
+C) 120K
+D) 50K
+E) 64K
+ans=A|src=derived|sel=A
+Q|fifo4|3,13,25,26|4|Thuật toán đổi trang
+Giả sử bộ nhớ vật lí có 4 khung trang. Một tiến trình gồm 7 trang logic, khi thực hiện sẽ truy xuất các trang theo thứ tự như sau: 1, 2, 3, 4, 2, 6, 5, 7, 2, 1, 2, 3, 7, 6, 3. Hãy cho biết hệ thống có bao nhiêu lần gặp lỗi trang khi sử dụng thuật toán đổi trang FIFO
+ans=11|src=derived
+exp=Lỗi trang tại 1, 2, 3, 4, 6, 5, 7, 2, 1, 3, 6; không lỗi tại 2 (lần hai), 2 (lần bốn), 7 (lần hai), 3 (lần cuối). Tổng 11 lỗi.
+Q|fcfsdisk|3,9|6|Điều phối truy nhập đĩa
+Giả thiết một đĩa cứng có 30 Cylinder được đánh số từ 0 đến 29. Giả thiết đầu đọc đang ở vị trí số Cylinder số 15 và Cylinder vừa được phục vụ trước đó là Cylinder số 12. Hàng đợi yêu cầu truy nhập đĩa, tồn tại theo thứ tự các yêu cầu truy nhập tới Cylinder 9, 19, 13, 25, 6, 18. Hãy cho biết tổng quãng đường đầu từ phải dịch chuyển theo thuật toán FCFS bắt đầu từ vị trí hiện tại của đầu từ là:
+ans=65|src=derived
+exp=15→9 (6) →19 (10) →13 (6) →25 (12) →6 (19) →18 (12): 6+10+6+12+19+12 = 65.
+Q|shareddir|3,30|5|Thư mục dùng chung
+Phát biểu nào dưới đây là KHÔNG chính xác về tổ chức cây thư mục sử dụng chung?
+A) Khi duyệt hệ thống file, một file có thể bị duyệt nhiều lần.
+B) Thư mục là một file chứa thông tin về các file khác trong hệ thống
+C) Một file có thể là thành phần (là con) của nhiều thư mục khác nhau
+D) Khi xóa một thư mục cần phải xóa toàn bộ nội dung (xóa vật lý) tất cả các file và thư mục con của nó
+E) Giá trị khác
+ans=D|src=derived
+note=Người làm bài chọn C ở trang 3, chọn D ở trang 30.
+Q|readfile|8|5|Thao tác file
+Thao tác cơ bản Đọc file (ReadFile) không thực hiện công việc nào dưới đây?
+A) Cập nhật thuộc tính của file vào bản ghi file
+B) Cập nhật vị trí con trỏ file sau khi đọc dữ liệu
+C) Duyệt thư mục file
+D) Đọc dữ liệu từ thiết bị lưu trữ
+E) Tìm vị trí của File trên thiết bị lưu trữ
+ans=C|src=derived|sel=C
+Q|convenient|8,23|1|Tính chất của hệ điều hành
+"Hệ điều hành cần phải dễ sử dụng và có hệ thống trợ giúp người dùng phong phú" là tính chất nào của một hệ điều hành?
+A) Thuận tiện
+B) Hiệu quả
+C) An toàn
+D) Tổng quát theo thời gian
+E) Tin cậy cao
+ans=A|src=derived|sel=A
+Q|thread|5|2|Luồng
+Hãy chỉ ra phát biểu KHÔNG chính xác về luồng (thread) trong hệ điều hành
+A) Các luồng trong một tiến trình chia sẻ nhau không gian ngăn xếp của tiến trình
+B) Các luồng trong một tiến trình dùng chung không gian địa chỉ dữ liệu và lệnh
+C) Mô hình lập trình đa luồng cho phép tăng tính đáp ứng của hệ thống
+D) Mỗi một tiến trình luôn phải tồn tại ít nhất một luồng thực thi
+E) Trên hệ thống đơn vi xử lý, thực chất các luồng trong một tiến trình thực hiện tuần tự
+ans=A|src=derived|sel=B
+note=Trong ảnh có dấu tay màu xanh ở phương án A.
+Q|bootsig|11|5|FAT – Boot sector
+Chữ ký của Bootsector mở rộng (viết theo hệ Hexa-decimal) là
+A) F7
+B) 29
+C) 92
+D) AA
+E) 55
+ans=B|src=derived|sel=A
+Q|sync|11,29|3|Điều kiện của giải thuật điều độ
+Giải thuật điều độ tiến trình qua chỗ hẹp nào dưới đây không đảm bảo tất cả các điều kiện của một thuật toán điều độ tiến trình qua chỗ hẹp?
+A) Kiểm tra và xác lập
+B) Phương pháp khóa trong
+C) Kỹ thuật đèn báo
+D) Thuật toán Kiểm tra và xác lập mở rộng
+E) Thuật toán Dekker
+ans=A,B|src=derived|sel=A,B
+Q|busywait|16|3|Chờ đợi tích cực
+Giải thuật điều độ nào được cho rằng không gây ra hiện tượng chờ đợi tích cực?
+A) Kiểm tra và xác lập
+B) Thuật toán Kiểm tra và xác lập mở rộng
+C) Phương pháp khóa trong
+D) Kỹ thuật đèn báo
+E) Thuật toán Dekker
+ans=D|src=derived|sel=D
+Q|semab|14,18|3|Đèn báo – giá trị biến
+Cho 2 luồng/tiến trình P1 và P2 như bên dưới thực hiện song song với nhau. Các biến nguyên a và b được khởi tạo bằng 0 (a=b=0) Đèn báo S1 được khởi tạo là 0; Đèn báo S2 được khởi tạo là 5.
+P1: while(1){ P(S2); a = a + 1; V(S1); }
+P2: while(1){ P(S1); b = b + 1; V(S2); }
+Hãy cho biết khi thực hiện, những điều kiện nào dưới đây luôn thỏa mãn (giả thiết không xảy ra tràn số của các biến a và b)
+A) a <= b
+B) b <= a
+C) a <= b+5
+D) a + b <= 5
+E) b <= a + 5
+ans=B,C,E|src=derived|sel=B,C,E
+Q|waitgraph|6,26|3|Đồ thị chờ đợi
+Chọn phát biểu KHÔNG chính xác về đồ thị chờ đợi
+A) Không tồn tại các đỉnh kiểu tài nguyên
+B) Được sử dụng để ngăn ngừa hệ thống rơi vào tình trạng bế tắc
+C) Thu được từ đồ thị cung cấp tài nguyên.
+D) Trên đồ thị có chu trình, hệ thống có bế tắc
+E) Các cung trên đồ thị biểu diễn mỗi quan hệ chờ đợi giữa các tiến trình trong hệ thống
+ans=B,D|src=derived|sel=B,C
+note=Câu chọn nhiều đáp án. Phương án D lấy theo đáp án của câu tương tự os-bank-ontap:121; nếu ngầm hiểu mỗi tài nguyên chỉ có một đơn vị (bài giảng chương 3, trang 276) thì D đúng và chỉ còn B.
+Q|fifo3|27|4|Thuật toán đổi trang
+Một bộ nhớ có 3 khung trang, hỏi có bao nhiêu lần lỗi trang xảy ra với chiến lược thay thế trang FIFO và dãy truy nhập vào các trang nhớ theo thứ tự: 1 2 3 4 1 2 5 1 2 3 4 5
+A) 10
+B) 8
+C) 9
+D) 7
+ans=C|src=derived|sel=C
+~|@os-bank-ontap:002|1,14,20,22|
+~|@os-bank-ontap:039|1,20|
+~|@os-bank-ontap:037|5|
+~|@os-bank-ontap:023|6,24|
+~|@os-bank-ontap:014|3,7|
+~|@os-bank-ontap:003|3,13|
+~|@os-bank-ontap:033|3,13|
+~|@os-bank-ontap:004|9|22
+~|@os-bank-ontap:040|10,16,32|
+~|@os-bank-ontap:043|10,16|20
+~|@os-bank-ontap:015|12,25|
+~|@os-bank-ontap:042|2,12,25|
+~|@os-bank-ontap:005|15|11
+~|@os-bank-ontap:006|15|12
+~|@os-bank-ontap:220|8,23|
+~|@os-bank-ontap:012|17|28
+~|@os-bank-ontap:021|17,28|29
+~|@os-bank-ontap:022|19|
+~|@os-bank-ontap:032|3,29|
+~|@os-bank-ontap:007|21,29,31|
+~|@os-bank-ontap:218|31|5
+~|@os-bank-ontap:020|26,27,32|
+~|@os-bank-ontap:031|2,6,21,24|
+~|@os-bank-ontap:025|2,30|

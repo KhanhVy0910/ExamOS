@@ -1,0 +1,71 @@
+{
+ "doc": "cn-exam-ck20231",
+ "source": "computer-networks/past-exams/mmt-cki-2023.1.docx",
+ "questions": [
+  {
+   "id": "cn-exam-ck20231:tl1",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Định tuyến",
+   "type": "short",
+   "stem": "(20231 – Tự luận câu 1, 1 điểm) Cho mạng như hình vẽ dưới, địa chỉ IP của các nút mạng trong bảng. Các router sử dụng chi phí đường đi là số chặng phải qua.\n| Port | IP Address |\n|---|---|\n| R1-e0 | 11.2.32.10 |\n| R1-e1 | 130.0.0.1 |\n| R1-e2 | 120.0.0.1 |\n| R2-e0 | 12.1.1.10 |\n| R2-e1 | 230.0.0.1 |\n| R2-e2 | 120.0.0.2 |\n| R3-e1 | 14.32.0.10 |\n| R3-e2 | 14.16.0.10 |\n| R3-e3 | 130.0.0.2 |\n| R3-e4 | 230.0.0.2 |\n1. Xây dựng nội dung bảng định tuyến cho R2 để chuyển tiếp gói tin tới các mạng trong hình.\n2. Cho biết R2 xử lý như thế nào khi nhận được các gói tin có địa chỉ đích là 14.40.0.1 và TTL = 10",
+   "options": [],
+   "answer": "1. 11.2.32.0/22 → next hop 120.0.0.1, cổng e2, 1 chặng; 12.1.1.0/24 → nối trực tiếp, cổng e0, 0; 14.32.0.0/11 → 230.0.0.2, cổng e1, 1; 14.16.0.0/12 → 230.0.0.2, cổng e1, 1. (Nếu đề yêu cầu cả mạng giữa các router: 120.0.0.0 nối trực tiếp e2; 230.0.0.0 nối trực tiếp e1; 130.0.0.0 qua 120.0.0.1, e2, 1.) 2. R2 giảm TTL từ 10 xuống 9 rồi chuyển tiếp gói tin qua cổng e1 đến next hop 230.0.0.2 để tới mạng đích 14.32.0.0/11.",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-ck20231",
+     "pages": [
+      1,
+      2
+     ],
+     "no": "tl1"
+    },
+    {
+     "doc": "cn-exam-ck-tuluan",
+     "pages": [
+      2
+     ],
+     "no": "20231 câu 1"
+    }
+   ],
+   "explanation": "14.40.0.1 thuộc 14.32.0.0/11 (14.32.0.0 – 14.63.255.255).",
+   "note": "Mặt nạ của mạng 14.16.0.0 trong ảnh bị sửa tay thành /12. Mặt nạ các mạng nối giữa router không cho trong đề; lời giải nguồn dùng /16 và /8.",
+   "images": [
+    "assets/questions/cn-exam-ck20231_tl1-1.webp"
+   ]
+  },
+  {
+   "id": "cn-exam-ck20231:tl2",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Kiểm soát luồng và lỗi ARQ",
+   "type": "short",
+   "stem": "(20231 – Tự luận câu 2, 1 điểm) Các gói dữ liệu có độ dài N bytes được truyền theo phương thức truyền stop-and-wait qua một kênh truyền có lỗi với tốc độ truyền 4 Kbps, trễ RTT là 20 ms. Bản tin báo nhận có độ dài 1 byte. Để hiệu suất kênh truyền đạt được ít nhất là 50% thì độ dài của gói là bao nhiêu? Quy ước: 1 Kbps = 10^3 bps.",
+   "options": [],
+   "answer": "N ≥ 11 byte",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-ck20231",
+     "pages": [
+      1,
+      2
+     ],
+     "no": "tl2"
+    },
+    {
+     "doc": "cn-exam-ck-tuluan",
+     "pages": [
+      2
+     ],
+     "no": "20231 câu 2"
+    }
+   ],
+   "explanation": "$S=\\frac{T_{data}}{T_{data}+T_{ACK}+RTT}\\ge 0{,}5$ với $T_{data}=8N/4000$, $T_{ACK}=8/4000$ s, RTT = 0,02 s → N ≥ 1 + 10 = 11 byte."
+  }
+ ],
+ "shared_question_refs": []
+}

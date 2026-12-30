@@ -1,0 +1,257 @@
+@doc is-exam-gk20192
+Q|01|1|2|Số học đồng dư
+Hãy dùng thuật toán Euclid mở rộng để tính $18^{-1} \bmod 799$. Hãy mô tả chi tiết từng bước trong quá trình tính toán.
+ans=222|src=derived
+exp=Các phép chia: 799 = 44·18 + 7; 18 = 2·7 + 4; 7 = 1·4 + 3; 4 = 1·3 + 1. Hệ số của 18 theo từng bước: 7 ↔ −44; 4 ↔ 1 − 2·(−44) = 89; 3 ↔ −44 − 89 = −133; 1 ↔ 89 + 133 = 222. Vậy $18^{-1} \equiv 222 \pmod{799}$. Kiểm tra: 18·222 = 3996 = 5·799 + 1.
+Q|02|1|2|Số học đồng dư
+Hãy dùng thuật toán tính luỹ thừa nhanh để tính $976^{3532} \bmod 11413$.
+ans=4603|src=derived
+exp=3532 = 2048 + 1024 + 256 + 128 + 64 + 8 + 4 (nhị phân 110111001100). Bình phương liên tiếp mod 11413: 976^1 = 976; ^2 = 5297; ^4 = 5055; ^8 = 10731; ^16 = 8604; ^32 = 4098; ^64 = 5081; ^128 = 355; ^256 = 482; ^512 = 4064; ^1024 = 1485; ^2048 = 2516. Nhân dồn: 5055 → (·10731) 10629 → (·5081) 11046 → (·355) 6671 → (·482) 8369 → (·1485) 10621 → (·2516) 4603.
+note=Số mũ đọc lại từ ảnh trang gốc; văn bản trích tự động dính thành "9763532".
+Q|03|1|4|Diffie-Hellman
+Xét nhóm $\mathbb{Z}_{23}^*$ với 5 là một phần tử sinh. Hãy tính logarit rời rạc $\mathrm{Dlog}_5(17)$ trong nhóm này; và dùng nó để tính giá trị của hàm Diffie-Hellman $\mathrm{DH}_5(17, 15)$.
+ans=$\mathrm{Dlog}_5(17) = 7$; $\mathrm{DH}_5(17,15) = 11$|src=derived
+exp=Luỹ thừa của 5 mod 23: 5, 2, 10, 4, 20, 8, 17, … nên $5^7 = 17$. $\mathrm{DH}_5(5^a, 5^b) = 5^{ab} = (5^b)^a$ nên $\mathrm{DH}_5(17,15) = 15^7 \bmod 23 = 11$. Sơ đồ Diffie-Hellman: is-lec-b04 trang 19–20.
+Q|04|2|2|Trường hữu hạn (AES)
+Tính đa thức $(x^6 + x^4 + x + 1)/(x^7 + x^6 + x^3 + x^2 + 1)$, trong $GF(2^8)$ với đa thức bất khả quy là $P(x) = x^8 + x^4 + x^3 + x + 1$ (đa thức AES).
+ans=$x^5 + x^4 + x^3 + 1$|src=derived
+exp=Dạng hexa: tử 0x53, mẫu 0xCD. Dùng Euclid mở rộng trên đa thức: nghịch đảo của 0xCD là 0xFC, tức $x^7+x^6+x^5+x^4+x^3+x^2$ (kiểm tra: 0xCD·0xFC = 1 mod P). Nhân: 0x53·0xFC mod P = 0x39 = $x^5 + x^4 + x^3 + 1$.
+Q|05|2|4|Diffie-Hellman trên đường cong elliptic
+Xét đường cong Elliptic $E: y^2 = x^3 + 2x + 2 \bmod 17$ và điểm $P = (13,10)$. Alice và Bob sẽ thiết lập khoá chia sẻ dùng giao thức Diffie-Hellman trên đường cong E. Cụ thể, Alice sẽ thực hiện:
+- Chọn giá trị $a = 4$ và gửi điểm $aP$ cho Bob;
+- Nhận được điểm $bP = (16,13)$ từ Bob.
+Hãy tính khoá chia sẻ $abP$ giữa Alice và Bob.
+ans=$abP = 4 \cdot (16,13) = (9,16)$|src=derived
+exp=Alice tính a·(bP) = 4·(16,13) bằng hai lần nhân đôi. Nhân đôi: $s = (3x^2 + 2)/(2y)$, $x' = s^2 - 2x$, $y' = s(x - x') - y$ (mod 17). 2·(16,13) = (0,11); 2·(0,11) = (9,16). Đối chiếu bảng bội của G = (5,1) (đề gk20222 trang 3): (16,13) = 6G, 4·6G = 24G = 5G = (9,16) vì nhóm có cấp 19.
+Q|06|2|2|Mật mã khóa công khai
+Trong các bài toán dưới đây, ta giả sử N là tích của hai số nguyên tố lớn p và q, và e nguyên tố cùng nhau với φ(N). Nếu bài toán RSA là khó, vậy những bài toán nào dưới đây cũng khó? Hãy giải thích.
+A) Cho trước N, e, và lấy ngẫu nhiên $y \in \mathbb{Z}_N^*$, tìm x sao cho $x^e = y \bmod N$.
+B) Cho trước N và e, tìm x, y sao cho $x^e = y \bmod N$.
+C) Cho trước N và e, tìm x sao cho $x^e = 8 \bmod N$.
+D) Cho trước N, e, và lấy ngẫu nhiên $x \in \mathbb{Z}_N^*$, tìm y sao cho $x^e = y \bmod N$.
+ans=A|src=derived
+note=Phương án trong đề đánh số 1–4. Ý 3 (y = 8 cố định): giả thiết RSA chỉ nói về y ngẫu nhiên nên không suy ra được ý này khó; với e = 3 nó dễ (x = 2). Với e lớn hơn, bài toán được tin là khó nhưng không có chứng minh từ giả thiết RSA.
+Q|07|3|2|Chế độ mật mã khối
+Xét hệ mã khối BkExam chuyên dùng cho thi giữa kỳ. Nó có kích thước khối là 4 bit và độ dài khoá là 64 bit. Mỗi khối được viết như một số hexa, ví dụ 5 ⊕ 9 = c. Hàm mã hoá BkExam với khoá cụ thể K được cho bởi bảng sau:
+| m | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | a | b | c | d | e | f |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| $E_K(m)$ | c | 8 | 2 | 7 | d | 0 | 6 | 1 | a | e | f | 4 | b | 9 | 5 | 3 |
+Biết rằng thông điệp được mã hoá dùng các mode như dưới đây. Hãy giải mã nó.
+(a) ECB mode với bản mã c994f88
+(b) CBC mode với bản mã b144f
+ans=(a) 0ddba11; (b) cafe|src=derived
+exp=(a) ECB: tra ngược bảng từng khối: c→0, 9→d, 9→d, 4→b, f→a, 8→1, 8→1. (b) CBC: khối đầu b là IV, $m_i = D_K(c_i) \oplus c_{i-1}$: D(1) = 7, 7⊕b = c; D(4) = b, b⊕1 = a; D(4) = b, b⊕4 = f; D(f) = a, a⊕4 = e. Bài giảng: is-lec-b02 trang 41–42.
+Q|08|3|3|Mã xác thực thông điệp (MAC)
+Người ta muốn xây dựng hệ MAC $\mathcal{I}$ dùng hai hệ MAC $\mathcal{I}_1 = (S_1, V_1)$ và $\mathcal{I}_2 = (S_2, V_2)$, sao cho tại một thời điểm nào đó một trong hai hệ $\mathcal{I}_1$ hoặc $\mathcal{I}_2$ bị phá (nhưng không phải cả hai cùng bị phá) thì $\mathcal{I}$ vẫn an toàn. Định nghĩa $\mathcal{I} = (S, V)$ trong đó $S((k_1,k_2), m) := (S_1(k_1,m), S_2(k_2,m))$, và V định nghĩa bởi: trên input $((k_1,k_2), m, (t_1,t_2))$, V chấp nhận nếu và chỉ nếu cả $V_1(k_1,m,t_1)$ và $V_2(k_2,m,t_2)$ đều chấp nhận. Hãy chứng minh rằng $\mathcal{I}$ an toàn nếu $\mathcal{I}_1$ an toàn hoặc $\mathcal{I}_2$ an toàn.
+ans=Chứng minh phản chứng bằng quy dẫn: nếu có kẻ tấn công A giả mạo được $\mathcal{I}$ thì dựng được kẻ tấn công phá cả $\mathcal{I}_1$ và $\mathcal{I}_2$.|src=derived
+exp=Giả sử A phá được $\mathcal{I}$ với xác suất ε không nhỏ không đáng kể. Dựng $B_1$ phá $\mathcal{I}_1$: $B_1$ tự sinh $k_2$. Mỗi khi A hỏi tag của m, $B_1$ hỏi thử thách của mình để lấy $t_1 = S_1(k_1,m)$, tự tính $t_2 = S_2(k_2,m)$, trả $(t_1,t_2)$ cho A; A thấy đúng như môi trường thật. Khi A đưa ra $(m^*, (t_1^*,t_2^*))$ hợp lệ với $m^*$ chưa từng hỏi, thì $V_1(k_1,m^*,t_1^*)$ chấp nhận và $m^*$ cũng chưa từng được $B_1$ hỏi, nên $(m^*, t_1^*)$ là giả mạo cho $\mathcal{I}_1$ với xác suất ≥ ε. Dựng $B_2$ đối xứng (tự sinh $k_1$). Vậy $\mathcal{I}$ bị phá thì cả hai hệ đều bị phá; tức là chỉ cần một hệ an toàn thì $\mathcal{I}$ an toàn. (Ở đây xét giả mạo trên thông điệp mới; nếu tính cả tag mới cho thông điệp đã hỏi thì kết luận không còn đúng.) Khái niệm an toàn của MAC: is-lec-b03 trang 14–15.
+note=Ký hiệu tên hệ MAC bị mất khi trích tự động, đã phục hồi theo ngữ cảnh ($\mathcal{I}$, $\mathcal{I}_1$, $\mathcal{I}_2$).
+Q|09|4|2|Mật mã khóa công khai
+Máy chủ email BK Mail mã hoá mọi email gửi tới Bob bằng khoá công khai $pk_{bob}$ của Bob. Khi Bob đi nghỉ mát, Bob ra lệnh BK Mail: với tất cả email được gửi tới Bob, hãy chuyển tiếp cho đồng nghiệp Alice xử lý. Khóa công khai của Alice là $pk_{alice}$. Để làm điều này, BK Mail cần một cách để **dịch** một email được mã hóa theo khoá công khai $pk_{bob}$ thành một email được mã hóa theo khoá công khai $pk_{alice}$ của Alice. Việc này có thể thực hiện dễ dàng nếu BK Mail có $sk_{bob}$, nhưng vấn đề là, sau đó BK Mail có thể đọc tất cả email gửi tới Bob, đây là điều Bob không muốn!
+Xét $\mathbb{G}$ là một nhóm cấp nguyên tố q và $g \in \mathbb{G}$ là một phần tử sinh. Ta xét một biến thể của hệ mật ElGamal trong đó khoá công khai là $pk := u = g^{\alpha} \in \mathbb{G}$ và hàm mã hoá định nghĩa như sau:
+$E(pk, m) = \{\beta \leftarrow \mathbb{Z}_q,\ v = g^{\beta},\ k = H(u^{\beta}),\ c = E_{sym}(k, m),\ \text{output } (v, c)\}$
+với $E_{sym}$ là hệ mã khoá đối xứng với không gian khoá $\mathcal{K}_{sym}$, và H là một hàm băm $H: \mathbb{G} \to \mathcal{K}_{sym}$.
+Giả sử rằng $pk_{bob}$ và $pk_{alice}$ là khoá công khai trong sơ đồ mã hoá trên với khoá bí mật tương ứng là $sk_{bob} = \alpha \in \mathbb{Z}_q$ và $sk_{alice} = \alpha' \in \mathbb{Z}_q$. Để cho phép dịch bản mã từ $pk_{bob}$ cho $pk_{alice}$, Alice và Bob cùng nhau tính $\tau := \alpha/\alpha' \in \mathbb{Z}_q$. Họ gửi τ tới máy chủ BK Mail.
+(a) Hãy giải thích cách mà máy chủ BK Mail dùng τ để dịch bản mã $c \leftarrow E(pk_{bob}, m)$ thành bản mã c′ cho $pk_{alice}$ cho cùng thông điệp m.
+(b) Hãy giải thích cách mà BK Mail dùng τ để dịch bản mã theo hướng ngược lại. Tức là, nếu $c \leftarrow E(pk_{alice}, m)$ thì BK Mail có thể xây dựng bản mã c′ cho $pk_{bob}$ cho cùng thông điệp m.
+(c) Khi Bob quay về sau kỳ nghỉ mát, anh ta phải làm gì để từ nay Alice không còn đọc được email của anh ta nữa?
+ans=(a) Đổi (v, c) thành $(v^{\tau}, c)$. (b) Đổi (v, c) thành $(v^{1/\tau}, c)$. (c) Bob phải sinh cặp khoá mới và công bố khoá công khai mới, thu hồi khoá cũ.|src=derived
+exp=(a) Alice giải mã bằng $k = H(v'^{\alpha'})$. Với $v' = v^{\tau} = g^{\beta\alpha/\alpha'}$ thì $v'^{\alpha'} = g^{\alpha\beta} = u^{\beta}$, đúng khoá đối xứng ban đầu nên c giữ nguyên. (b) Bản mã cho Alice có $k = H(g^{\alpha'\beta})$. Với $v' = v^{1/\tau} = g^{\beta\alpha'/\alpha}$ thì Bob tính $v'^{\alpha} = g^{\alpha'\beta}$, đúng khoá. (1/τ tính mod q.) (c) Yêu cầu BK Mail ngừng dịch chưa đủ: nếu Alice có τ (hoặc thông đồng với máy chủ) thì tính được $\alpha = \tau\alpha'$, tức khoá bí mật của Bob. Vì vậy Bob phải đổi khoá.
+@doc is-exam-gk20212
+Q|01a|2|2|Mật mã cổ điển
+(Làm câu a nếu chữ số hàng chục của MSSV là lẻ, câu b nếu chẵn.) a) Bên cạnh cách phá giải mã Vigenere bằng sử dụng IC vẫn còn cách làm khác. Em hãy trình bày ý tưởng và đưa ra ví dụ cụ thể một cách làm khác.
+ans=Phép thử Kasiski: tìm các cụm ký tự lặp lại trong bản mã, độ dài khoá nhiều khả năng là ước của các khoảng cách giữa chúng.|src=derived
+exp=Ý tưởng: nếu cùng một cụm bản rõ rơi vào cùng vị trí của khoá thì cho cùng một cụm bản mã, khi đó khoảng cách giữa hai lần xuất hiện là bội của độ dài khoá. Các bước: (1) tìm các cụm ≥ 3 ký tự lặp lại; (2) lấy khoảng cách, tính ƯCLN để đoán độ dài khoá d; (3) chia bản mã thành d nhóm theo vị trí mod d, mỗi nhóm là một mã dịch vòng, phá bằng phân tích tần suất. Ví dụ: khoá ABC (d = 3), bản rõ THEXYZTHE → bản mã TIGXZBTIG; cụm TIG lặp với khoảng cách 6, các ước 2, 3, 6 là ứng viên, trong đó có 3 đúng. Mật mã Vigenère: is-lec-b02 trang 9.
+Q|01b|2|2|Mật mã cổ điển
+b) Hãy viết một chương trình con bằng C, Pascal hay một đoạn pseudo-code hoặc vẽ flowchart để tính IC cho một chuỗi ký tự được lưu trong một biến S, sao cho chỉ cần một lần duy nhất duyệt qua chuỗi ký tự.
+ans=double IC(const char *S){ long f[26]={0}, n=0, t=0; for(; *S; S++){ int c=toupper((unsigned char)*S)-'A'; if(c>=0 && c<26){ t+=f[c]; f[c]++; n++; } } return n<2 ? 0 : 2.0*t/(n*(double)(n-1)); }|src=derived
+exp=$IC = \dfrac{\sum_i f_i(f_i-1)}{n(n-1)}$. Khi gặp ký tự c lần thứ $f_c+1$, số cặp trùng tăng thêm $f_c$; do đó cộng dồn t += f[c] trước khi tăng f[c], cuối vòng lặp t = Σ f(f−1)/2. Chỉ duyệt chuỗi một lần, không cần biết trước độ dài.
+Q|02a|2|2|Mật mã khóa công khai
+(Làm câu a nếu chữ số hàng đơn vị ĐV của MSSV là lẻ, câu b nếu chẵn.) a) Alice tạo ra một hệ RSA có e=111. Cô "trót" lộ ra với Eve là đã chọn p và q nằm trong khoảng (ĐV%4+2)*10 và (ĐV%4+4)*10. Hãy phân tích khả năng Eve có thể đoán ra được d? Xác suất đoán thành công là bao nhiêu?
+ans=Eve đoán được chắc chắn (xác suất 1). ĐV ∈ {1,5,9}: p, q = 41, 47, d = 431. ĐV ∈ {3,7}: p, q = 53, 59, d = 951.|src=derived
+exp=Điều kiện gcd(e, φ(n)) = 1 với e = 111 = 3·37 loại mọi số nguyên tố p mà p−1 chia hết cho 3 hoặc 37. ĐV lẻ nên ĐV%4 = 1 hoặc 3. Khoảng (30, 50): các số nguyên tố 31, 37, 41, 43, 47; loại 31, 37, 43 (p−1 chia hết cho 3) → chỉ còn 41 và 47, φ = 40·46 = 1840, d = 111^{-1} mod 1840 = 431. Khoảng (50, 70): 53, 59, 61, 67; loại 61, 67 → 53 và 59, φ = 52·58 = 3016, d = 951. Mỗi trường hợp chỉ có một cặp (p ≠ q) nên xác suất là 1.
+Q|02b|2|2|Số học đồng dư
+b) Để tính toán nghịch đảo modulo, một học sinh đã viết ra giấy nháp bảng tính theo thuật toán GCD mở rộng nhưng hàng thứ hai đã vô tình bị hỏng vì một vài giọt nước rơi làm nhòe; nội dung bảng như dưới đây. Hãy khôi phục lại bảng đầy đủ và nêu hai số được cho trong phép tính nghịch đảo modulo.
+| n1 | n2 | r | q | a1 | b1 | a2 | b2 |
+|---|---|---|---|---|---|---|---|
+| ? | ? | ? | ? | ? | ? | ? | ? |
+| 11 | 4 | 3 | 2 | 0 | 1 | 1 | −3 |
+| 4 | 3 | 1 | 1 | 1 | −3 | −2 | 7 |
+| 2 | 1 | 0 | 3 | −2 | 7 | 3 | −10 |
+ans=Hàng bị nhòe: n1 = 37, n2 = 11, r = 4, q = 3, a1 = 1, b1 = 0, a2 = 0, b2 = 1. Phép tính là 11⁻¹ mod 37 = −10 ≡ 27.|src=derived
+exp=Mỗi hàng: n1 = q·n2 + r; hàng sau có n1' = n2, n2' = r, a1' = a2, a2' = a1 − q·a2 (tương tự b). Từ hàng dưới (n1 = 11, n2 = 4) suy ra n2 = 11, r = 4. Hàng đầu luôn có a1 = 1, b1 = 0, a2 = 0, b2 = 1; vì b2' = 0 − q·1 = −3 nên q = 3, n1 = 3·11 + 4 = 37. Kết thúc: 3·37 − 10·11 = 1 nên 11⁻¹ mod 37 = −10 ≡ 27 (11·27 = 297 = 8·37 + 1).
+note=Ô n1 của hàng cuối trong đề in là 2; theo thuật toán phải là 3 (= n2 của hàng trên, và 3 = 3·1 + 0). Đây là lỗi in của đề, bảng ở trên giữ nguyên bản gốc.
+fig=2:0.55,0.58,1,1
+Q|03|3|3|Xác thực thông điệp
+Một thầy giáo nêu lên một vấn đề chung là cần xây dưng giải pháp xác thực thông tin (thông điệp) trong hầu hết các dich vụ và ứng dụng mạng trong thực tế, tuy nhiên tùy theo từng tình huống thực tế, công cụ mật mã được lựa chọn để xây dựng giải pháp xác thực có thể khác nhau. Thầy yêu cầu sinh viên thử nêu lên những vấn đề ứng dụng cụ thể và công cụ mật mã cho xác thực thông điệp phù hợp. Alice nêu ứng dụng thư điện tử email và Bob nêu một ứng dụng truyền thông đa phương tiện với những giải pháp xác thực sử dụng công cụ mật mã khác nhau. Thầy giáo đồng ý với cả 2 bạn. Em hãy thử suy đoán xem các công cụ mật mã nào được 2 bạn đề xuất cho bài toán ứng dụng tương ứng và phân tích sự hợp lý của mỗi lựa chọn.
+ans=Email: chữ ký số (kết hợp hàm băm). Truyền thông đa phương tiện: MAC/HMAC (hoặc mật mã có xác thực AEAD) với khoá phiên.|src=derived
+exp=Email: hai bên không cùng trực tuyến và thường chưa có khoá chung; một thư gửi được cho nhiều người; cần chống phủ nhận; số thông điệp ít nên chi phí mật mã khoá công khai chấp nhận được. Chữ ký số đáp ứng đủ. Đa phương tiện: luồng nhiều gói nhỏ, yêu cầu thời gian thực; hai bên đang có phiên nên thoả thuận được khoá đối xứng; thường không cần chống phủ nhận. MAC tính nhanh hơn chữ ký nhiều lần và tag ngắn nên hợp lý; cần thêm số thứ tự để chống phát lại. Bài giảng: is-lec-b03 trang 17, 25, 53, 74.
+@doc is-exam-gk20221
+Q|01|1|2|Mật mã khóa công khai
+(6 điểm) Gọi $abcd$ là 4 số cuối cùng trong mã số sinh viên. p là số nguyên tố lớn nhất mà nhỏ hơn $abcd$. q là số nguyên tố lớn nhất mà nhỏ hơn $dcba$ và khác p.
+a) Xây dựng 1 mã RSA với 2 số nguyên tố p, q (2 điểm)
+b) Gọi T là chuỗi số biểu diễn tên (không có dấu) của sinh viên. Trình bày các bước sử dụng mã RSA trong câu a để mã hoá T (2 điểm) (gợi ý: cần chuyển T về chuỗi nhị phân rồi mới tiến hành mã hoá)
+c) Gọi C là đoạn mã sinh ra trong câu b. Hãy trình bày các bước giải mã C. (2 điểm)
+ans=a) n = p·q, φ(n) = (p−1)(q−1); chọn e với gcd(e, φ(n)) = 1; d = e⁻¹ mod φ(n) (Euclid mở rộng). Khoá công khai (n, e), khoá cá nhân (n, d). b) Đổi tên sang mã ASCII 8 bit, ghép thành chuỗi nhị phân; chia thành khối có số bit k = ⌊log₂ n⌋ (đệm khối cuối) để mỗi khối $m_i < n$; $c_i = m_i^e \bmod n$, ghi mỗi $c_i$ bằng k+1 bit. c) Chia C thành khối k+1 bit; $m_i = c_i^d \bmod n$; ghi lại thành khối k bit, ghép, bỏ phần đệm rồi đổi từng 8 bit về ký tự.|src=derived
+exp=Kết quả số tuỳ theo mã số sinh viên. Khối phải nhỏ hơn n thì giải mã mới duy nhất; khối mã có thể dài hơn khối rõ 1 bit vì $c_i$ nằm trong [0, n). Nếu dcba quá nhỏ (abcd tận cùng bằng 0) thì cần chọn lại số để có q. Trong thực tế phải thêm đệm ngẫu nhiên như RSA-OAEP. Bài giảng: is-lec-b02 trang 55–56.
+note=Ký hiệu toán trong bản trích tự động bị hỏng, đã đọc lại từ ảnh trang gốc.
+Q|02|1|3|Chữ ký số
+(3 điểm) Giả sử rằng A và B đều biết khóa công khai của đối phương.
+a) Áp dụng các kiến thức về mật mã công khai và chữ ký số, hãy xây dựng một giao thức trao đổi giữa hai người A và B sao cho giao thức này đảm bảo tính mật, tính toàn vẹn và tính xác thực xác thực của gói tin. (1.5 điểm)
+b) Lập luận giải thích tính mật, tính toàn vẹn và tính xác thực xác thực của giao thức vừa đề xuất (1.5 điểm)
+ans=a) A tính sig = E(kRA, H(ID_A || ID_B || N || M)), sinh khoá phiên kS, gửi E(kUB, kS) || E(kS, ID_A || N || M || sig). B dùng kRB lấy kS, giải mã, kiểm tra ID_B của mình và N chưa dùng, rồi thẩm tra sig bằng kUA. Chiều ngược lại làm tương tự.|src=derived
+exp=b) Tính mật: chỉ B có kRB nên chỉ B lấy được kS và đọc M. Tính toàn vẹn: M đổi thì H(M) đổi, chữ ký không khớp; không có kRA thì không tạo được chữ ký mới. Tính xác thực: chữ ký thẩm tra được bằng kUA nên do A tạo (kèm chống phủ nhận). Đưa ID_B vào phần được ký để B không thể lấy bản tin đã ký chuyển cho người khác; N (nonce hoặc nhãn thời gian) chống phát lại. Bài giảng: is-lec-b02 trang 58; is-lec-b03 trang 70–71, 74.
+Q|03|1|1|Khác
+(1 điểm) Nêu ý kiến của em về môn học này:
+a) Những điều em thấy thú vị/tâm đắc (0.5 điểm)
+b) Những vấn đề mà theo em cần phải cải thiện để giờ học tốt hơn (0.5 điểm)
+note=Câu hỏi lấy ý kiến cá nhân, không có đáp án.
+@doc is-exam-gk20222
+Q|01|1|2|Số học đồng dư
+Hãy dùng thuật toán Euclid mở rộng để tính $19^{-1} \bmod 799$.
+ans=757|src=derived
+exp=799 = 42·19 + 1 nên 1 = 799 − 42·19, suy ra $19^{-1} \equiv -42 \equiv 757 \pmod{799}$. Kiểm tra: 19·757 = 14383 = 18·799 + 1.
+Q|02|1|2|Số học đồng dư
+Hãy dùng thuật toán tính luỹ thừa nhanh để tính $977^{280001} \bmod 11413$ biết rằng $11413 = (101 \times 113)$.
+ans=977|src=derived
+exp=φ(11413) = 100·112 = 11200. 977 không chia hết cho 101 và 113 nên theo định lý Euler $977^{11200} \equiv 1$. Vì 280001 = 25·11200 + 1, kết quả là $977^1 = 977$.
+note=Số mũ đọc lại từ ảnh trang gốc; văn bản trích tự động dính thành "977280001".
+Q|03|1|4|Diffie-Hellman
+Xét nhóm $\mathbb{Z}_{23}^*$ với 5 là một phần tử sinh. Hãy tính logarit rời rạc $\mathrm{Dlog}_5(16)$ trong nhóm này; và dùng nó để tính giá trị của hàm Diffie-Hellman $\mathrm{DH}_5(16, 15)$.
+Nhắc lại: Hàm Diffie-Hellman định nghĩa bởi $\mathrm{DH}_g(g^a, g^b) = g^{ab}$.
+ans=$\mathrm{Dlog}_5(16) = 8$; $\mathrm{DH}_5(16,15) = 4$|src=derived
+exp=Luỹ thừa của 5 mod 23: 5, 2, 10, 4, 20, 8, 17, 16 nên $5^8 = 16$. $\mathrm{DH}_5(16,15) = 15^8 \bmod 23 = 4$. Kiểm tra: 15 = 5^17, 8·17 = 136 ≡ 4 (mod 22), 5^4 = 4. Bài giảng: is-lec-b04 trang 19–20.
+Q|04|2|2|Nhóm cyclic
+Những phần tử nào dưới đây là phần tử sinh của $\mathbb{Z}_{17}^*$?
+A) 2, ⟨2⟩ = {1,2,4,8,16,15,13,9,1,2,4,8,16,15,13,9}
+B) 3, ⟨3⟩ = {1,3,9,10,13,5,15,11,16,14,8,7,4,12,2,6}
+C) 5, ⟨5⟩ = {1,5,8,6,13,14,2,10,16,12,9,11,4,3,15,7}
+D) 7, ⟨7⟩ = {1,7,15,3,4,11,9,12,16,10,2,14,13,6,8,5}
+E) 6, ⟨6⟩ = {1,6,2,12,4,7,8,14,16,11,15,5,13,10,9,3}
+ans=B,C,D,E|src=derived
+Q|05|2|2|Số học đồng dư
+Nhóm $\mathbb{Z}_{170}^*$ có bao nhiêu phần tử? Hãy giải thích ngắn gọn cách tính.
+ans=64|src=derived
+exp=$|\mathbb{Z}_{170}^*| = \varphi(170)$, 170 = 2·5·17 nên φ = 1·4·16 = 64.
+Q|06|2|2|Logarit rời rạc
+Hãy tính logarit rời rạc của 5 cơ sở 2 trong $\mathbb{Z}_{13}^*$.
+ans=9|src=derived
+exp=Luỹ thừa của 2 mod 13: 2, 4, 8, 3, 6, 12, 11, 9, 5 nên $2^9 = 512 \equiv 5$.
+Q|07|2|2|Logarit rời rạc
+Xét G là một nhóm cyclic cấp q và g là một phần tử sinh. Giả sử rằng bài toán logarit rời rạc là khó trong G. Những bài toán nào dưới đây cũng là khó trong G?
+A) Lấy ngẫu nhiên $y \in G$, tìm x sao cho $g^x = y$
+B) Lấy ngẫu nhiên hai giá trị $x \in \mathbb{Z}_q$ và $y \in G$, tính $y^x \cdot g$
+C) Lấy ngẫu nhiên $x \in \mathbb{Z}_q$, tìm y sao cho $g^x = y$
+D) Tìm x và y sao cho $g^x = y$.
+ans=A|src=derived
+Q|08|2|2|Trường hữu hạn (AES)
+Tính đa thức $(x^7 + x^4 + x + 1)/(x^7 + x^6 + x^3 + x^2 + 1)$, trong $GF(2^8)$ với đa thức bất khả quy là $P(x) = x^8 + x^4 + x^3 + x + 1$ (đa thức AES).
+ans=$x^7 + x^5 + x^4 + x^3$|src=derived
+exp=Dạng hexa: tử 0x93, mẫu 0xCD. Nghịch đảo của 0xCD là 0xFC ($x^7+x^6+x^5+x^4+x^3+x^2$). Nhân: 0x93·0xFC mod P = 0xB8 = $x^7 + x^5 + x^4 + x^3$.
+Q|09|3|2|Đường cong elliptic
+Xét đường cong Elliptic $E: y^2 = x^3 + 2x + 2 \bmod 17$. Để tiện cho việc tính toán, các điểm là bội của phần tử sinh (5,1) được liệt kê trong Bảng dưới đây.
+| k | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| k·G | (5,1) | (6,3) | (10,6) | (3,1) | (9,16) | (16,13) | (0,6) | (13,7) | (7,6) | (7,11) |
+
+| k | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 |
+|---|---|---|---|---|---|---|---|---|---|
+| k·G | (13,10) | (0,11) | (16,4) | (9,1) | (3,16) | (10,11) | (6,14) | (5,16) | O |
+Xét điểm P = (13,10). Hãy tính điểm $Q = 78 \cdot P$.
+ans=Q = (10,6)|src=derived
+exp=Từ bảng, P = 11·G và nhóm có cấp 19. 78 mod 19 = 2 nên Q = 2P = 22G = 3G = (10,6).
+Q|10|3|4|Diffie-Hellman trên đường cong elliptic
+Xét đường cong Elliptic $E: y^2 = x^3 + 2x + 2 \bmod 17$ và điểm P = (13,10). Alice và Bob sẽ thiết lập khoá chia sẻ dùng giao thức Diffie-Hellman trên đường cong E. Cụ thể, Alice sẽ thực hiện:
+- Chọn giá trị a = 4 và gửi điểm aP cho Bob;
+- Nhận được điểm bP = (10,11) từ Bob.
+Hãy tính khoá chia sẻ abP giữa Alice và Bob.
+ans=abP = (0,6)|src=derived
+exp=Dùng bảng bội của câu 9: bP = (10,11) = 16G. abP = 4·16G = 64G = 7G = (0,6) (64 mod 19 = 7).
+=|is-exam-gk20192:06|3|11
+Q|12|4|2|Mật mã one-time-pad
+Giả sử bạn biết mã hóa của thông điệp "gui duc 100d" dùng one time pad encryption là 6c73d5240a948c86981bc294 (bản rõ ở dạng mã ASCII 8-bit và bản mã được viết ở dạng hexa). Bản mã của thông điệp "gui duc 321d" với cùng khóa OTP là gì?
+Chú ý: bạn chỉ điền mã ASCII 8-bit của bản mã ở dạng hexa.
+ans=6c73d5240a948c869a19c394|src=derived
+exp=Cùng khoá nên $c_2 = c_1 \oplus m_1 \oplus m_2$. Hai thông điệp chỉ khác ở byte 9–11: '1'⊕'3' = 02, '0'⊕'2' = 02, '0'⊕'1' = 01. Do đó 98→9a, 1b→19, c2→c3, các byte khác giữ nguyên. Bài giảng: is-lec-b02 trang 35.
+Q|13|4|2|Chế độ mật mã khối
+Xét hệ mã khối BkExam chuyên dùng cho thi giữa kỳ. BkExam sử dụng các chữ cái để mã hoá. Hàm mã hoá BkExam với khoá cụ thể K được cho bởi bảng sau:
+| | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| m | A | B | C | D | E | F | G | H | I | J | K | L | M | N | O | P | Q | R | S | T | U | V | W | X | Y | Z |
+| $E_K(m)$ | P | K | X | C | Y | W | R | S | E | J | U | D | G | O | Z | A | T | N | M | V | F | H | L | I | B | Q |
+Do phép toán XOR không định nghĩa trên tập {A,..., Z}, ta thay thế nó với phép cộng theo modun 26 (ví dụ, C ⊕ D = F và Y ⊕ C = A).
+Hãy mã hoá thông điệp: "NMATTT" dùng
+(a) ECB mode;
+(b) CBC mode với IV là chữ X.
+ans=(a) OGPVVV; (b) URNRUO|src=derived
+exp=(a) N→O, M→G, A→P, T→V, T→V, T→V. (b) $c_i = E_K(m_i + c_{i-1})$, $c_0$ = X: N+X = K→U; M+U = G→R; A+R = R→N; T+N = G→R; T+R = K→U; T+U = N→O. Ba chữ T cho ba bản mã khác nhau ở CBC nhưng giống nhau ở ECB. Bài giảng: is-lec-b02 trang 41–42.
+Q|14|4|2|Mật mã khóa công khai
+Xét sơ đồ mã hoá RSA với các tham số p = 31 và q = 37. Khoá công khai là e = 17. Ta cần giải mã bản mã y = 2. Bản rõ x tương ứng với bản mã y = 2 là gì?
+ans=x = 721|src=derived
+exp=n = 1147, φ = 30·36 = 1080. Euclid mở rộng: 1080 = 63·17 + 9; 17 = 9 + 8; 9 = 8 + 1 → d = 17⁻¹ mod 1080 = −127 ≡ 953. x = 2^953 mod 1147, 953 = 512+256+128+32+16+8+1; kết quả 721. Kiểm tra: 721^17 mod 1147 = 2. Bài giảng: is-lec-b02 trang 55.
+Q|15|5|3|Mã xác thực thông điệp (MAC)
+Xét F là một hệ mã khối an toàn với kích thước khối n. Những hệ MAC nào dưới đây là an toàn? Nếu không an toàn hãy chỉ ra một cách tấn công; còn nếu có thì hãy chứng minh.
+(a) Để xác thực thông điệp $m = m_1 \ldots m_\ell$ với $m_i \in \{0,1\}^n$, ta tính tag $t := F_k(m_1) \oplus \cdots \oplus F_k(m_\ell)$.
+(b) Để xác thực thông điệp $m = m_1 \ldots m_\ell$ với $m_i \in \{0,1\}^{n/2}$, ta tính tag $t := F_k(\langle 1 \rangle \| m_1) \oplus \cdots \oplus F_k(\langle \ell \rangle \| m_\ell)$ với $\langle i \rangle$ là biểu diễn dạng n/2-bit của số nguyên i.
+ans=Cả (a) và (b) đều không an toàn.|src=derived
+exp=(a) XOR giao hoán: hỏi tag của $m_1 m_2$ ($m_1 \ne m_2$) được t, tag của $m_2 m_1$ cũng là t. Thậm chí tag của thông điệp x‖x luôn bằng 0 nên giả mạo được mà không cần hỏi. (b) Chỉ số chặn việc đổi chỗ nhưng vẫn tuyến tính: hỏi $t_1$ = tag(a‖b), $t_2$ = tag(c‖b), $t_3$ = tag(a‖d) với a ≠ c, b ≠ d; khi đó $t_1 \oplus t_2 \oplus t_3 = F_k(\langle1\rangle\|c) \oplus F_k(\langle2\rangle\|d)$ là tag hợp lệ của c‖d chưa từng được hỏi. Khái niệm an toàn của MAC: is-lec-b03 trang 14–15.
+=|is-exam-gk20192:08|5|16
+Q|17|6|3|Hàm băm
+Giả sử H và H′ là các hàm băm kháng xung đột. Những hàm băm H″ nào dưới đây là kháng xung đột. Chú ý: Phép toán ∥ ký hiệu phép ghép xâu.
+A) H″(x) = H(x) ∥ 0…0
+B) H″(x) = H(H′(x))
+C) H″(x) = H(x) ∥ H′(x)
+D) H″(x) = H(x) ⊕ H′(x).
+ans=A,B,C|src=derived
+Q|18|6|3|Chữ ký số
+Cho sơ đồ chữ ký RSA (không kết hợp với hàm băm) với khoá công khai (n = 9797, e = 131), những chữ ký nào dưới đây là hợp lệ?
+A) (m = 123, σ = 6292)
+B) (m = 4333, σ = 4768)
+C) (m = 4333, σ = 1424)
+ans=A,C|src=derived
+Q|19|6|3|Chữ ký số
+Ta xem xét sơ đồ chữ ký ElGamal. Bạn có khoá bí mật của Bob sk = d = (67) và khoá công khai tương ứng pk = (p, g, $g^d$) = (97, 23, 15). Hãy tính chữ ký Elgamal (r, s) cho thông điệp m = 17 và khoá tạm thời $k_E = 31$.
+ans=(r, s) = (87, 20)|src=derived
+exp=$r = g^{k_E} \bmod p = 23^{31} \bmod 97 = 87$. $s = (m - d \cdot r) \cdot k_E^{-1} \bmod (p-1)$: d·r = 67·87 = 5829 ≡ 69 (mod 96); 17 − 69 = −52 ≡ 44; $31^{-1} \bmod 96 = 31$ (31² = 961 ≡ 1); s = 44·31 = 1364 ≡ 20. Kiểm tra: $15^{87} \cdot 87^{20} \equiv 68 \equiv 23^{17} \pmod{97}$.
+Q|20|6|3|Chữ ký số
+Hãy chỉ ra sự khác biệt giữa sơ đồ chữ ký ElGamal và sơ đồ chữ ký DSA.
+ans=DSA là biến thể của ElGamal làm việc trong nhóm con cấp q của $\mathbb{Z}_p^*$ nên chữ ký ngắn hơn nhiều và tính nhanh hơn; công thức tạo và thẩm tra chữ ký cũng khác.|src=derived
+exp=ElGamal: g sinh $\mathbb{Z}_p^*$; $r = g^k \bmod p$; $s = (m - xr)k^{-1} \bmod (p-1)$; thẩm tra $y^r r^s \equiv g^m \pmod p$ (3 phép luỹ thừa); chữ ký dài 2|p| bit. DSA: g có cấp nguyên tố q (|q| nhỏ hơn |p| nhiều, ví dụ 160/256 bit); $r = (g^k \bmod p) \bmod q$; $s = k^{-1}(H(m) + xr) \bmod q$; thẩm tra $v = (g^{u_1}y^{u_2} \bmod p) \bmod q = r$ (2 phép luỹ thừa, số mũ ngắn); chữ ký dài 2|q| bit; quy định sẵn việc dùng hàm băm. Bài giảng về DSS: is-lec-b03 trang 72–73.
+@doc is-exam-gk20231
+Q|1-1|2|2|Mật mã cổ điển
+(Đề 1) Cryptanalysis. A language has an alphabet of only 4 letters with frequencies as follow: $P_a$=40%, $P_b$=20%, $P_c$=10% and $P_d$=30%. Create an encryption function from this alphabet {a,b,c,d} into the set of numbers 0-9 to make this encryption scheme become the hardest to cryptanalyze. Explain your idea.
+ans=Mã thế đồng âm (homophonic): gán số ký hiệu tỉ lệ với tần suất: a → 4 chữ số, b → 2, c → 1, d → 3; mỗi lần mã hoá chọn ngẫu nhiên đều một chữ số trong nhóm. Ví dụ a → {0,3,5,8}, b → {1,6}, c → {4}, d → {2,7,9}.|src=derived
+exp=Mỗi chữ số xuất hiện với xác suất 40%/4 = 20%/2 = 10%/1 = 30%/3 = 10%, phân bố bản mã đều nên phân tích tần suất đơn ký tự không có thông tin. Giải mã vẫn duy nhất vì các nhóm rời nhau. Bảng gán là khoá bí mật và nên gán ngẫu nhiên. Vẫn còn có thể dựa vào tần suất cặp ký tự.
+Q|1-2|2|2|Mật mã khóa công khai
+(Đề 1; Y = X mod 4, X là hai chữ số cuối của mã số sinh viên) RSA cryptosystem. Let k be Y*2+1. You are asked to construct an RSA public key through the following steps
+1) Construct public key for e being the minimum appropriate natural number and n=p*q where p and q are selected from the range (10+k, 20+k)
+2) Find the corresponding private key d (use the extended GCD algorithm for higher grade)
+3) Find the ciphertext of M = 00010001 ⊕ (Y mod 16)
+4) How can you send message M securely as well as authentically.
+ans=Một lựa chọn cho mỗi Y — Y=0: p=13, q=17, n=221, e=5, d=77, M=17, C=153. Y=1: 17, 19, n=323, e=5, d=173, M=16, C=118. Y=2: 17, 19, n=323, e=5, d=173, M=19, C=304. Y=3: 19, 23, n=437, e=5, d=317, M=18, C=417. Ý 4: ký M bằng khoá cá nhân của người gửi rồi mã hoá bằng khoá công khai của người nhận.|src=derived
+exp=Các bước: φ(n) = (p−1)(q−1); e nhỏ nhất > 1 với gcd(e, φ) = 1 (φ = 192, 288, 288, 396 đều chia hết cho 2 và 3 nên e = 5); d = e⁻¹ mod φ; C = M^e mod n. Có thể chọn cặp p, q khác trong khoảng nên kết quả số không duy nhất. Đã kiểm tra C^d mod n = M cho cả bốn trường hợp. Bài giảng: is-lec-b02 trang 55; is-lec-b03 trang 71.
+Q|1-3|3|3|Mã xác thực thông điệp (MAC)
+(Đề 1; Y = X mod 4, X là hai chữ số cuối của mã số sinh viên) MAC code. Assume that H is a cryptographic hash function with output size (Y+2)*16 bits. Assume that Scorpion-i (i=1-9) is a specifically designed line of hardware chips for computing H, where Scorpion-i can create $10^i$ * 1000 hash values a second (e.g. Scorpion-2 can do 100,000 hashes/sec). This product line is the best, fastest and affordable, in the market, priced at $i^{i/2}$ *\$1000 (e.g \$2000 for i=2, \$16000 for i=4).
+The computer host of a bank center is connected to 100 branches which have to constantly report to the host by sending numerous datafiles of 3 specialized formats A, B and C with fixed sizes of 1200, 1500 and 1800 bytes, respectively. The data is sent in packets of size 128 bytes, including a MAC code computed using the Scorpion chips mentioned. The bank host is expected to receive up to (Y+1)*100Gbytes data per hour with at least 50% in C-datafiles. At least how much the bank needs to invest on the Scorpion chips ?
+ans=Y = 0, 1, 2: một chip Scorpion-3, khoảng \$5196. Y = 3: khoảng \$6196 (một Scorpion-3 và một Scorpion-1) trong trường hợp xấu nhất.|src=derived
+exp=MAC dài 2(Y+2) byte nên mỗi gói chứa 128 − 2(Y+2) byte dữ liệu: 124, 122, 120, 118 byte ứng với Y = 0..3. Số gói mỗi tệp A/B/C: 10/13/15 (Y = 0, 1, 2) và 11/13/16 (Y = 3). Trường hợp xấu nhất với ≥ 50% dung lượng là tệp C: Y = 0, 1, 2: nửa C nửa B, (15/1800 + 13/1500)/2 = 0,0085 gói/byte; Y = 3: nửa C nửa A, (16/1800 + 11/1200)/2 ≈ 0,00903 gói/byte. Số gói (= số lần băm) mỗi giây: Y = 0: 10¹¹/3600·0,0085 ≈ 236.000; Y = 1: 472.000; Y = 2: 708.000; Y = 3: ≈ 1.003.000. Giá chip: S1 \$1000 (10⁴/s), S2 \$2000 (10⁵/s), S3 = 3^{1,5}·1000 ≈ \$5196 (10⁶/s). Với Y = 0, ba chip S2 giá \$6000 nên một S3 rẻ hơn.
+note=Lời giải theo giả định: 100 GB là dữ liệu tệp (chưa tính MAC và đệm), mỗi gói một lần băm, 1 GB = 10⁹ byte, phần 50% tính theo dung lượng. Y = 3 rất sát ngưỡng 10⁶ nên kết quả phụ thuộc giả định.
+Q|2-1|5|2|Mật mã cổ điển
+(Đề 2) Cryptanalysis. An affine cipher combines additive and multiplicative ciphers such that $Y = X \cdot Z_1 + Z_2 \bmod n$ where Y, X and $(Z_1, Z_2)$ are the ciphertext, plaintext and the key. If the plaintexts are in a language of an alphabet of size n=30 then how many different possible key are there for this affine cipher?
+ans=240|src=derived
+exp=Để giải mã được, $Z_1$ phải khả nghịch mod 30: φ(30) = 8 giá trị (1, 7, 11, 13, 17, 19, 23, 29). $Z_2$ tuỳ ý: 30 giá trị. Tổng 8·30 = 240 khoá (239 nếu bỏ khoá đồng nhất $Z_1 = 1, Z_2 = 0$).
+Q|2-2|5|2|Mật mã khóa công khai
+(Đề 2; Y = X mod 4, X là hai chữ số cuối của mã số sinh viên) RSA cryptosystem. You are asked to construct an RSA cryptosystem through the following steps. Set e=Y*2+3 then follow these steps below
+1) Select p and q from the range (10, 20) and construct public key (e, n=p*q) accordingly.
+2) Find the corresponding private key d (use the extended GCD algorithm for higher grade)
+3) Find the ciphertext of M = 00010010 ⊕ (N mod 16)
+4) How can you send message M securely as well as authentically.
+ans=Một lựa chọn cho mỗi Y — Y=0: e=3, p=11, q=17, n=187, d=107, M=25, C=104. Y=1: e=5, p=13, q=17, n=221, d=77, M=31, C=148. Y=2: e=7, p=11, q=13, n=143, d=103, M=29, C=94. Y=3: e=9, p=11, q=17, n=187, d=89, M=25, C=59. Ý 4: ký M bằng khoá cá nhân của người gửi rồi mã hoá bằng khoá công khai của người nhận.|src=derived
+exp=Cần gcd(e, (p−1)(q−1)) = 1. Với e = 3 và e = 9 chỉ có cặp (11, 17) thoả; e = 5: (13,17), (13,19), (17,19); e = 7: mọi cặp trong {11, 13, 17, 19}. d = e⁻¹ mod φ(n), C = M^e mod n. Đã kiểm tra C^d mod n = M cho cả bốn trường hợp. Bài giảng: is-lec-b02 trang 55; is-lec-b03 trang 71.
+note=Đề viết "N mod 16"; ở đây hiểu N là n = p·q.
+Q|2-3|6|3|Hàm băm
+(Đề 2; Y = X mod 4, X là hai chữ số cuối của mã số sinh viên) Birthday Attack. Assume that H is a cryptographic hash function with output size (Y+9)*8 bits. Assume that Scorpion-i (i=1-9) is a specifically designed line of hardware chips for computing H, where Scorpion-i can create $10^i$ * 1000 hash values a second (e.g. Scorpion-2 can do 100,000 hashes/sec). This product line is the best, fastest and affordable, in the market, priced at $i^{i/2}$ *\$1000 (e.g \$2000 for i=2, \$16000 for i=4).
+Mallory wants to cheat Alice for digitally signing an important document that bears some conditions unfavorable to Alice. Having just learned that Alice uses H for producing her digital signature Mallory has only 24 hours to prepare for the cheating. Mallory already created MultiplyText, a software that can create a million of digitally different documents per second from the same document A given as input, all of which still contains exactly the same content as in A. Given such condition, how much money Mallory need to spend in order to cheat Alice with probability of success 75% (by faking another document that contains Alice favorable conditions and making her to sign on it instead)? Explain carefully by analyzing the probability of Mallory success.
+ans=Y = 0: 2 chip Scorpion-3, khoảng \$10.392. Y = 1: 3 chip Scorpion-4, \$48.000. Y = 2: 1 chip Scorpion-6, \$216.000. Y = 3: 1 chip Scorpion-7, khoảng \$907.493.|src=derived
+exp=Mallory tạo n biến thể của văn bản có lợi và n biến thể của văn bản bất lợi, tìm một cặp (một bên mỗi loại) có cùng giá trị băm m bit. Xác suất thành công $P \approx 1 - e^{-n^2/2^m}$. P = 0,75 → $n = \sqrt{2^m \ln 4} \approx 1{,}177 \cdot 2^{m/2}$, tổng số lần băm 2n trong 86.400 giây. Y = 0 (m = 72): n ≈ 8,09·10¹⁰, tốc độ 1,87·10⁶/s. Y = 1 (m = 80): 1,295·10¹², 2,997·10⁷/s. Y = 2 (m = 88): 2,07·10¹³, 4,8·10⁸/s. Y = 3 (m = 96): 3,31·10¹⁴, 7,7·10⁹/s. Chọn tổ hợp chip rẻ nhất đạt tốc độ đó. Bài giảng: is-lec-b03 trang 57–59.
+note=Giả định chạy được nhiều bản MultiplyText song song (một bản chỉ tạo 10⁶ văn bản/giây, tức 8,64·10¹⁰ trong 24 giờ, chưa đủ ngay cả với Y = 0) và chỉ tính tiền chip băm.

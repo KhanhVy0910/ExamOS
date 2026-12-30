@@ -1,0 +1,2025 @@
+{
+ "doc": "os-exam-gk-tanh",
+ "source": "operating-systems/past-exams/OS - giữa kì thầy Tuấn Anh.pdf",
+ "questions": [
+  {
+   "id": "os-exam-gk-tanh:001",
+   "subject": "operating-systems",
+   "chapter": 6,
+   "topic": "Quản lý vào ra và thiết bị",
+   "type": "single",
+   "stem": "Phòng đệm vòng tròn thường ứng dụng trong:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hệ chuyên gia"
+    },
+    {
+     "key": "B",
+     "text": "Chương trình hỗ trợ đọc ghi dữ liệu"
+    },
+    {
+     "key": "C",
+     "text": "Hệ quản trị cơ sở dữ liệu"
+    },
+    {
+     "key": "D",
+     "text": "Chương trình dịch"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      1
+     ],
+     "no": 1
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:002",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Cấu trúc chương trình và địa chỉ",
+   "type": "single",
+   "stem": "Đặc điểm nào không phải là của cấu trúc chương trình tuyến tính:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lưu động cao"
+    },
+    {
+     "key": "B",
+     "text": "Tiết kiệm bộ nhớ khi thực hiện"
+    },
+    {
+     "key": "C",
+     "text": "Thời gian thực hiện tối thiểu"
+    },
+    {
+     "key": "D",
+     "text": "Không dùng chung module"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      1
+     ],
+     "no": 2
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:003",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Điều phối CPU",
+   "type": "single",
+   "stem": "Đâu là đặc điểm của thuật giải RR (Round Robin):",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thời gian chờ đợi trung bình"
+    },
+    {
+     "key": "B",
+     "text": "Không cần tham số lượng tử thời gian"
+    },
+    {
+     "key": "C",
+     "text": "Mọi tiến trình đều kết thúc được."
+    },
+    {
+     "key": "D",
+     "text": "Non-preemptive (độc quyền)"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      1
+     ],
+     "no": 3
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:004",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Cấu trúc chương trình và địa chỉ",
+   "type": "single",
+   "stem": "Trong cấu trúc Overlay, chương trình được tổ chức các lớp như sau: Lớp 0: 80K Lớp 1: 40K, 60K, 100K Lớp 2: 50K, 70K, 80K Lớp 3: 60K, 70K Lớp 4: 90K, 10K, 20K, 40K Kích thước bộ nhớ yêu cầu để tổ chức cấu trúc chương trình này là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "380K"
+    },
+    {
+     "key": "B",
+     "text": "330K"
+    },
+    {
+     "key": "C",
+     "text": "610K"
+    },
+    {
+     "key": "D",
+     "text": "420K"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      1
+     ],
+     "no": 4
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:005",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Khái niệm tiến trình",
+   "type": "single",
+   "stem": "Tiến trình (process) là gì:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chương trình đang thực hiện"
+    },
+    {
+     "key": "B",
+     "text": "Chương trình lưu trong đĩa"
+    },
+    {
+     "key": "C",
+     "text": "Chương trình"
+    },
+    {
+     "key": "D",
+     "text": "Cả 3 đều sai"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      1
+     ],
+     "no": 5
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:006",
+   "subject": "operating-systems",
+   "chapter": 6,
+   "topic": "Quản lý vào ra và thiết bị",
+   "type": "single",
+   "stem": "Trong quản lí thiết bị ngoại vi, các máy tính thế hệ thứ ba trởđi làm việc theo nguyên tắc phân cấp nào:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Processor - Thiết bịđiều khiển - Thiết bị ngoại vi."
+    },
+    {
+     "key": "B",
+     "text": "Thiết bịđiều khiển - Thiết bị ngoại vi - Processor."
+    },
+    {
+     "key": "C",
+     "text": "Processor - Thiết bị ngoại vi - Thiết bịđiều khiển."
+    },
+    {
+     "key": "D",
+     "text": "Không đáp án nào đúng."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      1
+     ],
+     "no": 6
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:007",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Điều phối CPU",
+   "type": "single",
+   "stem": "Cho bảng thông tin của các tiến trình Tiến trình Thời điểm xuất hiện Thời gian thực hiện p0 0 7 p1 2 5 p2 5 6 Thời gian chờ đợi trung bình theo giải thuật Round Robin với thời gian lượng tử là 3 :",
+   "options": [
+    {
+     "key": "A",
+     "text": "7"
+    },
+    {
+     "key": "B",
+     "text": "7.33"
+    },
+    {
+     "key": "C",
+     "text": "6.66"
+    },
+    {
+     "key": "D",
+     "text": "7.66"
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      1
+     ],
+     "no": 7
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:008",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "File và thư mục",
+   "type": "single",
+   "stem": "Giả thiết kích thước một khối nhớ (block) là 1024 bytes. Các khối nhớ được đánh địa chỉ sử dụng con trỏ 32bit. Để phân phối vùng nhớ cho file, mỗi file sử dụng 12 con trỏ trực tiếp (direct pointers), một con trỏ gián tiếp bậc 1 (singly-indirect pointer), 1 con trỏ gián tiếp bậc 2 (doubly_indirect pointer).",
+   "options": [
+    {
+     "key": "A",
+     "text": "1036MB"
+    },
+    {
+     "key": "B",
+     "text": "2048MB"
+    },
+    {
+     "key": "C",
+     "text": "1048MB"
+    },
+    {
+     "key": "D",
+     "text": "1024MB"
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      1
+     ],
+     "no": 8
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:009",
+   "subject": "operating-systems",
+   "chapter": 6,
+   "topic": "Quản lý vào ra và thiết bị",
+   "type": "single",
+   "stem": "Tài nguyên của hệ thống bao gồm:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bộ nhớ, bộ xử lí và các thiết bị vào ra"
+    },
+    {
+     "key": "B",
+     "text": "Bộ nhớ, bộ xử lí, hệđiều hành, các thiết bị vào ra"
+    },
+    {
+     "key": "C",
+     "text": "Bộ nhớ, bộ xử lí, chương trình điều khiển thiết bị"
+    },
+    {
+     "key": "D",
+     "text": "Bộ nhớ, bộ xử lí, bộ nhớ ngoài, máy in"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      1
+     ],
+     "no": 9
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:010",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Đĩa từ",
+   "type": "single",
+   "stem": "Kích thước một sector thường là bao nhiêu:",
+   "options": [
+    {
+     "key": "A",
+     "text": "4KB"
+    },
+    {
+     "key": "B",
+     "text": "256B"
+    },
+    {
+     "key": "C",
+     "text": "128B"
+    },
+    {
+     "key": "D",
+     "text": "512B"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      1
+     ],
+     "no": 10
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:011",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "File và thư mục",
+   "type": "single",
+   "stem": "Thành phần nào không phải là thành phần của hệđiều hành:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chương trình quản lí truy nhập file."
+    },
+    {
+     "key": "B",
+     "text": "Chương trình lập lịch cho tiến trình."
+    },
+    {
+     "key": "C",
+     "text": "Chương trình quản lí bộ nhớ tự do."
+    },
+    {
+     "key": "D",
+     "text": "Chương trình điều khiển thiết bị."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      1
+     ],
+     "no": 11
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:012",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Phân trang và phân đoạn",
+   "type": "single",
+   "stem": "Bảng quản lí trang được mô tả như sau: Trang | Khung trang 0 4 1 6 2 7 3 6 Địa chỉ của dữ liệu trong chương trình là 6456. Địa chỉ vật lý của dữ liệu là (biết kích thước trang là 4KB):",
+   "options": [
+    {
+     "key": "A",
+     "text": "26936"
+    },
+    {
+     "key": "B",
+     "text": "30936"
+    },
+    {
+     "key": "C",
+     "text": "936"
+    },
+    {
+     "key": "D",
+     "text": "56936"
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      1
+     ],
+     "no": 12
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:013",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Đĩa từ",
+   "type": "single",
+   "stem": "Trong cấu trúc phần tử của bảng phân vùng, khi đánh địa chỉ vật lí đầu, cần sử dụng bao nhiêu bit để đánh sốhiệu sector/cylinder:",
+   "options": [
+    {
+     "key": "A",
+     "text": "10bit/6bit"
+    },
+    {
+     "key": "B",
+     "text": "4bit/12bit"
+    },
+    {
+     "key": "C",
+     "text": "6bit/10bit"
+    },
+    {
+     "key": "D",
+     "text": "8bit/8bit"
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      1
+     ],
+     "no": 13
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:014",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Phân vùng bộ nhớ",
+   "type": "single",
+   "stem": "Trong kĩ thuật quản lí phân chương (vùng) động, các vùng nhớ sau còn trống có kích thước như sau: 100k, 250k, 260k, 300k, 200k, 220k. Vùng nhớ nào sẽ được chọn để nạp chương trình có kích thước 210k theo giải thuật Worst Fit:",
+   "options": [
+    {
+     "key": "A",
+     "text": "260K"
+    },
+    {
+     "key": "B",
+     "text": "300K"
+    },
+    {
+     "key": "C",
+     "text": "270K"
+    },
+    {
+     "key": "D",
+     "text": "220K"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      1
+     ],
+     "no": 14
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:015",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Cấu trúc hệ điều hành",
+   "type": "single",
+   "stem": "Hệđiều hành là gì:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Là một hệ thống mô hình hoá, mô phỏng hoạt động của máy tính, của người sử dụng và của lập trình viên, hoạt động trong chế độ thoại nhằm tạo môi trường khai thác thuận lợi hệ thống máy tính và quản lí tối ưu tài nguyên."
+    },
+    {
+     "key": "B",
+     "text": "Là một chương trình đóng vai trò như một giao diện giữa người sử dụng và phần cứng máy tính, điều khiển việc thực hiện của tất cả các loại chương trình."
+    },
+    {
+     "key": "C",
+     "text": "Là hệ thống chương trình với các chức năng giám sát, điều khiển việc thực hiện của các chương trình, quản lí và phân chia tài nguyên sao cho việc khai thác chức năng hệ thống hiệu quả và thuận lợi."
+    },
+    {
+     "key": "D",
+     "text": "Cả ba đáp án."
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      1,
+      2
+     ],
+     "no": 15
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:016",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Phân trang và phân đoạn",
+   "type": "single",
+   "stem": "Xét không gian địa chỉ logic 32 trang (pages), kích thước trang là 1KB, ánh xạ sang bộ nhớ vật lí 16 khung trang (frames). Hỏi có bao nhiêu bit trong địa chỉ vật lý:",
+   "options": [
+    {
+     "key": "A",
+     "text": "16 bit"
+    },
+    {
+     "key": "B",
+     "text": "13 bit"
+    },
+    {
+     "key": "C",
+     "text": "14 bit"
+    },
+    {
+     "key": "D",
+     "text": "15 bit"
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      2
+     ],
+     "no": 16
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:017",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Phân trang và phân đoạn",
+   "type": "single",
+   "stem": "Xét không gian địa chỉ logic 32 trang (pages), kích thước trang là 1KB, ánh xạ sang bộ nhớ vật lí 16 khung trang (frames). Hỏi có bao nhiêu bit trong địa chỉ logic:",
+   "options": [
+    {
+     "key": "A",
+     "text": "13 bit"
+    },
+    {
+     "key": "B",
+     "text": "15 bit"
+    },
+    {
+     "key": "C",
+     "text": "14 bit"
+    },
+    {
+     "key": "D",
+     "text": "16 bit"
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      2
+     ],
+     "no": 17
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:018",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Luồng",
+   "type": "single",
+   "stem": "Câu nào sau đây là không chính xác",
+   "options": [
+    {
+     "key": "A",
+     "text": "Khi thực hiện, hàm main là một luồng của tiến trình"
+    },
+    {
+     "key": "B",
+     "text": "Tiến trình phải có ít nhất một luồng"
+    },
+    {
+     "key": "C",
+     "text": "Các luồng có thể chia sẻ vùng ngăn xếp với nhau"
+    },
+    {
+     "key": "D",
+     "text": "Thời gian chuyển CPU giữa các luồng nhanh hơn giữa các tiến trình"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      2
+     ],
+     "no": 18
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:019",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Cấu trúc hệ điều hành",
+   "type": "single",
+   "stem": "Lời gọi hệ thống (system calls) là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cả ba đáp án."
+    },
+    {
+     "key": "B",
+     "text": "Là môi trường giao tiếp giữa phần cứng và hệđiều hành."
+    },
+    {
+     "key": "C",
+     "text": "Là môi trường giao tiếp giữa chương trình của người sử dụng và hệđiều hành."
+    },
+    {
+     "key": "D",
+     "text": "Là môi trường giao tiếp giữa chương trình và phần cứng."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      2
+     ],
+     "no": 19
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:020",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Luồng",
+   "type": "single",
+   "stem": "Luồng hay Tuyến (thread) là gì:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thành phần của tiến trình xử lí mã code của tiến trình."
+    },
+    {
+     "key": "B",
+     "text": "Cả 3 đáp án đều đúng."
+    },
+    {
+     "key": "C",
+     "text": "Đơn vị chương trình của tiến trình bao gồm mã code."
+    },
+    {
+     "key": "D",
+     "text": "Đơn vị xử lí cơ bản của hệ thống, bao gồm mã code, con trỏ lệnh, tập các thanh ghi và stack."
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      2
+     ],
+     "no": 20
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:021",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Điều phối CPU",
+   "type": "single",
+   "stem": "Đâu không phải là đặc điểm của thuật giải FCFS (First Come - First Serve):",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thời gian chờ trung bình nhỏ"
+    },
+    {
+     "key": "B",
+     "text": "Mọi tiến trình đều kết thúc được"
+    },
+    {
+     "key": "C",
+     "text": "Không cần bổ sung thêm thông tin phụ"
+    },
+    {
+     "key": "D",
+     "text": "Đơn giản"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      2
+     ],
+     "no": 21
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:022",
+   "subject": "operating-systems",
+   "chapter": 6,
+   "topic": "Quản lý vào ra và thiết bị",
+   "type": "single",
+   "stem": "Đâu không phải là vai trò của SPOOL:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tăng hiệu suất hệ thống"
+    },
+    {
+     "key": "B",
+     "text": "Giải phóng hệ thống khỏi sự ràng buộc về số lượng thiết bị."
+    },
+    {
+     "key": "C",
+     "text": "Cho phép khai thác tối ưu thiết bị ngoại vi"
+    },
+    {
+     "key": "D",
+     "text": "Tạo ra kĩ thuật lập trình mới, cho phép giảm số lần duyệt file trong khi xử lý"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      2
+     ],
+     "no": 22
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:023",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Hệ thống file FAT, Boot và phân vùng",
+   "type": "single",
+   "stem": "Cấu trúc một phần tử ROOT cho như sau: 52454144 4D425220 43202020 003C865B A53EA53E 0000CF79 A53E402E BD0A0000 Ngày (d/m/y) truy nhập cuối là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "15/05/2011"
+    },
+    {
+     "key": "B",
+     "text": "06/05/2011"
+    },
+    {
+     "key": "C",
+     "text": "05/05/2011"
+    },
+    {
+     "key": "D",
+     "text": "04/08/2012"
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      2
+     ],
+     "no": 23
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:024",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Hệ thống file FAT, Boot và phân vùng",
+   "type": "single",
+   "stem": "Trong FAT32, vùng hệ thống bao gồm:",
+   "options": [
+    {
+     "key": "A",
+     "text": "MBR, BootSector, ROOT"
+    },
+    {
+     "key": "B",
+     "text": "MBR, BootSector, FAT1, FAT2"
+    },
+    {
+     "key": "C",
+     "text": "MBR, BootSector, FAT1, FAT2, ROOT"
+    },
+    {
+     "key": "D",
+     "text": "MBR, BootSector, FAT, ROOT"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      2
+     ],
+     "no": 24
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:025",
+   "subject": "operating-systems",
+   "chapter": 3,
+   "topic": "Tài nguyên găng và đoạn găng",
+   "type": "single",
+   "stem": "Đoạn găng là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Đoạn chương trình yêu cầu tài nguyên găng"
+    },
+    {
+     "key": "B",
+     "text": "Đoạn chương trình sử dụng tài nguyên ngoài"
+    },
+    {
+     "key": "C",
+     "text": "Đoạn chương trình sử dụng tài nguyên trong"
+    },
+    {
+     "key": "D",
+     "text": "Đoạn chương trình xử lí tài nguyên găng"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      2
+     ],
+     "no": 25
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:026",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Hệ thống file FAT, Boot và phân vùng",
+   "type": "single",
+   "stem": "Kích thước của một phần tử Root của hệ thống FAT là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "16B"
+    },
+    {
+     "key": "B",
+     "text": "48B"
+    },
+    {
+     "key": "C",
+     "text": "32B"
+    },
+    {
+     "key": "D",
+     "text": "64B"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      2
+     ],
+     "no": 26
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:027",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Đĩa từ",
+   "type": "single",
+   "stem": "Cấu trúc một phần tử của bảng phân vùng như sau, tính số sector của phân vùng này: 800001F9 0BFEBF30 B9093D00 387B4C00",
+   "options": [
+    {
+     "key": "A",
+     "text": "8388609"
+    },
+    {
+     "key": "B",
+     "text": "5689008"
+    },
+    {
+     "key": "C",
+     "text": "3701580"
+    },
+    {
+     "key": "D",
+     "text": "5012280"
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      2
+     ],
+     "no": 27
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:028",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Đĩa từ",
+   "type": "single",
+   "stem": "Một đĩa cứng có cấu trúc vật lý gồm 1000 sector cho một Cylinder. Giả thiết hệ thống truy xuất đĩa vừa truy xuất sector có số hiệu 20456, trong hàng đợi tồn tại các yêu cầu truy xuất đĩa như có thứ tự sau: 10531, 22457, 20198, 40167, 2395, 2856, 6624, 6135, 38245, 6845 Theo chiến lược FCFS thì tổng quãng đường đầu đọc dịch chuyển là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "60"
+    },
+    {
+     "key": "B",
+     "text": "150"
+    },
+    {
+     "key": "C",
+     "text": "180"
+    },
+    {
+     "key": "D",
+     "text": "90"
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      2
+     ],
+     "no": 28
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:029",
+   "subject": "operating-systems",
+   "chapter": 3,
+   "topic": "Tài nguyên găng và đoạn găng",
+   "type": "single",
+   "stem": "Phương pháp “kiểm tra và xác lập” gặp phải vấn đề nào sau đây",
+   "options": [
+    {
+     "key": "A",
+     "text": "Không đáp án đúng"
+    },
+    {
+     "key": "B",
+     "text": "Tính loại trừ lẫn nhau"
+    },
+    {
+     "key": "C",
+     "text": "Tính tiến triển"
+    },
+    {
+     "key": "D",
+     "text": "Chờ đợi tích cực"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      2
+     ],
+     "no": 29
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:030",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Luồng",
+   "type": "single",
+   "stem": "Mô hình cài đặt đa luồng nào cho phép tạo nhiều luồng trong không gian người sử dụng đồng thời tận dụng kiến trúc đa xử lý",
+   "options": [
+    {
+     "key": "A",
+     "text": "mô hình một-một"
+    },
+    {
+     "key": "B",
+     "text": "mô hình nhiều-một"
+    },
+    {
+     "key": "C",
+     "text": "mô hình nhiều-nhiều"
+    },
+    {
+     "key": "D",
+     "text": "mô hình một-nhiều"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      2
+     ],
+     "no": 30
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:031",
+   "subject": "operating-systems",
+   "chapter": 3,
+   "topic": "Bế tắc",
+   "type": "single",
+   "stem": "Trong phòng tránh bế tắc, giải thuật người quản lý ngân hàng được áp dụng",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mỗi khi có yêu cầu tài nguyên từ tiến trình"
+    },
+    {
+     "key": "B",
+     "text": "Hệ thống định kỳ thực hiện"
+    },
+    {
+     "key": "C",
+     "text": "Mỗi khi có yêu cầu tài nguyên từ người sử dụng"
+    },
+    {
+     "key": "D",
+     "text": "Tất cả đáp án đều đúng"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      2,
+      3
+     ],
+     "no": 31
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:032",
+   "subject": "operating-systems",
+   "chapter": 6,
+   "topic": "Quản lý vào ra và thiết bị",
+   "type": "single",
+   "stem": "Phát biểu nào sau đây không phải là vai trò của phòng đệm:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thực hiện song song giữa trao đổi vào ra và xử lí"
+    },
+    {
+     "key": "B",
+     "text": "Đảm bảo độc lập giữa trao đổi và xử lí"
+    },
+    {
+     "key": "C",
+     "text": "Tăng tốc độ hoạt động của thiết bị ngoại vi"
+    },
+    {
+     "key": "D",
+     "text": "Giảm số lần truy cập vật lí"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      3
+     ],
+     "no": 32
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:033",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Cấu trúc chương trình và địa chỉ",
+   "type": "single",
+   "stem": "Cấu trúc chương trình cho phép thực hiện chương trình với tốc độ nhanh nhất là",
+   "options": [
+    {
+     "key": "A",
+     "text": "cấu trúc động"
+    },
+    {
+     "key": "B",
+     "text": "cấu trúc phân đoạn"
+    },
+    {
+     "key": "C",
+     "text": "cấu trúc overlay"
+    },
+    {
+     "key": "D",
+     "text": "cấu trúc tuyến tính"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      3
+     ],
+     "no": 33
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:034",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "File và thư mục",
+   "type": "single",
+   "stem": "Chức năng chính của hệ điều hành là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Quản lý tài nguyên và giúp cho người sử dụng khai thác chức năng của phần cứng máy tính dễ dàng và hiệu quả hơn"
+    },
+    {
+     "key": "B",
+     "text": "Quản lý bộ nhớ, quản lý tập tin và quản lý tiến trình"
+    },
+    {
+     "key": "C",
+     "text": "Khai thác chức năng của thành phần phần cứng của máy tính"
+    },
+    {
+     "key": "D",
+     "text": "Điều hành hệ thống và giúp cho người sử dụng khai thác chức năng của phần cứng máy tính dễ dang hơn và hiệu quả hơn"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      3
+     ],
+     "no": 34
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:035",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Hệ thống file FAT, Boot và phân vùng",
+   "type": "single",
+   "stem": "Giá trị của phần tử trong bảng FAT16 là bao nhiêu thì chỉ ra cluster kết thúc:",
+   "options": [
+    {
+     "key": "A",
+     "text": "8FFF"
+    },
+    {
+     "key": "B",
+     "text": "FFFF"
+    },
+    {
+     "key": "C",
+     "text": "0FFF"
+    },
+    {
+     "key": "D",
+     "text": "FFF0"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      3
+     ],
+     "no": 35
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:036",
+   "subject": "operating-systems",
+   "chapter": 6,
+   "topic": "Quản lý vào ra và thiết bị",
+   "type": "single",
+   "stem": "Ngắt trong là ngắt",
+   "options": [
+    {
+     "key": "A",
+     "text": "Xuất hiện bên trong tiến trình để gọi một dịch vụ của hệ thống"
+    },
+    {
+     "key": "B",
+     "text": "CPU tạo ra trong quá trình tính toán"
+    },
+    {
+     "key": "C",
+     "text": "xuất hiện khi CPU đang xử lý một ngắt khác"
+    },
+    {
+     "key": "D",
+     "text": "có thể được CPU bỏ qua"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      3
+     ],
+     "no": 36
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:037",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Khái niệm và phân loại hệ điều hành",
+   "type": "single",
+   "stem": "Phát biểu sau là tính chất nào của hệđiều hành: “Mọi công việc trong hệ thống đều phải có kiểm tra”:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thuận tiện"
+    },
+    {
+     "key": "B",
+     "text": "Bảo vệ"
+    },
+    {
+     "key": "C",
+     "text": "Hiệu quả"
+    },
+    {
+     "key": "D",
+     "text": "Tin cậy và chuẩn xác"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      3
+     ],
+     "no": 37
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:038",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Phân vùng bộ nhớ",
+   "type": "single",
+   "stem": "Hiện tượng phân mảnh là",
+   "options": [
+    {
+     "key": "A",
+     "text": "Không câu nào đúng"
+    },
+    {
+     "key": "B",
+     "text": "Vùng nhớ trống được dồn lại từ các mảnh bộ nhớnhỏ rời rạc"
+    },
+    {
+     "key": "C",
+     "text": "Vùngnhớ bị phân thành nhiều vùng không liên tục"
+    },
+    {
+     "key": "D",
+     "text": "Tổng vùng nhớ trống đủ để thoã mãn nhu cầu nhưng các vùng nhớ này lại không liên tụcnên không đủ để cấp cho tiến trình khác"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      3
+     ],
+     "no": 38
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:039",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Khái niệm tiến trình",
+   "type": "single",
+   "stem": "Cho chương trình sau int main () { int i = 0; printf(“Hello students\\n”); for (i = 1; i < 5;i++) if (i%2 == 0) printf(“Bye\\n”); return 0; } Sau khi thực hiện chương trình trên, tiến trình tương ứng sẽchuyển sang waiting bao nhiêu lần:",
+   "options": [
+    {
+     "key": "A",
+     "text": "2"
+    },
+    {
+     "key": "B",
+     "text": "5"
+    },
+    {
+     "key": "C",
+     "text": "3"
+    },
+    {
+     "key": "D",
+     "text": "4"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      3
+     ],
+     "no": 39
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:040",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Hệ thống file FAT, Boot và phân vùng",
+   "type": "single",
+   "stem": "Một ổ đĩa có 32 cluster, kích thước của mỗi cluster là 1024 byte. Giả sử 32 phần tử đầu của bảng FAT cho ở bảng sau. Biết tệp tin chuongtrinh.bat có cluster bắt đầu là 20, chuỗi danh sách cluster tạo nên file đó là (-1 là giá trị đánh dấu cluster kết thúc) stt 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 0 3 -1 0 7 13 11 9 -1 0 15 -1 -1 19 24 1 18 30 29 25 5 0 16 6 12 -1 14 31 0 -1 27 -1",
+   "options": [
+    {
+     "key": "A",
+     "text": "20,5,7,11,24,12"
+    },
+    {
+     "key": "B",
+     "text": "20,5,7,11,15,24,12"
+    },
+    {
+     "key": "C",
+     "text": "20,5,7,11,15,24,13"
+    },
+    {
+     "key": "D",
+     "text": "20,5,7,15,11,24,12"
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      3
+     ],
+     "no": 40
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:041",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Đĩa từ",
+   "type": "single",
+   "stem": "Một đĩa cứng có cấu trúc vật lý gồm 25 mặt đĩa, và 40 sectors trên một rãnh đĩa. Hỏi số lượng sectors trên một Cylinder là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "960"
+    },
+    {
+     "key": "B",
+     "text": "1040"
+    },
+    {
+     "key": "C",
+     "text": "975"
+    },
+    {
+     "key": "D",
+     "text": "1000"
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      3
+     ],
+     "no": 41
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:042",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Hệ thống file FAT, Boot và phân vùng",
+   "type": "single",
+   "stem": "Cấu trúc một phần tử ROOT cho như sau: 52454144 4D425220 43202020 003C865B A53EA53E 0000CF79 A53E402E BD0A0000 Số hiệu cluster bắt đầu là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "11840"
+    },
+    {
+     "key": "B",
+     "text": "13093"
+    },
+    {
+     "key": "C",
+     "text": "19720"
+    },
+    {
+     "key": "D",
+     "text": "16430"
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      3
+     ],
+     "no": 42
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:043",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Phân vùng bộ nhớ",
+   "type": "single",
+   "stem": "Trong kĩ thuật quản lí phân chương (vùng) động, các vùng nhớ sau còn trống có kích thước như sau: 100k, 250k, 260k, 300k, 200k, 270k. Vùng nhớ nào sẽ được chọn để nạp chương trình có kích thước 210k theo giải thuật First Fit:",
+   "options": [
+    {
+     "key": "A",
+     "text": "300K"
+    },
+    {
+     "key": "B",
+     "text": "250K"
+    },
+    {
+     "key": "C",
+     "text": "260K"
+    },
+    {
+     "key": "D",
+     "text": "270K"
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      3
+     ],
+     "no": 43
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:044",
+   "subject": "operating-systems",
+   "chapter": 3,
+   "topic": "Bế tắc",
+   "type": "single",
+   "stem": "Giải thuật “Người chủ ngân hàng” thuộc lớp giải thuật chống bế tắc nào sau đây:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Dự báo và tránh"
+    },
+    {
+     "key": "B",
+     "text": "Cả 3 đều sai."
+    },
+    {
+     "key": "C",
+     "text": "Phòng ngừa"
+    },
+    {
+     "key": "D",
+     "text": "Nhận biết và khắc phục"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      3
+     ],
+     "no": 44
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:045",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Bộ nhớ ảo và thay thế trang",
+   "type": "single",
+   "stem": "Giả sử bộ nhớ vật lí có 4 khung trang. Xét thứ tự các trang được truy xuất theo thứ tự như sau: 1, 2, 3, 4, 2, 6, 5, 7, 2, 1, 2, 3, 7, 6, 3. Hỏi số lỗi trang là bao nhiêu theo thuật toán FIFO.",
+   "options": [
+    {
+     "key": "A",
+     "text": "9"
+    },
+    {
+     "key": "B",
+     "text": "12"
+    },
+    {
+     "key": "C",
+     "text": "10"
+    },
+    {
+     "key": "D",
+     "text": "11"
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      3,
+      4
+     ],
+     "no": 45
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:046",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Cấu trúc chương trình và địa chỉ",
+   "type": "single",
+   "stem": "Đặc điểm nào không phải là của cấu trúc chương trình overlay:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tại một thời điểm có nhiều hơn n module trong bộ nhớ (n là số lượng lớp)"
+    },
+    {
+     "key": "B",
+     "text": "Tiết kiệm bộ nhớ"
+    },
+    {
+     "key": "C",
+     "text": "Module ở lớp thứ i được gọi bởi module ở lớp thứ i-1(i>0)"
+    },
+    {
+     "key": "D",
+     "text": "Phân phối bộ nhớ theo sơ đồ tĩnh"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      4
+     ],
+     "no": 46
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:047",
+   "subject": "operating-systems",
+   "chapter": 3,
+   "topic": "Bế tắc",
+   "type": "single",
+   "stem": "Lớp giải thuật phòng ngừa thường áp dụng với những hệ thống:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tổn thất khi xảy ra nhỏ"
+    },
+    {
+     "key": "B",
+     "text": "Xuất hiện ít bế tắc"
+    },
+    {
+     "key": "C",
+     "text": "Vừa và nhỏ"
+    },
+    {
+     "key": "D",
+     "text": "Xuất hiện nhiều bế tắc"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "marked",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      4
+     ],
+     "no": 47
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:048",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Khái niệm tiến trình",
+   "type": "single",
+   "stem": "Cho chương trình sau int main () { int i = 0; printf(“Hello students\\n”); for (i = 1; i < 5;i++) if (i%2 == 0) printf(“Bye\\n”); return 0; } Sau khi thực hiện chương trình trên, tiến trình tương ứng sẽ nằm trong ready queue bao nhiêu lần:",
+   "options": [
+    {
+     "key": "A",
+     "text": "4"
+    },
+    {
+     "key": "B",
+     "text": "3"
+    },
+    {
+     "key": "C",
+     "text": "5"
+    },
+    {
+     "key": "D",
+     "text": "2"
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      4
+     ],
+     "no": 48
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:049",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Hệ thống file FAT, Boot và phân vùng",
+   "type": "single",
+   "stem": "Cấu trúc một phần tử ROOT cho như sau: 52454144 4D425220 43202020 003C865B A53EA53E 0000CF79 A53E402E BD0A0000 Thời điểm (h/m/s) cập nhật cuối là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "8h34m16s"
+    },
+    {
+     "key": "B",
+     "text": "13h09m14s"
+    },
+    {
+     "key": "C",
+     "text": "15h14m28s"
+    },
+    {
+     "key": "D",
+     "text": "13h09m15s"
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      4
+     ],
+     "no": 49
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-exam-gk-tanh:050",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Hệ thống file FAT, Boot và phân vùng",
+   "type": "single",
+   "stem": "Cấu trúc một phần tử ROOT cho như sau: 52454144 4D425220 43202020 003C865B A53EA53E 0000CF79 A53E402E BD0A0000 Ngày (d/m/y) cập nhật cuối là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "04/08/2012"
+    },
+    {
+     "key": "B",
+     "text": "04/08/2012"
+    },
+    {
+     "key": "C",
+     "text": "05/05/2011"
+    },
+    {
+     "key": "D",
+     "text": "05/05/2011 tinyRay quiz software - 2016 Spring version - ©TINYRAY 2015 - www.tinyray.com - support@tinyray.com"
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-tanh",
+     "pages": [
+      4
+     ],
+     "no": 50
+    }
+   ],
+   "chapter_source": "auto"
+  }
+ ]
+}

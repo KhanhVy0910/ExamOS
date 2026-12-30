@@ -1,0 +1,133 @@
+{
+ "doc": "ce-exam-ck20211",
+ "source": "communication-engineering/past-exams/Bản sao của Kỹ thuật truyền thông - cuối kì 20211.pdf",
+ "questions": [
+  {
+   "id": "ce-exam-ck20211:01",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tín hiệu tương tự và tín hiệu số",
+   "type": "single",
+   "stem": "Chọn biểu diễn của tín hiệu số (hình: (1) đường liên tục; (2) đường bậc thang lượng tử hoá liên tục theo thời gian; (3) các mẫu rời rạc theo thời gian, biên độ liên tục; (4) các mẫu rời rạc theo thời gian, biên độ đã lượng tử hoá)",
+   "options": [
+    {
+     "key": "A",
+     "text": "(2) và (3)"
+    },
+    {
+     "key": "B",
+     "text": "(2) và (4)"
+    },
+    {
+     "key": "C",
+     "text": "(2)"
+    },
+    {
+     "key": "D",
+     "text": "(4)"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20211",
+     "pages": [
+      1,
+      2
+     ],
+     "no": "01"
+    }
+   ],
+   "student_selected": [
+    "C"
+   ],
+   "explanation": "Tín hiệu số phải rời rạc cả theo thời gian (lấy mẫu) lẫn theo biên độ (lượng tử hoá), chỉ hình (4) thoả cả hai.",
+   "images": [
+    "assets/questions/ce-exam-ck20211_01-1.webp"
+   ]
+  },
+  {
+   "id": "ce-exam-ck20211:20",
+   "subject": "communication-engineering",
+   "chapter": 7,
+   "topic": "Tỉ lệ lỗi bit",
+   "type": "single",
+   "stem": "BER là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bit Error Relay"
+    },
+    {
+     "key": "B",
+     "text": "Bit Evaluation Rate"
+    },
+    {
+     "key": "C",
+     "text": "Bit Error Rate"
+    },
+    {
+     "key": "D",
+     "text": "Bit Efficient Rate"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20211",
+     "pages": [
+      8
+     ],
+     "no": "20"
+    }
+   ],
+   "student_selected": [
+    "C"
+   ],
+   "explanation": "BER = Bit Error Rate: tỉ số giữa số bit lỗi và tổng số bit truyền."
+  }
+ ],
+ "shared_question_refs": [
+  "ce-exam-chua-de:x-white",
+  "ce-exam-chua-de:8eb338",
+  "ce-exam-chua-de:de6a9f",
+  "ce-exam-chua-de:x-env",
+  "ce-exam-chua-de:x-rx-process",
+  "ce-exam-chua-de:x-temp",
+  "ce-exam-chua-de:x-fsk",
+  "ce-exam-chua-de:x-ergodic",
+  "ce-exam-chua-de:441358",
+  "ce-exam-chua-de:x-tcpip",
+  "ce-exam-chua-de:dde562",
+  "ce-exam-chua-de:x-digitize",
+  "ce-exam-chua-de:x-digital-dis",
+  "ce-exam-chua-de:x-diff",
+  "ce-exam-chua-de:x-mpsk",
+  "ce-exam-chua-de:x-bitrate",
+  "ce-exam-chua-de:x-awgn",
+  "ce-exam-chua-de:439329",
+  "ce-exam-chua-de:x-digital-msg",
+  "ce-exam-chua-de:x-isi",
+  "ce-exam-chua-de:x-noise",
+  "ce-exam-chua-de:x-ortho-basis",
+  "ce-exam-chua-de:x-power-sig",
+  "ce-exam-chua-de:x-why-isi",
+  "ce-exam-chua-de:c0c15d",
+  "ce-exam-chua-de:x-bpsk",
+  "ce-exam-chua-de:x-eye",
+  "ce-exam-chua-de:x-why-basis",
+  "ce-exam-chua-de:x-digital-adv",
+  "ce-exam-chua-de:ff02cb",
+  "ce-exam-chua-de:x-4ask",
+  "ce-exam-chua-de:x-cycle",
+  "ce-exam-chua-de:x-ser-ber"
+ ]
+}

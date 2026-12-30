@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0.0",
+  "owner": "antigravity",
+  "root_dir": "antigravity-knowledge",
+  "subjects": [
+    { "code": "ktpm", "folder": "ky-thuat-phan-mem", "name_vi": "Kỹ thuật phần mềm", "course_code": "IT3180" },
+    { "code": "ttud", "folder": "thuat-toan-ung-dung", "name_vi": "Thuật toán ứng dụng", "course_code": null },
+    { "code": "tthcm", "folder": "tu-tuong-ho-chi-minh", "name_vi": "Tư tưởng Hồ Chí Minh", "course_code": null },
+    { "code": "lichthi", "folder": "lich-thi", "name_vi": "Lịch thi & Kế hoạch ôn thi", "course_code": null }
+  ],
+  "id_conventions": {
+    "source": "src-<subject>-<slug>",
+    "lesson": "les-<subject>-<code_slug>",
+    "question": "q-<subject>-<group>-<nnn>",
+    "asset": "img-<subject>-<slug>-p<PPP>-<NN>.png",
+    "exam_schedule": "exam-<YYYYMMDD>-<slug>"
+  },
+  "extraction_methods": [
+    "direct_text",
+    "visual_read",
+    "mixed",
+    "inferred",
+    "external_supplement"
+  ],
+  "formula_format": {
+    "inline": "$...$",
+    "display": "$$...$$",
+    "engine": "LaTeX"
+  },
+  "question_schema": {
+    "id": "string (unique stable ID)",
+    "subject": "string (ktpm | ttud | tthcm)",
+    "type": "mcq | multi_select | true_false | short_answer | essay | coding_problem | fill_blank | matching | unknown",
+    "chapter": "string | null",
+    "topic": "string | null",
+    "question_text": "string",
+    "options": [{ "key": "A|B|C|D|...", "text": "string", "is_correct": "boolean | null" }],
+    "correct_answer": "string | array | null",
+    "answer_status": "verified_from_source | partial | inferred | not_provided",
+    "explanation": "string | null",
+    "images": [
+      {
+        "id": "string",
+        "file": "string (relative to subject dir)",
+        "repo_path": "string (from repo root)",
+        "source_path": "string (input-materials/...)",
+        "page": "integer | null",
+        "role": "question_figure | full_page_scan | answer_figure | diagram | reference",
+        "caption": "string"
+      }
+    ],
+    "tags": ["string"],
+    "provenance": {
+      "source_id": "string",
+      "source_path": "string",
+      "pages": ["integer"],
+      "extraction_method": "direct_text | visual_read | mixed | inferred",
+      "confidence": "high | medium | low",
+      "notes": "string"
+    }
+  },
+  "inventory_item_schema": {
+    "source_id": "string",
+    "file": "string",
+    "source_path": "string",
+    "status": "PROCESSED | NOT_PROCESSED",
+    "total_pages": "integer | null",
+    "processed_pages": ["integer"],
+    "unprocessed_pages": ["integer"],
+    "outputs": ["string"],
+    "assets_extracted": "integer",
+    "notes": "string"
+  },
+  "processing_statuses": ["PROCESSED", "NOT_PROCESSED"]
+}

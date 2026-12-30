@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="600" height="300" fill="#ffffff" rx="8"/>
+  <text x="300" y="26" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Quan hệ giữa các lớp bài toán P, NP, NPC và NP-Hard (giả thiết P ≠ NP)</text>
+  <!-- NP-Hard region -->
+  <ellipse cx="420" cy="175" rx="145" ry="95" fill="#fee2e2" fill-opacity="0.65" stroke="#b91c1c" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="488" y="135" text-anchor="middle" font-size="13" font-weight="700" fill="#991b1b">NP-Hard</text>
+  <text x="488" y="153" text-anchor="middle" font-size="11" fill="#7f1d1d">(TSP tối ưu,</text>
+  <text x="488" y="168" text-anchor="middle" font-size="11" fill="#7f1d1d">Halting, ...)</text>
+  <!-- NP region -->
+  <ellipse cx="220" cy="175" rx="165" ry="102" fill="#dbeafe" fill-opacity="0.7" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="195" y="96" text-anchor="middle" font-size="14" font-weight="700" fill="#1e3a8a">NP</text>
+  <text x="195" y="112" text-anchor="middle" font-size="10.5" fill="#1e40af">(kiểm chứng đa thức)</text>
+  <!-- P region -->
+  <ellipse cx="145" cy="195" rx="70" ry="52" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="145" y="191" text-anchor="middle" font-size="14" font-weight="700" fill="#14532d">P</text>
+  <text x="145" y="208" text-anchor="middle" font-size="10" fill="#166534">giải đa thức</text>
+  <!-- NPC intersection label -->
+  <text x="330" y="172" text-anchor="middle" font-size="13" font-weight="700" fill="#6b21a8">NPC</text>
+  <text x="330" y="188" text-anchor="middle" font-size="10" fill="#581c87">SAT, HAM-CYCLE</text>
+  <text x="330" y="202" text-anchor="middle" font-size="10" fill="#581c87">TSP (quyết định)</text>
+  <text x="300" y="290" text-anchor="middle" font-size="11" fill="#475569">Chắc chắn: P ⊆ NP và NPC ⊆ NP. Chưa chứng minh: P = NP hay P ≠ NP.</text>
+</svg>

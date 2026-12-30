@@ -1,0 +1,359 @@
+{
+ "doc": "is-quiz-15a",
+ "source": "information-security/exercises/Quiz 15 - An toàn an ninh mạng _ Quiz 15 - An toàn an ninh mạng _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+ "questions": [
+  {
+   "id": "is-quiz-15a:01",
+   "subject": "information-security",
+   "chapter": 9,
+   "topic": "An toàn an ninh mạng",
+   "type": "multiple",
+   "stem": "Các mối đe dọa tấn công đối với giao thức TCP là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nghe lén"
+    },
+    {
+     "key": "B",
+     "text": "Giả mạo địa chỉ"
+    },
+    {
+     "key": "C",
+     "text": "Chèn dữ liệu giả mạo"
+    },
+    {
+     "key": "D",
+     "text": "Tấn công từ chối dịch vụ"
+    },
+    {
+     "key": "E",
+     "text": "Đầu độc thông tin tên miền"
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-15a",
+     "pages": [
+      1
+     ],
+     "no": 1,
+     "platform_id": "#c39b09"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-15a:02",
+   "subject": "information-security",
+   "chapter": 9,
+   "topic": "An toàn an ninh mạng",
+   "type": "multiple",
+   "stem": "Giao thức nào dưới đây sử dụng các cơ chế mật mã học để bảo vệ dữ liệu trong quá trình truyền?",
+   "options": [
+    {
+     "key": "A",
+     "text": "DNS"
+    },
+    {
+     "key": "B",
+     "text": "SMTP"
+    },
+    {
+     "key": "C",
+     "text": "TLS"
+    },
+    {
+     "key": "D",
+     "text": "IPSec"
+    }
+   ],
+   "answer": [
+    "C",
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-15a",
+     "pages": [
+      1
+     ],
+     "no": 2,
+     "platform_id": "#188cb0"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-15a:03",
+   "subject": "information-security",
+   "chapter": 9,
+   "topic": "An toàn an ninh mạng",
+   "type": "multiple",
+   "stem": "Điều kiện cần thiết để kẻ tấn công có thể thực hiện thành công hành vi đầu độc bộ đệm máy chủ DNS là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thông điệp DNS Response giả mạo có tới trước thông điệp thật"
+    },
+    {
+     "key": "B",
+     "text": "Thông điệp DNS Response giả mạo có Query ID trùng với giá trị Query ID của thông điệp DNS Query mà máy nạn nhân đã gửi đi"
+    },
+    {
+     "key": "C",
+     "text": "Bộ đệm máy chủ nạn nhân hoàn toàn trống"
+    },
+    {
+     "key": "D",
+     "text": "Bộ đệm máy chủ nạn nhân đã có thông tin về tên miền mà kẻ tấn công sẽ giải mạo thông tin"
+    }
+   ],
+   "answer": [
+    "A",
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-15a",
+     "pages": [
+      1,
+      2
+     ],
+     "no": 3,
+     "platform_id": "#762b36"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-15a:04",
+   "subject": "information-security",
+   "chapter": 9,
+   "topic": "An toàn an ninh mạng",
+   "type": "multiple",
+   "stem": "Tấn công từ chối dịch vụ có thể xảy ra trên những tầng nào của mô hình TCP/IP?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tầng vật lý"
+    },
+    {
+     "key": "B",
+     "text": "Tầng liên kết dữ liệu"
+    },
+    {
+     "key": "C",
+     "text": "Tầng mạng"
+    },
+    {
+     "key": "D",
+     "text": "Tầng giao vận"
+    },
+    {
+     "key": "E",
+     "text": "Tầng ứng dụng"
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-15a",
+     "pages": [
+      2
+     ],
+     "no": 4,
+     "platform_id": "#f876e1"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-15a:05",
+   "subject": "information-security",
+   "chapter": 9,
+   "topic": "An toàn an ninh mạng",
+   "type": "single",
+   "stem": "Kỹ thuật tấn công Ping of Death thực hiện như thế nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Gửi các gói tin giả mạo thông tin định tuyến"
+    },
+    {
+     "key": "B",
+     "text": "Gửi các gói tin UDP có kích thước lớn"
+    },
+    {
+     "key": "C",
+     "text": "Gửi các gói tin ICMP có kích thước lớn"
+    },
+    {
+     "key": "D",
+     "text": "Gửi các gói tin giả mạo thông tin DNS"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-15a",
+     "pages": [
+      2
+     ],
+     "no": 5,
+     "platform_id": "#f9e294"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-15a:06",
+   "subject": "information-security",
+   "chapter": 9,
+   "topic": "An toàn an ninh mạng",
+   "type": "multiple",
+   "stem": "Tấn công TCP SYN Flood được thực hiện như thế nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Gửi một lượng lớn yêu cầu thiết lập kết nối tới cổng dịch vụ của máy mục tiêu"
+    },
+    {
+     "key": "B",
+     "text": "Không hoàn thành bước thứ 3 khi thiết lập kết nối"
+    },
+    {
+     "key": "C",
+     "text": "Gửi một lượng lớn yêu cầu hủy kết nối tới cổng dịch vụ của máy mục tiêu"
+    },
+    {
+     "key": "D",
+     "text": "Thiết lập một lượng lớn kết nối nhưng không thực hiện hủy kết nối"
+    },
+    {
+     "key": "E",
+     "text": "Gửi các gói tin TCP với địa chỉ giả mạo"
+    }
+   ],
+   "answer": [
+    "A",
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-15a",
+     "pages": [
+      2
+     ],
+     "no": 6,
+     "platform_id": "#48fa7a"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-15a:07",
+   "subject": "information-security",
+   "chapter": 9,
+   "topic": "An toàn an ninh mạng",
+   "type": "multiple",
+   "stem": "Kẻ tấn công sử dụng kỹ thuật nào sau đây để thu thập thông tin về tất các máy chủ trong mạng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "TCP SYN Flood"
+    },
+    {
+     "key": "B",
+     "text": "TCP SYN Scan"
+    },
+    {
+     "key": "C",
+     "text": "ICMP Ping Scan"
+    },
+    {
+     "key": "D",
+     "text": "Ping of Death"
+    }
+   ],
+   "answer": [
+    "B",
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-15a",
+     "pages": [
+      3
+     ],
+     "no": 7,
+     "platform_id": "#d040ca"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-15a:08",
+   "subject": "information-security",
+   "chapter": 9,
+   "topic": "An toàn an ninh mạng",
+   "type": "multiple",
+   "stem": "Tường lửa không thể thể ngăn chặn hành vi nào sau đây?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tin tặc từ mạng bên ngoài tấn công vào hệ thống được bảo vệ"
+    },
+    {
+     "key": "B",
+     "text": "Virus máy tính lây lan từ mạng bên ngoài vào hệ thống được bảo vệ"
+    },
+    {
+     "key": "C",
+     "text": "Virus lây lan trong hệ thống được bảo vệ"
+    },
+    {
+     "key": "D",
+     "text": "Nghe lén dữ liệu truyền trong mạng"
+    }
+   ],
+   "answer": [
+    "C",
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-15a",
+     "pages": [
+      3
+     ],
+     "no": 8,
+     "platform_id": "#ad3af5"
+    }
+   ]
+  }
+ ]
+}

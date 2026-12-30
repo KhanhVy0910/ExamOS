@@ -1,0 +1,412 @@
+224 04 lms-0402-002 
+Mô tả nào sau đây không thể hiện các đầu vào đặc trưng của dự án ?
+ A Các yêu cầu, chỉ dẫn thực hiện
+ B Tiền bạc, thời gian, công nghệ
+ C Con người, thiết bị, máy móc
+*D Sản phẩm giao nộp
+#225 04 lms04-scan-012 [HÌNH lms04-scan-p005] ≈224 
+   A A=Sản phẩm giao  B=Con người, thi C=Các yêu cầu, c D=Tiền bạc, thời
+#226 04 lms-0401-001 
+Mô tả nào sau đây không thể hiện tính thời hạn của dự án ?
+ A Dự án kết thúc do các vấn đề pháp lý.
+ B Dự án có thời điểm bắt đầu, thời điểm kết thúc rõ ràng.
+*C Cơ quan chủ quản không muốn kết thúc dự án.
+ D Dự án kết thúc khi đã đạt mục tiêu đề ra.
+#227 04 lms04-scan-001 [HÌNH lms04-scan-p001] ≈226 
+   D A=Dự án có thời  B=Dự án kết thúc C=Dự án kết thúc D=Cơ quan chủ qu
+#228 04 lms04-scan-011 [HÌNH lms04-scan-p004] ≈226 
+   B A=Dự án có thời  B=Cơ quan chủ qu C=Dự án kết thúc D=Dự án kết thúc
+#229 04 lms-0403-002 
+Mô tả nào sau đây đúng về phạm vi sản phẩm và phạm vi dự án ?
+ A Phạm vi sản phẩm trả lời câu hỏi: cần làm gì. Phạm vi dự án trả lời câu hỏi: làm như thế nào.
+ B Phạm vi sản phẩm trả lời câu hỏi: cần làm gì. Phạm vi dự án trả lời câu hỏi: cần tạo ra cái gì.
+ C Phạm vi sản phẩm trả lời câu hỏi: cần tạo ra cái gì. Phạm vi dự án trả lời câu hỏi: làm như thế nào.
+*D Phạm vi sản phẩm trả lời câu hỏi: cần tạo ra cái gì. Phạm vi dự án trả lời câu hỏi: cần làm gì.
+#230 04 lms04-scan-006 [HÌNH lms04-scan-p003] ≈229 
+   A A=Phạm vi sản ph B=Phạm vi sản ph C=Phạm vi sản ph D=Phạm vi sản ph
+#231 04 lms-0404-002 
+Một quá trình liên quan đến việc ưu tiên các rủi ro để có hành động hoặc phân tích tiếp theo bằng cách đánh giá tác động và xác suất xảy ra được gọi là?
+ A Xác định rủi ro
+ B Đáp trả rủi ro
+ C Phân tích rủi ro định lượng
+*D Phân tích rủi ro định tính
+#232 04 lms04-scan-017 [HÌNH lms04-scan-p006] ≈231 
+   B A=Đáp trả rủi ro B=Phân tích rủi  C=Phân tích rủi  D=Xác định rủi r
+#233 04 lms-pr03-004 
+Mục nào sau đây không thuộc cấu trúc tuyên bố phạm vi dự án ?
+*A Chiến lược truyền thông
+ B Kinh phí
+ C Lịch trình thực hiện
+ D Sản phẩm bàn giao
+#234 04 lms-pr03-005 
+Mục nào sau đây không thuộc cấu trúc tuyên ngôn dự án (điều lệ dự án)?
+*A Cấu trúc phân cấp công việc
+ B Các bên liên quan
+ C Tuyên bố phạm vi dự án
+ D Thông tin chung
+#235 04 lms-0404-004 
+Mức độ rủi ro tổng cộng (risk exposure) được tính toán dựa trên ?
+*A Xác suất xảy ra rủi ro và mức độ tác động của rủi ro
+ B Mức độ tác động và thời điểm xảy ra rủi ro
+ C Mức độ tác động và phân loại rủi ro
+ D Xác suất xảy ra rủi ro và phân loại rủi ro
+#236 04 lms04-scan-019 [HÌNH lms04-scan-p007] ≈235 
+   B A=Mức độ tác độn B=Xác suất xảy r C=Xác suất xảy r D=Mức độ tác độn
+#237 04 lms-0402-003 
+Nhóm quy trình nào sau đây không phải là nhóm quy trình quản lý dự án ?
+ A Nhóm quy trình giám sát và kiểm soát
+*B Nhóm quy trình tổ chức
+ C Nhóm quy trình khởi tạo
+ D Nhóm quy trình lập kế hoạch
+#238 04 lms04-scan-013 [HÌNH lms04-scan-p005] ≈237 
+   B A=Nhóm quy trình B=Nhóm quy trình C=Nhóm quy trình D=Nhóm quy trình
+#239 04 lms-0403-004 
+Phát biểu nào sau đây là đúng về đường găng (critical path)?
+ A Các hoạt động trên đường găng không có quan hệ phụ thuộc về thứ tự thực hiện
+ B Các hoạt động trên đường găng có thể thực hiện song song
+ C Các hoạt động trên đường găng được phép trễ hạn
+*D Các hoạt động trên đường găng không được phép trễ hạn
+#240 04 lms04-scan-008 [HÌNH lms04-scan-p003] ≈239 
+   B A=Các hoạt động  B=Các hoạt động  C=Các hoạt động  D=Các hoạt động 
+#241 04 q100-p1-094 
+Phân chia các kết quả (sản phẩm) chính của dự án thành những thành phần nhỏ hơn, dễ quản lý hơn gọi là?
+ A Kiểm tra phạm vi
+*B Xây dựng cấu trúc phân chia công việc (WBS)
+ C Hoạch định phạm vi
+ D Xác định phạm vi
+#242 04 lms-0403-003 
+Phần tử ở mức thấp nhất trong cấu trúc phân cấp công việc được gọi là gì ?
+ A Công việc
+ B Hoạt động
+ C Sản phẩm bàn giao
+*D Gói công việc
+#243 04 lms04-scan-007 [HÌNH lms04-scan-p003] ≈242 
+   C A=Công việc B=Hoạt động C=Gói công việc D=Sản phẩm bàn g
+#244 04 exam20221m-010 [HÌNH exam20221-mock-p004] ?
+Rủi ro của quá trình phát triển phần mềm đến từ việc .......
+ A Một chức năng nào đó của phần mềm không chạy đúng như trong đặc tả yêu cầu của khách hàng hoặc một tác vụ nào đó vượt quá thời gian dự đoán ban đầu
+ B Giao diện của phần mềm gây khó hiểu cho người dùng
+ C Phần mềm đáp ứng chậm với một yêu cầu (request) của người dùng
+ D Một yếu tố đến từ việc thay đổi hoặc cập nhật của các công cụ hoặc thư viện được sử dụng trong quá trình phát triển phần mềm
+#245 04 lms-0401-004 
+Thành phần nào sau đây không thuộc 4 thành phần của quản lý dự án (4Ps of project management) ?
+ A Quy trình (Process)
+ B Con người (People)
+ C Sản phẩm (Product)
+*D Hồ sơ (Porfolio)
+#246 04 lms04-scan-004 [HÌNH lms04-scan-p002] ≈245 
+   D A=Quy trình (Pro B=Con người (Peo C=Sản phẩm (Prod D=Hồ sơ (Porfoli
+#247 04 lms-0402-005 
+Thông tin về các công việc / hoạt động cần thực hiện trong khuôn khổ dự án là đầu ra của nhóm quy trình quản lý dự án nào ?
+ A Nhóm quy trình thực thi
+*B Nhóm quy trình lập kế hoạch
+ C Nhóm quy trình khởi tạo
+ D Nhóm quy trình giám sát và kiểm soát
+#248 04 lms04-scan-015 [HÌNH lms04-scan-p006] ≈247 
+   B A=Nhóm quy trình B=Nhóm quy trình C=Nhóm quy trình D=Nhóm quy trình
+#249 04 q100-p1-039 
+Trong biểu diễn lịch biểu dự án, "critical path" là đường?
+ A Là một đường duy nhất
+*B Tập hợp các công việc có quan hệ với nhau và ảnh hưởng trực tiếp đến ngày kết thúc dự án
+ C Có thời gian ngắn nhất
+ D Không tồn tại khái niệm về "critical path"
+#250 04 exam20211-014 [HÌNH exam20211-scan-p017] ?
+Trong các lựa chọn dưới đây, đâu là các phần trong báo cáo khả thi?
+ A Tất cả các đáp án đều đúng
+ B Tính khả thi về mặt ngân sách
+ C Tính khả thi về mặt kỹ thuật
+ D Khả năng triển khai được
+#251 04 q100-p1-038 
+Trong nhận diện rủi ro dự án, việc không chắc chắn đáp ứng về lịch biểu thuộc loại rủi ro?
+ A Về con người
+ B Về hỗ trợ
+*C Về tiến độ
+ D Về hiệu năng
+#252 04 q100-p1-030 
+Tính hiệu quả của việc quản lý dự án phần mềm tập trung vào 4 yếu tố P nào?
+*A people, product, process, project
+ B people, performance, payoff, product
+ C people, process, payoff, product
+ D people, product, performance, process
+#253 04 lms-0401-003 
+Xét dự án phần mềm A. Dự án này bị chậm tiến độ 10 tháng, chi phí tăng gấp rưỡi so với dự kiến. Nhưng sản phẩm của dự án được khách hàng sử dụng liên tục trong vòng 15 năm vì nó rất hữu ích cho công việc của họ. Mức độ thành công của dự án này là gì ?
+ A Thành công trong quản lý dự án
+*B Thành công trong dự án
+ C Thành công trong nghiệp vụ
+ D Tiềm năng cho tương lai
+#254 04 lms04-scan-003 [HÌNH lms04-scan-p002] ≈253 
+   C A=Thành công tro B=Tiềm năng cho  C=Thành công tro D=Thành công tro
+#255 04 exam20221m-015 [HÌNH exam20221-mock-p006] ?
+Yếu tố nào là cần thiết cho việc xây dựng được đường trọng yếu (critical path) trong quản lý dự án?
+ A Ngày kết thúc dự án và ước lượng thời gian hoàn thành công việc
+ B Chỉ cần ước lượng về thời gian hoàn thành các công việc
+ C Đồ thị mạng và ma trận trách nhiệm của các thành viên
+ D Ước lượng thời gian hoàn thành các công việc và đồ thị mạng (Network diagram)
+#256 04 maianh-p1-008 
+Điều nào sau đây không đúng về giai đoạn đầu của dự án?
+*A Chi phí liên quan khi bắt đầu dự án là cao nhất
+ B Các bên liên quan có ảnh hưởng tối đa trong giai đoạn này
+ C Sự không chắc chắn cao nhất là ở giai đoạn này của dự án
+ D Tất cả các câu trên đều đúng
+#257 04 lms-0403-005 
+Đâu không phải là một mục tiêu ước lượng dự án ?
+*A Số lượng lỗi
+ B Thời gian
+ C Số ngày công
+ D Chi phí
+#258 04 lms04-scan-009 [HÌNH lms04-scan-p004] ≈257 
+   A A=Số lượng lỗi B=Số ngày công C=Chi phí D=Thời gian
+#259 04 lms-0404-001 
+Đâu không phải là một rủi ro kỹ thuật của dự án phần mềm ?
+ A Lựa chọn nền tảng phát triển, ngôn ngữ hoặc công cụ mới trong khi số lượng nhân sự hạn chế và thiếu kinh nghiệm
+ B Mã nguồn chất lượng kém dẫn đến phần mềm không đáp ứng được yêu cầu về hiệu suất
+*C Lịch trình cơ sở không nhất quán với tốc độ thực hiện dự án thực tế
+ D Các module phần mềm được tích hợp trễ, dẫn tới việc kiểm thử trễ, khi phát hiện lỗi không có đủ thời gian sửa chữa
+#260 04 lms04-scan-016 [HÌNH lms04-scan-p006] ≈259 
+   D A=Lựa chọn nền t B=Mã nguồn chất  C=Các module phầ D=Lịch trình cơ 
+#261 04 lms-0404-003 
+Đâu không phải một kiểu ứng phó rủi ro ?
+ A Tránh (Avoid)
+ B Giảm thiểu (Mitigate)
+ C Chuyển (Transfer)
+*D Bỏ qua (Skip)
+#262 04 lms04-scan-018 [HÌNH lms04-scan-p007] ≈261 
+   A A=Bỏ qua (Skip) B=Giảm thiểu (Mi C=Tránh (Avoid) D=Chuyển (Transf
+#263 05 q100-p1-032 
+Các lựa chọn nào sau đây là hoạt động quản lý cấu hình phần mềm?
+*A Branch management
+ B Risk management
+*C Configuration item identification
+ D Deployment management
+#264 05 lms-ch05-end-015 [HÌNH lms-ch05-end-p007-02] 
+Các từ khóa có thể điền vào vị trí A, B theo thứ tự trong hình minh họa các thao tác của hệ thống quản lý phiên bản?
+ A get, set
+ B copy, paste
+ C check-in, check-out
+*D check-out, check-in
+#265 05 exam20221-043 ?
+Câu lệnh cho phép chuyển tới một nhánh tên *new-email* là gì?
+ A git branch new-email
+ B git checkout branch new-email
+ C git checkout new-email
+ D git branch -move new-email
+#266 05 lms-pr04-003 
+Câu lệnh nào của Git được sử dụng để kiểm tra trạng thái các tệp tin được đánh dấu quản lý phiên bản?
+ A git commit
+ B git log
+*C git status
+ D git push
+#267 05 lms-pr04-004 
+Câu lệnh nào của Git được sử dụng để tạo bản sao từ kho lưu trữ từ xa trên Github?
+ A git log
+*B git clone
+ C git commit
+ D git push
+#268 05 lms-ch05-end-020 
+Câu lệnh trong Git để đặt email người dùng cho kho lưu trữ hiện tại là gì?
+ A git email
+ B git config email
+ C git email.user
+*D git config user.email
+#269 05 lms-ch05-end-017 
+Câu lệnh để lấy trạng thái hiện tại của kho lưu trữ trong Git là gì?
+ A –status git
+*B git status
+ C git getStatus
+ D git config –status
+#270 05 lms-ch05-end-005 
+Câu lệnh để thu được thông tin phiên bản Git đã cài đặt là gì?
+ A git help version
+ B getGitVersion
+ C gitVersion
+*D git –version
+#271 05 lms-0504-002 
+Cơ chế làm việc của hệ thống quản lý phiên bản Git?
+ A Git không lưu trữ những thay đổi được thực hiện đối với từng tệp theo thời gian mà ghi đè dữ liệu lên tệp cũ
+ B Git lưu trữ dữ liệu dưới dạng một tập hợp các tệp và những thay đổi được thực hiện đối với từng tệp theo thời gian
+*C Git lưu trữ dữ liệu như một luồng các ảnh chụp nhanh (stream of snapshots) trạng thái của dự án theo thời gian
+ D Tất cả các phương án còn lại đều không đúng
+#272 05 lms-0504-003 
+Git là gì?
+ A Tên gọi tắt của GitHub
+ B Một nền tảng kho lưu trữ (repository) từ xa
+ C Một ngôn ngữ lập trình
+*D Một hệ thống kiểm soát phiên bản
+#273 05 q100-p1-045 
+Git là gì?
+ A Một nền tảng kho lưu trữ từ xa
+*B Một hệ thống kiểm soát phiên bản
+ C Một ngôn ngữ lập trình
+ D Một biệt danh cho GitHub
+#274 05 exam20221m-003 [HÌNH exam20221-mock-p001,exam20221-mock-p002] ?
+Git Pull là sự kết hợp của:
+ A fetch và merge
+ B branch và checkout
+ C commit và merge
+ D add và commit
+#275 05 exam20221-045 ?
+Hoạt động nhằm đảm bảo rằng sự phát triển của hệ thống là một quá trình được quản lý và ưu tiên dành cho những thay đổi cấp bách nhất và tiết kiệm chi phí.
+ A Nhận dạng mục cấu hình
+ B Quản lý thay đổi
+ C Quản lý phiên bản
+ D Kiểm toán cấu hình
+#276 05 lms-ch05-end-014 [HÌNH lms-ch05-end-p007-01] 
+Hệ thống quản lý phiên bản như hình minh họa được gọi là?
+ A Tất cả các lựa chọn còn lại đều không đúng
+ B Hệ thống quản lý phiên bản phân tán
+*C Hệ thống quản lý phiên bản tập trung
+ D Hệ thống chia sẻ tệp tin
+#277 05 lms-ch05-end-002 
+Khi một sản phẩm của quá trình phát triển phần mềm được xét duyệt chính thức trở thành baseline thì nó sẽ không được thay đổi tiếp sau đó?
+*A Sai
+ B Đúng
+#278 05 exam20211-004 [HÌNH exam20211-scan-p005] ?
+Khái niệm Quản lý cấu hình phần mềm (SCM)
+ A Gồm các nguyên tắc và kỹ thuật đánh giá và kiểm soát sự thay đổi đối với các sản phẩm phần mềm sau quá trình kỹ thuật phần mềm.
+ B Giúp cho việc kiểm soát tác động của các thây đổi trong xây dựng PM.
+ C Gồm các nguyên tắc và kỹ thuật đánh giá và kiểm soát sự thay đổi đối với các sản phẩm phần mềm trong quá trình kỹ thuật phần mềm.
+ D Gồm các nguyên tắc và kỹ thuật đánh giá và kiểm soát sự thay đổi đối với các sản phẩm phần mềm trong và sau quá trình kỹ thuật phần mềm.
+#279 05 lms-0502-004 
+Kiểm soát thay đổi (Change control) có thể được kích hoạt bởi?
+ A Các lỗi được tìm thấy trong quá trình kiểm thử
+ B Phát hiện sự không nhất quán trong quá trình phát triển
+ C Các thay đổi yêu cầu của khách hàng
+*D Tất cả các lựa chọn còn lại đều đúng
+#280 05 q100-p1-048 
+Lệnh khởi tạo Git trên kho lưu trữ hiện tại là gì?
+ A initialize git
+ B start git
+ C git start
+*D git init
+#281 05 q100-p1-098 
+Lệnh để commit các thay đổi theo giai đoạn cho kho lưu trữ Git là gì?
+ A git snapshot
+ B git save
+*C git commit
+ D git com
+#282 05 q100-p1-065 
+Lệnh để xem lịch sử commit cho kho lưu trữ là gì?
+ A git --full-log
+ B git history
+*C git log
+ D git commits
+#283 05 q100-p1-011 
+Lệnh để xem phiên bản Git đã cài đặt là gì?
+*A git --version
+ B gitVersion
+ C getGitVersion
+ D git help version
+#284 05 lms-0501-001 
+Lựa chọn nào có thể được chỉ định để quản lý cấu hình trong quy trình quản lý cấu hình?
+ A Design specification, Activity diagrams
+*B Tất cả các phương án còn lại
+ C Project plan, Requirement specification, Class diagrams
+ D Source Code, Test Plan, Test Script, Test results
+#285 05 lms-0501-003 
+Lựa chọn nào phù hợp cho mô tả về ”gồm các nguyên tắc và kỹ thuật đánh giá và kiểm soát sự thay đổi đối với các sản phẩm phần mềm trong và sau quá trình kỹ thuật phần mềm”?
+ A Quản lý nhà thầu phụ
+ B Quản lý rủi ro dự án phần mềm
+ C Lập kế hoạch dự án phần mềm
+*D Quản lý cấu hình phần mềm
+#286 05 lms-0504-004 
+Lựa chọn nào phù hợp với mô tả về vùng tổ chức hay khu vực trung gian (staging area) trong hệ thống quản lý phiên bản Git?
+ A Khu vực các nhà phát triển làm việc trực tiếp để thay đổi, cập nhật tệp tin
+ B Tất cả các phương án còn lại đều đúng
+*C Khu vực sẽ lưu trữ những thay đổi trên tập tin để nó có thể được commit
+ D Khu vực này là nơi Git lưu trữ siêu dữ liệu và cơ sở dữ liệu đối tượng cho dự án. Đây là thứ được sao chép khi thực hiện lệnh clone kho lưu trữ từ máy tính khác hoặc kho lưu trữ từ xa trên đám mây
+#287 05 lms-0502-005 
+Lựa chọn nào đảm bảo rằng sự phát triển của hệ thống là một quá trình được quản lý và ưu tiên dành cho những thay đổi cấp bách nhất và tiết kiệm chi phí?
+ A Kiểm soát phiên bản (Version control)
+ B Tất cả các lựa chọn còn lại đều không đúng
+ C Kiểm toán cấu hình (Configuration audit)
+*D Kiểm soát thay đổi (Change control)
+#288 05 lms-0501-004 
+Mô tả nào sau đây không thể hiện sự tiến hóa của phần mềm?
+ A Các thành viên của nhóm dự án làm việc đồng thời trên phần mềm đang thay đổi
+*B Các sản phẩm được tạo ra trong quá trình phát triển phần mềm chỉ có một phiên bản duy nhất
+ C Phần mềm có thể thay đổi liên tục
+ D Nhiều yếu tố khác nhau được tạo ra trong suốt thời gian của dự án
+#289 05 lms-ch05-end-007 
+Mô tả nào thể hiện sự cần thiết của quản lý cấu hình phần mềm?
+ A Các hoạt động trong quản lý cấu hình phần mềm làm cho quy trình phát triển phần mềm phức tạp hơn
+*B Quản lý cấu hình phần mềm cho phép các nhà phát triển theo dõi các thay đổi và khôi phục bất kỳ thay đổi nào khi gặp sự cố
+ C Quản lý cấu hình phần mềm yêu cầu các vai trò mới trong quy trình quản lý dự án
+ D Quản lý cấu hình phần mềm truyền bá các thay đổi trong các phiên bản chỉ dành cho người quản lý dự án
+#290 05 lms-pr04-002 
+Mô tả phù hợp cho câu lệnh: {$ git branch dev}?
+*A Tạo ra một nhánh có tên là dev tại kho lưu trữ cục bộ
+ B Đẩy một nhánh có tên là dev lên kho lưu trữ từ xa
+ C Tất cả các lựa chọn còn lại đều sai
+ D Xóa ra một nhánh có tên là dev tại kho lưu trữ cục bộ
+#291 05 lms-ch05-end-003 
+Mô tả phù hợp cho việc tìm kiếm các mục cấu hình phần mềm?
+ A Tất cả mọi thực thể (các tệp tin, tài liệu,...) trong dự án đều cần được định cấu hình
+ B Các mục cấu hình phần mềm chỉ bao gồm các thông số phần cứng và cấu hình mạng cần thiết để triển khai vận hành phần mềm
+*C Xác định một lược đồ đặt tên thực thể để định danh cho các mục cấu hình phần mềm
+ D Các mục cấu hình phần mềm chỉ bao gồm các tệp tin mã nguồn của phần mềm
+#292 05 lms-0504-005 
+Một chức năng phần mềm đã được lập trình viên xây dựng không chính xác. Tính năng nào của công cụ quản lý phiên bản có thể được sử dụng để theo vết người lập trình và phiên bản được phát triển?
+ A Tất cả các phương án còn lại
+ B Branching
+ C Merging
+*D History log
+#293 05 exam20221-014 ?
+Một cấu hình PM thường gồm:
+ A Chương trình (code)
+ B Tất cả các thành phần trên
+ C Tài liệu (Document)
+ D Dữ liệu Data
+#294 05 exam20211-009 [HÌNH exam20211-scan-p011] ?
+Một yếu tố không biết trước mà khi nó xảy ra thì có thể ảnh hưởng đến việc hoàn thành các mục tiêu của dự án?
+ A Trạng thái dự án.
+ B Chất lượng phần mềm.
+ C Rủi ro dự án.
+ D Cấu hình hệ thống.
+#295 05 lms-ch05-end-001 
+Mục đích chính của việc báo cáo trạng thái cấu hình / kiểm kê trạng thái là để?
+ A Cung cấp một hoặc nhiều mục cấu hình phần mềm và sự chấp thuận của các mục cấu hình thu được thông qua đánh giá kỹ thuật chính thức
+ B Đảm bảo rằng việc kiểm soát của bên thứ ba được thực hiện
+ C Đánh giá hiệu suất của các nhà phát triển phần mềm
+*D Đảm bảo rằng thông tin thay đổi được truyền đạt giữa tất cả những người có liên quan
+#296 05 lms-ch05-end-013 
+Nhiệm vụ nào sau đây không phải là một phần của quản lý cấu hình phần mềm (SCM)?
+*A Project planning
+ B Version control
+ C Change control
+ D Configuration status reporting
+#297 05 exam20221m-001 [HÌNH exam20221-mock-p001,exam20221-mock-p011] ?
+Nhiệm vụ Quản lý cấu hình phần mềm (Software Configuration Management (SCM))
+ A Quản lý các phiển bản của hệ thống (versions)
+ B Quản lý các hệ thống đang phát triển và kiểm soát các chi phí liên quan
+ C Quản lý tất cả các yếu tố trên
+ D Là quản lý con người
+#298 05 lms-0502-003 
+Nhận dạng mục cấu hình là một phần thiết yếu của quản lý cấu hình phần mềm. Mô tả nào phù hợp về nhận dạng mục cấu hình?
+ A Cung cấp thông tin lịch sử về nỗ lực phát triển và bảo trì trong suốt vòng đời của sản phẩm
+ B Phát hiện sự không nhất quán trong quá trình phát triển
+*C Mục cấu hình có một tập hợp các đặc trưng riêng biệt giúp xác định nó một cách duy nhất
+ D Đảm bảo rằng tại một thời điểm chỉ có một người đang trong quá trình tạo phiên bản mới cho một nhánh (branch) cụ thể
+#299 05 lms-0501-005 
+Những thay đổi của phần mềm có thể là?
+ A Thay đổi yêu cầu nghiệp vụ
+ B Thay đổi trong nhóm phát triển
+*C Tất cả các phương án còn lại
+ D Thay đổi yêu cầu người dùng
+#300 05 q100-p1-088 
+Phiên bản được phê duyệt của sản phẩm công việc mà chỉ có thể được thay đổi thông qua các quy trình kiểm soát thay đổi chính thức và được sử dụng làm cơ sở để so sánh với kết quả thực tế.
+*A Mốc giới hay Đường cơ sở (baseline)
+ B Kho lưu trữ (repository)
+ C Cơ sở dữ liệu dự án (project database)
+ D Bản phát hành (release)
+#301 05 lms-pr04-005 
+Phát biểu nào phù hợp cho vấn đề xung đột (conflicts) mã nguồn trong các hệ thống kiểm soát phiên bản?
+*A Xung đột có thể xảy ra khi hai hoặc nhiều nhà phát triển thay đổi cùng một tệp mã nguồn
+ B Tất cả các lựa chọn còn lại đều đúng
+ C Hệ thống kiểm soát phiên ban Git luôn có thể xử lý xung đột tự động
+ D Xung đột chỉ xảy ra tại kho lưu trữ cục bộ của thành viên, không xuất hiện tại kho lưu trữ từ xa như Github
+#302 05 lms-0503-005 
+Phát biểu nào sau đây là không chính xác?
+ A Một không gian làm việc (workspace) có thể bắt nguồn từ một kho lưu trữ (repository)
+ B Một không gian làm việc (workspace) có thể bắt nguồn từ cấu hình được bảo tồn của một không gian làm việc khác
+ C Kho lưu trữ dự án (repository) duy trì phiên bản ”chính” của tất cả các thành phần phần mềm
+*D Duy trì một hệ thống tệp (file system) dưới dạng vùng làm việc sẽ tiết kiệm không gian hơn so với sử dụng không gian làm việc (workspace)

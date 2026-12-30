@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 460" width="820" height="460" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="openTri" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="11" markerHeight="11" orient="auto">
+      <path d="M1,1 L13,7 L1,13 Z" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+    </marker>
+    <marker id="openV" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto">
+      <path d="M1,1 L11,6 L1,11" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+    </marker>
+    <marker id="openVBlue" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto">
+      <path d="M1,1 L11,6 L1,11" fill="none" stroke="#1d4ed8" stroke-width="1.8"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M1,2 L11,6 L1,10 Z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M1,2 L11,6 L1,10 Z" fill="#65a30d"/>
+    </marker>
+    <marker id="hollowDiamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="18" markerHeight="11" orient="auto">
+      <path d="M1,6 L10,1 L19,6 L10,11 Z" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+    </marker>
+    <marker id="filledDiamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="18" markerHeight="11" orient="auto">
+      <path d="M1,6 L10,1 L19,6 L10,11 Z" fill="#1e293b" stroke="#1e293b" stroke-width="1.2"/>
+    </marker>
+  </defs>
+  <rect width="820" height="460" fill="#ffffff" rx="8" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="410.0" y="26" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0f172a">Đề cuối kỳ 20211 — Tự luận Câu 1 (FastFood): Biểu đồ Use Case gợi ý</text>
+<rect x="175" y="50" width="500" height="384" fill="#f8fafc" stroke="#1e293b" stroke-width="2" rx="6"/>
+<rect x="175" y="50" width="230" height="26" fill="#e2e8f0" stroke="#1e293b" stroke-width="1.5"/>
+<text x="186" y="68" font-size="12" font-weight="700" fill="#0f172a">uc  FastFood Online System</text>
+  <g transform="translate(86,225) scale(1.0)">
+    <circle cx="0" cy="-22" r="9" fill="#fef3c7" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="0" y1="-13" x2="0" y2="10" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="-14" y1="-5" x2="14" y2="-5" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="0" y1="10" x2="-11" y2="25" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="0" y1="10" x2="11" y2="25" stroke="#0f172a" stroke-width="1.8"/>
+    <text x="0" y="39" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">Customer</text>
+  </g>
+  <g transform="translate(748,342) scale(0.95)">
+    <circle cx="0" cy="-22" r="9" fill="#e2e8f0" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="0" y1="-13" x2="0" y2="10" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="-14" y1="-5" x2="14" y2="-5" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="0" y1="10" x2="-11" y2="25" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="0" y1="10" x2="11" y2="25" stroke="#0f172a" stroke-width="1.8"/>
+    <text x="0" y="38" text-anchor="middle" font-size="11" font-style="italic" fill="#475569">Payment</text>
+    <text x="0" y="51" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">Gateway</text>
+  </g>
+  <ellipse cx="300" cy="118" rx="86" ry="25" fill="#fef9c3" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="300" y="115" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">Search / Browse</text>
+  <text x="300" y="129" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">Products</text>
+  <ellipse cx="300" cy="186" rx="86" ry="25" fill="#fef9c3" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="300" y="190" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0f172a">Manage Cart</text>
+  <ellipse cx="300" cy="266" rx="86" ry="27" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+  <text x="300" y="270" text-anchor="middle" font-size="12.5" font-weight="600" fill="#0f172a">PlaceOrder</text>
+  <ellipse cx="300" cy="368" rx="92" ry="27" fill="#dcfce7" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="300" y="372" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0f172a">RegisterCustomer</text>
+  <ellipse cx="556" cy="266" rx="76" ry="26" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+  <text x="556" y="270" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">Payment</text>
+  <ellipse cx="498" cy="368" rx="66" ry="24" fill="#fae8ff" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="498" y="372" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0f172a">Cash</text>
+  <ellipse cx="618" cy="368" rx="66" ry="24" fill="#fae8ff" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="618" y="372" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0f172a">CreditCard</text>
+<line x1="108" y1="210" x2="216" y2="122" stroke="#1e293b" stroke-width="1.6"/>
+<line x1="108" y1="220" x2="214" y2="188" stroke="#1e293b" stroke-width="1.6"/>
+<line x1="108" y1="230" x2="214" y2="264" stroke="#1e293b" stroke-width="1.6"/>
+<line x1="106" y1="248" x2="212" y2="362" stroke="#1e293b" stroke-width="1.6"/>
+<line x1="386" y1="266" x2="478" y2="266" stroke="#1d4ed8" stroke-width="1.8" stroke-dasharray="6,4" marker-end="url(#openVBlue)"/>
+<text x="432" y="257" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1d4ed8">&lt;&lt;include&gt;&gt;</text>
+<line x1="300" y1="341" x2="300" y2="295" stroke="#047857" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#openV)"/>
+<text x="342" y="322" text-anchor="middle" font-size="10.5" font-weight="700" fill="#047857">&lt;&lt;extend&gt;&gt;</text>
+<line x1="498" y1="344" x2="538" y2="292" stroke="#1e293b" stroke-width="1.7" marker-end="url(#openTri)"/>
+<line x1="618" y1="344" x2="574" y2="292" stroke="#1e293b" stroke-width="1.7" marker-end="url(#openTri)"/>
+<line x1="684" y1="368" x2="725" y2="352" stroke="#1e293b" stroke-width="1.6"/>
+<text x="410" y="450" text-anchor="middle" font-size="10.5" fill="#64748b">PlaceOrder bắt buộc &lt;&lt;include&gt;&gt; Payment; Cash &amp; CreditCard kế thừa từ Payment; RegisterCustomer tùy chọn &lt;&lt;extend&gt;&gt; PlaceOrder.</text>
+</svg>

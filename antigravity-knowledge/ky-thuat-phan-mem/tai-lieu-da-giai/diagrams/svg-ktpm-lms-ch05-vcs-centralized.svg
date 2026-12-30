@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 255" width="520" height="255">
+  <rect width="520" height="255" fill="#ffffff" rx="6"/>
+  <defs>
+    <marker id="arrow-solid" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arrow-open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+    </marker>
+    <marker id="arrow-gen" viewBox="0 0 14 12" refX="13" refY="6" markerWidth="11" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#65a30d"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrow-navy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f296b"/>
+    </marker>
+  </defs>
+  <text x="260" y="24" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f4c75">Server</text>
+  <rect x="180" y="32" width="160" height="48" rx="12" fill="#f97316" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="260" y="61" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Repository</text>
+  <rect x="20" y="170" width="145" height="46" rx="12" fill="#f97316" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="92.5" y="198" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff">Working copy</text>
+  <text x="92.5" y="236" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0f4c75">Workstation/PC #1</text>
+  <rect x="187.5" y="170" width="145" height="46" rx="12" fill="#f97316" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="260" y="198" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff">Working copy</text>
+  <text x="260" y="236" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0f4c75">Workstation/PC #2</text>
+  <rect x="355" y="170" width="145" height="46" rx="12" fill="#f97316" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="427.5" y="198" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff">Working copy</text>
+  <text x="427.5" y="236" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0f4c75">Workstation/PC #3</text>
+  <line x1="184" y1="68" x2="100" y2="167" stroke="#0f4c75" stroke-width="1.8" marker-end="url(#arrow-blue)"/>
+  <line x1="120" y1="168" x2="196" y2="80" stroke="#0f4c75" stroke-width="1.8" marker-end="url(#arrow-blue)"/>
+  <text x="128" y="108" transform="rotate(-49 128 108)" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#0f4c75">update</text>
+  <text x="169" y="132" transform="rotate(-49 169 132)" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#0f4c75">commit</text>
+  <line x1="248" y1="168" x2="248" y2="83" stroke="#0f4c75" stroke-width="1.8" marker-end="url(#arrow-blue)"/>
+  <line x1="272" y1="81" x2="272" y2="166" stroke="#0f4c75" stroke-width="1.8" marker-end="url(#arrow-blue)"/>
+  <text x="236" y="124" transform="rotate(-90 236 124)" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#0f4c75">commit</text>
+  <text x="285" y="124" transform="rotate(90 285 124)" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#0f4c75">update</text>
+  <line x1="336" y1="68" x2="420" y2="167" stroke="#0f4c75" stroke-width="1.8" marker-end="url(#arrow-blue)"/>
+  <line x1="400" y1="168" x2="324" y2="80" stroke="#0f4c75" stroke-width="1.8" marker-end="url(#arrow-blue)"/>
+  <text x="392" y="108" transform="rotate(49 392 108)" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#0f4c75">update</text>
+  <text x="351" y="132" transform="rotate(49 351 132)" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#0f4c75">commit</text>
+</svg>

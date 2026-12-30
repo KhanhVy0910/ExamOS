@@ -1,0 +1,234 @@
+{
+ "doc": "cn-quiz-06",
+ "source": "computer-networks/exercises/quizzz hằng tuần/Quiz 6_ Tổng quan về tầng mạng và giao thức IP(1) _ Quiz 6_ Tổng quan về tầng mạng và giao thức IP(1) _ Chương trình học của IT3080 _ MOOC daotao.ai.pdf",
+ "questions": [
+  {
+   "id": "cn-quiz-06:01",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Tầng mạng và IP (1)",
+   "type": "single",
+   "stem": "Vai trò của tầng mạng trong kiến trúc phân tầng là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Điều khiển truyền dữ liệu giữa 2 chương trình trên mạng"
+    },
+    {
+     "key": "B",
+     "text": "Điều khiển truyền dữ liệu giữa 2 nút trên kết nối mạng"
+    },
+    {
+     "key": "C",
+     "text": "Biến đổi chuỗi bit thành tín hiệu truyền trên mạng"
+    },
+    {
+     "key": "D",
+     "text": "Điều khiển truyền dữ liệu qua các mạng kết nối với nhau"
+    },
+    {
+     "key": "E",
+     "text": "Tất cả đáp án trên đều đúng"
+    },
+    {
+     "key": "F",
+     "text": "Tất cả đáp án trên đều sai"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-06",
+     "pages": [
+      1
+     ],
+     "no": 1,
+     "platform_id": "#9c23b3"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-06:02",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Tầng mạng và IP (1)",
+   "type": "multiple",
+   "stem": "(Những) Chức năng nào sau đây được triển khai trên tầng mạng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Kiểm soát luồng"
+    },
+    {
+     "key": "B",
+     "text": "Định tuyến"
+    },
+    {
+     "key": "C",
+     "text": "Chuyển tiếp dữ liệu sang một mạng khác"
+    },
+    {
+     "key": "D",
+     "text": "Điều khiển truy nhập đường truyền"
+    },
+    {
+     "key": "E",
+     "text": "Tất cả đáp án trên đều sai"
+    }
+   ],
+   "answer": [
+    "B",
+    "C"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-06",
+     "pages": [
+      1
+     ],
+     "no": 2,
+     "platform_id": "#cc87e7"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-06:03",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Tầng mạng và IP (1)",
+   "type": "multiple",
+   "stem": "Trong hoạt động của giao thức IP, phía gửi KHÔNG thực hiện thao tác nào dưới đây?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chờ báo nhận trước khi gửi gói tin tiếp theo"
+    },
+    {
+     "key": "B",
+     "text": "Chuyển gói tin cho tầng liên kết dữ liệu xử lý"
+    },
+    {
+     "key": "C",
+     "text": "Thiết lập liên kết với phía nhận trước khi truyền đi"
+    },
+    {
+     "key": "D",
+     "text": "Đặt dữ liệu nhận được từ tầng giao vận vào gói tin và thêm thông tin điều khiển"
+    }
+   ],
+   "answer": [
+    "A",
+    "C"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-06",
+     "pages": [
+      1,
+      2
+     ],
+     "no": 3,
+     "platform_id": "#6e2cf6"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-06:04",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Tầng mạng và IP (1)",
+   "type": "short",
+   "stem": "Địa chỉ IPv4 có kích thước bao nhiêu bit?(Chỉ ghi đáp án là số)",
+   "options": [],
+   "answer": "32",
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-06",
+     "pages": [
+      2
+     ],
+     "no": 4,
+     "platform_id": "#8b43a2"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-06:05",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Tầng mạng và IP (1)",
+   "type": "multiple",
+   "stem": "(Những) Địa chỉ IPv4 nào sau đây có dạng biểu diễn thập phân không hợp lệ?",
+   "options": [
+    {
+     "key": "A",
+     "text": "127.0.0.1"
+    },
+    {
+     "key": "B",
+     "text": "192.261.15.108"
+    },
+    {
+     "key": "C",
+     "text": "192.168.1.0"
+    },
+    {
+     "key": "D",
+     "text": "172.16.1"
+    },
+    {
+     "key": "E",
+     "text": "Tất cả đáp án đều sai"
+    }
+   ],
+   "answer": [
+    "B",
+    "D"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-06",
+     "pages": [
+      2
+     ],
+     "no": 5,
+     "platform_id": "#e015b1"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-06:06",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Tầng mạng và IP (1)",
+   "type": "short",
+   "stem": "Một địa chỉ IPv4 có giá trị 1100 0000 1010 1000 1011 0011 1111 1111. Biểu diễn thập phân có chấm của địa chỉ này là gì?",
+   "options": [],
+   "answer": "192.168.179.255",
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-06",
+     "pages": [
+      2
+     ],
+     "no": 6,
+     "platform_id": "#09b0e7"
+    }
+   ]
+  }
+ ]
+}

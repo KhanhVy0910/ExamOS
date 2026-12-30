@@ -1,0 +1,466 @@
+{
+ "doc": "is-quiz-09",
+ "source": "information-security/exercises/Quiz 9. Các giao thức phân phối khóa _ Quiz 9. Các giao thức phân phối khóa _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+ "questions": [
+  {
+   "id": "is-quiz-09:01",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "Giao thức phân phối khóa",
+   "type": "short",
+   "stem": "Giá trị khóa nhóm trong sơ đồ trao đổi khóa Diffie-Hellman là (17, 6). Nếu chọn X = 8 thì Y là bao nhiêu?",
+   "options": [],
+   "answer": "16",
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-09",
+     "pages": [
+      1
+     ],
+     "no": 1,
+     "platform_id": "#47e5ee"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-09:02",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "Giao thức phân phối khóa",
+   "type": "short",
+   "stem": "Giá trị khóa nhóm trong sơ đồ trao đổi khóa Diffie-Hellman là (17, 6). Nếu Alice chọn XA = 11 và nhận được YB = 12 từ Bob thì giá trị khóa bí mật mà Alice chọn được là bao nhiêu?",
+   "options": [],
+   "answer": "6",
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-09",
+     "pages": [
+      1
+     ],
+     "no": 2,
+     "platform_id": "#91cfa2"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-09:03",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "Giao thức phân phối khóa",
+   "type": "multiple",
+   "stem": "Phát biểu nào sau đây là đúng về sơ đồ trao đổi khóa Diffie-Hellman?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sơ đồ dùng để phân phối khóa công khai một cách tin cậy"
+    },
+    {
+     "key": "B",
+     "text": "Kẻ tấn công không thể xác định được giá trị riêng X từ giá trị công khai Y"
+    },
+    {
+     "key": "C",
+     "text": "Nếu kẻ tấn công lấy cắp được giá trị bí mật X, chúng tính được giá trị khóa bí mật Ks của phiên hiện tại"
+    },
+    {
+     "key": "D",
+     "text": "Nếu kẻ tấn công lấy cắp được giá trị bí mật X, chúng tính được các giá trị khóa đối xứng Ks của các phiên cũ"
+    },
+    {
+     "key": "E",
+     "text": "Nếu kẻ tấn công lấy cắp được giá trị bí mật X, chúng tính được các giá trị khóa đối xứng Ks của các phiên sắp tới khi mà khóa nhóm còn chưa đổi"
+    },
+    {
+     "key": "F",
+     "text": "Sơ đồ không an toàn do có lỗ hổng các bên không xác thực giá trị công khai Y nhận được"
+    }
+   ],
+   "answer": [
+    "B",
+    "C",
+    "F"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-09",
+     "pages": [
+      1
+     ],
+     "no": 3,
+     "platform_id": "#00b708"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-09:04",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "Giao thức phân phối khóa",
+   "type": "multiple",
+   "stem": "Trong sơ đồ trao đổi khóa Needham-Schroeder, các giá trị dùng 1 lần (nonce) được sử dụng cho mục đích gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chống tấn công phát lại (Reply attack)"
+    },
+    {
+     "key": "B",
+     "text": "Khẳng định hai bên sử dụng khóa giống nhau"
+    },
+    {
+     "key": "C",
+     "text": "Chống tấn công CPA vào hàm mã hóa"
+    },
+    {
+     "key": "D",
+     "text": "Là nhân (seed) để KDC sinh khóa phiên"
+    }
+   ],
+   "answer": [
+    "A",
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-09",
+     "pages": [
+      1,
+      2
+     ],
+     "no": 4,
+     "platform_id": "#a5edc5"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-09:05",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "Giao thức phân phối khóa",
+   "type": "single",
+   "stem": "Trong sơ đồ trao đổi khóa Needham-Schroeder, tại sao cần dùng hàm f(x) để biến đổi giá trị nonce N2?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chống tấn công phát lại (Replay attack)"
+    },
+    {
+     "key": "B",
+     "text": "Chống tấn công phản xạ (Reflection attack)"
+    },
+    {
+     "key": "C",
+     "text": "Chống tấn công CPA vào hàm mã hóa"
+    },
+    {
+     "key": "D",
+     "text": "Sinh giá trị khóa phiên"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-09",
+     "pages": [
+      2
+     ],
+     "no": 5,
+     "platform_id": "#1458d0"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-09:06",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "Giao thức phân phối khóa",
+   "type": "single",
+   "stem": "Trong sơ đồ trao đổi khóa cải tiến của Denning, nhãn thời gian T được sử dụng để làm gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chống tấn công phát lại (Reply attack)"
+    },
+    {
+     "key": "B",
+     "text": "Chống tấn công phản xạ (Reflection attack)"
+    },
+    {
+     "key": "C",
+     "text": "Sinh giá trị IV (Initial Vector) cho các hàm mã hóa ở chế độ CTR"
+    },
+    {
+     "key": "D",
+     "text": "Là nhân (seed) để KDC sinh khóa phiên"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-09",
+     "pages": [
+      2
+     ],
+     "no": 6,
+     "platform_id": "#c93825"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-09:07",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "Giao thức phân phối khóa",
+   "type": "single",
+   "stem": "Bên cạnh việc sử dụng các cơ chế mật mã một cách an toàn, những thách thức khác cần giải quyết khi triển khai sơ đồ trao đổi khóa của Denning là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Đồng bộ đồng hồ giữa các bên"
+    },
+    {
+     "key": "B",
+     "text": "Ước lượng thời gian trễ khi truyền tin và xử lý dữ liệu"
+    },
+    {
+     "key": "C",
+     "text": "Cả 2 vấn đề trên"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-09",
+     "pages": [
+      2
+     ],
+     "no": 7,
+     "platform_id": "#542413"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-09:08",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "Giao thức phân phối khóa",
+   "type": "single",
+   "stem": "Cải tiến của Kehne trong giao thức trao đổi khóa đã giải quyết vấn đề gì khi so sánh với sơ đồ của Denning?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Đồng bộ đồng hồ giữa các bên"
+    },
+    {
+     "key": "B",
+     "text": "Ước lượng thời gian trễ"
+    },
+    {
+     "key": "C",
+     "text": "Cả 2 vấn đề trên"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-09",
+     "pages": [
+      2,
+      3
+     ],
+     "no": 8,
+     "platform_id": "#d7c9d9"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-09:09",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "Giao thức phân phối khóa",
+   "type": "single",
+   "stem": "Hạn chế chung của các giao thức phân phối khóa đối xứng dựa trên các hệ mật mã khóa đối xứng là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Không thỏa mãn yêu cầu về PFS (Perfect Forward Secrecy)"
+    },
+    {
+     "key": "B",
+     "text": "Không có cơ chế xác thực thông điệp"
+    },
+    {
+     "key": "C",
+     "text": "Số lượng khóa chính tăng theo hàm bậc 2"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-09",
+     "pages": [
+      3
+     ],
+     "no": 9,
+     "platform_id": "#59ab2a"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-09:10",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "Giao thức phân phối khóa",
+   "type": "single",
+   "stem": "Trong hệ thống PKI, thành phần nào có chức năng chính là phát hành và quản lý chứng thư số?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Certificate Authority"
+    },
+    {
+     "key": "B",
+     "text": "Registration Authority"
+    },
+    {
+     "key": "C",
+     "text": "Certificate Repository"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-09",
+     "pages": [
+      3
+     ],
+     "no": 10,
+     "platform_id": "#7873e0"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-09:11",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "Giao thức phân phối khóa",
+   "type": "single",
+   "stem": "Trường nào trong chứng thư số X.509 được sử dụng để khẳng định chứng thư không bị giả mạo?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Subject"
+    },
+    {
+     "key": "B",
+     "text": "Signature"
+    },
+    {
+     "key": "C",
+     "text": "Validity"
+    },
+    {
+     "key": "D",
+     "text": "Issuer"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-09",
+     "pages": [
+      3
+     ],
+     "no": 11,
+     "platform_id": "#1b0c26"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-09:12",
+   "subject": "information-security",
+   "chapter": 4,
+   "topic": "Giao thức phân phối khóa",
+   "type": "multiple",
+   "stem": "Chứng thư số là hợp lệ nếu nó thỏa mãn (những) điều kiện nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tên thực thể trùng với thông tin trong trường Subject"
+    },
+    {
+     "key": "B",
+     "text": "CA phát hành chứng thư số là đáng tin cậy"
+    },
+    {
+     "key": "C",
+     "text": "Thời điểm kiểm tra nằm trong hạn sử dụng"
+    },
+    {
+     "key": "D",
+     "text": "Chữ ký trên chứng thư số là hợp lệ"
+    },
+    {
+     "key": "E",
+     "text": "Chứng thư số chưa bị thu hồi"
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-09",
+     "pages": [
+      3,
+      4
+     ],
+     "no": 12,
+     "platform_id": "#ba543a"
+    }
+   ]
+  }
+ ]
+}

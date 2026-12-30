@@ -1,0 +1,491 @@
+# quiz chương 1
+@q ce-quiz-c1:01
+ref=ce-lec:13
+why=Viễn thông ghép hai yếu tố "khoảng cách" và "giao tiếp": trao đổi thông tin giữa các điểm ở xa nhau nhờ phương tiện kỹ thuật.
+A=Đây là khái niệm truyền thông (giao tiếp) nói chung, thiếu yếu tố khoảng cách và phương tiện kỹ thuật.
+B=Câu quảng bá về trải nghiệm số, không phải định nghĩa viễn thông.
+D=Mã hoá để bảo mật chỉ là một chức năng có thể có trong hệ thống, không phải khái niệm viễn thông.
+@q ce-quiz-c1:02
+ref=ce-lec:14-15;ce-lec:34
+why=Số hoá gồm lấy mẫu (rời rạc thời gian), lượng tử hoá (rời rạc biên độ), mã hoá (thành chuỗi bit).
+A=Thiếu lượng tử hoá: mẫu vẫn có biên độ thực liên tục nên chưa mã hoá được bằng số bit hữu hạn.
+C=Đây là các bước đi từ dữ liệu tới tri thức trong tháp dữ liệu, không phải số hoá.
+D=Chỉ lượng tử hoá thì chưa có lấy mẫu và chưa có chuỗi bit.
+@q ce-quiz-c1:03
+ref=ce-lec:17
+why=Mã hoá nguồn loại bỏ phần dư thừa để biểu diễn tín hiệu đã số hoá bằng ít bit nhất.
+A=Đó là mã hoá kênh: thêm bit dư thừa để phát hiện và sửa lỗi.
+C=Đó là quá trình số hoá, diễn ra trước mã hoá nguồn.
+D=Tách đồng pha/vuông pha thuộc điều chế cầu phương.
+@q ce-quiz-c1:04
+ref=ce-lec:18
+why=Giải mã kênh dùng các bit dư do mã hoá kênh thêm vào để tìm và sửa bit lỗi.
+A=Đó là giải mã nguồn, thực hiện sau giải mã kênh.
+C=Đó là vai trò của bộ lọc phối hợp.
+D=Đó là lượng tử hoá ở phía phát.
+@q ce-quiz-c1:05
+ref=ce-lec:20
+why=1G dùng tín hiệu tương tự; 2G (GSM) là thế hệ đầu tiên chuyển sang tín hiệu số.
+A=1G vẫn là analog.
+C=3G đã là số, nhưng không phải thế hệ đầu tiên.
+D=4G đã là số, nhưng ra đời sau 2G và 3G.
+@q ce-quiz-c1:06
+ref=ce-lec:21
+why=5G được mô tả với tốc độ tới 10 Gbps và thời gian truyền lan 1 ms (4G là 50 ms).
+A=Tốc độ 2.4 kbps, thoại tương tự là đặc trưng của 1G.
+B=GSM là nền tảng của 2G.
+D=100 Mbps – 1 Gbps là đặc trưng của 4G.
+@q ce-quiz-c1:07
+ref=ce-lec:23-24
+why=LEO bay ở 200–2.000 km nên quãng đường truyền ngắn, độ trễ dưới 50 ms.
+A=GEO ở khoảng 35.786 km, độ trễ cao (khoảng 250 ms).
+B=MEO ở 2.000–20.000 km, độ trễ trung bình.
+D=GPS là hệ thống định vị, không phải một loại quỹ đạo trong cách phân loại này.
+@q ce-quiz-c1:08
+ref=ce-lec:19
+why=SNR = 30 dB = 1000 lần, nên $C=20\cdot10^6\log_2(1+1000)\approx199.345$ Mbps.
+B=99.084 Mbps không đúng: có thể do thay thẳng SNR = 30 vào công thức mà quên đổi dB ($20\log_231\approx99.08$).
+C=Vừa quên đổi dB, vừa sai đơn vị.
+D=Đúng con số nhưng sai đơn vị: B tính theo MHz nên kết quả là Mbps.
+@q ce-quiz-c1:09
+ref=ce-lec:19;ce-lec:29
+why=Công suất nhiễu $N_0B=10^{-9}\cdot10^7=10^{-2}$ W, SNR $=0.1/0.01=10$, nên $C=10^7\log_2 11\approx34.59$ Mbps.
+A=132.88 Mbps ứng với SNR = 10000 ($10^7\log_2 10^4$), không khớp với SNR = 10 của đề.
+C=Sai cả giá trị lẫn đơn vị.
+D=Đúng con số nhưng đơn vị phải là Mbps.
+@q ce-quiz-c1:10
+ref=ce-lec:19
+why=SNR = 35 dB ≈ 3162, $B=C/\log_2(1+SNR)=1.5\cdot10^9/11.63\approx129$ MHz, xấp xỉ 130 MHz.
+A=Đúng con số nhưng sai đơn vị: 130 Hz không thể đạt 1.5 Gbps.
+B=291 MHz là kết quả gần với việc quên đổi dB ($1.5\cdot10^9/\log_2 36\approx290$ MHz).
+D=Quên đổi dB và sai đơn vị.
+@q ce-quiz-c1:11
+ref=ce-lec:31-33
+why=Tín hiệu rời rạc (theo thời gian) có được nhờ lấy mẫu: thời gian rời rạc, mỗi mẫu vẫn nhận giá trị thực liên tục.
+A=Thời gian liên tục thì không phải tín hiệu rời rạc.
+C=Đây là tín hiệu tương tự.
+D=Rời rạc cả thời gian lẫn biên độ là tín hiệu số (đã lượng tử hoá).
+@q ce-quiz-c1:12
+ref=ce-lec:14
+why=Bài giảng nêu hai lý do chính: tín hiệu số dễ xử lý bằng máy tính (A) và chống chịu nhiễu tốt (B).
+C=Chống nhiễu tốt chứ không hoàn toàn: khi nhiễu đủ lớn vẫn có lỗi bit.
+D=Tốc độ lan truyền do môi trường quyết định, không phụ thuộc tín hiệu là số hay tương tự.
+@q ce-quiz-c1:13
+ref=ce-lec:23-24
+why=GEO ở xa nhất (khoảng 35.786 km) nên độ trễ lớn nhất, khoảng 250 ms.
+B=MEO thấp hơn GEO nên độ trễ ở mức trung bình.
+C=LEO gần Trái Đất nhất, độ trễ thấp nhất (dưới 50 ms).
+D=Độ trễ tăng theo độ cao nên ba loại không thể bằng nhau.
+@q ce-quiz-c1:14
+ref=ce-lec:23-24
+why=Bluetooth dùng trải phổ nhảy tần FHSS trên 79 kênh, mỗi kênh 1 MHz, ở băng 2.4 GHz.
+A=DSSS trải phổ bằng cách nhân với chuỗi trực tiếp; bài giảng nêu Bluetooth dùng FHSS.
+C=OFDM là ghép kênh theo tần số trực giao, không phải kỹ thuật trải phổ của Bluetooth.
+D=CDMA là kỹ thuật đa truy nhập theo mã.
+@q ce-quiz-c1:15
+ref=ce-lec:15;ce-lec:35
+why=Câu hỏi tìm phát biểu SAI. Ít mức lượng tử hơn thì bước lượng tử lớn hơn, sai số tăng và độ chính xác giảm, nên D sai.
+A=Phát biểu đúng: đó chính là định nghĩa lượng tử hoá.
+B=Phát biểu đúng: sai số tối đa bằng nửa bước, bước nhỏ thì sai số nhỏ.
+C=Phát biểu đúng: thêm bit thì thêm mức, nhiễu lượng tử giảm nên SQNR tăng.
+@q ce-quiz-c1:16
+ref=ce-lec:27;ce-lec:177
+why=Câu hỏi tìm phát biểu SAI. C sai vì nhiễu nằm trong dải thông vẫn lọt qua bộ lọc. D sai vì nếu cắt mất tần số có ích, hoặc bộ lọc thực không phẳng, tín hiệu sẽ méo.
+A=Phát biểu đúng: khi không có chồng phổ, bộ lọc thông thấp giữ lại phổ gốc và khôi phục được tín hiệu.
+B=Phát biểu đúng: loại thành phần ngoài dải quan tâm giúp tiết kiệm băng thông.
+@q ce-quiz-c1:17
+ref=ce-lec:17
+why=Hamming (7,4) thêm bit kiểm tra để phát hiện, sửa lỗi; thêm dư thừa có chủ đích là việc của mã hoá kênh.
+A=Mã hoá nguồn làm điều ngược lại: bỏ bớt dư thừa.
+C=Giải mã nguồn khôi phục dữ liệu đã nén ở phía thu.
+D=Giải mã kênh là bước kiểm tra và sửa lỗi ở phía thu; việc thêm 3 bit diễn ra ở phía phát.
+@q ce-quiz-c1:18
+ref=ce-lec:15;ce-lec:28
+why=$n$ bit cho $2^n$ mức, bước lượng tử $\Delta=B/2^n$. Làm tròn về mức gần nhất sai tối đa $\Delta/2=B/2^{n+1}$.
+A=$B/2^n$ là cả bước lượng tử, gấp đôi sai số tối đa.
+B=Số mức là $2^n$ chứ không phải $2n$.
+C=Số mức là $2^n$ chứ không phải $n^2$.
+# quiz chương 2
+@q ce-quiz-c2:01
+ref=ce-lec:31-32
+why=Tín hiệu liên tục theo thời gian có giá trị xác định tại mọi thời điểm trong khoảng xét.
+A=Đó là tín hiệu rời rạc theo thời gian.
+B=Đó là cách biểu diễn tín hiệu số.
+D=Biên độ hữu hạn mức là đặc điểm của lượng tử hoá, không liên quan tới tính liên tục theo thời gian.
+@q ce-quiz-c2:02
+ref=ce-lec:34
+why=Yếu tố phân biệt là biên độ: tương tự nhận giá trị liên tục, số chỉ nhận một tập hữu hạn giá trị.
+A=Miền thời gian là tiêu chí phân biệt liên tục/rời rạc. Một tín hiệu rời rạc theo thời gian vẫn có thể có biên độ liên tục, tức chưa phải tín hiệu số.
+C=Ngược lại: tín hiệu số mới dễ xử lý bằng máy tính.
+D=Tín hiệu số chống nhiễu tốt hơn nhưng vẫn bị nhiễu ảnh hưởng.
+@q ce-quiz-c2:03
+ref=ce-lec:14-15;ce-lec:34
+why=Ba bước chuẩn: lấy mẫu, lượng tử hoá, mã hoá.
+A=Đồng bộ pha và lọc không thay cho lấy mẫu và lượng tử hoá.
+C=Biến đổi Fourier là công cụ phân tích phổ, không phải bước số hoá.
+D=Lọc phối hợp là xử lý ở bộ thu.
+@q ce-quiz-c2:04
+ref=ce-lec:50
+why=Kênh có dây ít bị nhiễu nên tin cậy hơn, và cáp quang cho băng thông rất lớn.
+A=Linh hoạt, dễ triển khai, phạm vi rộng là ưu điểm của kênh không dây.
+C=Đây là nhược điểm, và là của kênh không dây.
+D=Đây là nhược điểm, và là của kênh không dây.
+@q ce-quiz-c2:05
+ref=ce-lec:33
+why=$\cos^2(8\pi t)=\frac12+\frac12\cos(16\pi t)$ có tần số 8 Hz. Các thành phần là 4, 7 và 8 Hz nên $f_{\max}=8$ Hz, $f_s=16$ Hz.
+A=8 Hz mới là $f_{\max}$, chưa nhân đôi.
+B=7 Hz là tần số của $\cos(14\pi t)$, không phải tần số lớn nhất và chưa nhân đôi.
+C=14 Hz = 2×7, bỏ sót thành phần 8 Hz sinh ra từ $\cos^2$.
+@q ce-quiz-c2:06
+ref=ce-lec:37-39
+why=B là công thức công suất trung bình với giới hạn $T\to\infty$. C đúng vì tín hiệu tuần hoàn (khác 0) có năng lượng vô hạn, công suất trung bình hữu hạn.
+A=Chiều ngược lại không đúng: có tín hiệu công suất không tuần hoàn, ví dụ nhiễu hoặc dạng sóng của chuỗi bit ngẫu nhiên.
+D=Hai loại loại trừ nhau: năng lượng hữu hạn thì công suất bằng 0.
+@q ce-quiz-c2:07
+ref=ce-lec:37-40
+why=A tuần hoàn, B là hằng số khác 0, C có $|s(t)|=1$ với mọi t: cả ba kéo dài vô hạn, công suất hữu hạn khác 0.
+D=$P_T(t)$ là xung vuông hữu hạn dài T, năng lượng hữu hạn nên là tín hiệu năng lượng.
+@q ce-quiz-c2:08
+ref=ce-lec:51
+why=$T_b=1/R_b=1/(8\cdot10^6)=0.125\cdot10^{-6}$ s $=0.125\,\mu s=125$ ns, nên A và C là cùng một giá trị.
+B=0.125 s ứng với 8 bit/s.
+D=125 ps ứng với 8 Gbps.
+@q ce-quiz-c2:09
+ref=ce-lec:33
+why=Cần $f_s\ge2\cdot16=32$ kHz nhưng chỉ có 16 kHz, nên các bản sao phổ chồng lên nhau (D) và không khôi phục được tín hiệu gốc (C).
+A=Chỉ khôi phục được khi $f_s\ge32$ kHz.
+B=Vẫn thu được dãy mẫu và tín hiệu đầu ra, chỉ là bị sai lệch.
+@q ce-quiz-c2:10
+ref=ce-lec:36-37
+why=$E=\int_0^\infty A^2e^{-2at}dt=\frac{A^2}{2a}$, hữu hạn nên là tín hiệu năng lượng. Đề ngầm hiểu $t\ge0$; nếu lấy cả $t<0$ thì tích phân phân kỳ.
+A=Thiếu hệ số 2 xuất hiện khi bình phương hàm mũ.
+D=Năng lượng hữu hạn thì công suất trung bình bằng 0.
+@q ce-quiz-c2:11
+ref=none|bài giảng dùng hàm sinc và phổ xung vuông (tr. 5, 164) nhưng không có mục tính riêng phổ biên độ của rect
+why=$X(f)=\int_{-1/2}^{1/2}e^{-j2\pi ft}dt=\frac{\sin\pi f}{\pi f}$, bằng 1 tại $f=0$. Phổ biên độ là trị tuyệt đối nên phải có dấu $|\cdot|$.
+A=Biểu thức này nhận giá trị âm (ví dụ $1<f<2$) và không xác định tại $f=0$.
+B=Đã bổ sung $f=0$ nhưng vẫn âm ở một số tần số, trong khi biên độ không thể âm.
+D=Phổ phẳng bằng 1 là phổ của xung Dirac.
+@q ce-quiz-c2:12
+ref=ce-lec:36-37
+why=$x_2,x_3,x_4$ đều bị hàm mũ kéo tắt nhanh về 0 nên $\int|x|^2dt$ hữu hạn (thừa số $t$ ở $x_4$ không thắng được $e^{-|t|}$).
+A=$\sin(2\pi t)$ tuần hoàn, không tắt, năng lượng vô hạn: là tín hiệu công suất.
+@q ce-quiz-c2:13
+ref=ce-lec:33
+why=Theo định lý Nyquist–Shannon, $f_s\ge2f_{\max}$, nên mức nhỏ nhất là $2f_{\max}$.
+A=Chỉ đúng khi tỉ số $T_s/T$ hữu tỉ. Ví dụ $\cos(t)$ lấy mẫu với $T_s=1$ cho $\cos(n)$ không tuần hoàn.
+C=Không luôn đúng: có tín hiệu gồm các xung hẹp dần đặt đúng thời điểm lấy mẫu, năng lượng hữu hạn nhưng tổng bình phương các mẫu phân kỳ.
+D=Dãy mẫu không cho biết tín hiệu biến đổi thế nào giữa các mẫu, nên $x(t)$ có thể không tuần hoàn.
+@q ce-quiz-c2:14
+ref=ce-lec:36;ce-lec:41-42
+why=Đặt $u=2t-3$, $dt=du/2$, nên $E_y=\int x^2(2t-3)dt=\frac E2$. Dịch thời gian không đổi năng lượng, nén 2 lần thì giảm một nửa.
+A=Chỉ đúng nếu chỉ dịch mà không nén.
+C=$E/4$ sẽ ứng với nén 4 lần.
+D=$2E$ ứng với giãn 2 lần, tức $x(t/2)$.
+@q ce-quiz-c2:15
+ref=ce-lec:36-37
+why=Tổng hai tín hiệu năng lượng vẫn có năng lượng hữu hạn (A). Nhân với hàm bị chặn như $e^{-2|t|}\le1$ (B) hay $|\sin|\le1$ (C) không làm tăng năng lượng.
+D=$3x(t)+1$ tiến về 1 chứ không về 0 khi $x$ tắt, nên năng lượng vô hạn.
+@q ce-quiz-c2:16
+ref=ce-lec:37-39;ce-lec:42
+why=A: tuần hoàn thì năng lượng vô hạn, công suất hữu hạn. C: co trục thời gian không làm đổi công suất trung bình nên $x(2t)$ vẫn là tín hiệu công suất.
+B=Lặp lại mãi mãi nên năng lượng vô hạn, không thể là tín hiệu năng lượng.
+D=Nếu $x(t)\to L>0$ thì $\int x^2dt$ phân kỳ.
+@q ce-quiz-c2:17
+ref=ce-lec:33
+why=Các tần số là 1; 1.5; 2 Hz nên $f_{\max}=2$ Hz và $f_s=4$ Hz.
+A=1 Hz là tần số của thành phần đầu tiên.
+B=1.5 Hz là tần số của thành phần thứ hai.
+D=2 Hz là $f_{\max}$, chưa nhân đôi.
+@q ce-quiz-c2:18
+ref=ce-lec:35-36
+why=A có chu kỳ $\pi$. C có chu kỳ 0.5. D có góc tăng $\pi/2$ mỗi mẫu nên lặp lại sau 4 mẫu.
+B=Cần số nguyên N sao cho $2N=2\pi k$, tức $N=\pi k$, không có N nguyên dương nào vì $\pi$ vô tỉ.
+# quiz chương 3
+@q ce-quiz-c3:01
+ref=ce-lec:51;ce-lec:126
+why=$R_b$ là số bit mỗi giây nên mỗi bit kéo dài $T_b=1/R_b$.
+A=Sai thứ nguyên: thời gian không thể bằng tốc độ.
+C=Tốc độ càng cao thì mỗi bit phải càng ngắn, biểu thức này lại cho điều ngược lại.
+D=Thừa hệ số 2: trong $2/R_b$ giây truyền được 2 bit.
+@q ce-quiz-c3:02
+ref=ce-lec:56
+why=k bit có $2^k$ tổ hợp nên cần $m=2^k$ tín hiệu; mỗi ký hiệu chở k bit nên dài $T=kT_b$.
+A=Số tổ hợp là $2^k$, không phải $k^2$; T cũng thiếu $T_b$.
+B=Một ký hiệu mang k bit nên dài gấp k lần bit, không phải ngắn đi k lần.
+D=Đảo lẫn hai công thức.
+@q ce-quiz-c3:03
+ref=ce-lec:57-58
+why=Khoảng cách Hamming đếm số vị trí mà hai chuỗi cùng độ dài khác nhau.
+A=Tổng bình phương hiệu là cách tính kiểu Euclid, không phải định nghĩa khoảng cách Hamming.
+B=Đếm vị trí giống nhau là ngược với định nghĩa.
+D=Khoảng cách Euclid dùng cho không gian tín hiệu.
+@q ce-quiz-c3:04
+ref=ce-lec:52
+why=BER (bit error rate) đo tỉ lệ bit sai trong dãy bit truyền qua kênh.
+A=$R_b$ đo tốc độ, không đo lỗi.
+B=Băng thông là tài nguyên tần số.
+C=Độ phức tạp nói về chi phí xử lý.
+@q ce-quiz-c3:05
+ref=ce-lec:208
+why=Bài giảng nêu m-PAM là điều chế băng tần cơ sở, không gian tín hiệu 1 chiều, thông tin nằm ở biên độ xung.
+A=Thông dải 2 chiều là đặc điểm của 4-PSK trở lên hoặc QAM.
+B=Thông dải 1 chiều là m-ASK.
+D=Mọi tín hiệu m-PAM đều tỉ lệ với cùng một xung p(t) nên chỉ có 1 chiều.
+@q ce-quiz-c3:06
+ref=ce-lec:54
+why=Hai điều kiện: các bit độc lập thống kê (A) và bit 0, bit 1 cùng xác suất 0.5 (B).
+C=Luôn là bit 1 thì chuỗi hoàn toàn xác định, không mang thông tin.
+D=Chuỗi ngẫu nhiên không có chu kỳ; nếu có chu kỳ thì các bit phụ thuộc nhau.
+@q ce-quiz-c3:07
+ref=ce-lec:58-60;ce-lec:148;ce-lec:212
+why=Cả bốn đều đúng: gán nhãn là song ánh giữa $H_k$ và M (B) và thường dùng kiểu Gray để lỗi sang ký hiệu lân cận chỉ sai 1 bit (A); bộ tạo dạng xung quyết định băng thông (C) và biến các giá trị rời rạc thành dạng sóng tương tự (D).
+@q ce-quiz-c3:08
+ref=ce-lec:57-58
+why=So từng vị trí 10110 và 11011: khác ở vị trí 2, 3, 5 nên $d_H=3$ (C). Định nghĩa là số vị trí khác nhau (B) và được dùng để xác định khả năng phát hiện, sửa lỗi của mã (D).
+A=Ngược với định nghĩa.
+@q ce-quiz-c3:09
+ref=ce-lec:58-59
+why=Gán nhãn đúng phải là song ánh: 4 tín hiệu nhận 4 nhãn 2 bit khác nhau. B và C đều thoả. (Đề in $s_4=-\cos(2\pi f_0t+\pi/2)$, đúng ra bằng $s_2$; có lẽ ý đề là $-\sin$ như ví dụ trong bài giảng.)
+A=Dùng lẫn nhãn 1 bit và 2 bit; với m = 4 mọi nhãn phải dài 2 bit.
+D=$s_1$ và $s_3$ cùng nhận nhãn 10, bên thu không phân biệt được.
+@q ce-quiz-c3:10
+ref=ce-lec:58;ce-lec:148
+why=Gán nhãn nhị phân là ánh xạ 1-1 giữa véc-tơ k bit và tín hiệu trong chùm (C). Nhãn Gray khiến ký hiệu lân cận chỉ khác 1 bit nên nhầm sang bên cạnh chỉ sai 1 bit (D).
+A=Sinh ra dạng sóng $s(t)$ là việc của khối tạo dạng xung, sau bước gán nhãn.
+B=Gán nhãn chỉ đặt tên bit cho các điểm, không làm thay đổi năng lượng của chúng.
+@q ce-quiz-c3:11
+ref=ce-lec:54
+why=A: $E=0\cdot\frac12+1\cdot\frac12=\frac12$. D: chính là tính độc lập. C: các bit độc lập thì không tương quan nên phổ trải đều (bỏ qua vạch tần số 0 do trung bình khác 0).
+B=Vì $u^2=u$ khi $u\in\{0,1\}$ nên $E[u^2]=\frac12$. Giá trị $\frac14$ là phương sai.
+@q ce-quiz-c3:12
+ref=ce-lec:57-58
+why=Khoảng cách Hamming là một metric nên cả bốn tính chất đều đúng: đối xứng (A), bằng 0 khi và chỉ khi trùng nhau (B, C), và bất đẳng thức tam giác (D).
+@q ce-quiz-c3:13
+ref=ce-lec:57-58
+why=Mỗi véc-tơ trong $2^k$ véc-tơ có đúng k véc-tơ khác nó 1 bit, tổng $k2^k$. Mỗi cặp được đếm hai lần nên còn $k2^{k-1}$.
+A=$2^k$ là số véc-tơ, không phải số cặp.
+C=Thiếu hệ số k (k vị trí bit có thể khác nhau).
+D=k chỉ là số véc-tơ cách một véc-tơ cho trước 1 bit.
+@q ce-quiz-c3:14
+ref=ce-lec:61-62
+why=Bốn tín hiệu cùng sóng mang $\cos(2\pi f_0t)$ và khác nhau ở biên độ ±V, ±3V: đó là 4-ASK.
+A=PAM có cùng các mức biên độ nhưng không có sóng mang (băng cơ sở).
+B=PSK giữ biên độ không đổi, chỉ đổi pha; ở đây có hai độ lớn V và 3V.
+D=FSK dùng các tần số khác nhau; ở đây chỉ có $f_0$.
+@q ce-quiz-c3:15
+ref=ce-lec:61-62;ce-lec:56
+why=4 mức nên mỗi ký hiệu mang $\log_24=2$ bit (A), dữ liệu nằm ở 4 giá trị biên độ sóng mang (B).
+C=Thay đổi tần số là FSK.
+D=Ngược lại: $R=R_b/2$, tốc độ ký hiệu bằng nửa tốc độ bit.
+@q ce-quiz-c3:16
+ref=ce-lec:63
+why=2-FSK dùng $\cos(2\pi f_1t)$ và $\cos(2\pi f_2t)$ cho hai giá trị bit.
+A=2-PSK dùng một tần số, hai pha.
+B=2-ASK dùng một tần số, hai biên độ.
+D=PAM là điều chế băng cơ sở, thay đổi biên độ xung.
+# quiz chương 4
+@q ce-quiz-c4:01
+ref=ce-lec:74-77
+why=Cả bốn tín hiệu là bội số của cùng một hàm $P_T(t)\cos(2\pi f_0t)$ nên một véc-tơ cơ sở là đủ.
+A=4 là số tín hiệu trong chùm, không phải số chiều.
+B=Cần thêm thành phần độc lập, ví dụ $\sin(2\pi f_0t)$, mới có 2 chiều.
+D=Không có ba tín hiệu nào độc lập tuyến tính ở đây.
+@q ce-quiz-c4:02
+ref=ce-lec:79-80
+why=Trong cơ sở trực chuẩn, $s=(1,2)$ nên $E=1^2+2^2=5$.
+B=$\sqrt5$ là độ dài (chuẩn) của véc-tơ, năng lượng là bình phương của nó.
+C=3 là tổng các hệ số, quên bình phương.
+D=$\sqrt3$ không ứng với phép tính năng lượng nào ở đây.
+@q ce-quiz-c4:03
+ref=ce-lec:78
+why=Toạ độ là hệ số theo đúng thứ tự $b_1,b_2$: $(3,-4)$.
+A=Đảo thứ tự và mất dấu âm.
+B=Sai dấu cả hai hệ số.
+D=Đảo thứ tự và sai dấu số 3.
+@q ce-quiz-c4:04
+ref=ce-lec:73-76
+why=cos và sin trực giao khi $f_0=1/T$. Năng lượng của $P_T\cos$ là $T/2$ nên phải nhân $\sqrt{2/T}$ để có năng lượng 1.
+B=Trực giao nhưng năng lượng mỗi tín hiệu là $V^2T/2$, chưa chuẩn hoá.
+C=Hai tín hiệu có năng lượng $T/2$ và $2T$, không phải 1.
+D=Hai tín hiệu tỉ lệ nhau nên phụ thuộc tuyến tính, lại thiếu thành phần sin.
+@q ce-quiz-c4:05
+ans=A,B,D
+ref=ce-lec:74-77
+why=Gram–Schmidt dựng hệ trực chuẩn từ hệ tín hiệu cho trước (D), kết quả là một cơ sở của không gian tín hiệu (B). Sau khi loại các véc-tơ bằng 0, số véc-tơ còn lại chính là số chiều (A). Bài làm trong nguồn chỉ chọn B, D và chưa được chấm.
+C=Phép chiếu là phép tính trung gian bên trong thuật toán. Tìm hình chiếu lên một cơ sở đã có chỉ cần tích phân $\int a(t)b_j(t)dt$, không cần Gram–Schmidt.
+@q ce-quiz-c4:06
+ref=ce-lec:77
+why=Không gian tín hiệu là tập mọi tổ hợp tuyến tính của cơ sở (A), và cũng là tập mọi tổ hợp tuyến tính của các tín hiệu sinh (D).
+B=Hệ số $\alpha_i^2\ge0$ nên thiếu các tín hiệu có hệ số âm.
+C=Không chắc $s_1,s_2$ độc lập. Nếu $s_2$ tỉ lệ với $s_1$ thì chúng chỉ sinh ra không gian 1 chiều.
+@q ce-quiz-c4:07
+ref=ce-lec:73-78
+why=A là định nghĩa không gian tín hiệu. C là cách tính toạ độ $s_{ij}=\int s_i(t)b_j(t)dt$. D: các tín hiệu trực giao khác 0 luôn độc lập tuyến tính.
+B=Hệ trực chuẩn phải sinh ra đúng không gian S. Hệ thiếu phần tử hoặc nằm ngoài S thì không là cơ sở của S.
+@q ce-quiz-c4:08
+ref=ce-lec:73-76
+why=C: tích vô hướng $(1\cdot2-2\cdot1)/5=0$ và mỗi tín hiệu có năng lượng $(1+4)/5=1$. D chỉ đổi thứ tự. Cả hai đều trực chuẩn và sinh ra S.
+A=Trực giao nhưng mỗi tín hiệu có năng lượng 2, phải chia cho $\sqrt2$.
+B=Tích vô hướng $1\cdot1-1\cdot2=-1\ne0$ nên không trực giao.
+@q ce-quiz-c4:09
+ref=ce-lec:70-71
+why=Ergodic nghĩa là trung bình theo thời gian của một mẫu bằng trung bình thống kê, $\overline{X_n}=\overline X$ (D), nên chỉ cần một mẫu đủ dài để suy ra đặc trưng thống kê (B).
+A=Các mẫu độc lập với nhau không bảo đảm trung bình thời gian bằng trung bình thống kê.
+C=Cùng phân phối cũng chưa đủ. Ví dụ mỗi mẫu là một hằng số ngẫu nhiên: cùng phân phối nhưng không ergodic.
+@q ce-quiz-c4:10
+ref=ce-lec:73-74
+why="Chuẩn" nghĩa là mỗi tín hiệu cơ sở có năng lượng bằng 1.
+A=Bằng 0 thì tín hiệu là tín hiệu không, bị loại khỏi cơ sở.
+B=Hai tín hiệu khác nhau phải trực giao, tích phân tích bằng 0.
+D=Tổng năng lượng bằng số phần tử cơ sở d, không phải số tín hiệu m.
+@q ce-quiz-c4:11
+ref=ce-lec:74-77
+why=Gram–Schmidt lần lượt trừ hình chiếu rồi chuẩn hoá để tạo cơ sở trực chuẩn từ chùm tín hiệu bất kỳ.
+A=Nyquist–Shannon là định lý lấy mẫu.
+B=Viterbi dùng để giải mã mã chập.
+D=Lượng tử hoá làm rời rạc biên độ.
+@q ce-quiz-c4:12
+ref=ce-lec:77-79
+why=Mỗi toạ độ $a_j$ là hình chiếu của $a(t)$ lên $b_j(t)$, tính bằng $\int_0^Ta(t)b_j(t)dt$.
+A=Biến đổi Fourier cho phổ tần số.
+B=Nhân với chuỗi Dirac là lấy mẫu theo thời gian.
+C=Hàm tự tương quan dùng để tính mật độ phổ công suất.
+@q ce-quiz-c4:13
+ref=ce-lec:79-80
+why=Định lý 4.1: năng lượng được bảo toàn khi chiếu lên cơ sở trực chuẩn, $\int a^2(t)dt=\sum a_j^2$.
+A=Căn của năng lượng là độ dài véc-tơ.
+C=Không có hệ số 2 vì mỗi $b_j$ có năng lượng 1.
+D=Không nhân với số chiều d.
+@q ce-quiz-c4:14
+ref=ce-lec:81
+why=$k=\log_216=4$ bit mỗi ký hiệu nên $E_b=E_s/k=E_s/4$.
+B=Chỉ đúng khi mỗi ký hiệu mang 1 bit (m = 2).
+C=Chia cho k chứ không chia cho m.
+D=Ngược: $E_s=kE_b$.
+@q ce-quiz-c4:15
+ref=ce-lec:72
+why=Bài giảng liệt kê: tuyến tính, bất biến theo thời gian (A); $H(f)=1$ (B); nhiễu cộng $r=s+n$ (C).
+D=Nhiễu trắng có mật độ phổ hằng số $N_0/2$ ở mọi tần số.
+@q ce-quiz-c4:16
+ref=ce-lec:73-76
+why=Trực giao từng đôi (A) và năng lượng đơn vị (B) là định nghĩa. D đúng vì đổi tín hiệu khởi tạo sẽ cho cơ sở khác.
+C=d là số tín hiệu độc lập tuyến tính, $d\le m$. Ví dụ 2-PAM có m = 2 nhưng d = 1.
+# quiz chương 5
+@q ce-quiz-c5:01
+ref=ce-lec:88-92
+why=Cả bốn đều đúng: nhiễu có phần $e(t)$ ngoài S nên $r(t)\notin S$ (A); $n_S$ và $e$ độc lập (B); $r_S$ đủ thống kê (C); các $n_j$ độc lập, phương sai $N_0/2$ (D).
+@q ce-quiz-c5:02
+ref=ce-lec:93-97
+why=MAP cực tiểu xác suất lỗi (A). Khi các tín hiệu đồng xác suất, MAP và ML cho cùng kết quả (C). ML chọn $s_i$ cực đại $P(r=\rho|s_T=s_i)$ (D).
+B=Ngược lại: ML không dùng xác suất tiên nghiệm; MAP mới cần.
+@q ce-quiz-c5:03
+ref=ce-lec:89;ce-lec:97-98
+why=Mật độ Gauss giảm theo khoảng cách bình phương, nên cực đại khả năng tương đương cực tiểu $d_E^2$ (A, B, C); giả thiết nhiễu $n_j\sim N(0,N_0/2)$ là D.
+@q ce-quiz-c5:04
+ref=ce-lec:89-90;ce-lec:98
+why=Khi $s_T=s_i$, $r_j=s_{ij}+n_j$ có kỳ vọng $s_{ij}$, phương sai $N_0/2$ (A) và các thành phần độc lập (B). Câu A diễn đạt lẫn giữa $n_j$ và $r_j$: riêng $n_j$ có kỳ vọng 0.
+C=r có d thành phần nên mật độ là Gauss nhiều biến, không phải đơn biến.
+D=Mật độ tỉ lệ với $\exp(-d_E^2/N_0)$, tức giảm khi khoảng cách tăng.
+@q ce-quiz-c5:05
+ref=ce-lec:99
+why=A và D là định nghĩa vùng quyết định. C: trên biên, điểm cách đều hai hay nhiều tín hiệu.
+B=Phải là khoảng cách nhỏ hơn hoặc bằng, không phải lớn hơn hoặc bằng.
+@q ce-quiz-c5:06
+ref=ce-lec:97-98
+why=ML chọn điểm gần r nhất. Tới (1,0): $0.5^2+0.4^2=0.41$, nhỏ nhất.
+A=$d^2=1.5^2+0.4^2=2.41$.
+C=$d^2=0.5^2+0.6^2=0.61$, lớn hơn 0.41.
+D=$d^2=0.5^2+1.4^2=2.21$.
+@q ce-quiz-c5:07
+ref=ce-lec:99;ce-lec:249
+why=Biên chỉ phụ thuộc vị trí các điểm tín hiệu nên cố định; nhiễu lớn hơn thì điểm thu dễ vượt biên hơn.
+A=Biên không dịch chuyển theo nhiễu.
+C=Vùng Voronoi và $d_{\min}$ do chòm sao quyết định, không đổi khi nhiễu tăng.
+D=Vế sau sai: xác suất hậu nghiệm trên biên không trở thành 0 khi nhiễu tăng.
+@q ce-quiz-c5:08
+ref=ce-lec:91-92
+why=Bài giảng: $r_S(t)$, hình chiếu của $r(t)$ lên S, chứa thống kê đầy đủ; phần $e(t)$ ngoài S độc lập với tín hiệu nên bỏ được.
+A=$r(t)$ còn lẫn $e(t)$ không mang thông tin. Nó vẫn chứa đủ thông tin theo nghĩa hiển nhiên, nhưng không phải đại lượng rút gọn mà bài giảng gọi là thống kê đầy đủ.
+C=Loại vì theo cách dùng của bài giảng chỉ B được chọn. Nếu hiểu chặt theo toán học, $r(t)$ cũng là thống kê đủ hiển nhiên nên câu này có thể gây tranh cãi.
+D=Đã có B đúng.
+@q ce-quiz-c5:09
+ref=ce-lec:99
+why=$s_4=(-1,1)$ kề $s_3=(0,1)$ và $s_5=(-1,0)$, trung trực là $x=-\frac12$ và $y=\frac12$ nên A đúng. Tương tự $V(s_2)=\{x\ge\frac12,y\ge\frac12\}$, nằm trong góc phần tư thứ nhất nên B đúng.
+C=$V(s_4)$ kéo dài vô hạn ra ngoài, ví dụ (-5,5), nên không nằm trong ô vuông này.
+D=$V(s_4)$ không bị chặn nên không nằm trong hình tròn.
+@q ce-quiz-c5:10
+ref=ce-lec:97-99
+why=Khoảng cách bình phương tới (0,1): $0.2^2+0.3^2=0.13$, nhỏ nhất.
+B=$(0.507)^2+(0.007)^2\approx0.257$.
+C=$(0.907)^2+(0.007)^2\approx0.823$.
+D=$0.8^2+0.7^2=1.13$.
+@q ce-quiz-c5:11
+ref=ce-lec:99;ce-lec:132
+why=Biên giữa $+\alpha$ và $-\alpha$ là x = 0 nên $V(s_2)$ là nửa trục âm.
+A=Đó là vùng của $s_1=+\alpha$.
+C=Vùng này nằm bên phía $s_1$.
+D=Quá hẹp: các điểm trong $(-\alpha,0)$ cũng gần $s_2$ hơn.
+@q ce-quiz-c5:12
+ref=ce-lec:97-98;ce-lec:36
+why=Không nhiễu thì $r=hs$ với $0<h<1$: biên độ nhỏ đi (A) và năng lượng $h^2E_s<E_s$ vẫn hữu hạn (B).
+C=Trung bình của r là $hs$ nên phải tìm s làm nhỏ nhất $d_E(r,hs)$, không phải $d_E(r,s)$.
+D=Công suất tín hiệu bị nhân $h^2<1$ trong khi nhiễu giữ nguyên, nên SNR nhỏ hơn.
+# quiz chương 7
+@q ce-quiz-c7:01
+ref=ce-lec:127-129
+why=4 tín hiệu nên mỗi ký hiệu 2 bit. Phát 00|01|10|11, thu 01|01|11|10: sai ký hiệu 1, 3, 4 nên tỉ lệ lỗi ký hiệu là 3/4.
+B=3/8 là tỉ lệ lỗi bit (3 bit sai trong 8 bit).
+C=1/4 là tỉ lệ ký hiệu đúng.
+D=5/8 là tỉ lệ bit đúng.
+@q ce-quiz-c7:02
+ref=ce-lec:143-144
+why=Hai công thức chỉ khác hệ số 2 trong căn: cùng BER, trực giao cần $E_b/N_0$ gấp 2 lần, tức 3 dB (A); cùng $E_b/N_0$, đối cực có đối số erfc lớn hơn nên BER thấp hơn (C).
+B=erfc là hàm giảm nên đối cực có BER thấp hơn, không phải lớn hơn.
+D=Ngược: trực giao cần nhiều hơn chứ không phải một nửa.
+@q ce-quiz-c7:03
+ref=ce-lec:130
+why=Định nghĩa: $\mathrm{erfc}(x)=\frac2{\sqrt\pi}\int_x^\infty e^{-z^2}dz$.
+A=Đây là hàm mật độ của phân phối chuẩn.
+C=Sai hệ số và cận dưới phải là x.
+D=Không phải tích phân, và cũng không phải mật độ chuẩn đúng (thiếu hệ số 2).
+@q ce-quiz-c7:04
+ref=ce-lec:127-129
+why=A là công thức xác suất toàn phần. Với $P(s_i)=1/m$ nó trở thành B.
+C=Chỉ là xác suất lỗi có điều kiện khi đã phát $s_i$, chưa lấy trung bình trên mọi ký hiệu.
+D=Cũng là xác suất có điều kiện theo $s_i$.
+@q ce-quiz-c7:05
+ref=ce-lec:131-135
+why=Biên độ trên cơ sở trực chuẩn là $5\sqrt T$, phương sai nhiễu ở đề là $N_0$: $P=P(n>5\sqrt T)=\frac12\mathrm{erfc}\sqrt{\frac{25T}{2N_0}}$. Mỗi ký hiệu 1 bit nên $P_b=P_s$, cả A và B đúng.
+C=Thiếu T: năng lượng của $5P_T(t)$ là $25T$.
+D=Cùng lỗi thiếu T như C.
+@q ce-quiz-c7:06
+ref=ce-lec:130-131
+why=Đây là mật độ của phân phối chuẩn với trung bình $\mu$, độ lệch chuẩn $\sigma$.
+B=Cực đại nằm tại $x=\mu$.
+C=Đó là hàm mũ của một đa thức bậc hai, không phải đa thức bậc hai.
+D=$\sigma$ quyết định độ rộng và chiều cao của đường cong.
+@q ce-quiz-c7:07
+ref=ce-lec:130-131
+why=Đổi biến $t=\frac{u-\mu}{\sigma\sqrt2}$: $P(X>x)=\frac1{\sqrt\pi}\int_{\frac{x-\mu}{\sigma\sqrt2}}^\infty e^{-t^2}dt=\frac12\mathrm{erfc}(\cdot)$. Kiểm tra: tại $x=\mu$ được 1/2.
+A=Tại $x=\mu$ cho giá trị 1, trong khi đúng phải là 1/2.
+B=Đây là $P(X\le x)$.
+C=Tại $x=\mu$ cho giá trị 0.
+@q ce-quiz-c7:08
+ref=ce-lec:127-134;ce-lec:209-215
+why=Khoảng cách tới biên là $\alpha$ nên mỗi phía lỗi $q=\frac12\mathrm{erfc}(\alpha/\sqrt{N_0})$. Hai điểm trong lỗi $2q$, hai điểm ngoài lỗi $q$: trung bình $\frac{6q}4=\frac34\mathrm{erfc}(\alpha/\sqrt{N_0})$.
+A=Sai hệ số, và dùng $2\alpha$ (khoảng cách giữa hai điểm) thay cho $\alpha$ (tới biên).
+B=Hệ số đúng nhưng đối số dùng $2\alpha$.
+D=Sai cả hệ số lẫn đối số.
+@q ce-quiz-c7:09
+ref=ce-lec:81;ce-lec:209-215
+why=$P_s=\frac{m-1}m\mathrm{erfc}(\alpha/\sqrt{N_0})=\frac{15}{16}\mathrm{erfc}(\cdot)$. $E_s=\frac{m^2-1}3\alpha^2=85\alpha^2$, $E_b=E_s/4$ nên $\alpha^2=\frac{4E_b}{85}$.
+A=Hệ số 15/8 gấp đôi và đối số ứng với chòm sao 4 mức.
+C=Quên $k=4$: dùng $E_b$ thay cho $E_s$.
+D=Sai hệ số, mẫu số 5 là của m = 4 chứ không phải m = 16.
+@q ce-quiz-c7:10
+ref=ce-lec:145-147;ce-lec:250
+why=Mỗi điểm có 2 láng giềng cách $\alpha\sqrt2$, tới biên $\alpha/\sqrt2$, với $\alpha^2=E_s=2E_b$. Mỗi láng giềng góp $\frac12\mathrm{erfc}\sqrt{E_b/N_0}$, tổng $\mathrm{erfc}\sqrt{E_b/N_0}$.
+B=Hệ số 3/4 là của 4-PAM.
+C=Hệ số 3/2 tương ứng 3 láng giềng gần nhất, trong khi 4-PSK chỉ có 2.
+D=Hệ số 2 tương ứng 4 láng giềng gần nhất.

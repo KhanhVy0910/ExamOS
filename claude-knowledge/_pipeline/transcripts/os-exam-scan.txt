@@ -1,0 +1,950 @@
+@doc os-exam-gk20242
+Q|C30|2|3|Đồ thị phân phối tài nguyên
+Hệ thống có 4 tiến trình P1, P2, P3, P4 và các tài nguyên R1 (2 đơn vị), R2 (2 đơn vị), R3 (2 đơn vị). Trạng thái hiện tại:
+- P1 giữ R1 (1), yêu cầu R2 (1)
+- P2 giữ R2 (1), yêu cầu R3 (1)
+- P3 giữ R3 (1), chờ R1 (1)
+- P4 giữ R1 (1), R2 (1)
+Hệ thống có deadlock không?
+A) Có
+B) Cần thêm thông tin
+C) Không
+D) Không thể xác định
+ans=C|src=marked
+Q|TL1|3|3|Đèn báo (semaphore)
+(10 điểm) Cho 3 tiến trình (hoặc luồng) P1, P2, P3 thực hiện song song như bên dưới. Giả thiết rằng S1, S2 là các biến Semaphore được khởi tạo giá trị bằng 0. Các biến a, b, c, X kiểu nguyên.
+| P1 | P2 | P3 |
+|---|---|---|
+| a = 2 | b = 3 | c = 4 |
+| P(S1) | V(S1) | V(S1) |
+| P(S1) | b = b * 2 | P(S2) |
+| a = b + c | V(S2) | P(S2) |
+| V(S2) |  | X = b * a |
+(Các) giá trị có thể của biến X khi cả 3 tiến trình/luồng cùng kết thúc là? Hãy giải thích ngắn gọn.
+ans=X = 42 hoặc X = 60|src=derived
+exp=P1 chỉ qua được hai lệnh P(S1) sau khi cả P2 và P3 đã V(S1), lúc đó b = 3 và c = 4. Lệnh a = b + c của P1 chạy song song với b = b * 2 của P2: nếu a tính trước thì a = 3 + 4 = 7, nếu tính sau thì a = 6 + 4 = 10. P3 phải chờ hai lần V(S2), tức cả P1 và P2 đã xong, nên b = 6. Vậy X = 6·7 = 42 hoặc 6·10 = 60. Đã kiểm tra bằng cách duyệt mọi thứ tự thực hiện.
+Q|TL2|3|3|Đồ thị phân phối tài nguyên
+(15 điểm) Cho hệ thống gồm 4 tiến trình P1, P2, P3, P4 và 5 tài nguyên R1, R2, R3, R4, R5 như hình vẽ (R3 có 3 đơn vị, các tài nguyên khác có 1 đơn vị).
+1. Vẽ vào hình bên đồ thị phân phối tài nguyên cho hệ thống trên khi:
+- Tiến trình P1 đang sử dụng các tài nguyên R1, R2, R3;
+- P2 đang sử dụng R3 và yêu cầu R2, R5;
+- P3 đang sử dụng R5 và yêu cầu R3 và R4;
+- P4 đang sử dụng R3, R4 và yêu cầu R1.
+2. Hệ thống đang bế tắc (Đúng/sai)? Giải thích ngắn gọn.
+3. Khi P1 giải phóng R3, hệ thống cung cấp tài nguyên này cho P3 ngay lập tức thì hệ thống có an toàn không (Đúng/sai)? Giải thích.
+fig=3:.56,.47,.945,.655
+ans=2) Sai (không bế tắc); 3) Đúng (an toàn), ví dụ dãy P1, P4, P3, P2|src=derived
+exp=1) Cung cấp phát: R1→P1, R2→P1, R3→P1, R3→P2, R5→P3, R3→P4, R4→P4. Cung yêu cầu: P2→R2, P2→R5, P3→R3, P3→R4, P4→R1. 2) P1 không yêu cầu gì nên kết thúc, trả R1, R2, R3; P4 nhận R1, kết thúc, trả R3, R4; P3 nhận R3, R4, kết thúc, trả R5; P2 nhận R2, R5. Mọi tiến trình đều kết thúc nên không bế tắc. 3) Sau khi R3 chuyển từ P1 sang P3, P1 vẫn giữ R1, R2 và không yêu cầu gì nên kết thúc; tiếp theo P4 nhận R1, rồi P3 nhận R4, rồi P2 nhận R2, R5. Tồn tại dãy an toàn P1, P4, P3, P2 (giả thiết các yêu cầu nêu trong đề là toàn bộ nhu cầu còn lại).
+@doc os-exam-gk-bang
+Q|C18|2|4|Liên kết chương trình
+Linker (trình biên tập) có nhiệm vụ gì?
+A) Biên dịch mã nguồn
+B) Kết nối các module đối tượng và thư viện
+C) Thực thi chương trình
+D) Debug chương trình
+ans=B|src=derived
+@doc os-exam-gk-huy
+Q|A-C01|1,13|2|Trạng thái tiến trình
+Cho chương trình sau:
+```c
+int main () { int i = 0;
+  printf("Hello students\n");
+  for (i = 9; i > 3; i--)
+    if (i % 3 == 0) printf("Bye\n");
+  return 0; }
+```
+Sau khi thực hiện chương trình trên, tiến trình tương ứng sẽ chuyển sang trạng thái chờ đợi (waiting) bao nhiêu lần?
+A) 2
+B) 3
+C) 4
+D) 5
+ans=B|src=derived
+Q|A-C02|1,13|1|Phân loại hệ điều hành
+Hệ điều hành đầu tiên GM-NAA IO thuộc về lớp hệ thống nào?
+A) Xử lý theo lô đơn chương trình
+B) Xử lý theo lô đa chương trình
+C) Hệ thống chia sẻ thời gian
+D) Hệ thống thời gian thực
+ans=A|src=derived
+Q|A-C03|1,13|1|Bộ xử lý lệnh (Shell)
+Chương trình Shell có chức năng là:
+A) Che phủ các thành phần của hệ điều hành (HĐH)
+B) Cung cấp môi trường đối thoại người-máy
+C) Đảm bảo máy tính động ổn định, tin cậy
+D) Kiểm soát gas trong máy tính
+ans=B|src=derived
+Q|A-C13|2,14|2|Bộ điều phối
+Chương trình điều phối làm nhiệm vụ lựa chọn chương trình yêu cầu thực thi từ bộ nhớ ngoài và chuyển vào bộ nhớ trong là
+A) Medium-term scheduler
+B) CPU scheduler
+C) Long term scheduler
+D) Short-term scheduler
+ans=C|src=derived
+Q|A-C23|2,14|4|Địa chỉ trong phân trang
+Một chương trình được chia thành 8 trang. Kích thước 1 khung trang (frame) là 2KB. Biết bộ nhớ trong được chia thành 16 frame. Cần bao nhiêu bit để biểu diễn địa chỉ vật lý?
+A) 12
+B) 13
+C) 14
+D) 15
+ans=D|src=derived
+Q|A-C35|3,15|2|Điều phối đa xử lý
+Trong hệ thống đa xử lý đối xứng, khi chỉ sử dụng hàng đợi toàn cục, vấn đề nào sau đây có thể gặp phải?
+A) Nghẽn tại một bộ xử lý
+B) Mất cân bằng tải
+C) 2 bộ xử lý cùng chạy 1 tiến trình
+D) Không câu nào đúng
+ans=C|src=derived
+note=Trong ảnh gốc in "hàng đợi toàn cục bộ"; hiểu là "toàn cục" vì đề B câu 35 hỏi riêng về hàng đợi cục bộ.
+Q|A-C38|3,4,15,16|4|Lỗi trang
+Cho đoạn chương trình sau:
+```c
+int A[100][100];
+void main() {
+  for (int i = 0; i < 100; i++)
+    for (int j = 0; j < 100; j++)
+      A[i][j] = 0;
+}
+```
+Giả sử sau khi biên dịch và cho thực hiện chương trình, hệ thống cấp cho tiến trình 3 frame, trong đó 1 frame để lưu trữ phần code và 2 frame dùng để lưu trữ phần data. Biết kích thước mỗi frame là 100B, kích thước kiểu int là 4B. Thuật toán FIFO được áp dụng để thay thế trang. Có bao nhiêu lỗi trang xảy ra khi đoạn chương trình trên được thực hiện?
+A) 100
+B) 400
+C) 1000
+D) 10000
+ans=B|src=derived
+Q|B-C09|5,9|2|Tiêu chuẩn điều phối
+Trong hệ thống chia sẻ thời gian, yếu tố nào sau đây được quan tâm nhiều hơn?
+A) Thông lượng
+B) Thời gian tồn tại của tiến trình
+C) Thời gian chờ đợi của tiến trình
+D) Thời gian đáp ứng của tiến trình
+ans=D|src=derived
+Q|B-C10|5,9|1|Phân loại hệ điều hành
+Đâu là nhược điểm của hệ thống xử lý theo lô đa chương trình?
+A) Chia sẻ thời gian làm việc của bộ xử lý với các chương trình
+B) Chạy nhiều chương trình đồng thời trong bộ nhớ trong
+C) Không cho phép người dùng tương tác với chương trình
+D) Giảm lãng phí thời gian làm việc của bộ xử lý
+ans=C|src=derived
+Q|B-C11|6,10|1|Phân loại hệ điều hành
+Với hệ thống thời gian thực, tiêu chuẩn điều phối nào được áp dụng?
+A) Thời gian chờ đợi nhỏ nhất
+B) Thời gian phản hồi nhỏ nhất
+C) Công bằng
+D) Kịp thời hạn
+ans=D|src=derived
+Q|B-C14|6,10|2|Điều phối CPU
+Trong hệ thống có các tiến trình với các thông tin như trong bảng sau:
+| Tiến trình | CPU-Burst (ms) | Thời điểm xuất hiện | Độ ưu tiên |
+|---|---|---|---|
+| P1 | 24 | 0 | 3 |
+| P2 | 12 | 5 | 2 |
+| P3 | 10 | 8 | 4 |
+| P4 | 15 | 10 | 1 |
+Thời gian chờ đợi trung bình của các tiến trình khi điều phối theo FCFS là
+A) 18
+B) 23
+C) 20,75
+D) 19
+ans=C|src=derived
+Q|B-C15|6,10|2|Điều phối CPU
+Trong hệ thống có các tiến trình với các thông tin như trong bảng sau:
+| Tiến trình | CPU-Burst (ms) | Thời điểm xuất hiện | Độ ưu tiên |
+|---|---|---|---|
+| P1 | 24 | 0 | 3 |
+| P2 | 12 | 5 | 2 |
+| P3 | 10 | 8 | 4 |
+| P4 | 15 | 10 | 1 |
+Thời gian chờ đợi trung bình của các tiến trình khi điều phối theo SJN là
+A) 19
+B) 20,25
+C) 19,5
+D) 22
+ans=B|src=derived
+Q|B-C16|6,10|2|Điều phối CPU
+Trong hệ thống có các tiến trình với các thông tin như trong bảng sau:
+| Tiến trình | CPU-Burst (ms) | Thời điểm xuất hiện | Độ ưu tiên |
+|---|---|---|---|
+| P1 | 24 | 0 | 3 |
+| P2 | 12 | 5 | 2 |
+| P3 | 10 | 8 | 4 |
+| P4 | 15 | 10 | 1 |
+Thời gian chờ đợi trung bình của các tiến trình khi điều phối theo SRTF là
+A) 9,25
+B) 13,25
+C) 21,5
+D) 15,75
+ans=D|src=derived
+Q|B-C17|6,10|2|Điều phối CPU
+Trong hệ thống có các tiến trình với các thông tin như trong bảng sau:
+| Tiến trình | CPU-Burst (ms) | Thời điểm xuất hiện | Độ ưu tiên |
+|---|---|---|---|
+| P1 | 24 | 0 | 3 |
+| P2 | 12 | 5 | 2 |
+| P3 | 10 | 8 | 4 |
+| P4 | 15 | 10 | 1 |
+Thời gian chờ đợi trung bình của các tiến trình khi điều phối theo Round Robin với quantum = 4 (ms) là
+A) 25,275
+B) 24
+C) 30,25
+D) 22,225
+note=Tính ra 31,25 (P3 đến lúc t = 8 đứng trước P1 vừa hết lượt) hoặc 32,25 (P1 đứng trước P3); không phương án nào khớp, gần nhất là C.
+Q|B-C18|6,10|3|Kiểm tra và xác lập (Test and Set)
+Theo phương pháp kiểm tra và xác lập, trước khi vào đoạn găng, tiến trình cần phải kiểm tra
+A) byte khoá của tiến trình khác
+B) khoá chung của tài nguyên
+C) lệnh Testand Set
+D) lệnh Swap
+ans=B|src=derived|sel=C
+Q|B-C19|6,10|2|Bộ nhớ của tiến trình
+Cho đoạn chương trình sau:
+```c
+#include <windows.h>
+#include <stdio.h>
+int x = 2, y = 3;
+void T1(){ while(1){ x = y + 1; printf("%6d", x); } }
+void T2(){ while(1){ y = 2; y = y + 2; } }
+int main(){
+  HANDLE h1, h2; DWORD Id;
+  h1=CreateThread(NULL,0,(LPTHREAD_START_ROUTINE)T1,NULL,0,&Id);
+  h2=CreateThread(NULL,0,(LPTHREAD_START_ROUTINE)T2,NULL,0,&Id);
+  WaitForSingleObject(h1,INFINITE);
+  WaitForSingleObject(h2,INFINITE);
+  return 0; }
+```
+Biến x, y nằm trong vùng nào của tiến trình tương ứng?
+A) mã lệnh
+B) dữ liệu
+C) stack
+D) thanh ghi
+ans=B|src=derived
+Q|B-C20|6,10|3|Tương tranh giữa các luồng
+Cho đoạn chương trình sau:
+```c
+int x = 2, y = 3;
+void T1(){ while(1){ x = y + 1; printf("%6d", x); } }
+void T2(){ while(1){ y = 2; y = y + 2; } }
+```
+Hàm main tạo hai luồng chạy song song T1 và T2. Các giá trị nào có thể được in ra?
+A) 1,2,3
+B) 4,5,6
+C) 2,4,6
+D) 3,4,5
+ans=D|src=derived
+Q|B-C24|6,10|4|Địa chỉ trong phân trang
+Một chương trình được chia thành 8 trang. Kích thước 1 khung trang (frame) là 1KB. Cần bao nhiêu bit để biểu diễn địa chỉ logic?
+A) 11
+B) 12
+C) 13
+D) 14
+ans=C|src=derived
+Q|B-C31|7,11|2|Điều phối đa xử lý
+Trong điều phối hệ thống đa xử lý, khi chỉ có local queue thì có thể gặp vấn đề nào sau đây?
+A) Tắc nghẽn tại một bộ xử lý
+B) Sự mất cân bằng tải
+C) Sự thất lạc tiến trình
+D) Không câu nào đúng
+ans=B|src=derived
+Q|B-C34|7,11|1|Bộ xử lý lệnh (Shell)
+Vai trò của trình thông dịch lệnh SHELL là
+A) Ẩn thông tin chi tiết về kernel của HĐH
+B) Thực hiện lời gọi hệ thống
+C) Quản lý bộ lệnh
+D) Cung cấp môi trường giao tiếp giữa người dùng và máy
+ans=D|src=derived
+Q|B-C35|7,11|2|Điều phối đa xử lý
+Trong hệ thống đa xử lý đối xứng, khi chỉ sử dụng hàng đợi cục bộ, vấn đề nào sau đây có thể gặp phải?
+A) Nghẽn tại một bộ xử lý
+B) Mất cân bằng tải
+C) Mất tiến trình
+D) Không câu nào đúng
+ans=B|src=derived
+@doc os-exam-thu20202
+Q|21|7|2|Bộ điều phối
+(2 điểm) Hãy giải thích sự khác nhau giữa 2 bộ Job Scheduler và CPU Scheduler.
+ans=Job Scheduler chọn công việc từ bộ nhớ ngoài nạp vào bộ nhớ trong, chạy không thường xuyên và quyết định mức đa chương trình; CPU Scheduler chọn tiến trình trong hàng đợi sẵn sàng để cấp CPU, chạy rất thường xuyên nên phải nhanh.|src=derived
+exp=Xem os-lec-ch02 trang 35–37. (1) Nguồn chọn: Job Scheduler (long-term) lấy từ hàng đợi công việc ở bộ nhớ ngoài, CPU Scheduler (short-term) lấy từ hàng đợi sẵn sàng. (2) Tần suất: Job Scheduler có thể vài giây hoặc vài phút mới chạy một lần, CPU Scheduler chạy khoảng 100ms/lần. (3) Yêu cầu tốc độ: Job Scheduler có thể chậm, CPU Scheduler phải nhanh vì thời gian điều phối là thời gian phí. (4) Vai trò: Job Scheduler điều khiển số tiến trình trong bộ nhớ và nên trộn hợp lý tiến trình thiên về tính toán và thiên về vào ra.
+@doc os-exam-gk-hai
+Q|D1-01|1,7|1|Khái niệm hệ điều hành
+Quan điểm: "Hệ điều hành là hệ thống chương trình nhằm tạo ra một máy ảo trên một máy vật lý" là của:
+A) Người dùng
+B) Quản lý
+C) Tất cả các quan niệm trên
+D) Hệ thống
+E) Kỹ thuật
+ans=E|src=student|sel=E
+Q|D1-05|1,7|4|Cấp phát vùng nhớ
+Hãy chỉ ra thuật ngữ không nằm cùng nhóm với các thuật ngữ còn lại
+A) First-Fit
+B) Buddy - Allocation
+C) Next-Fit
+D) LRU
+E) Best-Fit
+ans=D|src=student|sel=D
+Q|D1-06|1,7|4|Thay thế trang
+Hãy cho biết các trang còn lại trong bộ nhớ sau khi kết thúc dãy truy nhập sau: 1, 2, 3, 4, 2, 5, 4, 1, 3, 5, 3, 2, 3, 2; nếu hệ thống có 3 trang vật lý và sử dụng thuật toán đổi trang FIFO:
+A) 1, 2, 5
+B) 1, 3, 5
+C) Không có câu trả lời đúng
+D) 2, 3, 5
+E) 1, 2, 3
+ans=E|src=student|sel=E
+Q|D1-07|1,7|4|Thay thế trang
+Hãy cho biết các trang còn lại trong bộ nhớ sau khi kết thúc dãy truy nhập sau: 1, 2, 3, 4, 2, 5, 4, 1, 3, 5, 3, 2, 3, 2; nếu hệ thống có 3 trang vật lý và sử dụng thuật toán đổi trang LRU:
+A) 1, 3, 4
+B) 2, 4, 5
+C) Không có câu trả lời đúng
+D) 1, 3, 5
+E) 2, 3, 5
+ans=E|src=student|sel=E
+Q|D1-12|1,7|2|Điều phối CPU
+Giả thiết có 5 tiến trình đang trong trạng thái sẵn sàng thực hiện với các tham số như sau (thời gian tính theo đơn vị ms):
+| Tiến trình | Thời gian thực hiện | Thời điểm xuất hiện |
+|---|---|---|
+| P1 | 7 | 0 |
+| P2 | 3 | 1 |
+| P3 | 4 | 2 |
+| P4 | 2 | 3 |
+| P5 | 5 | 4 |
+Thời gian chờ đợi trung bình khi áp dụng thuật toán điều độ FCFS là
+A) 7,4
+B) 8,4
+C) Tất cả các giá trị trên đều sai
+D) 9,0
+E) 9,4
+ans=A|src=student|sel=A
+Q|D1-13|1,7|2|Điều phối CPU
+Giả thiết có 5 tiến trình đang trong trạng thái sẵn sàng thực hiện với các tham số như sau (thời gian tính theo đơn vị ms):
+| Tiến trình | Thời gian thực hiện | Thời điểm xuất hiện |
+|---|---|---|
+| P1 | 7 | 0 |
+| P2 | 3 | 1 |
+| P3 | 4 | 2 |
+| P4 | 2 | 3 |
+| P5 | 5 | 4 |
+Thời gian chờ đợi trung bình khi áp dụng thuật toán điều độ SJF là
+A) 7,0
+B) 8,8
+C) Tất cả các giá trị trên đều sai
+D) 6,8
+E) 5,0
+ans=D|src=student|sel=D
+Q|D1-14|1,7|2|Luồng (thread)
+Chọn giải thích hợp lý nhất cho phát biểu: Tiến trình đa luồng nhanh hơn tiến trình đơn luồng
+A) Luôn đúng. Do vậy trong các hệ điều hành tiên tiến mới sử dụng mô hình này
+B) Đúng khi tiến trình thực hiện nhiều tính toán.
+C) Đúng khi tiến trình thực hiện nhiều vào ra.
+D) Sai do tiến trình đa luồng và tiến trình đơn luồng có tốc độ thực hiện như nhau
+E) Luôn sai, do phải tốn thời gian chuyển đổi giữa các luồng trong tiến trình đa luồng
+ans=C|src=derived|sel=D
+Q|D1-16|2,8|1|Lời gọi hệ thống
+Hãy chọn phát biểu hợp lý nhất. Lời gọi hệ thống trong hệ điều hành nhằm mục đích
+A) Khởi tạo, hủy bỏ và đồng bộ các tiến trình trong hệ thống
+B) Cấp phát, thu hồi bộ nhớ đã cấp
+C) Sử dụng các dịch vụ của hệ điều hành
+D) Quản lý tài nguyên trong hệ thống
+E) Không có câu trả lời nào đúng
+ans=C|src=derived|sel=A
+Q|D1-17|2,8|1|Tính chất cơ bản của hệ điều hành
+Yêu cầu nào dưới đây thuộc về tính an toàn của hệ điều hành
+A) Thích nghi với thay đổi trong tương lai
+B) Nhiều mức khai thác với hiệu quả khác nhau
+C) Thiết bị chậm không ảnh hưởng tới hệ thống
+D) Hoạt động phải chính xác tuyệt đối
+E) Không bị truy nhập bất hợp lệ
+ans=E|src=student|sel=E
+Q|D1-18|2,8|4|Phân đoạn
+Một chương trình có cấu trúc theo chiến lược phân đoạn. Khi thực hiện, bảng quản lý đoạn của chương trình có giá trị như bảng SCB dưới đây:
+| Đoạn | M | A | L |
+|---|---|---|---|
+| 0 | 1 | 252 | 600 |
+| 1 | 1 | 2300 | 14 |
+| 2 | 1 | 90 | 100 |
+| 3 | 1 | 1327 | 580 |
+| 4 | 1 | 1952 | 96 |
+Các địa chỉ logic: A = <3,400>; B = <0,430>; C = <1,10>; D = <4,112>.
+Hãy cho biết địa chỉ logic nào sinh ra kết quả: địa chỉ vật lý 980 (câu trả lời là E nếu không có địa chỉ logic nào thỏa mãn)
+A) <3,400>
+B) <0,430>
+C) <1,10>
+D) <4,112>
+E) Không có địa chỉ logic nào thỏa mãn
+ans=E|src=student|sel=E
+Q|D1-19|2,8|4|Phân đoạn
+Một chương trình có cấu trúc theo chiến lược phân đoạn, bảng SCB: đoạn 0 (A = 252, L = 600); đoạn 1 (2300, 14); đoạn 2 (90, 100); đoạn 3 (1327, 580); đoạn 4 (1952, 96), tất cả M = 1. Các địa chỉ logic: A = <3,400>; B = <0,430>; C = <1,10>; D = <4,112>.
+Hãy cho biết địa chỉ logic nào sinh ra kết quả: lỗi truy nhập (câu trả lời là E nếu không có địa chỉ logic nào thỏa mãn)
+A) <3,400>
+B) <0,430>
+C) <1,10>
+D) <4,112>
+E) Không có địa chỉ logic nào thỏa mãn
+ans=D|src=student|sel=D
+Q|D1-20|2,8|4|Phân đoạn
+Một chương trình có cấu trúc theo chiến lược phân đoạn, bảng SCB: đoạn 0 (A = 252, L = 600); đoạn 1 (2300, 14); đoạn 2 (90, 100); đoạn 3 (1327, 580); đoạn 4 (1952, 96), tất cả M = 1. Các địa chỉ logic: A = <3,400>; B = <0,430>; C = <1,10>; D = <4,112>.
+Hãy cho biết địa chỉ logic nào sinh ra kết quả: địa chỉ vật lý 682 (câu trả lời là E nếu không có địa chỉ logic nào thỏa mãn)
+A) <3,400>
+B) <0,430>
+C) <1,10>
+D) <4,112>
+E) Không có địa chỉ logic nào thỏa mãn
+ans=B|src=student|sel=B
+Q|D1-21|2,8|4|Phân đoạn
+Một chương trình có cấu trúc theo chiến lược phân đoạn, bảng SCB: đoạn 0 (A = 252, L = 600); đoạn 1 (2300, 14); đoạn 2 (90, 100); đoạn 3 (1327, 580); đoạn 4 (1952, 96), tất cả M = 1. Địa chỉ logic <2, 70> sinh ra địa chỉ vật lý
+A) 100
+B) Lỗi truy nhập
+C) Không có câu trả lời đúng
+D) 160
+E) 190
+ans=D|src=student|sel=D
+Q|D1-23|2,8|1|Phân loại hệ điều hành
+"Hệ thống thực hiện nạp lần lượt từng chương trình vào bộ nhớ để thực hiện. Khi một chương trình kết thúc hệ thống sẽ tự động nạp chương trình tiếp theo vào bộ nhớ" được gọi là:
+A) Hệ thống xử lý theo lô đơn chương trình
+B) Hệ thống xử lý theo lô đa chương trình
+C) Hệ thống phân chia thời gian
+D) Hệ thống thời gian thực
+E) Hệ thống song song
+ans=A|src=student|sel=A
+Q|D1-25|2,8|1|Tính chất cơ bản của hệ điều hành
+"Hệ điều hành cần phải có nhiều mức khai thác khác nhau với hiệu quả ứng với trình độ và kinh nghiệm của người dùng" là tính chất
+A) An toàn
+B) Thuận tiện
+C) Tổng quát theo thời gian
+D) Hiệu quả
+E) Tin cậy cao
+ans=B|src=derived|sel=B
+note=Cùng câu này, bài thi trên Teams trong tệp (câu 19) thí sinh chọn "Hiệu quả"; bài giảng xếp ý này vào tính thuận tiện.
+Q|D1-TL1|3|3|Đèn báo (semaphore)
+(10 điểm) Cho 3 luồng P1, P2, P3 thực hiện song song như bên dưới. Giả thiết S1, S2, S3 là các biến Semaphore được khởi tạo giá trị bằng 0. Các biến a, b kiểu nguyên và có giá trị ban đầu là: a = 3, b = 2.
+| P1 | P2 | P3 |
+|---|---|---|
+| P(S2) | b = b + a | P(S1) |
+| P(S3) | V(S1) | a = a + b |
+| b = b * a | b = b * 2 | a = a * 2 |
+|  | V(S2) | V(S3) |
+Hãy cho biết giá trị có thể của các biến a, b khi cả 3 tiến trình/luồng cùng kết thúc và giải thích lý do.
+ans=(a = 16, b = 160) hoặc (a = 26, b = 260)|src=derived
+exp=P2 chạy trước: b = 2 + 3 = 5 rồi V(S1) cho P3 chạy. Lệnh a = a + b của P3 và b = b * 2 của P2 chạy song song. Nếu P3 đọc b trước khi nhân đôi: a = 3 + 5 = 8, a = 16; nếu sau: a = 3 + 10 = 13, a = 26. P1 chờ cả S2 và S3 nên chạy cuối với b = 10: b = 10·16 = 160 hoặc 10·26 = 260. Đã kiểm tra bằng cách duyệt mọi thứ tự thực hiện.
+Q|D1-TL2|4|4|Trang nhiều mức
+(15 điểm) Một hệ thống máy tính có 32 bit địa chỉ vật lý và dùng chiến lược phân trang để quản lý bộ nhớ với kích thước của trang là 4KB. Giả thiết rằng mỗi phần tử trong bảng quản lý trang của một chương trình sẽ cần 1 bit cho trường dấu hiệu, 2 bit cho mức đặc quyền, 1 bit cho biết kiểu truy xuất trang (read/write) và 8 bit ghi lại số lần truy nhập tới trang. Hãy cho biết:
+- Hệ thống cần bao nhiêu bit để đánh địa chỉ một trang vật lý? Lý do.
+- Mỗi phần tử trong bảng quản lý trang chiếm bao nhiêu byte? Lý do.
+- Nếu hệ thống hỗ trợ một không gian địa chỉ logic lên tới 36 bit, hãy cho biết kích thước vùng nhớ cần thiết để lưu trữ bảng quản lý trang trong trường hợp chương trình sử dụng toàn bộ bộ nhớ logic cho phép.
+- Để giảm kích thước bộ nhớ dành cho bảng quản lý trang, hệ thống sử dụng trang nhiều mức. Biết rằng kích thước mỗi phần tử trong bảng quản lý trang và các bảng trang ngoài là bằng nhau, các bảng trang ngoài luôn nằm gọn trong một trang. Vậy hệ thống nên sử dụng trang bao nhiêu mức và 36 bit địa chỉ logic nên được phân chia tham chiếu tới các bảng trang như thế nào?
+note=Mép phải trang ảnh bị cắt vài chữ; các chữ bị cắt được đoán theo ngữ cảnh.
+ans=20 bit; 4 byte; 64MB; trang 3 mức, chia 4 – 10 – 10 – 12 bit|src=derived
+exp=Trang 4KB = 2^12 nên độ lệch 12 bit, số hiệu trang vật lý 32 − 12 = 20 bit. Mỗi phần tử: 20 + 1 + 2 + 1 + 8 = 32 bit = 4 byte. Địa chỉ logic 36 bit có 2^24 trang, bảng trang 2^24 × 4B = 2^26 = 64MB. Một trang chứa 4096/4 = 1024 = 2^10 phần tử nên mỗi mức dùng tối đa 10 bit; 24 bit số hiệu trang cần 3 mức: mức ngoài cùng 4 bit, hai mức sau mỗi mức 10 bit, còn 12 bit độ lệch. Lý thuyết: os-lec-ch04 trang 209–213.
+Q|D2-18|6|4|Phân đoạn
+Một chương trình có cấu trúc theo chiến lược phân đoạn, bảng SCB: đoạn 0 (A = 252, L = 600); đoạn 1 (2300, 14); đoạn 2 (90, 100); đoạn 3 (1327, 580); đoạn 4 (1952, 96), tất cả M = 1. Địa chỉ vật lý 1530 thuộc về đoạn nào?
+A) Đoạn 0
+B) Đoạn 1
+C) Không thuộc về chương trình trên
+D) Đoạn 2
+E) Đoạn 3
+ans=E|src=student|sel=E
+Q|D2-TL1|9,10|4|Kết hợp phân trang – phân đoạn
+(10 điểm) Xét một hệ thống được quản lý theo chiến lược kết hợp phân trang – phân đoạn với kích thước trang vật lý là 1000 bytes (để đơn giản trong tính toán). Một chương trình gồm 5 đoạn có kích thước lần lượt là 6745 byte, 8434 byte, 4668 byte, 12456 byte và 9910 byte. Biết rằng khi thực hiện chương trình, bảng quản lý đoạn và các bảng quản lý trang luôn được nạp vào các trang riêng biệt.
+- Hãy điền thông tin còn thiếu ở trong bảng quản lý đoạn:
+| M | A | L |
+|---|---|---|
+| 1 | 17 | … |
+| 1 | 18 | … |
+| 1 | 10 | … |
+| 1 | 16 | … |
+| 1 | 19 | 10 |
+- Nếu sử dụng chiến lược nạp toàn bộ chương trình khi thực hiện, hãy cho biết để thực hiện chương trình này cần bao nhiêu trang vật lý (kể cả các trang dành cho phần quản lý). Giải thích lý do.
+- Địa chỉ vật lý tương ứng với địa chỉ tương đối 2356 của đoạn số 2 là bao nhiêu nếu các phần tử bảng quản lý trang của đoạn 2 có giá trị lần lượt là 7, 4, 12, 9, 6. Giải thích lý do.
+ans=L = 7, 9, 5, 13, 10; cần 50 trang vật lý; địa chỉ vật lý 12356|src=derived
+exp=L là số trang của đoạn, làm tròn lên: 6745 → 7, 8434 → 9, 4668 → 5, 12456 → 13, 9910 → 10 (khớp giá trị 10 cho sẵn). Số trang = 44 trang nội dung + 5 trang chứa bảng trang (mỗi đoạn một bảng) + 1 trang chứa bảng đoạn = 50. Địa chỉ 2356 = trang 2, độ lệch 356; phần tử số 2 của bảng trang là 12 nên địa chỉ vật lý = 12 × 1000 + 356 = 12356. Lý thuyết: os-lec-ch04 trang 225–229.
+Q|D2-TL2|10|3|Đèn báo (semaphore)
+(15 điểm) Giả thiết 3 tiến trình P1, P2, P3 sử dụng chung 2 tài nguyên R1 và R2. Tài nguyên R1 có khả năng phục vụ bằng 2 và được điều độ bằng đèn báo S1. Tài nguyên R2 có khả năng phục vụ bằng 1 và được điều độ bởi đèn báo S2. (Phần còn lại của đề và bảng thời điểm – tiến trình/sự kiện – đèn báo bị cắt khỏi ảnh.)
+partial=1
+fig=10:.0,.83,1,1
+Q|D3-02|11|3|Xử lý bế tắc
+Các giải thuật xử lý bế tắc được áp dụng cho các hệ thống mà tổn hại do bế tắc gây ra lớn là
+A) Phòng ngừa
+B) Phòng tránh
+C) Nhận biết và khắc phục
+D) Cả 2 phương pháp (A) và (B)
+E) Cả 3 phương pháp (A) (B) và (C)
+ans=D|src=derived
+Q|D3-07|12|2|Điều phối CPU
+Giả thiết có 5 tiến trình đang trong trạng thái sẵn sàng thực hiện với các tham số như sau (thời gian tính theo đơn vị ms):
+| Tiến trình | Thời gian thực hiện | Thời điểm xuất hiện |
+|---|---|---|
+| P1 | 7 | 0 |
+| P2 | 3 | 1 |
+| P3 | 4 | 2 |
+| P4 | 2 | 3 |
+| P5 | 5 | 4 |
+Thời gian chờ đợi trung bình khi áp dụng thuật toán điều độ SRT là
+A) 7,0
+B) 8,8
+C) Tất cả các giá trị trên đều sai
+D) 6,8
+E) 5,0
+ans=E|src=student|sel=E
+note=Bảng số liệu bị che một phần ở trang này; lấy theo bảng giống hệt ở câu 12–13 đề 1 cùng tệp.
+Q|D3-12|13|1|Phân loại hệ điều hành
+Hệ thống nạp nhiều chương trình vào bộ nhớ tại một thời điểm, mỗi chương trình được sử dụng Processor trong một khoảng thời gian nhất định, rồi chuyển sang tiến trình khác là
+A) Hệ thống xử lý theo lô đơn chương trình
+B) Hệ thống xử lý theo lô đa chương trình
+C) Hệ thống phân chia thời gian
+D) Hệ thống thời gian thực
+E) Hệ thống song song
+ans=C|src=derived
+Q|D3-15|13,14|2|Điều phối CPU
+Trong các chiến lược điều phối CPU sau, chiến lược nào được chờ đợi đưa ra thời gian chờ đợi trung bình nhỏ nhất
+A) Đến trước phục vụ trước
+B) Đến sau phục vụ trước
+C) Tiến trình dài phục vụ sau
+D) Chiến lược vòng tròn
+E) Các chiến lược có thời gian chờ đợi tương đương
+ans=C|src=derived
+Q|D3-TL1|16,18|4|Buddy Allocation
+(1,0 điểm) Giả thiết hệ thống có bộ nhớ kích thước 256K và được quản lý theo phương pháp phân chương động với thuật toán cung cấp nhớ Buddy allocation. Hãy vẽ trạng thái bộ nhớ sau khi chuỗi yêu cầu bộ nhớ 14K, 26K, 9K và 44K được đáp ứng. Tổng phí tổn bộ nhớ gây ra do hiện tượng phân đoạn trong là bao nhiêu?
+ans=Các khối cấp: 16K, 32K, 16K, 64K; tổng phân đoạn trong 35K|src=derived
+exp=14K cần khối 16K: chia 256 → 128 → 64 → 32 → 16, cấp 0–16K. 26K cần 32K: cấp 32–64K. 9K cần 16K: cấp 16–32K. 44K cần 64K: cấp 64–128K. Trạng thái: 0–16K (14K), 16–32K (9K), 32–64K (26K), 64–128K (44K), 128–256K trống. Phân đoạn trong: 2 + 7 + 6 + 20 = 35K. Lý thuyết: os-lec-ch04 trang 99–113.
+=|os-exam-ck20241:91b56e|16,18|D3-TL2
+Q|D4-26|18|4|Bảng quản lý trang
+Một hệ thống hỗ trợ địa chỉ vật lý và địa chỉ logic 32 bit. Hệ thống dùng chiến lược phân trang một mức với kích thước trang là 4KB. Giả thiết rằng mỗi phần tử trong bảng trang cần 1 bit cho trường dấu hiệu, 2 bit cho mức đặc quyền và 1 bit cho biết kiểu truy xuất trang (read/write). Hãy cho biết mỗi phần tử trong PCB chiếm bao nhiêu bit
+A) 16
+B) 18
+C) 20
+D) 22
+E) 24
+ans=E|src=derived
+Q|D4-29|18|4|Kết hợp phân trang – phân đoạn
+Một hệ thống được quản lý theo chiến lược kết hợp phân trang – phân đoạn với kích thước trang vật lý là 1000 bytes (để đơn giản trong tính toán). Một chương trình gồm 5 đoạn lần lượt có kích thước là 6745byte, 8434byte, 4668byte, 12456byte và 9910byte. Biết rằng khi thực hiện chương trình, bảng quản lý đoạn và các bảng quản lý trang luôn được nạp vào các trang riêng biệt. Hãy cho biết, nếu nạp toàn bộ chương trình khi thực hiện, cần bao nhiêu trang vật lý (kể cả các trang dành cho phần quản lý)
+A) 44
+B) 49
+C) Tất cả các đáp án khác đều sai
+D) 61
+E) 50
+ans=E|src=derived
+Q|T-06|19|2|Điều phối CPU
+Những giải thuật điều phối processor nào dưới đây là điều phối độc quyền
+A) SRTF
+B) SJF
+C) FCFS
+D) RR
+ans=B,C|src=student|sel=B,C
+Q|T-07|19|3|Kiểm tra và xác lập (Test and Set)
+Phát biểu nào dưới đây KHÔNG chính xác: Thuật toán Test And Set mở rộng, phiên bản điều độ cho nhiều tiến trình cho phép:
+A) Tiến trình phải chờ đợi khi yêu cầu tới một tài nguyên đang bị sử dụng
+B) Đảm bảo các tài nguyên không phải phục vụ nhiều hơn 1 tiến trình tại 1 thời điểm
+C) Hủy bỏ hiện tượng chờ đợi tài nguyên vô hạn
+D) Loại bỏ hiện tượng chờ đợi tích cực
+E) Khi tài nguyên tự do, tiến trình cần sẽ được quyền sử dụng ngay lập tức
+ans=D|src=student|sel=D
+Q|T-11|20,21|1|Hệ thống phân chia thời gian
+Trong một hệ thống phân chia thời gian, processor buộc phải chuyển cho một tiến trình khác khi
+A) Tiến trình đang thực hiện thực hiện một chương trình con
+B) Tiến trình đang thực hiện hết thời gian sử dụng processor
+C) Một yêu cầu vào ra thực hiện xong
+D) Một tiến trình mới xuất hiện trong hệ thống
+E) Tiến trình đang thực hiện kết thúc
+ans=B,E|src=derived|sel=A,B,E
+Q|T-14|22|4|Phân mảnh bộ nhớ
+Trong các chiến lược quản lý bộ nhớ, hiện tượng các vùng nhớ tự do, được quản lý đầy đủ nhưng không dùng được do nằm rải rác trong bộ nhớ được gọi là hiện tượng
+A) Phân đoạn trong
+B) Tất cả các đáp án đều đúng
+C) Phân đoạn ngoài
+D) Lỗi trang
+E) Rác trong bộ nhớ
+ans=C|src=student|sel=C
+Q|T-17|24|4|Phân mảnh bộ nhớ
+Khái niệm phân mảnh bộ nhớ là
+A) Vùng nhớ không sử dụng nằm giữa 2 tiến trình bất kỳ
+B) Vùng nhớ được cấp cho tiến trình nhưng không được tiến trình sử dụng
+C) Vùng nhớ không được sử dụng nhưng không được quản lý đầy đủ
+D) Vùng nhớ tự do, được quản lý đầy đủ nhưng nằm rải rác nên không dùng được
+E) Vùng nhớ mà tiến trình không được phép truy cập tới
+ans=D|src=student|sel=D
+Q|T-20|25|3|Tài nguyên găng
+Tài nguyên găng của hệ thống là
+A) Tài nguyên có khả năng phục vụ hạn chế
+B) Tài nguyên mà các tiến trình cần cho công việc của mình
+C) Tài nguyên cần đồng thời cho nhiều tiến trình
+D) Tài nguyên luôn được các tiến trình hệ thống sử dụng
+ans=A,C|src=student|sel=A,C
+Q|T-21|25,26|4|Phân chương cố định
+Đặc điểm KHÔNG thuộc về chiến lược quản lý bộ nhớ theo phương pháp phân chương cố định là
+A) Tồn tại hiện tượng phân đoạn ngoài
+B) Không cho phép thực hiện chương trình lớn hơn kích thước bộ nhớ vật lý
+C) Hệ số song song không đổi
+D) Chiến lược phân chương cố định có tất cả đặc điểm này
+E) Tồn tại hiện tượng phân đoạn trong
+ans=D|src=student|sel=D
+Q|T-26|28|1|Phân loại hệ điều hành
+Hệ thống xử lý theo lô đa chương trình KHÔNG thực hiện nhiệm vụ nào dưới đây?
+A) Chuyển processor cho tiến trình khác khi tiến trình đang thực hiện yêu cầu vào ra
+B) Nạp một phần chương trình cần thực thi vào bộ nhớ khi thực hiện
+C) Bảo vệ không gian nhớ giữa các tiến trình
+D) Chuyển processor cho tiến trình khác sau mỗi khoảng thời gian xác định
+E) Duy trì nhiều chương trình trong bộ nhớ
+ans=D|src=derived|sel=C
+Q|T-29|29|4|Cấu trúc nạp động
+Phát biểu nào là KHÔNG chính xác với cấu trúc nạp động
+A) Hiệu quả sử dụng bộ nhớ phụ thuộc kinh nghiệm của người dùng
+B) Không nhất thiết phải đưa toàn bộ chương trình vào bộ nhớ khi thực hiện.
+C) Khi cần thiết có thể đưa một số modul ra ngoài để giải phóng vùng nhớ
+D) Tốc độ thực hiện chậm hơn so với cấu trúc tuyến tính
+E) Hiệu quả sử dụng chương trình không đổi khi tăng kích thước bộ nhớ vật lý
+ans=E|src=student|sel=E
+Q|T-38|34,35|1|Tính chất cơ bản của hệ điều hành
+Các yêu cầu nào dưới đây thuộc về tính hiệu quả của hệ điều hành?
+A) Hoạt động phải chính xác tuyệt đối
+B) Giải quyết được bài toán phức tạp dù hạn chế tài nguyên
+C) Dễ sử dụng, có hệ thống trợ giúp người dùng
+D) Thích nghi với thay đổi trong tương lai
+E) Thiết bị chậm không ảnh hưởng tới các thiết bị hoạt động nhanh trong hệ thống
+ans=B,E|src=student|sel=B,E
+partial=1
+note=Đề bài bị che trong ảnh; câu hỏi được đoán lại theo các phương án và hai phương án thí sinh chọn.
+Q|T-42|36,37|4|Phân trang
+Giả thiết trang vật lý có kích thước 1000B. Địa chỉ tương đối 2356 của một chương trình kích thước 3872B là bao nhiêu nếu các trang logic của chương trình đã được nạp theo thứ tự vào bộ nhớ vật lý tại các trang 7, 4, 9, 6
+A) 9356
+B) Lỗi truy nhập
+C) 4356
+D) Đáp án khác
+E) 6356
+ans=A|src=student|sel=A
+Q|T-45|38|2|Tiêu chuẩn điều phối
+Tiêu chuẩn thời gian chờ đợi trong các giải thuật điều độ CPU đề cập tới tổng thời gian tiến trình ở trạng thái
+A) Sẵn sàng thực hiện
+B) Sẵn sàng thực hiện và thực hiện
+C) Chờ đợi kết quả vào ra
+D) Chờ đợi kết quả vào ra và thực hiện
+E) Chờ đợi tới lượt sử dụng processor và chờ đợi kết quả vào ra
+ans=A|src=derived
+note=Ảnh cắt mất hai phương án D, E; lấy theo cùng câu này ở os-note-hai trang 31.
+@doc os-quiz-hai
+Q|03|1|5|Bảng phân chương
+Một phần tử trong bảng phân chương có giá trị như sau 80 01 01 00 07 7F BF 67 3F 00 00 00 C1 CB 4B 00. Hãy cho biết phân vùng tương ứng kết thúc ở cylinder số hiệu bao nhiêu?
+A) 715
+B) 1023
+C) 615
+D) 414
+E) 191
+ans=C|src=key
+Q|04|2|5|Địa chỉ sector trên đĩa
+Một đĩa cứng có cấu trúc vật lý: 10 mặt đĩa, 897 cylinder và 63 sector trên một rãnh đĩa. Vậy sector có địa chỉ: H = 2, C = 1, S = 32 sẽ có số hiệu là bao nhiêu?
+A) 972
+B) 788
+C) Option 3
+D) 113 117
+E) 113 118
+F) 789
+ans=B|src=key
+note=Khóa của bài kiểm tra là 788. Bản gần giống trong ngân hàng ôn tập (os-bank-ontap:032) có khóa 787, đúng theo công thức đánh số từ 0. "Option 3" là phương án người ra đề để nguyên chữ mẫu.
+=|os-exam-ck20241:f34ca1|3|05
+Q|06|3,4|5|Phân phối chỉ mục
+Phát biểu nào dưới đây là SAI về phương pháp cung cấp vùng lưu trữ cho file theo chỉ mục một mức (Indexed Allocation)
+A) Tồn tại hiện tượng phân đoạn ngoài
+B) Cho phép truy nhập trực tiếp
+C) Bị giới hạn về kích thước của file
+D) Tồn tại hiện tượng phân đoạn trong
+E) Lãng phí vùng lưu trữ khi file có kích thước nhỏ
+ans=A|src=key
+note=Các phương án bị cắt đuôi trên màn hình; phần đuôi lấy theo cùng câu này ở os-note-hai trang 29.
+Q|07|4,5|5|Thư mục dùng chung
+Phát biểu nào dưới đây là Sai về tổ chức cây thư mục sử dụng chung
+A) Một file có thể là thành phần (là con) của nhiều thư mục khác nhau
+B) Thư mục là một file chứa thông tin về các file khác trong hệ thống
+C) Khi xóa một thư mục cần phải xóa toàn bộ nội dung (xóa vật lý) tất cả các file và thư mục con của nó
+D) Khi xóa một file, nội dung của file vẫn có thể truy nhập được từ thư mục khác
+E) Khi duyệt hệ thống file, một file có thể bị duyệt nhiều lần
+ans=A|src=key
+note=Màn hình đánh dấu A là đáp án đúng và 0/10 người chọn, nhưng A là phát biểu đúng theo bài giảng trang 62, nên khóa nhiều khả năng đặt nhầm. Đuôi các phương án bị cắt trên màn hình, lấy theo cùng câu này ở os-note-hai trang 27.
+@doc os-exam-gk20242
+~|@os-bank-300:001|1|C06
+~|@os-bank-300:002|1|C09
+~|@os-bank-300:003|2|C21
+~|@os-bank-300:004|2|C22
+~|@os-bank-300:005|2|C23
+~|@os-bank-300:006|2|C24
+~|@os-bank-300:007|2|C25
+~|@os-bank-300:037|1|C01
+~|@os-bank-300:038|1|C03
+~|@os-bank-300:039|1|C11
+~|@os-bank-300:040|1|C12
+~|@os-bank-300:041|1|C13
+~|@os-bank-300:042|1|C15
+~|@os-bank-300:043|2|C18
+~|@os-bank-300:044|2|C19
+~|@os-bank-300:101|1|C14
+~|@os-bank-300:102|1,2|C17
+~|@os-bank-300:108|1|C05
+~|@os-bank-300:109|1|C07
+~|@os-bank-300:110|1|C08
+~|@os-bank-300:111|1|C10
+~|@os-bank-300:112|2|C20
+~|@os-bank-300:136|1|C02
+~|@os-bank-300:137|1|C16
+~|@os-bank-300:202|2|C26
+~|@os-bank-300:203|2|C27
+~|@os-bank-300:213|1|C04
+~|@os-bank-300:214|2|C29
+~|@os-bank-300:219|2|C28
+@doc os-exam-gk-bang
+~|@os-bank-300:008|1|C02
+~|@os-bank-300:009|1|C03
+~|@os-bank-300:010|1|C04
+~|@os-bank-300:011|1|C06
+~|@os-bank-300:012|1|C07
+~|@os-bank-300:013|1|C08
+~|@os-bank-300:014|1|C09
+~|@os-bank-300:015|1,2|C10
+~|@os-bank-300:016|2|C14
+~|@os-bank-300:017|2|C15
+~|@os-bank-300:018|3|C21
+~|@os-bank-300:019|4|C38
+~|@os-bank-300:045|1|C01
+~|@os-bank-300:046|1|C05
+~|@os-bank-300:047|2|C12
+~|@os-bank-300:048|2|C17
+~|@os-bank-300:049|2|C19
+~|@os-bank-300:050|3|C22
+~|@os-bank-300:051|3|C23
+~|@os-bank-300:052|3|C24
+~|@os-bank-300:053|3|C25
+~|@os-bank-300:054|3|C27
+~|@os-bank-300:055|3,4|C28
+~|@os-bank-300:056|4|C31
+~|@os-bank-300:057|4|C32
+~|@os-bank-300:058|4|C33
+~|@os-bank-300:059|4|C34
+~|@os-bank-300:060|4|C35
+~|@os-bank-300:113|2|C13
+~|@os-bank-300:114|2|C16
+~|@os-bank-300:115|2,3|C20
+~|@os-bank-300:138|2|C11
+~|@os-bank-300:139|3|C26
+~|@os-bank-300:147|4|C37
+~|@os-bank-300:148|4|C39
+~|@os-bank-300:149|5|C40
+~|@os-bank-300:201|4|C36
+~|@os-bank-300:204|5|C44
+~|@os-bank-300:205|5|C45
+~|@os-bank-300:220|5|C41
+~|@os-bank-300:221|5|C42
+~|@os-bank-300:222|5|C43
+~|@os-bank-300:137|4|C30
+@doc os-exam-gk-huy
+~|@os-bank-300:020|2,14|A-C24
+~|@os-bank-300:021|3,15|A-C25
+~|@os-bank-300:022|3,15|A-C26
+~|@os-bank-300:023|3,15|A-C36
+~|@os-bank-300:024|3,15|A-C37
+~|@os-bank-300:025|4,16|A-C39
+~|@os-bank-300:026|4,16|A-C40
+~|@os-bank-300:027|5,9|B-C02
+~|@os-bank-300:028|5,9|B-C03
+~|@os-bank-300:029|5,9|B-C04
+~|@os-bank-300:030|8,12|B-C40
+~|@os-bank-300:103|3,15|A-C30
+~|@os-bank-300:104|7,11|B-C36
+~|@os-bank-300:105|7,11|B-C37
+~|@os-bank-300:116|1,13|A-C04
+~|@os-bank-300:117|1,13|A-C08
+~|@os-bank-300:118|1,2,13,14|A-C09
+~|@os-bank-300:119|2,14|A-C12
+~|@os-bank-300:120|2,14|A-C14
+~|@os-bank-300:121|2,14|A-C15
+~|@os-bank-300:122|2,14|A-C16
+~|@os-bank-300:123|2,14|A-C17
+~|@os-bank-300:124|2,14|A-C19
+~|@os-bank-300:125|3,15|A-C33
+~|@os-bank-300:126|5,9|B-C07
+~|@os-bank-300:127|6,10|B-C12
+~|@os-bank-300:128|6,10|B-C14
+~|@os-bank-300:129|6,10|B-C15
+~|@os-bank-300:130|6,10|B-C23
+~|@os-bank-300:131|7,11|B-C32
+~|@os-bank-300:132|7,11|B-C33
+~|@os-bank-300:133|7,8,11,12|B-C38
+~|@os-bank-300:140|1,13|A-C05
+~|@os-bank-300:141|6,10|B-C13
+~|@os-bank-300:142|6,10|B-C22
+~|@os-bank-300:143|6,7,10,11|B-C25
+~|@os-bank-300:150|1,13|A-C06
+~|@os-bank-300:151|2,14|A-C10
+~|@os-bank-300:152|2,14|A-C11
+~|@os-bank-300:153|2,14|A-C18
+~|@os-bank-300:154|2,14|A-C20
+~|@os-bank-300:155|3,15|A-C27
+~|@os-bank-300:156|3,15|A-C29
+~|@os-bank-300:157|3,15|A-C34
+~|@os-bank-300:158|3,15|A-C35
+~|@os-bank-300:159|5,9|B-C01
+~|@os-bank-300:160|5,9|B-C06
+~|@os-bank-300:206|2,14|A-C21
+~|@os-bank-300:207|2,14|A-C22
+~|@os-bank-300:208|3,15|A-C31
+~|@os-bank-300:209|3,15|A-C32
+~|@os-bank-300:210|7,11|B-C26
+~|@os-bank-300:211|7,11|B-C27
+~|@os-bank-300:215|1,13|A-C07
+~|@os-bank-300:216|3,15|A-C28
+~|@os-bank-300:217|7,11|B-C28
+~|@os-bank-300:218|8,12|B-C39
+~|@os-bank-300:223|7,11|B-C29
+~|@os-bank-300:224|7,11|B-C30
+~|@os-bank-ontap:110|5,9|B-C05
+~|@os-bank-ontap:137|5,9|B-C08
+~|@os-bank-ontap:083|6,10|B-C21
+@doc os-exam-thu20202
+~|@os-bank-ontap:030|1|1
+~|@os-bank-ontap:031|1|2
+~|@os-bank-ontap:011|2|4
+~|@os-bank-ontap:017|2|5
+~|@os-bank-ontap:040|2|6
+~|@os-bank-ontap:016|3|7
+~|@os-bank-ontap:039|3|8
+~|@os-bank-ontap:034|3|9
+~|@os-bank-ontap:010|4|10
+~|@os-bank-ontap:037|4|11
+~|@os-bank-ontap:009|4|12
+~|@os-bank-ontap:025|5|13
+~|@os-bank-ontap:021|5|14
+~|@os-bank-ontap:022|5|15
+~|@os-bank-ontap:027|6|16
+~|@os-bank-ontap:001|6|17
+~|@os-bank-ontap:018|6|18
+~|@os-bank-ontap:038|7|19
+~|@os-bank-ontap:005|7|20
+@doc os-exam-thu20232
+~|@os-bank-ontap:044|1|0373ee
+~|@os-bank-ontap:092|1|282ae8
+~|@os-bank-ontap:184|1|805ab8
+~|@os-bank-ontap:072|1|8a7981
+~|@os-bank-ontap:194|2|09f8cd
+~|@os-bank-ontap:185|2|c3ecd2
+~|@os-bank-ontap:089|2|1a1852
+~|@os-bank-ontap:070|2|e5ecb4
+~|@os-bank-ontap:074|2,3|2c3b7f
+~|@os-bank-ontap:086|3|fefebd
+~|@os-bank-ontap:196|3|0251b5
+@doc os-quiz-hai
+~|@os-bank-ontap:036|1|02
+~|@os-bank-ontap:031|5,6|08
+~|@os-bank-ontap:029|6,7|09
+~|@os-bank-ontap:059|7,8|10
+@doc os-exam-gk-hai
+~|@os-bank-ontap:205|1,7|D1-02
+~|@os-bank-ontap:121|1,7|D1-03
+~|@os-bank-ontap:006|1,7|D1-04
+=|os-exam-ck20241:cpusched|1,7|D1-08
+=|os-exam-ck20241:33e5ef|1,7|D1-09
+~|@os-bank-ontap:118|1,7|D1-10
+=|os-exam-ck20221:deadlock|1,7|D1-11
+=|os-exam-ck20221:busywait|2,8|D1-15
+~|@os-bank-ontap:013|2,8|D1-22
+~|@os-bank-ontap:028|2,8|D1-24
+~|@os-bank-ontap:019|2,8|D1-26
+~|@os-bank-ontap:005|2,8|D1-27
+~|@os-bank-ontap:008|2,8|D1-28
+~|@os-bank-ontap:117|2,8|D1-29
+=|os-exam-ck20221:thread|2,8|D1-30
+~|@os-bank-ontap:205|5|D2-01
+=|os-exam-gk-hai:D1-05|5|D2-02
+=|os-exam-gk-hai:D1-13|5|D2-03
+=|os-exam-gk-hai:D1-12|5|D2-04
+=|os-exam-gk-hai:D1-16|5|D2-05
+=|os-exam-gk-hai:D1-17|5|D2-06
+=|os-exam-gk-hai:D1-25|5|D2-07
+=|os-exam-gk-hai:D1-01|5|D2-08
+~|@os-bank-ontap:005|5|D2-09
+~|@os-bank-ontap:008|5|D2-10
+~|@os-bank-ontap:028|5|D2-11
+=|os-exam-ck20221:busywait|5|D2-12
+=|os-exam-gk-hai:D1-23|5|D2-13
+~|@os-bank-ontap:121|5|D2-14
+=|os-exam-gk-hai:D1-20|6|D2-15
+=|os-exam-gk-hai:D1-18|6|D2-16
+=|os-exam-gk-hai:D1-19|6|D2-17
+=|os-exam-ck20221:deadlock|6|D2-19
+=|os-exam-gk-hai:D1-14|6|D2-20
+=|os-exam-ck20241:33e5ef|6|D2-21
+=|os-exam-ck20241:cpusched|6|D2-22
+~|@os-bank-ontap:019|6|D2-23
+~|@os-bank-ontap:013|6|D2-24
+=|os-exam-ck20221:thread|6|D2-25
+~|@os-bank-ontap:118|6|D2-26
+~|@os-bank-ontap:006|6|D2-27
+~|@os-bank-ontap:117|6|D2-28
+=|os-exam-gk-hai:D1-06|6|D2-29
+=|os-exam-gk-hai:D1-07|6|D2-30
+=|os-exam-gk-hai:D1-01|11|D3-01
+~|@os-bank-ontap:006|11|D3-03
+~|@os-bank-ontap:117|11|D3-04
+=|os-exam-ck20241:cpusched|11|D3-05
+=|os-exam-gk-hai:T-26|11|D3-06
+=|os-exam-gk-hai:D1-12|12|D3-08
+=|os-exam-ck20221:busywait|12|D3-09
+=|os-exam-ck20221:thread|12|D3-10
+~|@os-bank-ontap:005|11|D3-11
+=|os-exam-gk-hai:D1-14|13|D3-13
+~|@os-bank-ontap:118|14|D3-14
+=|os-exam-gk-hai:D1-16|14|D3-16
+=|os-exam-gk-hai:D1-25|13|D3-18
+=|os-exam-gk-hai:T-45|13|D3-19
+=|os-exam-ck20241:555aed|15|D3-20
+~|@os-bank-ontap:009|15|D3-21
+~|@os-bank-ontap:121|15|D3-22
+~|@os-bank-300:089|14|D3-17
+=|os-exam-gk-hai:D1-01|17|D4-01
+~|@os-bank-ontap:205|17|D4-02
+~|@os-bank-ontap:121|17|D4-03
+~|@os-bank-ontap:006|17|D4-04
+=|os-exam-gk-hai:D1-05|17|D4-05
+=|os-exam-gk-hai:D1-06|17|D4-06
+=|os-exam-gk-hai:D1-07|17|D4-07
+=|os-exam-ck20241:cpusched|17|D4-08
+~|@os-bank-ontap:021|17|D4-09
+~|@os-bank-ontap:118|17|D4-10
+=|os-exam-ck20221:deadlock|17|D4-11
+=|os-exam-gk-hai:D1-14|17|D4-12
+~|@os-bank-ontap:002|17|D4-13
+=|os-exam-gk-hai:D1-12|17|D4-14
+=|os-exam-gk-hai:D1-13|17|D4-15
+~|@os-bank-ontap:192|17|D4-16
+=|os-exam-gk-hai:D1-17|17|D4-17
+=|os-exam-gk-hai:D1-18|17|D4-18
+=|os-exam-gk-hai:D1-19|17|D4-19
+=|os-exam-gk-hai:D1-20|17|D4-20
+=|os-exam-gk-hai:D1-21|17|D4-21
+=|os-exam-gk-hai:D2-18|17|D4-22
+=|os-exam-gk-hai:D1-25|17|D4-23
+=|os-exam-gk-hai:D1-23|18|D4-24
+~|@os-bank-ontap:005|18|D4-25
+~|@os-bank-ontap:117|18|D4-27
+~|@os-bank-ontap:013|18|D4-28
+=|os-exam-ck20221:thread|18|D4-30
+=|os-exam-gk-hai:D1-05|19,20|T-08
+~|@os-bank-ontap:117|20|T-09
+~|@os-bank-ontap:019|20|T-10
+~|@os-bank-ontap:120|21|T-12
+~|@os-bank-ontap:021|21,22|T-13
+~|@os-bank-ontap:008|22,23|T-15
+=|os-exam-gk-hai:D1-07|23,24|T-16
+~|@os-bank-ontap:022|24|T-18
+=|os-exam-gk-hai:D1-25|25|T-19
+=|os-exam-ck20221:thread|26|T-22
+=|os-exam-ck20241:cpusched|27|T-23
+=|os-exam-ck20241:555aed|27|T-24
+~|@os-bank-ontap:016|27,28|T-25
+~|@os-bank-ontap:118|28,29|T-27
+=|os-exam-ck20221:deadlock|29|T-28
+~|@os-bank-ontap:015|30|T-30
+=|os-exam-gk-hai:D1-13|30,31|T-31
+~|@os-bank-ontap:020|31|T-32
+=|os-exam-gk-hai:D1-12|32|T-33
+~|@os-bank-ontap:005|32,33|T-34
+~|@os-bank-ontap:121|33|T-35
+~|@os-bank-ontap:006|33|T-36
+=|os-exam-gk-hai:D1-14|34,35|T-39
+=|os-exam-gk-hai:D1-06|35,36|T-40
+~|@os-bank-ontap:119|36|T-41
+=|os-exam-gk-hai:D1-16|37,38|T-43
+=|os-exam-gk-hai:D1-01|38|T-44
+@doc os-exam-gk-hai-studocu

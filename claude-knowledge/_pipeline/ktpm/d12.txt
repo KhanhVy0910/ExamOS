@@ -1,0 +1,134 @@
+720 09 q100-p2-037 
+Trong quá trình phát triển phần mềm, giai đoạn kiểm định phần mềm có nghĩa là:
+ A Nhận biết vấn đề, bài toán thực tế, các yêu cầu mà người dùng đặt ra.
+ B Xây dựng không gian giải pháp cho vấn đề.
+ C Xây dựng một hệ thống thực hiện được dựa vào thiết kế.
+*D Thẩm định lại tính đúng đắn của giải pháp theo yêu cầu ban đầu đã đặt ra.
+#721 09 q100-p2-019 
+Trong quá trình phát triển phần mềm, giai đoạn nào có thể lặp lại nhiều lần?
+ A Đặc tả, thiết kế.
+ B Đặc tả, thiết kế, kiểm định.
+ C Đặc tả, lập trình, bảo trì.
+*D Đặc tả, thiết kế, lập trình, kiểm định, bảo trì.
+#722 09 q100-p2-006 ≈720 
+   D A=Xây dựng không B=Xây dựng một h C=Thẩm định lại  D=Nhận biết vấn 
+#723 09 q100-p2-084 
+Tạo nguyên mẫu giúp cho chi phí sửa lỗi giảm xuống, vì
+ A Nếu có bản nguyên mẫu, thì phần mềm không cần phải bảo trì
+ B Nếu khách hàng chấp nhận nguyên mẫu, thì khách hàng cũng chấp nhận phần mềm chính thức. Nên không mất chi phí sửa lỗi.
+*C Tạo nguyên mẫu cho phép phát hiện sớm các lỗi, giúp cho việc sửa chữa diễn ra vào thời kỳ đầu của quá trình phát triển phần mềm. Vì vậy chi phí bảo trì giảm
+ D Tạo nguyên mẫu dùng làm tài liệu cho người sử dụng, vì vậy không tốn kém tiền đào tạo.
+#724 09 lms-pr12-003 
+Vai trò của kiểm thử tích hợp là
+*A Kiểm tra giao diện giữa các module.
+ B Đây là một kĩ thuật kiểm thử phần mềm.
+ C Kiểm tra từng đơn vị chương trình.
+ D Kiểm thử tính hợp lệ của các module.
+#725 09 lms-ch09-end-002 
+Việc kiểm thử trong đảm bảo chất lượng phần mềm
+*A Có thể thực hiện trong các pha riêng biệt hoặc lồng nhau
+*B Là nền tảng của quy trình đảm bảo chất lượng
+*C Ở nhiều mức độ khác nhau của sản phẩm
+*D Cho các khía cạnh như hiệu năng, độ ổn định, khả năng tương tác
+#726 09 lms-0906-004 /
+Với bài toán xét kết quả của sinh viên với hai điểm thi là toán và vật lý. Sinh viên chỉ vượt qua kì thi nếu: Cả điểm toán và điểm vật lý >= 70 (xét theo thang điểm 100) và điểm trung bình của toán và vật lý >= 80. Các miền tương đương được xác định bởi giới hạn của các đường
+*A Toán = 100; Toán = 70
+ B Không có đáp án nào đúng
+*C (Toán + Lý)/2 = 80
+*D Lý = 100; Lý = 70
+#727 09 lms-0906-003 [HÌNH lms-0906-p003-01] 
+Với bài toán xét kết quả của sinh viên với hai điểm thi là toán và vật lý. Sinh viên chỉ vượt qua kì thi nếu: Cả điểm toán và điểm vật lý >= 70 (xét theo thang điểm 100) và điểm trung bình của toán và vật lý >= 80. Các miền tương ứng với trường hợp “Không đạt” là:
+*A 1, 2, 4, 5, 6, 7
+ B 1, 2, 4, 5, 6
+ C 1, 5, 6
+ D 1, 4, 5, 6
+#728 09 lms-0906-002 [HÌNH lms-0906-p002-01] 
+Với bài toán xét kết quả của sinh viên với hai điểm thi là toán và vật lý. Sinh viên chỉ vượt qua kì thi nếu: Cả điểm toán và điểm vật lý >= 70 (xét theo thang điểm 100) và điểm trung bình của toán và vật lý >= 80. Các miền tương ứng với trường hợp “Đạt” là:
+ A 3, 4
+*B 3
+ C 2, 3, 7
+ D Không có đáp án nào đúng
+#729 09 lms-0906-001 
+Với bài toán xét kết quả của sinh viên với hai điểm thi là toán và vật lý. Sinh viên chỉ vượt qua kì thi nếu: Cả điểm toán và điểm vật lý >= 70 (xét theo thang điểm 100) và điểm trung bình của toán và vật lý >= 80. Các test case nào sau đây được thiết kế đúng:
+*A <80, 50, false>
+*B <75, 75, false>
+*C <86, 86, true>
+*D <96, 66, false>
+#730 09 maianh-p1-010 
+Yêu cầu nào sau đây là yêu cầu phù hợp với mô-đun của phần mềm từ quan điểm của kỹ sư phát triển (developers)?
+ A Tính sẵn sàng (available)
+*B Khả năng kiểm tra (Testability)
+ C Khả năng sử dụng (Usablity)
+ D Tính linh hoạt (Flexibility )
+#731 09 lms-0901-001 
+Yếu tố nào sau đây không được xem là khó khăn trong kiểm thử phần mềm
+ A Khó đảm bảo được tính đầy đủ của kiểm thử.
+*B Việc lựa chọn kĩ thuật kiểm thử phù hợp.
+ C Dễ bị ảnh hưởng tâm lý của người kiểm thử.
+ D Phụ thuộc vào chất lượng của thiết kế.
+#732 09 lms-0905-003 
+Đâu không được xem là nhược điểm của kĩ thuật phân lớp tương đương trong phương pháp kiểm thử hộp đen là
+*A Phụ thuộc vào kiến trúc của đơn vị chương trình.
+ B Không quan tâm đến một số giá trị không hợp lệ.
+ C Phụ thuộc vào kinh nghiệm của người kiểm thử.
+ D Việc thiết kế các ca kiểm thử sẽ phức tạp nếu các dữ liệu không còn độc lập.
+#733 09 maianh-p1-002 
+Đâu là câu hỏi quan trọng nhất mà Kỹ nghệ phần mềm hướng tới trả lời?
+ A Làm thế nào để đảm bảo chất lượng của phần mềm mà chúng ta phát triển?
+*B Làm thế nào để đáp ứng nhu cầu ngày càng tăng trong khi vẫn duy trì kiểm soát ngân sách?
+ C Làm thế nào để tránh được sự chậm trễ về thời gian kê biên? (How do we avoid distrasous time delays?)
+ D Làm thế nào để đảm bảo độ tin cậy của phần mềm mà chúng ta phát triển?
+#734 09 q100-p1-076 
+Đâu là mô tả chính xác nhất về kiểm thử tích hợp trong tiến trình phát triển hệ thống, ngay sau kiểm thử đơn vị (kiểm thử module) được hoàn tất?
+ A Xác nhận hệ thống có thể thi hành một cách hoàn hảo tất cả các chức năng trong tài liệu thiết kế
+ B Xác nhận mục tiêu cần đạt được về thời gian xử lý và hồi đáp
+*C Xác nhận không có vấn đề về giao diện giữa các module – các thành phần của chương trình
+ D Xác nhận về không có vấn đề về kiểu và số lượng các thiết bị vào/ra; các thiết bị truyền thông được ghép nối
+#735 09 lms-pr11-004 
+Đâu là mô tả phù hợp đối với việc thiết kế ca kiểm thử
+*A Các trường hợp kiểm thử được chuẩn bị trước, sau đó dữ liệu kiểm thử có thể đáp ứng yêu cầu được xác định trong trường hợp kiểm thử được chuẩn bị.
+ B Các dữ liệu kiểm thử đã được xử lý đúng mới được chuẩn bị kiểm thử.
+ C Thiết kế ca kiểm thử phụ thuộc vào dữ liệu được yêu cầu.
+ D Cần chuẩn bị đầy đủ các dữ liệu trong thực tế tương ứng với các ca kiểm thử.
+#736 09 exam20221-022 ?
+Đâu là phát biểu đúng về mức độ kiểm thử?
+ A Kiểm thử hệ thống và kiểm thử tích hợp
+ B Kiểm thử đơn vị và kiểm thử cấu trúc
+ C Kiểm thử hồi quy
+ D Kiểm thử vận hành
+#737 09 lms-0907-001 
+Đâu được xem là các vấn đề mấu chốt trong đảm bảo chất lượng phần mềm
+*A Quan điểm về chất lượng của người dùng và đội phát triển là khác nhau.
+ B Việc phát triển phần mềm không tuân thủ theo một quy trình đầy đủ.
+*C Các tiêu chí để đảm bảo cho chương trình tái sử dụng và dễ bảo trì lại mâu thuẫn với tín.
+*D Đặc tả phần mềm không đầy đủ và nhất quán.
+#738 09 lms-0907-005 
+Đảm bảo chất lượng phần mềm liên quan đến các quy trình nào trong vòng đời phát triển phần mềm
+*A Quản lý cấu hình.
+*B Quản lý dự án.
+*C Quản lý yêu cầu.
+*D Quản lý mã nguồn.
+#739 09 lms-0901-005 
+Định nghĩa về chất lượng phần mềm được nhìn nhận dưới những góc độ nào?
+*A Người dùng, sản xuất, sản phẩm, kinh tế.
+ B Người dùng, nhà phát triển, kĩ năng, lợi nhuận.
+ C Nhà sản xuất, lợi ích, người phân tích, tiềm năng.
+ D Người sử dụng, người phát triển, nhà kinh doanh, người phân tích chiến lược.
+#740 09 lms-ch09-end-017 
+Đối với các loại hình bảo trì khác nhau
+*A Cần sử dụng và cập nhật các tài liệu đặc tả trong quá trình bảo trì
+*B Khi thêm chức năng trong bảo trì cần phải tiến hành các bước thiết kế, lập trình, kiểm thử
+ C Các thành phần của hệ thống có thể bảo trì một cách độc lập
+*D Để tu sửa phần mềm cần thực hiện thao tác lập trình và kiểm thử
+#741 09 lms-0902-002 
+Đồ thị luồng điều khiển
+ A Là sự liên kết giữa các module trong chương trình được biểu diễn ở dạng đồ thị.
+ B Biểu diễn cấu trúc dữ liệu của một đơn vị chương trình.
+*C Biểu diễn các đường đi từ điểm bắt đầu đến điểm kết thúc của chương trình.
+ D Thể hiện việc tương tác về mặt dữ liệu của chương trình.
+#742 09 lms-ch09-end-004 
+Ưu điểm của kĩ thuật phân lớp tương đương trong phương pháp kiểm thử hộp đen là
+ A Có thể lấy giá trị bất kỳ trong miền dữ liệu đã được xác định
+*B Giảm số lượng ca kiểm thử cần thiết kế
+*C Không cần phải xét toàn bộ miền dữ liệu đầu vào
+*D Đảm bảo mỗi miền dữ liệu đều có thể được kiểm thử

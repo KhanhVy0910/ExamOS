@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 480" width="760" height="480" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="openTri" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="11" markerHeight="11" orient="auto">
+      <path d="M1,1 L13,7 L1,13 Z" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+    </marker>
+    <marker id="openV" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto">
+      <path d="M1,1 L11,6 L1,11" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+    </marker>
+    <marker id="openVBlue" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto">
+      <path d="M1,1 L11,6 L1,11" fill="none" stroke="#1d4ed8" stroke-width="1.8"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M1,2 L11,6 L1,10 Z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M1,2 L11,6 L1,10 Z" fill="#65a30d"/>
+    </marker>
+    <marker id="hollowDiamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="18" markerHeight="11" orient="auto">
+      <path d="M1,6 L10,1 L19,6 L10,11 Z" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+    </marker>
+    <marker id="filledDiamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="18" markerHeight="11" orient="auto">
+      <path d="M1,6 L10,1 L19,6 L10,11 Z" fill="#1e293b" stroke="#1e293b" stroke-width="1.2"/>
+    </marker>
+  </defs>
+  <rect width="760" height="480" fill="#ffffff" rx="8" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="380.0" y="26" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0f172a">Đề cuối kỳ 20221 — Câu 36: 4 phương án UML Use Case (mother / daughter)</text>
+<rect x="24" y="48" width="346" height="196" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.4" rx="6"/>
+<text x="38" y="69" font-size="13" font-weight="700" fill="#0f172a">A)</text>
+<rect x="122" y="60" width="228" height="172" fill="#ffffff" stroke="#334155" stroke-width="1.5" rx="3"/>
+  <g transform="translate(68,98) scale(0.82)">
+    <circle cx="0" cy="-22" r="9" fill="#dbeafe" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="0" y1="-13" x2="0" y2="10" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="-14" y1="-5" x2="14" y2="-5" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="0" y1="10" x2="-11" y2="25" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="0" y1="10" x2="11" y2="25" stroke="#0f172a" stroke-width="1.8"/>
+    <text x="0" y="39" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">daughter</text>
+  </g>
+  <g transform="translate(68,178) scale(0.82)">
+    <circle cx="0" cy="-22" r="9" fill="#fef3c7" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="0" y1="-13" x2="0" y2="10" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="-14" y1="-5" x2="14" y2="-5" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="0" y1="10" x2="-11" y2="25" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="0" y1="10" x2="11" y2="25" stroke="#0f172a" stroke-width="1.8"/>
+    <text x="0" y="39" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">mother</text>
+  </g>
+  <ellipse cx="206" cy="98" rx="60" ry="28" fill="#e2e8f0" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="206" y="95" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">cook</text>
+  <text x="206" y="109" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">dinner</text>
+  <ellipse cx="270" cy="186" rx="60" ry="28" fill="#e2e8f0" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="270" y="183" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">mix</text>
+  <text x="270" y="197" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">cocktails</text>
+<line x1="86" y1="98" x2="146" y2="98" stroke="#1e293b" stroke-width="1.6"/>
+<line x1="86" y1="168" x2="160" y2="116" stroke="#1e293b" stroke-width="1.6"/>
+<line x1="86" y1="186" x2="210" y2="186" stroke="#1e293b" stroke-width="1.6"/>
+<line x1="234" y1="122" x2="254" y2="158" stroke="#1d4ed8" stroke-width="1.6" stroke-dasharray="5,3" marker-end="url(#openVBlue)"/>
+<text x="276" y="142" text-anchor="middle" font-size="10" font-weight="700" fill="#1d4ed8">&lt;&lt;include&gt;&gt;</text>
+<rect x="390" y="48" width="346" height="196" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.4" rx="6"/>
+<text x="404" y="69" font-size="13" font-weight="700" fill="#0f172a">B)</text>
+<rect x="488" y="60" width="228" height="172" fill="#ffffff" stroke="#334155" stroke-width="1.5" rx="3"/>
+  <g transform="translate(434,98) scale(0.82)">
+    <circle cx="0" cy="-22" r="9" fill="#dbeafe" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="0" y1="-13" x2="0" y2="10" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="-14" y1="-5" x2="14" y2="-5" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="0" y1="10" x2="-11" y2="25" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="0" y1="10" x2="11" y2="25" stroke="#0f172a" stroke-width="1.8"/>
+    <text x="0" y="39" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">daughter</text>
+  </g>
+  <g transform="translate(434,178) scale(0.82)">
+    <circle cx="0" cy="-22" r="9" fill="#fef3c7" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="0" y1="-13" x2="0" y2="10" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="-14" y1="-5" x2="14" y2="-5" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="0" y1="10" x2="-11" y2="25" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="0" y1="10" x2="11" y2="25" stroke="#0f172a" stroke-width="1.8"/>
+    <text x="0" y="39" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">mother</text>
+  </g>
+  <ellipse cx="572" cy="98" rx="60" ry="28" fill="#e2e8f0" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="572" y="95" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">cook</text>
+  <text x="572" y="109" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">dinner</text>
+  <ellipse cx="636" cy="186" rx="60" ry="28" fill="#e2e8f0" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="636" y="183" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">mix</text>
+  <text x="636" y="197" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">cocktails</text>
+<line x1="452" y1="98" x2="512" y2="98" stroke="#1e293b" stroke-width="1.6"/>
+<line x1="452" y1="168" x2="526" y2="116" stroke="#1e293b" stroke-width="1.6"/>
+<line x1="600" y1="122" x2="620" y2="158" stroke="#1d4ed8" stroke-width="1.6" stroke-dasharray="5,3" marker-end="url(#openVBlue)"/>
+<text x="642" y="142" text-anchor="middle" font-size="10" font-weight="700" fill="#1d4ed8">&lt;&lt;include&gt;&gt;</text>
+<rect x="24" y="262" width="346" height="202" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.4" rx="6"/>
+<text x="38" y="283" font-size="13" font-weight="700" fill="#0f172a">C)</text>
+<rect x="148" y="272" width="206" height="180" fill="#ffffff" stroke="#334155" stroke-width="1.5" rx="3"/>
+  <g transform="translate(88,300) scale(0.72)">
+    <circle cx="0" cy="-22" r="9" fill="#e0e7ff" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="0" y1="-13" x2="0" y2="10" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="-14" y1="-5" x2="14" y2="-5" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="0" y1="10" x2="-11" y2="25" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="0" y1="10" x2="11" y2="25" stroke="#0f172a" stroke-width="1.8"/>
+    <text x="0" y="38" text-anchor="middle" font-size="11" font-style="italic" fill="#475569">{abstract}</text>
+    <text x="0" y="51" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">both</text>
+  </g>
+  <g transform="translate(56,404) scale(0.72)">
+    <circle cx="0" cy="-22" r="9" fill="#fef3c7" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="0" y1="-13" x2="0" y2="10" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="-14" y1="-5" x2="14" y2="-5" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="0" y1="10" x2="-11" y2="25" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="0" y1="10" x2="11" y2="25" stroke="#0f172a" stroke-width="1.8"/>
+    <text x="0" y="39" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">mother</text>
+  </g>
+  <g transform="translate(112,396) scale(0.72)">
+    <circle cx="0" cy="-22" r="9" fill="#dbeafe" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="0" y1="-13" x2="0" y2="10" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="-14" y1="-5" x2="14" y2="-5" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="0" y1="10" x2="-11" y2="25" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="0" y1="10" x2="11" y2="25" stroke="#0f172a" stroke-width="1.8"/>
+    <text x="0" y="39" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">daughter</text>
+  </g>
+<line x1="60" y1="382" x2="78" y2="338" stroke="#1e293b" stroke-width="1.5" marker-end="url(#openTri)"/>
+<line x1="108" y1="374" x2="96" y2="338" stroke="#1e293b" stroke-width="1.5" marker-end="url(#openTri)"/>
+  <ellipse cx="224" cy="306" rx="56" ry="26" fill="#e2e8f0" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="224" y="303" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">mix</text>
+  <text x="224" y="317" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">cocktails</text>
+  <ellipse cx="270" cy="404" rx="58" ry="28" fill="#e2e8f0" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="270" y="401" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">cook</text>
+  <text x="270" y="415" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">dinner</text>
+<line x1="108" y1="302" x2="168" y2="306" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="130" y1="392" x2="214" y2="400" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="74" y1="414" x2="212" y2="412" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="256" y1="376" x2="240" y2="333" stroke="#1e293b" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#openV)"/>
+<text x="278" y="356" text-anchor="middle" font-size="10" fill="#475569">&lt;&lt;include&gt;&gt;</text>
+<rect x="390" y="262" width="346" height="202" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.4" rx="6"/>
+<text x="404" y="283" font-size="13" font-weight="700" fill="#0f172a">D)</text>
+<rect x="512" y="272" width="208" height="180" fill="#ffffff" stroke="#334155" stroke-width="1.5" rx="3"/>
+  <g transform="translate(456,304) scale(0.72)">
+    <circle cx="0" cy="-22" r="9" fill="#e0e7ff" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="0" y1="-13" x2="0" y2="10" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="-14" y1="-5" x2="14" y2="-5" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="0" y1="10" x2="-11" y2="25" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="0" y1="10" x2="11" y2="25" stroke="#0f172a" stroke-width="1.8"/>
+    <text x="0" y="38" text-anchor="middle" font-size="11" font-style="italic" fill="#475569">{abstract}</text>
+    <text x="0" y="51" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">both</text>
+  </g>
+  <g transform="translate(428,408) scale(0.72)">
+    <circle cx="0" cy="-22" r="9" fill="#fef3c7" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="0" y1="-13" x2="0" y2="10" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="-14" y1="-5" x2="14" y2="-5" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="0" y1="10" x2="-11" y2="25" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="0" y1="10" x2="11" y2="25" stroke="#0f172a" stroke-width="1.8"/>
+    <text x="0" y="39" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">mother</text>
+  </g>
+  <g transform="translate(484,408) scale(0.72)">
+    <circle cx="0" cy="-22" r="9" fill="#dbeafe" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="0" y1="-13" x2="0" y2="10" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="-14" y1="-5" x2="14" y2="-5" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="0" y1="10" x2="-11" y2="25" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="0" y1="10" x2="11" y2="25" stroke="#0f172a" stroke-width="1.8"/>
+    <text x="0" y="39" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">daughter</text>
+  </g>
+<line x1="432" y1="386" x2="448" y2="344" stroke="#1e293b" stroke-width="1.5" marker-end="url(#openTri)"/>
+<line x1="480" y1="386" x2="464" y2="344" stroke="#1e293b" stroke-width="1.5" marker-end="url(#openTri)"/>
+  <ellipse cx="590" cy="314" rx="58" ry="28" fill="#e2e8f0" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="590" y="311" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">cook</text>
+  <text x="590" y="325" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">dinner</text>
+  <ellipse cx="646" cy="408" rx="56" ry="26" fill="#e2e8f0" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="646" y="405" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">mix</text>
+  <text x="646" y="419" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">cocktails</text>
+<line x1="476" y1="306" x2="532" y2="310" stroke="#1e293b" stroke-width="1.5"/>
+<text x="498" y="302" font-size="12" font-weight="700">2</text>
+<line x1="612" y1="340" x2="632" y2="382" stroke="#1e293b" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#openV)"/>
+<text x="652" y="362" text-anchor="middle" font-size="10" fill="#475569">&lt;&lt;include&gt;&gt;</text>
+</svg>

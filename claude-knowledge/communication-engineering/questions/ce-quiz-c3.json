@@ -1,0 +1,718 @@
+{
+ "doc": "ce-quiz-c3",
+ "source": "communication-engineering/exercises/Quiz_w3.pdf",
+ "questions": [
+  {
+   "id": "ce-quiz-c3:01",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Hệ thống truyền thông số",
+   "type": "single",
+   "stem": "Trong hệ thống truyền thông kỹ thuật số, chuỗi dữ liệu nhị phân được đặc trưng bởi tốc độ truyền dòng bit $R_b$. Thời gian tồn tại của mỗi bit $T_b$ được xác định như thế nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$T_b=R_b$"
+    },
+    {
+     "key": "B",
+     "text": "$T_b=\\frac1{R_b}$"
+    },
+    {
+     "key": "C",
+     "text": "$T_b=\\frac{R_b}2$"
+    },
+    {
+     "key": "D",
+     "text": "$T_b=\\frac2{R_b}$"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c3",
+     "pages": [
+      1
+     ],
+     "no": 1,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c3_01.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c3:02",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Hệ thống truyền thông số",
+   "type": "single",
+   "stem": "Cho một chùm tín hiệu $M$ gồm $m$ tín hiệu được sử dụng để truyền $k$ bit dữ liệu đồng thời. Mối quan hệ giữa số lượng tín hiệu $m$ và số bit $k$ là gì, và khoảng thời gian tồn tại của mỗi ký hiệu $T$ là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$m=k^2,\\ T=k$"
+    },
+    {
+     "key": "B",
+     "text": "$m=2^k,\\ T=\\frac{T_b}k$"
+    },
+    {
+     "key": "C",
+     "text": "$m=2^k,\\ T=kT_b$"
+    },
+    {
+     "key": "D",
+     "text": "$m=kT_b,\\ T=2^k$"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c3",
+     "pages": [
+      1
+     ],
+     "no": 2,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c3_02.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c3:03",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Hệ thống truyền thông số",
+   "type": "single",
+   "stem": "Trong không gian Hamming, khoảng cách Hamming $d_H(u,v)$ giữa hai véc-tơ nhị phân $u$ và $v$ có cùng độ dài được định nghĩa là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tổng bình phương các phần tử khác nhau"
+    },
+    {
+     "key": "B",
+     "text": "Số lượng vị trí mà tại đó hai chuỗi có cùng giá trị"
+    },
+    {
+     "key": "C",
+     "text": "Số lượng vị trí mà tại đó hai chuỗi khác nhau"
+    },
+    {
+     "key": "D",
+     "text": "Khoảng cách Euclid giữa hai véc-tơ"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c3",
+     "pages": [
+      1
+     ],
+     "no": 3,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c3_03.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c3:04",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Hệ thống truyền thông số",
+   "type": "single",
+   "stem": "Đại lượng nào sau đây là một trong những chỉ số quan trọng được sử dụng để đánh giá chất lượng của hệ thống truyền thông kỹ thuật số, đo lường tỷ lệ bit bị sai trong một dãy bit được truyền qua kênh truyền dẫn?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tốc độ truyền dòng bit $R_b$"
+    },
+    {
+     "key": "B",
+     "text": "Băng thông kênh $B$"
+    },
+    {
+     "key": "C",
+     "text": "Độ phức tạp (Complexity)"
+    },
+    {
+     "key": "D",
+     "text": "Tỷ lệ lỗi bit (BER)"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c3",
+     "pages": [
+      2
+     ],
+     "no": 4,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c3_04.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c3:05",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Hệ thống truyền thông số",
+   "type": "single",
+   "stem": "Điều chế biên độ xung $m$-PAM (Pulse Amplitude Modulation) có đặc điểm cơ bản nào sau đây về không gian tín hiệu và miền tần số?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Điều chế thông dải 2 chiều"
+    },
+    {
+     "key": "B",
+     "text": "Điều chế thông dải 1 chiều"
+    },
+    {
+     "key": "C",
+     "text": "Điều chế băng tần cơ sở (Baseband) 1 chiều"
+    },
+    {
+     "key": "D",
+     "text": "Điều chế băng tần cơ sở (Baseband) 2 chiều"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c3",
+     "pages": [
+      2
+     ],
+     "no": 5,
+     "platform_id": null
+    }
+   ]
+  },
+  {
+   "id": "ce-quiz-c3:06",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Hệ thống truyền thông số",
+   "type": "multiple",
+   "stem": "Chuỗi dữ liệu nhị phân ngẫu nhiên lý tưởng được đặc trưng bởi hai điều kiện cơ bản. Điều kiện nào sau đây mô tả đúng chuỗi dữ liệu nhị phân lý tưởng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Các bit độc lập thống kê với nhau"
+    },
+    {
+     "key": "B",
+     "text": "$P_r(u[i]=0)=P_r(u[i]=1)=0.5$"
+    },
+    {
+     "key": "C",
+     "text": "$P_r(u[i]=1)=1,\\ P_r(u[i]=0)=0$"
+    },
+    {
+     "key": "D",
+     "text": "Chuỗi bit phải có chu kỳ xác định"
+    }
+   ],
+   "answer": [
+    "A",
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c3",
+     "pages": [
+      2
+     ],
+     "no": 6,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c3_06.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c3:07",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Hệ thống truyền thông số",
+   "type": "multiple",
+   "stem": "Trong kiến trúc hệ thống truyền thông số, quá trình \"Gán nhãn nhị phân\" $(e:H_k\\leftrightarrow M)$ và \"Bộ tạo xung\" đóng vai trò gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Gán nhãn nhị phân sử dụng gán nhãn Gray để giảm số bit sai khi nhầm lẫn giữa các ký hiệu lân cận"
+    },
+    {
+     "key": "B",
+     "text": "Gán nhãn nhị phân là một quá trình ánh xạ 1-1 giữa các véc-tơ nhị phân k-bit trong không gian Hamming $H_k$ và $m$ tín hiệu trong chùm tín hiệu $M$"
+    },
+    {
+     "key": "C",
+     "text": "Bộ tạo dạng xung sinh ra dạng sóng truyền có băng thông phù hợp"
+    },
+    {
+     "key": "D",
+     "text": "Bộ tạo dạng xung mã hóa dữ liệu nhị phân thành các tín hiệu tương tự"
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c3",
+     "pages": [
+      2,
+      3
+     ],
+     "no": 7,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c3_07.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c3:08",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Hệ thống truyền thông số",
+   "type": "multiple",
+   "stem": "Cho hai véc-tơ nhị phân $u=(10110)$ và $v=(11011)$. Hãy xác định khoảng cách Hamming $d_H(u,v)$ và ứng dụng của khái niệm này.",
+   "options": [
+    {
+     "key": "A",
+     "text": "Khoảng cách Hamming $d_H(u,v)$ là số lượng vị trí mà hai chuỗi giống nhau"
+    },
+    {
+     "key": "B",
+     "text": "Khoảng cách Hamming $d_H(u,v)$ là số lượng vị trí mà hai chuỗi khác nhau"
+    },
+    {
+     "key": "C",
+     "text": "$d_H(u,v)=3$"
+    },
+    {
+     "key": "D",
+     "text": "Khoảng cách Hamming được sử dụng trong lý thuyết mã hoá để xác định khả năng phát hiện và sửa lỗi của các mã"
+    }
+   ],
+   "answer": [
+    "B",
+    "C",
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c3",
+     "pages": [
+      3
+     ],
+     "no": 8,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c3_08.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c3:09",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Hệ thống truyền thông số",
+   "type": "multiple",
+   "stem": "Cho chùm tín hiệu $M=\\{s_1(t)=VP_T\\cos(2\\pi f_0t),\\ s_2(t)=VP_T\\sin(2\\pi f_0t),\\ s_3(t)=-VP_T\\cos(2\\pi f_0t),\\ s_4(t)=-VP_T\\cos(2\\pi f_0t+\\frac\\pi2)\\}$. Cách gán nhãn Hamming nào sau đây là đúng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$s_1\\leftrightarrow1,\\ s_2\\leftrightarrow0,\\ s_3\\leftrightarrow10,\\ s_4\\leftrightarrow01$"
+    },
+    {
+     "key": "B",
+     "text": "$s_1\\leftrightarrow10,\\ s_2\\leftrightarrow11,\\ s_3\\leftrightarrow01,\\ s_4\\leftrightarrow00$"
+    },
+    {
+     "key": "C",
+     "text": "$s_1\\leftrightarrow00,\\ s_2\\leftrightarrow01,\\ s_3\\leftrightarrow10,\\ s_4\\leftrightarrow11$"
+    },
+    {
+     "key": "D",
+     "text": "$s_1\\leftrightarrow10,\\ s_2\\leftrightarrow01,\\ s_3\\leftrightarrow10,\\ s_4\\leftrightarrow11$"
+    }
+   ],
+   "answer": [
+    "B",
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c3",
+     "pages": [
+      3
+     ],
+     "no": 9,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c3_09.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c3:10",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Hệ thống truyền thông số",
+   "type": "multiple",
+   "stem": "Quá trình Gán nhãn nhị phân $(e:H_k\\leftrightarrow M)$ và vai trò của Gán nhãn Gray trong hệ thống truyền thông số là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Gán nhãn nhị phân là quá trình chuyển chuỗi nhị phân $u_T$ thành tín hiệu tương tự $s(t)$"
+    },
+    {
+     "key": "B",
+     "text": "Gán nhãn Gray đảm bảo rằng tất cả các ký hiệu trong chùm tín hiệu $M$ có cùng năng lượng"
+    },
+    {
+     "key": "C",
+     "text": "Gán nhãn nhị phân là một phép ánh xạ 1-1 giữa các véc-tơ nhị phân $k$-bit và tín hiệu trong chùm"
+    },
+    {
+     "key": "D",
+     "text": "Gán nhãn Gray thường được sử dụng để giảm số bit sai khi có sự nhầm lẫn (quyết định sai) giữa các ký hiệu lân cận ở phía thu"
+    }
+   ],
+   "answer": [
+    "C",
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c3",
+     "pages": [
+      3
+     ],
+     "no": 10,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c3_10.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c3:11",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Hệ thống truyền thông số",
+   "type": "multiple",
+   "stem": "Xét một chuỗi dữ liệu nhị phân ngẫu nhiên lý tưởng $\\mathbf{u_T}=(u_T[0],u_T[1],u_T[2],\\ldots,u_T[i],\\ldots)$, trong đó mỗi $u_T[i]\\in\\{0,1\\}$ và các phần tử độc lập nhau. Trong các phát biểu sau đây, những phát biểu nào là chính xác?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\mathbb E[u_T[i]]=\\frac12,\\ \\forall i$"
+    },
+    {
+     "key": "B",
+     "text": "$\\mathbb E[u_T[i]^2]=\\frac14,\\ \\forall i$"
+    },
+    {
+     "key": "C",
+     "text": "Trong miền tần số, phổ năng lượng của chuỗi phân bố đều trên toàn dải"
+    },
+    {
+     "key": "D",
+     "text": "Xác suất xuất hiện của một bit tại vị trí $i$ không phụ thuộc vào giá trị của bất kỳ bit nào khác tại vị trí $j$ với $j\\ne i$"
+    }
+   ],
+   "answer": [
+    "A",
+    "C",
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c3",
+     "pages": [
+      3,
+      4
+     ],
+     "no": 11,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c3_11.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c3:12",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Hệ thống truyền thông số",
+   "type": "multiple",
+   "stem": "Xét không gian Hamming $\\mathbb H_k=\\{(u_0,u_1,\\ldots,u_{k-1})\\mid u_i\\in\\mathbb Z_2\\}$. Trong các phát biểu sau đây, những phát biểu nào là chính xác?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\forall u,v\\in\\mathbb H_k,\\ d_H(u,v)=d_H(v,u)$"
+    },
+    {
+     "key": "B",
+     "text": "$\\forall u,v\\in\\mathbb H_k,\\ d_H(u,v)=0\\Leftrightarrow u=v$"
+    },
+    {
+     "key": "C",
+     "text": "$\\forall u\\in\\mathbb H_k,\\ d_H(u,u)=0$"
+    },
+    {
+     "key": "D",
+     "text": "$\\forall u,v,w\\in\\mathbb H_k,\\ d_H(u,v)\\le d_H(u,w)+d_H(w,v)$"
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c3",
+     "pages": [
+      4
+     ],
+     "no": 12,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c3_12.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c3:13",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Hệ thống truyền thông số",
+   "type": "single",
+   "stem": "Xét không gian Hamming $\\mathbb H_k=\\{(u_0,u_1,\\ldots,u_{k-1})\\mid u_i\\in\\mathbb Z_2\\}$. Có bao nhiêu bộ hai vector $u$ và $v$ thoả mãn $d_H(u,v)=1$?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$2^k$"
+    },
+    {
+     "key": "B",
+     "text": "$k2^{k-1}$"
+    },
+    {
+     "key": "C",
+     "text": "$2^{k-1}$"
+    },
+    {
+     "key": "D",
+     "text": "$k$"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c3",
+     "pages": [
+      4
+     ],
+     "no": 13,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c3_13.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c3:14",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Hệ thống truyền thông số",
+   "type": "single",
+   "stem": "Một hệ thống truyền thông đã sử dụng chùm tín hiệu $M=\\{s_1(t)=+3VP_T(t)\\cos(2\\pi f_0t),\\ s_2(t)=+VP_T(t)\\cos(2\\pi f_0t),\\ s_3(t)=-VP_T(t)\\cos(2\\pi f_0t),\\ s_4(t)=-3VP_T(t)\\cos(2\\pi f_0t)\\}$. Hệ thống truyền thông này đã sử dụng phương pháp điều chế nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Điều chế biên độ xung (PAM)"
+    },
+    {
+     "key": "B",
+     "text": "Điều chế dịch pha (PSK)"
+    },
+    {
+     "key": "C",
+     "text": "Điều chế dịch biên độ (ASK)"
+    },
+    {
+     "key": "D",
+     "text": "Điều chế dịch tần số (FSK)"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c3",
+     "pages": [
+      4,
+      5
+     ],
+     "no": 14,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c3_14.webp"
+   ]
+  },
+  {
+   "id": "ce-quiz-c3:15",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Hệ thống truyền thông số",
+   "type": "multiple",
+   "stem": "Trong các phát biểu dưới đây, phát biểu nào là chính xác về điều chế dịch biên độ 4-ASK?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mỗi ký hiệu biểu diễn hai bit nhị phân"
+    },
+    {
+     "key": "B",
+     "text": "Dữ liệu nhị phân được biểu diễn theo 4 giá trị thay đổi của biên độ sóng mang"
+    },
+    {
+     "key": "C",
+     "text": "Dữ liệu nhị phân được biểu diễn theo 4 giá trị thay đổi của tần số sóng mang"
+    },
+    {
+     "key": "D",
+     "text": "Tốc độ ký hiệu (symbol rate) của 4-ASK gấp đôi tốc độ bit (bit rate)"
+    }
+   ],
+   "answer": [
+    "A",
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c3",
+     "pages": [
+      5
+     ],
+     "no": 15,
+     "platform_id": null
+    }
+   ]
+  },
+  {
+   "id": "ce-quiz-c3:16",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Hệ thống truyền thông số",
+   "type": "single",
+   "stem": "Trong phương pháp điều chế nào thì hai giá trị nhị phân được biểu diễn bằng hai tần số khác nhau?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Điều chế dịch pha 2-PSK"
+    },
+    {
+     "key": "B",
+     "text": "Điều chế dịch biên 2-ASK"
+    },
+    {
+     "key": "C",
+     "text": "Điều chế dịch tần số 2-FSK"
+    },
+    {
+     "key": "D",
+     "text": "Điều chế biên độ xung PAM"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c3",
+     "pages": [
+      5
+     ],
+     "no": 16,
+     "platform_id": null
+    }
+   ]
+  }
+ ]
+}

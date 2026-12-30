@@ -1,0 +1,569 @@
+@@ch 1 Tổng quan về mạng máy tính
+@@src cn-lec-ch01
+## 1. Khái niệm cơ bản (tr. 11–20)
+- **Mạng máy tính**: tập hợp máy tính kết nối với nhau bằng đường truyền theo một **kiến trúc mạng** nhất định.
+- **Kiến trúc mạng** = **hình trạng** (topology: nối với nhau thế nào) + **giao thức** (protocol: trao đổi dữ liệu thế nào) (tr. 14).
+- Topology vật lý: bus, vòng, sao, lưới. Topology logic: điểm–điểm, quảng bá.
+
+| Loại | Phạm vi | Ví dụ |
+|---|---|---|
+| PAN | vài mét | Bluetooth |
+| LAN | vài km | Ethernet, WiFi |
+| MAN | vài chục km | tập hợp nhiều LAN |
+| WAN | hàng nghìn km | mạng quốc gia |
+| GAN | toàn cầu | Internet |
+
+- Internet là "mạng của các mạng", nối qua các ISP toàn cầu, khu vực (tr. 23–28). Gồm **mạng biên** (nút đầu cuối, mạng truy nhập) và **mạng lõi** (tr. 29).
+- **Định tuyến** xác định đường đi; **chuyển tiếp** đưa gói tin từ cổng nhận tới cổng ra (tr. 30).
+
+## 2. Mốc lịch sử (tr. 32–44)
+| Năm | Sự kiện |
+|---|---|
+| 1969 | ARPANET, 4 nút, 56 kbps |
+| 1974 | Cerf và Kahn đề xuất mô hình liên mạng, tiền thân TCP/IP |
+| 1986 | NSFNET |
+| 1990 | ARPANET kết thúc; đầu thập niên 90 xuất hiện Web |
+| 1997 | Việt Nam chính thức kết nối Internet |
+
+## 3. Chuyển mạch kênh và chuyển mạch gói (tr. 52–68)
+| | Chuyển mạch kênh | Chuyển mạch gói |
+|---|---|---|
+| Tài nguyên | dành riêng cho từng kết nối | dùng chung |
+| Các giai đoạn | thiết lập → truyền → hủy kênh | truyền ngay |
+| Chất lượng | bảo đảm, trễ chuyển mạch thấp | không bảo đảm, có hàng đợi, có thể mất gói |
+| Thứ tự dữ liệu | giữ nguyên | có thể tới sai thứ tự |
+| Hiệu quả | lãng phí khi kênh rỗi | tận dụng tốt đường truyền |
+
+- Ghép kênh: **TDM** (chia thời gian), **FDM** (chia tần số) (tr. 56).
+- Nút chuyển mạch gói hoạt động **store-and-forward**: nhận đủ gói mới chuyển tiếp (tr. 66).
+- Gói đến khi hàng đợi đầy sẽ bị mất (tr. 74).
+
+## 4. Các tham số hiệu năng (tr. 75–84)
+- **Thông lượng** trên đường đi bị giới hạn bởi liên kết chậm nhất, gọi là **nút thắt cổ chai** (tr. 77).
+- **Bốn thành phần trễ** (tr. 79–80): xử lý, hàng đợi, truyền tin ($L/R$), lan truyền ($d/s$).
+- **RTT**: trễ khứ hồi (tr. 83). **MTU**: kích thước gói lớn nhất trên đường truyền (tr. 84).
+- Ví dụ (tr. 49): gửi 100 byte qua liên kết 1 Mbps dài 200 km mất $0{,}8+1=1{,}8$ ms.
+
+{fig:79|Bốn thành phần trễ tại một nút}
+
+## 5. Kiến trúc phân tầng (tr. 85–98)
+- Mỗi tầng dùng dịch vụ của tầng dưới qua **SAP**, cung cấp dịch vụ cho tầng trên và **độc lập** với các tầng khác. Nhờ vậy dễ thiết kế, tái sử dụng, nâng cấp.
+- **PDU** = header + payload. Bên gửi **đóng gói** khi đi xuống, bên nhận **mở gói** khi đi lên (tr. 92–93).
+- **Hướng liên kết**: thiết lập → truyền → hủy, tin cậy. **Hướng không liên kết**: chỉ truyền, không tin cậy (tr. 98).
+- Hạn chế: thông tin tầng dưới bị che, header tốn dung lượng (tr. 133).
+
+## 6. OSI và TCP/IP (tr. 100–119)
+| OSI | TCP/IP | Chức năng | Đơn vị dữ liệu | Giao thức |
+|---|---|---|---|---|
+| 7, 6, 5 (Ứng dụng, Trình diễn, Phiên) | Ứng dụng | dịch vụ cho người dùng | thông điệp | HTTP, DNS, SMTP, FTP, DHCP |
+| 4 Giao vận | Giao vận | truyền giữa các **tiến trình** | segment / datagram | TCP, UDP |
+| 3 Mạng | Mạng | định tuyến, truyền **host–host** | packet | IP, ICMP, OSPF |
+| 2 Liên kết dữ liệu | Liên kết dữ liệu | truyền giữa hai nút **kế tiếp** | frame | Ethernet, PPP |
+| 1 Vật lý | Vật lý | truyền bit thành tín hiệu | bit | |
+
+- Nút đầu cuối cài đủ các tầng; **router** tới tầng 3, **switch** tới tầng 2, **hub** chỉ tầng 1 (tr. 103).
+- TCP/IP có dạng "đồng hồ cát" với một giao thức liên mạng duy nhất là IP (tr. 107).
+
+{fig:106|Chồng giao thức TCP/IP}
+
+## 7. Định danh trong TCP/IP (tr. 120–128)
+| Tầng | Định danh | Độ dài |
+|---|---|---|
+| Ứng dụng | tên miền | chuỗi ký tự |
+| Giao vận | số hiệu cổng | 16 bit |
+| Mạng | địa chỉ IP | 32 bit (IPv4), 128 bit (IPv6) |
+| Liên kết dữ liệu | địa chỉ MAC | 48 bit |
+@@tips
+- Trễ truyền tin phụ thuộc kích thước gói và băng thông; trễ lan truyền chỉ phụ thuộc khoảng cách và môi trường.
+- Đổi đơn vị: 1 byte = 8 bit; băng thông dùng hệ thập phân ($1$ Mbps $=10^6$ bps).
+- Qua $n$ liên kết store-and-forward thì trễ truyền tin tính **lặp lại ở mỗi liên kết**.
+- Tr. 68 của slide in sai: xác suất đúng của ví dụ chuyển mạch gói là khoảng 0,00037.
+- Tr. 84 ghi MTU Ethernet 1526 byte là tính cả phần đầu khung và preamble; các bài phân mảnh IP dùng MTU = 1500 byte.
+@@terms
+Mạng máy tính :: Tập hợp máy tính kết nối với nhau bằng đường truyền theo một kiến trúc mạng :: 11
+Topology (hình trạng mạng) :: Cách các nút mạng được nối với nhau, gồm hình trạng vật lý và logic :: 14
+Giao thức (protocol) :: Quy tắc trao đổi dữ liệu giữa các thực thể đồng cấp :: 14,96
+Chuyển mạch kênh (circuit switching) :: Cấp tài nguyên đường truyền dành riêng cho từng kết nối trước khi truyền :: 54
+Chuyển mạch gói (packet switching) :: Chia dữ liệu thành gói, chuyển tiếp độc lập dựa trên header, dùng chung tài nguyên :: 63-65
+Store-and-forward :: Nút trung gian phải nhận đủ gói tin rồi mới chuyển tiếp :: 66
+Thông lượng (throughput) :: Tốc độ truyền tin thực tế qua một điểm trong mạng :: 76
+Nút thắt cổ chai (bottleneck) :: Điểm trên đường truyền làm giới hạn thông lượng toàn tuyến :: 77
+Trễ truyền tin (transmission delay) :: Thời gian đẩy hết gói tin lên đường truyền, L/R :: 79
+Trễ lan truyền (propagation delay) :: Thời gian tín hiệu đi hết độ dài đường truyền, d/s :: 79
+RTT :: Thời gian trễ khứ hồi giữa hai nút :: 83
+MTU :: Kích thước tối đa của gói tin truyền được trên một đường truyền :: 84
+SAP (điểm truy cập dịch vụ) :: Nơi tầng trên sử dụng dịch vụ tầng dưới cung cấp, không cần biết cách thực hiện :: 90
+PDU :: Đơn vị dữ liệu của một tầng, gồm header và payload :: 92
+Đóng gói (encapsulation) :: Bên gửi thêm header của tầng hiện tại vào dữ liệu nhận từ tầng trên :: 93
+@@formulas
+Trễ truyền tin :: d_{trans}=\frac LR :: Tính cho một gói trên một liên kết :: L: kích thước gói [bit]; R: băng thông [bps] :: 79 :: 1000 byte trên 10 Mbps mất 0,8 ms
+Trễ lan truyền :: d_{prop}=\frac ds :: Một liên kết; cáp thường lấy s ≈ 2·10^8 m/s :: d: độ dài đường truyền; s: tốc độ lan truyền :: 79 :: 1000 km mất 5 ms
+Tổng trễ tại một nút :: d_{nodal}=d_{proc}+d_{queue}+d_{trans}+d_{prop} :: Cộng qua từng nút trên đường đi :: proc: xử lý; queue: hàng đợi; trans: truyền tin; prop: lan truyền :: 79-80
+Cường độ lưu lượng :: \rho=\frac{La}R :: ρ gần 0: trễ hàng đợi nhỏ; ρ → 1: trễ rất lớn; ρ > 1: hàng đợi tràn, mất gói :: a: tốc độ gói đến [gói/s]; L: kích thước gói; R: băng thông :: 81
+Thông lượng qua nhiều liên kết :: T=\min(R_1,R_2,\dots,R_n) :: Các liên kết nối tiếp, không chia sẻ với luồng khác :: R_i: băng thông liên kết i :: 77
+Xác suất đúng k trong n người dùng cùng truyền :: P(k)=C_n^kp^k(1-p)^{n-k} :: Các người dùng độc lập, mỗi người hoạt động với xác suất p :: n: số người dùng; p: xác suất hoạt động :: 67-68
+Tỉ lệ mất gói :: \frac{\text{số gói mất}}{\text{tổng số gói truyền}} :: Trong một khoảng quan sát :: - :: 75
+@@cards
+Trễ nào phụ thuộc kích thước gói, trễ nào phụ thuộc khoảng cách? :: Trễ truyền tin L/R phụ thuộc kích thước gói; trễ lan truyền d/s phụ thuộc khoảng cách. :: 79
+Chuyển mạch gói mất gói khi nào? :: Khi gói đến lúc hàng đợi của nút trung gian đã đầy. :: 74
+Hub, switch, router hoạt động tới tầng mấy? :: Hub tầng 1, switch tầng 2, router tầng 3. :: 103
+Kiến trúc TCP/IP gộp những tầng nào của OSI? :: Gộp ba tầng Ứng dụng, Trình diễn, Phiên vào một tầng Ứng dụng. :: 101
+Vì sao TCP/IP có dạng đồng hồ cát? :: Tầng mạng chỉ dùng một giao thức liên mạng là IP, nên trên và dưới đều thay đổi độc lập được. :: 107
+Độ dài địa chỉ MAC, IPv4 và số hiệu cổng? :: 48 bit, 32 bit và 16 bit. :: 126-128
+@@ch 2 Tầng vật lý
+@@src cn-lec-ch02
+## 1. Chức năng và đường truyền (tr. 3–12)
+Tầng vật lý điều khiển việc truyền **dòng bit** trên đường truyền: ghép nối, mã hóa, điều chế, dồn kênh.
+
+| Đường truyền | Đặc điểm |
+|---|---|
+| Cáp đồng trục | cáp gầy (đoạn khoảng 185 m), cáp béo (khoảng 500 m) |
+| Cáp xoắn đôi | UTP không bọc, STP có bọc chống nhiễu; đầu nối RJ-45; Cat5/5e 100 Mbps, Cat6 1 Gbps |
+| Cáp quang | hàng chục Gbps, không bị nhiễu điện từ, đi xa; giá cao, đấu nối khó; loại single mode và multi mode |
+| Không dây | tín hiệu quảng bá; bị phản xạ, giao thoa, tán xạ |
+
+## 2. Phương thức truyền (tr. 14–19)
+- **Đơn công**: một chiều. **Bán song công**: hai chiều nhưng không đồng thời. **Song công**: hai chiều đồng thời.
+- Nối tiếp truyền từng bit; song song truyền nhiều bit trên nhiều dây.
+- Chuẩn ghép nối **DTE–DCE** có bốn khía cạnh: cơ, điện, chức năng, thủ tục. Ví dụ RS-232 (tr. 16–19).
+
+## 3. Mã đường truyền (tr. 21–33)
+Yêu cầu: giảm thành phần một chiều, giữ đồng bộ, dễ phát hiện lỗi, tiết kiệm băng thông.
+
+| Mã | Bit 0 | Bit 1 | Nhận xét |
+|---|---|---|---|
+| NRZ-L | $-V$ | $+V$ | đơn giản, dễ mất đồng bộ khi chuỗi bit giống nhau |
+| NRZ-I | giữ mức | đổi mức ở đầu bit | mất đồng bộ khi nhiều bit 0 |
+| Manchester | cao → thấp ở giữa bit | thấp → cao ở giữa bit | đồng bộ tốt, tốn băng thông; Ethernet 10 Mbps |
+| Manchester vi sai | có chuyển mức ở đầu bit | không chuyển ở đầu bit | luôn chuyển mức giữa bit |
+| AMI | mức 0 | luân phiên $+V$, $-V$ | mất đồng bộ khi nhiều bit 0 |
+| Giả tam phân | luân phiên $+V$, $-V$ | mức 0 | ngược với AMI |
+| MLT-3 | giữ mức | sang mức kế tiếp trong $0,+V,0,-V$ | Ethernet từ 100 Mbps |
+
+**nB/mB** (4B/5B, 8B/10B, 64B/66B): thay khối $n$ bit bằng khối $m$ bit để tránh chuỗi 0 dài, dùng kèm NRZ-I hoặc MLT-3 (tr. 33).
+
+{fig:26|Ví dụ mã Manchester}
+
+## 4. Tốc độ dữ liệu và tốc độ tín hiệu (tr. 34)
+Tốc độ dữ liệu tính bằng bit/s, tốc độ tín hiệu tính bằng **baud** (đơn vị tín hiệu/s). NRZ dùng 1 đơn vị tín hiệu cho mỗi bit, Manchester dùng 2.
+@@tips
+- Quy ước Manchester trong bài giảng: bit 1 là thấp → cao, bit 0 là cao → thấp. Một số sách dùng ngược lại, hãy theo quy ước của đề.
+- Manchester 10 Mbps cần 20 Mbaud.
+- Bài vẽ mã có trạng thái (NRZ-I, AMI, MLT-3) phải biết mức ban đầu.
+@@terms
+Song công (full duplex) :: Truyền hai chiều tại cùng một thời điểm :: 14
+Bán song công (half duplex) :: Truyền được hai chiều nhưng mỗi thời điểm chỉ một chiều :: 14
+DTE / DCE :: Thiết bị đầu cuối dữ liệu / thiết bị cuối kênh dữ liệu trực tiếp truyền bit lên đường truyền :: 16
+Mã đường truyền (line coding) :: Biến đổi bit thành dạng tín hiệu phù hợp để truyền trên đường truyền vật lý :: 21
+Mã Manchester :: Mã luôn chuyển mức điện áp giữa chu kỳ bit nên tự đồng bộ và không có thành phần một chiều :: 25-27
+Bipolar AMI :: Mã dùng ba mức, bit 0 là mức 0, bit 1 luân phiên +V và −V :: 28
+MLT-3 :: Mã ba mức tuần hoàn 0, +V, 0, −V; bit 1 chuyển mức, bit 0 giữ mức :: 31
+Mã nB/mB :: Thay khối n bit dữ liệu bằng khối m bit mã, m > n :: 33
+Baud :: Đơn vị tốc độ tín hiệu, số đơn vị tín hiệu truyền trong một giây :: 34
+@@formulas
+Tốc độ dữ liệu và tốc độ tín hiệu :: R=D\cdot\log_2M :: M là số trạng thái của mỗi đơn vị tín hiệu; mã NRZ có R = D, mã Manchester có R = D/2 :: R: tốc độ dữ liệu [bit/s]; D: tốc độ tín hiệu [baud] :: 34
+Hiệu suất mã khối nB/mB :: \eta=\frac nm :: Tỉ lệ bit dữ liệu trên bit truyền :: n: số bit dữ liệu; m: số bit mã :: 33 :: 4B/5B có hiệu suất 80%
+@@cards
+Vì sao Manchester đồng bộ tốt? :: Luôn có chuyển mức giữa mỗi chu kỳ bit nên bên nhận lấy lại được nhịp. :: 25-27
+Nhược điểm của Manchester? :: Cần băng thông cao, gấp đôi NRZ ở cùng tốc độ dữ liệu. :: 27,34
+Vai trò của mã 4B/5B? :: Tránh chuỗi bit 0 dài gây mất đồng bộ cho NRZ-I và MLT-3. :: 33
+UTP và STP khác nhau ở đâu? :: STP có lớp bọc chống nhiễu, UTP thì không. :: 9
+@@ch 3 Tầng liên kết dữ liệu
+@@src cn-lec-ch03
+## 1. Chức năng (tr. 4–8)
+- Truyền **frame** giữa hai nút **kế tiếp**; gồm tầng con **LLC** (kiểm soát luồng, dồn kênh giao thức) và **MAC** (đóng gói, địa chỉ vật lý, phát hiện lỗi, điều khiển truy nhập).
+- Địa chỉ **MAC** 48 bit, không phân cấp, không đổi khi chuyển mạng. Quảng bá: `FF-FF-FF-FF-FF-FF` (tr. 8).
+
+## 2. Phát hiện lỗi (tr. 10–20)
+**Checksum** (tr. 11–13):
+1. Chia dữ liệu thành khối $n$ bit, cộng lại; bit tràn cộng vòng vào kết quả.
+2. Đảo bit để được checksum.
+3. Bên nhận cộng tất cả kể cả checksum: kết quả toàn bit 1 là không phát hiện lỗi.
+
+Ví dụ: `0011 0110 1000` cho checksum `1101`.
+
+**CRC** (tr. 15–19):
+1. Chọn đa thức sinh bậc $k$, viết thành chuỗi $P$ dài $k+1$ bit.
+2. Thêm $k$ bit 0 vào cuối $F$ rồi chia modulo 2 (XOR) cho $P$.
+3. Phần dư $R$ dài $k$ bit là mã CRC, ghép vào sau $F$.
+4. Bên nhận chia lại cho $P$: dư 0 là không phát hiện lỗi.
+
+Ví dụ: $F=1101011011$, $P=10011$ cho $R=1110$, gửi `11010110111110`.
+
+{fig:17|Phép chia tính CRC}
+
+## 3. Điều khiển truy nhập đường truyền (tr. 22–40)
+| Nhóm | Ví dụ | Khi nào tốt |
+|---|---|---|
+| Chia kênh | TDMA, FDMA, CDMA | tải lớn, đều; lãng phí khi tải nhỏ |
+| Truy nhập ngẫu nhiên | ALOHA, CSMA | tải nhỏ; tải lớn thì nhiều đụng độ |
+| Theo lượt | Token Ring, Token Bus | dung hòa hai nhóm trên |
+
+- **Pure ALOHA**: có dữ liệu là gửi, hiệu suất tối đa 18,4%. **Slotted ALOHA**: chỉ gửi ở đầu khe, 36,8% (tr. 29–30).
+- **CSMA**: nghe trước khi nói. Vẫn đụng độ do **trễ lan truyền** (tr. 31–32).
+- **CSMA/CD** (Ethernet): vừa truyền vừa nghe, gặp đụng độ thì dừng, gửi tín hiệu JAM, chờ backoff ngẫu nhiên rồi thử lại (tr. 33).
+- **CSMA/CA** (WiFi): đợi DIFS rồi chờ ngẫu nhiên trước khi gửi, có thể đặt chỗ bằng RTS/CTS. Lý do: không vừa truyền vừa nghe được và có trạm ẩn (tr. 34–35).
+
+{fig:33|Thuật toán CSMA/CD}
+
+## 4. Switch: tự học và chuyển tiếp (tr. 42–46)
+1. **Tự học**: ghi cặp (MAC **nguồn**, cổng nhận) kèm TTL vào MAC Table.
+2. Tra MAC **đích**: tìm thấy ở cổng khác thì gửi ra đúng cổng đó; trùng cổng nhận thì hủy; không có thì gửi ra mọi cổng khác.
+
+## 5. Thiết bị và hình trạng LAN (tr. 48–52)
+| Thiết bị | Tầng | Chia miền đụng độ | Chia miền quảng bá |
+|---|---|---|---|
+| Repeater, hub | 1 | không | không |
+| Bridge, switch | 2 | có | không (trừ khi dùng VLAN) |
+| Router | 3 | có | có |
+
+## 6. Ethernet IEEE 802.3 (tr. 53–55)
+- Hướng không liên kết, không báo nhận; điều khiển truy nhập bằng CSMA/CD.
+- Khung: Preamble 7 byte, SFD 1, MAC đích 6, MAC nguồn 6, EtherType 2, dữ liệu, FCS 4 (CRC).
+
+## 7. WLAN và VLAN (tr. 56–64)
+- WiFi: 802.11a (5 GHz, 54 Mbps), 802.11b (2,4 GHz, 11 Mbps), 802.11g (2,4 GHz, 54 Mbps). BSS là nhóm trạm quanh AP, nhiều BSS nối thành ESS.
+- **VLAN** chia một LAN thành nhiều miền quảng bá logic; chia theo cổng (tĩnh) hoặc theo MAC (động). Chuẩn 802.1Q thêm thẻ chứa VLAN ID.
+- **Access link** thuộc một VLAN; **trunk link** mang nhiều VLAN. Liên lạc giữa các VLAN cần **router** (tr. 63–64).
+
+## 8. Mạng truy nhập quang (tr. 66–76)
+- FTTCab, FTTC/FTTB, FTTH: cáp quang càng gần thuê bao dần.
+- **AON**: nút phân phối dùng điện, chuyển gói theo đích, tới 100 km. **PON**: bộ chia thụ động, lặp tín hiệu ra mọi cổng, tối đa 20 km. EPON và GPON: chiều xuống quảng bá, chiều lên TDM.
+@@tips
+- Số bit CRC bằng **bậc** của đa thức sinh, tức ít hơn chuỗi $P$ một bit.
+- Đếm miền đụng độ: mỗi cổng switch/router là một miền; hub gộp các cổng làm một. Miền quảng bá: đếm theo cổng router (và VLAN).
+- Checksum và CRC không lỗi chỉ nghĩa là "không phát hiện lỗi".
+- Bài tập tr. 14: checksum của `1011 0101 1000` là `0110`; chuỗi `0110 1000 1011 0101 0001` có lỗi.
+@@terms
+Frame (khung tin) :: Đơn vị dữ liệu của tầng liên kết dữ liệu :: 5
+Địa chỉ MAC :: Địa chỉ vật lý 48 bit gắn với cổng mạng, không phân cấp :: 8
+CRC :: Mã phát hiện lỗi lấy từ phần dư phép chia modulo 2 cho đa thức sinh :: 15
+Checksum :: Mã phát hiện lỗi bằng tổng các khối n bit rồi đảo bit :: 11
+ALOHA phân khe (Slotted ALOHA) :: ALOHA chỉ cho truyền ở đầu khe thời gian, hiệu suất tối đa 36,8% :: 30
+CSMA/CD :: Nghe trước và trong khi truyền; phát hiện đụng độ thì dừng, gửi JAM và backoff :: 31-33
+CSMA/CA :: Tránh đụng độ bằng thời gian chờ ngẫu nhiên và RTS/CTS, dùng trong WiFi :: 34-35
+Trạm ẩn (hidden station) :: Trạm không nghe được nhau nhưng cùng truyền tới một đích gây đụng độ :: 34
+Token (thẻ bài) :: Khung đặc biệt luân chuyển; nút giữ thẻ rỗi mới được truyền :: 39
+Tự học (self-learning) :: Switch ghi địa chỉ MAC nguồn và cổng nhận để xây dựng bảng MAC :: 43
+VLAN :: Mạng LAN ảo, nhóm các trạm vào cùng miền quảng bá logic không phụ thuộc vị trí :: 59
+Trunk link :: Liên kết mang dữ liệu của nhiều VLAN, thường nối switch với switch hoặc router :: 63
+PON :: Mạng quang thụ động, nút phân phối chỉ chia tín hiệu, không tiêu thụ điện :: 72
+@@formulas
+Tính CRC :: R=(F\cdot2^k)\bmod P,\quad T=F\cdot2^k+R :: Phép chia modulo 2 (XOR không nhớ); k là bậc đa thức sinh :: F: dữ liệu; P: chuỗi ứng với đa thức sinh; T: chuỗi truyền :: 15-16 :: F = 1010010001, G = x^4+x+1 cho R = 0101
+Hiệu suất tối đa của ALOHA :: \eta_{pure}=\frac1{2e}\approx18{,}4\%,\quad\eta_{slotted}=\frac1e\approx36{,}8\% :: Nhiều nút, tải tối ưu :: e: cơ số logarit tự nhiên :: 29-30
+Kích thước khung tối thiểu của CSMA/CD :: L_{min}=2\cdot d_{prop}\cdot R :: Điều kiện để phát hiện được đụng độ khi còn đang truyền; suy ra từ nguyên lý vừa truyền vừa nghe, slide không ghi công thức :: d_prop: trễ lan truyền giữa hai nút xa nhất; R: băng thông :: 31-33
+@@cards
+Switch học từ địa chỉ nguồn hay đích? :: Học từ MAC nguồn, chuyển tiếp theo MAC đích. :: 43-44
+Switch làm gì khi không biết MAC đích? :: Gửi frame ra tất cả các cổng, trừ cổng nhận. :: 44-45
+Vì sao WiFi không dùng CSMA/CD? :: Nút không dây không thể vừa truyền vừa nghe để phát hiện đụng độ, lại có vấn đề trạm ẩn. :: 34
+Vì sao CSMA nghe đường truyền rỗi mà vẫn đụng độ? :: Do trễ lan truyền, tín hiệu của nút khác chưa kịp tới. :: 31-32
+Hai VLAN trên cùng một switch liên lạc với nhau bằng gì? :: Phải qua router (thiết bị tầng 3). :: 64
+Trường EtherType dùng để làm gì? :: Cho biết giao thức tầng trên, ví dụ IP. :: 54
+@@ch 4 Tầng mạng
+@@src cn-lec-ch04
+## 1. Chức năng và giao thức IP (tr. 4–9)
+- Truyền **datagram** từ host tới host. Chức năng: định tuyến, chuyển tiếp, định địa chỉ, đóng gói, QoS.
+- IP **không liên kết, không tin cậy, best effort**; cần tin cậy thì dùng TCP ở tầng trên.
+
+## 2. Địa chỉ IPv4 (tr. 11–29)
+- 32 bit = **NetworkID** ($n$ bit đầu) + **HostID** ($32-n$ bit cuối). Mặt nạ `/n` cho biết $n$.
+- HostID toàn 0 là **địa chỉ mạng**; toàn 1 là **địa chỉ quảng bá**; còn lại gán cho máy trạm (tr. 15).
+- Phân lớp: A bắt đầu `0`, B `10`, C `110`, D `1110` (multicast), E `1111` (tr. 16). **CIDR** cho phép $n$ bất kỳ để bớt lãng phí (tr. 17).
+
+| Dải đặc biệt (tr. 28) | Ý nghĩa |
+|---|---|
+| 10.0.0.0/8; 172.16.0.0–172.31.0.0/16; 192.168.0.0–192.168.255.0/24 | địa chỉ riêng |
+| 127.0.0.0/8 | loopback |
+| 169.254.0.0/16 | liên kết nội bộ, tự cấu hình |
+| 224.0.0.0–239.255.255.255 | multicast |
+
+**Chia mạng con** (tr. 25–27): chia `/n` thành $2^k$ mạng con thì mượn $k$ bit, mặt nạ mới là `/(n+k)`. Ví dụ 200.23.16.0/24 chia đôi được 200.23.16.0/25 và 200.23.16.128/25.
+
+## 3. Gói tin IPv4 (tr. 31–39)
+- Header 20–60 byte. Trường **Header length** tính theo đơn vị 4 byte, **Total length** theo byte, tối đa 65535.
+- **TTL** giảm ở mỗi router, về 0 thì hủy gói. **Protocol**: 1 ICMP, 6 TCP, 17 UDP, 89 OSPF.
+- **Phân mảnh** khi gói lớn hơn MTU, hợp mảnh ở **trạm đích**. Offset tính theo đơn vị **8 byte**, nên phần dữ liệu mỗi mảnh (trừ mảnh cuối) phải là bội của 8.
+
+Ví dụ (tr. 39): gói 4020 byte, MTU 1500:
+
+| Mảnh | Length | Offset | Cờ còn mảnh |
+|---|---|---|---|
+| 1 | 1500 | 0 | 1 |
+| 2 | 1500 | 185 | 1 |
+| 3 | 1060 | 370 | 0 |
+
+{fig:31|Tiêu đề gói tin IPv4}
+
+## 4. Chuyển tiếp gói tin (tr. 42–50)
+1. TTL hết thì hủy, báo lỗi.
+2. So khớp địa chỉ đích với bảng chuyển tiếp; nhiều mục khớp thì chọn mặt nạ **dài nhất** (longest matching).
+3. Không khớp thì dùng tuyến mặc định `0.0.0.0/0`; không có nữa thì hủy và báo lỗi.
+
+## 5. NAT (tr. 51–60)
+| Loại | Ánh xạ | Dùng khi |
+|---|---|---|
+| Static NAT | 1:1 cố định | cho bên ngoài truy cập máy chủ nội bộ |
+| Dynamic NAT | 1:1 tạo tự động | nhiều máy dùng chung một nhóm địa chỉ |
+| PAT | N:1 nhờ số hiệu cổng | nhiều máy dùng chung một địa chỉ công cộng |
+
+Ra ngoài đổi địa chỉ **nguồn**, vào trong đổi địa chỉ **đích**. Hạn chế: tăng trễ, không hợp với VPN, P2P.
+
+{fig:59|Ví dụ PAT}
+
+## 6. IPv6 (tr. 62–70)
+- 128 bit, viết hệ 16, nhóm 4 số; chuỗi 0 liên tiếp rút gọn bằng hai dấu hai chấm liền nhau (một lần).
+- Header cơ bản cố định 40 byte, **router không phân mảnh**, Hop limit thay cho TTL.
+- Loại địa chỉ: unicast, **anycast** (tới nút gần nhất), multicast. Không có broadcast.
+
+## 7. Định tuyến nội vùng (tr. 73–116)
+- Định tuyến **từng chặng**: mỗi nút chỉ xác định nút kế tiếp. Định tuyến tĩnh do người quản trị đặt, động do giao thức cập nhật.
+- **Hệ tự trị (AS)**: tập nút mạng cùng chính sách định tuyến. Nội vùng dùng IGP (RIP, OSPF), liên vùng dùng BGP (tr. 86–88).
+
+| | RIP | OSPF |
+|---|---|---|
+| Giải thuật | vector khoảng cách (Bellman–Ford) | trạng thái liên kết (Dijkstra) |
+| Chi phí | số chặng | theo băng thông |
+| Trao đổi | bảng định tuyến với hàng xóm, 30 s | flooding LSA khi có thay đổi |
+| Hội tụ | chậm, có **count-to-infinity** | nhanh |
+| Quy mô | mạng nhỏ (tối đa 15 chặng) | vừa và lớn |
+
+Chống lặp trong RIP: giới hạn số chặng, split horizon, poison reverse (tr. 101).
+
+{fig:109|Ví dụ giải thuật Dijkstra}
+
+## 8. Định tuyến liên vùng: BGP (tr. 118–130)
+- **Path vector**: quảng bá toàn bộ các AS trên đường đi, dễ phát hiện lặp.
+- Ưu tiên **chính sách** trước, đường ngắn sau. Quảng bá có chọn lọc.
+- eBGP giữa các AS, iBGP trong một AS; chạy trên TCP cổng **179**. Thông điệp: OPEN, UPDATE, KEEPALIVE, NOTIFICATION.
+
+## 9. DHCP, ICMP, ARP (tr. 133–157)
+- **DHCP** cấp IP, mặt nạ, gateway, DNS qua 4 bước: **Discover → Offer → Request → ACK**. Gia hạn khi hết 0,5T, rồi 0,875T. DHCP Relay dùng khi server ở mạng khác.
+- **ICMP** báo lỗi và truy vấn trạng thái, đóng trong gói IP. `ping` dùng Echo Request (type 8) / Reply (type 0); `traceroute` tăng dần TTL và nhận Time exceeded (type 11).
+- **ARP** tìm MAC khi biết IP: Request **quảng bá**, Reply gửi riêng (tr. 152–154).
+- Gửi sang LAN khác: **IP nguồn/đích giữ nguyên, MAC đổi ở mỗi chặng** (tr. 155–157).
+
+{fig:155|Chuyển tiếp dữ liệu sang LAN khác}
+@@tips
+- Bài phân mảnh: lấy MTU trừ 20 byte header, làm tròn **xuống** bội của 8. Bài tr. 40 (gói 1280, MTU 560): dữ liệu 1260 byte chia 536 + 536 + 188; length 556, 556, 208; offset 0, 67, 134.
+- Chia mạng con kích thước khác nhau: xếp mạng lớn trước.
+- Tr. 149 ghi đích trả về "Time exceeded"; thực tế với traceroute dùng UDP, đích trả về "Destination unreachable" (port unreachable).
+- Tr. 101 ghi RIP v2 giới hạn 30 chặng; theo chuẩn, cả hai phiên bản đều giới hạn 15 chặng, 16 là vô cùng.
+@@terms
+Datagram :: Đơn vị dữ liệu của tầng mạng :: 4
+Best effort :: Cố gắng chuyển tốt nhất có thể nhưng không bảo đảm tới đích :: 9
+CIDR :: Đánh địa chỉ không phân lớp, độ dài phần mạng bất kỳ, viết dạng /n :: 17
+Mặt nạ mạng (netmask) :: Dãy bit cho biết bao nhiêu bit đầu của địa chỉ là phần mạng :: 18
+Địa chỉ quảng bá :: Địa chỉ có mọi bit HostID bằng 1, gửi tới tất cả máy trong mạng :: 15
+Địa chỉ riêng (private address) :: Dải địa chỉ chỉ dùng trong mạng nội bộ, không định tuyến trên Internet :: 28,52
+TTL :: Số chặng tối đa gói tin còn được đi qua, giảm ở mỗi router :: 34
+Phân mảnh (fragmentation) :: Chia gói IP lớn hơn MTU thành nhiều mảnh, hợp lại ở trạm đích :: 37
+Longest matching :: Quy tắc chọn mục khớp có mặt nạ dài nhất khi tra bảng chuyển tiếp :: 46
+NAT :: Cơ chế đổi địa chỉ IP trong gói tin khi đi qua thiết bị, thường giữa địa chỉ riêng và công cộng :: 51-53
+PAT :: Dạng NAT ánh xạ N:1, phân biệt các máy trong bằng số hiệu cổng :: 58
+Anycast :: Địa chỉ gán cho nhóm cổng, gói tin tới nút gần nhất :: 67
+Hệ tự trị (AS) :: Tập hợp nút mạng có cùng chính sách định tuyến, có số hiệu riêng :: 87
+Distance vector :: Giải thuật định tuyến trao đổi vector khoảng cách với hàng xóm, dựa trên Bellman–Ford :: 92-93
+Link state :: Giải thuật mà mỗi nút biết topo toàn mạng rồi chạy Dijkstra :: 103
+Count-to-infinity :: Hiện tượng khoảng cách tăng dần vô hạn khi một liên kết hỏng trong distance vector :: 97
+Path vector :: Cách định tuyến của BGP, quảng bá danh sách AS trên đường đi :: 122
+DHCP :: Giao thức tự động cấp cấu hình IP cho máy trạm :: 133
+ICMP :: Giao thức báo lỗi và truy vấn trạng thái ở tầng mạng :: 142
+ARP :: Giao thức tìm địa chỉ MAC khi biết địa chỉ IP trong cùng mạng :: 152
+@@formulas
+Số địa chỉ máy trạm của mạng /n :: N=2^{32-n}-2 :: IPv4; trừ địa chỉ mạng và địa chỉ quảng bá :: n: số bit phần mạng :: 21 :: /27 có 30 địa chỉ
+Chia mạng con :: 2^k\ge S,\quad n'=n+k :: Chia mạng /n thành S mạng con bằng nhau :: k: số bit mượn; n': mặt nạ mới :: 27
+Kích thước header IPv4 :: L_{header}=4\cdot HLEN\ \text{byte} :: HLEN từ 5 đến 15, tức 20–60 byte :: HLEN: giá trị trường Header length :: 32
+Dữ liệu tối đa mỗi mảnh :: D=8\left\lfloor\frac{MTU-20}8\right\rfloor,\quad \text{offset}_i=\frac{(i-1)D}8 :: Header 20 byte không có tùy chọn; mảnh cuối mang phần còn lại :: D: số byte dữ liệu; i: thứ tự mảnh từ 1 :: 38-39 :: MTU 1500 cho D = 1480
+Phương trình Bellman–Ford :: d_x(y)=\min_v\{c(x,v)+d_v(y)\} :: v chạy qua mọi hàng xóm của x :: c(x,v): chi phí tới hàng xóm; d_v(y): khoảng cách từ v tới y :: 93
+Cập nhật trong Dijkstra :: d[v]=\min(d[v],\ d[u]+c(u,v)) :: Chi phí không âm; u vừa được đưa vào tập đã xét :: d[v]: chi phí hiện thời từ nguồn tới v :: 107
+Chi phí mặc định OSPF :: cost=\frac{100\ \text{Mbps}}{\text{băng thông cổng}} :: Làm tròn, giá trị nhỏ nhất là 1; quản trị viên có thể đặt lại :: - :: 112-113 :: Ethernet 10 Mbps có chi phí 10
+@@cards
+Khi gói đi qua router, địa chỉ nào đổi, địa chỉ nào giữ? :: MAC nguồn và đích đổi ở mỗi chặng; IP nguồn và đích giữ nguyên (nếu không có NAT). :: 155-157
+Bốn thông điệp DHCP khi cấp mới, theo thứ tự? :: Discover, Offer, Request, ACK. :: 135-138
+Các mảnh IP được ghép lại ở đâu? :: Ở trạm đích, không phải ở router. :: 37
+Vì sao offset phải chia hết cho 8 byte? :: Trường offset tính theo đơn vị 8 byte. :: 38
+traceroute hoạt động dựa trên trường nào? :: TTL: tăng dần từ 1, mỗi router làm TTL về 0 sẽ trả ICMP Time exceeded. :: 148
+RIP và OSPF dùng giải thuật gì? :: RIP dùng distance vector (Bellman–Ford), OSPF dùng link state (Dijkstra). :: 93-116
+BGP chọn đường theo tiêu chí nào trước? :: Chính sách của AS, rồi mới tới độ dài đường đi. :: 123
+BGP dùng giao thức giao vận và cổng nào? :: TCP, cổng 179. :: 129
+ARP Request gửi kiểu gì, ARP Reply gửi kiểu gì? :: Request quảng bá, Reply gửi riêng cho máy hỏi. :: 153-154
+@@ch 5 Tầng giao vận
+@@src cn-lec-ch05
+## 1. Tổng quan (tr. 4–10)
+- Truyền dữ liệu giữa các **tiến trình ứng dụng**; chỉ cài ở **hệ thống cuối**, không cài ở router, switch.
+- Ứng dụng dùng dịch vụ qua **socket**, xác định bởi (địa chỉ IP, giao thức, số hiệu cổng).
+- **Dồn kênh** ở bên gửi, **phân kênh** ở bên nhận dựa vào số hiệu cổng.
+
+| | UDP | TCP |
+|---|---|---|
+| Liên kết | không | có (bắt tay 3 bước) |
+| Tin cậy, đúng thứ tự | không | có |
+| Kiểm soát luồng, tắc nghẽn | không | có |
+| Đơn vị | datagram, header 8 byte | segment, dòng byte |
+| Ứng dụng | VoIP, video, DNS | web, email, truyền tệp |
+
+UDP có ích vì không mất thời gian thiết lập, header nhỏ; vẫn có checksum (tr. 12).
+
+## 2. Truyền tin cậy (tr. 17–35)
+Công cụ: checksum, **ACK/NAK**, số thứ tự (chống lặp), **timeout** (chống mất gói).
+- **Stop-and-wait**: gửi một gói, chờ ACK. Hiệu năng thấp khi RTT lớn.
+- **Pipeline**: gửi liên tiếp nhiều gói trong cửa sổ.
+
+| | Go-back-N | Selective Repeat |
+|---|---|---|
+| Gói đến sai thứ tự | hủy | lưu vào bộ đệm |
+| ACK | tích lũy | cho từng gói |
+| Timer | một, cho gói đầu cửa sổ | một cho mỗi gói |
+| Khi timeout | gửi lại **cả cửa sổ** | chỉ gửi lại **gói đó** |
+
+Với Selective Repeat, cửa sổ không được quá **một nửa** không gian số thứ tự (tr. 32–33).
+
+{fig:35|Hoạt động của Go-back-N}
+
+## 3. TCP: liên kết và báo nhận (tr. 37–61)
+- **Bắt tay 3 bước**: SYN → SYN/ACK → ACK. Bước 3 có thể kèm dữ liệu (tr. 40).
+- **Seq#**: số hiệu byte **đầu tiên** của segment. **Ack#**: số hiệu byte **tiếp theo muốn nhận** (tr. 41–42).
+- **Đóng liên kết**: mỗi chiều đóng riêng bằng FIN và ACK; bên đóng trước vào TIME_WAIT (tr. 46).
+- Phát lại khi **timeout** hoặc khi nhận thêm **3 ACK trùng lặp** (phục hồi nhanh) (tr. 45).
+
+{fig:40|Bắt tay ba bước}
+
+## 4. Kiểm soát luồng và tắc nghẽn (tr. 63–74)
+- Lượng gửi tối đa: $\min(Rwnd,Cwnd)$. **Rwnd** bảo vệ bên nhận, **Cwnd** bảo vệ mạng.
+
+| Sự kiện | ssthresh | Cwnd | Giai đoạn tiếp |
+|---|---|---|---|
+| ACK, Cwnd < ssthresh | giữ | gấp đôi sau mỗi RTT | slow start |
+| ACK, Cwnd ≥ ssthresh | giữ | +1 MSS sau mỗi RTT | tránh tắc nghẽn |
+| Timeout | Cwnd/2 | 1 MSS | slow start |
+| 3 ACK trùng lặp | Cwnd/2 | bằng ssthresh mới | tránh tắc nghẽn |
+
+{fig:70|Biến đổi cửa sổ tắc nghẽn}
+
+Ví dụ (tr. 71–74), MSS = 1400 byte:
+- Cwnd 5600 < ssthresh 16800, Rwnd 8600: Cwnd mới 11200, gửi tối đa **8600**.
+- Cwnd 11200 > ssthresh 7000, Rwnd 28000: Cwnd mới 12600, gửi tối đa **12600**.
+- Cwnd 11200, nhận 3 ACK trùng: ssthresh = Cwnd = **5600**.
+- Cwnd 5600, timeout: ssthresh 2800, gửi tối đa **1400**.
+@@tips
+- Slow start tăng theo **cấp số nhân**, dù tên là "chậm".
+- SYN và FIN mỗi cái chiếm một số thứ tự, nên Ack# = Seq# + 1 dù không có dữ liệu.
+- Phân biệt: timeout đưa Cwnd về 1 MSS, 3 ACK trùng chỉ giảm một nửa.
+- Khi chưa nhận được ACK mới, lượng được gửi **thêm** còn phải trừ phần đã gửi chưa báo nhận.
+@@terms
+Socket :: Đối tượng dịch vụ mà tầng giao vận cung cấp cho tiến trình ứng dụng :: 8
+Dồn kênh / phân kênh (mux/demux) :: Gom dữ liệu nhiều tiến trình để gửi / giao dữ liệu tới đúng socket ở bên nhận :: 9-10
+UDP :: Giao thức giao vận không liên kết, không tin cậy, header nhỏ :: 12
+TCP :: Giao thức giao vận hướng liên kết, tin cậy, truyền theo dòng byte :: 37
+Stop-and-wait :: Gửi một gói rồi chờ ACK mới gửi gói tiếp :: 19,27
+Go-back-N :: Cơ chế pipeline gửi lại mọi gói trong cửa sổ khi timeout :: 34
+Selective Repeat :: Cơ chế pipeline chỉ gửi lại gói bị mất, bên nhận đệm gói sai thứ tự :: 30-31
+ACK tích lũy :: Ack# = i xác nhận đã nhận mọi byte trước i :: 54,60
+Kiểm soát luồng (flow control) :: Giới hạn lượng gửi theo Rwnd để không làm tràn bộ đệm bên nhận :: 63-65
+Kiểm soát tắc nghẽn (congestion control) :: Điều chỉnh Cwnd để không làm quá tải mạng :: 66-69
+Slow start :: Giai đoạn Cwnd bắt đầu từ 1 MSS và tăng gấp đôi sau mỗi RTT :: 68
+ssthresh :: Ngưỡng chuyển từ slow start sang tránh tắc nghẽn :: 68
+Phục hồi nhanh (fast recovery) :: Phát lại ngay khi nhận thêm 3 ACK trùng lặp, không đợi timeout :: 45,69
+@@formulas
+Hiệu năng stop-and-wait :: U=\frac{L/R}{RTT+L/R} :: Không lỗi, bỏ qua thời gian truyền ACK :: L: kích thước gói [bit]; R: băng thông :: 27
+Hiệu năng pipeline :: U=\frac{n\cdot L/R}{RTT+L/R} :: n gói gửi liên tục, giá trị không vượt quá 1 :: n: số gói trong cửa sổ :: 29
+Số báo nhận TCP :: Ack\#=Seq\#+\text{số byte dữ liệu} :: Segment nhận đúng thứ tự; SYN/FIN tính như 1 byte :: Seq#: số hiệu byte đầu tiên :: 42 :: Seq = 92, 8 byte cho Ack = 100
+Lượng dữ liệu gửi tối đa :: W=\min(Rwnd,Cwnd) :: Tổng dữ liệu đã gửi mà chưa được báo nhận :: Rwnd: cửa sổ nhận; Cwnd: cửa sổ tắc nghẽn :: 63
+Cửa sổ nhận :: Rwnd=RcvBuffer-(LastByteRcvd-LastByteRead) :: Tính ở bên nhận :: RcvBuffer: kích thước bộ đệm nhận :: 64
+Ước lượng RTT :: EstRTT_i=\alpha\,EstRTT_{i-1}+(1-\alpha)\,SampleRTT_{i-1} :: 0 < α < 1, Jacobson đề nghị α = 0,875 :: SampleRTT: RTT đo được :: 56
+Độ lệch và timeout :: DevRTT_i=(1-\beta)DevRTT_{i-1}+\beta|SampleRTT_{i-1}-EstRTT_{i-1}|,\quad Timeout_i=EstRTT_i+4\,DevRTT_i :: β = 0,25 :: DevRTT: độ lệch RTT :: 57
+Phản ứng khi tắc nghẽn :: ssthresh=\frac{Cwnd}2;\quad Cwnd=\begin{cases}1\ MSS&\text{timeout}\\ssthresh&\text{3 ACK trùng}\end{cases} :: Dùng Cwnd tại thời điểm xảy ra sự kiện :: MSS: kích thước segment tối đa :: 69
+@@cards
+Ba bước bắt tay TCP? :: SYN, SYN/ACK, ACK. :: 40
+Ack# = 100 nghĩa là gì? :: Đã nhận đúng mọi byte tới 99, đang chờ byte 100. :: 41-42
+Go-back-N và Selective Repeat khác nhau thế nào khi mất một gói? :: Go-back-N gửi lại cả cửa sổ; Selective Repeat chỉ gửi lại gói mất. :: 31-35
+Timeout và 3 ACK trùng làm Cwnd thay đổi thế nào? :: Timeout: Cwnd = 1 MSS. 3 ACK trùng: Cwnd = một nửa. :: 69
+Kiểm soát luồng khác kiểm soát tắc nghẽn thế nào? :: Luồng bảo vệ bên nhận (Rwnd); tắc nghẽn bảo vệ mạng (Cwnd). :: 37,63
+Vì sao cần số thứ tự gói tin? :: Để bên nhận nhận ra gói lặp khi ACK bị lỗi hoặc mất. :: 21-22
+Router có cài tầng giao vận không? :: Không cần cho việc chuyển tiếp; tầng này cài ở hệ thống cuối. :: 5
+@@ch 6 Tầng ứng dụng
+@@src cn-lec-ch06
+## 1. Ứng dụng mạng và mô hình (tr. 4–19)
+- Ứng dụng mạng gồm các tiến trình ở hệ thống đầu cuối, trao đổi thông điệp qua socket (địa chỉ IP, số hiệu cổng).
+
+| Mô hình | Ưu điểm | Nhược điểm |
+|---|---|---|
+| Client/server | quản lý tập trung, dễ bảo mật | điểm lỗi duy nhất, chi phí cao |
+| P2P thuần túy (Gnutella) | phi tập trung, tự mở rộng | tìm kiếm bằng flooding kém hiệu quả |
+| P2P lai (BitTorrent) | có super-peer giữ chỉ mục nên tìm nhanh | phụ thuộc super-peer |
+
+## 2. DNS (tr. 21–33)
+- Phân giải **tên miền ↔ địa chỉ IP**. Không gian tên hình cây: root → TLD → các cấp dưới.
+- Máy chủ: **root** (13 hệ thống), **TLD**, **authoritative** (quản lý bản ghi), **resolver** (phân giải hộ client, không nằm trong phân cấp).
+- Bản ghi: A (IPv4), AAAA (IPv6), NS (máy chủ tên miền), SOA (tr. 23–24).
+- **Đệ quy**: máy được hỏi tự đi hỏi tiếp rồi trả kết quả cuối. **Tương tác**: máy được hỏi chỉ ra máy cần hỏi tiếp (tr. 32–33).
+- DNS dùng cổng 53 (UDP hoặc TCP), DoH cổng 443, DoT cổng 853 (tr. 27).
+
+{fig:33|Phân giải tương tác}
+
+## 3. HTTP (tr. 36–55)
+- URL: `protocol://hostname[:port]/directory-path/resource`.
+- HTTP dùng TCP cổng 80. Request: dòng yêu cầu, tiêu đề, dòng trống, thân. Response: dòng trạng thái, tiêu đề, dữ liệu.
+- Phương thức: GET, POST, HEAD (HTTP/1.0); thêm PUT, DELETE (HTTP/1.1).
+
+| Mã | Ý nghĩa |
+|---|---|
+| 200 | OK |
+| 301 | Moved Permanently |
+| 400 | Bad Request |
+| 404 | Not Found |
+| 505 | HTTP Version Not Supported |
+
+- **HTTP/1.0**: không duy trì, mỗi đối tượng một liên kết TCP. **HTTP/1.1**: duy trì, nhiều đối tượng trên một liên kết, có thể pipeline (tr. 45–48).
+- **HTTP/2** (2015): đa luồng trên một TCP, dạng nhị phân, nén tiêu đề, server push. **HTTP/3** (2022): QUIC trên **UDP** (tr. 64–65).
+- HTTP **không lưu trạng thái**; dùng **cookie** để giữ phiên: server gửi `Set-Cookie`, trình duyệt gửi lại ở các yêu cầu sau (tr. 49–52).
+- **HTTPS** = HTTP trên SSL/TLS: xác thực, toàn vẹn, bảo mật; không chống được lỗ hổng của chính website (tr. 53–55).
+
+{fig:47|HTTP/1.1 trên một liên kết TCP}
+
+## 4. Bộ đệm Web và CDN (tr. 57–62)
+- Đệm ở server, client hoặc **proxy**: cache hit trả lời ngay, cache miss phải hỏi tiếp máy chủ.
+- **CDN** sao nội dung ra máy chủ biên ở các PoP; chọn PoP gần nhất dựa trên định tuyến (cùng IP, BGP) hoặc DNS.
+
+## 5. Email (tr. 67–72)
+- MUA (người dùng) → MTA (chuyển tiếp) → MDA (phân phối vào hòm thư).
+
+| Giao thức | Vai trò | Cổng TCP |
+|---|---|---|
+| SMTP | gửi và chuyển thư giữa các server | 25 |
+| POP | tải thư về máy | 110 |
+| IMAP | xử lý thư ngay trên server | 143 |
+
+- **MIME** cho phép gửi nội dung đa phương tiện trong thư ASCII. Web mail dùng HTTP giữa trình duyệt và server.
+
+## 6. FTP (tr. 74–75)
+Hai liên kết TCP riêng: **điều khiển cổng 21**, **dữ liệu cổng 20** (chế độ chủ động) — điều khiển out-of-band.
+@@tips
+- Tính thời gian tải trang: HTTP/1.0 tốn 2 RTT mỗi đối tượng; HTTP/1.1 chỉ bắt tay TCP một lần.
+- Gửi thư luôn là SMTP, nhận thư là POP/IMAP. Giao thức gửi từ trình duyệt web mail là HTTP.
+- Tr. 41 mô tả HEAD chưa rõ: server trả tiêu đề như GET nhưng **không kèm** phần thân.
+@@terms
+Client/server :: Mô hình client gửi yêu cầu, server luôn sẵn sàng đáp ứng :: 8
+P2P (ngang hàng) :: Mô hình các máy vai trò ngang nhau, liên lạc trực tiếp :: 11
+Super-peer :: Nút giữ chỉ mục tài nguyên trong mạng ngang hàng lai :: 18
+DNS :: Hệ thống máy chủ quản lý tên miền và phân giải sang địa chỉ IP :: 21
+DNS Resolver :: Máy chủ chỉ làm nhiệm vụ phân giải, chuyển tiếp truy vấn tới máy chủ khác :: 26
+Phân giải đệ quy :: Máy được hỏi tự hỏi tiếp thay client và trả kết quả cuối cùng :: 32
+Phân giải tương tác (lặp) :: Máy được hỏi trả về địa chỉ của máy cần hỏi tiếp :: 33
+URL :: Địa chỉ định vị tài nguyên và cách truy cập tài nguyên trên mạng :: 36
+Stateless :: Server không ghi nhớ trạng thái giữa các yêu cầu HTTP :: 49
+Cookie :: Dữ liệu trạng thái do ứng dụng Web tạo, trình duyệt lưu và gửi kèm yêu cầu sau :: 51
+Proxy server :: Máy trung gian chuyển tiếp yêu cầu HTTP và lưu đệm nội dung :: 60
+CDN :: Mạng phân phối bản sao nội dung tới máy chủ biên gần người dùng :: 61
+MIME :: Chuẩn biểu diễn dữ liệu đa phương tiện trong thư điện tử :: 72
+@@formulas
+Thời gian tải trang HTTP/1.0 :: T=(n+1)\left(2RTT+\frac LR\right) :: Tải tuần tự, trang có n đối tượng cùng kích thước L, bỏ qua thời gian xử lý; suy ra từ sơ đồ, slide không ghi công thức :: n: số đối tượng nhúng; L: kích thước đối tượng; R: băng thông :: 46
+Thời gian tải trang HTTP/1.1 không pipeline :: T=RTT+(n+1)\left(RTT+\frac LR\right) :: Một liên kết TCP, cùng giả thiết trên; suy ra từ sơ đồ, slide không ghi công thức :: RTT đầu: bắt tay TCP :: 47
+@@cards
+Cổng mặc định của HTTP, HTTPS, DNS, SMTP, POP, IMAP, FTP? :: 80, 443, 53, 25, 110, 143, 21 (điều khiển) và 20 (dữ liệu). :: 27,39,68-74
+HTTP/1.0 và HTTP/1.1 khác nhau thế nào về liên kết TCP? :: 1.0 mỗi đối tượng một liên kết; 1.1 dùng một liên kết cho nhiều đối tượng. :: 45
+HTTP/3 chạy trên giao thức nào? :: QUIC, dựa trên UDP. :: 65
+Vì sao Web cần cookie? :: HTTP không lưu trạng thái, cookie giúp server nhận ra cùng một phiên. :: 49-51
+POP và IMAP khác nhau ở đâu? :: POP lấy thư về máy; IMAP lưu và xử lý thư trên máy chủ. :: 69
+Vì sao nói FTP điều khiển out-of-band? :: Lệnh đi trên liên kết cổng 21, tách khỏi liên kết dữ liệu. :: 74
+Phân giải đệ quy và tương tác khác nhau thế nào? :: Đệ quy: máy được hỏi trả kết quả cuối. Tương tác: chỉ trả về máy cần hỏi tiếp. :: 32-33

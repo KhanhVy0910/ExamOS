@@ -1,0 +1,175 @@
+@q os-exam-gk-tanh:006
+ref=os-lec-dta:9
+why=Processor điều khiển thiết bị điều khiển, thiết bị điều khiển mới điều khiển thiết bị ngoại vi.
+B=Processor phải ở mức cao nhất.
+C=Thiết bị điều khiển nằm giữa, không nằm dưới thiết bị ngoại vi.
+D=Phương án A đúng.
+@q os-exam-gk-tanh:007
+ans=B
+ref=os-lec-ch02:149
+why=Thứ tự chạy: p0 (0-3), p1 (3-6), p0 (6-9), p2 (9-12), p1 (12-14), p0 (14-15), p2 (15-18). Thời gian chờ: p0 = 15-0-7 = 8, p1 = 14-2-5 = 7, p2 = 18-5-6 = 7. Trung bình 22/3 = 7,33.
+A=Tổng phải là 21, trong khi p0 chờ 8.
+C=Tổng phải là 20, thiếu 2 đơn vị.
+D=Tổng phải là 23, thừa 1 đơn vị.
+@q os-exam-gk-tanh:013
+ans=C
+ref=os-lec-ch05:133-141
+why=Trong hai byte cuối của địa chỉ đầu, 6 bit ghi số sector và 10 bit ghi số cylinder.
+A=Đảo ngược hai số.
+B=4 bit không đủ ghi tới 63 sector.
+D=Nhầm vì hai trường chiếm 2 byte; thực tế sector nhường 2 bit cho cylinder.
+@q os-exam-gk-tanh:014
+ref=os-lec-ch04:98
+why=Worst Fit chọn vùng lớn nhất: 300k.
+A=260k không phải vùng lớn nhất.
+C=270k không có trong danh sách của đề.
+D=220k là lựa chọn của Best Fit.
+@q os-exam-gk-tanh:015
+ref=os-lec-dta:4-5;os-lec-ch01:62-63
+why=Mỗi phương án là định nghĩa theo một góc nhìn, cả ba đều đúng.
+A=Đúng, theo góc nhìn của người thiết kế hệ thống, nhưng chưa đủ.
+B=Đúng, theo góc nhìn của người sử dụng, nhưng chưa đủ.
+C=Đúng, theo góc nhìn của nhà quản lý, nhưng chưa đủ.
+@q os-exam-gk-tanh:016
+ans=C
+ref=os-lec-ch04:173-186
+why=16 khung = 2^4, trang 1KB = 2^10, địa chỉ vật lý 4 + 10 = 14 bit.
+A=Thừa 2 bit.
+B=Thiếu 1 bit, chỉ đủ cho 8 khung.
+D=15 bit là địa chỉ logic (32 trang).
+@q os-exam-gk-tanh:017
+ans=B
+ref=os-lec-ch04:173-186
+why=32 trang = 2^5, trang 1KB = 2^10, địa chỉ logic 5 + 10 = 15 bit.
+A=Thiếu 2 bit.
+C=14 bit là địa chỉ vật lý (16 khung).
+D=Thừa 1 bit, đủ cho 64 trang.
+@q os-exam-gk-tanh:018
+ref=os-lec-ch02:89-99
+why=Phát biểu này sai: mỗi luồng có ngăn xếp riêng, các luồng chỉ chia sẻ mã, dữ liệu và tài nguyên.
+A=Phát biểu đúng: main là luồng đầu tiên.
+B=Phát biểu đúng: tiến trình có ít nhất một luồng.
+D=Phát biểu đúng: chuyển luồng không phải đổi không gian địa chỉ.
+@q os-exam-gk-tanh:019
+ref=os-lec-ch01:102-103
+why=Chương trình người dùng yêu cầu dịch vụ của hệ điều hành qua lời gọi hệ thống.
+A=B và D sai.
+B=Hệ điều hành giao tiếp phần cứng qua driver và ngắt.
+D=Chương trình không làm việc trực tiếp với phần cứng.
+@q os-exam-gk-tanh:020
+ref=os-lec-ch02:86-99
+why=Luồng là đơn vị sử dụng CPU cơ bản, có con trỏ lệnh, thanh ghi và ngăn xếp riêng.
+A=Chỉ nói tới mã, thiếu con trỏ lệnh, thanh ghi, ngăn xếp.
+B=A và C không đầy đủ.
+C=Chỉ nói tới mã; mã là phần dùng chung giữa các luồng.
+@q os-exam-gk-tanh:022
+ref=os-lec-dta:11;os-lec19-ch05:28-31
+why=Giảm số lần duyệt file khi xử lý không phải vai trò của SPOOL.
+A=Đúng là vai trò: tiến trình không phải đợi thiết bị chậm.
+B=Đúng là vai trò: thiết bị ảo thay cho thiết bị thật.
+C=Đúng là vai trò: thiết bị được dùng liên tục.
+@q os-exam-gk-tanh:023
+ans=C
+ref=os-lec-ch05:209-222
+why=Ngày truy nhập cuối ở offset 18: A5 3E đọc ngược thành 3EA5h. Tách bit: năm 31 + 1980 = 2011, tháng 5, ngày 5.
+A=Ngày là 5, không phải 15.
+B=Ngày là 5, không phải 6.
+D=Năm tính ra là 2011.
+@q os-exam-gk-tanh:030
+ref=os-lec-ch02:112-114
+why=Nhiều luồng người dùng ánh xạ tới một số luồng nhân, nên tạo được nhiều luồng và vẫn chạy trên nhiều processor.
+A=Tận dụng được đa xử lý nhưng mỗi luồng người dùng cần một luồng nhân nên bị hạn chế số lượng.
+B=Chỉ một luồng nhân nên không chạy song song.
+D=Không phải mô hình trong bài giảng.
+@q os-exam-gk-tanh:031
+ref=os-lec-ch03:251
+why=Mỗi yêu cầu tài nguyên của tiến trình đều được kiểm tra trước khi cấp.
+B=Chạy định kỳ là cách của nhận biết bế tắc.
+C=Yêu cầu tới từ tiến trình, không trực tiếp từ người sử dụng.
+D=B và C sai.
+@q os-exam-gk-tanh:032
+ref=os-lec-dta:10-11;os-lec19-ch05:21-24
+why=Phòng đệm không làm thiết bị chạy nhanh hơn, chỉ giảm thời gian chờ.
+A=Đúng là vai trò của phòng đệm.
+B=Đúng là vai trò của phòng đệm.
+D=Đúng là vai trò: gom nhiều lần truy nhập thành một.
+@q os-exam-gk-tanh:037
+ref=os-lec-dta:6;os-lec-ch01:74
+why=Tin cậy và chuẩn xác: mọi công việc trong hệ thống đều phải có kiểm tra.
+A=Thuận tiện là dễ sử dụng.
+B=Bảo vệ là hạn chế truy nhập trái phép.
+C=Hiệu quả là khai thác tối ưu tài nguyên.
+@q os-exam-gk-tanh:038
+ref=os-lec-ch04:93-98;os-lec-ch04:124-132
+why=Tổng vùng trống đủ nhưng rời rạc nên không cấp được cho yêu cầu.
+A=Phương án D đúng.
+B=Dồn các mảnh lại là cách khắc phục phân mảnh.
+C=Bị chia nhỏ chưa đủ, phải dẫn tới không cấp được.
+@q os-exam-gk-tanh:039
+ans=C
+ref=os-lec-ch02:22-24;os-lec-ch02:32-34
+why=Coi mỗi lệnh in là một lần vào ra: Hello một lần, Bye khi i = 2 và i = 4, tổng 3 lần. Nguồn đánh dấu A (2), nhưng cách tính này khớp với khóa của os-bank-ontap:083 cho cùng chương trình (vào ready queue 4 = 3 + 1 lần).
+A=2 chỉ đếm hai lần in Bye, quên lần in Hello.
+B=5 đếm cả những lần lặp không in.
+D=4 là số lần vào ready queue.
+@q os-exam-gk-tanh:040
+ans=B
+ref=os-lec-ch05:199-205
+why=Dò bảng: FAT[20]=5, FAT[5]=7, FAT[7]=11, FAT[11]=15, FAT[15]=24, FAT[24]=12, FAT[12]=-1.
+A=Bỏ sót cluster 15: FAT[11]=15 chứ không phải 24.
+C=FAT[24]=12, không phải 13.
+D=Sai thứ tự: FAT[7]=11, rồi FAT[11]=15.
+@q os-exam-gk-tanh:042
+ans=A
+ref=os-lec-ch05:209-222
+why=Cluster bắt đầu ở offset 26: 40 2E đọc ngược thành 2E40h = 11840.
+B=13093 = 3325h, không khớp.
+C=19720 = 4D08h, không khớp.
+D=16430 = 402Eh, quên đảo thứ tự byte.
+@q os-exam-gk-tanh:043
+ans=B
+ref=os-lec-ch04:98
+why=First Fit lấy vùng đầu tiên đủ lớn: 100k không đủ, 250k đủ.
+A=300k là lựa chọn của Worst Fit.
+C=260k đủ nhưng nằm sau 250k.
+D=270k đủ nhưng nằm sau 250k.
+@q os-exam-gk-tanh:045
+ans=D
+ref=os-lec-ch04:243-244
+why=Lỗi trang tại 1, 2, 3, 4, 6, 5, 7, 2, 1, 3, 6: tổng 11. Bốn lần còn lại (2, 2, 7, 3) trang đã có trong bộ nhớ.
+A=Thiếu 2 lỗi.
+B=Thừa 1 lỗi.
+C=Thiếu 1 lỗi.
+@q os-exam-gk-tanh:046
+ref=os-lec-ch04:61-74
+why=Mỗi lớp chỉ có một modul trong bộ nhớ nên tối đa n modul cùng lúc, không thể nhiều hơn n.
+B=Đúng là đặc điểm: chỉ cần chỗ cho modul lớn nhất của mỗi lớp.
+C=Đúng là đặc điểm của phân lớp overlay.
+D=Đúng là đặc điểm: sơ đồ overlay được định trước.
+@q os-exam-gk-tanh:048
+ans=A
+ref=os-lec-ch02:22-24;os-lec-ch02:32-34
+why=Một lần khi mới tạo, thêm một lần sau mỗi lần in: 1 + 3 = 4. Cùng kết quả với khóa của os-bank-ontap:083.
+B=3 quên lần đầu tiên khi mới tạo.
+C=5 đếm thừa một lần.
+D=2 chỉ đếm lần đầu và một lần vào ra.
+@q os-exam-gk-tanh:049
+ans=C
+ref=os-lec-ch05:209-222
+why=Thời điểm cập nhật ở offset 22: CF 79 đọc ngược thành 79CFh = 15 giờ, 14 phút, 15·2 = 30 giây. Phương án gần nhất là 15h14m28s, lệch 2 giây do lỗi của đề.
+A=Giờ tính ra là 15.
+B=Giờ tính ra là 15.
+D=Giờ tính ra là 15.
+@q os-exam-gk-tanh:050
+ans=C,D
+ref=os-lec-ch05:209-222
+why=Ngày cập nhật cuối ở offset 24: A5 3E đọc ngược thành 3EA5h = 05/05/2011. Đề gõ trùng: C và D cùng nội dung nên đều đúng.
+A=Năm tính ra là 2011.
+B=Trùng với A, năm tính ra là 2011.
+@q os-exam-gk-tanh:011
+ans=D
+ref=os-lec-ch01:85-93;os-lec19-ch05:12
+why=Trình điều khiển gắn với thiết bị cụ thể và thường do hãng cung cấp. Nguồn này đánh dấu C, nhưng hai ngân hàng os-bank-ontap:074 và os-bank-tn:019 đều có khóa là chương trình điều khiển thiết bị. Bài giảng vẫn mô tả device driver là mã trong nhân, nên đây là lựa chọn "ít thuộc hệ điều hành nhất".
+A=Quản lý truy nhập file là thành phần của hệ điều hành.
+B=Lập lịch thuộc quản lý tiến trình.
+C=Quản lý bộ nhớ tự do thuộc quản lý bộ nhớ.

@@ -1,0 +1,405 @@
+@doc cn-exam-final-scan
+Q|01|8,19|3|Mạng LAN: Ethernet, không dây, WAN
+Các chuẩn sau đây cho phép truyền dữ liệu với tốc độ cao nhất là bao nhiêu? (Chọn 1000 Mbps / 10 Mbps / 100 Mbps cho mỗi chuẩn): (1) Giga Ethernet; (2) Fast Ethernet; (3) Ethernet
+ans=(1) 1000 Mbps; (2) 100 Mbps; (3) 10 Mbps|src=derived
+=|cn-exam-ck20241:11f|8,19|2
+Q|03|8,19|4|Tổng quan tầng mạng
+Giao thức IP thực hiện vai trò của một giao thức liên mạng như thế nào?
+A) Điều khiển chuyển tiếp dữ liệu qua các mạng khác nhau
+B) Tìm đường tới các mạng khác nhau
+C) Quy định cách thức đóng gói dữ liệu khi truyền qua các mạng khác nhau
+D) Sử dụng không gian địa chỉ chung cho tất cả các mạng
+ans=A,C,D|src=derived|sel=B,C
+exp=Tìm đường là nhiệm vụ của giao thức định tuyến, không phải của IP; ba vai trò còn lại (chuyển tiếp, đóng gói, định danh) thuộc IP.
+Q|04|23|3|Phát hiện và sửa lỗi
+Coi hiệu suất sử dụng đường truyền với một phương pháp kiểm soát lỗi là tỷ lệ giữa số bit dữ liệu truyền được trên tổng số bit cần truyền. Khi sử dụng phương pháp CRC với chuỗi sinh $x^{16}+x^{12}+x^5+1$ thì các dữ liệu cần được chia thành các chuỗi có độ dài như thế nào để hiệu suất sử dụng đường truyền đạt tối thiểu 75%.
+A) Dài hơn 16 bit
+B) Ngắn hơn 16 bit
+C) Dài hơn 32 bit
+D) Ngắn hơn 32 bit
+E) Dài hơn 48 bit
+F) Ngắn hơn 48 bit
+ans=E|src=derived
+exp=CRC-16 thêm 16 bit: n/(n+16) ≥ 0,75 → n ≥ 48.
+Q|05|23|4|Tổng quan tầng mạng
+Những lý do nào sau đây khiến một gói tin IP không được chuyển tiếp đi?
+A) Gói tin bị phân mảnh
+B) Hàng đợi trên bộ định tuyến (router) đã đầy
+C) Kiểm tra checksum cho thấy gói tin bị lỗi
+D) Giá trị TTL = 0
+E) Không tìm thấy đường đi
+ans=B,C,D,E|src=derived
+Q|06|26|6|HTTP và Web
+Mã nguồn HTML của một trang web cho thấy có 5 bức ảnh được chèn vào. Nếu các máy chủ dịch vụ chỉ hỗ trợ giao thức HTTP 1.0 thì trình duyệt cần phải thiết lập bao nhiêu kết nối TCP khi người dùng muốn truy cập vào trang web này?
+ans=6|src=derived
+exp=HTTP 1.0 dùng một kết nối TCP cho mỗi đối tượng: 1 tệp HTML + 5 ảnh.
+Q|07|7,26|6|DNS
+Ý nghĩa của các bản ghi thông tin tên miền dưới đây là gì? (1) Bản ghi A; (2) Bản ghi SOA; (3) Bản ghi NS. Các lựa chọn: Địa chỉ của máy chủ tên miền được ủy quyền theo phân cấp trong hệ thống DNS / Địa chỉ của máy chủ tên miền trả lời yêu cầu phân giải / Ánh xạ từ tên miền sang địa chỉ IPv4
+ans=(1) Ánh xạ từ tên miền sang địa chỉ IPv4; (2) Địa chỉ của máy chủ tên miền trả lời yêu cầu phân giải; (3) Địa chỉ của máy chủ tên miền được ủy quyền theo phân cấp trong hệ thống DNS|src=derived
+Q|08|7,25,26|6|DNS
+Đâu là đặc điểm của các cơ chế phân giải trên máy chủ tên miền khi xử lý yêu cầu phân giải một tên miền thành địa chỉ IP? (Phân giải đệ quy – Recursive query / Phân giải tương tác – Iterative query)
+(1) Là cơ chế phân giải mở rộng
+(2) Là cơ chế phân giải mặc định
+(3) Nếu không có thông tin thì gửi yêu cầu truy vấn tới một máy chủ tên miền khác
+(4) Nếu không có thông tin thì gửi trả lời là địa chỉ của máy chủ tên miền khác
+ans=(1) Đệ quy; (2) Tương tác; (3) Đệ quy; (4) Tương tác|src=derived
+exp=Bài giảng chương 6, slide 32–33: phân giải tương tác là cơ chế thường dùng trên các máy chủ DNS; phân giải đệ quy thường cài trên DNS Resolver.
+Q|09|7,25|6|HTTP và Web
+Mã trả lời nào trên thông điệp HTTP Response cho thấy yêu cầu truy cập đã được đáp ứng thành công?
+ans=200|src=derived
+Q|10|25|6|DNS
+Một máy chủ phát đi thông điệp trả lời đóng gói vào gói tin của tầng giao vận với số hiệu cổng ứng dụng nguồn là 53. Theo tiêu chuẩn định danh, thông điệp trả lời này là của dịch vụ nào?
+A) HTTP
+B) FTP
+C) DHCP
+D) DNS
+ans=D|src=derived
+Q|11|35|5|Kiểm soát tắc nghẽn TCP
+Giao thức TCP điều khiển việc truyền tin của một tiến trình. Giá trị cửa sổ kiểm soát tắc nghẽn đang là 29200 và ngưỡng kiểm soát tắc nghẽn là 16060. Giả sử các bên đã thỏa thuận 1 MSS = 1460 byte. Nếu nhận được báo nhận thành công, trong đó giá trị trường Receive Windows là 20000, bên gửi có thể gửi tối đa bao nhiêu byte dữ liệu tiếp theo? (Chỉ ghi đáp án số, không ghi đơn vị)
+ans=20000|src=derived
+exp=cwnd > ssthresh → tránh tắc nghẽn: cwnd = 29200 + 1460 = 30660. Lượng gửi = min(30660, 20000) = 20000.
+Q|12|35|4|Định tuyến
+Làm thế nào mà giao thức định tuyến liên vùng BGP có thể phát hiện được việc các gói tin lặp vòng giữa các vùng tự trị?
+A) Kiểm tra xem router hiện tại đã có trên path-vector (AS-path) hay không?
+B) Giới hạn số hop hạn chế số router có thể đi qua để tránh lặp vòng vô hạn
+C) Các router biên kiểm tra thông tin từng gói tin xem có bị gửi lặp lại trước đó hay không?
+D) Tất cả các phương án khác đều sai
+ans=A|src=derived
+exp=BGP từ chối tuyến nếu AS của mình đã có trong AS-path.
+Q|13|18,35|1|Khái niệm cơ bản
+Các địa chỉ sau đây có kích thước bao nhiêu bit? (16 / 128 / 48 / 32): (1) Địa chỉ IPv4; (2) Địa chỉ IPv6; (3) Địa chỉ MAC; (4) Số hiệu cổng ứng dụng
+ans=(1) 32; (2) 128; (3) 48; (4) 16|src=derived
+Q|14|18|2|Mã hóa đường truyền và điều chế
+Khi sử dụng mã Bipolar AMI-NRZ, hình ảnh của tín hiệu trên được truyền như sau? Chuỗi bit được truyền đi là gì? (Viết chuỗi bit liền nhau, không có dấu cách trắng) (Tín hiệu lần lượt ở các mức: +V, −V, +V, 0, 0, 0, −V, +V)
+ans=11100011|src=derived
+exp=AMI: bit 0 ở mức 0; bit 1 luân phiên +V/−V.
+note=Trục dưới cùng của hình trong đề ghi "+V", đúng ra là "−V".
+fig=18:0.193,0.476,0.623,0.577
+Q|15|18|2|Phương tiện truyền dẫn
+Trong đặc tả cáp CAT5UTP có ghi 100Base-T, số 100 nghĩa là gì?
+A) 100MHz
+B) 100Mb/s
+C) 100m
+D) 100Mb
+ans=B|src=derived
+Q|16|10,31|6|Khái niệm tầng ứng dụng
+Các giao thức dưới đây điều khiển hoạt động của dịch vụ nào? (Nhận email / Truyền file / World Wide Web / Gửi email): (1) SMTP; (2) HTTP; (3) POP; (4) IMAP; (5) FTP
+ans=(1) Gửi email; (2) World Wide Web; (3) Nhận email; (4) Nhận email; (5) Truyền file|src=derived
+Q|17|10,24,31|1|Chuyển mạch kênh và chuyển mạch gói
+Mỗi đặc điểm sau đây là của mạng sử dụng kỹ thuật chuyển mạch nào? (Chuyển mạch gói – Packet switching / Chuyển mạch kênh – Circuit switching)
+(1) Dữ liệu được truyền gửi đi ngay
+(2) Thiết lập kênh trước khi gửi dữ liệu
+(3) Các gói tin có thể tới đích không đúng thứ tự
+(4) Các gói tin trong mỗi phiên truyền giữa 2 nút luôn đi theo tuyến đường giống nhau
+(5) Tài nguyên được cấp phát để dùng riêng trên mỗi phiên truyền giữa 2 nút
+ans=(1) Gói; (2) Kênh; (3) Gói; (4) Kênh; (5) Kênh|src=derived
+Q|18|3,24,31|3|Chuyển mạch LAN
+Bảng MAC/CAM của một switch có nội dung như sau. Switch thực hiện các xử lý nào khi nhận được một khung tin có địa chỉ nguồn là 11-11-11-aa-aa-aa và địa chỉ đích là 55-55-55-ee-ee-ee?
+
+| Host | Interface |
+|---|---|
+| 11-11-11-aa-aa-aa | e1 |
+| 22-22-22-bb-bb-bb | e2 |
+| 33-33-33-cc-cc-cc | e3 |
+| 44-44-44-dd-dd-dd | e4 |
+A) Chuyển tiếp khung tin ra cổng e1
+B) Thêm địa chỉ 55-55-55-ee-ee-ee vào bảng MAC/CAM
+C) Gửi báo lỗi cho nút nguồn
+D) Hủy khung tin
+E) Quảng bá khung tin
+ans=E|src=derived
+exp=Địa chỉ đích chưa có trong bảng nên khung được phát ra mọi cổng trừ cổng nhận. Switch chỉ học địa chỉ nguồn (đã có sẵn).
+Q|19|3,15,24|3|Điều khiển truy nhập đường truyền
+Mục tiêu của các phương pháp điều khiển đa truy nhập đường truyền (multiple access control) là gì?
+A) Trên đường truyền chỉ có một nút truyền dữ liệu
+B) Các nút truyền cùng một tốc độ trên đường truyền
+C) Các nút được sử dụng một lượng tài nguyên như nhau
+D) Các nút truyền có thể truyền dữ liệu vào cùng một thời điểm
+ans=A|src=derived
+exp=Mục tiêu là tránh đụng độ khi nhiều nút dùng chung đường truyền.
+note=Độ tin cậy trung bình: các phương pháp chia kênh (FDMA, CDMA) vẫn cho nhiều nút truyền đồng thời trên các kênh con khác nhau.
+Q|20|15|3|Mạng LAN: Ethernet, không dây, WAN
+Tiêu chuẩn nào sau đây được sử dụng trên mạng WLAN?
+A) IEEE 802.11
+B) IEEE 802.3
+C) IEEE 802.4
+D) IEEE 802.5
+E) IEEE 802.15
+ans=A|src=derived
+exp=802.15 là chuẩn mạng cá nhân không dây (WPAN).
+Q|21|9,29|1|Kiến trúc phân tầng
+Trong kiến trúc phân tầng, tại bên nhận, hoạt động nào sau đây có thể được thực hiện trong xử lý ở mỗi tầng?
+A) Phân nhỏ gói tin
+B) Bóc tách tiêu đề và chuyển phần thân lên tầng trên
+C) Thêm tiêu đề mới và chuyển xuống tầng dưới
+D) Thay thế tiêu đề của gói tin bằng tiêu đề mới và chuyển lên tầng trên
+ans=B|src=derived
+Q|22|9,29|5|Kiểm soát tắc nghẽn TCP
+Quan sát kích thước cửa sổ kiểm soát tắc nghẽn TCP của một quá trình truyền tin, người ta thấy giá trị kích thước cửa sổ như sau sau mỗi RTT: … 32, 33, 34, 35, 36, 18, 19, 20… Hỏi trong quá trình trên có hiện tượng gì xảy ra:
+A) Không có hiện tượng gì
+B) Có quá trình slowstart
+C) Có nhận được 3 ACK trùng nhau
+D) Có xảy ra timeout
+ans=C|src=derived
+exp=cwnd giảm một nửa rồi tăng tuyến tính là phản ứng với 3 ACK trùng; nếu timeout thì cwnd về 1 MSS.
+Q|23|9,12,29|1|Kiến trúc phân tầng
+Trong mô hình TCP/IP, tầng ứng dụng thực hiện những chức năng tầng nào trong mô hình tham chiếu OSI?
+A) Tầng trình diễn (Presentation Layer)
+B) Tầng phiên (Session Layer)
+C) Tầng giao vận (Transport Layer)
+D) Tầng ứng dụng (Application Layer)
+E) Tầng liên kết dữ liệu (Data-link Layer)
+ans=A,B,D|src=derived
+Q|24|12|3|Điều khiển truy nhập đường truyền
+Nhược điểm của các phương pháp điều khiển truy nhập đường truyền dựa trên chia kênh so với các phương pháp khác là gì?
+A) Tài nguyên đường truyền bị lãng phí
+B) Phức tạp hơn
+C) Xác suất đụng độ cao hơn
+ans=A|src=derived
+exp=Kênh con cấp cho nút không có dữ liệu bị bỏ trống.
+=|cn-exam-ck20221:24|12|25
+Q|26|6|1|Truyền thông tin cậy
+Đặc điểm của một giao thức truyền thông tin cậy là gì?
+A) Đảm bảo các gói tin được truyền tới đích
+B) Thiết lập liên kết trước khi truyền
+C) Đảm bảo thứ tự cho các gói tin khi nhận
+D) Không gây tắc nghẽn đường truyền
+E) Truyền đi với tốc độ nhanh nhất có thể
+ans=A,C|src=derived
+Q|27|1,6|4|Định tuyến
+Mỗi đặc điểm sau đây là của phương pháp định tuyến nào? (Định tuyến theo véc tơ khoảng cách – distance vector routing / Định tuyến theo trạng thái liên kết – link-state routing)
+(1) Chia sẻ thông tin bảng định tuyến với các router hàng xóm
+(2) Tính toán đường đi mới khi nhận được thông tin về liên kết
+(3) Thu thập thông tin liên kết của các router trong mạng
+(4) Tính toán đường đi mới khi nhận được bảng định tuyến từ hàng xóm
+ans=(1) Véc tơ khoảng cách; (2) Trạng thái liên kết; (3) Trạng thái liên kết; (4) Véc tơ khoảng cách|src=derived
+Q|28|1,6|2|Mã hóa đường truyền và điều chế
+Khi sử dụng một phương pháp mã hóa đường dây X trên đường truyền có khả năng phát được 100 xung/s thì tốc độ dữ liệu phát được là 50 bit/s. Hỏi phương pháp mã hóa X này có thể là phương pháp nào sau đây
+A) NRZ-L
+B) AMI Bipolar
+C) Manchester
+D) Không có trong các phương pháp kể trên
+ans=C|src=derived
+exp=Manchester cần 2 xung cho mỗi bit.
+Q|29|1,34|5|TCP
+Trong hoạt động của giao thức TCP, khi nhận được gói tin không đúng thứ tự, bên nhận xử lý như thế nào?
+A) Gửi gói tin cho ứng dụng tầng trên sắp xếp
+B) Loại bỏ gói tin
+C) Báo nhận bằng các gói tin ACK với giá trị ACK Number giống nhau để thực hiện hồi phục nhanh
+D) Tính toán lại cửa sổ kiểm soát tắc nghẽn
+E) Đưa gói tin vào bộ đệm để chờ sắp xếp
+ans=C,E|src=derived
+Q|30|1,34|4|Địa chỉ IP
+Địa chỉ 160.202.13.200 /10 nằm trong mạng có địa chỉ là bao nhiêu?
+A) 160.202.13.20 /10
+B) 160.128.0.0 /10
+C) 160.0.0.0 /10
+D) 160.192.0.0 /10
+E) 16.0.0.0 /10
+ans=D|src=derived
+exp=202 = 11001010; giữ 2 bit đầu → 11000000 = 192.
+Q|31|22|3|Đóng khung và tầng liên kết
+Đâu là giao thức ở tầng liên kết dữ liệu?
+A) IP
+B) Không có giao thức nào
+C) 802.11ac
+D) TCP
+ans=C|src=derived
+Q|32|5,22|2|Mã hóa đường truyền và điều chế
+Trong các phát biểu sau đây, phát biểu nào là SAI đối với mã hóa Manchester?
+A) Các phát biểu khác đều đúng
+B) Mã Manchester tránh được việc tín hiệu duy trì ở một mức điện áp cố định trong một thời gian dài
+C) Mã Manchester cần ít bit để truyền hơn so với tín hiệu gốc
+D) Tín hiệu có khả năng tự đồng bộ hóa tại nơi nhận
+ans=C|src=derived
+exp=Manchester cần 2 xung cho mỗi bit, tức tốn băng thông hơn.
+Q|33|5,22|6|Khái niệm tầng ứng dụng
+Mỗi giao thức ứng dụng dưới đây sử dụng dịch vụ của giao thức tầng giao vận nào? (TCP / UDP): (1) SMTP; (2) FTP; (3) DNS; (4) HTTP
+ans=(1) TCP; (2) TCP; (3) UDP; (4) TCP|src=derived
+Q|34|5|4|Tổng quan tầng mạng
+Hoạt động nào sau đây có thể được thực hiện khi bộ định tuyến (router) chuyển tiếp một gói tin IPv4?
+A) Phân mảnh gói tin
+B) Thiết lập kết nối với nút kế tiếp
+C) Chuyển đổi địa chỉ trên gói tin
+ans=A,C|src=derived
+exp=Phân mảnh khi vượt MTU; NAT khi chuyển giữa mạng cục bộ và mạng công cộng. IP là giao thức không hướng liên kết.
+Q|35|2,5|3|Điều khiển truy nhập đường truyền
+Trong một mạng Ethernet gồm 5 máy tính kết nối với nhau thông qua 1 switch trung tâm. Các máy này có thể truyền dữ liệu đồng thời nhờ có cơ chế điều khiển nào sau đây:
+A) CDMA
+B) Token
+C) Aloha
+D) Không phương án nào trong các phương án trên
+ans=D|src=derived
+exp=Switch chuyển mạch riêng từng cặp cổng, mỗi cổng là một miền đụng độ riêng.
+note=Mép phải dòng đầu bị cắt trong ảnh; cụm "đồng" trong "đồng thời" được khôi phục theo ngữ cảnh.
+fig=2:0.231,0.457,0.538,0.635
+Q|36|21|4|Định tuyến
+Trong các phát biểu về giao thức định tuyến nội vùng (inter-AS routing protocol) và giao thức định tuyến liên vùng (intra-AS routing protocol), phát biểu nào là sai?
+A) Giao thức định tuyến liên vùng có xu hướng ưu tiên chính sách của từng vùng tự trị (AS)
+B) Giao thức định tuyến nội vùng có xu hướng ưu tiên hiệu năng
+C) Giao thức định tuyến liên vùng sử dụng "Path vector routing" thay vì các thuật toán định tuyến cổ điển để định tuyến gói tin liên vùng
+D) eBGP dùng để trao đổi thông tin giữa các router biên thuộc cùng vùng tự trị
+ans=D|src=derived
+exp=eBGP chạy giữa các router biên thuộc các AS khác nhau; trong cùng AS là iBGP.
+note=Đề ghi nhầm thuật ngữ tiếng Anh: nội vùng là intra-AS, liên vùng là inter-AS.
+Q|37|21,36|4|Định tuyến
+Một gói tin IP có địa chỉ đích là 102.78.15.10 đến một router với bảng định tuyến như sau:
+
+| Network address | Outgoing port |
+|---|---|
+| 102.78.0.0/16 | 1 |
+| 102.0.0.0/8 | 2 |
+| 102.78.12.0/22 | 3 |
+| 102.78.13.0/24 | 4 |
+
+Hãy cho biết gói tin sẽ được định tuyến đi qua cổng nào?
+A) 2
+B) 1
+C) Ngẫu nhiên qua 1 trong 4 cổng tùy thuộc vào tình trạng mạng
+D) 4
+E) Báo lỗi gói tin không đến được đích
+F) 3
+ans=F|src=derived
+exp=Longest prefix match: 102.78.12.0/22 bao phủ 12.0–15.255.
+Q|38|33,36|5|Tổng quan tầng giao vận
+Trên một máy tính có thể có nhiều ứng dụng mạng cùng chạy như Web, zalo, email, … nhưng vì sao dữ liệu từ bên ngoài gửi đến cùng một máy này vẫn được chuyển đến đúng ứng dụng?
+A) Vì mỗi ứng dụng sử dụng một khuôn dạng gói tin khác nhau
+B) Vì các ứng dụng này phân chia nhau thời gian hoạt động
+C) Vì mỗi ứng dụng sử dụng một cổng tầng giao vận khác nhau
+D) Vì mỗi ứng dụng sử dụng một biện pháp mã hóa khác nhau
+ans=C|src=derived
+Q|39|33,36|3|Kiểm soát luồng và lỗi ARQ
+Giữa 2 nút A và B có một liên kết với băng thông là 10 Mbps (1 Mbps = 1000 Kbps, 1 Kbps = 1000 bps), độ dài là 2 km. Nút A cần truyền đi các gói tin có kích thước 1000 byte. Với mỗi gói tin, B mất 100 micro giây để xử lý và tạo báo nhận. Giả sử tốc độ lan truyền tín hiệu là 200.000 km/giây, kích thước gói tin báo nhận là không đáng kể. Nếu các bên sử dụng chế độ truyền stop-and-wait thì mất bao lâu để A truyền xong 100 gói tin, tính theo đơn vị mili giây. (Chỉ ghi đáp án số, không ghi đơn vị)
+ans=92|src=derived
+exp=Phát gói: 8000/10^7 = 0,8 ms; lan truyền mỗi chiều 2/200000 s = 0,01 ms. Mỗi gói: 0,8 + 0,01×2 + 0,1 = 0,92 ms → 100 gói = 92 ms.
+Q|40|33|6|HTTP và Web
+Ưu điểm của HTTP 1.1 so với HTTP 1.0 là gì?
+A) Hỗ trợ truyền nhiều loại dữ liệu hơn phiên bản 1.0
+B) Cải thiện khả năng hiển thị trên các trình duyệt web
+C) Hỗ trợ duy trì liên kết TCP để gửi nhiều đối tượng đồng thời
+D) Cho phép truy cập vào nhiều địa chỉ khác nhau đồng thời để tải nội dung trang web về
+ans=C|src=derived
+Q|41|14|4|Địa chỉ IP
+Những thay đổi của IPv6 so với IPv4 là gì?
+A) Loại bỏ một số trường trong tiêu đề (header) chuẩn
+B) Truyền thông hướng liên kết
+C) Cung cấp thêm chức năng tìm đường
+D) Truyền thông tin cậy
+E) Sử dụng địa chỉ có kích thước lớn hơn
+ans=A,E|src=derived
+Q|42|14|2|Phương tiện truyền dẫn
+Băng tần trên loại đường truyền nào sau đây là rộng nhất?
+A) Cáp đồng trục
+B) Các loại đường truyền trên đều có băng tần như nhau
+C) Cáp quang
+D) Cáp đồng xoắn đôi
+E) Sóng điện từ truyền trong không gian
+ans=C|src=derived
+Q|43|13,14|4|Chia mạng con
+Sử dụng mặt nạ nào sau đây để chia mạng 102.191.56.16 /20 thành 16 mạng con?
+A) 255.255.255.0
+B) 16.0.0.0
+C) 255.255.255.240
+D) 255.255.255.16
+E) 255.255.255.224
+ans=A|src=derived
+exp=16 = 2^4 → mượn 4 bit: /24.
+Q|44|13,30|5|TCP
+Trong những phát biểu dưới đây, phát biểu nào là SAI về cơ chế truyền thông của TCP? (2 đáp án)
+A) Cho phép gửi gói tin theo cơ chế đường ống (pipeline) để tăng hiệu suất truyền
+B) Đánh số gói tin để phục vụ cho quá trình truyền thông tin cậy
+C) Sử dụng ACK để báo nhận thành công và NAK để báo nhận thất bại
+D) Phát hiện tắc nghẽn thông qua việc gói tin bị mất
+E) Bên nhận sẽ báo lại cho bên gửi giảm tốc độ truyền khi bị tràn bộ đệm bên nhận
+F) Sử dụng quá trình bắt tay ba bước (three-way handshaking) để thiết lập và hủy bỏ liên kết
+ans=C,F|src=derived
+exp=TCP không dùng NAK; hủy liên kết dùng 4 bước (FIN/ACK mỗi chiều).
+Q|45|30|5|TCP
+Trong hoạt động của giao thức TCP, bên nhận nhận được một gói tin có giá trị Sequence Number là 5601, phần thân có kích thước là 1400 byte. Gói tin báo nhận có giá trị ACK Number là bao nhiêu?
+ans=7001|src=derived
+exp=5601 + 1400 = 7001.
+Q|46|11,27|5|UDP
+Phát biểu nào sau đây là đúng về giao thức UDP?
+A) Gửi dữ liệu của ứng dụng ngay mà không cần thiết lập liên kết
+B) Phát lại dữ liệu khi có lỗi
+C) Gửi dữ liệu nhanh nhất có thể
+D) Là giao thức nằm ở tầng giao vận
+ans=A,C,D|src=derived
+Q|47|11,27|1|Hình trạng mạng
+Đâu là đặc điểm của các hình trạng mạng? (Hình trục – Bus / Hình vòng – Ring / Hình lưới – Mesh / Hình sao – Star)
+(1) Sử dụng một đường truyền dùng chung cho mọi nút
+(2) Có liên kết giữa mọi cặp nút
+(3) Tất cả các nút kết nối với một thiết bị trung tâm
+(4) Các nút kết nối thành đường khép kín
+ans=(1) Hình trục; (2) Hình lưới; (3) Hình sao; (4) Hình vòng|src=derived
+Q|48|11,27|3|Kiểm soát luồng và lỗi ARQ
+Một nút mạng cần truyền đi 10 gói tin đi ở chế độ pipeline sử dụng thuật toán Go-back-N, với kích thước cửa sổ gửi là 5 gói tin. Nếu có time-out khi gửi gói tin đầu tiên thì bao nhiêu gói tin đã được phát khi nút mạng truyền xong?
+ans=15|src=derived
+exp=Lần đầu phát gói 1–5; gói 1 time-out nên phát lại cả 1–5, sau đó phát 6–10: 5 + 10 = 15.
+Q|49|32|3|Phát hiện và sửa lỗi
+Trong các loại mã phát hiện lỗi dưới đây, mã nào có khả năng phát hiện lỗi tốt nhất?
+A) CRC-32
+B) CRC-16
+C) Checksum
+D) Parity
+ans=A|src=derived
+=|cn-exam-ck20241:6f|32|50
+Q|51|4|1|Tham số đường truyền
+Các yếu tố nào sau đây ảnh hưởng đến trễ khứ hồi (Round Trip Time) trong mạng? (Chọn tất cả đáp án có thể)
+A) Tốc độ xử lý của các thiết bị mạng
+B) Tải trên đường truyền
+C) Băng thông đường truyền
+D) Tốc độ xử lý của nút nhận
+ans=A,B,C,D|src=derived
+exp=Đáp án đề 20181 câu 10 (cn-exam-dapan1, trang 4–5) liệt kê cả bốn yếu tố, cộng thêm khoảng cách.
+Q|52|4|5|TCP
+Trong hoạt động của giao thức TCP, bên gửi thực hiện hoạt động nào?
+A) Chờ báo nhận
+B) Yêu cầu thiết lập liên kết trước khi gửi dữ liệu
+C) Gửi dữ liệu với khả năng cao nhất
+D) Phát lại dữ liệu khi có lỗi
+E) Đặt bộ đếm chờ time-out cho dữ liệu được gửi đi
+ans=A,B,D,E|src=derived
+=|cn-exam-ck20241:12b|4,17|53
+Q|54|16,17|4|ICMP
+Nếu có lỗi xảy ra khi chuyển tiếp một gói tin IP, giao thức nào được sử dụng để gửi thông điệp báo lỗi?
+A) ARP
+B) ICMP
+C) DHCP
+D) OSPF
+ans=B|src=derived
+=|cn-exam-ck20221:f54a19|16,17|55
+Q|56|28|3|Phát hiện và sửa lỗi
+Tính checksum 4 bit cho đoạn dữ liệu 0010 1001 0001. (Viết đáp án là chuỗi bit, không có dấu cách trắng)
+ans=0011|src=derived
+exp=0010 + 1001 + 0001 = 1100 → bù 1 = 0011.
+Q|57|28|4|Định tuyến
+Giao thức nào sau đây được router sử dụng để tìm đường đi tới một AS (Autonomous System)?
+A) OSPF
+B) Không phải các giao thức đã liệt kê
+C) BGP
+D) RIP
+ans=C|src=derived
+Q|58|20,28|3|Chuyển mạch LAN
+Làm thế nào để switch cập nhật bảng MAC của các máy kết nối đến switch đó?
+A) Không cần thiết cập nhật bảng MAC của switch
+B) Switch thu thập thông tin của mạng cục bộ và dùng các giao thức định tuyến để dựng nên bảng MAC
+C) Thông qua địa chỉ nguồn của các gói tin MAC được gửi đến switch từ các máy kết nối với nó
+D) Switch định kỳ yêu cầu các máy kết nối với switch gửi thông tin địa chỉ MAC cho switch
+ans=C|src=derived
+Q|59|20|3|Điều khiển truy nhập đường truyền
+Mỗi đặc điểm sau đây là của phương pháp điều khiển truy nhập đường truyền nào?
+(1) Các nút lần lượt sử dụng đường truyền
+(2) Kiểm tra sự có mặt của sóng mang trên đường truyền
+(3) Mỗi nút truyền trên một băng tần
+(4) Truyền dữ liệu đi ngay mà không kiểm tra trạng thái đường truyền
+ans=(1) Token passing; (2) CSMA; (3) FDMA; (4) Pure Aloha|src=derived
+note=Danh sách lựa chọn trong ô xổ xuống không hiện trong ảnh; tên phương pháp suy từ mô tả.
+Q|60|20|4|Địa chỉ IP
+Địa chỉ nào dưới đây thuộc phân lớp C?
+A) 172.16.1.1
+B) 202.191.56.65
+C) 192.168.1.1
+D) 8.8.8.8
+ans=B,C|src=derived
+exp=Lớp C: octet đầu từ 192 đến 223.

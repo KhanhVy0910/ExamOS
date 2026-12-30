@@ -1,0 +1,402 @@
+@q os-exam-gk20242:C30
+ref=os-lec-ch03:174
+why=P4 không yêu cầu thêm nên kết thúc và trả R1 (1), R2 (1); P1 nhận R2, P3 nhận R1, còn R3 vẫn dư 1 đơn vị cho P2. Cả 4 tiến trình đều kết thúc được.
+A=Đồ thị có chu trình P1→R2→P2→R3→P3→R1→P1 nhưng tài nguyên có nhiều đơn vị nên chu trình không đủ để kết luận bế tắc.
+B=Đề đã cho đủ số đơn vị, phần đang giữ và phần đang yêu cầu.
+D=Rút gọn đồ thị cho kết luận dứt khoát là không bế tắc.
+@q os-exam-gk-bang:C18
+ref=os-lec-ch04:40
+why=Trong các bước xử lý chương trình, bước liên kết ghép modul đối tượng với các modul đối tượng khác và thư viện hệ thống thành modul thực hiện.
+A=Dịch mã nguồn thành modul đối tượng là việc của trình biên dịch.
+C=Chương trình được nạp vào bộ nhớ rồi CPU thực thi, sau bước liên kết.
+D=Gỡ lỗi là việc của debugger.
+@q os-exam-gk-huy:A-C01
+ref=os-lec-ch02:22-24
+why=Mỗi lần printf là một thao tác vào ra đưa tiến trình sang chờ đợi. Có 1 lần in "Hello students" và 2 lần in "Bye" (i = 9 và i = 6), tổng 3 lần.
+A=Chỉ đếm hai lần in "Bye", bỏ sót lần in "Hello students".
+C=Tính cả i = 3, nhưng vòng lặp dừng khi i = 3 vì điều kiện là i > 3.
+D=Không có 5 lần in nào trong chương trình.
+@q os-exam-gk-huy:A-C02
+ref=os-lec-ch01:30-31;os-lec-ch01:66
+why=GM-NAA I/O (1956) chỉ tự động nạp công việc kế tiếp khi công việc trước xong, đúng mô tả lô đơn chương trình. Bài giảng không nêu tên hệ này, phần tên và năm là kiến thức bổ sung.
+B=Lô đa chương trình cần giữ nhiều chương trình trong bộ nhớ, xuất hiện sau.
+C=Chia sẻ thời gian xuất hiện khi có thiết bị đầu cuối tương tác, muộn hơn.
+D=GM-NAA I/O chạy các công việc tính toán theo lô, không có hạn định thời gian.
+@q os-exam-gk-huy:A-C03
+ref=os-lec-ch01:55
+why=Bài giảng định nghĩa Shell là nơi giao tiếp giữa người dùng và hệ điều hành: nhận lệnh, phân tích lệnh, sinh tiến trình thực hiện lệnh.
+A=Tên gọi "vỏ" dễ gây nhầm, nhưng chức năng của Shell là giao tiếp chứ không phải che giấu thành phần.
+C=Ổn định và tin cậy là tính chất chung của hệ điều hành.
+D=Phương án gây nhiễu, không liên quan hệ điều hành.
+@q os-exam-gk-huy:A-C13
+ref=os-lec-ch02:35-36
+why=Điều phối công việc (Job scheduler, Long-term scheduler) chọn công việc ở bộ nhớ ngoài để nạp vào bộ nhớ trong.
+A=Medium-term scheduler làm swapping: đưa tiến trình ra khỏi bộ nhớ rồi đưa trở lại (trang 38).
+B=CPU scheduler chọn trong hàng đợi sẵn sàng, tức các tiến trình đã ở trong bộ nhớ (trang 37).
+D=Short-term scheduler là tên khác của CPU scheduler.
+@q os-exam-gk-huy:A-C23
+ref=os-lec-ch04:173-175
+why=Bộ nhớ vật lý = 16 × 2KB = 2^4 × 2^11 = 2^15 byte, cần 15 bit.
+A=2^12 = 4KB, chỉ bằng 2 frame.
+B=2^13 = 8KB, bằng 4 frame.
+C=14 bit là địa chỉ logic (8 trang × 2KB = 2^14).
+@q os-exam-gk-huy:A-C35
+ref=os-lec-ch02:155
+why=Hàng đợi dùng chung là cấu trúc dữ liệu chung: nếu không đồng bộ, hai bộ xử lý có thể cùng chọn một tiến trình.
+A=Nghẽn tại một bộ xử lý là vấn đề của đa xử lý bất đối xứng.
+B=Mất cân bằng tải xảy ra khi mỗi bộ xử lý có hàng đợi riêng.
+D=Phương án C đúng.
+@q os-exam-gk-huy:A-C38
+ref=os-lec-ch04:173-175;os-lec-ch04:243-244
+why=Mảng có 10000 × 4B = 40000B, chiếm 400 trang 100B (25 phần tử/trang). Vòng lặp đi theo hàng, trùng thứ tự lưu trong C, nên mỗi trang chỉ gây lỗi đúng một lần: 400 lỗi (không tính trang code).
+A=100 là số hàng, nhưng mỗi hàng 400B chiếm 4 trang.
+C=Không ứng với số trang nào của mảng.
+D=10000 lỗi chỉ xảy ra khi lần truy nhập nào cũng sang trang không có trong bộ nhớ, như khi duyệt theo cột.
+@q os-exam-gk-huy:B-C09
+ref=os-lec-ch02:144;os-lec-ch01:68
+why=Hệ chia sẻ thời gian phục vụ người dùng tương tác, nên quan trọng nhất là thời gian từ lúc gửi yêu cầu tới khi có câu trả lời đầu tiên.
+A=Thông lượng là tiêu chí chính của hệ xử lý theo lô.
+B=Thời gian tồn tại quan trọng với công việc chạy theo lô, người dùng tương tác không đợi cả tiến trình kết thúc.
+C=Thời gian chờ trong hàng đợi có ảnh hưởng nhưng người dùng chỉ cảm nhận qua thời gian đáp ứng.
+@q os-exam-gk-huy:B-C10
+ref=os-lec-ch01:67-68
+why=Chương trình được gom thành lô và tự chạy, người dùng không can thiệp được. Hệ phân chia thời gian ra đời để khắc phục điều này.
+A=Đây là đặc điểm vận hành, không phải nhược điểm.
+B=Giữ nhiều chương trình trong bộ nhớ là cách hệ tăng hiệu suất.
+D=Giảm thời gian rảnh của processor là ưu điểm.
+@q os-exam-gk-huy:B-C11
+ref=os-lec-ch01:71
+why=Mỗi bài toán thời gian thực có một hạn định (deadline) và phải cho kết quả không muộn hơn hạn đó.
+A=Chờ ít trung bình không bảo đảm từng bài toán kịp hạn.
+B=Phản hồi nhanh nhất là tiêu chí của hệ tương tác.
+C=Hệ thời gian thực ưu tiên việc gấp nên không chia đều.
+@q os-exam-gk-huy:B-C14
+ref=os-lec-ch02:146
+why=Chạy P1 0–24, P2 24–36, P3 36–46, P4 46–61. Thời gian chờ: 0, 24−5 = 19, 36−8 = 28, 46−10 = 36; trung bình 83/4 = 20,75.
+A=Không khớp với tổng thời gian chờ 83.
+B=Trung bình 23 ứng với tổng 92, lớn hơn tổng thật 83.
+D=19 là thời gian chờ riêng của P2, không phải trung bình.
+@q os-exam-gk-huy:B-C15
+ref=os-lec-ch02:147
+why=SJN không trưng dụng: P1 0–24, P3 24–34, P2 34–46, P4 46–61. Thời gian chờ: 0, 29, 16, 36; trung bình 81/4 = 20,25.
+A=Ứng với tổng 76, không khớp tổng 81.
+C=Ứng với tổng 78, không khớp tổng 81.
+D=Ứng với tổng 88, còn lớn hơn cả FCFS (83).
+@q os-exam-gk-huy:B-C16
+ref=os-lec-ch02:147
+why=P1 0–5 (còn 19); P2 đến, 12 < 19 nên chạy 5–17 (lúc t = 8 P2 còn 9 < 10 nên không bị P3 thay); P3 17–27; P4 27–42; P1 42–61. Thời gian chờ: 37, 0, 9, 17; trung bình 63/4 = 15,75.
+A=Ứng với tổng 37, tức chỉ tính thời gian chờ của P1.
+B=Ứng với tổng 53, thiếu so với tổng thật 63.
+C=Lớn hơn cả SJN (20,25), trong khi SRTF không thể tệ hơn SJN ở bộ dữ liệu này.
+@q os-exam-gk-huy:B-C17
+ans=-
+ref=os-lec-ch02:149
+why=Thứ tự chạy: P1 0–8, P2 8–12, P3 12–16, P1 16–20, P4 20–24, P2 24–28, P3 28–32, P1 32–36, P4 36–40, P2 40–44, P3 44–46, P1 46–50, P4 50–54, P1 54–58, P4 58–61. Thời gian chờ: 34, 27, 28, 36; trung bình 125/4 = 31,25. Không phương án nào khớp.
+A=Không thể có, vì trung bình của 4 số nguyên chỉ có phần lẻ 0; 0,25; 0,5; 0,75.
+B=Ứng với tổng 96, thấp hơn nhiều so với 125.
+C=Ứng với tổng 121; gần kết quả nhất nhưng vẫn lệch 4 ms, có thể đề in sai.
+D=Không thể có, vì trung bình của 4 số nguyên không có phần lẻ 0,225.
+@q os-exam-gk-huy:B-C18
+ref=os-lec-ch03:43-44
+why=Thuật toán dùng biến chung Lock cho biết trạng thái tài nguyên; tiến trình kiểm tra Lock (bằng lệnh TestAndSet) trước khi vào đoạn găng.
+A=Kiểm tra byte khóa của tiến trình khác là phương pháp khóa trong.
+C=TestAndSet là lệnh dùng để kiểm tra, không phải thứ được kiểm tra.
+D=Swap cũng là lệnh phần cứng thay thế cho TestAndSet, không phải đối tượng kiểm tra.
+@q os-exam-gk-huy:B-C19
+ref=os-lec-ch02:11-14;os-lec-ch04:32
+why=x, y khai báo ngoài mọi hàm nên là biến toàn cục, nằm ở vùng dữ liệu.
+A=Vùng mã lệnh chỉ chứa lệnh máy.
+C=Stack chứa biến cục bộ và tham số hàm, như h1, h2 trong main.
+D=Thanh ghi chỉ giữ giá trị tạm khi tính toán, không phải nơi cấp phát biến toàn cục.
+@q os-exam-gk-huy:B-C20
+ref=os-lec-ch02:126;os-lec-ch03:12
+why=y chỉ nhận các giá trị 3 (ban đầu), 2 (sau y = 2) và 4 (sau y = y + 2), nên x = y + 1 là 4, 3 hoặc 5.
+A=Muốn in 1 hoặc 2 thì y phải là 0 hoặc 1, không xảy ra.
+B=Muốn in 6 thì y phải là 5, không xảy ra.
+C=2 và 6 đều cần y = 1 hoặc y = 5, không xảy ra.
+@q os-exam-gk-huy:B-C24
+ref=os-lec-ch04:173-175
+why=Không gian logic = 8 × 1KB = 2^3 × 2^10 = 2^13 byte, cần 13 bit (3 bit số trang, 10 bit độ lệch).
+A=11 bit chỉ đủ cho 2 trang.
+B=12 bit chỉ đủ cho 4 trang.
+D=14 bit là địa chỉ vật lý nếu bộ nhớ có 16 frame 1KB (câu 23 cùng đề).
+@q os-exam-gk-huy:B-C31
+ref=os-lec-ch02:155
+why=Mỗi bộ xử lý có hàng đợi riêng thì có bộ rảnh với hàng đợi rỗng trong khi bộ khác phải tính toán nhiều.
+A=Tắc nghẽn tại một bộ xử lý xảy ra ở mô hình bất đối xứng.
+C=Hàng đợi riêng không bị nhiều bộ xử lý tranh nhau sửa nên không thất lạc tiến trình.
+D=Phương án B đúng.
+@q os-exam-gk-huy:B-C34
+ref=os-lec-ch01:55
+why=Shell là nơi giao tiếp giữa người dùng và hệ điều hành: nhận lệnh, phân tích và sinh tiến trình thực hiện.
+A=Che chi tiết phần cứng là chức năng của cả hệ điều hành, không phải vai trò của Shell.
+B=Lời gọi hệ thống do nhân thực hiện; Shell chỉ gọi tới chúng.
+C=Shell nhận và phân tích lệnh chứ không có nhiệm vụ quản lý bộ lệnh.
+@q os-exam-gk-huy:B-C35
+ref=os-lec-ch02:155
+why=Hàng đợi riêng khiến có bộ xử lý rảnh trong khi bộ khác quá tải.
+A=Nghẽn tại một bộ xử lý là vấn đề của đa xử lý bất đối xứng.
+C=Mất tiến trình là rủi ro khi nhiều bộ xử lý cùng sửa một hàng đợi chung.
+D=Phương án B đúng.
+@q os-exam-gk-hai:D1-01
+ref=os-lec-ch01:16-18
+why=Giả lập một máy tính ảo, che chi tiết phần cứng, là cách nhìn hệ điều hành như một công cụ kỹ thuật.
+A=Người dùng quan tâm hệ điều hành giúp khai thác máy dễ dàng.
+B=Quan điểm quản lý xem hệ điều hành là bộ quản lý tài nguyên.
+C=Câu nêu riêng ý "máy ảo", không gộp các quan điểm.
+D=Quan điểm hệ thống nhấn vào mô phỏng hoạt động của máy, người dùng và thao tác viên.
+@q os-exam-gk-hai:D1-05
+ref=os-lec-ch04:98-99;os-lec-ch04:195
+why=LRU là thuật toán thay thế trang; các thuật ngữ còn lại là cách chọn hoặc cấp vùng trống trong phân chương động.
+A=First-Fit chọn vùng trống đầu tiên thỏa mãn.
+B=Buddy Allocation cấp nhớ bằng cách chia đôi liên tiếp vùng trống.
+C=Next-Fit là biến thể của First-Fit, tìm tiếp từ vị trí lần trước.
+E=Best-Fit chọn vùng trống vừa vặn nhất.
+@q os-exam-gk-hai:D1-06
+ref=os-lec-ch04:243-244
+why=Sau 1,2,3 bộ nhớ là {1,2,3}; 4 thay 1, 5 thay 2, 1 thay 3, 3 thay 4 còn {5,1,3}; 2 thay 5 (vào sớm nhất) còn {1,3,2}. Các truy nhập sau đều trúng.
+A=3 vẫn trong bộ nhớ; 5 đã bị thay khi nạp 2.
+B=Đây là trạng thái trước khi nạp trang 2.
+C=Có phương án E đúng.
+D=Đây là kết quả của LRU, FIFO thay trang 5 chứ không thay trang 1.
+@q os-exam-gk-hai:D1-07
+ref=os-lec-ch04:195-197;os-lec-ch04:246-247
+why=Ba trang khác nhau được dùng gần nhất ở cuối dãy là 2, 3 và 5, LRU luôn giữ đúng ba trang này.
+A=1 và 4 được dùng lâu nhất nên đã bị thay.
+B=4 dùng lần cuối ở vị trí thứ 7, đã bị thay khi nạp trang mới.
+C=Có phương án E đúng.
+D=Khi nạp 2, trang 1 là trang lâu không dùng nhất nên bị thay.
+@q os-exam-gk-hai:D1-12
+ref=os-lec-ch02:146
+why=Thời điểm bắt đầu: 0, 7, 10, 14, 16. Thời gian chờ: 0, 6, 8, 11, 12; trung bình 37/5 = 7,4.
+B=Ứng với tổng 42, lớn hơn tổng thật 37.
+C=Có phương án A đúng.
+D=Ứng với tổng 45, lớn hơn tổng thật 37.
+E=9,4 là trung bình của thời điểm bắt đầu (47/5), quên trừ thời điểm xuất hiện.
+@q os-exam-gk-hai:D1-13
+ref=os-lec-ch02:147
+why=P1 0–7, rồi P4 7–9, P2 9–12, P3 12–16, P5 16–21. Thời gian chờ: P1 0, P2 8, P3 10, P4 4, P5 12; trung bình 34/5 = 6,8.
+A=Ứng với tổng 35, lệch 1 so với tổng thật 34.
+B=8,8 là trung bình thời điểm bắt đầu (44/5), quên trừ thời điểm xuất hiện.
+C=Có phương án D đúng.
+E=5,0 là kết quả của SRTF (có trưng dụng).
+@q os-exam-gk-hai:D1-14
+ref=os-lec-ch02:100-103
+why=Khi một luồng chờ vào ra, luồng khác vẫn dùng CPU, nên tiến trình nhiều vào ra hoàn thành sớm hơn.
+A=Không luôn đúng: với việc thuần tính toán trên một bộ xử lý, đa luồng còn tốn thêm chi phí chuyển đổi.
+B=Tính toán thuần túy trên một bộ xử lý không có thời gian chờ để tận dụng.
+D=Tốc độ khác nhau khi có phần phải chờ vào ra.
+E=Chi phí chuyển luồng nhỏ hơn thời gian chờ vào ra tiết kiệm được.
+@q os-exam-gk-hai:D1-16
+ref=os-lec-ch01:57-58
+why=Bài giảng: chương trình dùng lời gọi hệ thống để yêu cầu các dịch vụ từ hệ điều hành. Đây là phát biểu bao quát nhất.
+A=Chỉ là một nhóm lời gọi hệ thống (quản lý tiến trình).
+B=Chỉ là một nhóm lời gọi hệ thống (quản lý bộ nhớ).
+D=Quản lý tài nguyên là việc của hệ điều hành, lời gọi hệ thống là giao diện để yêu cầu.
+E=Có phương án C đúng.
+@q os-exam-gk-hai:D1-17
+ref=os-lec-ch01:76
+why=An toàn nghĩa là dữ liệu và chương trình được bảo vệ, hạn chế truy nhập bất hợp pháp.
+A=Thuộc tính tổng quát theo thời gian.
+B=Thuộc tính thuận tiện (trang 82).
+C=Thuộc tính hiệu quả (trang 78).
+D=Thuộc tính tin cậy cao (trang 74).
+@q os-exam-gk-hai:D1-18
+ref=os-lec-ch04:152;os-lec-ch04:163
+why=Địa chỉ vật lý = A + độ lệch: 1727, 682, 2310, còn <4,112> lỗi. Không địa chỉ nào cho 980.
+A=1327 + 400 = 1727.
+B=252 + 430 = 682.
+C=2300 + 10 = 2310.
+D=112 ≥ 96 nên lỗi truy nhập.
+@q os-exam-gk-hai:D1-19
+ref=os-lec-ch04:152;os-lec-ch04:163-164
+why=Đoạn 4 dài 96 byte mà độ lệch là 112, vượt giới hạn đoạn nên lỗi truy nhập.
+A=400 < 580 nên hợp lệ, cho 1727.
+B=430 < 600 nên hợp lệ, cho 682.
+C=10 < 14 nên hợp lệ, cho 2310.
+E=<4,112> gây lỗi truy nhập.
+@q os-exam-gk-hai:D1-20
+ref=os-lec-ch04:152;os-lec-ch04:163
+why=Đoạn 0 bắt đầu tại 252, độ lệch 430 < 600: 252 + 430 = 682.
+A=1327 + 400 = 1727.
+C=2300 + 10 = 2310.
+D=112 ≥ 96 nên lỗi truy nhập.
+E=<0,430> thỏa mãn.
+@q os-exam-gk-hai:D1-21
+ref=os-lec-ch04:152;os-lec-ch04:163
+why=Đoạn 2 bắt đầu tại 90, độ lệch 70 < 100: 90 + 70 = 160.
+A=100 là độ dài của đoạn 2.
+B=70 nhỏ hơn độ dài 100 nên không lỗi.
+C=Có phương án D đúng.
+E=190 là địa chỉ ngay sau đoạn 2 (90 + 100).
+@q os-exam-gk-hai:D1-23
+ref=os-lec-ch01:66
+why=Đúng nguyên văn mô tả lô đơn chương trình: chạy lần lượt, xong chương trình này tự động nạp chương trình kế.
+B=Lô đa chương trình giữ nhiều chương trình trong bộ nhớ cùng lúc.
+C=Phân chia thời gian luân chuyển processor giữa nhiều chương trình.
+D=Thời gian thực đặc trưng bởi hạn định của bài toán.
+E=Song song dành cho hệ có nhiều bộ xử lý.
+@q os-exam-gk-hai:D1-25
+ref=os-lec-ch01:82
+why=Bài giảng ghi ở mục Thuận tiện: dễ sử dụng, nhiều mức với hiệu quả khác nhau, có hệ thống trợ giúp phong phú.
+A=An toàn nói về bảo vệ dữ liệu; "bảo vệ nhiều mức" khác với "nhiều mức khai thác".
+C=Tổng quát theo thời gian là khả năng kế thừa và thích nghi với thay đổi.
+D=Hiệu quả là khai thác triệt để tài nguyên; đề có chữ "hiệu quả" nên dễ nhầm.
+E=Tin cậy cao là hoạt động chính xác tuyệt đối.
+@q os-exam-gk-hai:D2-18
+ref=os-lec-ch04:152
+why=Đoạn 3 chiếm từ 1327 tới 1906 (1327 + 580 − 1), chứa 1530.
+A=Đoạn 0 chiếm 252–851.
+B=Đoạn 1 chiếm 2300–2313.
+C=1530 nằm trong đoạn 3.
+D=Đoạn 2 chiếm 90–189.
+@q os-exam-gk-hai:D3-02
+ref=os-lec-ch03:176
+why=Phòng ngừa dành cho hệ hay xảy ra bế tắc, phòng tránh dành cho hệ ít xảy ra bế tắc, và cả hai đều dùng khi tổn thất do bế tắc lớn.
+A=Đúng nhưng chưa đủ, phòng tránh cũng dành cho hệ có tổn hại lớn.
+B=Đúng nhưng chưa đủ, phòng ngừa cũng dành cho hệ có tổn hại lớn.
+C=Nhận biết và khắc phục để bế tắc xảy ra rồi mới xử lý, chỉ hợp với hệ có tổn hại nhỏ.
+E=Phương pháp (C) không thuộc nhóm này.
+@q os-exam-gk-hai:D3-07
+ref=os-lec-ch02:147
+why=P1 0–1, P2 1–4, P4 4–6, P3 6–10, P5 10–15, P1 15–21. Thời gian chờ: P1 14, P2 0, P3 4, P4 1, P5 6; trung bình 25/5 = 5,0.
+A=Ứng với tổng 35, quá lớn với thuật toán có trưng dụng.
+B=Là số của SJF khi quên trừ thời điểm xuất hiện.
+C=Có phương án E đúng.
+D=6,8 là kết quả SJF không trưng dụng.
+@q os-exam-gk-hai:D3-12
+ref=os-lec-ch01:68
+why=Hệ phân chia thời gian giống lô đa chương trình nhưng processor được luân chuyển theo khoảng thời gian, không đợi tiến trình yêu cầu vào ra.
+A=Lô đơn chỉ nạp một chương trình mỗi lần.
+B=Lô đa chương trình chỉ chuyển processor khi tiến trình yêu cầu vào ra hoặc kết thúc.
+D=Thời gian thực đặc trưng bởi hạn định.
+E=Song song đặc trưng bởi nhiều bộ xử lý.
+@q os-exam-gk-hai:D3-15
+ref=os-lec-ch02:147
+why=Tiến trình dài phục vụ sau tức là công việc ngắn trước (SJF); chạy việc ngắn trước làm giảm thời gian chờ của nhiều tiến trình phía sau.
+A=FCFS dễ bắt nhiều tiến trình ngắn chờ sau một tiến trình dài.
+B=Thứ tự đến không liên quan độ dài nên không tối ưu.
+D=Vòng tròn cải thiện thời gian đáp ứng, nhưng thời gian chờ trung bình thường lớn.
+E=Các chiến lược cho kết quả khác nhau rõ rệt.
+@q os-exam-gk-hai:D4-26
+ref=os-lec-ch04:173;os-lec-ch04:186;os-lec-ch04:212
+why=Trang 4KB = 2^12 nên số hiệu trang vật lý cần 32 − 12 = 20 bit; thêm 1 + 2 + 1 = 4 bit điều khiển, tổng 24 bit.
+A=Ít hơn cả 20 bit số hiệu trang vật lý.
+B=Ít hơn cả 20 bit số hiệu trang vật lý.
+C=20 bit mới chỉ là số hiệu trang vật lý, chưa có các bit điều khiển.
+D=Thiếu 2 bit trong số 4 bit điều khiển.
+@q os-exam-gk-hai:D4-29
+ref=os-lec-ch04:225-229
+why=Số trang nội dung 7 + 9 + 5 + 13 + 10 = 44, thêm 5 trang cho 5 bảng trang và 1 trang cho bảng đoạn: 50.
+A=Chỉ tính trang nội dung, bỏ phần quản lý.
+B=Quên trang chứa bảng quản lý đoạn.
+C=Có phương án E đúng.
+D=Không khớp phép tính nào từ dữ liệu của đề.
+@q os-exam-gk-hai:T-06
+ref=os-lec-ch02:140-141;os-lec-ch02:147
+why=FCFS và SJF (bản không trưng dụng) để tiến trình giữ CPU tới khi kết thúc hoặc chuyển sang chờ đợi.
+A=SRTF là SJF có trưng dụng: tiến trình ngắn hơn đến sẽ giành CPU.
+D=RR thu hồi CPU khi hết lượng tử thời gian.
+@q os-exam-gk-hai:T-07
+ref=os-lec-ch03:45-46
+why=Bản mở rộng vẫn có vòng lặp While(Waiting[i] && TestAndSet(Lock)), nên tiến trình vẫn chờ đợi tích cực.
+A=Phát biểu đúng: khi Lock đang đặt, tiến trình phải chờ.
+B=Phát biểu đúng: thuật toán bảo đảm loại trừ lẫn nhau.
+C=Phát biểu đúng: tiến trình ra khỏi đoạn găng trao quyền cho tiến trình đang đợi theo vòng nên không ai chờ vô hạn.
+E=Phát biểu đúng: khi Lock tự do, TestAndSet cho tiến trình vào ngay.
+@q os-exam-gk-hai:T-11
+ref=os-lec-ch01:68;os-lec-ch02:140-141
+why=Processor chuyển đi khi tiến trình hết lượt thời gian hoặc khi nó kết thúc (hoặc chuyển sang chờ đợi).
+A=Gọi chương trình con chỉ là rẽ nhánh trong cùng tiến trình, không đổi processor.
+C=Vào ra xong chỉ đưa tiến trình đang chờ về hàng đợi sẵn sàng, tiến trình đang chạy vẫn giữ lượt.
+D=Tiến trình mới vào hàng đợi, không bắt buộc thu hồi processor trong hệ luân phiên.
+@q os-exam-gk-hai:T-14
+ref=os-lec-ch04:127
+why=Vùng tự do nằm rải rác ngoài các vùng đã cấp, tổng đủ lớn nhưng không liền nhau, là phân đoạn ngoài.
+A=Phân đoạn trong là phần thừa nằm bên trong vùng đã cấp cho tiến trình.
+B=Chỉ có một phương án đúng.
+D=Lỗi trang là truy nhập tới trang chưa có trong bộ nhớ.
+E=Rác là vùng nhớ đã cấp nhưng không còn được tham chiếu và không được thu hồi.
+@q os-exam-gk-hai:T-17
+ref=os-lec-ch04:127;os-lec-ch04:170
+why=Phân mảnh là tình trạng bộ nhớ tự do bị chia thành nhiều mẩu rải rác nên không đáp ứng được yêu cầu dù tổng còn đủ.
+A=Một vùng trống giữa hai tiến trình vẫn có thể dùng được nếu đủ lớn.
+B=Đây là phân đoạn trong, một dạng khác, không phải khái niệm được hỏi.
+C=Vùng trống vẫn được hệ thống quản lý đầy đủ.
+E=Đây là chuyện bảo vệ bộ nhớ.
+@q os-exam-gk-hai:T-20
+ref=os-lec-ch03:23
+why=Tài nguyên găng hội đủ hai điều: khả năng phục vụ đồng thời bị hạn chế và nhiều tiến trình cùng cần đến.
+B=Mọi tài nguyên đều được tiến trình cần; điều này chưa làm nó thành găng.
+D=Ai sử dụng không quyết định tính găng.
+@q os-exam-gk-hai:T-21
+ref=os-lec-ch04:83-91
+why=Bài giảng nêu đủ: bị phân đoạn bộ nhớ, tổng bộ nhớ tự do lớn mà không nạp được chương trình, hệ số song song bị chặn bởi số chương n cố định. Các đặc điểm còn lại đều thuộc chiến lược này.
+A=Có: tổng các chương trống đủ lớn nhưng tách rời nên không dùng được cho chương trình lớn.
+B=Có: chương trình phải nằm gọn trong một chương.
+C=Có, hiểu theo nghĩa mức tối đa: số chương được chia cố định từ trước.
+E=Có: chương trình nhỏ hơn chương để lại phần thừa.
+@q os-exam-gk-hai:T-26
+ref=os-lec-ch01:67-68
+why=Chuyển processor theo khoảng thời gian là đặc trưng của hệ phân chia thời gian; lô đa chương trình chỉ chuyển khi tiến trình yêu cầu vào ra hoặc kết thúc.
+A=Có thực hiện: đây là cơ chế giảm thời gian rảnh của processor.
+B=Có thực hiện: bài giảng ghi nạp một phần mã và dữ liệu, phần còn lại nạp sau.
+C=Có thực hiện: nhiều chương trình cùng nằm trong bộ nhớ nên phải bảo vệ lẫn nhau.
+E=Có thực hiện: đây là định nghĩa đa chương trình.
+@q os-exam-gk-hai:T-29
+ref=os-lec-ch04:57
+why=Người dùng quyết định nạp, xóa modul; bộ nhớ lớn hơn thì ít phải nạp lại nên hiệu quả thay đổi. Không đổi khi tăng bộ nhớ là đặc điểm của Overlay.
+A=Đúng: người sử dụng phải tự nạp và xóa các modul, sai lầm gây lãng phí nhớ.
+B=Đúng: modul chỉ được nạp khi cần.
+C=Đúng: modul không dùng nữa có thể bị xóa để lấy chỗ.
+D=Đúng: bài giảng ghi nhược điểm là tốc độ thực hiện chậm.
+@q os-exam-gk-hai:T-38
+ref=os-lec-ch01:78
+why=Mục Hiệu quả của bài giảng ghi đúng hai ý: tài nguyên hạn chế vẫn giải quyết được yêu cầu phức tạp, thiết bị chậm không ảnh hưởng hoạt động của toàn hệ thống.
+A=Thuộc tính tin cậy cao.
+C=Thuộc tính thuận tiện.
+D=Thuộc tính tổng quát theo thời gian.
+@q os-exam-gk-hai:T-42
+ref=os-lec-ch04:173-178
+why=2356 thuộc trang logic 2 (đánh số từ 0), độ lệch 356. Trang 2 nằm ở trang vật lý 9: 9 × 1000 + 356 = 9356.
+B=2356 < 3872 nên địa chỉ hợp lệ.
+C=4356 lấy nhầm trang logic 1.
+D=Có phương án A đúng.
+E=6356 lấy nhầm trang logic 3.
+@q os-exam-gk-hai:T-45
+ref=os-lec-ch02:144
+why=Bài giảng: thời gian chờ đợi là tổng thời gian chờ trong hàng đợi sẵn sàng.
+B=Thời gian đang thực hiện không phải thời gian chờ.
+C=Giải thuật điều độ CPU không ảnh hưởng tới tiến trình đang đợi thiết bị vào ra.
+D=Cả hai trạng thái này đều không phải thời gian nằm trong hàng đợi sẵn sàng.
+E=Đúng phần đợi processor nhưng tính thừa thời gian chờ vào ra.
+@q os-quiz-hai:03
+ref=os-lec-ch05:134-135
+why=Địa chỉ cuối là 3 byte 7F BF 67. Byte BF = 10 111111: 6 bit thấp là sector 63, 2 bit cao (10) là bit 9–8 của cylinder. Cylinder = 2 × 256 + 67h = 512 + 103 = 615.
+A=Không khớp cách ghép 2 bit cao với byte cuối.
+B=1023 là giá trị lớn nhất của trường 10 bit, chỉ có khi các byte là FF FF.
+D=Không khớp với các byte 7F BF 67.
+E=191 là đổi nguyên byte BF sang thập phân, quên rằng 6 bit thấp là số sector.
+@q os-quiz-hai:04
+ref=os-lec-ch05:120-124
+why=Theo khóa: 1 × 10 × 63 + 2 × 63 + 32 = 788, tức đếm sector từ 1. Nếu đếm từ 0 như MBR là sector số 0 (<0,0,1>) thì phải trừ 1 còn 787, và 787 không có trong các phương án.
+A=Không khớp công thức số hiệu = C × số mặt × số sector + H × số sector + S.
+C=Đây là chữ mẫu, không có giá trị.
+D=Nhân số hiệu mặt với 897 cylinder, tức đổi vai trò mặt đĩa và cylinder.
+E=Cùng lỗi như phương án D, chỉ khác một đơn vị.
+F=Thừa 1 so với khóa.
+@q os-quiz-hai:06
+ref=os-lec-ch05:91
+why=Bài giảng ghi phân phối chỉ mục không gây phân đoạn ngoài, vì khối nào trống cũng dùng được.
+B=Đúng: phần tử thứ i của khối chỉ mục trỏ tới khối thứ i nên truy nhập trực tiếp được.
+C=Đúng: một khối chỉ mục chỉ chứa số con trỏ hữu hạn; muốn lớn hơn phải dùng nhiều mức.
+D=Đúng: khối cuối của file thường không đầy.
+E=Đúng: file nhỏ vẫn tốn trọn một khối chỉ mục.
+@q os-quiz-hai:07
+ans=C
+ref=os-lec-ch05:62
+why=Với thư mục dùng chung, xóa ở một nơi có thể chỉ gỡ liên kết; nội dung chỉ mất khi người tạo xóa hoặc mất liên kết cuối. Đề cuối kỳ 20221 có câu giống hệt với C là phát biểu sai.
+A=Đúng: người dùng có thể liên kết tới file của người khác, nên file thuộc nhiều thư mục.
+B=Đúng: thư mục được lưu như một file chứa thông tin về file khác.
+D=Đúng: xóa ở một thư mục chỉ gỡ liên kết, file còn liên kết ở thư mục khác thì vẫn truy nhập được.
+E=Đúng: bài giảng ghi khi duyệt (backup) file có thể bị duyệt nhiều lần.

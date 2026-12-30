@@ -1,0 +1,379 @@
+77 01 lms-w01-02-012 [HÌNH lms-w01-02-08] 
+Để giảm thiểu rủi ro, nhóm phát triển phần mềm phải...
+ A Hiểu những gì khách hàng mong đợi ở phần mềm
+ B Hiểu những gì khách hàng và người dùng mong đợi ở phần mềm
+*C Tất cả các yêu cầu
+ D Hiểu những gì tổ chức của khách hàng mong đợi ở khách hàng
+#78 02 lms-w01-02-036 [HÌNH lms-w01-02-23] 
+Ai nên xem xét thiết kế chi tiết trước khi nó được phát triển?
+ A Người sản xuất.
+ B Nhóm hỗ trợ CNTT.
+*C Càng nhiều bên liên quan càng tốt.
+ D Những người dùng.
+#79 02 lms-w01-02-046 [HÌNH lms-w01-02-29] 
+Bước nào trong Vòng đời phát triển phần mềm (SDLC) phù hợp với mô tả sau đây? "Trong giai đoạn này của SDLC, chu trình phát triển gần như đã kết thúc. Ứng dụng đã được thực hiện và đang được sử dụng trong thực tế. Trong giai đoạn này, nếu người dùng phát hiện ra các lỗi không được tìm thấy trong quá trình thử nghiệm/phát triển. Những lỗi này cần được lên kế hoạch giải quyết bằng cách có thể tạo ra các chu kỳ phát triển mới."
+*A Vận hành và bảo trì (Operation and Maintenance).
+ B Phân tích (analysis).
+ C Triển khai (deployment).
+ D Kiểm thử và tích hợp (Testing and integration).
+#80 02 lms-w01-02-044 [HÌNH lms-w01-02-28] 
+Bước nào trong Vòng đời phát triển phần mềm (SDLC) phù hợp với mô tả sau đây? "Trong giai đoạn này của SDLC, người đứng đầu dự án đánh giá các vấn đề của dự án. Điều này bao gồm việc tính toán chi phí nhân công và vật chất, lập thời gian biểu với các mục tiêu cụ thể cũng như tạo ra các nhóm và cơ cấu quản lý của nhóm tổng dự án".
+*A Lập kế hoạch (planning).
+ B Triển khai (deployment).
+ C Phát triển (implemention.
+ D Phân tích (analysis).
+#81 02 lms-w01-02-045 [HÌNH lms-w01-02-29] 
+Bước nào trong Vòng đời phát triển phần mềm (SDLC) phù hợp với mô tả sau đây? "Trong giai đoạn này của SDLC, nhóm bắt đầu kiểm tra các lỗi và thiếu sót. Họ sẽ tiếp tục khắc phục mọi vấn đề được phát hiện cho đến khi sản phẩm đáp ứng được các thông số kỹ thuật ban đầu."
+*A Kiểm thử và tích hợp (Testing and integration).
+ B Lập kế hoạch (planning).
+ C Phân tích (analysis).
+ D Triển khai (deployment).
+#82 02 lms-w01-02-043 [HÌNH lms-w01-02-27] 
+Bước thứ sáu trong Vòng đời phát triển phần mềm là gì?
+ A Kiểm tra và tích hợp
+*B Triển khai
+ C Vận hành và bảo trì
+ D Thực hiện/Phát triển
+#83 02 lms-w01-02-040 [HÌNH lms-w01-02-25] 
+Bảng Kanban là một công cụ quản lý dự án theo mô hình:
+ A Lặp đi lặp lại
+*B Agile
+ C Mô hình V
+ D Thác nước
+#84 02 lms-w01-02-031 [HÌNH lms-w01-02-20] 
+Cách tiếp cận nào mang lại phiên bản hoạt động của phần mềm sau mỗi lần lặp?
+*A Agile.
+ B Thác nước
+ C RAD
+ D Nguyên mẫu.
+#85 02 lms-w01-02-029 [HÌNH lms-w01-02-19] 
+Cách tiếp cận nào thường được coi là tốn chi phí nhất?
+ A Cách tiếp cận nguyên mẫu.
+ B Cách tiếp cận linh hoạt.
+ C Cách tiếp cận của người dùng cuối.
+*D Cách tiếp cận thác nước.
+#86 02 maianh-p1-005 
+Câu nào giải thích đúng về mô hình thác nước?
+*A Việc phát triển phần mềm được thực hiện tuần tự. Kết quả của giai đoạn trước được sử dụng làm đầu vào của giai đoạn tiếp theo và không thể quay lại các giai đoạn trước.
+ B Vòng đời phát triển là một chuỗi các giai đoạn tuyến tính, trong đó đầu ra của giai đoạn trước được sử dụng làm đầu vào của giai đoạn hiện tại và có thể quay lại các giai đoạn trước để sửa đổi hoặc sửa lỗi (nếu có).
+ C Vòng đời phát triển liên quan đến khách hàng để cải thiện năng suất và giảm rủi ro thay đổi.
+ D Một ứng dụng được chia thành nhiều phần khác nhau, mỗi phần được phát triển độc lập với nhau. Các bản phát hành của sản phẩm được tạo ra bởi sự tích hợp dần dần của các bộ phận này
+#87 02 maianh-p1-004 
+Câu nào không phải là đặc trưng cho một sản phẩm phần mềm?
+ A Một phần mềm không bị hao mòn
+ B Phát triển một sản phẩm phần mềm rất tốn kém
+ C Một phần mềm nên được hỗ trợ trong suốt toàn bộ vòng đời của nó
+*D Các thay đổi yêu cầu không được xem xét sau khi phát hành sản phẩm phần mềm
+#88 02 maianh-p1-016 
+Có thể chọn mô hình nào nếu người dùng tham gia vào tất cả các giai đoạn của SDLC?
+ A Mô hình thác nước
+*B Mô hình nguyên mẫu
+ C Mô hình gia tăng
+ D Cả b và c
+#89 02 q100-p2-094 
+Có thể chọn mô hình nào nếu người dùng tham gia vào tất cả các giai đoạn của SDLC?
+ A Mô hình thác nước
+*B Mô hình nguyên mẫu
+ C Mô hình gia tăng
+ D Cả mô hình nguyên mẫu và gia tăng
+#90 02 maianh-p1-020 
+Hai mô hình nào không cho phép xác định các yêu cầu ở giai đoạn sớm trong chu trình phát triển?
+ A Thác nước & RAD
+*B Prototyping & Spiral
+ C Prototyping & RAD
+ D Thác nước & Spiral
+#91 02 exam20221m-012 [HÌNH exam20221-mock-p005,exam20221-mock-p009] ?
+Hai mô hình phần mềm cho phép các yêu cầu phần mềm chưa cần xác định rõ ràng ở các giai đoạn sớm của dự án?
+ A Waterfall & RAD
+ B Waterfall & Spiral
+ C Incremental & Prototype
+ D Spiral & Prototype
+#92 02 exam20221-035 [HÌNH exam20221-p014-02] ?
+Hình vẽ sau mô tả loại mô hình chế thử nào?
+ A Incremental Prototype
+ B Throwaway Prototype
+ C Requirement Prototype
+ D Evolutionary Prototype
+#93 02 exam20221-025 [HÌNH exam20221-p010-01] ≈92 ?
+   - A=Throwaway Prot B=Evolutionary P C=Requirement Pr D=Incremental Pr
+#94 02 lms-w01-02-038 [HÌNH lms-w01-02-24] 
+Khi áp dụng mô hình thác nước, một nguyên mẫu có thể được phát triển..
+ A Trong giai đoạn Phân tích.
+*B Trong giai đoạn Thiết kế.
+ C Trong giai đoạn Phát triển.
+ D Trong giai đoạn Triển khai.
+#95 02 lms-w01-02-027 [HÌNH lms-w01-02-17] 
+Khi áp dụng quy trình phát triển phần mềm trong thực tế, cần lưu ý
+ A Tập trung vào giao diện
+ B Nên có nhiều lập trình viên
+*C Tập trung vào tính ưu tiên và quan trọng
+ D Viết phần mềm nhanh
+#96 02 q100-p2-048 
+Khái niệm vòng đời phần mềm:
+ A Một vòng đời phần mềm là quá trình phát triển từ khi nhận dự án đến khi phần mềm bị loại bỏ.
+*B Một vòng đời phần mềm là quá trình phát triển theo chu kỳ từ giai đoạn đặc tả đến giai đoạn bảo trì phần mềm.
+ C Một vòng đời phần mềm là quá trình phát triển từ giai đoạn thiết kế đến bảo trì phần mềm
+ D Một vòng đời phần mềm quá trình phát triển từ giai đoạn đặc tả đến kiểm định phần mềm.
+#97 02 lms-w01-02-028 [HÌNH lms-w01-02-18] 
+Liên quan đến cách tiếp cận có cấu trúc, thời gian tương đối được phân bổ cho từng bước của dự án sẽ là một phần của giai đoạn phát triển nào?
+*A Lập kế hoạch và thiết kế.
+ B Xác định, định nghĩa yêu cầu
+ C Kiểm tra và đánh giá.
+ D Phát triển/lập trình.
+#98 02 exam20191-mcq-005 ?
+Lý do khiến nhóm phát triển phần mềm nên tạo nguyên mẫu (prototype)?
+ A Tạo nguyên mẫu làm sơ sở cho việc viết đặc tả cho sản phẩm.
+ B Tạo nguyên mẫu dùng làm bản kiểm thử cho phần mềm sau này.
+ C Tạo nguyên mẫu giúp hạ thấp chi phí sửa lỗi.
+ D Tấ t cả các phương án đều đúng.
+#99 02 q100-p2-082 
+Lý do khiến nhóm phát triển phần mềm nên tạo nguyên mẫu (prototype)?
+ A Tạo nguyên mẫu dùng làm bản kiểm thử cho phần mềm sau này.
+ B Tạo nguyên mẫu làm cơ sở cho việc viết đặc tả cho sản phẩm.
+ C Tạo nguyên mẫu giúp hạ thấp chi phí sửa lỗi.
+*D Tất cả các phương án đều đúng.
+#100 02 q100-p2-064 
+Lựa chọn nào sau đây là giải thích phù hợp nhất với mô hình thác nước “WaterFall Model”?
+ A Một sản phẩm thực nghiệm được sinh ra, và việc kiểm tra các đặc tả yêu cầu và ước lượng được thực hiện trong giai đoạn sớm.
+ B Ứng dụng được chia ra thành các đơn vị nhỏ. Sau đó từng đơn vị trong chúng được thiết kế và lập trình tuần tự cái nọ tiếp cái kia.
+ C Thời gian phát triển được rút ngắn bởi sự tham gia của người dùng, bằng việc phát triển với ít kĩ sư hơn và bằng việc dùng có hiệu quả các công cụ phát triển.
+*D Việc phát triển hệ thống sẽ được làm theo thứ tự các pha trong tiến trình phần mềm, không quay trở lại công việc ở pha trước của tiến trình.
+#101 02 exam20221-008 ?
+Mô hình Agile dựa trên các mô hình nào sau đây?
+ A Tuyến tính - Linear
+ B Incremental & Iterative
+ C Lặp - Iterative
+ D Tăng dần - Incremental
+#102 02 exam20221m-025 [HÌNH exam20221-mock-p015] ≈101 ?
+   - A=Tăng dần - Inc B=Tuyến tính - L C=Incremental &  D=Lặp - Iterativ
+#103 02 q100-p1-087 
+Mô hình mẫu thử tiến hóa (evolutionary prototype) thường thích được dùng
+ A Sự tin cậy cao hơn
+ B Không đòi hỏi làm việc nhiều với khách hàng
+ C Dễ dàng thực hiện nhanh
+*D Cho phép tái sử dụng nguyên mẫu đầu
+#104 02 maianh-p1-024 
+Mô hình nguyên mẫu (prototyping model) của phát triển phần mềm là
+ A Một cách tiếp cận hợp lý khi các yêu cầu được xác định rõ ràng
+*B Một cách tiếp cận hữu ích khi khách hàng không thể xác định các yêu cầu một cách rõ ràng
+ C Cách tiếp cận tốt nhất để sử dụng cho các dự án có nhóm phát triển lớn
+ D Một mô hình rủi ro hiếm khi tạo ra một sản phẩm có ý nghĩa
+#105 02 q100-p2-071 
+Mô hình phát triển dựa vào thành phần:
+ A Chỉ phù hợp cho thiết kế phần cứng máy tính
+ B Không thể hỗ trợ phát triển những thành phần sử dụng lại
+*C Dựa vào những kỹ thuật hỗ trợ đối tượng
+ D Không định chi phí hiệu quả bằng những độ đo phần mềm có thể định lượng
+#106 02 maianh-p1-017 
+Mô hình phát triển phần mềm gia tăng (incremental model) là
+ A Một cách tiếp cận hợp lý khi các yêu cầu được xác định rõ ràng
+*B Một cách tiếp cận tốt khi một sản phẩm cốt lõi hoạt động được yêu cầu nhanh chóng
+ C Cách tiếp cận tốt nhất để sử dụng cho các dự án có nhóm phát triển lớn
+ D Một mô hình tiến hóa không được sử dụng cho các sản phẩm thương mại
+#107 02 q100-p1-069 
+Mô hình phát triển phần mềm gia tăng là?
+ A Một mô hình cách mạng không nhưng không được dùng cho sản phẩm thương mại
+*B Một hướng tốt khi cần tạo nhanh một sản phẩm lõi với những yêu cầu cơ bản nhất của hệ thống được phát triển
+ C Một hướng tốt nhất dùng cho những dự án có những nhóm phát triển lớn
+ D Một hướng hợp lý khi yêu cầu được xác định rõ
+#108 02 lms-w01-02-047 [HÌNH lms-w01-02-32] 
+Mô hình phát triển phần mềm giả định rằng mọi thứ được thực hiện và diễn ra một cách hoàn hảo theo kế hoạch ở giai đoạn trước và không cần phải suy nghĩ về những vấn đề trong quá khứ có thể phát sinh trong giai đoạn tiếp theo.
+ A Mô hình xoắn ốc
+ B V-Model
+ C Mô hình lặp
+*D Mô hình thác nước
+#109 02 lms-w01-02-032 [HÌNH lms-w01-02-20] 
+Mô hình phát triển phần mềm nào dưới đây sẽ phù hợp cho một doanh nghiệp nhỏ khi phát triển sản phẩm phần mềm với thời hạn cụ thể?
+ A Tăng trưởng
+ B Xoắn ốc
+*C Thác nước
+ D RAD
+#110 02 q100-p1-013 
+Mô hình phát triển phần mềm xoắn ốc có đặc điểm là?
+*A Bao gồm việc đánh giá những rủi ro phần mềm trong mỗi vòng lặp
+ B Kết thúc với việc xuất xưởng sản phẩm phần mềm
+ C Nhiều hỗn độn hơn với mô hình gia tăng
+ D Tất cả các lựa chọn còn lại
+#111 02 exam20221m-008 [HÌNH exam20221-mock-p003] ?
+Mô hình phần mềm nào sau đây nên được lựa chọn nếu đội phát triển có ít kinh nghiệm về dự án tương tự?
+ A Spiral
+ B Prototype
+ C RAD
+ D Waterfall
+#112 02 q100-p1-021 
+Mô hình quy trình phần mềm nào dùng công cụ mạnh và thành phần tái sử dụng nhiều nhất?
+*A Mô hình RAD
+ B Mô hình thác nước
+ C Mô hình tăng dần
+ D Mô hình xoắn ốc
+#113 02 maianh-p1-026 
+Mô hình quy trình phần mềm tiến hóa kết hợp tính chất lặp đi lặp lại của nguyên mẫu với khía cạnh có kiểm soát và có hệ thống của mô hình thác nước là
+ A Mô hình tạo mẫu tiến hóa
+*B Mô hình xoắn ốc
+ C Mô hình gia tăng
+ D Mô hình Agile
+#114 02 maianh-p1-019 
+Mô hình vòng đời nào sau đây có thể được chọn nếu nhóm phát triển có ít kinh nghiệm hơn về các dự án tương tự?
+*A Xoắn ốc (Spiral)
+ B Thác nước (Waterfall)
+ C RAD
+ D Mô hình tăng cường lặp đi lặp lại (Iterative Enhancement Model)
+#115 02 q100-p1-002 
+Mô hình xoắn ốc WINWIN khác với mô hình xoắn ốc như thế nào?
+ A Nó xác định các nhiệm vụ cần thiết để đánh giá cả rủi ro quản lý và kỹ thuật
+ B Nó xác định các nhiệm vụ cần thiết để kiểm tra, cài đặt, xây dựng và cung cấp hỗ trợ người dùng
+*C Khi bắt đầu mỗi lần vượt qua vòng xoắn ốc, nó xác định một tập hợp các hoạt động liên quan đến đàm phán
+ D Nó xác định các nhiệm vụ cần thiết để xác định các mốc thời gian, tài nguyên và các thông tin liên quan đến dự án khác
+#116 02 q100-p1-067 
+Mô tả về quy trình xoắn ốc (spriral model): "Khi quá trình tiến hóa này bắt đầu, nhóm công nghệ phần mềm di chuyển xung quanh hình xoắn ốc theo chiều kim đồng hồ, bắt đầu từ trung tâm. Vòng đầu tiên xung quanh hình xoắn ốc có thể dẫn đến sự phát triển của đặc điểm kỹ thuật sản phẩm; các lần đi tiếp theo vòng xoắn ốc có thể được sử dụng để phát triển một nguyên mẫu và sau đó là các phiên bản phần mềm phức tạp hơn. Mỗi lần đi qua khu vực lập kế hoạch dẫn đến điều chỉnh kế hoạch dự án. Chi phí và lịch trình được điều chỉnh dựa trên phản hồi thu được từ đánh giá của khách hàng." Mô hình xoắn ốc quan tâm đến mấy chiều?
+ A 4
+ B 0
+*C 2
+ D 1
+#117 02 lms-w01-02-026 [HÌNH lms-w01-02-17] 
+Một dự án phần mềm có độ phức tạp cao, đòi hỏi độ tin cậy tuyệt đối cùng với khung thời gian phát triển rộng có thể sẽ được phát triển bằng cách sử dụng phương pháp nào?
+ A Theo cách tiếp cận kiểu mẫu thử (prototyping).
+ B Theo cách tiếp cận RAD (phát triển nhanh)
+*C Theo cách tiếp cận của Waterfall.
+ D Cách tiếp cận theo người dùng cuối (end-user approach)
+#118 02 lms-w01-02-034 [HÌNH lms-w01-02-22] 
+Một nguyên mẫu được phát triển để hỗ trợ việc xác định các yêu cầu và sau đó bị loại bỏ được gọi là:
+ A Nguyên mẫu tiến hóa.
+*B Nguyên mẫu vứt/loại bỏ.
+ C Nguyên mẫu tiến triển.
+ D Nguyên mẫu lý thuyết.
+#119 02 lms-w01-02-041 [HÌNH lms-w01-02-26] 
+Pha thứ 2 trong vòng đời phát triển phần mềm là gì ?
+ A Lập kế hoạch (planning).
+ B Phát triển (implemention.
+ C Triển khai (deployment).
+*D Phân tích (analysis).
+#120 02 lms-w01-02-022 [HÌNH lms-w01-02-14] 
+Pha thứ 3 trong vòng đời phát triển phần mềm là gì ?
+ A Triển khai (deployment).
+ B Kiểm thử và tích hợp (Testing and integration).
+ C Phát triển (implemention).
+*D Thiết kế (design).
+#121 02 lms-w01-02-042 [HÌNH lms-w01-02-26] ≈120 
+   D A=Triển khai (de B=Phát triển (im C=Thiết kế (desi D=Kiểm thử và tí
+#122 02 lms-w01-02-021 [HÌNH lms-w01-02-14] 
+Pha đầu tiên trong vòng đời phát triển phần mềm là gì ?
+ A Phát triển (implementation).
+ B Triển khai (deployment).
+*C Lập kế hoạch (planning).
+ D Phân tích (analysis).
+#123 02 q100-p2-018 
+Phát biểu nào phù hợp với mô hình phát triển phần mềm xoắn ốc?
+*A Bao gồm việc đánh giá những rủi ro phần mềm trong mỗi vòng lặp
+ B Nhiều hỗn độn hơn với mô hình gia tăng
+ C Kết thúc với việc xuất xưởng sản phẩm phần mềm
+ D Chỉ phù hợp cho thiết kế phần cứng máy tính
+#124 02 maianh-p1-018 
+Phát biểu nào sau đây ko liên quan đến việc áp dụng phương pháp phát triển phần mềm nhanh (agile methodology) trong quy trình phát triển phần mềm?
+*A Loại bỏ việc sử dụng lập kế hoạch và kiểm tra dự án
+ B Chỉ những thành phần chủ chốt, quan trọng của hệ thống được phát triển
+ C Quy trình cho phép nhóm sắp xếp các nhiệm vụ
+ D Sử dụng chiến lược phát triển sản phẩm theo mô hình tăng dần
+#125 02 lms-w01-02-035 [HÌNH lms-w01-02-22] 
+Phương pháp RAD nhằm mục đích:
+*A Giảm cả thời gian phát triển và chi phí phát triển.
+ B Dạy các lập trình viên cách làm việc hiệu quả hơn.
+ C Tất cả ý kiến trên đều sai.
+ D Sản xuất các sản phẩm phần mềm có quy mô lớn, phức tạp.
+#126 02 lms-w01-02-039 [HÌNH lms-w01-02-24] 
+Sẽ hữu ích khi tuyển dụng một lập trình viên sẽ trong giai đoạn nào?
+*A Thực hiện.
+ B Thiết kế.
+ C Lập kế hoạch
+ D Phân tích.
+#127 02 lms-w01-02-023 [HÌNH lms-w01-02-15] 
+Trong bài học SDLC viết tắt của từ gì ? Pha thứ 3 trong vòng đời phát triển phần mềm là gì ?
+ A System development life cycle.
+*B Software development life cycle.
+ C Software development litigation cycle.
+ D System development life conditions.
+#128 02 lms-w01-02-024 [HÌNH lms-w01-02-16] 
+Trong bước thiết kế phần mềm, chúng ta thường làm gì
+*A Lập kế hoạch giải pháp, giao diện phần mềm
+ B Viết mã chương trình
+ C Đảm bảo các yêu cầu về phần mềm được hiểu rõ
+ D Thực hiện các thay đổi khi tạo phần mềm
+#129 02 q100-p2-099 
+Trong các mô hình phát triển phần mềm sau, mô hình nào chính là mô hình thác nước:
+ A Mô hình RAD
+*B Mô hình tuần tự tuyến tính.
+ C Mô hình xoáy ốc.
+#130 02 q100-p2-065 
+Trong các mô hình sau, mô hình nào không phải là mô hình phát triển phần mềm
+ A Mô hình tuần tự tuyến tính.
+ B Mô hình bản mẫu
+ C Mô hình tương tranh
+*D Mô hình song song
+#131 02 lms-w01-02-033 [HÌNH lms-w01-02-21] 
+Tên gọi khác của bản phác thảo thô hoặc phiên bản khung của chương trình là gì?
+*A Mẫu thử (prototype)
+ B Phiên bản (Version)
+ C Nguyên mẫu (Archetype)
+ D Mô hình (model)
+#132 02 lms-w01-02-030 [HÌNH lms-w01-02-19] 
+Việc thiết kế các cấu trúc chứa dữ liệu thường diễn ra ở giai đoạn phát triển nào?
+ A Xác định vấn đề.
+ B Kiểm tra giải pháp.
+*C Lập kế hoạch giải pháp.
+ D Xây dựng giải pháp.
+#133 02 q100-p1-061 
+Vòng đời của một phần mềm có thể kéo dài trong bao lâu?
+ A Từ 3 đến 8 tháng
+*B Tuỳ vào độ phức tạp của dự án
+ C Mãi mãi
+ D Từ 1 đến 4 tuần
+#134 02 lms-w01-02-048 [HÌNH lms-w01-02-33] 
+Yêu cầu chức năng của phần mềm bao gồm những điều sau đây?
+ A Phân tích hệ thống, Người phát triển Front End, Người phát triển Back End, tài liệu
+ B Quản trị viên, Người dùng cụ thể
+*C Phần mềm vận hành, Thông số kỹ thuật của thiết bị, Trình duyệt sử dụng.
+ D Tên miền, Hosting, Lưu trữ
+#135 02 lms-w01-02-025 [HÌNH lms-w01-02-16] 
+Điều gì xảy ra trong giai đoạn phân tích?
+ A Đưa hệ thống mới vào công ty để sử dụng
+*B Nhìn vào hệ thống hiện có và tìm các vấn đề cần cải thiện
+ C Quyết định hệ thống mới hoạt động tốt như thế nào
+ D Tạo hệ thống mới và kiểm tra nó
+#136 02 q100-p1-007 
+Đâu là quy trình đúng của mô hình xoắn ốc (spiral)?
+ A Lập kế hoạch phát triển, Kỹ nghệ, Phân tích rủi ro, Xây dựng & Xuất xưởng, Đánh giá, Giao tiếp khách hàng
+ B Kỹ nghệ, Lập kế hoạch phát triển, Phân tích rủi ro, Đánh giá, Xây dựng & Xuất xưởng, Giao tiếp khách hàng
+ C Phân tích rủi ro, Giao tiếp khách hàng, Lập kế hoạch phát triển, Kỹ nghệ, Xây dựng & Xuất xưởng, Đánh giá
+*D Giao tiếp khách hàng, Lập kế hoạch phát triển, Phân tích rủi ro, Kỹ nghệ, Xây dựng & Xuất xưởng, Đánh giá
+#137 02 q100-p1-001 
+Đâu là ưu điểm của mô hình chữ V?
+ A Tất cả các lựa chọn khác đều sai
+ B Công việc đều có mức độ quan trọng như nhau
+ C Công việc liên quan chặt chẽ với nhau
+*D Công việc được kiểm tra ở mỗi giai đoạn
+#138 02 q100-p1-058 
+Đặc điểm chung của các mô hình phát triển phần mềm tiến hóa (evolutionary models)?
+ A Dễ dàng điều tiết những thay đổi yêu cầu sản phẩm
+*B Tất cả các lựa chọn còn lại
+ C Bản chất lặp
+ D Nói chung không tạo ra những sản phẩm bỏ đi
+#139 02 maianh-p1-025 
+Để tinh chỉnh các yêu cầu đối với phần mềm, mô hình nguyên mẫu sử dụng
+*A Nhận xét (feedback)
+ B Kế hoạch nhanh chóng (quick plan)
+ C Nguyên mẫu ném (throwaway prototype)
+ D Thiết kế nhanh (quick design)
+#140 02 maianh-p1-006 
+Định nghĩa nào mô tả đúng nhất về vòng đời của phần mềm?
+ A Một quá trình phân tích và thiết kế phần mềm
+*B Một giai đoạn bắt đầu từ ý tưởng ban đầu về sản phẩm phần mềm đến việc vận hành và bảo trì phần mềm và kết thúc nếu phần mềm không được hỗ trợ.
+ C Khoảng thời gian phần mềm được vận hành và bảo trì
+ D Khoảng thời gian phần mềm được phát triển
+#141 02 exam20211-013 [HÌNH exam20211-scan-p016] ?
+Định nghĩa về mô hình chế thử nhanh (rapid/throwable prototype).
+ A Mẫu chế thử đầu tiên được tạo ra cho khách hàng xem xét càng sớm càng tốt, sau đó các quyết định sẽ được đưa ra dựa trên phản hồi của khách hàng để tạo ra một giải pháp cuối cùng.
+ B Mẫu chế thử đầu tiên được tạo ra, xem xét, cải tiến dựa trên phản hồi của khách hàng và quá trình cứ vậy tiếp diễn.
+#142 02 lms-w01-02-037 [HÌNH lms-w01-02-23] 
+Đối với một hệ thống lớn, nhiều người dùng xử lý dữ liệu, nhìn chung mô hình phát triển phần mềm tốt nhất sẽ là:
+*A Truyền thống
+ B Agile

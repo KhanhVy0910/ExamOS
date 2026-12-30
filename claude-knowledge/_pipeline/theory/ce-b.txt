@@ -1,0 +1,308 @@
+@@ch 7 Hiệu năng của hệ thống truyền thông
+@@src ce-lec
+## 1. Các đại lượng (tr. 126–127)
+- $R_b$, $T_b=1/R_b$; ký hiệu mang $k$ bit thì $T=kT_b$, $R=1/T$.
+- Công suất $S=E_bR_b=E_sR$; công suất nhiễu $N=N_0B$.
+- Quan hệ: $SNR=\dfrac SN=\dfrac{E_b}{N_0}\cdot\dfrac{R_b}{B}=\dfrac{E_b}{N_0}\,\eta$.
+- **Hiệu suất phổ** $\eta=R_b/B$ [bit/s/Hz]: số bit mỗi giây trên một đơn vị băng thông.
+
+## 2. Tỉ lệ lỗi ký hiệu (SER) và lỗi bit (BER) (tr. 127–130)
+- Hai cách tính SER: lấy **phần bù** của xác suất nhận đúng (rơi trong vùng Voronoi), hoặc **cộng** xác suất rơi vào các vùng sai.
+- BER phụ thuộc cả gán nhãn: mỗi lỗi ký hiệu làm sai $d_H(v_j,v_i)$ trong $k$ bit.
+
+## 3. Hàm erfc (tr. 130–131)
+$\mathrm{erfc}(x)=\dfrac2{\sqrt\pi}\displaystyle\int_x^\infty e^{-t^2}dt$: giảm đơn điệu, $\mathrm{erfc}(0)=1$, tiến về 0 khi $x\to\infty$. Không có dạng đóng, phải tra bảng.
+
+## 4. Tín hiệu đối cực nhị phân (tr. 131–136)
+$\mathcal M=\{+A,-A\}$, biên quyết định tại 0:
+1. Phát $+A$ mà sai khi $A+n_1<0$, tức $n_1<-A$.
+2. $\Pr(n_1<-A)=\Pr(n_1>A)=\frac12\mathrm{erfc}\left(\frac A{\sqrt{N_0}}\right)$, vì phương sai nhiễu là $N_0/2$.
+3. Do $E_b=A^2$ và $k=1$: $\mathrm{Pr}_b=\mathrm{Pr}_s=\frac12\mathrm{erfc}\sqrt{E_b/N_0}$.
+
+Với $E_b/N_0$ khoảng 10–11 dB thì BER xuống dưới $10^{-6}$ (tr. 136).
+
+{fig:136|BER theo Eb/N0 của tín hiệu đối cực}
+@@tips
+- Đổi $E_b/N_0$ từ dB ra số lần trước khi đưa vào erfc.
+- Dạng tổng quát cho hai tín hiệu bất kỳ cách nhau $d$: $\frac12\mathrm{erfc}\left(\frac d{2\sqrt{N_0}}\right)$.
+- Một số sách dùng hàm $Q$: $Q(x)=\frac12\mathrm{erfc}(x/\sqrt2)$.
+@@terms
+Hiệu suất sử dụng phổ (spectral efficiency) :: Số bit truyền mỗi giây trên một Hz băng thông, η = R_b/B :: 127
+Tỉ lệ lỗi ký hiệu (SER) :: Xác suất bên thu quyết định sai ký hiệu :: 127-129
+Tỉ lệ lỗi bit (BER) :: Tỉ lệ bit sai trung bình, phụ thuộc cả SER lẫn cách gán nhãn :: 129-130
+Hàm erfc :: Hàm lỗi bù, dùng để tính xác suất của biến Gauss vượt một ngưỡng :: 130
+Tín hiệu đối cực (antipodal) :: Chùm hai tín hiệu đối xứng qua gốc, s1 = −s2 :: 131,135
+@@formulas
+Quan hệ SNR và Eb/N0 :: \frac SN=\frac{E_b}{N_0}\cdot\frac{R_b}{B}=\frac{E_b}{N_0}\eta :: Nhiễu trắng trong băng thông B :: η: hiệu suất phổ; E_b: năng lượng bit :: 126-127
+Hiệu suất phổ :: \eta=\frac{R_b}{B} :: Mọi hệ thống truyền số :: R_b: tốc độ bit; B: băng thông :: 127
+Xác suất Gauss vượt ngưỡng :: \Pr(n>x)=\frac12\mathrm{erfc}\left(\frac{x-\mu}{\sqrt2\,\sigma}\right) :: n ~ N(μ, σ²); với AWGN: μ = 0, σ² = N0/2 thì bằng ½erfc(x/√N0) :: μ: kỳ vọng; σ²: phương sai :: 130-131
+Lỗi theo khoảng cách hai tín hiệu :: \Pr{}_s(e)=\frac12\mathrm{erfc}\left(\frac{d}{2\sqrt{N_0}}\right) :: Hai tín hiệu đồng xác suất, AWGN, quyết định ML :: d: khoảng cách Euclid giữa hai tín hiệu :: 134
+BER tín hiệu đối cực :: \Pr{}_b(e)=\frac12\mathrm{erfc}\sqrt{\frac{E_b}{N_0}} :: Hai tín hiệu ±√Eb đồng xác suất, AWGN, ML :: E_b: năng lượng bit; N_0: mật độ phổ nhiễu :: 134-135
+BER trung bình theo gán nhãn :: \Pr{}_b(e)=\frac1m\sum_{i=1}^{m}\sum_{j\ne i}\frac{d_H(v_j,v_i)}{k}\Pr(\rho\in V(s_j)|s_T=s_i) :: Các ký hiệu đồng xác suất :: d_H: khoảng cách Hamming; k: số bit mỗi ký hiệu :: 129-130
+@@cards
+erfc(0) bằng bao nhiêu, erfc tăng hay giảm? :: erfc(0) = 1, giảm đơn điệu về 0. :: 130
+Hai cách tính SER? :: Phần bù của xác suất rơi đúng vùng Voronoi, hoặc tổng xác suất rơi vào các vùng sai. :: 128-129
+Vì sao BER ≤ SER? :: Một ký hiệu sai làm sai ít nhất 1 và nhiều nhất k trong k bit, nên SER/k ≤ BER ≤ SER. :: 129-130
+Tăng Eb/N0 thì BER thay đổi thế nào? :: Giảm rất nhanh, theo dạng hàm mũ. :: 135-136
+@@ch 8 Mật độ phổ công suất của tín hiệu
+@@src ce-lec
+## 1. So sánh các chùm tín hiệu (tr. 142–145)
+| | Đối cực | Trực giao |
+|---|---|---|
+| Biểu diễn | $\pm\sqrt{E_b}$ | $(\sqrt{E_b},0),(0,\sqrt{E_b})$ |
+| Khoảng cách | $2\sqrt{E_b}$ | $\sqrt{2E_b}$ |
+| BER | $\frac12\mathrm{erfc}\sqrt{E_b/N_0}$ | $\frac12\mathrm{erfc}\sqrt{E_b/2N_0}$ |
+
+Cùng BER, đối cực cần công suất bằng **một nửa**, tức lợi 3 dB (tr. 144).
+
+## 2. Xác suất lỗi tiệm cận (tr. 145–147)
+Khi $E_b/N_0\to\infty$, lỗi gần như chỉ rơi sang tín hiệu láng giềng gần nhất:
+- $d_{min}$: khoảng cách nhỏ nhất; $A_{min}$: số láng giềng ở khoảng cách đó; $w_{min}$: tổng khoảng cách Hamming tới các láng giềng đó.
+- Ví dụ 4-PSK với $s_i=(\pm a,\pm a)$: $d_{min}=2a$, $A_{min}=2$, $w_{min}=2$ (gán nhãn Gray).
+
+## 3. Gán nhãn Gray (tr. 147–148)
+Hai tín hiệu kề nhau chỉ khác **một bit**, khi đó $w_{min}=A_{min}$ và BER nhỏ nhất ở miền tiệm cận.
+
+{fig:146|Gán nhãn Gray cho 4-PSK}
+
+## 4. Mật độ phổ công suất (tr. 148–153)
+- $G_s(f)$ là biến đổi Fourier của hàm tự tương quan $R_s(\tau)$.
+- Với $s(t)=\sum a[n]p(t-nT)$, các $a[n]$ độc lập và kỳ vọng 0: $G_s(f)=\sigma_a^2\dfrac{|P(f)|^2}{T}$.
+- Xung chữ nhật biên độ $\pm A$: $G_s(f)=A^2T\,\mathrm{sinc}^2(fT)$. Phổ bằng 0 tại bội của $1/T$; búp chính rộng $2/T$, búp phụ rộng $1/T$ (tr. 153).
+
+{fig:153|Phổ của xung đối cực}
+
+## 5. Hệ LTI và phổ thông dải (tr. 153–156)
+- Qua hệ có đáp ứng $H(f)$: $R(f)=H(f)S(f)$, nên $G_r(f)=|H(f)|^2G_s(f)$.
+- Nhân với $\cos(2\pi f_0t)$ dịch phổ về quanh $\pm f_0$ và chia 4: $G_{s'}(f)=\frac14[G_s(f-f_0)+G_s(f+f_0)]$.
+@@tips
+- $A_{min}$ đếm láng giềng, $w_{min}$ cộng số bit khác nhau; gán nhãn Gray thì hai số này bằng nhau.
+- 3 dB là 2 lần công suất; khoảng cách truyền tăng $\sqrt2$ lần trong không gian tự do.
+- Kỳ vọng $\mu_a\ne0$ (mã đơn cực) sinh thêm xung Dirac trong phổ.
+@@terms
+Tín hiệu trực giao :: Hai tín hiệu có tích phân của tích bằng 0 trên một chu kỳ :: 143
+Khoảng cách tối thiểu d_min :: Khoảng cách Euclid nhỏ nhất giữa hai tín hiệu trong chùm :: 145
+A_min :: Số tín hiệu láng giềng nằm ở khoảng cách d_min :: 145
+w_min :: Tổng khoảng cách Hamming từ nhãn đang xét tới nhãn các láng giềng ở khoảng cách d_min :: 145
+Gán nhãn Gray :: Cách gán nhãn để hai tín hiệu kề nhau khác đúng một bit :: 147
+Mật độ phổ công suất (PSD) :: Phân bố công suất trung bình của tín hiệu theo tần số :: 148
+Hệ LTI :: Hệ tuyến tính bất biến theo thời gian, đặc trưng bởi đáp ứng tần số H(f) :: 153-154
+@@formulas
+BER tín hiệu trực giao :: \Pr{}_b(e)=\frac12\mathrm{erfc}\sqrt{\frac{E_b}{2N_0}} :: Hai tín hiệu trực giao cùng năng lượng, AWGN, ML :: E_b: năng lượng bit :: 143
+SER tiệm cận :: \Pr{}_s(e)\approx\frac12A_{min}\mathrm{erfc}\sqrt{\frac{d_{min}^2}{4N_0}} :: SNR cao :: A_min: số láng giềng gần nhất; d_min: khoảng cách nhỏ nhất :: 145
+BER tiệm cận :: \Pr{}_b(e)\approx\frac12\frac{w_{min}}{k}\mathrm{erfc}\sqrt{\frac{d_{min}^2}{4N_0}} :: SNR cao :: w_min: tổng khoảng cách Hamming; k = log2 m :: 145
+PSD từ tự tương quan :: G_s(f)=\int_{-\infty}^{\infty}R_s(\tau)e^{-j2\pi f\tau}d\tau :: Quá trình dừng :: R_s(τ) = E{s(t)s(t+τ)} :: 148
+PSD của tín hiệu điều chế tuyến tính :: G_s(f)=\sigma_a^2\frac{|P(f)|^2}{T} :: a[n] độc lập, kỳ vọng 0, phương sai σ_a² :: P(f): phổ của xung p(t); T: chu kỳ ký hiệu :: 152
+PSD xung đối cực chữ nhật :: G_s(f)=A^2T\left(\frac{\sin\pi fT}{\pi fT}\right)^2 :: Biên độ ±A đồng xác suất, xung chữ nhật dài T :: A: biên độ :: 153
+PSD khi nhân sóng mang :: G_{s'}(f)=\frac14\left[G_s(f-f_0)+G_s(f+f_0)\right] :: s'(t) = s(t)cos(2πf0t), f0 lớn hơn băng thông :: f_0: tần số sóng mang :: 156
+PSD qua hệ LTI :: G_r(f)=|H(f)|^2G_s(f) :: Hệ tuyến tính bất biến theo thời gian :: H(f): đáp ứng tần số :: 154
+@@cards
+Đối cực hơn trực giao bao nhiêu dB, vì sao? :: 3 dB. Cùng E_b, bình phương khoảng cách của đối cực (4E_b) gấp đôi trực giao (2E_b). :: 143-144
+Điều kiện để A_min = w_min? :: Gán nhãn Gray: mọi láng giềng gần nhất chỉ khác 1 bit. :: 147
+Búp chính của A²T sinc²(fT) rộng bao nhiêu? :: 2/T, từ −1/T đến 1/T. :: 153
+SER và BER của 4-PSK gán nhãn Gray quan hệ thế nào khi SNR cao? :: SER ≈ 2·BER. :: 147
+@@ch 9 Nhiễu liên ký hiệu
+@@src ce-lec
+## 1. Vì sao có ISI (tr. 164–166)
+Phổ của xung chữ nhật kéo dài vô hạn, mà kênh giới hạn băng thông. Cắt phổ làm xung **trải rộng** trong miền thời gian, chồng lên các ký hiệu kế cận.
+
+## 2. Biểu diễn ISI (tr. 168–170)
+Gọi $x(t)=p(t)\otimes q(t)$ là đáp ứng tổng hợp của bộ lọc phát và thu, mẫu nhận được:
+$$\rho[n]=x[0]a[n]+\sum_{i>0}x[i]a[n-i]+\sum_{i<0}x[i]a[n-i]$$
+Phần đầu là ký hiệu mong muốn, hai tổng còn lại là ISI từ các ký hiệu trước và sau.
+
+{fig:170|Nhiễu liên ký hiệu}
+
+## 3. Xung hữu hạn (tr. 170–172)
+Nếu xung chỉ nằm trong $[0,T]$ và dùng bộ lọc phối hợp thì $x(T)=1$, $x(T+iT)=0$ với $i\ne0$: **tự động không có ISI**.
+
+## 4. Tiêu chuẩn Nyquist (tr. 173–177)
+- Miền thời gian: $x(iT)=1$ khi $i=0$, bằng 0 khi $i\ne0$.
+- Miền tần số: $\sum_nX(f-n/T)=T$ (tổng các bản sao phổ phẳng).
+
+| Trường hợp | Kết quả |
+|---|---|
+| $f_{max}<\frac1{2T}$ | có khoảng trống, **không thể** triệt ISI |
+| $f_{max}=\frac1{2T}$ | chỉ có một nghiệm: bộ lọc thông thấp lý tưởng, $x(t)=\mathrm{sinc}(t/T)$ |
+| $f_{max}>\frac1{2T}$ | có nhiều nghiệm, ví dụ bộ lọc cốt nâng |
+
+Vậy băng thông tối thiểu để không có ISI là $\frac1{2T}=\frac R2$ (băng cơ sở).
+
+## 5. Bộ lọc cốt nâng (RC) và căn cốt nâng (RRC) (tr. 178–181)
+- Hệ số cuốn $0\le\alpha\le1$: $\alpha=0$ là thông thấp lý tưởng; $\alpha$ tăng thì băng thông rộng hơn nhưng đuôi xung tắt nhanh hơn, dễ đồng bộ.
+- Băng thông $B=\frac{1+\alpha}{2T}$.
+- Chia đều cho hai đầu: $P(f)=Q(f)=\sqrt{X(f)}$. Mỗi đầu dùng RRC, ghép lại thành RC. **Một mình RRC không thỏa** tiêu chuẩn Nyquist.
+
+{fig:179|Phổ cốt nâng với các hệ số cuốn}
+@@tips
+- Kiểm tra Nyquist miền tần số: vẽ phổ, dịch từng đoạn $1/T$, cộng lại xem có phẳng không.
+- $f_{max}\ge\frac1{2T}$ chỉ là điều kiện **cần**, chưa đủ.
+- Băng thông thông dải gấp đôi băng cơ sở: $R(1+\alpha)$ so với $\frac R2(1+\alpha)$.
+@@terms
+Nhiễu liên ký hiệu (ISI) :: Ký hiệu nhận được bị ảnh hưởng bởi các ký hiệu trước và sau nó :: 166-170
+Tiêu chuẩn Nyquist (không ISI) :: Điều kiện để đáp ứng tổng hợp bằng 0 tại mọi thời điểm lấy mẫu khác 0 :: 173
+Bộ lọc thông thấp lý tưởng :: Bộ lọc phổ chữ nhật, băng thông 1/(2T), không ISI nhưng không thực hiện được chính xác :: 176-178
+Bộ lọc cốt nâng (raised cosine) :: Bộ lọc thỏa Nyquist, có vùng chuyển tiếp mượt điều khiển bởi α :: 178
+Hệ số cuốn (roll-off) :: Tham số α từ 0 đến 1, quyết định phần băng thông vượt quá mức Nyquist :: 178-179
+Bộ lọc căn cốt nâng (RRC) :: Bộ lọc có phổ là căn bậc hai của RC, đặt ở cả phát và thu :: 181
+@@formulas
+Đáp ứng tổng hợp :: x(t)=p(t)\otimes q(t) :: Kênh lý tưởng H(f) = 1 :: p: bộ lọc phát; q: bộ lọc thu; ⊗: tích chập :: 168-169
+Mẫu nhận có ISI :: \rho[n]=x[0]a[n]+\sum_{i\ne0}x[i]a[n-i] :: Không xét nhiễu :: x[i] = x(t0 + iT) :: 169
+Nyquist miền thời gian :: x(t_0+iT)=\begin{cases}1&i=0\\0&i\ne0\end{cases} :: Không có ISI :: T: chu kỳ ký hiệu; t_0: thời điểm lấy mẫu đầu :: 173
+Nyquist miền tần số :: \sum_{n=-\infty}^{\infty}X\left(f-\frac nT\right)=T :: Tương đương điều kiện miền thời gian :: X(f): phổ của x(t) :: 173
+Xung cốt nâng :: x(t)=\frac{\sin(\pi t/T)}{\pi t/T}\cdot\frac{\cos(\alpha\pi t/T)}{1-(2\alpha t/T)^2} :: 0 ≤ α ≤ 1 :: α: hệ số cuốn :: 178
+Băng thông băng cơ sở với RC/RRC :: B=\frac{1+\alpha}{2T}=\frac R2(1+\alpha) :: Tín hiệu băng cơ sở; α = 0 cho băng thông Nyquist tối thiểu :: R: tốc độ ký hiệu :: 181 :: R = 1 Msymbol/s, α = 0,5 cho B = 0,75 MHz
+@@cards
+Băng thông tối thiểu (băng cơ sở) để truyền R ký hiệu/s không ISI? :: R/2 = 1/(2T). :: 175-176
+α tăng thì được gì, mất gì? :: Được đuôi xung tắt nhanh, dễ đồng bộ; mất hiệu suất phổ vì băng thông tăng (1+α) lần. :: 178-179
+Vì sao dùng RRC ở hai đầu thay vì RC ở một đầu? :: RRC × RRC = RC nên vẫn thỏa Nyquist, đồng thời bộ lọc thu phối hợp với bộ lọc phát. :: 180-181
+Xung hữu hạn trong [0,T] kèm bộ lọc phối hợp có ISI không? :: Không (kênh lý tưởng). :: 170-172
+Có triệt được ISI khi f_max < 1/(2T) không? :: Không, tổng các bản sao phổ luôn có khoảng trống. :: 175
+@@ch 10 Điều chế biên độ xung
+@@src ce-lec
+## 1. 2-PAM (tr. 189–198)
+- Băng cơ sở, một chiều, $s(t)=\sum a[n]p(t-nT)$ với $a[n]\in\{-\alpha,+\alpha\}$, $T=T_b$.
+- $BER=\frac12\mathrm{erfc}\sqrt{E_b/N_0}$.
+- Hiệu suất phổ lý tưởng 2 bit/s/Hz; với RRC là $\frac2{1+\alpha}$.
+
+**Các định nghĩa băng thông** với xung chữ nhật (tr. 190–193):
+
+| Định nghĩa | $B$ |
+|---|---|
+| Toàn bộ phổ | $\infty$ |
+| Nửa công suất (−3 dB) | $\approx0{,}44/T_b$ |
+| Nhiễu tương đương | $0{,}5/T_b$ |
+| Null-to-null | $1/T_b$ |
+| 99% năng lượng | $\approx10{,}29/T_b$ |
+
+## 2. Biểu đồ mắt (tr. 195–198)
+- Mắt **mở** rộng: SNR cao, ít ISI, BER thấp. Mắt **khép**: ngược lại.
+- Độ mở **dọc** cho biết sức chống nhiễu, độ mở **ngang** cho biết sức chịu sai lệch thời điểm lấy mẫu.
+- $\alpha$ lớn hơn làm mắt mở ngang tốt hơn.
+
+{fig:197|Biểu đồ mắt 2-PAM}
+
+## 3. Mã đường truyền (tr. 199–207)
+| Mã | Đặc điểm | Phổ |
+|---|---|---|
+| Lưỡng cực NRZ | $\pm A$ suốt chu kỳ | $A^2T\,\mathrm{sinc}^2(fT)$ |
+| Lưỡng cực RZ | $\pm A$ nửa chu kỳ rồi về 0 | rộng gấp đôi NRZ |
+| Manchester | đổi mức giữa chu kỳ bit | bằng 0 tại $f=0$, cực đại ở $f\approx0{,}74/T$ |
+| Đơn cực NRZ | $+A$ và $0$ | có thêm xung Dirac tại $f=0$ |
+| Đơn cực RZ | $+A$ nửa chu kỳ và $0$ | Dirac tại 0 và tại bội **lẻ** của $1/T$ |
+
+## 4. m-PAM (tr. 208–214)
+- $m$ mức $\pm\alpha,\pm3\alpha,\dots,\pm(m-1)\alpha$, gán nhãn Gray.
+- $\eta_{id}=2k$; với RRC $\eta=\frac{2k}{1+\alpha}$.
+- $m$ tăng thì các mức sát nhau, BER tăng. 4-PAM kém 2-PAM khoảng 4 dB (tr. 214).
+
+{fig:215|BER của m-PAM}
+
+## 5. Đánh đổi và điều chế tuyến tính (tr. 215–218)
+- Ví dụ $B=4$ kHz: 2-PAM cho 8 kbps, 256-PAM cho 64 kbps, nhưng 256-PAM cần $E_b/N_0$ lớn hơn khoảng 34 dB ở BER $10^{-10}$ (tr. 215–216).
+- Nhân sóng mang dịch phổ lên $f_0$: m-PAM thành **m-ASK**, băng thông gấp đôi nên $\eta_{id}=k$.
+@@tips
+- $\alpha$ có hai nghĩa trong chương này: biên độ tín hiệu và hệ số cuốn. Đọc ngữ cảnh.
+- Tính băng thông: $R=R_b/k$ trước, rồi băng cơ sở $B=\frac R2(1+\alpha)$, thông dải $B=R(1+\alpha)$.
+- Với m-PAM: $E_s=\frac{m^2-1}3\alpha^2$ (các mức cách nhau $2\alpha$).
+@@terms
+2-PAM :: Điều chế biên độ xung hai mức đối xứng qua gốc :: 188-189
+Băng thông −3 dB :: Dải tần tới mức công suất còn một nửa giá trị cực đại :: 190-191
+Biểu đồ mắt (eye diagram) :: Hình chồng các đoạn tín hiệu sau bộ lọc thu, dùng đánh giá nhiễu, ISI và đồng bộ :: 195-196
+Mã Manchester :: Mã đổi mức điện áp giữa mỗi chu kỳ bit, không có thành phần một chiều :: 202-204
+Mã đơn cực (unipolar) :: Mã dùng một mức điện áp và mức 0 :: 204-207
+m-PAM :: Điều chế biên độ xung m mức, mỗi ký hiệu mang log2 m bit :: 208
+Điều chế tuyến tính :: Nhân tín hiệu băng cơ sở với sóng mang để dịch phổ lên quanh f0 :: 216-217
+m-ASK :: Điều chế có được khi áp dụng điều chế tuyến tính cho m-PAM :: 217-218
+@@formulas
+Hiệu suất phổ m-PAM :: \eta=\frac{2k}{1+\alpha} :: Băng cơ sở, bộ lọc RRC; α = 0 cho 2k :: k = log2 m; α: hệ số cuốn :: 211 :: 4-PAM, α = 0,5 cho η ≈ 2,67 bit/s/Hz
+Hiệu suất phổ m-ASK :: \eta=\frac{k}{1+\alpha} :: Thông dải, bộ lọc RRC; α = 0 cho k :: k = log2 m :: 218
+BER tiệm cận m-PAM :: \Pr{}_b(e)\approx\frac{m-1}{mk}\mathrm{erfc}\sqrt{\frac{3k}{m^2-1}\frac{E_b}{N_0}} :: Gán nhãn Gray, SNR cao, AWGN :: m: số mức; k = log2 m :: 214 :: 4-PAM: (3/8)erfc√(0,4·Eb/N0)
+Phổ mã lưỡng cực NRZ :: G_s(f)=A^2T\,\mathrm{sinc}^2(fT) :: Bit độc lập, đồng xác suất :: A: biên độ; T: chu kỳ bit :: 199
+Phổ mã Manchester :: G_s(f)=A^2T\frac{\sin^4(\pi fT/2)}{(\pi fT/2)^2} :: Bit độc lập, đồng xác suất, biên độ ±A :: T: chu kỳ bit :: 203
+Phổ mã đơn cực NRZ :: G_s(f)=\frac{A^2}4T\,\mathrm{sinc}^2(fT)+\frac{A^2}4\delta(f) :: a[n] ∈ {A, 0} đồng xác suất :: δ(f): thành phần một chiều :: 205-206
+Băng thông với RRC :: B_{cs}=\frac{R_b}{2k}(1+\alpha),\quad B_{td}=\frac{R_b}{k}(1+\alpha) :: cs: băng cơ sở (m-PAM); td: thông dải (m-ASK, m-PSK) :: R_b: tốc độ bit :: 211,218
+@@cards
+Mắt mở theo chiều dọc và chiều ngang nói lên điều gì? :: Dọc: sức chống nhiễu (SNR). Ngang: sức chịu lệch thời điểm lấy mẫu. :: 196
+Vì sao Manchester không có thành phần một chiều? :: Mỗi bit có nửa chu kỳ dương và nửa âm nên trung bình bằng 0, phổ bằng 0 tại f = 0. :: 202-204
+4-PAM kém 2-PAM bao nhiêu dB? :: Khoảng 4 dB, từ 10log(5/2). :: 214
+Hiệu suất phổ lý tưởng của m-PAM và m-ASK? :: 2k và k bit/s/Hz. :: 211,218
+Với kênh SNR thấp nên chọn m lớn hay nhỏ? :: Nhỏ, vì khoảng cách giữa các mức lớn hơn nên BER thấp hơn. :: 215-216
+@@ch 11 Điều chế khóa dịch pha
+@@src ce-lec
+## 1. 2-PSK (tr. 226–235)
+- $s_{1,2}(t)=\alpha p(t)\cos(2\pi f_0t)$ và $\alpha p(t)\cos(2\pi f_0t-\pi)$: hai pha lệch $\pi$, tương đương 2-ASK đối cực (tr. 226, 235).
+- Một chiều, $k=1$; $\eta_{id}=1$, với RRC $\eta=\frac1{1+\alpha}$; $BER=\frac12\mathrm{erfc}\sqrt{E_b/N_0}$.
+- Bên thu: nhân $\cos(2\pi f_0t)$ → bộ lọc phối hợp (loại thành phần $2f_0$) → lấy mẫu → quyết định theo dấu. Cần **đồng bộ sóng mang và đồng bộ ký hiệu** (tr. 232–234).
+
+## 2. Điều chế cầu phương (tr. 235–240)
+$s(t)=i(t)\cos(2\pi f_0t)+q(t)\sin(2\pi f_0t)$; $\cos$ và $\sin$ trực giao nên truyền được **hai luồng độc lập** trên cùng dải tần.
+- Đường bao phức $\tilde s(t)=i(t)-jq(t)$ và $s(t)=\mathrm{Re}\{\tilde s(t)e^{j2\pi f_0t}\}$ (tr. 238–239).
+
+## 3. 4-PSK (tr. 240–252)
+- Bốn điểm trên đường tròn cách nhau $\pi/2$, $k=2$, gán nhãn Gray $00,01,11,10$.
+- Tương đương **hai 2-PSK song song** trên kênh I và Q.
+- $BER$ **bằng** 2-PSK, trong khi hiệu suất phổ gấp đôi ($\eta_{id}=2$).
+- $SER=1-(1-BER)^2$, nên $1\le SER/BER\le2$.
+
+{fig:247|Chòm sao 4-PSK và hai thành phần I, Q}
+
+## 4. m-PSK (tr. 252–260)
+- $m$ pha cách đều $2\pi/m$, mọi ký hiệu cùng năng lượng.
+- $\eta_{id}=k$, với RRC $\eta=\frac k{1+\alpha}$, băng thông $B=R(1+\alpha)$.
+- $m$ tăng: các điểm sát nhau, BER tăng (trừ $m=2$ và $m=4$ có BER như nhau).
+
+{fig:259|BER của m-PSK}
+@@tips
+- 2-PSK và 4-PSK cùng BER theo $E_b/N_0$, nhưng SER thì khác.
+- Khoảng cách kề nhau của m-PSK là $2\sqrt{E_s}\sin(\pi/m)$: từ đó suy ra công thức BER.
+- Thông dải: nhớ $B=R(1+\alpha)$, không có hệ số 1/2.
+@@terms
+2-PSK (BPSK) :: Khóa dịch pha hai mức, hai tín hiệu lệch pha π :: 226
+Đồng bộ sóng mang :: Khôi phục đúng tần số và pha của sóng mang ở bên thu :: 232
+Điều chế cầu phương :: Truyền hai thành phần I và Q trên hai sóng mang trực giao cos và sin :: 235-238
+Thành phần I / Q :: Thành phần cùng pha (nhân cos) và vuông pha (nhân sin) :: 238
+Đường bao phức (complex envelope) :: Biểu diễn băng cơ sở i(t) − jq(t) của tín hiệu thông dải :: 238
+4-PSK (QPSK) :: Khóa dịch pha bốn mức, mỗi ký hiệu mang 2 bit :: 240-242
+Chòm sao điều chế :: Hình biểu diễn các tín hiệu dưới dạng điểm trong mặt phẳng I–Q :: 242
+@@formulas
+Tín hiệu m-PSK :: s_i(t)=A\,p(t)\cos(2\pi f_0t-\varphi_i),\quad\varphi_i=\Phi+(i-1)\frac{2\pi}m :: i = 1,…,m; các tín hiệu cùng năng lượng :: Φ: pha ban đầu :: 241,252
+Tín hiệu cầu phương :: s(t)=i(t)\cos(2\pi f_0t)+q(t)\sin(2\pi f_0t)=\mathrm{Re}\{[i(t)-jq(t)]e^{j2\pi f_0t}\} :: Quy ước dấu theo giáo trình :: i: cùng pha; q: vuông pha :: 238-239
+BER 2-PSK và 4-PSK :: \Pr{}_b(e)=\frac12\mathrm{erfc}\sqrt{\frac{E_b}{N_0}} :: AWGN, ML; 4-PSK gán nhãn Gray :: E_b: năng lượng bit :: 235,250
+SER 4-PSK :: \Pr{}_s(e)=1-\left(1-\frac12\mathrm{erfc}\sqrt{\frac{E_b}{N_0}}\right)^2 :: AWGN, ML, hai nhánh độc lập :: E_b: năng lượng bit :: 250
+BER tiệm cận m-PSK :: \Pr{}_b(e)\approx\frac1k\mathrm{erfc}\sqrt{k\frac{E_b}{N_0}\sin^2\frac\pi m} :: m ≥ 4, gán nhãn Gray, SNR cao :: k = log2 m :: 259 :: 8-PSK: (1/3)erfc√(0,439·Eb/N0); 16-PSK: (1/4)erfc√(0,152·Eb/N0)
+Hiệu suất phổ m-PSK :: \eta=\frac{k}{1+\alpha},\quad B=\frac{R_b}k(1+\alpha) :: Thông dải, bộ lọc RRC :: α: hệ số cuốn :: 229,244,255-256 :: R_b = 10 Mbps, 4-PSK, α = 0,25 cho B = 6,25 MHz
+@@cards
+Vì sao 4-PSK có BER bằng 2-PSK? :: Mỗi nhánh I, Q là một 2-PSK độc lập với cùng năng lượng bit. :: 250
+4-PSK hơn 2-PSK ở điểm nào khi cùng BER? :: Hiệu suất phổ gấp đôi, 2 so với 1 bit/s/Hz. :: 228,244
+2-PSK và 2-ASK (đối cực) khác nhau không? :: Không, là hai tên của cùng một điều chế. :: 226,235
+Vai trò của bộ lọc sau phép nhân cos ở bên thu 2-PSK? :: Bỏ thành phần quanh 2f0, giữ tín hiệu băng cơ sở và cực đại SNR. :: 234
+Bên thu PSK cần những loại đồng bộ nào? :: Đồng bộ sóng mang (tần số, pha) và đồng bộ ký hiệu (thời điểm lấy mẫu). :: 232-233
+@@ch 12 Thực hành mô phỏng
+@@src ce-lec
+## 1. Mô phỏng nhiễu Gauss (tr. 266–269)
+- Sinh $N$ mẫu, ước lượng $\mu=\frac1N\sum X_i$ và $\sigma^2=\frac1N\sum(X_i-\mu)^2$.
+- So sánh hàm mật độ thực nghiệm với lý thuyết: $N$ càng lớn càng khớp.
+- Tự tương quan của nhiễu trắng gần như xung tại 0, phổ công suất phẳng.
+
+## 2. Hệ thống 2-ASK (tr. 269–273)
+Chuỗi thực hiện: sinh bit → gán nhãn → nhân sóng mang → cộng nhiễu → bộ lọc phối hợp/tương quan → quyết định → đếm lỗi để tính BER.
+
+## 3. Hệ thống m-PSK (tr. 273–280)
+- QPSK: `M = 4`, `k = log2(M)`, chu kỳ ký hiệu `Ts = k*Tb`, gán nhãn Gray cho bốn pha.
+- Giải điều chế: tính tương quan với từng sóng mang tham chiếu, chọn pha có tương quan **lớn nhất**.
+- Thang nhiễu: $E_b/N_0$ (dB) đổi sang số lần, $N_0=E_b/(E_b/N_0)$, nhiễu có phương sai $N_0/2$.
+
+{fig:280|BER mô phỏng của QPSK}
+
+## 4. Biểu đồ mắt (tr. 280–284)
+Tạo QPSK ngẫu nhiên, lọc cốt nâng với $\alpha=0{,}5$ và $\alpha=1$, cắt thành đoạn hai chu kỳ rồi vẽ chồng. $\alpha$ lớn hơn cho mắt mở rộng hơn.
+@@tips
+- Muốn đo BER cỡ $10^{-5}$ cần ít nhất khoảng $10^7$ bit để có đủ lỗi mà thống kê.
+@@terms
+Mô phỏng Monte Carlo (đếm lỗi) :: Truyền nhiều bit ngẫu nhiên qua mô hình kênh rồi lấy tỉ lệ bit sai làm ước lượng BER :: 270,278
+@@formulas
+Ước lượng kỳ vọng và phương sai :: \hat\mu=\frac1N\sum_{i=1}^NX_i,\quad\hat\sigma^2=\frac1N\sum_{i=1}^N(X_i-\hat\mu)^2 :: Các mẫu độc lập cùng phân phối; N lớn :: N: số mẫu :: 267
+@@cards
+Trong mô phỏng AWGN, đặt phương sai nhiễu bằng bao nhiêu? :: N0/2 mỗi chiều, với N0 = Eb/(Eb/N0 theo số lần). :: 278
+Mô phỏng QPSK quyết định ký hiệu thế nào? :: Tính tương quan với từng sóng mang tham chiếu, chọn pha có tương quan lớn nhất. :: 277

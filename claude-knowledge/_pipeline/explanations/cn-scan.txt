@@ -1,0 +1,534 @@
+@q cn-exam-final-scan:03
+ref=cn-lec-ch04:4-9;cn-lec-ch04:11
+why=IP chuyển tiếp gói qua các mạng, quy định khuôn dạng gói tin chung và dùng một không gian địa chỉ chung.
+B=Tìm đường là việc của giao thức định tuyến.
+@q cn-exam-final-scan:04
+ref=cn-lec-ch03:15-20
+why=Đa thức sinh bậc 16 nên CRC dài 16 bit. Hiệu suất k/(k + 16) >= 0,75 khi k >= 48 bit.
+A=k = 17 chỉ đạt khoảng 52%.
+B=Dữ liệu ngắn hơn 16 bit có hiệu suất dưới 50%.
+C=k = 33 chỉ đạt khoảng 67%.
+D=Dữ liệu ngắn hơn 32 bit có hiệu suất dưới 67%.
+F=Dữ liệu ngắn hơn 48 bit có hiệu suất dưới 75%.
+@q cn-exam-final-scan:05
+ref=cn-lec-ch04:48;cn-lec-ch01:74
+why=Hàng đợi đầy, lỗi checksum, hết TTL hoặc không có đường đều khiến gói bị hủy.
+A=Gói đã phân mảnh vẫn được chuyển tiếp bình thường.
+@q cn-exam-final-scan:10
+ref=cn-lec-ch06:27
+why=Cổng 53 là cổng chuẩn của DNS.
+A=HTTP dùng cổng 80.
+B=FTP dùng cổng 20, 21.
+C=DHCP dùng cổng 67, 68.
+@q cn-exam-final-scan:12
+ref=cn-lec-ch04:122
+why=Mỗi thông báo BGP kèm danh sách AS đã đi qua; thấy AS của mình trong đó thì loại đường này.
+B=Giới hạn số hop là cách của RIP.
+C=Router không ghi nhớ từng gói tin.
+D=A đúng.
+@q cn-exam-final-scan:15
+ref=cn-lec-ch03:55
+why=Số đầu trong tên chuẩn Ethernet là tốc độ tính theo Mbps.
+A=Không phải tần số.
+C=Khoảng cách tối đa cũng là 100 m, nhưng không phải ý nghĩa của số này.
+D=Mb là lượng dữ liệu, tốc độ phải là Mb/s.
+@q cn-exam-final-scan:18
+ref=cn-lec-ch03:43-44
+why=Địa chỉ đích 55-... chưa có trong bảng nên khung được gửi ra mọi cổng trừ cổng nhận.
+A=e1 là cổng của chính nút nguồn.
+B=Switch chỉ học địa chỉ nguồn.
+C=Switch không gửi báo lỗi.
+D=Chưa biết đích thì quảng bá, không hủy.
+@q cn-exam-final-scan:19
+ref=cn-lec-ch03:21-23
+why=Khi nhiều nút dùng chung đường truyền, mỗi thời điểm chỉ một nút truyền thì mới không đụng độ.
+B=Tốc độ của các nút không phải mục tiêu.
+C=Không yêu cầu chia đều tài nguyên.
+D=Cùng truyền một lúc sẽ gây đụng độ.
+@q cn-exam-final-scan:20
+ref=cn-lec-ch03:56-58
+why=IEEE 802.11 là chuẩn WLAN (Wi-Fi).
+B=802.3 là Ethernet.
+C=802.4 là Token Bus.
+D=802.5 là Token Ring.
+E=802.15 là mạng cá nhân không dây (WPAN).
+@q cn-exam-final-scan:21
+ref=cn-lec-ch01:92-95
+why=Bên nhận bóc tiêu đề ở mỗi tầng rồi chuyển phần thân lên trên.
+A=Phân nhỏ gói tin là việc của bên gửi hoặc router.
+C=Đây là việc của bên gửi.
+D=Tiêu đề được bỏ đi, không bị thay.
+@q cn-exam-final-scan:22
+ref=cn-lec-ch05:69-70
+why=Cwnd giảm một nửa (36 xuống 18) rồi tăng đều: phản ứng với 3 ACK trùng.
+A=Cwnd giảm đột ngột cho thấy có mất gói.
+B=Slow start bắt đầu từ 1 và tăng gấp đôi.
+D=Time-out sẽ đưa cwnd về 1.
+@q cn-exam-final-scan:23
+ref=cn-lec-ch01:100-101
+why=Tầng ứng dụng của TCP/IP gộp ba tầng trên của OSI.
+C=Tầng giao vận là tầng riêng.
+E=Tầng liên kết dữ liệu là tầng riêng.
+@q cn-exam-final-scan:24
+ref=cn-lec-ch03:25-27;cn-lec-ch03:37
+why=Phần kênh đã chia cho một nút bị bỏ không khi nút đó không truyền.
+B=Chia kênh khá đơn giản.
+C=Chia kênh không có đụng độ.
+@q cn-exam-final-scan:26
+ref=cn-lec-ch05:17-26;cn-lec-ch05:39
+why=Truyền tin cậy là dữ liệu tới đủ và đúng thứ tự.
+B=Thiết lập liên kết là đặc điểm hướng liên kết, chưa đủ để gọi là tin cậy.
+D=Tránh tắc nghẽn là chức năng khác.
+E=Truyền nhanh nhất có thể là cách của UDP.
+@q cn-exam-final-scan:28
+ref=cn-lec-ch02:22-34
+why=100 xung cho 50 bit, tức 2 xung mỗi bit, đúng với Manchester.
+A=NRZ-L dùng 1 xung mỗi bit, đạt 100 bit/s.
+B=AMI dùng 1 xung mỗi bit, đạt 100 bit/s.
+D=Manchester phù hợp.
+@q cn-exam-final-scan:29
+ref=cn-lec-ch05:41-45
+why=Bên nhận giữ gói vào bộ đệm và lặp lại ACK cho byte còn thiếu; đủ 3 ACK trùng thì bên gửi hồi phục nhanh.
+A=TCP tự sắp xếp, ứng dụng nhận dữ liệu đã đúng thứ tự.
+B=TCP giữ lại để khỏi phải truyền lại.
+D=Cửa sổ tắc nghẽn do bên gửi tính.
+@q cn-exam-final-scan:30
+ref=cn-lec-ch04:18-20
+why=/10 lấy 2 bit đầu của octet hai: 202 = 11001010, giữ 11 được 192. Mạng là 160.192.0.0/10.
+A=Phần máy trạm phải bằng 0.
+B=160.128.0.0/10 gồm octet hai từ 128 đến 191.
+C=160.0.0.0/10 gồm octet hai từ 0 đến 63.
+E=Octet đầu khác nhau.
+@q cn-exam-final-scan:31
+ref=cn-lec-ch03:56-58
+why=802.11ac là một chuẩn mạng không dây, hoạt động ở tầng liên kết dữ liệu và tầng vật lý.
+A=IP thuộc tầng mạng.
+B=C là giao thức tầng này.
+D=TCP thuộc tầng giao vận.
+@q cn-exam-final-scan:32
+ref=cn-lec-ch02:25-27;cn-lec-ch02:34
+why=Phát biểu C sai: Manchester không giảm số bit, mà còn cần 2 xung cho mỗi bit.
+A=C sai nên không phải mọi phát biểu đều đúng.
+B=Phát biểu đúng: tín hiệu luôn đổi mức ở giữa bit.
+D=Phát biểu đúng: bên nhận đồng bộ theo lần đổi mức.
+@q cn-exam-final-scan:34
+ref=cn-lec-ch04:37;cn-lec-ch04:51-53
+why=Router có thể phân mảnh khi gói vượt MTU và đổi địa chỉ khi chạy NAT.
+B=IP không hướng liên kết.
+@q cn-exam-final-scan:35
+ref=cn-lec-ch03:42-44;cn-lec-ch03:51
+why=Mỗi máy có liên kết riêng tới switch nên không tranh chấp, không cần điều khiển đa truy nhập.
+A=CDMA dùng cho đường truyền chung.
+B=Token dùng cho đường truyền chung.
+C=Aloha dùng cho đường truyền chung.
+@q cn-exam-final-scan:36
+ref=cn-lec-ch04:118-128
+why=Phát biểu D sai: eBGP dùng giữa router biên của hai AS khác nhau, trong cùng AS là iBGP.
+A=Phát biểu đúng.
+B=Phát biểu đúng.
+C=Phát biểu đúng: BGP là path vector.
+@q cn-exam-final-scan:37
+ref=cn-lec-ch04:46-47
+why=102.78.12.0/22 gồm octet ba từ 12 đến 15, chứa 15, và là dòng khớp dài nhất.
+A=/8 cũng khớp nhưng ngắn hơn.
+B=/16 cũng khớp nhưng ngắn hơn.
+C=Router chọn theo quy tắc khớp dài nhất, không ngẫu nhiên.
+D=102.78.13.0/24 chỉ gồm octet ba bằng 13.
+E=Có dòng khớp nên không báo lỗi.
+@q cn-exam-final-scan:38
+ref=cn-lec-ch05:9-10;cn-lec-ch01:126
+why=Tầng giao vận dùng số hiệu cổng đích để chuyển dữ liệu đúng ứng dụng.
+A=Khuôn dạng gói tin tầng giao vận giống nhau.
+B=Các ứng dụng chạy đồng thời.
+D=Mã hóa không dùng để phân biệt ứng dụng.
+@q cn-exam-final-scan:40
+ref=cn-lec-ch06:45-48
+why=HTTP/1.1 giữ kết nối TCP để tải nhiều đối tượng.
+A=Loại dữ liệu không phải khác biệt chính.
+B=Hiển thị là việc của trình duyệt.
+D=Mỗi kết nối vẫn tới một máy chủ.
+@q cn-exam-final-scan:41
+ref=cn-lec-ch04:62-70
+why=Địa chỉ dài 128 bit, và tiêu đề được đơn giản hóa (bỏ checksum và các trường phân mảnh).
+B=IPv6 vẫn không hướng liên kết.
+C=Tìm đường vẫn là việc của giao thức định tuyến.
+D=IPv6 vẫn không tin cậy.
+@q cn-exam-final-scan:42
+ref=cn-lec-ch02:7-12
+why=Cáp quang có băng tần rộng nhất.
+A=Cáp đồng trục hẹp hơn cáp quang.
+B=Mỗi loại đường truyền có băng tần khác nhau.
+D=Cáp xoắn đôi hẹp hơn cáp quang.
+E=Sóng vô tuyến bị giới hạn dải tần được dùng.
+@q cn-exam-final-scan:43
+ref=cn-lec-ch04:22-27
+why=16 = 2^4, mượn 4 bit: /20 thành /24 = 255.255.255.0.
+B=Không phải mặt nạ hợp lệ.
+C=/28 chia thành 256 mạng con.
+D=Không phải mặt nạ hợp lệ.
+E=/27 chia thành 128 mạng con.
+@q cn-exam-final-scan:44
+ref=cn-lec-ch05:40-46
+why=C sai vì TCP không có NAK, chỉ lặp lại ACK. F sai vì bắt tay ba bước chỉ để thiết lập; đóng liên kết dùng FIN và ACK ở mỗi chiều.
+A=Phát biểu đúng.
+B=Phát biểu đúng: TCP đánh số thứ tự theo byte.
+D=Phát biểu đúng: time-out hoặc 3 ACK trùng.
+E=Phát biểu đúng: báo qua cửa sổ nhận.
+@q cn-exam-final-scan:46
+ref=cn-lec-ch05:12-14
+why=UDP ở tầng giao vận, gửi ngay không cần liên kết và không giới hạn tốc độ.
+B=UDP không phát lại.
+@q cn-exam-final-scan:49
+ref=cn-lec-ch03:10-20
+why=CRC-32 có nhiều bit kiểm tra nhất nên bỏ sót ít lỗi nhất.
+B=CRC-16 chỉ có 16 bit kiểm tra.
+C=Checksum dễ bỏ sót các lỗi bù trừ nhau.
+D=Parity không phát hiện được số chẵn bit lỗi.
+@q cn-exam-final-scan:51
+ref=cn-lec-ch01:79-83
+why=RTT gồm trễ xử lý (A, D), trễ hàng đợi (B) và trễ truyền tin (C), nên cả bốn yếu tố đều ảnh hưởng.
+@q cn-exam-final-scan:52
+ref=cn-lec-ch05:39-44;cn-lec-ch05:56-57
+why=TCP bắt tay trước, chờ ACK, đặt time-out và phát lại khi có lỗi.
+C=TCP điều chỉnh tốc độ theo cửa sổ nhận và cửa sổ tắc nghẽn.
+@q cn-exam-final-scan:57
+ref=cn-lec-ch04:88;cn-lec-ch04:120
+why=BGP là giao thức định tuyến giữa các AS.
+A=OSPF chỉ dùng trong một AS.
+B=C đúng.
+D=RIP chỉ dùng trong một AS.
+@q cn-exam-final-scan:58
+ref=cn-lec-ch03:43
+why=Switch ghi địa chỉ nguồn của khung cùng cổng nhận.
+A=Không có bảng thì switch phải quảng bá mọi khung.
+B=Switch không dùng giao thức định tuyến.
+D=Switch không hỏi địa chỉ các máy.
+@q cn-exam-final-scan:60
+ref=cn-lec-ch04:16
+why=Lớp C có octet đầu từ 192 đến 223.
+A=172 thuộc lớp B.
+D=8 thuộc lớp A.
+@q cn-photo-r841:01
+ref=cn-lec-ch03:30
+why=Mỗi trạm không truyền với xác suất 1 - p, N trạm độc lập nên nhân lại được (1 - p)^N.
+B=Đây là xác suất một trạm không truyền.
+C=Thiếu hai trạm.
+D=Đây là xác suất cả N trạm cùng truyền.
+@q cn-photo-r841:02
+ref=cn-lec-ch03:4-7
+why=LLC có thể cung cấp cả truyền tin cậy, kiểm soát luồng và kiểm soát lỗi.
+A=Đúng nhưng chưa đủ.
+B=Đúng nhưng chưa đủ.
+C=Đúng nhưng chưa đủ.
+@q cn-photo-r841:03
+ref=cn-lec-ch05:39-40
+why=TCP ở tầng giao vận phải bắt tay trước khi truyền (UDP cùng tầng thì không).
+A=Giao thức như Ethernet không thiết lập kết nối.
+B=IP không hướng liên kết.
+D=Giao thức định tuyến không nhằm thiết lập kết nối.
+@q cn-photo-r841:04
+ref=cn-lec-ch01:14
+why=Giao thức quy định khuôn dạng và thứ tự các thông điệp.
+A=Frame là đơn vị dữ liệu tầng liên kết dữ liệu.
+B=Packet là đơn vị dữ liệu tầng mạng.
+D=Header là phần tiêu đề của gói tin.
+@q cn-photo-r841:08
+ref=cn-lec-ch03:56-58
+why=Đề coi cả ba ý đều đúng: 802.11 có báo nhận, có đánh số thứ tự và có tới 4 trường địa chỉ. Bài giảng không nêu chi tiết khung này.
+A=Đúng nhưng chưa đủ.
+B=Đúng nhưng chưa đủ.
+C=Đúng nhưng chưa đủ.
+@q cn-photo-r841:09
+ref=cn-lec-ch03:56-58
+why=Các phiên bản 802.11 dùng cả ba: FHSS và DSSS ở bản đầu, OFDM từ 802.11a/g. Bài giảng không nêu chi tiết này.
+A=Đúng nhưng chưa đủ.
+B=Đúng nhưng chưa đủ.
+C=Đúng nhưng chưa đủ.
+@q cn-photo-r841:10
+ref=cn-lec-ch03:34-36
+why=Mạng không dây khó phát hiện đụng độ khi đang phát nên dùng CSMA/CA.
+A=CSMA chưa nêu cách xử lý đụng độ.
+B=CSMA/CD dùng cho Ethernet có dây.
+D=ALOHA không nghe trước khi truyền.
+@q cn-photo-r841:11
+ref=cn-lec-ch04:88;cn-lec-ch04:99;cn-lec-ch04:110;cn-lec-ch04:120
+why=Cả ba là giao thức định tuyến, phục vụ chức năng của tầng mạng (lớp 3). Đây là đáp án của người làm bài. Nếu xét theo cách đóng gói thì RIP chạy trên UDP, BGP chạy trên TCP, còn OSPF chạy ngay trên IP.
+B=Thiếu BGP.
+C=Định tuyến là chức năng của tầng mạng, và OSPF chạy ngay trên IP.
+D=A đúng.
+@q cn-photo-r842:05
+ref=cn-lec-ch03:51;cn-lec-ch03:55
+why=10BASE-T dùng cáp xoắn đôi nối từng máy tới hub hoặc switch: hình sao.
+A=Hình trục dùng cáp đồng trục (10BASE2, 10BASE5).
+C=Hình vòng dùng cho Token Ring.
+D=Chỉ hình sao đúng.
+@q cn-photo-r842:06
+ref=cn-lec-ch03:33
+why=Sau lần đụng độ thứ 3, K được chọn đều trong 0 đến 2^3 - 1 = 7, tức 8 giá trị: xác suất 1/8 = 0,125.
+A=0,25 là sau lần đụng độ thứ 2.
+B=0,33 không ứng với lũy thừa của 2.
+D=K = 2 nằm trong khoảng 0 đến 7.
+@q cn-photo-r842:07
+ref=cn-lec-ch03:31-33
+why=Kênh bận thì nút tiếp tục nghe, chờ rỗi rồi truyền.
+B=Backoff chỉ dùng sau khi có đụng độ.
+C=Truyền khi kênh bận sẽ gây đụng độ.
+D=A đúng.
+@q cn-photo-r842:12
+ref=cn-lec-ch03:34-36
+why=Theo thứ tự tăng dần: SIFS, PIFS, DIFS. Bài giảng không so sánh các khoảng này.
+A=SIFS ngắn nhất, dành cho ACK.
+C=PIFS nằm giữa.
+D=B đúng.
+@q cn-photo-r842:13
+ref=cn-lec-ch03:56-58;cn-lec-ch01:17
+why=WiFi là mạng cục bộ không dây.
+B=Wireless MAN phủ cả thành phố, như WiMAX.
+C=Broadband Wireless là truy nhập băng rộng diện rộng.
+D=802.16 là WiMAX, WiFi là 802.11.
+@q cn-photo-r842:14
+ref=cn-lec-ch04:18-21
+why=255.255.240.0 là /20, còn 12 bit máy trạm: 2^12 - 2 = 4094.
+A=4096 quên trừ địa chỉ mạng và quảng bá.
+C=65534 là của mạng lớp B chưa chia (/16).
+D=B đúng.
+@q cn-photo-r842:15
+ref=cn-lec-ch04:18-27
+why=24 đến 27 là 4 mạng /24 liền nhau, chung 22 bit đầu: gộp thành 128.56.24.0/22.
+A=Chỉ gồm mạng đầu tiên.
+B=128.56.0.0/24 không chứa mạng nào trong số này.
+D=C đúng.
+@q cn-photo-r844:16
+ref=cn-lec-ch01:103-105
+why=Router cài đặt tầng vật lý, liên kết dữ liệu và mạng, tức lớp 1 đến 3.
+A=Thiếu lớp 1 và 3.
+B=Lớp 3 là lớp cao nhất, nhưng router vẫn phải xử lý lớp 1 và 2.
+D=C đúng.
+@q cn-photo-r844:17
+ref=cn-lec-ch01:103-105
+why=Host cài đủ cả 5 lớp.
+A=Host không chỉ có lớp giao vận.
+B=Host không chỉ có lớp ứng dụng.
+D=C đúng.
+@q cn-photo-r845:18
+ref=cn-lec-ch03:4-7;cn-lec-ch01:101
+why=Lớp liên kết dữ liệu truyền giữa hai nút kề nhau, có phát hiện lỗi và có thể phát lại.
+B=Lớp mạng truyền từ nguồn tới đích qua nhiều mạng.
+C=Lớp giao vận truyền tin cậy giữa hai tiến trình đầu cuối.
+D=A đúng.
+@q cn-photo-r845:19
+ref=cn-lec-ch04:16;cn-lec-ch04:21-27
+why=Mạng lớp C (/24) thành /28: mượn 4 bit, còn 4 bit máy trạm. Theo cách cũ trừ 2: 2^4 - 2 = 14 mạng, 2^4 - 2 = 14 máy. Theo bài giảng số mạng con là 2^4 = 16.
+A=6 mạng là của /27.
+B=32 là số địa chỉ của /27.
+D=30 mạng là của /29.
+@q cn-photo-r845:20
+ref=cn-lec-ch03:42;cn-lec-ch03:48-49
+why=Mỗi cổng của switch và router là một vùng xung đột riêng.
+A=NIC chỉ nối một máy vào mạng.
+B=Hub gộp mọi cổng thành một vùng xung đột.
+E=Repeater nối dài cùng một vùng xung đột.
+@q cn-photo-t03:01
+ref=cn-lec-ch01:106;cn-lec-ch06:38
+why=HTTP là giao thức của tầng ứng dụng.
+A=Tầng giao vận có TCP, UDP.
+C=Tầng liên kết dữ liệu có Ethernet, 802.11.
+D=Tầng mạng có IP, ICMP.
+@q cn-photo-t03:02
+ref=cn-lec-ch06:38-39
+why=HTTP dùng TCP cổng 80.
+B=HTTP cần truyền tin cậy nên dùng TCP.
+C=Cổng 21 là của FTP.
+D=Cổng 21 là của FTP, và FTP cũng dùng TCP.
+@q cn-photo-t03:03
+ref=cn-lec-ch03:51
+why=Hình sao cần thiết bị trung tâm như hub hoặc switch.
+A=Hình lưới nối các nút trực tiếp với nhau.
+C=Hình trục dùng một đường truyền chung.
+D=Hình vòng nối mỗi nút với nút kề bên.
+@q cn-photo-t03:04
+ref=cn-lec-ch03:7;cn-lec-ch02:14
+why=Song công toàn phần: hai thiết bị truyền cùng lúc và chia sẻ dung lượng kênh.
+A=Simplex chỉ truyền một chiều.
+B=Half-duplex truyền luân phiên, mỗi lúc một bên dùng toàn bộ kênh.
+D=Không có chế độ này.
+@q cn-photo-t03:05
+ref=cn-lec-ch01:14
+why=Timing quy định khi nào gửi và gửi nhanh thế nào.
+A=Semantics là ý nghĩa của dữ liệu và cách xử lý.
+B=Syntax là khuôn dạng dữ liệu.
+D=C đúng.
+@q cn-photo-t03:06
+ref=cn-lec-ch01:92-95
+why=Bên nhận bỏ tiêu đề của mỗi lớp khi chuyển lên trên.
+A=Thêm tiêu đề khi đi từ trên xuống.
+C=Tiêu đề không bị sắp xếp lại.
+D=Tiêu đề không bị thay đổi khi lên lớp trên.
+@q cn-photo-t03:07
+ref=cn-lec-ch01:91-97
+why=Lớp 4 là lớp giao vận; tiêu đề của một lớp do lớp cùng cấp bên kia đọc.
+A=Lớp vật lý chỉ xử lý bit.
+C=Lớp ứng dụng nhận dữ liệu đã bỏ tiêu đề lớp 4.
+D=B đúng.
+@q cn-photo-t03:08
+ref=cn-lec-ch05:12-13
+why=Tiêu đề UDP chỉ có hai số hiệu cổng, chiều dài và checksum.
+A=TCP còn thêm số thứ tự, ACK, cửa sổ, cờ.
+C=IP là giao thức giữa hai máy, không dùng cổng.
+D=B đúng.
+@q cn-photo-t03:09
+ref=cn-lec-ch03:31
+why=1-persistent nghe liên tục và truyền ngay (xác suất 1) khi kênh rỗi. Bài giảng không phân biệt các biến thể này.
+A=Nonpersistent gặp kênh bận thì chờ ngẫu nhiên rồi mới nghe lại.
+C=p-persistent chỉ truyền với xác suất p khi kênh rỗi.
+D=B đúng.
+@q cn-photo-t03:10
+ref=cn-lec-ch03:31-33
+why=CSMA/CD nghe trong khi truyền để phát hiện va chạm rồi truyền lại.
+A=CSMA/CA tránh va chạm và dựa vào ACK.
+C=Chỉ CSMA/CD làm vậy.
+D=Chỉ CSMA/CD làm vậy.
+@q cn-photo-t03:11
+ref=cn-lec-ch03:53-54
+why=Khung Ethernet tối thiểu dài 64 byte, không có trong các lựa chọn. Bài giảng không nêu con số này.
+A=32 nhỏ hơn mức tối thiểu.
+B=80 lớn hơn mức tối thiểu.
+C=128 lớn hơn mức tối thiểu.
+@q cn-photo-t03:12
+ref=cn-lec-ch03:54
+why=Preamble giúp đồng bộ, do lớp vật lý thêm vào trước khung.
+A=CRC (FCS) nằm trong khung.
+C=Địa chỉ MAC nằm trong khung.
+D=B đúng.
+@q cn-photo-t03:13
+ref=cn-lec-ch04:18-21
+why=/24 còn 8 bit: 2^8 = 256 địa chỉ.
+A=32 là của /27.
+B=64 là của /26.
+D=C đúng.
+@q cn-photo-t03:14
+ref=cn-lec-ch04:18-21
+why=/30 chia theo khối 4: khối chứa .6 là .4 đến .7.
+A=.2 thuộc khối trước đó.
+B=.6 là địa chỉ đã cho, chưa phải cuối khối.
+D=C đúng.
+@q cn-photo-t06:01
+ref=cn-lec-ch03:4-7
+why=Lớp liên kết giúp lớp mạng đưa gói tới nút kế tiếp.
+B=Đóng khung là việc nội bộ của lớp liên kết.
+C=Kiểm soát lỗi là việc lớp liên kết làm để hỗ trợ việc truyền.
+D=Kiểm soát luồng là việc lớp liên kết làm để hỗ trợ việc truyền.
+@q cn-photo-t06:02
+ref=cn-lec-ch05:12;cn-lec-ch05:15
+why=UDP không có điều khiển luồng.
+A=UDP không thực hiện chức năng này.
+B=UDP không thực hiện chức năng này.
+C=UDP không thực hiện chức năng này.
+@q cn-photo-t06:03
+ref=cn-lec-ch03:22;cn-lec-ch03:50
+why=Trong hình trục, tín hiệu của một nút tới mọi nút.
+A=Hình lưới gồm các liên kết điểm-điểm.
+B=Hình sao gồm các liên kết điểm-điểm tới trung tâm.
+D=Hình vòng truyền lần lượt qua từng nút.
+@q cn-photo-t06:04
+ref=cn-lec-ch03:7;cn-lec-ch02:14
+why=Truyền hình quảng bá chỉ truyền một chiều từ đài tới máy thu.
+B=Half-duplex truyền hai chiều luân phiên.
+C=Full-duplex truyền hai chiều cùng lúc.
+D=Không có chế độ này.
+@q cn-photo-t06:05
+ref=cn-lec-ch01:14
+why=Topology là hình trạng, cách nối các nút trong mạng.
+A=Data flow là chiều truyền dữ liệu.
+B=Mode of operation là chế độ hoạt động.
+D=C đúng.
+@q cn-photo-t06:06
+ref=cn-lec-ch01:14
+why=Giao thức là tập quy tắc trao đổi dữ liệu.
+A=Forum là tổ chức thảo luận chuẩn.
+C=Standard là giao thức hoặc quy định đã được công nhận chung.
+D=B đúng.
+@q cn-photo-t06:07
+ref=cn-lec-ch01:92-95
+why=Mỗi lớp thêm tiêu đề của mình khi đi từ trên xuống.
+B=Bớt tiêu đề khi đi từ dưới lên.
+C=Tiêu đề không bị sắp xếp lại.
+D=Tiêu đề của lớp trên được giữ nguyên.
+@q cn-photo-t06:08
+ref=cn-lec-ch05:9-10;cn-lec-ch01:126
+why=Số hiệu cổng xác định ứng dụng trên một máy.
+B=Địa chỉ IP xác định máy.
+C=Địa chỉ vật lý xác định cạc mạng.
+D=A đúng.
+@q cn-photo-t06:09
+ref=cn-lec-ch01:101;cn-lec-ch02:3
+why=Lớp vật lý đưa tín hiệu trực tiếp lên môi trường truyền dẫn.
+B=Lớp liên kết dữ liệu nằm trên lớp vật lý.
+C=Lớp mạng nằm cao hơn.
+D=Lớp giao vận nằm cao hơn nữa.
+@q cn-photo-t06:10
+ref=cn-lec-ch05:4-5
+why=Lớp giao vận truyền giữa hai tiến trình.
+A=Lớp vật lý truyền tín hiệu.
+C=Lớp mạng truyền giữa hai máy.
+D=B đúng.
+@q cn-photo-t06:11
+ref=cn-lec-ch03:31
+why=Non-persistent gặp kênh bận thì chờ ngẫu nhiên rồi mới nghe lại. Bài giảng không phân biệt các biến thể này.
+B=1-persistent nghe liên tục tới khi kênh rỗi.
+C=p-persistent chỉ truyền với xác suất p khi kênh rỗi.
+D=A đúng.
+@q cn-photo-t06:12
+ref=cn-lec-ch03:31
+why=CSMA là đa truy nhập có cảm nhận sóng mang: nghe trước khi truyền.
+A=MA (Aloha) truyền ngay không nghe.
+C=FDMA chia theo tần số.
+D=CDMA chia theo mã.
+@q cn-photo-t06:13
+ref=cn-lec-ch03:53-54
+why=1500 byte dữ liệu + 14 byte tiêu đề + 4 byte FCS = 1518 byte.
+B=1500 chỉ là phần dữ liệu.
+C=1200 không phải giới hạn của Ethernet.
+D=A đúng.
+@q cn-photo-t06:14
+ref=cn-lec-ch03:4-7
+why=LLC là lớp con trên của lớp liên kết dữ liệu, có thể cung cấp điều khiển luồng và lỗi.
+A=MAC lo truy nhập đường truyền.
+C=Không có lớp con này.
+D=B đúng.
+@q cn-photo-t06:15
+ref=cn-lec-ch04:18-21
+why=/30 còn 2 bit: 2^2 = 4 địa chỉ.
+A=2 là số máy trạm dùng được.
+C=8 là của /29.
+D=B đúng.
+@q cn-photo-t06:16
+ref=cn-lec-ch04:18-21
+why=/28 chia theo khối 16: khối chứa .127 là .112 đến .127.
+A=.16 thuộc khối khác.
+B=.112 là địa chỉ đầu khối.
+D=C đúng.
+@q cn-photo-t06:17
+ref=cn-lec-ch04:37-39
+why=Offset tính theo đơn vị 8 byte: 100 x 8 = 800.
+A=Offset khác 0 nghĩa là gói đã bị chia.
+B=Offset không cho biết kích thước.
+C=Quên nhân 8.
+@q cn-photo-t07:18
+ref=cn-lec-ch04:42-48
+why=Switching fabric là phần nối cổng vào với cổng ra trong router.
+A=Các cổng chỉ nhận và phát gói tin.
+B=Bộ xử lý định tuyến chạy giao thức định tuyến, lập bảng.
+D=C đúng.
+@q cn-photo-t07:19
+ref=cn-lec-ch04:92-101
+why=Giao thức vec-tơ khoảng cách tiêu biểu là RIP, tính chi phí bằng số chặng.
+A=Path vector chọn đường theo chính sách.
+C=Link state dùng chi phí của liên kết, như băng thông.
+D=B đúng.
+@q cn-photo-t07:20
+ref=cn-lec-ch05:9-13
+why=Cần hai địa chỉ socket: một của nguồn, một của đích.
+A=Bốn là số thành phần (2 địa chỉ IP, 2 số cổng), không phải số địa chỉ socket.
+C=Không có địa chỉ socket thứ ba.
+D=B đúng.

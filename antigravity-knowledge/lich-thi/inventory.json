@@ -1,0 +1,25 @@
+{
+  "subject": "lichthi",
+  "items": [
+    {
+      "source_id": "src-lichthi-plan-2026-2027",
+      "file": "Ke_hoach_on_thi_2026_2027_NGHI_FULL_NGAY_TU_2_1.xlsx",
+      "source_path": "input-materials/lich-thi/Ke_hoach_on_thi_2026_2027_NGHI_FULL_NGAY_TU_2_1.xlsx",
+      "status": "PROCESSED",
+      "total_sheets": 4,
+      "processed_sheets": [
+        "Lịch ôn từng ngày",
+        "Tổng quan môn thi",
+        "Mục tiêu theo tuần",
+        "Quy tắc & hướng dẫn"
+      ],
+      "unprocessed_sheets": [],
+      "outputs": [
+        "lich-thi/schedule.json",
+        "lich-thi/overview.md"
+      ],
+      "assets_extracted": 0,
+      "notes": "Trích xuất đủ 4 sheet; ghi nhận 5 điểm không nhất quán/thiếu dữ liệu từ file gốc."
+    }
+  ]
+}

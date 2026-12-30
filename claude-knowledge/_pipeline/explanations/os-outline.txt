@@ -1,0 +1,12 @@
+@q os-note-hai:20
+ref=os-lec19-ch05:23
+why=Vùng đệm gắn với file được tạo khi mở file, dùng riêng và xóa khi đóng. Ba ý A, B, E mô tả vùng đệm gắn với hệ thống: tạo lúc khởi tạo, tồn tại suốt, nhiều tiến trình dùng chung.
+C=Thuộc vùng đệm gắn với file/thiết bị: phục vụ riêng, hợp khi các thiết bị có cấu trúc bản ghi vật lý khác nhau.
+D=Thuộc vùng đệm gắn với file/thiết bị: bị xóa khi đóng.
+@q os-note-hai:46
+ref=os-lec-ch04:243-244
+why=Lỗi khi truy nhập 1, 2, 3, 4, 5, 1, 3 và 2 (lần truy nhập thứ 12), tổng 8 lỗi. Các lần còn lại trang đã có trong bộ nhớ.
+A=Có phương án E đúng.
+B=Thiếu một lỗi, thường do bỏ sót lần nạp lại trang 2 gần cuối dãy.
+C=5 là số trang khác nhau; các trang 1, 2, 3 còn bị nạp lại.
+D=Chỉ tính một trong ba lần nạp lại trang 1, 3, 2.

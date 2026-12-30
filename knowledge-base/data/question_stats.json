@@ -1,0 +1,3186 @@
+[
+ {
+  "subject_id": "ce",
+  "chapter_id": "ce-ch01",
+  "question_count": 50,
+  "in_past_exams": 16,
+  "by_type": {
+   "short_answer": 14,
+   "mcq": 32,
+   "essay": 1,
+   "multi_select": 3
+  },
+  "topics": [
+   {
+    "topic": "Giới thiệu kỹ thuật truyền thông",
+    "count": 18
+   },
+   {
+    "topic": "Dung lượng kênh Shannon",
+    "count": 12
+   },
+   {
+    "topic": "Ưu nhược điểm truyền thông số",
+    "count": 4
+   },
+   {
+    "topic": "Hệ thống truyền thông",
+    "count": 3
+   },
+   {
+    "topic": "Sơ đồ hệ thống truyền thông",
+    "count": 2
+   },
+   {
+    "topic": "Tạp âm",
+    "count": 2
+   },
+   {
+    "topic": "Dữ liệu số",
+    "count": 2
+   },
+   {
+    "topic": "Kênh truyền",
+    "count": 2
+   },
+   {
+    "topic": "Thông số hệ thống số",
+    "count": 1
+   },
+   {
+    "topic": "Băng thông",
+    "count": 1
+   },
+   {
+    "topic": "Hệ thống truyền thông số tốt",
+    "count": 1
+   },
+   {
+    "topic": "SNR",
+    "count": 1
+   },
+   {
+    "topic": "Số hóa",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "ce",
+  "chapter_id": "ce-ch02",
+  "question_count": 70,
+  "in_past_exams": 30,
+  "by_type": {
+   "essay": 7,
+   "short_answer": 16,
+   "multi_select": 11,
+   "mcq": 36
+  },
+  "topics": [
+   {
+    "topic": "Tín hiệu",
+    "count": 18
+   },
+   {
+    "topic": "Tín hiệu năng lượng và công suất",
+    "count": 8
+   },
+   {
+    "topic": "Phép toán với tín hiệu",
+    "count": 5
+   },
+   {
+    "topic": "Tín hiệu công suất",
+    "count": 5
+   },
+   {
+    "topic": "Định lý lấy mẫu",
+    "count": 5
+   },
+   {
+    "topic": "Phân loại tín hiệu",
+    "count": 3
+   },
+   {
+    "topic": "Biến đổi Fourier",
+    "count": 3
+   },
+   {
+    "topic": "Tín hiệu tương tự và tín hiệu số",
+    "count": 3
+   },
+   {
+    "topic": "Tín hiệu năng lượng",
+    "count": 3
+   },
+   {
+    "topic": "Biến ngẫu nhiên Gaussian",
+    "count": 3
+   },
+   {
+    "topic": "Tín hiệu ngẫu nhiên",
+    "count": 3
+   },
+   {
+    "topic": "Công suất nhiễu",
+    "count": 2
+   },
+   {
+    "topic": "Tích chập",
+    "count": 2
+   },
+   {
+    "topic": "Lấy mẫu",
+    "count": 2
+   },
+   {
+    "topic": "Lấy mẫu và lượng tử hóa",
+    "count": 1
+   },
+   {
+    "topic": "Miền thời gian và miền tần số",
+    "count": 1
+   },
+   {
+    "topic": "Nhiễu trắng",
+    "count": 1
+   },
+   {
+    "topic": "Số hóa tín hiệu",
+    "count": 1
+   },
+   {
+    "topic": "Tần số lấy mẫu",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "ce",
+  "chapter_id": "ce-ch03",
+  "question_count": 42,
+  "in_past_exams": 10,
+  "by_type": {
+   "short_answer": 18,
+   "mcq": 15,
+   "essay": 1,
+   "multi_select": 8
+  },
+  "topics": [
+   {
+    "topic": "Hệ thống truyền thông số",
+    "count": 16
+   },
+   {
+    "topic": "Không gian Hamming",
+    "count": 4
+   },
+   {
+    "topic": "Tốc độ bit",
+    "count": 4
+   },
+   {
+    "topic": "Gán nhãn Gray",
+    "count": 3
+   },
+   {
+    "topic": "Gán nhãn nhị phân",
+    "count": 3
+   },
+   {
+    "topic": "Mã đường truyền",
+    "count": 2
+   },
+   {
+    "topic": "Gán nhãn và dạng sóng truyền",
+    "count": 2
+   },
+   {
+    "topic": "Khoảng cách Hamming",
+    "count": 2
+   },
+   {
+    "topic": "Dạng sóng truyền",
+    "count": 1
+   },
+   {
+    "topic": "Gán nhãn và năng lượng 4-PAM",
+    "count": 1
+   },
+   {
+    "topic": "Tốc độ bit và dung lượng",
+    "count": 1
+   },
+   {
+    "topic": "Lỗi bit và mã lặp",
+    "count": 1
+   },
+   {
+    "topic": "Tốc độ ký hiệu",
+    "count": 1
+   },
+   {
+    "topic": "Lấy mẫu và lượng tử hóa",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "ce",
+  "chapter_id": "ce-ch04",
+  "question_count": 46,
+  "in_past_exams": 12,
+  "by_type": {
+   "short_answer": 17,
+   "mcq": 19,
+   "essay": 3,
+   "multi_select": 7
+  },
+  "topics": [
+   {
+    "topic": "Không gian tín hiệu",
+    "count": 22
+   },
+   {
+    "topic": "Năng lượng chùm tín hiệu",
+    "count": 4
+   },
+   {
+    "topic": "Nhiễu AWGN",
+    "count": 4
+   },
+   {
+    "topic": "Gram–Schmidt",
+    "count": 3
+   },
+   {
+    "topic": "Gram-Schmidt",
+    "count": 3
+   },
+   {
+    "topic": "Cơ sở trực chuẩn",
+    "count": 3
+   },
+   {
+    "topic": "Khoảng cách Euclid",
+    "count": 2
+   },
+   {
+    "topic": "Quá trình ergodic",
+    "count": 2
+   },
+   {
+    "topic": "Năng lượng và khoảng cách PSK",
+    "count": 1
+   },
+   {
+    "topic": "Tín hiệu trực giao 2-FSK",
+    "count": 1
+   },
+   {
+    "topic": "So sánh năng lượng",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "ce",
+  "chapter_id": "ce-ch05",
+  "question_count": 34,
+  "in_past_exams": 4,
+  "by_type": {
+   "short_answer": 14,
+   "mcq": 11,
+   "essay": 2,
+   "multi_select": 7
+  },
+  "topics": [
+   {
+    "topic": "Lý thuyết ra quyết định",
+    "count": 12
+   },
+   {
+    "topic": "Vùng Voronoi",
+    "count": 4
+   },
+   {
+    "topic": "Xác suất hậu nghiệm",
+    "count": 3
+   },
+   {
+    "topic": "Quyết định ML",
+    "count": 2
+   },
+   {
+    "topic": "Quyết định tại bộ thu",
+    "count": 2
+   },
+   {
+    "topic": "Tiêu chuẩn ML",
+    "count": 2
+   },
+   {
+    "topic": "Phân phối Gauss",
+    "count": 2
+   },
+   {
+    "topic": "Tổng hai biến Gauss",
+    "count": 1
+   },
+   {
+    "topic": "Định lý giới hạn trung tâm",
+    "count": 1
+   },
+   {
+    "topic": "Khôi phục dữ liệu tại bộ thu",
+    "count": 1
+   },
+   {
+    "topic": "Tiêu chuẩn MAP và ML",
+    "count": 1
+   },
+   {
+    "topic": "Moment của biến Gauss",
+    "count": 1
+   },
+   {
+    "topic": "Tiêu chuẩn ML trong kênh fading",
+    "count": 1
+   },
+   {
+    "topic": "Thống kê đầy đủ",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "ce",
+  "chapter_id": "ce-ch06",
+  "question_count": 38,
+  "in_past_exams": 9,
+  "by_type": {
+   "short_answer": 12,
+   "mcq": 16,
+   "essay": 3,
+   "multi_select": 7
+  },
+  "topics": [
+   {
+    "topic": "Bộ lọc phối hợp",
+    "count": 19
+   },
+   {
+    "topic": "Bộ thu tương quan",
+    "count": 4
+   },
+   {
+    "topic": "Tích chập",
+    "count": 3
+   },
+   {
+    "topic": "So sánh các bộ thu",
+    "count": 2
+   },
+   {
+    "topic": "Đồng bộ ký hiệu",
+    "count": 2
+   },
+   {
+    "topic": "Bộ thu theo không gian tín hiệu",
+    "count": 2
+   },
+   {
+    "topic": "Bộ lọc phối hợp Manchester",
+    "count": 1
+   },
+   {
+    "topic": "Bộ lọc phối hợp 4-ASK",
+    "count": 1
+   },
+   {
+    "topic": "Phép chiếu và quyết định ML",
+    "count": 1
+   },
+   {
+    "topic": "Bộ thu QPSK",
+    "count": 1
+   },
+   {
+    "topic": "SNR của bộ lọc phối hợp",
+    "count": 1
+   },
+   {
+    "topic": "Phép chiếu",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "ce",
+  "chapter_id": "ce-ch07",
+  "question_count": 30,
+  "in_past_exams": 8,
+  "by_type": {
+   "short_answer": 10,
+   "mcq": 15,
+   "essay": 2,
+   "multi_select": 3
+  },
+  "topics": [
+   {
+    "topic": "Hiệu năng bộ thu",
+    "count": 10
+   },
+   {
+    "topic": "Hiệu suất sử dụng phổ",
+    "count": 3
+   },
+   {
+    "topic": "Xác suất lỗi",
+    "count": 2
+   },
+   {
+    "topic": "Hàm erfc",
+    "count": 2
+   },
+   {
+    "topic": "Xác suất lỗi bit BPSK",
+    "count": 1
+   },
+   {
+    "topic": "SER và BER",
+    "count": 1
+   },
+   {
+    "topic": "SER và BER 2-PSK",
+    "count": 1
+   },
+   {
+    "topic": "SER và BER 2-FSK",
+    "count": 1
+   },
+   {
+    "topic": "SER và BER 4-PAM",
+    "count": 1
+   },
+   {
+    "topic": "SER và BER 16-QAM",
+    "count": 1
+   },
+   {
+    "topic": "Tỉ lệ lỗi ký hiệu và lỗi bit",
+    "count": 1
+   },
+   {
+    "topic": "So sánh xác suất lỗi",
+    "count": 1
+   },
+   {
+    "topic": "Tỉ lệ lỗi bit",
+    "count": 1
+   },
+   {
+    "topic": "SER 4-PAM",
+    "count": 1
+   },
+   {
+    "topic": "SER 2-FSK",
+    "count": 1
+   },
+   {
+    "topic": "Eb/N0 cần thiết",
+    "count": 1
+   },
+   {
+    "topic": "Câu hỏi ngắn tổng hợp",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "ce",
+  "chapter_id": "ce-ch08",
+  "question_count": 20,
+  "in_past_exams": 2,
+  "by_type": {
+   "short_answer": 5,
+   "mcq": 11,
+   "essay": 1,
+   "multi_select": 3
+  },
+  "topics": [
+   {
+    "topic": "Mật độ phổ công suất",
+    "count": 7
+   },
+   {
+    "topic": "Xác suất lỗi tiệm cận",
+    "count": 4
+   },
+   {
+    "topic": "Gán nhãn Gray",
+    "count": 3
+   },
+   {
+    "topic": "Biến đổi Fourier",
+    "count": 2
+   },
+   {
+    "topic": "So sánh tỉ lệ lỗi bit",
+    "count": 2
+   },
+   {
+    "topic": "Xác suất lỗi cặp",
+    "count": 1
+   },
+   {
+    "topic": "Nhiễu trắng",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "ce",
+  "chapter_id": "ce-ch09",
+  "question_count": 43,
+  "in_past_exams": 18,
+  "by_type": {
+   "short_answer": 10,
+   "mcq": 29,
+   "essay": 1,
+   "multi_select": 3
+  },
+  "topics": [
+   {
+    "topic": "Tiêu chuẩn Nyquist",
+    "count": 9
+   },
+   {
+    "topic": "Nhiễu liên ký hiệu",
+    "count": 7
+   },
+   {
+    "topic": "Bộ lọc raised cosine",
+    "count": 5
+   },
+   {
+    "topic": "Bộ lọc root raised cosine",
+    "count": 5
+   },
+   {
+    "topic": "Bộ lọc thông thấp lý tưởng",
+    "count": 4
+   },
+   {
+    "topic": "Bộ lọc cos nâng",
+    "count": 4
+   },
+   {
+    "topic": "Bộ lọc căn cos nâng",
+    "count": 3
+   },
+   {
+    "topic": "Tiêu chuẩn Nyquist miền thời gian",
+    "count": 2
+   },
+   {
+    "topic": "Tiêu chuẩn Nyquist miền tần số",
+    "count": 1
+   },
+   {
+    "topic": "Bộ lọc thông thấp",
+    "count": 1
+   },
+   {
+    "topic": "Băng thông với bộ lọc RRC",
+    "count": 1
+   },
+   {
+    "topic": "Băng thông",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "ce",
+  "chapter_id": "ce-ch10",
+  "question_count": 77,
+  "in_past_exams": 47,
+  "by_type": {
+   "short_answer": 30,
+   "mcq": 42,
+   "multi_select": 5
+  },
+  "topics": [
+   {
+    "topic": "Biểu đồ mắt",
+    "count": 10
+   },
+   {
+    "topic": "Điều chế ASK",
+    "count": 7
+   },
+   {
+    "topic": "Điều chế m-PAM",
+    "count": 7
+   },
+   {
+    "topic": "Điều chế tuyến tính",
+    "count": 4
+   },
+   {
+    "topic": "Hiệu suất phổ PAM",
+    "count": 4
+   },
+   {
+    "topic": "Xác suất lỗi PAM",
+    "count": 4
+   },
+   {
+    "topic": "Tốc độ bit lớn nhất",
+    "count": 3
+   },
+   {
+    "topic": "Gán nhãn Gray",
+    "count": 3
+   },
+   {
+    "topic": "Điều chế PAM",
+    "count": 3
+   },
+   {
+    "topic": "Điều chế băng tần cơ sở",
+    "count": 3
+   },
+   {
+    "topic": "Băng thông PAM",
+    "count": 3
+   },
+   {
+    "topic": "So sánh hai hệ PAM",
+    "count": 2
+   },
+   {
+    "topic": "Điều chế băng tần dải qua",
+    "count": 2
+   },
+   {
+    "topic": "Điều chế 2-PAM",
+    "count": 2
+   },
+   {
+    "topic": "So sánh xác suất lỗi",
+    "count": 2
+   },
+   {
+    "topic": "Hiệu suất sử dụng phổ",
+    "count": 2
+   },
+   {
+    "topic": "Cân bằng phổ và xác suất lỗi",
+    "count": 2
+   },
+   {
+    "topic": "Khoảng cách tối thiểu m-PAM",
+    "count": 1
+   },
+   {
+    "topic": "Xác suất lỗi m-PAM",
+    "count": 1
+   },
+   {
+    "topic": "Mật độ phổ công suất PAM",
+    "count": 1
+   },
+   {
+    "topic": "Mục đích điều chế",
+    "count": 1
+   },
+   {
+    "topic": "SNR và Eb/N0",
+    "count": 1
+   },
+   {
+    "topic": "Băng tần cơ sở",
+    "count": 1
+   },
+   {
+    "topic": "Dạng sóng / mã đường truyền",
+    "count": 1
+   },
+   {
+    "topic": "BER 2-PAM",
+    "count": 1
+   },
+   {
+    "topic": "Năng lượng m-PAM",
+    "count": 1
+   },
+   {
+    "topic": "Băng thông 8-PAM",
+    "count": 1
+   },
+   {
+    "topic": "Điều chế m-ASK",
+    "count": 1
+   },
+   {
+    "topic": "Tính trực giao và năng lượng",
+    "count": 1
+   },
+   {
+    "topic": "Xác suất lỗi 4-PAM",
+    "count": 1
+   },
+   {
+    "topic": "Băng thông m-PAM",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "ce",
+  "chapter_id": "ce-ch11",
+  "question_count": 42,
+  "in_past_exams": 17,
+  "by_type": {
+   "short_answer": 12,
+   "mcq": 26,
+   "multi_select": 4
+  },
+  "topics": [
+   {
+    "topic": "Điều chế 2-PSK",
+    "count": 8
+   },
+   {
+    "topic": "Xác suất lỗi m-PSK",
+    "count": 4
+   },
+   {
+    "topic": "Điều chế m-PSK",
+    "count": 3
+   },
+   {
+    "topic": "Xác suất lỗi 4-PSK",
+    "count": 3
+   },
+   {
+    "topic": "Tốc độ bit lớn nhất",
+    "count": 2
+   },
+   {
+    "topic": "Các loại điều chế",
+    "count": 2
+   },
+   {
+    "topic": "Điều chế 4-PSK",
+    "count": 2
+   },
+   {
+    "topic": "Băng thông m-PSK",
+    "count": 2
+   },
+   {
+    "topic": "Chùm tín hiệu m-PSK",
+    "count": 2
+   },
+   {
+    "topic": "Cơ sở trực chuẩn",
+    "count": 2
+   },
+   {
+    "topic": "Năng lượng bit 2-PSK",
+    "count": 1
+   },
+   {
+    "topic": "Vùng Voronoi 4-PSK",
+    "count": 1
+   },
+   {
+    "topic": "BER 8-PSK và 16-PSK",
+    "count": 1
+   },
+   {
+    "topic": "Chọn sơ đồ điều chế",
+    "count": 1
+   },
+   {
+    "topic": "Điều chế PSK",
+    "count": 1
+   },
+   {
+    "topic": "So sánh xác suất lỗi",
+    "count": 1
+   },
+   {
+    "topic": "Băng thông PAM và PSK",
+    "count": 1
+   },
+   {
+    "topic": "BER 16-PSK",
+    "count": 1
+   },
+   {
+    "topic": "Mục đích của điều chế",
+    "count": 1
+   },
+   {
+    "topic": "Cân bằng phổ và xác suất lỗi",
+    "count": 1
+   },
+   {
+    "topic": "Hiệu suất sử dụng phổ",
+    "count": 1
+   },
+   {
+    "topic": "Năng lượng và xác suất lỗi 2-PSK",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "ce",
+  "chapter_id": "ce-ch12",
+  "question_count": 12,
+  "in_past_exams": 0,
+  "by_type": {
+   "essay": 12
+  },
+  "topics": [
+   {
+    "topic": "Mô phỏng Monte-Carlo và nhiễu Gauss",
+    "count": 1
+   },
+   {
+    "topic": "Phân phối xác suất và mã đường truyền",
+    "count": 1
+   },
+   {
+    "topic": "Mô phỏng 2-ASK",
+    "count": 1
+   },
+   {
+    "topic": "Gram–Schmidt bằng chương trình",
+    "count": 1
+   },
+   {
+    "topic": "Mô phỏng QPSK",
+    "count": 1
+   },
+   {
+    "topic": "So sánh đường cong BER",
+    "count": 1
+   },
+   {
+    "topic": "Mô phỏng biểu đồ mắt",
+    "count": 1
+   },
+   {
+    "topic": "Ước lượng PSD và BER tiệm cận",
+    "count": 1
+   },
+   {
+    "topic": "Mô phỏng 8-PSK",
+    "count": 1
+   },
+   {
+    "topic": "So sánh PAM và PSK",
+    "count": 1
+   },
+   {
+    "topic": "Mô phỏng ML cho BPSK",
+    "count": 1
+   },
+   {
+    "topic": "Mô phỏng BER BPSK",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "cn",
+  "chapter_id": "cn-ch01",
+  "question_count": 126,
+  "in_past_exams": 52,
+  "by_type": {
+   "mcq": 61,
+   "multi_select": 29,
+   "short_answer": 16,
+   "essay": 20
+  },
+  "topics": [
+   {
+    "topic": "Kiến trúc phân tầng",
+    "count": 51
+   },
+   {
+    "topic": "Khái niệm cơ bản",
+    "count": 19
+   },
+   {
+    "topic": "Tham số đường truyền",
+    "count": 12
+   },
+   {
+    "topic": "Hình trạng mạng",
+    "count": 12
+   },
+   {
+    "topic": "Chuyển mạch gói và kiến trúc phân tầng",
+    "count": 11
+   },
+   {
+    "topic": "Chuyển mạch kênh và chuyển mạch gói",
+    "count": 8
+   },
+   {
+    "topic": "Giao thức",
+    "count": 4
+   },
+   {
+    "topic": "Truyền thông hướng liên kết",
+    "count": 3
+   },
+   {
+    "topic": "Lịch sử Internet",
+    "count": 2
+   },
+   {
+    "topic": "Chuyển mạch",
+    "count": 1
+   },
+   {
+    "topic": "Phân loại mạng",
+    "count": 1
+   },
+   {
+    "topic": "Truyền thông tin cậy",
+    "count": 1
+   },
+   {
+    "topic": "Thiết kế mạng",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "cn",
+  "chapter_id": "cn-ch02",
+  "question_count": 45,
+  "in_past_exams": 17,
+  "by_type": {
+   "multi_select": 10,
+   "mcq": 18,
+   "short_answer": 8,
+   "essay": 9
+  },
+  "topics": [
+   {
+    "topic": "Mã hóa đường truyền và điều chế",
+    "count": 14
+   },
+   {
+    "topic": "Tín hiệu và kênh truyền",
+    "count": 12
+   },
+   {
+    "topic": "Tầng vật lý",
+    "count": 7
+   },
+   {
+    "topic": "Mã hóa đường truyền",
+    "count": 5
+   },
+   {
+    "topic": "Môi trường truyền",
+    "count": 3
+   },
+   {
+    "topic": "Phương tiện truyền dẫn",
+    "count": 2
+   },
+   {
+    "topic": "Môi trường truyền dẫn",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "subject_id": "cn",
+  "chapter_id": "cn-ch03",
+  "question_count": 194,
+  "in_past_exams": 87,
+  "by_type": {
+   "mcq": 89,
+   "multi_select": 51,
+   "short_answer": 27,
+   "essay": 27
+  },
+  "topics": [
+   {
+    "topic": "Điều khiển truy nhập đường truyền",
+    "count": 61
+   },
+   {
+    "topic": "Chuyển mạch LAN",
+    "count": 36
+   },
+   {
+    "topic": "Mạng LAN: Ethernet, không dây, WAN",
+    "count": 34
+   },
+   {
+    "topic": "Kiểm soát luồng và lỗi ARQ",
+    "count": 20
+   },
+   {
+    "topic": "Đóng khung và tầng liên kết",
+    "count": 11
+   },
+   {
+    "topic": "Phát hiện và sửa lỗi",
+    "count": 9
+   },
+   {
+    "topic": "Tầng liên kết dữ liệu (2)",
+    "count": 8
+   },
+   {
+    "topic": "Tầng liên kết dữ liệu (1)",
+    "count": 6
+   },
+   {
+    "topic": "Kiểm soát luồng",
+    "count": 5
+   },
+   {
+    "topic": "Phát hiện lỗi",
+    "count": 2
+   },
+   {
+    "topic": "Kiểm soát lỗi ARQ",
+    "count": 1
+   },
+   {
+    "topic": "Địa chỉ MAC",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "cn",
+  "chapter_id": "cn-ch04",
+  "question_count": 264,
+  "in_past_exams": 104,
+  "by_type": {
+   "mcq": 112,
+   "multi_select": 71,
+   "short_answer": 61,
+   "essay": 20
+  },
+  "topics": [
+   {
+    "topic": "Định tuyến",
+    "count": 76
+   },
+   {
+    "topic": "Địa chỉ IP",
+    "count": 62
+   },
+   {
+    "topic": "Tổng quan tầng mạng",
+    "count": 29
+   },
+   {
+    "topic": "Phân mảnh IP",
+    "count": 16
+   },
+   {
+    "topic": "ICMP",
+    "count": 13
+   },
+   {
+    "topic": "IPv4 (2)",
+    "count": 12
+   },
+   {
+    "topic": "Chia mạng con",
+    "count": 9
+   },
+   {
+    "topic": "IPv4 (3)",
+    "count": 9
+   },
+   {
+    "topic": "DHCP - ARP - ICMP",
+    "count": 8
+   },
+   {
+    "topic": "DHCP",
+    "count": 7
+   },
+   {
+    "topic": "ARP",
+    "count": 6
+   },
+   {
+    "topic": "Tầng mạng và IP (1)",
+    "count": 6
+   },
+   {
+    "topic": "NAT",
+    "count": 4
+   },
+   {
+    "topic": "Cấu hình địa chỉ IP",
+    "count": 3
+   },
+   {
+    "topic": "Định tuyến tĩnh",
+    "count": 2
+   },
+   {
+    "topic": "BGP",
+    "count": 1
+   },
+   {
+    "topic": "Bảng định tuyến",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "cn",
+  "chapter_id": "cn-ch05",
+  "question_count": 140,
+  "in_past_exams": 51,
+  "by_type": {
+   "multi_select": 60,
+   "mcq": 46,
+   "short_answer": 28,
+   "essay": 6
+  },
+  "topics": [
+   {
+    "topic": "TCP",
+    "count": 53
+   },
+   {
+    "topic": "UDP",
+    "count": 21
+   },
+   {
+    "topic": "Kiểm soát tắc nghẽn TCP",
+    "count": 19
+   },
+   {
+    "topic": "Tổng quan tầng giao vận",
+    "count": 17
+   },
+   {
+    "topic": "TCP (2)",
+    "count": 15
+   },
+   {
+    "topic": "UDP và TCP (1)",
+    "count": 13
+   },
+   {
+    "topic": "Cổng ứng dụng",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "subject_id": "cn",
+  "chapter_id": "cn-ch06",
+  "question_count": 60,
+  "in_past_exams": 34,
+  "by_type": {
+   "multi_select": 15,
+   "mcq": 24,
+   "short_answer": 15,
+   "essay": 6
+  },
+  "topics": [
+   {
+    "topic": "HTTP và Web",
+    "count": 20
+   },
+   {
+    "topic": "DNS",
+    "count": 20
+   },
+   {
+    "topic": "HTTP",
+    "count": 7
+   },
+   {
+    "topic": "Thư điện tử và FTP",
+    "count": 6
+   },
+   {
+    "topic": "Mô hình ứng dụng",
+    "count": 3
+   },
+   {
+    "topic": "Khái niệm tầng ứng dụng",
+    "count": 3
+   },
+   {
+    "topic": "Tổng quan tầng ứng dụng",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "is",
+  "chapter_id": "is-ch01",
+  "question_count": 18,
+  "in_past_exams": 5,
+  "by_type": {
+   "essay": 1,
+   "mcq": 14,
+   "multi_select": 3
+  },
+  "topics": [
+   {
+    "topic": "Khái niệm cơ bản về ATTT",
+    "count": 9
+   },
+   {
+    "topic": "Nguyên tắc ATBM",
+    "count": 8
+   },
+   {
+    "topic": "Khác",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "is",
+  "chapter_id": "is-ch02",
+  "question_count": 84,
+  "in_past_exams": 50,
+  "by_type": {
+   "short_answer": 39,
+   "mcq": 37,
+   "multi_select": 8
+  },
+  "topics": [
+   {
+    "topic": "Mật mã cổ điển",
+    "count": 16
+   },
+   {
+    "topic": "Mật mã khóa đối xứng",
+    "count": 16
+   },
+   {
+    "topic": "Mật mã khóa công khai",
+    "count": 15
+   },
+   {
+    "topic": "Chế độ mật mã khối",
+    "count": 15
+   },
+   {
+    "topic": "Cơ bản về mật mã",
+    "count": 9
+   },
+   {
+    "topic": "Số học đồng dư",
+    "count": 6
+   },
+   {
+    "topic": "Trường hữu hạn (AES)",
+    "count": 2
+   },
+   {
+    "topic": "Logarit rời rạc",
+    "count": 2
+   },
+   {
+    "topic": "Nhóm cyclic",
+    "count": 1
+   },
+   {
+    "topic": "Đường cong elliptic",
+    "count": 1
+   },
+   {
+    "topic": "Mật mã one-time-pad",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "is",
+  "chapter_id": "is-ch03",
+  "question_count": 30,
+  "in_past_exams": 14,
+  "by_type": {
+   "short_answer": 10,
+   "multi_select": 6,
+   "mcq": 13,
+   "essay": 1
+  },
+  "topics": [
+   {
+    "topic": "Hàm băm",
+    "count": 14
+   },
+   {
+    "topic": "Mã xác thực thông điệp (MAC)",
+    "count": 11
+   },
+   {
+    "topic": "Chữ ký số",
+    "count": 4
+   },
+   {
+    "topic": "Xác thực thông điệp",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "is",
+  "chapter_id": "is-ch04",
+  "question_count": 30,
+  "in_past_exams": 12,
+  "by_type": {
+   "short_answer": 8,
+   "mcq": 17,
+   "multi_select": 5
+  },
+  "topics": [
+   {
+    "topic": "Giao thức phân phối khóa",
+    "count": 15
+   },
+   {
+    "topic": "Phân phối khóa công khai",
+    "count": 8
+   },
+   {
+    "topic": "PKI và chứng thư số",
+    "count": 3
+   },
+   {
+    "topic": "Diffie-Hellman",
+    "count": 2
+   },
+   {
+    "topic": "Diffie-Hellman trên đường cong elliptic",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "subject_id": "is",
+  "chapter_id": "is-ch05",
+  "question_count": 10,
+  "in_past_exams": 0,
+  "by_type": {
+   "multi_select": 3,
+   "mcq": 7
+  },
+  "topics": [
+   {
+    "topic": "Xác thực danh tính",
+    "count": 10
+   }
+  ]
+ },
+ {
+  "subject_id": "is",
+  "chapter_id": "is-ch06",
+  "question_count": 9,
+  "in_past_exams": 0,
+  "by_type": {
+   "multi_select": 3,
+   "mcq": 4,
+   "short_answer": 2
+  },
+  "topics": [
+   {
+    "topic": "Phân quyền",
+    "count": 9
+   }
+  ]
+ },
+ {
+  "subject_id": "is",
+  "chapter_id": "is-ch07",
+  "question_count": 15,
+  "in_past_exams": 0,
+  "by_type": {
+   "multi_select": 8,
+   "mcq": 7
+  },
+  "topics": [
+   {
+    "topic": "Lỗ hổng truy cập bộ nhớ (1)",
+    "count": 10
+   },
+   {
+    "topic": "Lỗ hổng truy cập bộ nhớ (2)",
+    "count": 5
+   }
+  ]
+ },
+ {
+  "subject_id": "is",
+  "chapter_id": "is-ch08",
+  "question_count": 4,
+  "in_past_exams": 0,
+  "by_type": {
+   "multi_select": 2,
+   "mcq": 2
+  },
+  "topics": [
+   {
+    "topic": "Phần mềm độc hại",
+    "count": 4
+   }
+  ]
+ },
+ {
+  "subject_id": "is",
+  "chapter_id": "is-ch09",
+  "question_count": 8,
+  "in_past_exams": 0,
+  "by_type": {
+   "multi_select": 7,
+   "mcq": 1
+  },
+  "topics": [
+   {
+    "topic": "An toàn an ninh mạng",
+    "count": 8
+   }
+  ]
+ },
+ {
+  "subject_id": "os",
+  "chapter_id": "os-ch01",
+  "question_count": 119,
+  "in_past_exams": 47,
+  "by_type": {
+   "mcq": 100,
+   "multi_select": 8,
+   "short_answer": 11
+  },
+  "topics": [
+   {
+    "topic": "Khái niệm và phân loại hệ điều hành",
+    "count": 74
+   },
+   {
+    "topic": "Cấu trúc hệ điều hành",
+    "count": 21
+   },
+   {
+    "topic": "Phân loại hệ điều hành",
+    "count": 7
+   },
+   {
+    "topic": "Tính chất cơ bản của hệ điều hành",
+    "count": 5
+   },
+   {
+    "topic": "Tính chất của hệ điều hành",
+    "count": 2
+   },
+   {
+    "topic": "Khái niệm hệ điều hành",
+    "count": 2
+   },
+   {
+    "topic": "Lời gọi hệ thống",
+    "count": 2
+   },
+   {
+    "topic": "Bộ xử lý lệnh (Shell)",
+    "count": 2
+   },
+   {
+    "topic": "Hệ thống phân chia thời gian",
+    "count": 1
+   },
+   {
+    "topic": "Cấu trúc và phân loại hệ điều hành",
+    "count": 1
+   },
+   {
+    "topic": "Thành phần của hệ điều hành",
+    "count": 1
+   },
+   {
+    "topic": "Đa nhiệm và thường trú",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "os",
+  "chapter_id": "os-ch02",
+  "question_count": 452,
+  "in_past_exams": 115,
+  "by_type": {
+   "mcq": 361,
+   "multi_select": 44,
+   "short_answer": 47
+  },
+  "topics": [
+   {
+    "topic": "Điều phối CPU",
+    "count": 168
+   },
+   {
+    "topic": "Khái niệm tiến trình",
+    "count": 75
+   },
+   {
+    "topic": "Tiến trình",
+    "count": 73
+   },
+   {
+    "topic": "Bài tập CPU",
+    "count": 60
+   },
+   {
+    "topic": "Luồng",
+    "count": 45
+   },
+   {
+    "topic": "Truyền thông liên tiến trình",
+    "count": 13
+   },
+   {
+    "topic": "Bộ điều phối",
+    "count": 3
+   },
+   {
+    "topic": "Điều phối đa xử lý",
+    "count": 3
+   },
+   {
+    "topic": "Trạng thái tiến trình",
+    "count": 2
+   },
+   {
+    "topic": "Tiêu chuẩn điều phối",
+    "count": 2
+   },
+   {
+    "topic": "Điều phối CPU có vào ra",
+    "count": 2
+   },
+   {
+    "topic": "Đa chương trình",
+    "count": 1
+   },
+   {
+    "topic": "Luồng (thread)",
+    "count": 1
+   },
+   {
+    "topic": "Bộ nhớ của tiến trình",
+    "count": 1
+   },
+   {
+    "topic": "Chuyển ngữ cảnh",
+    "count": 1
+   },
+   {
+    "topic": "Quản lý tiến trình",
+    "count": 1
+   },
+   {
+    "topic": "Ngắt và quản lý ngắt",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "os",
+  "chapter_id": "os-ch03",
+  "question_count": 318,
+  "in_past_exams": 84,
+  "by_type": {
+   "mcq": 253,
+   "multi_select": 33,
+   "short_answer": 31,
+   "essay": 1
+  },
+  "topics": [
+   {
+    "topic": "Bế tắc",
+    "count": 139
+   },
+   {
+    "topic": "Tài nguyên găng và đoạn găng",
+    "count": 49
+   },
+   {
+    "topic": "Đồng bộ",
+    "count": 43
+   },
+   {
+    "topic": "Bài tập Banker",
+    "count": 20
+   },
+   {
+    "topic": "Bài tập Semaphore",
+    "count": 20
+   },
+   {
+    "topic": "Semaphore và các bài toán đồng bộ",
+    "count": 19
+   },
+   {
+    "topic": "Đèn báo (semaphore)",
+    "count": 3
+   },
+   {
+    "topic": "Thuật toán Banker",
+    "count": 3
+   },
+   {
+    "topic": "Điều kiện của giải thuật điều độ",
+    "count": 2
+   },
+   {
+    "topic": "Đèn báo – giá trị biến",
+    "count": 2
+   },
+   {
+    "topic": "Tài nguyên găng",
+    "count": 2
+   },
+   {
+    "topic": "Xử lý bế tắc",
+    "count": 2
+   },
+   {
+    "topic": "Kiểm tra và xác lập (Test and Set)",
+    "count": 2
+   },
+   {
+    "topic": "Đồ thị phân phối tài nguyên",
+    "count": 2
+   },
+   {
+    "topic": "Đồng bộ bằng semaphore",
+    "count": 2
+   },
+   {
+    "topic": "Nhận biết bế tắc",
+    "count": 1
+   },
+   {
+    "topic": "Chờ đợi tích cực",
+    "count": 1
+   },
+   {
+    "topic": "Đồ thị chờ đợi",
+    "count": 1
+   },
+   {
+    "topic": "Đèn báo – điều độ thứ tự thực hiện",
+    "count": 1
+   },
+   {
+    "topic": "Kiểm tra và xác lập",
+    "count": 1
+   },
+   {
+    "topic": "Tương tranh giữa các luồng",
+    "count": 1
+   },
+   {
+    "topic": "Đồ thị cung cấp tài nguyên",
+    "count": 1
+   },
+   {
+    "topic": "Công cụ điều độ tiến trình",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "os",
+  "chapter_id": "os-ch04",
+  "question_count": 150,
+  "in_past_exams": 62,
+  "by_type": {
+   "mcq": 140,
+   "short_answer": 10
+  },
+  "topics": [
+   {
+    "topic": "Phân trang và phân đoạn",
+    "count": 42
+   },
+   {
+    "topic": "Cấu trúc chương trình và địa chỉ",
+    "count": 32
+   },
+   {
+    "topic": "Phân vùng bộ nhớ",
+    "count": 25
+   },
+   {
+    "topic": "Bộ nhớ ảo và thay thế trang",
+    "count": 12
+   },
+   {
+    "topic": "Phân đoạn",
+    "count": 6
+   },
+   {
+    "topic": "Kết hợp phân trang – phân đoạn",
+    "count": 5
+   },
+   {
+    "topic": "Thuật toán đổi trang",
+    "count": 4
+   },
+   {
+    "topic": "Thay thế trang",
+    "count": 4
+   },
+   {
+    "topic": "Phân mảnh bộ nhớ",
+    "count": 3
+   },
+   {
+    "topic": "Phân chương động – Buddy",
+    "count": 2
+   },
+   {
+    "topic": "Phân trang",
+    "count": 2
+   },
+   {
+    "topic": "Địa chỉ trong phân trang",
+    "count": 2
+   },
+   {
+    "topic": "Cấu trúc chương trình",
+    "count": 1
+   },
+   {
+    "topic": "Phân chương động – chọn vùng trống",
+    "count": 1
+   },
+   {
+    "topic": "Liên kết chương trình",
+    "count": 1
+   },
+   {
+    "topic": "Cấp phát vùng nhớ",
+    "count": 1
+   },
+   {
+    "topic": "Trang nhiều mức",
+    "count": 1
+   },
+   {
+    "topic": "Buddy Allocation",
+    "count": 1
+   },
+   {
+    "topic": "Bảng quản lý trang",
+    "count": 1
+   },
+   {
+    "topic": "Phân chương cố định",
+    "count": 1
+   },
+   {
+    "topic": "Cấu trúc nạp động",
+    "count": 1
+   },
+   {
+    "topic": "Lỗi trang",
+    "count": 1
+   },
+   {
+    "topic": "Quản lý bộ nhớ",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "os",
+  "chapter_id": "os-ch05",
+  "question_count": 160,
+  "in_past_exams": 41,
+  "by_type": {
+   "mcq": 152,
+   "short_answer": 7,
+   "multi_select": 1
+  },
+  "topics": [
+   {
+    "topic": "Hệ thống file FAT, Boot và phân vùng",
+    "count": 81
+   },
+   {
+    "topic": "Đĩa từ",
+    "count": 35
+   },
+   {
+    "topic": "File và thư mục",
+    "count": 28
+   },
+   {
+    "topic": "FAT – Boot sector",
+    "count": 3
+   },
+   {
+    "topic": "Thao tác với file",
+    "count": 3
+   },
+   {
+    "topic": "Thư mục dùng chung",
+    "count": 2
+   },
+   {
+    "topic": "Thao tác file",
+    "count": 2
+   },
+   {
+    "topic": "FAT32 – giải mã bảng FAT và bản ghi file",
+    "count": 1
+   },
+   {
+    "topic": "Trường ngày tháng trong FAT",
+    "count": 1
+   },
+   {
+    "topic": "An toàn tệp",
+    "count": 1
+   },
+   {
+    "topic": "Bảng phân chương",
+    "count": 1
+   },
+   {
+    "topic": "Địa chỉ sector trên đĩa",
+    "count": 1
+   },
+   {
+    "topic": "Phân phối chỉ mục",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "os",
+  "chapter_id": "os-ch06",
+  "question_count": 70,
+  "in_past_exams": 26,
+  "by_type": {
+   "mcq": 61,
+   "multi_select": 4,
+   "short_answer": 5
+  },
+  "topics": [
+   {
+    "topic": "Quản lý vào ra và thiết bị",
+    "count": 63
+   },
+   {
+    "topic": "Vùng đệm",
+    "count": 3
+   },
+   {
+    "topic": "Điều phối truy nhập đĩa",
+    "count": 1
+   },
+   {
+    "topic": "Ngắt",
+    "count": 1
+   },
+   {
+    "topic": "Quản lý vào ra",
+    "count": 1
+   },
+   {
+    "topic": "Kỹ thuật SPOOL",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "ktpm",
+  "chapter_id": "ktpm-ch01",
+  "question_count": 91,
+  "in_past_exams": 13,
+  "by_type": {
+   "mcq": 76,
+   "true_false": 8,
+   "multi_select": 5,
+   "essay": 2
+  },
+  "topics": [
+   {
+    "topic": "Quiz LMS Tuần 1–2",
+    "count": 20
+   },
+   {
+    "topic": "Quiz nhập môn CNPM (2023)",
+    "count": 19
+   },
+   {
+    "topic": "Tổng hợp / Kiểm tra bài tập lớn (Pr)",
+    "count": 14
+   },
+   {
+    "topic": "Ôn tập tổng hợp IT3180",
+    "count": 9
+   },
+   {
+    "topic": "Đề thi thử 20221",
+    "count": 6
+   },
+   {
+    "topic": "Quiz cô Mai Anh — Phần 1 (Forms)",
+    "count": 5
+   },
+   {
+    "topic": "Đề thi cuối kỳ 20221 (kíp 3.1)",
+    "count": 5
+   },
+   {
+    "topic": "Đề thi cuối kỳ 20211",
+    "count": 5
+   },
+   {
+    "topic": "Quiz cô Mai Anh — Google Forms (UML & Thiết kế)",
+    "count": 3
+   },
+   {
+    "topic": "Quiz cô Mai Anh — Slide SE Introduction",
+    "count": 2
+   },
+   {
+    "topic": "Đề thi cuối kỳ 20191",
+    "count": 2
+   },
+   {
+    "topic": "Đề thi giữa kỳ 20231 (UML Use Case)",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "ktpm",
+  "chapter_id": "ktpm-ch02",
+  "question_count": 88,
+  "in_past_exams": 12,
+  "by_type": {
+   "mcq": 86,
+   "essay": 2
+  },
+  "topics": [
+   {
+    "topic": "Quiz LMS Tuần 1–2 (Vòng đời phần mềm)",
+    "count": 28
+   },
+   {
+    "topic": "Quiz nhập môn CNPM (2023)",
+    "count": 20
+   },
+   {
+    "topic": "Ôn tập tổng hợp IT3180",
+    "count": 12
+   },
+   {
+    "topic": "Quiz cô Mai Anh — Phần 1 (Forms)",
+    "count": 12
+   },
+   {
+    "topic": "Đề thi cuối kỳ 20221 (kíp 3.1)",
+    "count": 8
+   },
+   {
+    "topic": "Đề thi cuối kỳ 20191",
+    "count": 3
+   },
+   {
+    "topic": "Đề thi thử 20221",
+    "count": 3
+   },
+   {
+    "topic": "Đề thi cuối kỳ 20211",
+    "count": 1
+   },
+   {
+    "topic": "Chương 2: Vòng đời phần mềm",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "ktpm",
+  "chapter_id": "ktpm-ch03",
+  "question_count": 65,
+  "in_past_exams": 6,
+  "by_type": {
+   "mcq": 62,
+   "true_false": 1,
+   "multi_select": 1,
+   "essay": 1
+  },
+  "topics": [
+   {
+    "topic": "Phương pháp Agile",
+    "count": 40
+   },
+   {
+    "topic": "Ôn tập tổng hợp IT3180",
+    "count": 8
+   },
+   {
+    "topic": "Tổng hợp / Kiểm tra bài tập lớn (Pr)",
+    "count": 5
+   },
+   {
+    "topic": "Đề thi cuối kỳ 20221 (kíp 3.1)",
+    "count": 4
+   },
+   {
+    "topic": "Quiz nhập môn CNPM (2023)",
+    "count": 2
+   },
+   {
+    "topic": "Đề thi thử 20221",
+    "count": 2
+   },
+   {
+    "topic": "Quiz cô Mai Anh — Phần 1 (Forms)",
+    "count": 1
+   },
+   {
+    "topic": "Đề thi cuối kỳ 20191",
+    "count": 1
+   },
+   {
+    "topic": "Đề thi cuối kỳ 20211",
+    "count": 1
+   },
+   {
+    "topic": "Chương 3: Phương pháp Agile",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "ktpm",
+  "chapter_id": "ktpm-ch04",
+  "question_count": 68,
+  "in_past_exams": 4,
+  "by_type": {
+   "mcq": 63,
+   "true_false": 2,
+   "essay": 3
+  },
+  "topics": [
+   {
+    "topic": "Quản lý dự án phần mềm",
+    "count": 40
+   },
+   {
+    "topic": "Quiz nhập môn CNPM (2023)",
+    "count": 6
+   },
+   {
+    "topic": "Tổng hợp / Kiểm tra bài tập lớn (Pr)",
+    "count": 5
+   },
+   {
+    "topic": "Ôn tập tổng hợp IT3180",
+    "count": 5
+   },
+   {
+    "topic": "Quiz cô Mai Anh — Phần 1 (Forms)",
+    "count": 4
+   },
+   {
+    "topic": "Đề thi thử 20221",
+    "count": 3
+   },
+   {
+    "topic": "Đề thi cuối kỳ 20221 (kíp 3.1)",
+    "count": 2
+   },
+   {
+    "topic": "Đề thi cuối kỳ 20211",
+    "count": 2
+   },
+   {
+    "topic": "Chương 4: Quản lý dự án phần mềm",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "ktpm",
+  "chapter_id": "ktpm-ch05",
+  "question_count": 74,
+  "in_past_exams": 12,
+  "by_type": {
+   "mcq": 72,
+   "multi_select": 1,
+   "essay": 1
+  },
+  "topics": [
+   {
+    "topic": "Quản lý cấu hình phần mềm",
+    "count": 40
+   },
+   {
+    "topic": "Ôn tập tổng hợp IT3180",
+    "count": 9
+   },
+   {
+    "topic": "Đề thi cuối kỳ 20221 (kíp 3.1)",
+    "count": 6
+   },
+   {
+    "topic": "Tổng hợp / Kiểm tra bài tập lớn (Pr)",
+    "count": 5
+   },
+   {
+    "topic": "Quiz nhập môn CNPM (2023)",
+    "count": 4
+   },
+   {
+    "topic": "Đề thi cuối kỳ 20191",
+    "count": 4
+   },
+   {
+    "topic": "Đề thi thử 20221",
+    "count": 3
+   },
+   {
+    "topic": "Đề thi cuối kỳ 20211",
+    "count": 2
+   },
+   {
+    "topic": "Chương 5: Quản lý cấu hình phần mềm",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "ktpm",
+  "chapter_id": "ktpm-ch06",
+  "question_count": 162,
+  "in_past_exams": 22,
+  "by_type": {
+   "mcq": 122,
+   "true_false": 5,
+   "multi_select": 28,
+   "short_answer": 1,
+   "essay": 6
+  },
+  "topics": [
+   {
+    "topic": "Kỹ nghệ yêu cầu phần mềm",
+    "count": 65
+   },
+   {
+    "topic": "Quiz cô Mai Anh — Slide SE Introduction",
+    "count": 26
+   },
+   {
+    "topic": "Quiz nhập môn CNPM (2023)",
+    "count": 17
+   },
+   {
+    "topic": "Ôn tập tổng hợp IT3180",
+    "count": 16
+   },
+   {
+    "topic": "Đề thi giữa kỳ 20231 (UML Use Case)",
+    "count": 9
+   },
+   {
+    "topic": "Tổng hợp / Kiểm tra bài tập lớn (Pr)",
+    "count": 8
+   },
+   {
+    "topic": "Quiz cô Mai Anh — Phần 1 (Forms)",
+    "count": 6
+   },
+   {
+    "topic": "Đề thi cuối kỳ 20221 (kíp 3.1)",
+    "count": 4
+   },
+   {
+    "topic": "Đề thi cuối kỳ 20211",
+    "count": 4
+   },
+   {
+    "topic": "Đề thi cuối kỳ 20191",
+    "count": 3
+   },
+   {
+    "topic": "Đề thi thử 20221",
+    "count": 1
+   },
+   {
+    "topic": "Kế thừa Actor và Use Case trong UML (1.5 điểm)",
+    "count": 1
+   },
+   {
+    "topic": "Vẽ biểu đồ Use Case đặt hàng CD/DVD/Book (2.0 điểm)",
+    "count": 1
+   },
+   {
+    "topic": "Chương 6: Kỹ nghệ yêu cầu phần mềm",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "ktpm",
+  "chapter_id": "ktpm-ch07",
+  "question_count": 159,
+  "in_past_exams": 20,
+  "by_type": {
+   "mcq": 140,
+   "multi_select": 14,
+   "essay": 5
+  },
+  "topics": [
+   {
+    "topic": "Thiết kế phần mềm",
+    "count": 60
+   },
+   {
+    "topic": "Ôn tập tổng hợp IT3180",
+    "count": 29
+   },
+   {
+    "topic": "Quiz nhập môn CNPM (2023)",
+    "count": 18
+   },
+   {
+    "topic": "Quiz cô Mai Anh — Google Forms (UML & Thiết kế)",
+    "count": 17
+   },
+   {
+    "topic": "Tổng hợp / Kiểm tra bài tập lớn (Pr)",
+    "count": 9
+   },
+   {
+    "topic": "Đề thi cuối kỳ 20211",
+    "count": 7
+   },
+   {
+    "topic": "Đề thi cuối kỳ 20191",
+    "count": 6
+   },
+   {
+    "topic": "Đề thi cuối kỳ 20221 (kíp 3.1)",
+    "count": 6
+   },
+   {
+    "topic": "Quiz cô Mai Anh — Slide SE Introduction",
+    "count": 2
+   },
+   {
+    "topic": "Đề thi thử 20221",
+    "count": 2
+   },
+   {
+    "topic": "Quiz cô Mai Anh — Phần 1 (Forms)",
+    "count": 1
+   },
+   {
+    "topic": "Xác định quan hệ trong biểu đồ lớp UML (1.5 điểm)",
+    "count": 1
+   },
+   {
+    "topic": "Chương 7: Thiết kế phần mềm",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "ktpm",
+  "chapter_id": "ktpm-ch08",
+  "question_count": 42,
+  "in_past_exams": 4,
+  "by_type": {
+   "mcq": 39,
+   "multi_select": 2,
+   "essay": 1
+  },
+  "topics": [
+   {
+    "topic": "Xây dựng phần mềm",
+    "count": 20
+   },
+   {
+    "topic": "Tổng hợp / Kiểm tra bài tập lớn (Pr)",
+    "count": 8
+   },
+   {
+    "topic": "Ôn tập tổng hợp IT3180",
+    "count": 5
+   },
+   {
+    "topic": "Đề thi cuối kỳ 20221 (kíp 3.1)",
+    "count": 4
+   },
+   {
+    "topic": "Đề thi thử 20221",
+    "count": 3
+   },
+   {
+    "topic": "Quiz nhập môn CNPM (2023)",
+    "count": 1
+   },
+   {
+    "topic": "Chương 8: Xây dựng phần mềm",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "ktpm",
+  "chapter_id": "ktpm-ch09",
+  "question_count": 112,
+  "in_past_exams": 10,
+  "by_type": {
+   "mcq": 77,
+   "multi_select": 30,
+   "true_false": 2,
+   "essay": 3
+  },
+  "topics": [
+   {
+    "topic": "Đảm bảo chất lượng phần mềm",
+    "count": 60
+   },
+   {
+    "topic": "Quiz nhập môn CNPM (2023)",
+    "count": 13
+   },
+   {
+    "topic": "Ôn tập tổng hợp IT3180",
+    "count": 12
+   },
+   {
+    "topic": "Tổng hợp / Kiểm tra bài tập lớn (Pr)",
+    "count": 11
+   },
+   {
+    "topic": "Đề thi cuối kỳ 20221 (kíp 3.1)",
+    "count": 6
+   },
+   {
+    "topic": "Đề thi thử 20221",
+    "count": 3
+   },
+   {
+    "topic": "Quiz cô Mai Anh — Phần 1 (Forms)",
+    "count": 2
+   },
+   {
+    "topic": "Đề thi cuối kỳ 20191",
+    "count": 2
+   },
+   {
+    "topic": "Đề thi cuối kỳ 20211",
+    "count": 2
+   },
+   {
+    "topic": "Chương 9: Đảm bảo chất lượng phần mềm",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "ttud",
+  "chapter_id": "ttud-ch01",
+  "question_count": 37,
+  "in_past_exams": 0,
+  "by_type": {
+   "coding_problem": 10,
+   "mcq": 27
+  },
+  "topics": [
+   {
+    "topic": "Tràn số và kiểu dữ liệu",
+    "count": 4
+   },
+   {
+    "topic": "vector",
+    "count": 4
+   },
+   {
+    "topic": "stack",
+    "count": 4
+   },
+   {
+    "topic": "set",
+    "count": 4
+   },
+   {
+    "topic": "priority_queue",
+    "count": 4
+   },
+   {
+    "topic": "list",
+    "count": 3
+   },
+   {
+    "topic": "string",
+    "count": 3
+   },
+   {
+    "topic": "queue",
+    "count": 3
+   },
+   {
+    "topic": "map",
+    "count": 3
+   },
+   {
+    "topic": "Xử lý tràn số (P.01.01.01)",
+    "count": 1
+   },
+   {
+    "topic": "map, sắp xếp",
+    "count": 1
+   },
+   {
+    "topic": "set: lower_bound, upper_bound",
+    "count": 1
+   },
+   {
+    "topic": "list: chèn, xóa tại iterator",
+    "count": 1
+   },
+   {
+    "topic": "string: substr, replace",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "ttud",
+  "chapter_id": "ttud-ch02",
+  "question_count": 39,
+  "in_past_exams": 0,
+  "by_type": {
+   "coding_problem": 16,
+   "mcq": 23
+  },
+  "topics": [
+   {
+    "topic": "Segment Tree",
+    "count": 8
+   },
+   {
+    "topic": "Hai con trỏ cùng chiều",
+    "count": 5
+   },
+   {
+    "topic": "RMQ và Sparse Table",
+    "count": 5
+   },
+   {
+    "topic": "Mảng cộng dồn 1D",
+    "count": 4
+   },
+   {
+    "topic": "Mảng cộng dồn 2D",
+    "count": 4
+   },
+   {
+    "topic": "Hai con trỏ ngược chiều",
+    "count": 4
+   },
+   {
+    "topic": "RMQ – Sparse Table",
+    "count": 2
+   },
+   {
+    "topic": "Mảng cộng dồn 1D (P.02.02.01)",
+    "count": 1
+   },
+   {
+    "topic": "Mảng cộng dồn 2D (P.02.02.02)",
+    "count": 1
+   },
+   {
+    "topic": "2 con trỏ ngược chiều (P.02.02.03)",
+    "count": 1
+   },
+   {
+    "topic": "2 con trỏ cùng chiều (P.02.02.04)",
+    "count": 1
+   },
+   {
+    "topic": "RMQ — Sparse Table (P.02.03.01)",
+    "count": 1
+   },
+   {
+    "topic": "Segment Tree (P.02.03.02)",
+    "count": 1
+   },
+   {
+    "topic": "Mảng cộng dồn (mảng hiệu)",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "ttud",
+  "chapter_id": "ttud-ch03",
+  "question_count": 23,
+  "in_past_exams": 0,
+  "by_type": {
+   "coding_problem": 10,
+   "mcq": 13
+  },
+  "topics": [
+   {
+    "topic": "Quay lui",
+    "count": 3
+   },
+   {
+    "topic": "CBUS",
+    "count": 3
+   },
+   {
+    "topic": "CVRP",
+    "count": 3
+   },
+   {
+    "topic": "Nhánh và cận",
+    "count": 2
+   },
+   {
+    "topic": "Cắt vật liệu 2D",
+    "count": 2
+   },
+   {
+    "topic": "Quay lui liệt kê",
+    "count": 2
+   },
+   {
+    "topic": "CBUS — Nhánh & Cận",
+    "count": 1
+   },
+   {
+    "topic": "Cắt vật liệu 2D (Bin Packing 2D)",
+    "count": 1
+   },
+   {
+    "topic": "CVRP — Lộ trình xe tải giao hàng",
+    "count": 1
+   },
+   {
+    "topic": "Quay lui – N quân hậu",
+    "count": 1
+   },
+   {
+    "topic": "Nhánh và cận – TSP",
+    "count": 1
+   },
+   {
+    "topic": "Nhánh và cận – CBUS",
+    "count": 1
+   },
+   {
+    "topic": "Quay lui – cắt vật liệu 2D",
+    "count": 1
+   },
+   {
+    "topic": "Nhánh và cận – CVRP",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "ttud",
+  "chapter_id": "ttud-ch04a",
+  "question_count": 17,
+  "in_past_exams": 0,
+  "by_type": {
+   "coding_problem": 6,
+   "mcq": 11
+  },
+  "topics": [
+   {
+    "topic": "Đổi tiền tham lam",
+    "count": 3
+   },
+   {
+    "topic": "Cái túi tham lam",
+    "count": 3
+   },
+   {
+    "topic": "Chọn công việc không giao nhau",
+    "count": 3
+   },
+   {
+    "topic": "Nguyên lý tham lam",
+    "count": 2
+   },
+   {
+    "topic": "Tập đoạn thẳng không giao nhau",
+    "count": 1
+   },
+   {
+    "topic": "Tham lam – chọn công việc",
+    "count": 1
+   },
+   {
+    "topic": "Tham lam – lập lịch",
+    "count": 1
+   },
+   {
+    "topic": "Tham lam – priority_queue",
+    "count": 1
+   },
+   {
+    "topic": "Tham lam – đổi tiền",
+    "count": 1
+   },
+   {
+    "topic": "Tham lam – cái túi",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "ttud",
+  "chapter_id": "ttud-ch04b",
+  "question_count": 25,
+  "in_past_exams": 0,
+  "by_type": {
+   "mcq": 17,
+   "coding_problem": 8
+  },
+  "topics": [
+   {
+    "topic": "Tìm kiếm nhị phân",
+    "count": 4
+   },
+   {
+    "topic": "Lũy thừa nhị phân",
+    "count": 4
+   },
+   {
+    "topic": "Chia để trị và định lý thợ",
+    "count": 3
+   },
+   {
+    "topic": "Merge Sort",
+    "count": 3
+   },
+   {
+    "topic": "Đoạn con tổng lớn nhất (chia để trị)",
+    "count": 2
+   },
+   {
+    "topic": "Xâu Fibonacci",
+    "count": 2
+   },
+   {
+    "topic": "Merge Sort – nghịch thế",
+    "count": 1
+   },
+   {
+    "topic": "Đoạn con tổng lớn nhất",
+    "count": 1
+   },
+   {
+    "topic": "Tìm kiếm nhị phân trên số nguyên",
+    "count": 1
+   },
+   {
+    "topic": "Tìm kiếm nhị phân câu trả lời",
+    "count": 1
+   },
+   {
+    "topic": "Tìm kiếm nhị phân trên số thực",
+    "count": 1
+   },
+   {
+    "topic": "Giảm để trị – xâu Fibonacci",
+    "count": 1
+   },
+   {
+    "topic": "Nhị phân hàm mũ trên ma trận",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "ttud",
+  "chapter_id": "ttud-ch04c",
+  "question_count": 30,
+  "in_past_exams": 0,
+  "by_type": {
+   "coding_problem": 10,
+   "mcq": 20
+  },
+  "topics": [
+   {
+    "topic": "Dãy con tăng dài nhất (LIS)",
+    "count": 4
+   },
+   {
+    "topic": "Quy hoạch động bitmask (TSP)",
+    "count": 4
+   },
+   {
+    "topic": "Nguyên lý quy hoạch động",
+    "count": 3
+   },
+   {
+    "topic": "Đoạn con tổng lớn nhất (Kadane)",
+    "count": 3
+   },
+   {
+    "topic": "Đổi tiền quy hoạch động",
+    "count": 3
+   },
+   {
+    "topic": "Dãy con chung dài nhất (LCS)",
+    "count": 3
+   },
+   {
+    "topic": "Quy hoạch động – LCS",
+    "count": 2
+   },
+   {
+    "topic": "Quy hoạch động – đổi tiền",
+    "count": 2
+   },
+   {
+    "topic": "DP Bitmask — TSP",
+    "count": 1
+   },
+   {
+    "topic": "Quy hoạch động – cái túi",
+    "count": 1
+   },
+   {
+    "topic": "Quy hoạch động – LIS",
+    "count": 1
+   },
+   {
+    "topic": "Quy hoạch động – Kadane, truy vết",
+    "count": 1
+   },
+   {
+    "topic": "Quy hoạch động bitmask",
+    "count": 1
+   },
+   {
+    "topic": "Quy hoạch động – LIS, truy vết",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "ttud",
+  "chapter_id": "ttud-ch05a",
+  "question_count": 34,
+  "in_past_exams": 0,
+  "by_type": {
+   "coding_problem": 12,
+   "mcq": 22
+  },
+  "topics": [
+   {
+    "topic": "DFS và phân loại cạnh",
+    "count": 4
+   },
+   {
+    "topic": "BFS, DSU, Kruskal, Dijkstra (bổ trợ)",
+    "count": 4
+   },
+   {
+    "topic": "Cạnh cầu",
+    "count": 3
+   },
+   {
+    "topic": "Đỉnh khớp",
+    "count": 3
+   },
+   {
+    "topic": "Thành phần liên thông mạnh (Tarjan)",
+    "count": 3
+   },
+   {
+    "topic": "Tổng đường đi trên cây (đổi gốc)",
+    "count": 3
+   },
+   {
+    "topic": "Đường đi dài nhất trên cây",
+    "count": 2
+   },
+   {
+    "topic": "Tổng đường đi trên cây (Rerooting DP)",
+    "count": 1
+   },
+   {
+    "topic": "BFS (bổ trợ)",
+    "count": 1
+   },
+   {
+    "topic": "DFS – liên thông, chu trình",
+    "count": 1
+   },
+   {
+    "topic": "Dijkstra (bổ trợ)",
+    "count": 1
+   },
+   {
+    "topic": "Kruskal – DSU (bổ trợ)",
+    "count": 1
+   },
+   {
+    "topic": "DFS – phân loại cạnh",
+    "count": 1
+   },
+   {
+    "topic": "DFS – cạnh cầu (Num, Low)",
+    "count": 1
+   },
+   {
+    "topic": "DFS – đỉnh khớp (Num, Low)",
+    "count": 1
+   },
+   {
+    "topic": "Tarjan – SCC",
+    "count": 1
+   },
+   {
+    "topic": "Cây – hai lần DFS",
+    "count": 1
+   },
+   {
+    "topic": "Cây – DFS1 và DFS2 (đổi gốc)",
+    "count": 1
+   },
+   {
+    "topic": "Các tập rời nhau (DSU)",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "ttud",
+  "chapter_id": "ttud-ch05b",
+  "question_count": 20,
+  "in_past_exams": 0,
+  "by_type": {
+   "mcq": 16,
+   "coding_problem": 4
+  },
+  "topics": [
+   {
+    "topic": "Thuật toán Hungary",
+    "count": 5
+   },
+   {
+    "topic": "Luồng và lát cắt",
+    "count": 3
+   },
+   {
+    "topic": "Đồ thị tăng luồng, Ford–Fulkerson",
+    "count": 3
+   },
+   {
+    "topic": "Edmonds–Karp",
+    "count": 3
+   },
+   {
+    "topic": "Cặp ghép hai phía, đường mở",
+    "count": 3
+   },
+   {
+    "topic": "Luồng cực đại – Edmonds–Karp",
+    "count": 1
+   },
+   {
+    "topic": "Cặp ghép hai phía – Kuhn",
+    "count": 1
+   },
+   {
+    "topic": "Luồng cực đại – lát cắt cực tiểu",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "ttud",
+  "chapter_id": "ttud-ch06",
+  "question_count": 24,
+  "in_past_exams": 0,
+  "by_type": {
+   "coding_problem": 8,
+   "mcq": 16
+  },
+  "topics": [
+   {
+    "topic": "Bao lồi",
+    "count": 5
+   },
+   {
+    "topic": "Tích có hướng, hướng quay",
+    "count": 3
+   },
+   {
+    "topic": "Đường thẳng, giao đoạn thẳng",
+    "count": 3
+   },
+   {
+    "topic": "Diện tích đa giác",
+    "count": 3
+   },
+   {
+    "topic": "Điểm trong đa giác lồi",
+    "count": 3
+   },
+   {
+    "topic": "Khoảng cách và tích vô hướng",
+    "count": 2
+   },
+   {
+    "topic": "Tìm bao lồi (P.08.13.05)",
+    "count": 1
+   },
+   {
+    "topic": "Kiểm tra điểm trong đa giác lồi (P.08.13.06)",
+    "count": 1
+   },
+   {
+    "topic": "Tích có hướng, tích vô hướng",
+    "count": 1
+   },
+   {
+    "topic": "Giao hai đoạn thẳng",
+    "count": 1
+   },
+   {
+    "topic": "Phương trình đường thẳng",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "ttud",
+  "chapter_id": "ttud-ch07",
+  "question_count": 20,
+  "in_past_exams": 0,
+  "by_type": {
+   "mcq": 13,
+   "coding_problem": 7
+  },
+  "topics": [
+   {
+    "topic": "Boyer–Moore",
+    "count": 5
+   },
+   {
+    "topic": "KMP",
+    "count": 5
+   },
+   {
+    "topic": "Rabin–Karp",
+    "count": 4
+   },
+   {
+    "topic": "KMP – tìm mọi vị trí",
+    "count": 1
+   },
+   {
+    "topic": "Tiền tố – Trie hoặc băm",
+    "count": 1
+   },
+   {
+    "topic": "KMP – chu kỳ xâu",
+    "count": 1
+   },
+   {
+    "topic": "Rabin–Karp – băm cửa sổ trượt",
+    "count": 1
+   },
+   {
+    "topic": "KMP – hàm π",
+    "count": 1
+   },
+   {
+    "topic": "Rabin–Karp – va chạm",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "ttud",
+  "chapter_id": "ttud-ch08",
+  "question_count": 16,
+  "in_past_exams": 0,
+  "by_type": {
+   "short_answer": 1,
+   "mcq": 11,
+   "coding_problem": 4
+  },
+  "topics": [
+   {
+    "topic": "Phép quy dẫn, chứng minh NP-đầy đủ",
+    "count": 4
+   },
+   {
+    "topic": "Lớp P, NP, NPC",
+    "count": 3
+   },
+   {
+    "topic": "Bài toán quyết định và tối ưu",
+    "count": 2
+   },
+   {
+    "topic": "Tiếp cận bài toán NP-khó",
+    "count": 2
+   },
+   {
+    "topic": "Chứng minh TSP quyết định là NP-đầy đủ",
+    "count": 1
+   },
+   {
+    "topic": "Lớp NP – kiểm chứng",
+    "count": 1
+   },
+   {
+    "topic": "Phép quy dẫn đa thức",
+    "count": 1
+   },
+   {
+    "topic": "Bài toán NP-đầy đủ – QHĐ giả đa thức",
+    "count": 1
+   },
+   {
+    "topic": "Bài toán NP-khó – quay lui",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "tthcm",
+  "chapter_id": "tthcm-ch02",
+  "question_count": 1,
+  "in_past_exams": 0,
+  "by_type": {
+   "essay": 1
+  },
+  "topics": [
+   {
+    "topic": "Cơ sở lý luận hình thành tư tưởng Hồ Chí Minh",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "tthcm",
+  "chapter_id": "tthcm-ch03",
+  "question_count": 2,
+  "in_past_exams": 0,
+  "by_type": {
+   "essay": 2
+  },
+  "topics": [
+   {
+    "topic": "Con đường cách mạng vô sản",
+    "count": 1
+   },
+   {
+    "topic": "Lực lượng cách mạng giải phóng dân tộc",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "tthcm",
+  "chapter_id": "tthcm-ch04",
+  "question_count": 4,
+  "in_past_exams": 0,
+  "by_type": {
+   "essay": 4
+  },
+  "topics": [
+   {
+    "topic": "Nguyên tắc tập trung dân chủ",
+    "count": 1
+   },
+   {
+    "topic": "Tự phê bình và phê bình",
+    "count": 1
+   },
+   {
+    "topic": "Đảng liên hệ mật thiết với nhân dân",
+    "count": 1
+   },
+   {
+    "topic": "Nhà nước pháp quyền",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "tthcm",
+  "chapter_id": "tthcm-ch05",
+  "question_count": 2,
+  "in_past_exams": 0,
+  "by_type": {
+   "essay": 2
+  },
+  "topics": [
+   {
+    "topic": "Lực lượng khối đại đoàn kết dân tộc",
+    "count": 1
+   },
+   {
+    "topic": "Phương thức xây dựng khối đại đoàn kết",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "subject_id": "tthcm",
+  "chapter_id": "tthcm-ch06",
+  "question_count": 2,
+  "in_past_exams": 0,
+  "by_type": {
+   "essay": 2
+  },
+  "topics": [
+   {
+    "topic": "Chuẩn mực đạo đức cách mạng",
+    "count": 1
+   },
+   {
+    "topic": "Văn hóa và quan hệ với các lĩnh vực khác",
+    "count": 1
+   }
+  ]
+ }
+]

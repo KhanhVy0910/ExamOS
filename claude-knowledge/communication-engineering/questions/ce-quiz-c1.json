@@ -1,0 +1,758 @@
+{
+ "doc": "ce-quiz-c1",
+ "source": "communication-engineering/exercises/Quiz-1-_-Bài-tập-luyện-tập-Chương-1-_-IT4593-Courseware-_-MOOC-daotao.ai.pdf",
+ "questions": [
+  {
+   "id": "ce-quiz-c1:01",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Giới thiệu kỹ thuật truyền thông",
+   "type": "single",
+   "stem": "Khái niệm viễn thông (telecommunication) được hiểu là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Quá trình truyền đạt và chia sẻ thông tin giữa các cá nhân nhằm đạt được sự thấu hiểu lẫn nhau."
+    },
+    {
+     "key": "B",
+     "text": "Quá trình chuyển dữ liệu thành trải nghiệm liền mạch trong mọi kịch bản số của đời sống hiện đại."
+    },
+    {
+     "key": "C",
+     "text": "Quá trình truyền tải và trao đổi thông tin giữa hai hay nhiều điểm cách xa nhau thông qua các phương tiện kỹ thuật như sóng vô tuyến, cáp quang, hoặc mạng Internet."
+    },
+    {
+     "key": "D",
+     "text": "Quá trình mã hóa và giải mã dữ liệu để tăng cường bảo mật lớp vật lý."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c1",
+     "pages": [
+      1
+     ],
+     "no": 1,
+     "platform_id": null
+    }
+   ]
+  },
+  {
+   "id": "ce-quiz-c1:02",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Giới thiệu kỹ thuật truyền thông",
+   "type": "single",
+   "stem": "Quá trình số hóa (digitization) để chuyển tín hiệu tương tự (analog) sang tín hiệu số (digital) bao gồm mấy bước chính?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hai bước: Lấy mẫu và Mã hóa."
+    },
+    {
+     "key": "B",
+     "text": "Ba bước: Lấy mẫu, Lượng tử hóa và Mã hóa."
+    },
+    {
+     "key": "C",
+     "text": "Bốn bước: Thu thập, Tổ chức dữ liệu, Tóm tắt và Phân tích."
+    },
+    {
+     "key": "D",
+     "text": "Một bước: Lượng tử hóa."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c1",
+     "pages": [
+      1
+     ],
+     "no": 2,
+     "platform_id": null
+    }
+   ]
+  },
+  {
+   "id": "ce-quiz-c1:03",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Giới thiệu kỹ thuật truyền thông",
+   "type": "single",
+   "stem": "Trong kiến trúc cơ bản của hệ thống truyền thông số, mục đích chính của khối \"Mã hóa nguồn\" (Source Coding) là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thêm vào các bit dư thừa để giúp phát hiện và sửa lỗi có thể xảy ra trong quá trình truyền tín hiệu qua kênh."
+    },
+    {
+     "key": "B",
+     "text": "Loại bỏ phần dư thừa (redundancy) để giảm thiểu số bit cần thiết để biểu diễn tín hiệu đã số hóa."
+    },
+    {
+     "key": "C",
+     "text": "Chuyển đổi tín hiệu từ dạng tương tự sang tín hiệu số."
+    },
+    {
+     "key": "D",
+     "text": "Phân tách tín hiệu thành các thành phần đồng pha và vuông pha."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c1",
+     "pages": [
+      1,
+      2
+     ],
+     "no": 3,
+     "platform_id": null
+    }
+   ]
+  },
+  {
+   "id": "ce-quiz-c1:04",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Giới thiệu kỹ thuật truyền thông",
+   "type": "single",
+   "stem": "Khối \"Giải mã kênh\" (Channel Decoding) ở phía thu có vai trò gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Khôi phục lại dữ liệu gốc từ dạng nén về dạng đầy đủ ban đầu (Giải mã nguồn)."
+    },
+    {
+     "key": "B",
+     "text": "Phát hiện và sửa lỗi trong tín hiệu đã được mã hóa kênh bằng cách sử dụng các bit dư thừa."
+    },
+    {
+     "key": "C",
+     "text": "Tối đa hóa tỷ lệ tín hiệu so với nhiễu tại thời điểm lấy mẫu."
+    },
+    {
+     "key": "D",
+     "text": "Chuyển đổi các giá trị biên độ liên tục của tín hiệu lấy mẫu thành các giá trị rời rạc."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c1",
+     "pages": [
+      2
+     ],
+     "no": 4,
+     "platform_id": null
+    }
+   ]
+  },
+  {
+   "id": "ce-quiz-c1:05",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Giới thiệu kỹ thuật truyền thông",
+   "type": "single",
+   "stem": "Thế hệ mạng truyền thông di động nào là thế hệ đầu tiên chuyển từ việc sử dụng tín hiệu tương tự (analog) sang sử dụng tín hiệu kỹ thuật số (digital)?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1G."
+    },
+    {
+     "key": "B",
+     "text": "2G."
+    },
+    {
+     "key": "C",
+     "text": "3G."
+    },
+    {
+     "key": "D",
+     "text": "4G."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c1",
+     "pages": [
+      2
+     ],
+     "no": 5,
+     "platform_id": null
+    }
+   ]
+  },
+  {
+   "id": "ce-quiz-c1:06",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Giới thiệu kỹ thuật truyền thông",
+   "type": "single",
+   "stem": "Một trong những đặc trưng nổi bật của mạng 5G là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tốc độ tối đa lên tới 2.4kbps, chỉ hỗ trợ gọi thoại tương tự."
+    },
+    {
+     "key": "B",
+     "text": "Là thế hệ mạng dựa trên hệ thống toàn cầu cho thông tin di động (GSM)."
+    },
+    {
+     "key": "C",
+     "text": "Tốc độ truyền dữ liệu lên tới 10 Gbps và thời gian truyền lan (latency) là 1 ms."
+    },
+    {
+     "key": "D",
+     "text": "Cung cấp tốc độ lên tới 100Mbps - 1Gbps, mở ra kỷ nguyên xem video trực tuyến chất lượng cao."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c1",
+     "pages": [
+      2
+     ],
+     "no": 6,
+     "platform_id": null
+    }
+   ]
+  },
+  {
+   "id": "ce-quiz-c1:07",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Giới thiệu kỹ thuật truyền thông",
+   "type": "single",
+   "stem": "Trong truyền thông vệ tinh, loại vệ tinh nào hoạt động ở độ cao từ 200 đến 2.000 km và có đặc điểm độ trễ rất thấp (dưới 50 ms)?",
+   "options": [
+    {
+     "key": "A",
+     "text": "GEO (Geostationary Earth Orbit)."
+    },
+    {
+     "key": "B",
+     "text": "MEO (Medium Earth Orbit)."
+    },
+    {
+     "key": "C",
+     "text": "LEO (Low Earth Orbit)."
+    },
+    {
+     "key": "D",
+     "text": "GPS (Global Positioning System)."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c1",
+     "pages": [
+      2,
+      3
+     ],
+     "no": 7,
+     "platform_id": null
+    }
+   ]
+  },
+  {
+   "id": "ce-quiz-c1:08",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Giới thiệu kỹ thuật truyền thông",
+   "type": "single",
+   "stem": "Cho hệ thống có băng thông B = 20 [MHz], tỉ số tín hiệu trên nhiễu SNR=30 [dB]. Tính dung lượng kênh?",
+   "options": [
+    {
+     "key": "A",
+     "text": "199.345 [Mbps]"
+    },
+    {
+     "key": "B",
+     "text": "99.084 [Mbps]"
+    },
+    {
+     "key": "C",
+     "text": "99.084 [bps]"
+    },
+    {
+     "key": "D",
+     "text": "199.345 [bps]"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c1",
+     "pages": [
+      3
+     ],
+     "no": 8,
+     "platform_id": null
+    }
+   ]
+  },
+  {
+   "id": "ce-quiz-c1:09",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Giới thiệu kỹ thuật truyền thông",
+   "type": "single",
+   "stem": "Một kênh truyền sử dụng băng thông B = 10 [MHz] với công suất tín hiệu truyền là P = 100 [mW], nhiễu trắng có mật độ phổ công suất $N_0=10^{-9}$ [W/Hz]. Tính dung lượng kênh theo công thức Shannon.",
+   "options": [
+    {
+     "key": "A",
+     "text": "132.88 [Mbps]"
+    },
+    {
+     "key": "B",
+     "text": "34.59 [Mbps]"
+    },
+    {
+     "key": "C",
+     "text": "132.88 [bps]"
+    },
+    {
+     "key": "D",
+     "text": "34.59 [bps]"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c1",
+     "pages": [
+      3
+     ],
+     "no": 9,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c1_09.webp"
+   ],
+   "source_feedback": "= 𝑁_{0}"
+  },
+  {
+   "id": "ce-quiz-c1:10",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Giới thiệu kỹ thuật truyền thông",
+   "type": "single",
+   "stem": "Một sinh viên nghiên cứu mạng 5G với tốc độ truyền dữ liệu kỳ vọng là 1.5 [Gbps]. Giả sử SNR = 35 [dB], hãy tính băng thông tối thiểu cần thiết để đạt tốc độ này.",
+   "options": [
+    {
+     "key": "A",
+     "text": "130 [Hz]"
+    },
+    {
+     "key": "B",
+     "text": "291 [MHz]"
+    },
+    {
+     "key": "C",
+     "text": "130 [MHz]"
+    },
+    {
+     "key": "D",
+     "text": "291 [Hz]"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c1",
+     "pages": [
+      3,
+      4
+     ],
+     "no": 10,
+     "platform_id": null
+    }
+   ]
+  },
+  {
+   "id": "ce-quiz-c1:11",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Giới thiệu kỹ thuật truyền thông",
+   "type": "single",
+   "stem": "Tín hiệu rời rạc là tín hiệu có",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thời gian liên tục, biên độ rời rạc."
+    },
+    {
+     "key": "B",
+     "text": "Thời gian rời rạc, biên độ liên tục."
+    },
+    {
+     "key": "C",
+     "text": "Thời gian liên tục, biên độ liên tục."
+    },
+    {
+     "key": "D",
+     "text": "Thời gian rời rạc, biên độ rời rạc."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c1",
+     "pages": [
+      4
+     ],
+     "no": 11,
+     "platform_id": null
+    }
+   ]
+  },
+  {
+   "id": "ce-quiz-c1:12",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Giới thiệu kỹ thuật truyền thông",
+   "type": "multiple",
+   "stem": "Chọn những lý do trong truyền thông hiện đại, hầu hết các hệ thống đều ưu tiên sử dụng tín hiệu số thay vì tín hiệu tương tự?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tín hiệu số có thể dễ dàng xử lý trên máy tính."
+    },
+    {
+     "key": "B",
+     "text": "Tín hiệu số có khả năng chống nhiễu cao."
+    },
+    {
+     "key": "C",
+     "text": "Tín hiệu số có khả năng chống nhiễu hoàn toàn."
+    },
+    {
+     "key": "D",
+     "text": "Tín hiệu số có thể được truyền đi nhanh hơn tín hiệu tương tự."
+    }
+   ],
+   "answer": [
+    "A",
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c1",
+     "pages": [
+      4
+     ],
+     "no": 12,
+     "platform_id": null
+    }
+   ]
+  },
+  {
+   "id": "ce-quiz-c1:13",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Giới thiệu kỹ thuật truyền thông",
+   "type": "single",
+   "stem": "Trong các loại vệ tinh sau, vệ tinh nào có độ trễ cao nhất?",
+   "options": [
+    {
+     "key": "A",
+     "text": "GEO (geostationary earth orbit)."
+    },
+    {
+     "key": "B",
+     "text": "MEO (medium earth orbit)."
+    },
+    {
+     "key": "C",
+     "text": "LEO (low earth orbit)."
+    },
+    {
+     "key": "D",
+     "text": "Cả ba loại vệ tinh có độ trễ ngang nhau."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c1",
+     "pages": [
+      4,
+      5
+     ],
+     "no": 13,
+     "platform_id": null
+    }
+   ]
+  },
+  {
+   "id": "ce-quiz-c1:14",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Giới thiệu kỹ thuật truyền thông",
+   "type": "single",
+   "stem": "Kỹ thuật trải phổ nào được sử dụng trong công nghệ truyền thông Bluetooth?",
+   "options": [
+    {
+     "key": "A",
+     "text": "DSSS (Direct Sequence Spread Spectrum)."
+    },
+    {
+     "key": "B",
+     "text": "FHSS (Frequency Hopping Spread Spectrum)."
+    },
+    {
+     "key": "C",
+     "text": "OFDM (Orthogonal Frequency Division Multiplexing)."
+    },
+    {
+     "key": "D",
+     "text": "CDMA (Code Division Multiple Access)."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c1",
+     "pages": [
+      5
+     ],
+     "no": 14,
+     "platform_id": null
+    }
+   ]
+  },
+  {
+   "id": "ce-quiz-c1:15",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Giới thiệu kỹ thuật truyền thông",
+   "type": "single",
+   "stem": "Trong các phát biểu sau đây về quá trình lượng tử hóa (quantization), phát biểu nào là không chính xác?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lượng tử hóa biến tín hiệu có biên độ liên tục thành tín hiệu có biên độ rời rạc với số mức hữu hạn."
+    },
+    {
+     "key": "B",
+     "text": "Giảm kích thước bước lượng tử (quantization step) sẽ làm giảm sai số lượng tử trung bình."
+    },
+    {
+     "key": "C",
+     "text": "Khi số bit lượng tử hóa tăng, tỉ số tín hiệu trên nhiễu lượng tử (SQNR) cũng tăng."
+    },
+    {
+     "key": "D",
+     "text": "Khi số mức lượng tử giảm, độ chính xác biểu diễn tăng do nhiễu lượng tử giảm."
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c1",
+     "pages": [
+      5
+     ],
+     "no": 15,
+     "platform_id": null
+    }
+   ]
+  },
+  {
+   "id": "ce-quiz-c1:16",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Giới thiệu kỹ thuật truyền thông",
+   "type": "multiple",
+   "stem": "Trước khi truyền tín hiệu, người ta thường sử dụng bộ lọc thông thấp để loại bỏ các thành phần tần số cao không cần thiết. Trong các phát biểu dưới đây, phát biểu nào là không chính xác?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Khi tín hiệu lấy mẫu thỏa mãn định lý Shannon–Nyquist, bộ lọc thông thấp có thể được dùng để tái tạo lại tín hiệu ban đầu."
+    },
+    {
+     "key": "B",
+     "text": "Bộ lọc thông thấp giúp loại bỏ các thành phần tần số nằm ngoài dải quan tâm, từ đó tránh lãng phí băng thông mà không làm mất thông tin cần truyền."
+    },
+    {
+     "key": "C",
+     "text": "Bộ lọc thông thấp có thể loại bỏ hoàn toàn mọi thành phần nhiễu trong tín hiệu."
+    },
+    {
+     "key": "D",
+     "text": "Bộ lọc thông thấp luôn đảm bảo tín hiệu sau lọc không bị méo dạng."
+    }
+   ],
+   "answer": [
+    "C",
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c1",
+     "pages": [
+      5
+     ],
+     "no": 16,
+     "platform_id": null
+    }
+   ]
+  },
+  {
+   "id": "ce-quiz-c1:17",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Giới thiệu kỹ thuật truyền thông",
+   "type": "single",
+   "stem": "Câu 17 [Mở rộng]. Mã Hamming (7, 4) là một mã khối thêm vào 4 bit thông tin gốc 3 bit kiểm tra chẵn lẻ, giúp phát hiện và sửa được lỗi 1 bit trong quá trình truyền. Trong sơ đồ khối cơ bản của một hệ thống truyền thông, mã Hamming (7, 4) có thể thuộc về khối nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mã hóa nguồn."
+    },
+    {
+     "key": "B",
+     "text": "Mã hóa kênh."
+    },
+    {
+     "key": "C",
+     "text": "Giải mã nguồn."
+    },
+    {
+     "key": "D",
+     "text": "Giải mã kênh."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c1",
+     "pages": [
+      5,
+      6
+     ],
+     "no": 17,
+     "platform_id": null
+    }
+   ]
+  },
+  {
+   "id": "ce-quiz-c1:18",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Giới thiệu kỹ thuật truyền thông",
+   "type": "single",
+   "stem": "Giả sử trong quá trình lượng tử hoá sử dụng n bit, tín hiệu có giá trị nằm trong khoảng $[x_{\\min};x_{\\max}]$ với $B=x_{\\max}-x_{\\min}$. Khi đó sai số lượng tử tối đa là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac{B}{2^n}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac{B}{2n}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac{B}{n^2}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac{B}{2^{n+1}}$"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "ce-quiz-c1",
+     "pages": [
+      6
+     ],
+     "no": 18,
+     "platform_id": null
+    }
+   ],
+   "images": [
+    "assets/questions/ce-quiz-c1_18.webp"
+   ]
+  }
+ ]
+}

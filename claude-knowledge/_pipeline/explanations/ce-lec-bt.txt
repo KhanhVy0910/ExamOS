@@ -1,0 +1,508 @@
+@q ce-lec:1.8
+ref=ce-lec:27
+why=Sóng ngắn phản xạ nhiều lần giữa tầng điện li và mặt đất nên đi được rất xa trên mặt đất. Sóng trung cũng bị tầng điện li phản xạ vào ban đêm nên dùng được cho liên lạc mặt đất.
+A=Sóng dài bị vật trên mặt đất hấp thụ mạnh; nó hợp với liên lạc dưới nước.
+D=Sóng cực ngắn xuyên qua tầng điện li nên hợp với liên lạc vệ tinh, vũ trụ.
+@q ce-lec:2.13
+ref=ce-lec:40
+why=Khai triển được $x[n]=x[0]+n$, nên $E\{x[n]\}=E\{x[0]\}+n=0+n=n$.
+B=Chỉ $x[0]$ có kỳ vọng 0; mỗi bước lại cộng thêm 1.
+C=Đếm thiếu một bước: từ $x[0]$ tới $x[n]$ có đúng $n$ lần cộng 1.
+D=Chỉ đúng khi $n=1$.
+@q ce-lec:2.20
+ref=ce-lec:40
+why=Mỗi $x[n]$ là tổ hợp tuyến tính của $x[0]$ và $x[1]$, hai biến đều có kỳ vọng 0, nên $E\{x[n]\}=0$ với mọi $n$.
+B=$x[2]=(x[0]+x[1])/2$ là Gauss nhưng có phương sai $1/2$, không phải 1.
+C=$V\{x[2]\}=\frac14(1+1)=\frac12$.
+D=$x[2]$ chứa $x[1]$: $\mathrm{Cov}(x[2],x[1])=\frac12\ne0$ nên phụ thuộc nhau.
+@q ce-lec:3.14
+ref=ce-lec:57-58
+why=$c_1=(1,0,1,0,1,0,0)$ và $c_2=(0,1,0,1,0,1,1)$. Hai từ mã khác nhau ở cả 7 vị trí nên $d_H=7$.
+A=3 là khoảng cách tối thiểu của mã Hamming (7,4), không phải khoảng cách của cặp này.
+B=Hai thông điệp đã khác nhau ở 4 bit nên khoảng cách không thể nhỏ hơn 4.
+C=Hai thông điệp đã khác nhau ở 4 bit nên khoảng cách không thể nhỏ hơn 4.
+@q ce-lec:6.1
+ref=ce-lec:108-109
+why=Theo bất đẳng thức Cauchy–Schwarz, SNR tại $t=T$ lớn nhất khi $h(t)$ tỉ lệ với $s^*(T-t)$.
+B=Thiếu phép đảo thời gian; chỉ trùng với A khi $s(t)$ đối xứng quanh $T/2$.
+C=Bộ lọc $\delta(t)$ cho tín hiệu đi thẳng qua, không gom năng lượng và không hạn chế nhiễu.
+D=Hàm hằng chỉ phối hợp với xung chữ nhật.
+@q ce-lec:6.2
+ref=ce-lec:108-109;ce-lec:117
+why=Đầu ra là tích chập với $h(t)=b_j(T-t)$ nên hệ tuyến tính (A). Mẫu tại $t=T$ đúng bằng phép chiếu lên $b_j(t)$ (B). Trong AWGN nó cho SNR lớn nhất tại thời điểm lấy mẫu (D).
+C=Nhiễu không bị loại bỏ; mẫu đầu ra vẫn chứa thành phần nhiễu, chỉ là SNR đạt cực đại.
+@q ce-lec:6.3
+ref=ce-lec:108
+why=Đầu ra là tích chập $x\otimes h$. Đổi biến $\tau\to t-\tau$ biến B thành C, nên hai biểu thức bằng nhau.
+A=Đây chỉ là một con số: giá trị đầu ra tại $t=T$, không phải hàm $y(t)$.
+D=Tổng hai đối số là $2t$ chứ không phải $t$ nên không phải tích chập.
+@q ce-lec:6.4
+ref=ce-lec:108;ce-lec:120
+why=Đổi biến cho tính giao hoán; đổi thứ tự tích phân cho tính kết hợp; tích phân tuyến tính cho tính phân phối; tính chất lọc của $\delta$ cho D. Cả bốn đều đúng.
+@q ce-lec:6.5
+ref=ce-lec:114
+why=Bài giảng nêu đủ ba nhược điểm: phải biết chính xác dạng xung, pha, thời điểm truyền; suy giảm khi có nhiễu màu, fading, đa đường; độ phức tạp tính toán cao hơn bộ tích phân.
+C=Ngược với tính chất chính: trong AWGN bộ lọc phối hợp cho SNR cực đại.
+@q ce-lec:6.6
+ref=ce-lec:108-109
+why=$h(t)=s(T-t)$ với $T=1$ cho $h(t)=1-t$ trên $[0,1)$.
+A=Là $s(t)$ chưa đảo thời gian.
+C=Đổi dấu biên độ chứ không đảo thời gian.
+D=Đảo thời gian nhưng sai dấu; bằng $-s(1-t)$.
+@q ce-lec:6.7
+ref=ce-lec:108-109
+why=$SNR_{max}=E_s/(N_0/2)=2E_s/N_0$ với $E_s=A^2T$, được $2A^2T/N_0$.
+B=Dùng phương sai nhiễu $N_0$ thay vì $N_0/2$.
+C=Sai thứ nguyên: năng lượng tỉ lệ thuận với $T$.
+D=Thừa một thừa số $T$; năng lượng xung là $A^2T$.
+@q ce-lec:6.8
+ref=ce-lec:105-107
+why=Bốn ý mô tả đúng trình tự của bộ thu: chiếu lên $d$ cơ sở bằng bộ nhân và tích phân, quyết định ML, và cấu trúc này tối ưu trong AWGN khi các ký hiệu đồng xác suất.
+@q ce-lec:6.9
+ref=ce-lec:96-97;ce-lec:105
+why=Với nhiễu Gauss, hàm hợp lẽ tỉ lệ với $\exp(-d_E^2(\mathbf r,s_i)/N_0)$ nên lớn nhất khi khoảng cách Euclid nhỏ nhất.
+A=Bỏ qua tín hiệu thu được; luôn chọn cùng một ký hiệu.
+B=Bộ thu không biết nhiễu nên không tính được tương quan này.
+D=Chỉ so biên độ mà không trừ $\frac12E_{s_i}$ thì sai khi các tín hiệu khác năng lượng.
+@q ce-lec:6.10
+ref=ce-lec:115-117
+why=Bộ thu nhân tín hiệu thu với từng tín hiệu mẫu rồi tích phân trong một chu kỳ; kết quả chính là giá trị tương quan.
+B=Sai số hạng năng lượng: công thức đúng là trừ $\frac12E_{s_i}$.
+C=Cần $m$ bộ tương quan (một bộ cho mỗi tín hiệu, $m\ge d$); $d$ là số bộ lọc của bộ thu dùng bộ lọc phối hợp.
+D=Số nhánh $m\ge d$, khi số tín hiệu mẫu lớn thì tốn nhiều tính toán hơn.
+@q ce-lec:6.11
+ref=ce-lec:110-113
+why=Ký hiệu thứ $n$ nằm trong $[nT,(n+1)T)$ nên cơ sở phải dịch $nT$ (A). Lấy mẫu đúng lúc cần biết tốc độ ký hiệu và pha (C); lệch thời điểm thì giá trị chiếu sai (D).
+B=Phải lấy mẫu ở cuối ký hiệu, tại $t=(n+1)T$, khi bộ lọc đã gom đủ năng lượng.
+@q ce-lec:6.12
+ref=ce-lec:114;ce-lec:116-117
+why=A và C là các nhược điểm bài giảng nêu cho bộ lọc phối hợp; D là kết luận ở mục so sánh các bộ thu.
+B=Vế đầu đúng nhưng vế sau sai: bộ thu tương quan cần $m$ nhánh, trong khi bộ thu dùng cơ sở trực chuẩn chỉ cần $d\le m$ nhánh.
+@q ce-lec:6.13
+ref=ce-lec:78;ce-lec:105
+why=$r_1=\int_0^T5\cdot\frac1{\sqrt T}\,dt=5\sqrt T$.
+A=Không phụ thuộc $T$ và sai biên độ.
+B=Chỉ đúng nếu $T=\frac1{10}$; đề không cho giá trị này.
+D=Quên hệ số chuẩn hóa; chỉ đúng khi $T=1$.
+@q ce-lec:6.14
+ref=ce-lec:108-109
+why=Theo định nghĩa, bộ lọc phối hợp là bản đảo thời gian của tín hiệu, trễ $T$: $h(t)=\rho(T-t)$.
+B=Có thêm hệ số chuẩn hóa $1/\sqrt T$; hệ số này không làm đổi SNR nhưng không nằm trong định nghĩa cơ bản.
+C=Không viết phép đảo thời gian; với xung chữ nhật thì trùng B về giá trị nhưng không đúng dạng định nghĩa.
+D=$P(t)$ không được định nghĩa rõ độ rộng.
+@q ce-lec:6.15
+ref=ce-lec:108-109
+why=Tích chập hai xung chữ nhật cùng độ rộng là xung tam giác: tăng $A^2t$ tới đỉnh $A^2T$ tại $t=T$ rồi giảm $A^2(2T-t)$ về 0 tại $2T$.
+A=Không giảm trong $(T,2T]$ và gián đoạn tại $2T$.
+B=Tại $t=T^+$ bằng 0 nên gián đoạn, sau đó âm.
+D=Gián đoạn tại $T$ và lại tăng tới $2T$.
+@q ce-lec:8.1
+ref=ce-lec:148
+why=$S(f)=2\int_0^\infty e^{-t}\cos(2\pi ft)\,dt=\dfrac2{1+(2\pi f)^2}$. Kiểm tra: $S(0)=\int e^{-|t|}dt=2$.
+A=Cho $S(0)=1/\pi$, trong khi diện tích dưới $s(t)$ bằng 2.
+C=Chỉ tính một nửa trục thời gian, $S(0)=1$.
+D=Cho $S(0)=2\pi$, sai hệ số.
+@q ce-lec:8.2
+ref=ce-lec:148;ce-lec:154
+why=$\cos(2\pi f_0t)$ có phổ $\frac12[\delta(f-f_0)+\delta(f+f_0)]$. Nhân với $e^{-j2\pi f_1t}$ dịch phổ sang trái $f_1$, tức thay $f$ bằng $f+f_1$.
+B=Sai cả hướng dịch lẫn hệ số $\frac12$.
+C=Dịch sang phải; đúng cho $e^{+j2\pi f_1t}$.
+D=Đúng hướng dịch nhưng thiếu hệ số $\frac12$ của hàm cosin.
+@q ce-lec:8.3
+ref=ce-lec:148;ce-lec:154-155
+why=$|S(f)|\approx\frac{AT}2[\mathrm{sinc}(T(f-f_0))+\mathrm{sinc}(T(f+f_0))]$, PSD $=|S(f)|^2/T$ cho hệ số $A^2T/4$ (bỏ tích chéo khi $f_0\gg1/T$). Tích phân theo $f$ được $A^2/2$, đúng bằng công suất của cosin.
+B=Tích phân cho công suất $A^2$, gấp đôi thực tế.
+C=Sai lũy thừa của $T$: tích phân cho $A^2/(2T^2)$.
+D=Sai lũy thừa của $T$: tích phân cho $A^2/T^2$.
+@q ce-lec:8.4
+ref=ce-lec:148-149
+why=A là quan hệ Wiener–Khinchin. B là định nghĩa nhiễu trắng ($N_0/2$ ở mọi tần số). D: công suất trung bình bằng tích phân PSD theo tần số.
+C=Tích phân PSD cho công suất; tín hiệu dừng rộng có năng lượng vô hạn. Năng lượng tính từ mật độ phổ năng lượng $|S(f)|^2$.
+@q ce-lec:8.5
+ref=ce-lec:147
+why=Gray yêu cầu hai nhãn kề nhau khác đúng 1 bit. D là mã Gray phản xạ chuẩn. B là chính mã D viết ngược thứ tự bit nên vẫn thỏa mãn.
+A=Gán nhãn tự nhiên: 0001 và 0010 khác nhau 2 bit.
+C=0000 và 0011 đã khác nhau 2 bit.
+@q ce-lec:8.6
+ref=ce-lec:145-146
+why=$E_s=\frac{4\cdot2\alpha^2+4\cdot\alpha^2}8=1{,}5\alpha^2$, $E_b=E_s/3=\alpha^2/2$. Mỗi điểm có 2 láng giềng ở $d_{min}=\alpha$. $P_s\approx\frac12\cdot2\,\mathrm{erfc}\sqrt{\frac{\alpha^2}{4N_0}}=\mathrm{erfc}\sqrt{\frac{E_b}{2N_0}}$.
+A=Chỉ tính 1 láng giềng gần nhất.
+B=Tính 4 láng giềng; chùm này thiếu tâm nên mỗi điểm chỉ có 2.
+D=Sai đối số: $d_{min}^2/4=\alpha^2/4=E_b/2$ chứ không phải $E_b$.
+@q ce-lec:8.7
+ref=ce-lec:142-144
+why=Đối cực: $\frac12\mathrm{erfc}\sqrt{E_b/N_0}$; trực giao: $\frac12\mathrm{erfc}\sqrt{E_b/2N_0}$. Để bằng nhau, hệ trực giao cần $E_b/N_0$ gấp 2, tức 3 dB.
+A=Ngược lại: cùng $E_b/N_0$ thì hệ trực giao có BER lớn hơn.
+C=Khoảng cách hai điểm khác nhau ($2\sqrt{E_b}$ và $\sqrt{2E_b}$) nên BER khác nhau.
+D=Ngược chiều: hệ trực giao cần công suất gấp đôi.
+@q ce-lec:8.8
+ref=ce-lec:149-152
+why=Ký hiệu độc lập, kỳ vọng 0 nên phổ chỉ còn thành phần liên tục $\sigma_a^2|P(f)|^2/T$: năng lượng mỗi xung chia cho chu kỳ $T$.
+B=Nhân với $T$ thay vì chia; sai thứ nguyên.
+C=$P(f)$ có thể phức hoặc âm, PSD phải thực và không âm.
+D=Sai cả lũy thừa của $T$ lẫn $P(f)$.
+@q ce-lec:8.9
+ref=ce-lec:147
+why=Lỗi thường gặp nhất là nhầm sang ký hiệu lân cận; nhãn Gray làm lỗi đó chỉ gây sai 1 bit nên $BER\approx SER/k$.
+B=Nhãn chỉ là cách đặt tên bit, vị trí các điểm không đổi.
+C=Phổ do dạng xung và thống kê ký hiệu quyết định.
+D=Bộ lọc phối hợp phụ thuộc dạng xung, không phụ thuộc nhãn.
+@q ce-lec:8.10
+ref=ce-lec:145-147
+why=Hai điểm kề cách nhau $2A$; mỗi điểm có 2 láng giềng, mỗi láng giềng khác 1 bit nên $A_{min}=2$, $w_{min}=2$. $P_b\approx\frac12\cdot\frac{w_{min}}k\mathrm{erfc}\sqrt{\frac{(2A)^2}{4N_0}}=\frac12\mathrm{erfc}\frac A{\sqrt{N_0}}$. Cả bốn đều đúng.
+@q ce-lec:8.11
+ref=ce-lec:145-147
+why=Nhãn mới theo vòng: 00, 01, 10, 11. Khoảng cách Hamming các cặp kề: 1, 2, 1, 2, nên mỗi điểm có tổng $w_{min}=3$. $P_b\approx\frac12\cdot\frac32\,\mathrm{erfc}\frac A{\sqrt{N_0}}=\frac34\mathrm{erfc}\frac A{\sqrt{N_0}}$.
+B=Là BER của nhãn Gray, khi $w_{min}=2$.
+C=Ứng với $w_{min}=2{,}5$, không khớp nhãn mới.
+D=Ứng với $w_{min}=3{,}5$, không khớp nhãn mới.
+@q ce-lec:9.1
+ref=ce-lec:163;ce-lec:168
+why=ISI viết tắt của Intersymbol Interference: nhiễu giữa các ký hiệu liên tiếp.
+A=Sai thuật ngữ: chữ S là "symbol".
+C=Sai thuật ngữ: nhiễu xảy ra giữa các ký hiệu của cùng một tín hiệu.
+D=Nhiễu giữa các hệ thống là hiện tượng khác.
+@q ce-lec:9.2
+ref=ce-lec:168-170;ce-lec:176-177
+why=Bộ lọc không phù hợp làm đáp ứng tổng thể $x(t)$ khác 0 tại các thời điểm lấy mẫu khác. Truyền quá nhanh ($R>2B$) khiến không thể thỏa mãn tiêu chuẩn Nyquist.
+B=Tần số sóng mang cao hay thấp chỉ dịch phổ, không tạo ISI.
+D=Biên độ chỉ nhân hệ số lên mọi mẫu, tỉ lệ ISI không đổi.
+@q ce-lec:9.3
+ref=ce-lec:181
+why=RRC đặc trưng bởi hệ số $\frac{4\alpha}{\pi\sqrt T}$ và mẫu số $1-(4\alpha t/T)^2$; chỉ A có dạng này.
+B=Là bộ lọc raised cosine (RC), tức tích của RRC phát và RRC thu.
+C=Mẫu số phải chứa $4\alpha t/T$, không phải $2\alpha t/T$.
+D=Chỉ là hàm sinc có băng thông rộng hơn, không có số hạng cosin của vùng chuyển tiếp.
+@q ce-lec:9.4
+ref=ce-lec:173
+why=Điều kiện là $x(0)=1$ và $x(iT)=0$ với $i\ne0$, nên mẫu của một ký hiệu không chứa phần của ký hiệu khác.
+A=Nói về giới hạn phổ khi lấy mẫu, không phải điều kiện ISI trong miền thời gian.
+C=Lẫn với định lý lấy mẫu, lại so sánh chu kỳ với tần số.
+D=Phổ phẳng không bắt buộc; raised cosine không phẳng ở vùng chuyển tiếp mà vẫn thỏa mãn.
+@q ce-lec:9.5
+ref=ce-lec:176-177
+why=Biến đổi Fourier ngược của phổ chữ nhật bằng 1 trên $[-f_0,f_0]$ là $\int_{-f_0}^{f_0}e^{j2\pi ft}df=\frac{\sin(2\pi f_0t)}{\pi t}$, tại $t=0$ bằng $2f_0$.
+A=Hàm mũ phức ứng với một vạch phổ, không phải bộ lọc thông thấp.
+B=Chỉ là trường hợp riêng $f_0=\frac12$ Hz.
+D=Không phải đáp ứng của bộ lọc giới hạn băng; tín hiệu giới hạn băng phải kéo dài vô hạn.
+@q ce-lec:9.6
+ref=ce-lec:177-178
+why=Hàm sinc trải từ $-\infty$ đến $+\infty$ nên bộ lọc phi nhân quả (A). Nhìn ở miền tần số, đó là sườn cắt thẳng đứng mà linh kiện thực không tạo được (D).
+B=Ngược lại: đáp ứng khác 0 khi $t<0$ nên phi nhân quả.
+C=Băng thông có thể chọn tùy ý, không phải nguyên nhân.
+@q ce-lec:9.7
+ref=ce-lec:190-191
+why=−3 dB ứng với một nửa công suất, tức biên độ còn $1/\sqrt2\approx0{,}707$ giá trị cực đại.
+A=Đáp ứng bằng 0 ứng với $-\infty$ dB.
+B=Tần số cắt là đặc tính của bộ lọc, không phải của tín hiệu vào.
+C=Công suất còn một nửa chứ không phải bằng 0.
+@q ce-lec:9.8
+ref=ce-lec:181-182
+why=RRC ở phát kết hợp RRC ở thu tạo thành raised cosine, thỏa mãn tiêu chuẩn Nyquist nên triệt ISI.
+A=Đây là tác dụng chung của mọi bộ lọc thông thấp, không phải mục đích của RRC.
+C=Bộ lọc không khuếch đại phần tần số thấp.
+D=Nhiễu nằm trong băng thông tín hiệu vẫn đi qua.
+@q ce-lec:9.9
+ref=ce-lec:174-177
+why=Các bản sao phổ cách nhau $1/T$; muốn tổng bằng hằng số thì phổ phải phủ ít nhất tới $\frac1{2T}$. Tại đúng $\frac1{2T}$, phổ chữ nhật thỏa mãn.
+A=Nhỏ hơn $\frac1{2T}$ nên giữa các bản sao có khoảng trống, tổng không thể là hằng số.
+B=Nhỏ hơn $\frac1{2T}$, cùng lý do như A.
+C=Là trường hợp tổng quát của A và B; luôn có ISI.
+@q ce-lec:9.10
+ref=ce-lec:173-174
+why=Biến đổi điều kiện $x(iT)=\delta[i]$ sang miền tần số cho $\sum_nX(f-\frac nT)=T$.
+B=Đủ nhưng không cần: raised cosine không phải chữ nhật mà vẫn thỏa mãn.
+C=Không bắt buộc; raised cosine với $\alpha>0$ có phổ vượt $\frac1{2T}$.
+D=Điều kiện là từng mẫu khác tâm bằng 0, không phải chỉ tổng bằng 1.
+@q ce-lec:9.11
+ref=ce-lec:178-179;ce-lec:194
+why=$B=\frac{1+\alpha}{2T}=\frac R2(1+\alpha)=1\cdot1{,}25=1{,}25$ MHz.
+A=Là $R/2$, trường hợp lý tưởng $\alpha=0$.
+C=Là $R$, ứng với $\alpha=1$.
+D=Cộng $R+\alpha$, không đúng công thức.
+@q ce-lec:9.12
+ref=ce-lec:179-181
+why=Tích hai RRC là raised cosine nên không có ISI; đồng thời bộ lọc thu trùng dạng xung phát (đối xứng) nên chính là bộ lọc phối hợp.
+A=Phía thu phải thêm một bộ lọc, không giảm tính toán.
+B=Khôi phục sóng mang là việc của khối đồng bộ, không do cách chia bộ lọc.
+D=Bộ lọc tuyến tính cố định không thể loại bỏ hoàn toàn nhiễu màu.
+@q ce-lec:9.13
+ref=ce-lec:178;ce-lec:173;ce-lec:36-39
+why=Raised cosine có $x(iT)=0$ với mọi $\alpha\in[0,1]$ (A). $y(t)$ là tam giác đỉnh tại $T$, bằng 0 tại 0 và $2T$ nên các mẫu lân cận bằng 0 (B). $|x(t)|^2=A^2$ không đổi nên công suất trung bình bằng $A^2$ (C).
+D=Biên độ không đổi trên toàn trục thời gian nên năng lượng vô hạn; đây là tín hiệu công suất.
+@q ce-lec:9.14
+ref=ce-lec:176-177
+why=Phổ $X(f)=T$ trên $|f|\le\frac1{2T}$ nên băng thông băng cơ sở một phía là $\frac1{2T}=\frac R2$.
+A=Là băng thông của raised cosine với hệ số cuốn $\alpha$.
+B=Là băng thông raised cosine ở thông dải.
+C=Là băng thông lý tưởng ở thông dải, hoặc độ rộng hai phía.
+@q ce-lec:10.1
+ref=ce-lec:208
+why=Mọi tín hiệu m-PAM đều là bội của cùng một xung $p(t)$ nên chỉ cần một véc-tơ cơ sở.
+B=Hai chiều là của m-PSK ($m>2$) và QAM.
+C=Số chiều không tăng theo $m$; các mức chỉ khác nhau hệ số.
+D=Số chiều không tăng theo $m$; các mức chỉ khác nhau hệ số.
+@q ce-lec:10.2
+ref=ce-lec:196
+why=Jitter là sai lệch về thời điểm; trên biểu đồ mắt nó làm mắt hẹp lại theo phương ngang.
+A=Đó là nhiễu hoặc điều chế biên độ.
+C=Pha tuyến tính chỉ gây trễ không đổi, không phải dao động ngẫu nhiên.
+D=Đó là suy hao đường truyền.
+@q ce-lec:10.3
+ref=ce-lec:216-217
+why=Tín hiệu có dạng $s(t)=\sum_na[n]\,p(t-nT)$ (nhân thêm $\cos2\pi f_0t$ nếu thông dải), tuyến tính theo $a[n]$.
+B=Là FSK, một điều chế phi tuyến.
+C=Biên độ không đổi là đặc điểm của điều chế góc, không phải định nghĩa tuyến tính.
+D=PAM, ASK, PSK đều là điều chế số tuyến tính.
+@q ce-lec:10.4
+ref=ce-lec:216-217;ce-lec:235
+why=PAM và ASK viết được thành $\sum a[n]p(t-nT)$; PSK cũng vậy với ký hiệu phức (hai nhánh I/Q).
+D=FSK đổi tần số theo dữ liệu nên tín hiệu không tuyến tính theo ký hiệu.
+@q ce-lec:10.5
+ref=ce-lec:188;ce-lec:218
+why=Phổ tín hiệu tập trung quanh 0 Hz, ví dụ m-PAM và các mã đường truyền NRZ, RZ.
+A=Là điều chế thông dải.
+B=Là PSK, một điều chế thông dải.
+D=PAM và mã đường truyền là tín hiệu số ở băng cơ sở.
+@q ce-lec:10.6
+ref=ce-lec:195-197;ce-lec:213
+why=Số mắt chồng theo chiều dọc cho biết số mức điều chế; độ nhòe ngang cho biết jitter; độ mở dọc cho biết SNR. Cả A, B, C đều đúng.
+A=Đúng nhưng chưa đủ.
+B=Đúng nhưng chưa đủ.
+C=Đúng nhưng chưa đủ.
+@q ce-lec:10.7
+ref=ce-lec:195-196
+why=Mắt mở rộng cả dọc lẫn ngang nghĩa là các mẫu tách xa ngưỡng và lệch thời điểm một chút vẫn quyết định đúng.
+A=Độ mở là khoảng cách giữa các mức sau khi trừ nhiễu và ISI, không phải biên độ trung bình.
+C=Lệch thời điểm lấy mẫu là vấn đề của bộ thu; mắt mở to lại chịu được lệch tốt hơn.
+D=Nhiễu pha làm mắt khép lại.
+@q ce-lec:10.8
+ref=ce-lec:218
+why=Bài giảng nêu đúng hai lý do này: kém chống chịu nhiễu biên độ và fading; hiệu quả sử dụng phổ thấp hơn m-PAM ($k$ so với $2k$ bps/Hz) và kém m-QAM.
+B=m-ASK cần băng thông $R(1+\alpha)$, bằng m-PSK và m-QAM cùng tốc độ ký hiệu.
+C=m-ASK là điều chế số và vẫn dùng trong các hệ thống đơn giản.
+@q ce-lec:10.9
+ref=ce-lec:195-196
+why=Bốn yếu tố đều đọc được từ biểu đồ mắt: méo đỉnh, dự trữ nhiễu, méo điểm qua không, độ mở dọc và ngang.
+@q ce-lec:10.10
+ref=ce-lec:194;ce-lec:210;ce-lec:215
+why=$B=\frac R2(1+\alpha)$ nên $R=\frac{2B}{1+\alpha}$. Với $k=2$: $R_b=2R=\frac{4B}{1+\alpha}$, $\eta=\frac4{1+\alpha}$.
+A=Là kết quả của 2-PAM ($k=1$).
+C=Hệ số cuốn làm giảm chứ không tăng tốc độ.
+D=Thiếu cả hệ số 2 của băng cơ sở lẫn $k=2$.
+@q ce-lec:10.11
+ref=ce-lec:195-196
+why=Độ mở đứng là khoảng cách giữa các mức tại thời điểm lấy mẫu, tức dự trữ chống nhiễu.
+A=Do độ mở ngang thể hiện.
+B=Do độ dốc của các đường chuyển mức thể hiện.
+D=Do độ nhòe quanh điểm qua không thể hiện.
+@q ce-lec:10.12
+ref=ce-lec:215
+why=$\eta_{id}=2k$ tăng theo $k=\log_2m$, nhưng với cùng $E_b$ các mức nằm gần nhau hơn nên xác suất lỗi tăng.
+A=Không thể được cả hai: khoảng cách tối thiểu giảm khi $m$ tăng.
+B=Sai cả hai chiều.
+D=Sai cả hai vế.
+@q ce-lec:10.13
+ref=ce-lec:210;ce-lec:215
+why=$\eta=\frac{R_b}B=\frac{kR}{\frac R2(1+\alpha)}=\frac{2k}{1+\alpha}$.
+A=Chỉ đúng với bộ lọc lý tưởng $\alpha=0$.
+B=Là công thức cho điều chế thông dải (m-ASK, m-PSK).
+D=Đặt hệ số 2 xuống mẫu, sai băng thông cơ sở.
+@q ce-lec:10.14
+ref=ce-lec:73;ce-lec:79
+why=Mỗi tín hiệu có $|s|=\frac12$ trên 4 giây nên $E=\frac14\cdot4=1$. Tích của từng cặp có hai giây dương và hai giây âm nên tích phân bằng 0, tức trực giao từng đôi. Cả bốn đều đúng.
+@q ce-lec:10.15
+ref=ce-lec:147;ce-lec:213-214
+why=Cả hai dãy nhãn A và D đều có hai nhãn kề khác 1 bit. Hai điểm rìa có 1 biên, hai điểm giữa có 2 biên: $P_s=\frac{1+2+2+1}4\cdot\frac12\mathrm{erfc}\frac\alpha{\sqrt{N_0}}=\frac34\mathrm{erfc}\frac\alpha{\sqrt{N_0}}$. Nhãn Gray cho $P_b\approx P_s/2$.
+@q ce-lec:11.1
+ref=ce-lec:252-253
+why=m-PSK cần $m$ điểm cách đều trên một đường tròn, pha ban đầu tùy ý. A là 8-PSK, B là 16-PSK. D gồm $\pm1\pm j$: bốn điểm cùng bán kính $\sqrt2$ cách nhau 90°, tức 4-PSK.
+C=Pha không phụ thuộc $k$ nên cả 8 "tín hiệu" trùng một điểm, không mang thông tin.
+@q ce-lec:11.2
+ref=ce-lec:225
+why=BPSK có $m=2$ pha (0 và $\pi$) nên $k=\log_22=1$ bit.
+A=Là 4-PSK.
+C=Là 256 mức.
+D=Là 16 mức, ví dụ 16-PSK.
+@q ce-lec:11.3
+ref=ce-lec:16-17
+why=Điều chế biến dữ liệu thành dạng sóng phù hợp với kênh truyền, nhờ đó thông tin đi xa được; đây là mục đích tổng quát nhất trong bốn phương án.
+A=Là lợi ích của việc chia tần số giữa nhiều tín hiệu, một ứng dụng cụ thể.
+C=Là lợi ích của việc đưa tín hiệu lên tần số cao, chỉ đúng cho kênh vô tuyến.
+D=Điều chế không nhằm giảm băng thông; chuyển lên thông dải còn làm băng thông gấp đôi băng cơ sở.
+@q ce-lec:11.4
+ref=ce-lec:225;ce-lec:252
+why=Thông tin nằm ở pha của sóng mang $f_0$, phổ tập trung quanh $\pm f_0$ nên là điều chế thông dải.
+A=Không có loại điều chế này trong bài giảng; phổ PSK bị giới hạn cả hai phía quanh $f_0$.
+C=Thông thấp (băng cơ sở) là m-PAM.
+D=Chặn dải là loại bộ lọc, không phải điều chế.
+@q ce-lec:11.5
+ref=ce-lec:73;ce-lec:77
+why=Bài giảng dùng cơ sở trực chuẩn: các tín hiệu trực giao, năng lượng đơn vị và sinh ra toàn bộ không gian tín hiệu.
+A=Bỏ bớt một tín hiệu cơ sở thì không gian sinh ra có số chiều nhỏ hơn.
+C=Trực giao là yêu cầu bắt buộc của cơ sở trực chuẩn.
+D=Phương án B đúng.
+@q ce-lec:11.6
+ref=ce-lec:74-76
+why=Gram–Schmidt bắt đầu từ véc-tơ đầu tiên nên đổi thứ tự nói chung cho cơ sở khác (A). Luôn có thể đặt $\langle e_i,e_j\rangle=\delta_{ij}$ để cơ sở cho trước thành trực chuẩn (C). Luôn có ma trận khả nghịch đưa cơ sở này sang cơ sở trực chuẩn (D).
+B=Ngược với A: chỉ đúng trong trường hợp tập đã trực giao.
+@q ce-lec:11.7
+ref=ce-lec:259
+why=Các điểm nằm sát nhau hơn trên đường tròn ($d_{min}=2\sqrt{E_s}\sin(\pi/m)$ giảm) nên dễ nhầm hơn.
+B=Ngược chiều: khoảng cách tối thiểu giảm chứ không tăng.
+C=Chỉ có BER của 2-PSK và 4-PSK bằng nhau; từ $m=8$ trở đi lỗi tăng.
+D=Có công thức tiệm cận cho mọi $m$ nên xác định được.
+@q ce-lec:11.8
+ref=ce-lec:145-146;ce-lec:249-250
+why=$d_{min}=2\sqrt{E_b}$, mỗi điểm có 2 láng giềng: $P_s\approx\frac12\cdot2\,\mathrm{erfc}\sqrt{\frac{4E_b}{4N_0}}=\mathrm{erfc}\sqrt{\frac{E_b}{N_0}}$.
+A=Sai cả hệ số lẫn đối số.
+B=Sai cả hệ số lẫn đối số.
+C=Là xác suất lỗi bit với nhãn Gray, không phải lỗi ký hiệu.
+@q ce-lec:11.9
+ref=ce-lec:252-253
+why=m-PSK chỉ đổi pha, giữ nguyên biên độ, nên các điểm cách đều nhau trên đường tròn bán kính $\sqrt{E_s}$.
+A=Là m-PAM hoặc m-ASK.
+B=Là m-QAM.
+D=Là điều chế biên độ với mức không âm.
+@q ce-lec:11.10
+ref=ce-lec:259-260
+why=$\eta_{id}=k$ tăng, còn $k\sin^2(\pi/m)$ giảm từ 4-PSK trở đi nên BER tăng ở cùng $E_b/N_0$.
+A=Sai cả hai chiều.
+C=Vế sau sai: các điểm gần nhau hơn nên BER tăng.
+D=Cả hai đại lượng đều đổi theo $m$.
+@q ce-lec:11.11
+ref=ce-lec:218;ce-lec:258
+why=Điều chế thông dải có $B_{id}=R$ nên $\eta_{id}=R_b/R=k=\log_24=2$ bps/Hz.
+A=Là 2-PSK.
+C=Là 4-PAM ở băng cơ sở ($2k$) hoặc 16-PSK.
+D=Không ứng với điều kiện lý tưởng của sơ đồ nào ở đây.
+@q ce-lec:11.12
+ref=ce-lec:74;ce-lec:79;ce-lec:131
+why=$E=\frac{10^2T}2=50T$ cho cả hai tín hiệu (C). Chuẩn hóa $s_1$ được $b(t)=\frac{s_1(t)}{\sqrt{50T}}$ (A).
+B=Quên hệ số $\frac12$ của $\cos^2$.
+D=Với phương sai $\sigma^2=2N_0$: $P_s=\frac12\mathrm{erfc}\frac{\sqrt{50T}}{\sqrt2\,\sigma}=\frac12\mathrm{erfc}\sqrt{\frac{50T}{4N_0}}$.
+@q ce-lec:11.13
+ref=ce-lec:79;ce-lec:249-250
+why=Cả bốn điểm đều có $\alpha_1^2+\beta_1^2$ (A). Lỗi trên hai trục độc lập với $p_1=\frac12\mathrm{erfc}\sqrt{\alpha_1^2/N_0}$, $p_2=\frac12\mathrm{erfc}\sqrt{\beta_1^2/N_0}$, nên $P_s=1-(1-p_1)(1-p_2)=p_1+p_2-p_1p_2$ (C).
+B=Hệ số $\frac12$ thừa: đây là năng lượng mỗi bit $E_b$.
+D=Bỏ số hạng $p_1p_2$; chỉ là xấp xỉ khi nhiễu nhỏ.
+@q ce-ontap:I.1
+ref=ce-lec:108
+why=Với hệ tuyến tính bất biến, $y(t)=x(t)\otimes h(t)$.
+A=Không có quan hệ nghịch đảo giữa đầu vào và đầu ra.
+B=Thông dải là loại bộ lọc, không phải phép toán.
+D=Biến đổi Fourier đổi một tín hiệu sang miền tần số; ở miền đó quan hệ vào/ra là phép nhân $Y=XH$.
+@q ce-ontap:I.2
+ref=ce-lec:72;ce-lec:160
+why=Nhiễu trắng có mật độ phổ $N_0/2$ như nhau ở mọi tần số.
+A=Thay đổi theo tần số là nhiễu màu.
+C=Mật độ phổ là đặc trưng thống kê, không theo từng giá trị biên độ.
+D=Công suất nhiễu $N=N_0B$ mới phụ thuộc băng thông, mật độ phổ thì không.
+@q ce-ontap:I.3
+ref=ce-lec:36-39
+why=$|x(t)|^2=A^2$ không đổi nên công suất trung bình là $A^2$, năng lượng vô hạn.
+A=Năng lượng vô hạn vì tín hiệu kéo dài mãi.
+C=Không phải tín hiệu năng lượng; $0{,}5A^2$ là công suất của cosin thực.
+D=Tín hiệu tuần hoàn với chu kỳ $1/f_0$; hơn nữa tính tuần hoàn không phải điều kiện của tín hiệu công suất.
+@q ce-ontap:I.4
+ref=none|Bài giảng chỉ xét tổng hai biến Gauss; tính trực tiếp từ định nghĩa phương sai
+why=Tích hai biến Gauss độc lập không còn là Gauss. $V(X)=E\{X_1^2X_2^2\}=E\{X_1^2\}E\{X_2^2\}=\sigma_1^2\sigma_2^2$ (kỳ vọng bằng 0).
+A=Đúng cho tổng $X_1+X_2$, không phải tích.
+B=Phương sai của tích là tích hai phương sai, không phải tổng.
+D=Phương sai đúng nhưng phân phối không phải Gauss.
+@q ce-ontap:I.5
+ref=ce-lec:194;ce-lec:208-210
+why=8-PAM có $k=3$ nên tốc độ ký hiệu $R=M/3$. Trong bốn phương án chỉ D ứng với $k=3$ (lấy $B=R$).
+A=Ứng với 1 bit mỗi ký hiệu.
+B=Ứng với 2 bit mỗi ký hiệu.
+C=Băng thông không thể tăng khi mỗi ký hiệu mang nhiều bit hơn.
+@q ce-ontap:I.6
+ref=ce-lec:225
+why=BPSK là 2-PSK: dữ liệu quyết định pha sóng mang là 0 hay $\pi$.
+A=Chùm tín hiệu giống 2-PAM (đối cực, một chiều) nhưng PAM là điều chế băng cơ sở, còn BPSK là thông dải.
+B=PAM không có sóng mang.
+D=Phương án C đúng.
+@q ce-ontap:I.7
+ref=ce-lec:188;ce-lec:218
+why=Phổ m-PAM tập trung quanh 0 Hz (băng cơ sở) nên là điều chế thông thấp.
+A=Cấm dải là loại bộ lọc.
+B=Thông dải là m-ASK, m-PSK, có sóng mang.
+D=Phổ nằm ở tần số thấp, không phải cao.
+@q ce-ontap:I.8
+ref=ce-lec:215
+why=$\eta_{id}=2k$ tăng theo $m$; để giữ nguyên xác suất lỗi thì $E_b/N_0$ cần thiết cũng tăng theo $m$.
+A=Vế đầu đúng; SNR cần thiết tăng chứ không giảm.
+B=Hiệu quả sử dụng phổ tăng theo $m$.
+D=Hiệu quả sử dụng phổ tăng theo $m$.
+@q ce-ontap:I.10
+ref=ce-lec:225;ce-lec:252
+why=Phổ m-PSK tập trung quanh tần số sóng mang $f_0$.
+A=Phổ bị giới hạn cả hai phía quanh $f_0$.
+C=Chặn dải là loại bộ lọc.
+D=Thông thấp là m-PAM.
+@q ce-ontap:I.13
+ref=ce-lec:99;ce-lec:259
+why=Nhiều điểm hơn trên cùng một đường tròn nên mỗi vùng quyết định hẹp lại, nhiễu dễ đẩy điểm thu sang vùng khác.
+B=Nhiễu nhiệt do nhiệt độ và băng thông quyết định, không phụ thuộc $m$.
+C=ML vẫn tối ưu với mọi $m$ khi các ký hiệu đồng xác suất.
+D=Phương án A đúng.
+@q ce-ontap:I.14
+ans=-
+ref=ce-lec:258;ce-lec:218
+why=16-PSK có $k=4$ nên $R=M/4$; thông dải với RRC: $B=R(1+\alpha)=M(1+\alpha)/4$ kHz. Không phương án nào khớp.
+A=Ứng với 1 bit mỗi ký hiệu (2-PSK).
+B=Không ứng với số bit nguyên nào.
+C=Lớn gấp 8 lần giá trị đúng.
+D=Ứng với 4-PSK ($k=2$).
+@q ce-ontap:I.15
+ref=ce-lec:259
+why=$d_{min}=2\sqrt{E_s}\sin(\pi/m)$ giảm khi $m$ tăng nên xác suất lỗi tăng.
+A=Chiều thay đổi xác định được: tăng.
+B=Ngược chiều.
+D=Phương án C đúng.
+@q ce-ontap:I.16
+ref=ce-lec:88-90
+why=Phép chiếu là phép tuyến tính (tích phân); biến đổi tuyến tính của quá trình Gauss vẫn là Gauss.
+A=Không có phép tuyến tính nào biến Gauss thành phân phối đều.
+B=Phân phối mũ xuất hiện khi lấy bình phương biên độ, không phải khi chiếu.
+D=Phương án C đúng.
+@q ce-ontap:I.17
+ref=ce-lec:15;ce-lec:33
+why=Trong ngữ cảnh lấy mẫu, đây là tần số lấy mẫu tối thiểu $f_s=2f_{max}$ để khôi phục được tín hiệu.
+A=Tần số góc là $\omega=2\pi f$, khái niệm khác.
+@q ce-ontap:I.18
+ref=ce-lec:194;ce-lec:178-179
+why=Lý tưởng: $B=\frac R2$; với RRC: $B=\frac R2(1+\alpha)$.
+B=Ngược chiều.
+C=Chỉ đúng khi $\alpha=0$.
+D=Băng thông tăng chứ không giảm.
+@q ce-ontap:I.19
+ref=ce-lec:142-144
+why=2-FSK (trực giao) cần $E_b/N_0$ gấp 2 lần (3 dB) so với 2-PSK (đối cực) để đạt cùng xác suất lỗi.
+A=Bằng nhau là sai: đối số erfc khác nhau hệ số 2.
+B=Không có nghĩa trong so sánh tỉ số.
+D=3 là số dB, không phải số lần.
+@q ce-ontap:I.20
+ref=ce-lec:173-174
+why=Lấy mẫu với chu kỳ $T$ làm phổ lặp lại mỗi $\frac1T$; $x(0)=1$ và $x(iT)=0$ tương đương tổng bằng $T$.
+B=Khoảng dịch phải là $\frac1T$, không phải $\frac2T$.
+C=Tổng $0{,}5T$ ứng với $x(0)=0{,}5$, sai chuẩn hóa.
+D=Khoảng dịch $\frac1{2T}$ ứng với lấy mẫu mỗi $2T$.
+@q ce-ontap:I.21
+ref=ce-lec:33
+why=Khi $f_s<2f_{max}$, các bản sao của phổ đè lên nhau nên không khôi phục đúng tín hiệu.
+A=Không phải thuật ngữ của hiện tượng này.
+B=Biên độ sai là hệ quả của chồng phổ, không phải bản chất.
+D=Hiện tượng được định nghĩa ở phổ, không phải ở pha.
+@q ce-ontap:I.22
+ref=ce-lec:100;ce-lec:43
+why=Hiểu là tổng $X=X_1+X_2$: tổng hai biến Gauss độc lập vẫn là Gauss, phương sai cộng lại $\sigma_1^2+\sigma_2^2$.
+A=Phương sai của tổng là tổng, không phải giá trị lớn nhất.
+C=Tổng hai biến Gauss độc lập vẫn là Gauss; phương sai cũng không phải giá trị nhỏ nhất.
+D=Phương sai không phải giá trị nhỏ nhất.
+@q ce-bt01:13
+ref=ce-lec:36-39
+why=Cả ba có $\int|x|^2dt$ hữu hạn: B bị chặn bởi $\int e^{-4|t|}dt=\frac12$; C cho $\int\frac{dt}{(1+t^2)^2}=\frac\pi2$; D cho $\int t^2e^{-2t^2}dt=\frac{\sqrt{2\pi}}8$.
+A=Dao động mãi với $t>0$: năng lượng vô hạn, công suất $\frac14$, là tín hiệu công suất.
+E=Năng lượng vô hạn, công suất $\frac12$, là tín hiệu công suất.
+F=Tăng vô hạn khi $t\to-\infty$ nên không là tín hiệu năng lượng, cũng không là tín hiệu công suất.

@@ -1,0 +1,75 @@
+# ch01
+Tách chữ số cuối khi cộng số lớn | Cộng hai số tới 10^19 bằng cách nào khi `long long` không đủ? | Đọc bằng `unsigned long long`, tách `a = 10*a1 + a2`, `b = 10*b1 + b2`. Tính `c1 = a1 + b1 + (a2 + b2)/10`, `c2 = (a2 + b2) % 10`. In `c1` rồi `c2`; nếu `c1 = 0` chỉ in `c2`. | 01:7-12
+vector | Chi phí các thao tác chính của `vector`? | Truy cập `V[i]`: O(1). `push_back`, `pop_back`: O(1) (thêm là O(1) trung bình). Chèn, xóa ở đầu hoặc giữa: O(n). | 01:14
+list | Khi nào dùng `list` thay `vector`? | Khi cần chèn, xóa nhiều tại vị trí đã có iterator (O(1)). `list` không truy cập theo chỉ số được. | 01:15-16
+stack và queue | `stack` và `queue` khác nhau thế nào? | `stack` vào sau ra trước (`top`), `queue` vào trước ra trước (`front`). Luôn kiểm tra `empty()` trước khi đọc hoặc lấy ra. | 01:18-19
+lower_bound và upper_bound của set | `S.lower_bound(x)` và `S.upper_bound(x)` trả về gì? | Lần lượt là iterator tới phần tử đầu tiên ≥ x và đầu tiên > x, hoặc `S.end()` nếu không có. Đều O(log n). | 01:20-24
+map | Điều cần nhớ khi đọc `M[key]`? | Nếu khóa chưa có, `[]` tự tạo khóa với giá trị 0 hoặc rỗng. Muốn chỉ kiểm tra, dùng `M.count(key)` hoặc `M.find(key)`. | 01:25
+priority_queue | Cách tạo min-heap bằng `priority_queue`? | `priority_queue<int, vector<int>, greater<int>>`. Mặc định là max-heap. Thêm và lấy ra đều O(log n). | 01:26-28
+# ch02
+Mảng cộng dồn 1D | Tính tổng đoạn `a[i..j]` trong O(1) thế nào? | `S[0] = 0`, `S[k] = S[k-1] + a[k]`; tổng bằng `S[j] - S[i-1]`. Tiền xử lý O(n). Không hợp khi mảng bị cập nhật. | 02:5-6
+Mảng cộng dồn 2D | Tổng hình chữ nhật từ (a,b) đến (c,d)? | `S[c][d] - S[a-1][d] - S[c][b-1] + S[a-1][b-1]`, với `S[i][j] = S[i-1][j] + S[i][j-1] - S[i-1][j-1] + a[i][j]`. | 02:7-9
+Hai con trỏ ngược chiều | Điều kiện và cách di chuyển của hai con trỏ ngược chiều? | Mảng phải được sắp xếp. Tổng nhỏ hơn Q thì tăng `i`, lớn hơn Q thì giảm `j`. O(n). | 02:10-12
+Hai con trỏ cùng chiều | Khi nào cửa sổ trượt tìm đoạn dài nhất có tổng ≤ Q là đúng? | Khi mọi phần tử không âm: mở rộng R làm tổng không giảm, tăng L làm tổng không tăng. Có số âm thì phương pháp sai. | 02:13-14
+Sparse Table | `M[i][j]` của Sparse Table là gì, truy vấn thế nào? | Là chỉ số phần tử nhỏ nhất của đoạn dài 2^i bắt đầu từ j. Truy vấn: `k = ⌊log2(j-i+1)⌋`, so `M[k][i]` với `M[k][j-2^k+1]`. Dựng O(N log N), hỏi O(1), chỉ cho mảng không đổi. | 03:5-10
+Segment Tree | Cây phân đoạn dùng khi nào, chi phí ra sao? | Khi vừa cập nhật phần tử vừa hỏi max, min, tổng trên đoạn. Mỗi thao tác O(log N), mảng cây khai báo `4 * N`. | 03:11-20
+# ch03
+Quay lui | Bốn việc trong vòng lặp của `Try(k)`? | Kiểm tra giá trị `v` hợp lệ, gán và cập nhật trạng thái, ghi nhận nghiệm hoặc gọi `Try(k+1)`, rồi khôi phục trạng thái. | 04:5-6
+Nhánh và cận | Khi nào cắt nhánh trong bài toán min? | Khi cận dưới `g ≥ fBest`. Cận dưới phải không vượt quá mọi nghiệm của nhánh, nếu không sẽ cắt mất nghiệm tối ưu. | 04:7-8
+Cận dưới của CBUS | Cận dưới sau khi đi `k` chặng của CBUS? | `f + Cmin × (2n + 1 − k)`: còn 2n + 1 − k chặng, tính cả chặng quay về 0. | 04:11-12
+Cắt vật liệu 2D | Mỗi miếng cần thử những gì? | Hướng xoay `vo ∈ {0, 1}` và tọa độ `(vx, vy)`. Khi xoay thì dùng `wk = h[k]`, `hk = w[k]` để kiểm tra và đánh dấu. | 04:15-20
+Mô hình CVRP | Ý nghĩa của `y[k]`, `x[s]` và cách phá đối xứng? | `y[k]`: điểm giao đầu tiên của xe k; `x[s]`: điểm kế tiếp của s. Bắt `y[k] > y[k-1]` để không xét trùng do các xe giống nhau. | 05:12-13,28-29
+# ch04a
+Thuật toán tham lam | Tham lam khác vét cạn và quy hoạch động ở đâu? | Mỗi bước chọn phương án tốt nhất trước mắt và không xét lại. Nhanh, nhưng phải chứng minh mới biết có tối ưu; một phản ví dụ đủ để bác bỏ. | 06:4-12
+Lập luận biến đổi | Lập luận biến đổi chứng minh điều gì? | Một lời giải tối ưu có thể biến đổi dần thành lời giải tham lam mà không xấu đi, nên tham lam cũng tối ưu. | 06:10-12
+Đổi tiền tham lam | Người Thu Ngân tối ưu với bộ mệnh giá nào? | Đúng với {1, 5, 10, 25, 100}. Sai với bộ tùy ý, ví dụ {1, 5, 7} và số tiền 10. | 06:14-20
+Cái túi tham lam | Bốn chiến lược tham lam cho cái túi? | Greedy1: giá trị giảm dần; Greedy2: trọng lượng tăng dần; Greedy3: C/W giảm dần; Greedy4: tốt nhất trong ba. Greedy4 đạt ít nhất ½ tối ưu. | 06:22-30
+Chọn công việc không giao nhau | Chiến lược tối ưu là gì? | Sắp theo thời điểm kết thúc tăng dần, chọn việc có `s[j] ≥` thời điểm kết thúc của việc vừa chọn. O(n log n). | 06:32-37
+# ch04b
+Ba bước chia để trị | Ba bước và công thức thời gian? | Chia, trị, kết hợp. `T(n) = a·T(n/b) + D(n) + C(n)`. | 07:4-10
+Định lý thợ rút gọn | Nghiệm của `T(n) = aT(n/b) + n^k`? | a < b^k: O(n^k). a = b^k: O(n^k log n). a > b^k: O(n^(log_b a)). | 07:11
+Merge Sort | Chi phí Merge Sort và công dụng thêm? | O(n log n) thời gian, O(n) bộ nhớ, ổn định. Có thể đếm nghịch thế khi trộn. | 07:12-15
+Đoạn con lớn nhất bằng chia để trị | Ba trường hợp cần so sánh? | Đoạn nằm hẳn bên trái, hẳn bên phải, hoặc đi qua điểm giữa. O(n log n). | 07:16-19
+Tìm kiếm nhị phân câu trả lời | Điều kiện áp dụng? | Vị từ P(x) đơn điệu (chỉ đổi đúng/sai một lần). Khi tìm giá trị lớn nhất thỏa P, `mid` phải làm tròn lên. | 07:22-30
+Lũy thừa nhị phân | Tránh lỗi nào khi viết đệ quy? | Tính `t = Pow(x, n/2)` một lần rồi trả `t*t` (nhân thêm x khi n lẻ). Gọi hai lần thì thành O(n). Dùng được cho ma trận. | 07:33-37
+Xâu Fibonacci | Tìm ký tự thứ i của `G(n) = G(n-2) + G(n-1)`? | Nếu i ≤ |G(n-2)| tìm trong G(n-2), ngược lại tìm ký tự i − |G(n-2)| trong G(n-1). O(n). | 07:38-41
+# ch04c
+Quy hoạch động | Khi nào dùng quy hoạch động? | Khi có công thức truy hồi và các bài toán con lặp lại. Mỗi trạng thái chỉ tính một lần. Viết từ trên xuống (đệ quy có nhớ) hoặc từ dưới lên. | 08-09:7-10
+Đoạn con lớn nhất (Kadane) | Trạng thái và công thức? | `MaxSum(i)`: tổng lớn nhất của đoạn kết thúc tại i, bằng `max(a[i], a[i] + MaxSum(i-1))`. Khởi tạo `ans = MaxSum(1)`, không phải 0. | 08-09:19-27
+Đổi tiền ít đồng nhất | Công thức truy hồi? | `MinCoin(i, x) = min(1 + MinCoin(i, x - D[i]), MinCoin(i-1, x))`; `x = 0` trả 0; `x < 0` hoặc `i = 0` trả vô cùng. O(n·x). | 08-09:29-33
+LIS | Định nghĩa `LIS(i)` và chi phí? | Độ dài dãy con tăng dài nhất kết thúc tại i. O(n²), hoặc O(n log n) với mảng `tails` và `lower_bound`. | 08-09:35-44
+LCS | Công thức truy hồi? | Lấy max của LCS(i-1, j), LCS(i, j-1) và, nếu X[i] = Y[j], 1 + LCS(i-1, j-1). O(nm). | 08-09:45-52
+TSP bitmask | Trạng thái, cơ sở và chi phí? | `TSP(i, S)`: đang ở i, đã thăm tập S. Cơ sở: S đủ n đỉnh thì trả C[i][0]. O(n²·2^n) thời gian, O(n·2^n) bộ nhớ. | 08-09:53-60
+# ch05a
+Bốn loại cạnh DFS | Phân biệt bốn loại cạnh? | Cây: tới đỉnh mới. Ngược: lên tổ tiên (có chu trình). Xuôi: xuống con cháu đã thăm. Vòng: hai đỉnh không có quan hệ. Đồ thị vô hướng chỉ có cạnh cây và cạnh ngược. | 10:34-35
+Num và Low | `Num[u]` và `Low[u]` là gì? | Num: thứ tự thăm. Low: Num nhỏ nhất tới được từ cây con của u khi dùng thêm tối đa một cạnh ngược. | 10:36-38
+Cạnh cầu | Điều kiện cạnh cây (u, v) là cầu? | `Low[v] > Num[u]` (lớn hơn chặt). Khi có cạnh song song phải bỏ qua theo mã cạnh, không theo đỉnh cha. | 10:40-42
+Đỉnh khớp | Điều kiện u là đỉnh khớp? | u không là gốc và có con v với `Low[v] ≥ Num[u]`; hoặc u là gốc và có từ 2 con trên cây DFS. | 10:44-45
+Tarjan SCC | Khi nào lấy ra một thành phần liên thông mạnh? | Khi `Num[u] = Low[u]`: lấy ngăn xếp ra tới u. Chỉ cập nhật Low từ đỉnh còn trong ngăn xếp. O(|V| + |E|). | 10:47-49
+Đường đi dài nhất trên cây | Hai bước tìm đường đi dài nhất? | DFS từ đỉnh bất kỳ được x xa nhất, DFS từ x được y xa nhất; x–y là đáp án. Cần trọng số không âm. | 11:5-7
+Tổng đường đi trên cây | Hai công thức của DFS1 và DFS2? | DFS1: `d(u) += d(v) + N(v)·w`. DFS2: `f(v) = f(u) + (n − 2·N(v))·w`. | 11:8-13
+DSU | DSU trả lời câu hỏi gì, chi phí ra sao? | Hai phần tử có cùng tập không, và gộp hai tập. Với nén đường và gộp theo kích thước, mỗi thao tác gần như O(1). Dùng trong Kruskal. (Phần bổ trợ, slide chỉ nêu tên.) | 01:6
+Dijkstra | Điều kiện và chi phí của Dijkstra? | Trọng số không âm. O((|V| + |E|) log |V|) với `priority_queue`. (Phần bổ trợ, slide chỉ nêu tên.) | 06:5
+# ch05b
+Lát cắt | Khả năng thông qua của lát cắt (S, T)? | Tổng c(u, v) của các cung đi từ S sang T. Mọi luồng có giá trị không vượt quá khả năng của mọi lát cắt. | 12:9-11
+Định lý luồng cực đại – lát cắt cực tiểu | Ba mệnh đề tương đương? | (1) f là luồng cực đại; (2) không còn đường tăng luồng; (3) có lát cắt với khả năng thông qua bằng giá trị luồng. | 12:11,16
+Đồ thị tăng luồng | Cung thuận và cung ngược có dung lượng bao nhiêu? | Thuận: c(u,v) − f(u,v). Ngược: f(u,v), cho phép hủy luồng đã đẩy. | 12:12-15
+Edmonds–Karp | Khác Ford–Fulkerson ở đâu? | Luôn tăng luồng theo đường ít cung nhất tìm bằng BFS. O(|V|·|E|²), không phụ thuộc khả năng thông qua. | 12:17-20
+Đường mở | Đường mở của cặp ghép M? | Nối hai đỉnh chưa ghép, cạnh luân phiên ngoài và trong M. Đổi trạng thái các cạnh thì |M| tăng 1. | 12:23-24
+Thuật toán Hungary | Nhãn đỉnh và cách sửa nhãn? | Giữ l(x) + l(y) ≥ w(x, y); chỉ ghép trên cạnh có dấu bằng. Bế tắc thì giảm Δ cho S, tăng Δ cho T. | 12:25-27
+# ch06
+Tích vô hướng | Dấu của tích vô hướng cho biết gì? | Dương: góc nhọn; 0: vuông; âm: góc tù. | 13:7-9
+Tích có hướng | Dấu của `cross(O, A, B)` cho biết gì? | Dương: rẽ trái; âm: rẽ phải; 0: thẳng hàng. Trị tuyệt đối bằng hai lần diện tích tam giác OAB. | 13:10-12
+Giao hai đoạn thẳng | Điều kiện hai đoạn cắt nhau? | C, D khác phía so với AB và A, B khác phía so với CD. Trường hợp thẳng hàng phải xét thêm đầu mút nằm trên đoạn kia. | 13:16-17
+Graham Scan | Các bước tìm bao lồi? | Chọn điểm thấp nhất, sắp theo góc, quét với ngăn xếp và loại điểm khi không rẽ trái. O(n log n). | 13:19-25
+Điểm trong đa giác lồi | Cách kiểm tra O(log n)? | Kiểm tra điểm nằm trong góc tại P0, chặt nhị phân tìm tam giác (P0, Pl, Pr), rồi so phía với cạnh PlPr. | 13:27-32
+# ch07
+Boyer–Moore | Công thức dịch theo ký tự tồi? | So từ phải sang trái; lệch ở j thì dịch `max(j − Last[T[s+j]], 1)`. `Last = −1` cho ký tự không có trong mẫu (chỉ số từ 0). | 14:5-15
+Rabin–Karp | Cập nhật mã băm khi trượt cửa sổ? | Bỏ ký tự đầu (nhân d^(M−1)), nhân d, cộng ký tự mới, lấy dư Q và tránh số âm. Trùng mã vẫn phải so từng ký tự. | 14:16-18
+KMP | `π[q]` là gì, dùng thế nào? | Độ dài tiền tố dài nhất của P là hậu tố ngặt của P[1..q]. Khi lệch, đặt `q = π[q]`, không lùi trên văn bản. O(N + M). | 14:21-47
+# ch08
+Lớp P và NP | Phân biệt P và NP? | P: giải được trong thời gian đa thức. NP: kiểm chứng được lời giải trong thời gian đa thức. P ⊆ NP; chưa biết P có bằng NP không. | 15:8-11
+Bài toán quyết định và tối ưu | Liên hệ giữa hai dạng? | Dạng quyết định thêm ngưỡng k và trả lời YES/NO. Có thuật toán cho dạng quyết định thì tìm giá trị tối ưu bằng tìm kiếm nhị phân. | 15:14-18
+Phép quy dẫn | `A ≺ B` nghĩa là gì? | Đổi bộ dữ liệu của A thành của B trong thời gian đa thức, giữ nguyên YES/NO. B khó ít nhất bằng A. | 15:20-22
+Chứng minh NP-đầy đủ | Bốn bước chứng minh L là NP-đầy đủ? | (1) L ∈ NP; (2) chọn L' NP-đầy đủ đã biết; (3) biến đổi đa thức từ L' sang L; (4) chứng minh x là YES của L' khi và chỉ khi R(x) là YES của L. | 15:26
+Tiếp cận bài toán NP-khó | Hai hướng xử lý? | Chính xác khi dữ liệu nhỏ: quay lui, nhánh cận, quy hoạch động, quy hoạch nguyên. Gần đúng: tham lam, xấp xỉ, heuristic, metaheuristic. | 15:34-35

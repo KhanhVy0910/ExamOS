@@ -1,0 +1,378 @@
+{
+ "doc": "cn-exam-20181",
+ "source": "computer-networks/past-exams/20181-D1.pdf",
+ "questions": [
+  {
+   "id": "cn-exam-20181:c01",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Điều khiển truy nhập đường truyền",
+   "type": "short",
+   "stem": "a. Giải thích ngắn gọn nguyên lý của các phương pháp điều khiển truy nhập đường truyền CSMA (Carrier Sense Multiple Access). (0,25 điểm)\nb. Tại sao có đụng độ xảy ra trong các phương pháp này? (0,25 điểm)\nc. Trong phương pháp CSMA/CD, các bên xử lý như thế nào khi phát hiện đụng độ? (0,5 điểm)",
+   "options": [],
+   "answer": "a. \"Nghe trước khi nói\": cảm nhận năng lượng sóng mang trên đường truyền. Nếu tồn tại sóng mang thì đường truyền đang bận; ngược lại, đường truyền rỗi và có thể truy nhập. b. Tín hiệu mất một khoảng thời gian mới lan truyền khắp đường truyền; trong thời gian này các nút khác có thể chưa cảm nhận được sóng mang nên cho rằng đường truyền rỗi và truy nhập. c. Nút đang truyền phát hiện đụng độ đầu tiên truyền tín hiệu JAM để duy trì đụng độ cho các nút khác cảm nhận được; nếu số lần thử truyền lại vượt quá giá trị tối đa thì báo lỗi truyền. Các nút cảm nhận được đụng độ tính khoảng thời gian back-off và không truy nhập trong thời gian này.",
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-20181",
+     "pages": [
+      1
+     ],
+     "no": "c01"
+    },
+    {
+     "doc": "cn-exam-dapan2",
+     "pages": [
+      2,
+      3
+     ],
+     "no": "5"
+    },
+    {
+     "doc": "cn-exam-dapan1",
+     "pages": [
+      1
+     ],
+     "no": "đáp án câu 1"
+    }
+   ],
+   "note": "Đáp án chính thức: cn-exam-dapan1 trang 1."
+  },
+  {
+   "id": "cn-exam-20181:c02",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "TCP",
+   "type": "short",
+   "stem": "Sau một khoảng thời gian quan sát quá trình 2 máy A, B sử dụng giao thức TCP để trao đổi dữ liệu, người ta thu được các gói tin có thông số như sơ đồ. Trong đó #ACK là ACK Number và #SEQ là Sequence Number trong phần tiêu đề của các gói tin.\n(A→B: ACK = x, SEQ = 1700; B→A: ACK = 6400, SEQ = 1300; A→B: ACK = 3200, SEQ = y; B→A: ACK = 6400, SEQ = z)\na. Các giá trị x, y, z là bao nhiêu? (0,75 điểm)\nb. Tổng kích thước dữ liệu hai bên đã trao đổi thành công trong thời gian quan sát là bao nhiêu byte (không kể kích thước phần tiêu đề của gói tin)? (0,25 điểm)",
+   "options": [],
+   "answer": "a. x = 1300, y = 6400, z = 3200. b. (6400 − 1700) + (3200 − 1300) + (6400 − 6400) = 6600 byte.",
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-20181",
+     "pages": [
+      1
+     ],
+     "no": "c02"
+    }
+   ],
+   "explanation": "Gói tin cuối chưa xác định đã truyền thành công hay chưa do trong thời gian quan sát không thấy gói tin báo nhận.",
+   "note": "Đáp án chính thức: cn-exam-dapan1 trang 1.",
+   "images": [
+    "assets/questions/cn-exam-20181_c02-1.webp"
+   ]
+  },
+  {
+   "id": "cn-exam-20181:c03",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Phân mảnh IP",
+   "type": "short",
+   "stem": "a. Tại sao trong quá trình chuyển tiếp, gói tin IP có thể bị phân mảnh? (0,25 điểm)\nb. Giải thích cách thức các mảnh này được hợp lại thành gói tin ban đầu? (0,75 điểm)",
+   "options": [],
+   "answer": "a. Do gói tin IP có kích thước lớn hơn giá trị MTU của đường truyền trên chặng tiếp theo. b. Các mảnh được hợp lại tại nút đích: trường Identification để tìm các mảnh của cùng 1 gói tin; trường Flag để xác định đã nhận được mảnh cuối hay chưa; trường Offset để sắp xếp và ghép các mảnh theo thứ tự.",
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-20181",
+     "pages": [
+      1
+     ],
+     "no": "c03"
+    },
+    {
+     "doc": "cn-exam-dapan2",
+     "pages": [
+      6
+     ],
+     "no": "12"
+    }
+   ],
+   "note": "Đáp án chính thức: cn-exam-dapan1 trang 2."
+  },
+  {
+   "id": "cn-exam-20181:c04",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Kiến trúc phân tầng",
+   "type": "short",
+   "stem": "Vẽ mô hình phân tầng TCP/IP và đặt các giao thức sau vào đúng tầng: CSMA/CD, DNS, HTTP, IP, RIP, TCP, UDP",
+   "options": [],
+   "answer": "Tầng ứng dụng: DNS, HTTP; Tầng giao vận: TCP, UDP; Tầng mạng (liên mạng): IP, RIP; Tầng liên kết dữ liệu (hoặc tầng truy nhập mạng nếu vẽ 4 tầng): CSMA/CD; Tầng vật lý.",
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-20181",
+     "pages": [
+      1
+     ],
+     "no": "c04"
+    },
+    {
+     "doc": "cn-exam-dapan2",
+     "pages": [
+      3
+     ],
+     "no": "6"
+    }
+   ],
+   "note": "Đáp án chính thức: cn-exam-dapan1 trang 2. Theo chuẩn, RIP chạy trên UDP nên đôi khi được xếp vào tầng ứng dụng; đáp án môn học xếp RIP ở tầng mạng."
+  },
+  {
+   "id": "cn-exam-20181:c05",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Hình trạng mạng",
+   "type": "short",
+   "stem": "a. Mạng sau sử dụng hình trạng (topology) nào? (0,25 điểm)\nb. Nêu tên các loại thiết bị trung tâm và tên chuẩn LAN có thể sử dụng (0,75 điểm)",
+   "options": [],
+   "answer": "a. Mạng hình sao. b. Thiết bị trung tâm: Hub, Switch, Router. Chuẩn LAN (nêu 1 trong số): 10BASE-T, 10BASE-F, 100BASE-T, 100BASE-TX, 100BASE-FX, 1000BASE-T.",
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-20181",
+     "pages": [
+      1
+     ],
+     "no": "c05"
+    },
+    {
+     "doc": "cn-exam-dapan2",
+     "pages": [
+      4
+     ],
+     "no": "8"
+    }
+   ],
+   "note": "Đáp án chính thức: cn-exam-dapan1 trang 2–3.",
+   "images": [
+    "assets/questions/cn-exam-20181_c05-1.webp"
+   ]
+  },
+  {
+   "id": "cn-exam-20181:c06",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Chuyển mạch LAN",
+   "type": "short",
+   "stem": "Bảng MAC Table của một Switch có nội dung như sau:\n| Host | Interface |\n|---|---|\n| aa-aa-aa-11-11-11 | Fa0/1 |\n| bb-bb-bb-22-22-22 | Fa0/1 |\n| cc-cc-cc-33-33-33 | Fa0/2 |\nGiải thích xử lý của switch khi nhận được các gói tin Ethernet sau:\nGói tin 1: Địa chỉ nguồn = dd-dd-dd-44-44-44, Địa chỉ đích = bb-bb-bb-22-22-22 (0,5 điểm)\nGói tin 2: Địa chỉ nguồn = aa-aa-aa-11-11-11, Địa chỉ đích = ee-ee-ee-55-55-55 (0,5 điểm)",
+   "options": [],
+   "answer": "Gói tin 1: địa chỉ nguồn chưa có trong MAC Table nên theo cơ chế tự học, switch bổ sung địa chỉ này; tìm theo địa chỉ đích, switch chuyển gói tin ra cổng Fa0/1. Gói tin 2: địa chỉ đích không tồn tại trong MAC Table, switch quảng bá gói tin ra tất cả các cổng, trừ cổng nhận được gói tin.",
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-20181",
+     "pages": [
+      1,
+      2
+     ],
+     "no": "c06"
+    }
+   ],
+   "note": "Đáp án chính thức: cn-exam-dapan1 trang 3."
+  },
+  {
+   "id": "cn-exam-20181:c07",
+   "subject": "computer-networks",
+   "chapter": 2,
+   "topic": "Mã hóa đường truyền và điều chế",
+   "type": "short",
+   "stem": "Vẽ biểu diễn của xung tín hiệu trong điều chế Manchester và Manchester vi sai cho chuỗi bit 0111 0010",
+   "options": [],
+   "answer": "Xem hình trong cn-exam-dapan1 trang 3. Manchester: bit 0 = cao→thấp, bit 1 = thấp→cao ở giữa bit. Manchester vi sai: luôn chuyển mức ở giữa bit; bit 0 có thêm chuyển mức ở đầu bit, bit 1 không có (hai dạng sóng đối nhau tùy mức ban đầu).",
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-20181",
+     "pages": [
+      2
+     ],
+     "no": "c07"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-20181:c08",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Địa chỉ IP",
+   "type": "short",
+   "stem": "Cho sơ đồ một mạng máy tính như hình vẽ. Cổng E0 của bộ định tuyến R có địa chỉ IP 192.168.1.161 /27\na. Địa chỉ trên thuộc phân lớp nào? (0,25 điểm)\nb. Mạng có địa chỉ là bao nhiêu? (0,25 điểm)\nc. Hãy cho biết địa chỉ IP có thể gán cho mỗi nút mạng sau? (0,5 điểm)",
+   "options": [],
+   "answer": "a. Lớp C. b. 192.168.1.160 /27. c. Các địa chỉ bất kỳ từ 192.168.1.162 đến 192.168.1.190, không trùng nhau. Ví dụ PC1: 192.168.1.162, PC2: 192.168.1.163, PC3: 192.168.1.164.",
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-20181",
+     "pages": [
+      2
+     ],
+     "no": "c08"
+    }
+   ],
+   "note": "Đáp án chính thức: cn-exam-dapan1 trang 4.",
+   "images": [
+    "assets/questions/cn-exam-20181_c08-1.webp"
+   ]
+  },
+  {
+   "id": "cn-exam-20181:c09",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "TCP",
+   "type": "short",
+   "stem": "Vẽ sơ đồ quá trình thiết lập liên kết TCP và giải thích các bước thực hiện (1 điểm)",
+   "options": [],
+   "answer": "Bước 1 (SYN): A gửi gói tin TCP có cờ SYN để yêu cầu thiết lập kết nối, Sequence number ngẫu nhiên, không mang dữ liệu. Bước 2 (SYN/ACK): nếu chấp nhận, B gửi lại gói tin có 2 cờ SYN và ACK, Sequence number ngẫu nhiên, không mang dữ liệu. Bước 3 (ACK): A gửi lại gói tin có cờ ACK; gói này có thể mang theo dữ liệu muốn gửi cho B.",
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-20181",
+     "pages": [
+      2
+     ],
+     "no": "c09"
+    },
+    {
+     "doc": "cn-exam-dapan2",
+     "pages": [
+      2
+     ],
+     "no": "3"
+    }
+   ],
+   "note": "Đáp án chính thức kèm sơ đồ: cn-exam-dapan1 trang 4."
+  },
+  {
+   "id": "cn-exam-20181:c10",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Tham số đường truyền",
+   "type": "short",
+   "stem": "a. Trình bày khái niệm Round Trip Time? (0,25 điểm)\nb. Liệt kê các yếu tố ảnh hưởng tới Round Trip Time (0,75 điểm)",
+   "options": [],
+   "answer": "a. RTT (trễ 2 chiều) là khoảng thời gian từ khi nút nguồn gửi dữ liệu đi cho tới khi nhận được dữ liệu trả lời của nút đích. b. Khả năng xử lý tại các nút đầu cuối (trễ đầu cuối); khả năng xử lý của các nút trung gian (trễ trung gian); băng thông đường truyền (trễ truyền tin); tải của mạng (trễ trung gian); khoảng cách giữa nút nguồn và nút đích (trễ lan truyền tín hiệu).",
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-20181",
+     "pages": [
+      2
+     ],
+     "no": "c10"
+    },
+    {
+     "doc": "cn-exam-dapan2",
+     "pages": [
+      6,
+      7
+     ],
+     "no": "13"
+    }
+   ],
+   "note": "Đáp án chính thức: cn-exam-dapan1 trang 4–5."
+  },
+  {
+   "id": "cn-exam-20181:c11",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "Kiểm soát tắc nghẽn TCP",
+   "type": "short",
+   "stem": "Giả sử trên liên kết TCP đã được thiết lập, bên nhận luôn sử dụng cửa sổ nhận có kích thước 16800 byte. Tại thời điểm quan sát, bên gửi sử dụng cửa sổ kiểm soát tắc nghẽn có kích thước 21000 byte, ngưỡng kiểm soát tắc nghẽn là 16800 byte.\na. Nếu bên gửi nhận được gói tin ACK báo thành công, nó có thể gửi lượng dữ liệu có kích thước tối đa là bao nhiêu? Hãy giải thích. (0,5 điểm)\nb. Nếu bên gửi xảy ra time-out, nó có thể gửi lượng dữ liệu có kích thước tối đa là bao nhiêu? Hãy giải thích.",
+   "options": [],
+   "answer": "a. Cwnd = 21000 > ssthresh = 16800 → đang ở giai đoạn tránh tắc nghẽn. Khi nhận ACK, Cwnd = 21000 + MSS; Rwnd = 16800; Swnd = min{Cwnd, Rwnd} = 16800 byte. b. Khi time-out, quá trình bắt đầu lại ở Slow Start nên Cwnd = 1 MSS; Swnd = min{Cwnd, Rwnd} = 1 MSS.",
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-20181",
+     "pages": [
+      2
+     ],
+     "no": "c11"
+    }
+   ],
+   "note": "Đáp án chính thức: cn-exam-dapan1 trang 5."
+  },
+  {
+   "id": "cn-exam-20181:c12",
+   "subject": "computer-networks",
+   "chapter": 6,
+   "topic": "Thư điện tử và FTP",
+   "type": "short",
+   "stem": "Alice truy cập vào tài khoản email trên gmail.com qua trình duyệt Web và gửi một email tới địa chỉ của Bob trên yahoo.com. Bob sử dụng phần mềm email client Microsoft Outlook để nhận thư. Điền tên các giao thức cần thiết của tầng ứng dụng trong kịch bản truyền thông trên vào hình vẽ: (1) Máy trạm của Alice – Máy chủ tên miền; (2) Máy trạm của Alice – gmail.com; (3) gmail.com – yahoo.com; (4) Máy chủ tên miền – Máy trạm của Bob; (5) yahoo.com – Máy trạm của Bob.",
+   "options": [],
+   "answer": "(1) DNS; (2) HTTP hoặc HTTPS; (3) SMTP; (4) DNS; (5) POP hoặc IMAP",
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-20181",
+     "pages": [
+      2,
+      3
+     ],
+     "no": "c12"
+    },
+    {
+     "doc": "cn-exam-dapan2",
+     "pages": [
+      4,
+      5
+     ],
+     "no": "9"
+    }
+   ],
+   "note": "Đáp án chính thức: cn-exam-dapan2 trang 5 (hình điền sẵn; cùng câu hỏi).",
+   "images": [
+    "assets/questions/cn-exam-20181_c12-1.webp"
+   ]
+  },
+  {
+   "id": "cn-exam-20181:c13",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Định tuyến",
+   "type": "short",
+   "stem": "Cho sơ đồ mạng và địa chỉ của các mạng và router như sau:\n| | Địa chỉ | | Địa chỉ |\n|---|---|---|---|\n| Mạng 1 | 1.0.0.0 /8 | R2-E2 | 12.0.0.2 |\n| Mạng 2 | 2.2.0.0 /16 | R2-E3 | 24.0.0.1 |\n| Mạng 3 | 3.3.3.0 /25 | R3-E0 | 3.3.3.1 |\n| R1-E0 | 1.0.0.1 | R3-E1 | 23.0.0.1 |\n| R1-E1 | 13.0.0.1 | R3-E2 | 34.0.0.1 |\n| R1-E2 | 12.0.0.1 | R3-E3 | 13.0.0.2 |\n| R2-E0 | 2.2.0.1 | R4-E0 | 34.0.0.2 |\n| R2-E1 | 23.0.0.1 | R4-E1 | 24.0.0.2 |\nGiả sử chi phí của mỗi tuyến đường là số chặng. Hoàn thành thông tin các tuyến đường sau trong bảng định tuyến của R4 (Mạng đích, Cổng chuyển tiếp, Chặng kế tiếp, Chi phí): 1.0.0.0 /8; 2.2.0.0 /16; 3.3.3.0 /25",
+   "options": [],
+   "answer": "1.0.0.0 /8: cổng R4-E1 (24.0.0.2), next hop 24.0.0.1 hoặc cổng R4-E0 (34.0.0.2), next hop 34.0.0.1; chi phí 2. 2.2.0.0 /16: R4-E1 (24.0.0.2), 24.0.0.1, chi phí 1. 3.3.3.0 /25: R4-E0 (34.0.0.2), 34.0.0.1, chi phí 1.",
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-20181",
+     "pages": [
+      3,
+      4
+     ],
+     "no": "c13"
+    },
+    {
+     "doc": "cn-exam-dapan1",
+     "pages": [
+      6,
+      7
+     ],
+     "no": "đáp án câu 13"
+    }
+   ],
+   "note": "Đáp án chính thức: cn-exam-dapan1 trang 6–7. Đề in R2-E1 và R3-E1 cùng địa chỉ 23.0.0.1 (lỗi in; một trong hai phải là 23.0.0.2), không ảnh hưởng đáp án.",
+   "images": [
+    "assets/questions/cn-exam-20181_c13-1.webp"
+   ]
+  }
+ ],
+ "shared_question_refs": []
+}

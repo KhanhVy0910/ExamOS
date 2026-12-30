@@ -1,0 +1,28 @@
+{
+ "doc": "cn-photo-t13",
+ "source": "computer-networks/past-exams/đề chụp/13.jpg",
+ "questions": [
+  {
+   "id": "cn-photo-t13:5.4",
+   "subject": "computer-networks",
+   "chapter": 6,
+   "topic": "HTTP và Web",
+   "type": "short",
+   "stem": "(Báo cáo thực hành 5.4) Trình bày giao thức HTTP.",
+   "options": [],
+   "answer": "HTTP (HyperText Transfer Protocol) thuộc họ TCP/IP, dùng phổ biến trên Internet. Các bước truyền tải một trang web: người dùng gõ địa chỉ; trình duyệt phân tích địa chỉ thành giao thức, tên máy chủ, tên tệp tin; phân giải tên máy chủ thành địa chỉ IP; mở kết nối tới web server theo IP; gửi lệnh GET yêu cầu tệp; web server gửi tệp HTML; trình duyệt đọc các thẻ HTML và hiển thị trang",
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-t13",
+     "pages": [
+      1
+     ],
+     "no": "5.4"
+    }
+   ]
+  }
+ ],
+ "shared_question_refs": []
+}

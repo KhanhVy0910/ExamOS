@@ -1,0 +1,161 @@
+{
+ "doc": "cn-exam-gk20211",
+ "source": "computer-networks/past-exams/GK 20211.pdf",
+ "questions": [
+  {
+   "id": "cn-exam-gk20211:c01",
+   "subject": "computer-networks",
+   "chapter": 2,
+   "topic": "Mã hóa đường truyền và điều chế",
+   "type": "short",
+   "stem": "Vẽ biểu diễn của xung tín hiệu sinh ra khi sử dụng các phương pháp mã hóa NRZ-L và Manchester cho chuỗi bit: 00001010",
+   "options": [],
+   "answer": "Xem hình trong bài giải viết tay cn-exam-gk20211-giai trang 1. Manchester theo quy ước đáp án môn học: bit 0 = cao→thấp, bit 1 = thấp→cao ở giữa bit; NRZ-L: mỗi giá trị bit giữ một mức cố định suốt thời gian bit.",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-gk20211",
+     "pages": [
+      1
+     ],
+     "no": "c01"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-gk20211:c02",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Kiến trúc phân tầng",
+   "type": "short",
+   "stem": "Ánh xạ các giao thức, chuẩn sau đây vào các tầng tương ứng của mô hình TCP/IP: ICMP, DNS, IP, CSMA, SSL, HTTP, TDMA, Aloha",
+   "options": [],
+   "answer": "ICMP: tầng mạng; DNS: tầng ứng dụng; IP: tầng mạng; CSMA: tầng liên kết dữ liệu; SSL: tầng giao vận (nằm giữa giao vận và ứng dụng); HTTP: tầng ứng dụng; TDMA: tầng liên kết dữ liệu; Aloha: tầng liên kết dữ liệu",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-gk20211",
+     "pages": [
+      1
+     ],
+     "no": "c02"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-gk20211:c03",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Định tuyến",
+   "type": "short",
+   "stem": "Trong bảng định tuyến của một router có chứa các dòng với các địa chỉ mạng đích như dưới đây. Khi nhận được một gói tin IP có địa chỉ đích 67.125.90.13, router sẽ chuyển tiếp gói tin như thế nào? Giải thích\n| Network | Interface |\n|---|---|\n| 67.125.64.0 /19 | Eth0 |\n| 67.125.0.0 /17 | Eth1 |\n| 67.125.96.0 /19 | Eth2 |\n| 67.125.128.0 /17 | Eth3 |",
+   "options": [],
+   "answer": "Chuyển tiếp qua Eth0.",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-gk20211",
+     "pages": [
+      1
+     ],
+     "no": "c03"
+    }
+   ],
+   "explanation": "67.125.90.13 thuộc 67.125.64.0/19 (64–95) và 67.125.0.0/17 (0–127); theo longest prefix match chọn /19 → Eth0."
+  },
+  {
+   "id": "cn-exam-gk20211:c04",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Kiểm soát luồng và lỗi ARQ",
+   "type": "short",
+   "stem": "Các gói dữ liệu có độ dài 100 bytes được truyền qua một kênh truyền với tốc độ truyền N (kbps) với thời gian trễ lan truyền theo một chiều từ nút gửi đến nút nhận hoặc ngược lại là 20 ms. Hỏi tổng thời gian truyền dữ liệu, tính đến khi nhận được báo nhận cuối cùng là bao lâu trong 2 trường hợp dưới đây. Giá trị N bằng 2 số cuối của Mã số sinh viên (ví dụ 20183345 thì N = 45 kbps).\na) Stop and Wait. Bản tin báo nhận có độ dài 1 byte.\nb) Sliding window, kích thước cửa sổ bằng 8. Bản tin báo nhận có độ dài 1 byte.",
+   "options": [],
+   "answer": "Đề không cho tổng lượng dữ liệu. Bài giải trong nguồn (N = 45 kbps, tự chọn 10^5 gói) cho a) ≈ 5795,6 s; b) ≈ 1777,5 s.",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-gk20211",
+     "pages": [
+      1
+     ],
+     "no": "c04"
+    }
+   ],
+   "explanation": "$t_F$ = 800/45000 = 17,78 ms, $t_{ACK}$ = 8/45000 = 0,178 ms. a) Mỗi gói mất 17,78 + 0,178 + 40 = 57,96 ms → k gói mất 57,96k ms. b) 8 $t_F$ = 142 ms > 57,96 ms nên bên gửi phát liên tục: T ≈ k×17,78 + 0,178 + 40 ms.",
+   "note": "Số gói 10^5 suy ra từ kết quả của bài giải viết tay."
+  },
+  {
+   "id": "cn-exam-gk20211:c05",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Chia mạng con",
+   "type": "short",
+   "stem": "Mạng có địa chỉ 10.10.1.0 /24 được chia thành N mạng con, với N = chữ số cuối trong mã số SV của bạn mod 4 + 2 (ví dụ 20183345 thì N = 5 mod 4 + 2 = 3). Hãy giải thích cách chia và tính toán cho biết: a. giá trị của N. b. Địa chỉ mạng của mỗi mạng con, mặt nạ của các mạng con? c. Số địa chỉ máy trạm có thể cấp phát trong mỗi mạng con là bao nhiêu?",
+   "options": [],
+   "answer": "Bài giải trong nguồn với N = 2: mượn 1 bit → mặt nạ /25 (255.255.255.128); hai mạng con 10.10.1.0 và 10.10.1.128; mỗi mạng 2^7 − 2 = 126 máy. Với N = 3 hoặc 4: /26, 62 máy; N = 5: /27, 30 máy.",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-gk20211",
+     "pages": [
+      2
+     ],
+     "no": "c05"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-gk20211:c06",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Định tuyến",
+   "type": "short",
+   "stem": "Cho sơ đồ mạng như hình. Các router có địa chỉ các giao diện như sau: B có B1, B2; C có C1, C2; D có D1, D2, D3; X có 1 giao diện địa chỉ X. (B nối mạng 155.0.0.0/8, C nối mạng 133.133.0.0/16, D nối mạng 203.203.203.0/24; B1–C1, B2–D1, C2–D2, D3–X, X nối Internet.) Thiết lập bảng định tuyến trên các router B, C, D để các mạng nối với chúng có thể gửi dữ liệu cho nhau và gửi dữ liệu ra Internet.",
+   "options": [],
+   "answer": "Router B: 155.0.0.0/8 trực tiếp; 133.133.0.0/16 → C1; 203.203.203.0/24 → D1; 0.0.0.0/0 → D1. Router C: 133.133.0.0/16 trực tiếp; 155.0.0.0/8 → B1; 203.203.203.0/24 → D2; 0.0.0.0/0 → D2. Router D: 203.203.203.0/24 trực tiếp; 155.0.0.0/8 → B2; 133.133.0.0/16 → C2; 0.0.0.0/0 → X.",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-gk20211",
+     "pages": [
+      2
+     ],
+     "no": "c06"
+    }
+   ],
+   "note": "Cột sau mũi tên là next hop. Bài giải viết tay trong nguồn (cn-exam-gk20211-giai) chỉ trình bày bảng của router B; bảng của C và D do Claude suy ra.",
+   "images": [
+    "assets/questions/cn-exam-gk20211_c06-1.webp"
+   ]
+  },
+  {
+   "id": "cn-exam-gk20211:c07",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "Kiểm soát tắc nghẽn TCP",
+   "type": "short",
+   "stem": "- Nêu dấu hiệu phát hiện tắc nghẽn của TCP\n- Nêu cách TCP xử lý tắc nghẽn tương ứng mỗi trường hợp",
+   "options": [],
+   "answer": "Dấu hiệu: hết thời gian chờ ACK (time-out) hoặc nhận 3 ACK trùng. Time-out: ssthresh = ½ cwnd, cwnd = 1 MSS, quay lại slow start. 3 ACK trùng: ssthresh = ½ cwnd, cwnd giảm xuống giá trị ngưỡng mới và chuyển sang congestion avoidance.",
+   "answer_source": "solution",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-gk20211",
+     "pages": [
+      2
+     ],
+     "no": "c07"
+    }
+   ]
+  }
+ ],
+ "shared_question_refs": []
+}

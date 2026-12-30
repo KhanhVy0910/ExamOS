@@ -1,0 +1,28 @@
+{
+  "subject": "ktpm",
+  "course_code": "IT3180",
+  "lms_course_code": "BL-IT4082",
+  "name_vi": "Kỹ thuật phần mềm",
+  "name_en": "Software Engineering",
+  "exam_date": "13/01/2027",
+  "exam_date_iso": "2027-01-13",
+  "total_source_files": 71,
+  "chapters": [
+    { "code": "ch01", "title": "Tổng quan về Công nghệ phần mềm", "textbook_pages": "11-27", "lesson_file": "lessons/ch01-tong-quan-cnpm.md" },
+    { "code": "ch02", "title": "Vòng đời phần mềm & Các mô hình phát triển", "textbook_pages": "28-42", "exercise_pages": "9-14", "lesson_file": "lessons/ch02-vong-doi-phan-mem.md" },
+    { "code": "ch03", "title": "Phương pháp Agile & Scrum", "textbook_pages": "43-62", "exercise_pages": "15-19", "lesson_file": "lessons/ch03-agile-va-scrum.md" },
+    { "code": "ch04", "title": "Quản lý dự án phần mềm & Quản lý rủi ro", "textbook_pages": "63-104", "exercise_pages": "20-27", "lesson_file": "lessons/ch04-quan-ly-du-an.md" },
+    { "code": "ch05", "title": "Quản lý cấu hình phần mềm & Git", "textbook_pages": "105-141", "exercise_pages": "28-38", "lesson_file": "lessons/ch05-quan-ly-cau-hinh-git.md" },
+    { "code": "ch06", "title": "Kỹ nghệ yêu cầu phần mềm & Mô hình hóa UML", "textbook_pages": "142-186", "exercise_pages": "39-48", "lesson_file": "lessons/ch06-ky-nghe-yeu-cau.md" },
+    { "code": "ch07", "title": "Thiết kế phần mềm & Thiết kế giao diện", "textbook_pages": "187-250", "exercise_pages": "49-79", "lesson_file": "lessons/ch07-thiet-ke-phan-mem.md" },
+    { "code": "ch08", "title": "Xây dựng phần mềm, Phong cách lập trình & Refactoring", "textbook_pages": "251-279", "exercise_pages": "80-89", "lesson_file": "lessons/ch08-xay-dung-phan-mem.md" },
+    { "code": "ch09", "title": "Đảm bảo chất lượng, Kiểm thử & Bảo trì phần mềm", "textbook_pages": "280-306", "exercise_pages": "90-110", "lesson_file": "lessons/ch09-dam-bao-chat-luong-kiem-thu.md" }
+  ],
+  "question_banks": [
+    "questions/lms-quizzes.json",
+    "questions/quiz-collections.json",
+    "questions/past-exams.json",
+    "questions/exercise-bank.json",
+    "questions/question-bank-index.json"
+  ]
+}

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 78" width="460" height="78">
+  <rect width="460" height="78" fill="#ffffff" rx="6"/>
+  <defs>
+    <marker id="arrow-solid" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arrow-open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+    </marker>
+    <marker id="arrow-gen" viewBox="0 0 14 12" refX="13" refY="6" markerWidth="11" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#65a30d"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrow-navy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f296b"/>
+    </marker>
+  </defs>
+  <rect x="16" y="20" width="110" height="38" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="71" y="45" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#0f172a">Teacher</text>
+  <rect x="334" y="20" width="110" height="38" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="389" y="45" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-style="italic" font-weight="600" fill="#0f172a">Course</text>
+  <line x1="126" y1="39" x2="334" y2="39" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="142" y="31" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0f172a">2</text>
+  <text x="225" y="31" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#0f172a">teaches</text>
+  <polygon points="256,24 266,30 256,36" fill="none" stroke="#0f172a" stroke-width="1.4"/>
+  <text x="322" y="31" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0f172a">0..3</text>
+</svg>

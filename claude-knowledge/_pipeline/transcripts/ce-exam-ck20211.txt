@@ -1,0 +1,51 @@
+@doc ce-exam-ck20211
+Q|01|1,2|2|Tín hiệu tương tự và tín hiệu số
+Chọn biểu diễn của tín hiệu số (hình: (1) đường liên tục; (2) đường bậc thang lượng tử hoá liên tục theo thời gian; (3) các mẫu rời rạc theo thời gian, biên độ liên tục; (4) các mẫu rời rạc theo thời gian, biên độ đã lượng tử hoá)
+A) (2) và (3)
+B) (2) và (4)
+C) (2)
+D) (4)
+ans=D|src=derived|sel=C
+exp=Tín hiệu số phải rời rạc cả theo thời gian (lấy mẫu) lẫn theo biên độ (lượng tử hoá), chỉ hình (4) thoả cả hai.
+fig=1:0.18,0.35,0.82,0.62
+=|ce-exam-chua-de:x-white|2|2
+=|ce-exam-chua-de:8eb338|2|3
+=|ce-exam-chua-de:de6a9f|3|4
+=|ce-exam-chua-de:x-env|3|5
+=|ce-exam-chua-de:x-rx-process|3|6
+=|ce-exam-chua-de:x-temp|4|7
+=|ce-exam-chua-de:x-fsk|4|8
+=|ce-exam-chua-de:x-ergodic|4|9
+=|ce-exam-chua-de:441358|5|10
+=|ce-exam-chua-de:x-tcpip|5|11
+=|ce-exam-chua-de:dde562|5|12
+=|ce-exam-chua-de:x-digitize|6|13
+=|ce-exam-chua-de:x-digital-dis|6|14
+=|ce-exam-chua-de:x-diff|6|15
+=|ce-exam-chua-de:x-mpsk|7|16
+=|ce-exam-chua-de:x-bitrate|7|17
+=|ce-exam-chua-de:x-awgn|7|18
+=|ce-exam-chua-de:439329|8|19
+Q|20|8|7|Tỉ lệ lỗi bit
+BER là gì?
+A) Bit Error Relay
+B) Bit Evaluation Rate
+C) Bit Error Rate
+D) Bit Efficient Rate
+ans=C|src=derived|sel=C
+exp=BER = Bit Error Rate: tỉ số giữa số bit lỗi và tổng số bit truyền.
+=|ce-exam-chua-de:x-digital-msg|8|21
+=|ce-exam-chua-de:x-isi|9|22
+=|ce-exam-chua-de:x-noise|9|23
+=|ce-exam-chua-de:x-ortho-basis|9|24
+=|ce-exam-chua-de:x-power-sig|10|25
+=|ce-exam-chua-de:x-why-isi|10|26
+=|ce-exam-chua-de:c0c15d|10|27
+=|ce-exam-chua-de:x-bpsk|11|28
+=|ce-exam-chua-de:x-eye|11|29
+=|ce-exam-chua-de:x-why-basis|11|30
+=|ce-exam-chua-de:x-digital-adv|12|31
+=|ce-exam-chua-de:ff02cb|12|32
+=|ce-exam-chua-de:x-4ask|12|33
+=|ce-exam-chua-de:x-cycle|13|34
+=|ce-exam-chua-de:x-ser-ber|13|35

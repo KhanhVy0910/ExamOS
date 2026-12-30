@@ -1,0 +1,408 @@
+#c1:09|B
+Một kênh truyền sử dụng băng thông B = 10 [MHz] với công suất tín hiệu truyền là P = 100 [mW], nhiễu trắng có mật độ phổ công suất $N_0=10^{-9}$ [W/Hz]. Tính dung lượng kênh theo công thức Shannon.
+132.88 [Mbps]
+34.59 [Mbps]
+132.88 [bps]
+34.59 [bps]
+#c1:18|D
+Giả sử trong quá trình lượng tử hoá sử dụng n bit, tín hiệu có giá trị nằm trong khoảng $[x_{\min};x_{\max}]$ với $B=x_{\max}-x_{\min}$. Khi đó sai số lượng tử tối đa là:
+$\frac{B}{2^n}$
+$\frac{B}{2n}$
+$\frac{B}{n^2}$
+$\frac{B}{2^{n+1}}$
+#c2:01|C
+Đặc điểm nào sau đây mô tả chính xác một tín hiệu liên tục theo thời gian (continuous-time signal)?
+Tín hiệu chỉ được xác định tại những thời điểm rời rạc.
+Tín hiệu chỉ được mô tả bằng chuỗi bit nhị phân.
+Tín hiệu có giá trị xác định tại mọi thời điểm trong một khoảng thời gian liên tục.
+Biên độ của tín hiệu chỉ nhận một tập hợp hữu hạn các giá trị.
+#c2:02|B
+Khác biệt chính giữa tín hiệu tương tự (analog) và tín hiệu số (digital) nằm ở yếu tố nào?
+Tín hiệu tương tự có miền thời gian liên tục; tín hiệu số có miền thời gian rời rạc.
+Tín hiệu tương tự có biên độ liên tục; tín hiệu số có biên độ chỉ nhận một tập hợp hữu hạn các giá trị.
+Tín hiệu tương tự dễ xử lý bằng máy tính hơn.
+Tín hiệu số không bị ảnh hưởng bởi nhiễu.
+#c2:04|B
+Đặc điểm nào sau đây là ưu điểm nổi bật của kênh có dây (wired channel) so với kênh không dây?
+Linh hoạt, dễ triển khai, phạm vi rộng.
+Độ tin cậy cao và khả năng truyền tải dữ liệu với băng thông rất lớn (ví dụ: cáp quang).
+Dễ bị nhiễu từ các nguồn sóng khác và các yếu tố môi trường.
+Dễ bị nghe trộm hoặc đánh cắp dữ liệu.
+#c2:05|D
+Một tín hiệu $x(t)=\cos(8\pi t)+\cos(14\pi t)+\cos^2(8\pi t)$. Tần số lấy mẫu tối thiểu theo định lý Nyquist là bao nhiêu?
+8 Hz.
+7 Hz.
+14 Hz.
+16 Hz.
+#c2:06|B,C
+Phát biểu nào sau đây là đúng về tín hiệu công suất:
+Tín hiệu công suất là tín hiệu tuần hoàn.
+Công suất của tín hiệu công suất được tính bằng công thức $P_T=\lim_{T\to\infty}\frac1T\int_{-T/2}^{T/2}|g^2(t)|\,dt$
+Tín hiệu tuần hoàn là tín hiệu công suất
+Một tín hiệu vừa có thể là tín hiệu năng lượng vừa có thể là tín hiệu công suất.
+#c2:07|A,B,C
+Tín hiệu nào dưới đây là tín hiệu công suất?
+$s(t)=2\cos^2(2\pi f_0t)$
+$s(t)=\text{const}$ (hằng số khác 0)
+$s(t)=e^{j2\pi f_0t}$
+$s(t)=P_T(t)$
+#c2:08|A,C
+Một hệ thống truyền thông số đang truyền một chuỗi dữ liệu nhị phân với tốc độ bit $R_b=8\,\text{Mbps}$. Tính khoảng thời gian tồn tại $T_b$ của mỗi bit trong quá trình truyền.
+$0.125\,\mu\text{s}$
+$0.125\,\text{s}$
+$125\,\text{ns}$
+$125\,\text{ps}$
+#c2:09|C,D
+Một tín hiệu tương tự có tần số cao nhất là $f_{\max}=16\,\text{kHz}$. Nếu tần số lấy mẫu là $f_s=16\,\text{kHz}$ thì điều gì sẽ xảy ra?
+Tín hiệu đầu ra khôi phục được bình thường.
+Đầu ra không thu được gì cả.
+Không thể khôi phục được tín hiệu gốc.
+Xảy ra hiện tượng chồng phổ.
+#c2:10|B,C
+Xác định và tính năng lượng/công suất của tín hiệu $x(t)=Ae^{-at},\ A>0,\ a>0$.
+$\frac{A^2}{a}$
+$\frac{A^2}{2a}$
+Là tín hiệu năng lượng.
+Là tín hiệu công suất.
+#c2:11|C
+Cho tín hiệu $x(t)=\mathrm{rect}(t)=1$ nếu $-\frac12\le t\le\frac12$; $0$ ngược lại. Phổ biên độ $|X(f)|$ của tín hiệu $x(t)$ là
+$|X(f)|=\frac{\sin(\pi f)}{\pi f}$
+$|X(f)|=\frac{\sin(\pi f)}{\pi f},f\ne0;\ 1,f=0$
+$|X(f)|=\left|\frac{\sin(\pi f)}{\pi f}\right|,f\ne0;\ 1,f=0$
+$|X(f)|=1$
+#c2:12|B,C,D
+Trong các tín hiệu sau đây, những tín hiệu nào là tín hiệu năng lượng?
+$x_1(t)=\sin(2\pi t)$
+$x_2(t)=\sin(2\pi t)\,e^{-|t|}$
+$x_3(t)=e^{-t^2}$
+$x_4(t)=t\,e^{-|t|}$
+#c2:13|B
+Giả sử ta muốn lưu trữ một tín hiệu liên tục $x(t)$ trên máy tính. Ta thực hiện quá trình lấy mẫu với chu kỳ lấy mẫu $T_s>0$, thu được dãy $x[n]=x(nT_s),\ n\in\mathbb Z$. Trong các phát biểu dưới đây, những phát biểu nào là chính xác?
+Nếu $x(t)$ là một tín hiệu tuần hoàn thì $x[n]$ cũng là một tín hiệu tuần hoàn.
+Nếu tần số lớn nhất trong phổ của $x(t)$ là $f_{\max}$ thì tần số lấy mẫu nhỏ nhất để tránh hiện tượng nhiễu lấy mẫu (aliasing) là $2f_{\max}$.
+Nếu $x(t)$ là một tín hiệu năng lượng thì $x[n]$ cũng là một tín hiệu năng lượng.
+Nếu $x[n]$ là một tín hiệu tuần hoàn thì $x(t)$ cũng là một tín hiệu tuần hoàn.
+#c2:14|B
+Cho tín hiệu năng lượng $x(t)$ có năng lượng là $E$. Năng lượng của tín hiệu $y(t)=x(2t-3)$ là:
+$E$
+$\frac E2$
+$\frac E4$
+$2E$
+#c2:15|A,B,C
+Cho hai tín hiệu năng lượng $x(t)$ và $y(t)$ thỏa mãn $x(t),y(t)>0,\forall t\in\mathbb R$. Trong các tín hiệu sau đây, những tín hiệu nào là tín hiệu năng lượng?
+$x(t)+y(t)$
+$2x(t)+3y(t)\cdot e^{-2|t|}$
+$x(t)\cdot\sin(2\pi t)$
+$3x(t)+1$
+#c2:16|A,C
+Trong các phát biểu sau đây, những phát biểu nào là chính xác?
+Tín hiệu tuần hoàn là tín hiệu công suất.
+Tín hiệu tuần hoàn là tín hiệu năng lượng.
+Nếu $x(t)$ là một tín hiệu công suất thì $x(2t)$ cũng là một tín hiệu công suất.
+Tồn tại tín hiệu năng lượng $x(t)$ thỏa mãn $\lim_{t\to+\infty}x(t)=L>0$.
+#c2:17|C
+Cho tín hiệu $x(t)=3\cos(2\pi t)+4\sin(3\pi t)-\cos\left(4\pi t+\frac\pi6\right)$. Tần số lấy mẫu tối thiểu cần thiết theo định lý Nyquist là bao nhiêu?
+1
+1.5
+4
+2
+#c2:18|A,C,D
+Trong các tín hiệu sau đây, những tín hiệu nào là tín hiệu tuần hoàn?
+$x(t)=2\cos(2t)+3\sin(2t),\ \forall t\in\mathbb R$
+$x[n]=2\cos(2n)-\sin(2n),\ \forall n\in\mathbb Z$
+$x(t)=\cos^2(2\pi t),\ \forall t\in\mathbb R$
+$x[n]=\cos^3\left(\frac{n\pi}2+\frac\pi3\right),\ \forall n\in\mathbb Z$
+#c3:01|B
+Trong hệ thống truyền thông kỹ thuật số, chuỗi dữ liệu nhị phân được đặc trưng bởi tốc độ truyền dòng bit $R_b$. Thời gian tồn tại của mỗi bit $T_b$ được xác định như thế nào?
+$T_b=R_b$
+$T_b=\frac1{R_b}$
+$T_b=\frac{R_b}2$
+$T_b=\frac2{R_b}$
+#c3:02|C
+Cho một chùm tín hiệu $M$ gồm $m$ tín hiệu được sử dụng để truyền $k$ bit dữ liệu đồng thời. Mối quan hệ giữa số lượng tín hiệu $m$ và số bit $k$ là gì, và khoảng thời gian tồn tại của mỗi ký hiệu $T$ là bao nhiêu?
+$m=k^2,\ T=k$
+$m=2^k,\ T=\frac{T_b}k$
+$m=2^k,\ T=kT_b$
+$m=kT_b,\ T=2^k$
+#c3:03|C
+Trong không gian Hamming, khoảng cách Hamming $d_H(u,v)$ giữa hai véc-tơ nhị phân $u$ và $v$ có cùng độ dài được định nghĩa là gì?
+Tổng bình phương các phần tử khác nhau
+Số lượng vị trí mà tại đó hai chuỗi có cùng giá trị
+Số lượng vị trí mà tại đó hai chuỗi khác nhau
+Khoảng cách Euclid giữa hai véc-tơ
+#c3:04|D
+Đại lượng nào sau đây là một trong những chỉ số quan trọng được sử dụng để đánh giá chất lượng của hệ thống truyền thông kỹ thuật số, đo lường tỷ lệ bit bị sai trong một dãy bit được truyền qua kênh truyền dẫn?
+Tốc độ truyền dòng bit $R_b$
+Băng thông kênh $B$
+Độ phức tạp (Complexity)
+Tỷ lệ lỗi bit (BER)
+#c3:05|C
+Điều chế biên độ xung $m$-PAM (Pulse Amplitude Modulation) có đặc điểm cơ bản nào sau đây về không gian tín hiệu và miền tần số?
+Điều chế thông dải 2 chiều
+Điều chế thông dải 1 chiều
+Điều chế băng tần cơ sở (Baseband) 1 chiều
+Điều chế băng tần cơ sở (Baseband) 2 chiều
+#c3:06|A,B
+Chuỗi dữ liệu nhị phân ngẫu nhiên lý tưởng được đặc trưng bởi hai điều kiện cơ bản. Điều kiện nào sau đây mô tả đúng chuỗi dữ liệu nhị phân lý tưởng?
+Các bit độc lập thống kê với nhau
+$P_r(u[i]=0)=P_r(u[i]=1)=0.5$
+$P_r(u[i]=1)=1,\ P_r(u[i]=0)=0$
+Chuỗi bit phải có chu kỳ xác định
+#c3:07|A,B,C,D
+Trong kiến trúc hệ thống truyền thông số, quá trình "Gán nhãn nhị phân" $(e:H_k\leftrightarrow M)$ và "Bộ tạo xung" đóng vai trò gì?
+Gán nhãn nhị phân sử dụng gán nhãn Gray để giảm số bit sai khi nhầm lẫn giữa các ký hiệu lân cận
+Gán nhãn nhị phân là một quá trình ánh xạ 1-1 giữa các véc-tơ nhị phân k-bit trong không gian Hamming $H_k$ và $m$ tín hiệu trong chùm tín hiệu $M$
+Bộ tạo dạng xung sinh ra dạng sóng truyền có băng thông phù hợp
+Bộ tạo dạng xung mã hóa dữ liệu nhị phân thành các tín hiệu tương tự
+#c3:08|B,C,D
+Cho hai véc-tơ nhị phân $u=(10110)$ và $v=(11011)$. Hãy xác định khoảng cách Hamming $d_H(u,v)$ và ứng dụng của khái niệm này.
+Khoảng cách Hamming $d_H(u,v)$ là số lượng vị trí mà hai chuỗi giống nhau
+Khoảng cách Hamming $d_H(u,v)$ là số lượng vị trí mà hai chuỗi khác nhau
+$d_H(u,v)=3$
+Khoảng cách Hamming được sử dụng trong lý thuyết mã hoá để xác định khả năng phát hiện và sửa lỗi của các mã
+#c3:09|B,C
+Cho chùm tín hiệu $M=\{s_1(t)=VP_T\cos(2\pi f_0t),\ s_2(t)=VP_T\sin(2\pi f_0t),\ s_3(t)=-VP_T\cos(2\pi f_0t),\ s_4(t)=-VP_T\cos(2\pi f_0t+\frac\pi2)\}$. Cách gán nhãn Hamming nào sau đây là đúng?
+$s_1\leftrightarrow1,\ s_2\leftrightarrow0,\ s_3\leftrightarrow10,\ s_4\leftrightarrow01$
+$s_1\leftrightarrow10,\ s_2\leftrightarrow11,\ s_3\leftrightarrow01,\ s_4\leftrightarrow00$
+$s_1\leftrightarrow00,\ s_2\leftrightarrow01,\ s_3\leftrightarrow10,\ s_4\leftrightarrow11$
+$s_1\leftrightarrow10,\ s_2\leftrightarrow01,\ s_3\leftrightarrow10,\ s_4\leftrightarrow11$
+#c3:10|C,D
+Quá trình Gán nhãn nhị phân $(e:H_k\leftrightarrow M)$ và vai trò của Gán nhãn Gray trong hệ thống truyền thông số là gì?
+Gán nhãn nhị phân là quá trình chuyển chuỗi nhị phân $u_T$ thành tín hiệu tương tự $s(t)$
+Gán nhãn Gray đảm bảo rằng tất cả các ký hiệu trong chùm tín hiệu $M$ có cùng năng lượng
+Gán nhãn nhị phân là một phép ánh xạ 1-1 giữa các véc-tơ nhị phân $k$-bit và tín hiệu trong chùm
+Gán nhãn Gray thường được sử dụng để giảm số bit sai khi có sự nhầm lẫn (quyết định sai) giữa các ký hiệu lân cận ở phía thu
+#c3:11|A,C,D
+Xét một chuỗi dữ liệu nhị phân ngẫu nhiên lý tưởng $\mathbf{u_T}=(u_T[0],u_T[1],u_T[2],\ldots,u_T[i],\ldots)$, trong đó mỗi $u_T[i]\in\{0,1\}$ và các phần tử độc lập nhau. Trong các phát biểu sau đây, những phát biểu nào là chính xác?
+$\mathbb E[u_T[i]]=\frac12,\ \forall i$
+$\mathbb E[u_T[i]^2]=\frac14,\ \forall i$
+Trong miền tần số, phổ năng lượng của chuỗi phân bố đều trên toàn dải
+Xác suất xuất hiện của một bit tại vị trí $i$ không phụ thuộc vào giá trị của bất kỳ bit nào khác tại vị trí $j$ với $j\ne i$
+#c3:12|A,B,C,D
+Xét không gian Hamming $\mathbb H_k=\{(u_0,u_1,\ldots,u_{k-1})\mid u_i\in\mathbb Z_2\}$. Trong các phát biểu sau đây, những phát biểu nào là chính xác?
+$\forall u,v\in\mathbb H_k,\ d_H(u,v)=d_H(v,u)$
+$\forall u,v\in\mathbb H_k,\ d_H(u,v)=0\Leftrightarrow u=v$
+$\forall u\in\mathbb H_k,\ d_H(u,u)=0$
+$\forall u,v,w\in\mathbb H_k,\ d_H(u,v)\le d_H(u,w)+d_H(w,v)$
+#c3:13|B
+Xét không gian Hamming $\mathbb H_k=\{(u_0,u_1,\ldots,u_{k-1})\mid u_i\in\mathbb Z_2\}$. Có bao nhiêu bộ hai vector $u$ và $v$ thoả mãn $d_H(u,v)=1$?
+$2^k$
+$k2^{k-1}$
+$2^{k-1}$
+$k$
+#c3:14|C
+Một hệ thống truyền thông đã sử dụng chùm tín hiệu $M=\{s_1(t)=+3VP_T(t)\cos(2\pi f_0t),\ s_2(t)=+VP_T(t)\cos(2\pi f_0t),\ s_3(t)=-VP_T(t)\cos(2\pi f_0t),\ s_4(t)=-3VP_T(t)\cos(2\pi f_0t)\}$. Hệ thống truyền thông này đã sử dụng phương pháp điều chế nào?
+Điều chế biên độ xung (PAM)
+Điều chế dịch pha (PSK)
+Điều chế dịch biên độ (ASK)
+Điều chế dịch tần số (FSK)
+#c4:01|C
+Xét không gian tín hiệu $\mathcal S$ được sinh bởi chùm tín hiệu $\mathcal M=\{s_1(t)=3VP_T(t)\cos(2\pi f_0t),\ s_2(t)=VP_T(t)\cos(2\pi f_0t),\ s_3(t)=-VP_T(t)\cos(2\pi f_0t),\ s_4(t)=-3VP_T(t)\cos(2\pi f_0t)\}$. Số chiều của không gian tín hiệu $\mathcal S$ là bao nhiêu?
+4
+2
+1
+3
+#c4:02|A
+Xét không gian tín hiệu $\mathcal S$ với một cơ sở trực chuẩn là $\mathcal B=\{b_1(t),b_2(t)\}$. Năng lượng của tín hiệu $s(t)=b_1(t)+2b_2(t)$ là bao nhiêu?
+5
+$\sqrt5$
+3
+$\sqrt3$
+#c4:03|C
+Xét không gian tín hiệu $\mathcal S$ với một cơ sở trực chuẩn là $\mathcal B=\{b_1(t),b_2(t)\}$. Biểu diễn vector của tín hiệu $s(t)=3b_1(t)-4b_2(t)$ là gì?
+$\vec s=(4,3)$
+$\vec s=(-3,4)$
+$\vec s=(3,-4)$
+$\vec s=(-4,-3)$
+#c4:04|A
+Xét không gian tín hiệu $\mathcal S$ được sinh bởi chùm tín hiệu $\mathcal M=\{s_1(t)=VP_T(t)\cos(2\pi f_0t),\ s_2(t)=VP_T(t)\sin(2\pi f_0t),\ s_3(t)=-VP_T(t)\cos(2\pi f_0t),\ s_4(t)=-3VP_T(t)\sin(2\pi f_0t)\}$. Biết rằng $f_0=\frac1T$. Một cơ sở trực chuẩn của không gian tín hiệu $\mathcal S$ là:
+$\left\{\sqrt{\frac2T}P_T(t)\cos(2\pi f_0t),\ \sqrt{\frac2T}P_T(t)\sin(2\pi f_0t)\right\}$
+$\{VP_T(t)\cos(2\pi f_0t),\ VP_T(t)\sin(2\pi f_0t)\}$
+$\{P_T(t)\cos(2\pi f_0t),\ 2P_T(t)\sin(2\pi f_0t)\}$
+$\{VP_T(t)\cos(2\pi f_0t),\ -VP_T(t)\cos(2\pi f_0t)\}$
+#c4:06|A,D
+Xét không gian tín hiệu $\mathcal S$ được sinh bởi hệ $\{s_1(t),s_2(t),s_3(t),s_4(t)\}$. Sau khi thực hiện chuẩn trực Gram–Schmidt, ta thu được cơ sở trực chuẩn $\{\phi_1(t),\phi_2(t)\}$. Trong các phát biểu dưới đây, những phát biểu nào là chính xác?
+$\mathcal S=\{\alpha_1\phi_1(t)+\alpha_2\phi_2(t)\mid\alpha_i\in\mathbb R\}$
+$\mathcal S=\{\alpha_1^2\phi_1(t)+\alpha_2^2\phi_2(t)\mid\alpha_i\in\mathbb R\}$
+$\mathcal S=\{\alpha_1s_1(t)+\alpha_2s_2(t)\mid\alpha_i\in\mathbb R\}$
+$\mathcal S=\{\alpha_1s_1(t)+\alpha_2s_2(t)+\alpha_3s_3(t)+\alpha_4s_4(t)\mid\alpha_i\in\mathbb R\}$
+#c4:08|C,D
+Xét một không gian tín hiệu $\mathcal S$ được sinh bởi hệ tín hiệu $\{s_1(t),s_2(t),s_3(t),s_4(t)\}$. Giả sử ta đã tìm được cơ sở trực chuẩn $\{\phi_1(t),\phi_2(t)\}$. Trong các hệ tín hiệu sau đây, những hệ tín hiệu nào cũng có thể được sử dụng làm cơ sở trực chuẩn của không gian tín hiệu $\mathcal S$?
+$\{\phi_1(t)-\phi_2(t),\ \phi_1(t)+\phi_2(t)\}$
+$\{\phi_1(t)-\phi_2(t),\ \phi_1(t)+2\phi_2(t)\}$
+$\left\{\frac1{\sqrt5}(\phi_1(t)+2\phi_2(t)),\ \frac1{\sqrt5}(2\phi_1(t)-\phi_2(t))\right\}$
+$\{\phi_2(t),\ \phi_1(t)\}$
+#c4:09|B,D
+Xét tiến trình ngẫu nhiên $\{X(t)\}=\{x_1(t),x_2(t),\ldots,x_n(t),\ldots\}$. Tiến trình ngẫu nhiên này là tiến trình ergodic khi nào?
+Mọi mẫu của tiến trình ngẫu nhiên này đều là độc lập với nhau
+Các đặc trưng thống kê của tiến trình ngẫu nhiên này có thể được suy ra từ một chuỗi các mẫu đủ dài của nó
+Mọi mẫu của tiến trình ngẫu nhiên này đều có cùng phân phối xác suất
+Với mọi mẫu $x_n(t)$ của tiến trình, ta đều có $\overline{X_n}=\overline X$
+#c4:10|C
+Cơ sở trực chuẩn $B=\{b_1(t),b_2(t),\ldots,b_d(t)\}$ của không gian tín hiệu có đặc điểm gì về mặt năng lượng?
+Tích phân bình phương của $b_j(t)$ trên chu kỳ $T$ bằng 0
+Tích phân tích của hai tín hiệu bất kỳ $b_i(t)b_j(t)$ bằng 1
+Mỗi cơ sở $b_j(t)$ phải có năng lượng đơn vị, tức $\int_0^Tb_j^2(t)\,dt=1$
+Tổng năng lượng của tất cả các tín hiệu cơ sở bằng $m$
+#c4:12|D
+Quá trình rời rạc hóa tín hiệu (Signal Discretization), tức ánh xạ tín hiệu liên tục $a(t)$ sang tín hiệu rời rạc $a_j$, được thực hiện bằng cách nào?
+Tính biến đổi Fourier của tín hiệu
+Nhân tín hiệu $a(t)$ với chuỗi xung Dirac
+Tính hàm tự tương quan $R_S(\tau)$
+Chiếu tín hiệu $a(t)$ lên các thành phần của cơ sở trực chuẩn $b_j(t)$ để tìm hệ số $a_j=\int_0^Ta(t)b_j(t)\,dt$
+#c4:13|B
+Năng lượng của tín hiệu $a(t)$ trong miền liên tục $(E_a(t))$ và năng lượng của vector $\mathbf a$ trong không gian Euclid $(E_a)$ có mối quan hệ gì?
+$E_a(t)=\sqrt{E_a}$
+$E_a(t)=E_a$
+$E_a(t)=2E_a$
+$E_a(t)=dE_a$
+#c4:14|A
+Nếu một chùm tín hiệu $M$ có $m=16$ tín hiệu và mỗi tín hiệu mang $k$ bit, năng lượng trên bit $(E_b)$ được tính như thế nào? (Giả sử chuỗi dữ liệu nhị phân ngẫu nhiên lý tưởng, các vector nhị phân $v\in\mathbb H_k$)
+$E_b=\frac{E_s}4$
+$E_b=E_s$
+$E_b=\frac{E_s}{16}$
+$E_b=kE_s$
+#c4:15|A,B,C
+Mô hình Kênh Nhiễu Trắng Cộng Gaussian (AWGN) được thảo luận trong Chương 4 có những đặc tính gì?
+Tính tuyến tính và bất biến theo thời gian
+Đáp ứng tần số lý tưởng $H(f)=1$ (không gây suy hao)
+Nhiễu Gaussian $n(t)$ có tính cộng, tức $r(t)=s(t)+n(t)$
+Nhiễu $n(t)$ có mật độ phổ công suất $G_n(f)$ không đều theo tần số
+#c4:16|A,B,D
+Các tính chất nào sau đây là yêu cầu đối với các tín hiệu trong Cơ sở Trực chuẩn $B=\{b_1(t),b_2(t),\ldots,b_d(t)\}$?
+Các tín hiệu phải đôi một vuông góc nhau (trực giao), tức $\int_0^Tb_j(t)b_i(t)\,dt=0$
+Mỗi tín hiệu phải có năng lượng đơn vị, tức $\int_0^Tb_j^2(t)\,dt=1$
+Số phần tử $d$ phải luôn bằng số tín hiệu $m$ trong chùm $M$
+Các tín hiệu cơ sở không nhất thiết phải là duy nhất khi sử dụng Thuật toán Gram–Schmidt
+#c5:01|A,B,C,D
+Trong hệ thống truyền thông số qua kênh nhiễu $r(t)=s(t)+n(t)$ tuân theo phân phối Gaussian $N(0,\sigma^2)$ với $\sigma^2=\frac{N_0}2$, bộ thu có nhiệm vụ khôi phục tín hiệu truyền đi $s(t)$. Khi phân tích trong không gian tín hiệu $S$ sinh bởi cơ sở trực chuẩn $B=\{b_j(t)\}_{j=1}^d$, điều nào sau đây là ĐÚNG?
+Tín hiệu nhận được $r(t)$ thường không thuộc không gian tín hiệu $S$ $(r(t)\notin S)$
+Bộ thu có thể chiếu nhiễu $n(t)$ lên cơ sở trực chuẩn $B$ để thu được thành phần nhiễu $n_S(t)\in S$, độc lập thống kê với thành phần nhiễu $e(t)$ không thuộc $S$
+Véc-tơ nhận được $r$ (sau khi chiếu $r(t)$ lên $B$) chứa thống kê đầy đủ để khôi phục tín hiệu truyền $s_T$
+Các thành phần nhiễu rời rạc $n_j$ của $n$ độc lập thống kê với nhau và có phương sai $\sigma^2=\frac{N_0}2$
+#c5:02|A,C,D
+Tiêu chuẩn Cực đại Hậu nghiệm (MAP) và Cực đại Khả năng xảy ra (ML) là hai nguyên lý cơ bản trong lý thuyết ra quyết định tại bộ thu. Chọn những phát biểu ĐÚNG:
+Tiêu chuẩn MAP luôn cho cùng lời giải với bài toán tối thiểu hóa xác suất xảy ra lỗi xác định ký hiệu $P_r(s_R\ne s_T)$
+Tiêu chuẩn ML chỉ được sử dụng khi bộ thu biết chính xác phân phối tiên nghiệm $P_r(X=x)$ của các tín hiệu truyền đi
+Hai tiêu chuẩn MAP và ML là tương đương và đưa ra cùng một quyết định nếu giả định rằng tất cả các tín hiệu truyền đi $s_i$ có xác suất xuất hiện $P_r(s_T=s_i)$ bằng nhau
+Tiêu chuẩn ML tìm kiếm tín hiệu $s_R$ cực đại hóa xác suất điều kiện $P_r(r=\rho|s_T=s_i)$
+#c5:03|A,B,C,D
+Trong hệ thống truyền thông số sử dụng chùm tín hiệu $M$ qua kênh nhiễu trắng cộng Gaussian (AWGN), Tiêu chuẩn Cực đại Khả năng xảy ra (ML) trở nên đơn giản hơn. Điều nào sau đây là ĐÚNG về Tiêu chuẩn ML trong trường hợp này?
+Tiêu chuẩn ML tương đương với việc chọn tín hiệu $s_R$ có khoảng cách Euclid ngắn nhất tới tín hiệu nhận được $\rho$
+Công thức tính khoảng cách Euclid giữa tín hiệu nhận $\rho=(\rho_1,\rho_2,\ldots,\rho_d)$ và tín hiệu mẫu $s_i=(s_{i1},s_{i2},\ldots,s_{id})$ là $d_E^2(\rho-s_i)=\sum_{j=1}^d(\rho_j-s_{ij})^2$
+Tiêu chuẩn ML được tối ưu hóa thành $s_R=\arg\min_{s_i\in M}d_E^2(\rho-s_i)$
+Các thành phần nhiễu rời rạc $n_j$ tuân theo phân phối Gaussian với kỳ vọng $\mu=0$ và phương sai $\sigma^2=\frac{N_0}2$
+#c5:04|A,B
+Sau khi chiếu tín hiệu nhận $r(t)$ lên cơ sở trực chuẩn, ta thu được vector $r=s_T+n$, trong đó $s_T$ là vector tín hiệu truyền đi (đã biết) và $n$ là vector nhiễu Gaussian. Giả sử $s_T=s_i$, các thành phần vector nhiễu $n_j$ có đặc điểm nào sau đây?
+Thành phần $n_j$ là biến ngẫu nhiên Gaussian với kỳ vọng $E[r_j]=s_{ij}$ và phương sai $\sigma_j^2=\frac{N_0}2$
+Hai thành phần tín hiệu nhiễu $r_i$ và $r_j$ (với $i\ne j$) là độc lập thống kê
+Nếu ta biểu diễn tín hiệu nhận $\rho$ theo xác suất có mật độ chuẩn hóa điều kiện, thì $f_r(\rho\mid s_T=s_i)$ có mật độ xác suất Gaussian đơn biến
+Mật độ xác suất $f_r(\rho\mid s_T=s_i)$ tỷ lệ thuận với $d_E^2(\rho-s_i)$
+#c5:05|A,C,D
+Vùng Voronoi $V(s_i)$ là một khái niệm hình học được ứng dụng để trực quan hóa quá trình ra quyết định dựa trên tiêu chuẩn khoảng cách ngắn nhất. Điều nào sau đây là ĐÚNG về Vùng Voronoi trong bối cảnh này?
+Vùng Voronoi $V(s_i)$ là tập hợp các điểm $\rho$ trong không gian $\mathbb R^2$ mà tại đó bộ thu ra quyết định chọn $s_R=s_i$
+Vùng Voronoi $V(s_i)$ là tập hợp các điểm $\rho$ có khoảng cách Euclid đến tín hiệu mẫu $s_i$ lớn hơn hoặc bằng khoảng cách đến bất kỳ tín hiệu mẫu nào khác $s_j$, với $j\ne i$
+Ranh giới (boundary) của các vùng Voronoi được xác định bởi các điểm có khoảng cách bằng nhau đến hai hoặc nhiều tín hiệu mẫu $s_i$ lân cận
+Tiêu chuẩn quyết định dựa trên Vùng Voronoi có thể được viết gọn là: Với $r=\rho$, nếu $\rho\in V(s_i)$, ta chọn $s_R=s_i$.
+#c5:06|B
+Giả sử tập tín hiệu $M=(-1,0),(1,0),(0,1),(0,-1)$, phương sai nhiễu $N_0=0.5$, và tín hiệu nhận được $r=(0.5,0.4)$. Hãy xác định tín hiệu quyết định theo tiêu chuẩn ML.
+$(-1,0)$
+$(1,0)$
+$(0,1)$
+$(0,-1)$
+#c5:07|B
+Điều nào sau đây mô tả ĐÚNG nhất về vai trò của đường biên Voronoi và ảnh hưởng của nhiễu Gaussian trong quá trình ra quyết định ở bộ thu sử dụng tiêu chuẩn khoảng cách ngắn nhất?
+Đường biên Voronoi dịch chuyển theo độ lớn của nhiễu để đảm bảo tỷ lệ lỗi bit (BER) luôn ở mức tối thiểu.
+Đường biên Voronoi là ranh giới cố định được xác định bởi vị trí hình học của các điểm tín hiệu mẫu; khi nhiễu tăng, xác suất tín hiệu thu vượt qua đường biên này sẽ tăng.
+Vùng Voronoi mở rộng ra khi nhiễu tăng, làm tăng khoảng cách tối thiểu $d_{\min}$ giữa các tín hiệu mẫu.
+Đường biên Voronoi là tập hợp các điểm có xác suất hậu nghiệm $Pr(s_T|r)$ bằng nhau, và nó luôn bằng không khi nhiễu AWGN tăng lên.
+#c5:08|B
+Đối với mô hình kênh truyền AWGN, đâu là đại lượng thống kê đầy đủ giúp chúng ta có thể xác định được tín hiệu $s(t)$ từ tín hiệu $r(t)$?
+Bản thân tín hiệu thu được $r(t)$
+Hình chiếu trực giao của $r(t)$ lên không gian tín hiệu $S$
+Cả hai đáp án trên
+Không có đáp án đúng
+#c5:09|A,B
+Xét tập tín hiệu sau đây trên không gian tín hiệu 2 chiều $\mathcal M=\{s_1=(1,0),\ s_2=(1,1),\ s_3=(0,1),\ s_4=(-1,1),\ s_5=(-1,0),\ s_6=(-1,-1),\ s_7=(0,-1),\ s_8=(1,-1)\}$. Phát biểu nào sau đây là chính xác?
+$V(s_4)\subseteq\{(x,y)\in\mathbb R^2:x\le-\frac12,\ y\ge\frac12\}$
+$V(s_2)\subseteq\{(x,y)\in\mathbb R^2:x\ge0,\ y\ge0\}$
+$V(s_4)\subseteq\{(x,y)\in\mathbb R^2:-1\le x\le0,\ 0\le y\le1\}$
+$V(s_4)\subseteq\{(x,y)\in\mathbb R^2:(x+1)^2+(y-1)^2\le1\}$
+#c5:10|A
+Giả sử tín hiệu gửi đi nằm trong tập tín hiệu $\overline M=\{s_1=(1,0),\ s_2=(\frac{\sqrt2}2,\frac{\sqrt2}2),\ s_3=(0,1),\ s_4=(-\frac{\sqrt2}2,\frac{\sqrt2}2),\ s_5=(-1,0),\ s_6=(-\frac{\sqrt2}2,-\frac{\sqrt2}2),\ s_7=(0,-1),\ s_8=(\frac{\sqrt2}2,-\frac{\sqrt2}2)\}$. Tín hiệu được gửi đi qua kênh AWGN, phương sai nhiễu $N_0=0.5$ và tín hiệu nhận được là $r=(0.2,0.7)$. Tín hiệu quyết định theo tiêu chuẩn ML là:
+$s_3=(0,1)$
+$s_2=\left(\frac{\sqrt2}2,\frac{\sqrt2}2\right)$
+$s_4=\left(-\frac{\sqrt2}2,\frac{\sqrt2}2\right)$
+$s_1=(1,0)$
+#c5:11|B
+Xét tập tín hiệu sau đây trên không gian tín hiệu 1 chiều $\mathcal M=\{s_1=+\alpha,\ s_2=-\alpha\},\ \alpha>0$. Phát biểu nào sau đây là chính xác?
+$V(s_2)\subseteq\{x\in\mathbb R:x\ge0\}$
+$V(s_2)\subseteq\{x\in\mathbb R:x\le0\}$
+$V(s_2)\subseteq\{x\in\mathbb R:x\ge\alpha\}$
+$V(s_2)\subseteq\{x\in\mathbb R:x\le-\alpha\}$
+#c5:12|A,B
+Xét mô hình kênh truyền Rayleigh fading đơn giản có dạng $r(t)=h\cdot s(t)+n(t)$, trong đó $h\in(0,1)$ là hệ số fading Rayleigh, biểu diễn sự suy hao ngẫu nhiên của tín hiệu do môi trường truyền. Phát biểu nào sau đây là đúng?
+Giả sử kênh truyền không có nhiễu, tín hiệu nhận được $r(t)$ có biên độ nhỏ hơn tín hiệu đã truyền $s(t)$
+Giả sử kênh truyền không có nhiễu, nếu như tín hiệu $s(t)$ là một tín hiệu năng lượng thì tín hiệu nhận được $r(t)$ cũng là một tín hiệu năng lượng và có năng lượng ít hơn so với $s(t)$
+Giả sử $n(t)$ là nhiễu Gaussian với kỳ vọng bằng 0 và phương sai bằng $\frac{N_0}2$, khi đó tiêu chuẩn ML vẫn tương đương với việc tìm tín hiệu $s$ sao cho $d_E(r,s)$ nhỏ nhất
+Tỷ lệ nhiễu trên tín hiệu (SNR) của mô hình kênh truyền Rayleigh fading này luôn lớn hơn tỷ lệ nhiễu trên tín hiệu (SNR) của kênh truyền AWGN với cùng loại nhiễu
+#c7:01|A
+Cho hệ thống có chòm sao điều chế $M=s_1(t),s_2(t),s_3(t),s_4(t)$, $u_T=(00011011)$, $u_R=(01011110)$. Xác suất lỗi ký hiệu là:
+$\frac34$
+$\frac38$
+$\frac14$
+$\frac58$
+#c7:02|A,C
+Cho $P_b(e)|_{\text{orthogonal}}=\frac12\mathrm{erfc}\left(\sqrt{\frac{E_b}{2N_0}}\right)$ và $P_b(e)|_{\text{antipodal}}=\frac12\mathrm{erfc}\left(\sqrt{\frac{E_b}{N_0}}\right)$. Phát biểu nào sau đây là ĐÚNG?
+Cố định BER, hệ thống với không gian tín hiệu trực giao sẽ yêu cầu $\frac{E_b}{N_0}$ bằng 2 lần so với hệ thống với không gian tín hiệu đối cực.
+Cố định $\frac{E_b}{N_0}$, hệ thống với không gian tín hiệu đối cực sẽ có xác suất lỗi bit lớn hơn so với hệ thống với không gian tín hiệu trực giao.
+Cố định $\frac{E_b}{N_0}$, hệ thống với không gian tín hiệu đối cực sẽ có xác suất lỗi bit thấp hơn so với hệ thống với không gian tín hiệu trực giao.
+Cố định BER, hệ thống với không gian tín hiệu trực giao sẽ yêu cầu $\frac{E_b}{N_0}$ bằng một nửa so với hệ thống với không gian tín hiệu đối cực.
+#c7:03|B
+Công thức tính hàm $\mathrm{erfc}(x)$ là:
+$\frac1{\sqrt{2\pi\sigma^2}}e^{-\frac{(x-\mu)^2}{2\sigma^2}}$
+$\frac2{\sqrt\pi}\int_x^\infty e^{-z^2}dz$
+$\frac1{\sqrt\pi}\int_{-x}^\infty e^{-z^2}dz$
+$\frac1{\sqrt{\pi\sigma^2}}e^{-\frac{(x-\mu)^2}{2\sigma^2}}$
+#c7:04|A,B
+Công thức tính xác suất lỗi ký hiệu $P_s(e)$ là (giả sử tất cả $s_i$ đều có xác suất xuất hiện như nhau):
+$P_s(e)=\sum_{i=1}^mP_s(e\mid s_T=s_i)\,P(s_T=s_i)$
+$P_s(e)=\frac1m\sum_{i=1}^mP_s(e\mid s_T=s_i)$
+$P_s(e)=P(s_R\ne s_T\mid s_T=s_i)$
+$P_s(e)=\sum_{j\ne i}P(\rho\in V(s_j)\mid s_T=s_i)$
+#c7:05|A,B
+Tính xác suất lỗi của hệ thống biết hệ thống có chòm sao điều chế $M=\{s_1(t)=5P_T(t),\ s_2(t)=-5P_T(t)\}$, nhiễu tuân theo phân phối Gaussian $n\sim N(0,N_0)$. Phát biểu nào sau đây là đúng?
+$P_b(e)=\frac12\mathrm{erfc}\left(\sqrt{\frac{25T}{2N_0}}\right)$
+$P_s(e)=\frac12\mathrm{erfc}\left(\sqrt{\frac{25T}{2N_0}}\right)$
+$P_b(e)=\frac12\mathrm{erfc}\left(\sqrt{\frac{25}{2N_0}}\right)$
+$P_s(e)=\frac12\mathrm{erfc}\left(\sqrt{\frac{25}{2N_0}}\right)$
+#c7:06|A
+Cho biến ngẫu nhiên $X\sim\mathcal N(\mu,\sigma)$. Trong những phát biểu sau đây, phát biểu nào là đúng về hàm mật độ xác suất (pdf) của $X$?
+Hàm mật độ xác suất của $X$ được cho bởi $f_X(x)=\frac1{\sigma\sqrt{2\pi}}\exp\left(-\frac{(x-\mu)^2}{2\sigma^2}\right)$.
+Hàm mật độ xác suất của $X$ có giá trị lớn nhất tại $x=\mu+\sigma$.
+Hàm mật độ xác suất của $X$ là một hàm đa thức bậc hai.
+Hàm mật độ xác suất của $X$ không phụ thuộc vào giá trị của $\sigma$.
+#c7:07|D
+Cho hàm $\mathrm{erfc}(x)$ được định nghĩa như sau: $\mathrm{erfc}(x)=\frac2{\sqrt\pi}\int_x^\infty e^{-t^2}dt$. Xét biến ngẫu nhiên $X\sim\mathcal N(\mu,\sigma)$. Xác suất $P(X>x)$ được biểu diễn như thế nào dưới dạng hàm $\mathrm{erfc}(\cdot)$?
+$P(X>x)=\mathrm{erfc}\left(\frac{x-\mu}{\sigma\sqrt2}\right)$
+$P(X>x)=1-\frac12\mathrm{erfc}\left(\frac{x-\mu}{\sigma\sqrt2}\right)$
+$P(X>x)=1-\mathrm{erfc}\left(\frac{x-\mu}{\sigma\sqrt2}\right)$
+$P(X>x)=\frac12\mathrm{erfc}\left(\frac{x-\mu}{\sigma\sqrt2}\right)$
+#c7:08|C
+Xét một hệ thống có chùm tín hiệu trong cơ sở trực chuẩn một chiều ($d=1$) gồm bốn tín hiệu ($m=4$), đối xứng qua gốc tọa độ: $\overline M=\{s_1=-3\alpha,\ s_2=-\alpha,\ s_3=\alpha,\ s_4=3\alpha\}$, trong đó $\alpha>0$. Khi gửi tín hiệu $s_T\in\overline M$ qua kênh AWGN với mật độ phổ công suất nhiễu $N_0/2$, nhận được tín hiệu $r=s_T+n$, trong đó $n$ là nhiễu Gaussian với phương sai $\sigma^2=N_0/2$. Sử dụng tiêu chuẩn ML, xác suất lỗi ký hiệu $P_s(e)$ được biểu diễn dưới dạng hàm của $\alpha$ và $N_0$ là bao nhiêu?
+$P_s(e)=2\,\mathrm{erfc}\left(\frac{2\alpha}{\sqrt{N_0}}\right)$
+$P_s(e)=\frac34\,\mathrm{erfc}\left(\frac{2\alpha}{\sqrt{N_0}}\right)$
+$P_s(e)=\frac34\,\mathrm{erfc}\left(\frac{\alpha}{\sqrt{N_0}}\right)$
+$P_s(e)=3\,\mathrm{erfc}\left(\frac{2\alpha}{\sqrt{N_0}}\right)$
+#c7:09|B
+Xét một hệ thống có chùm tín hiệu trong cơ sở trực chuẩn một chiều ($d=1$) gồm 16 tín hiệu ($m=16$), đối xứng qua gốc tọa độ: $\overline M=\{s_k=(2k-1-m)\alpha,\ k=1,2,\ldots,m\}$, trong đó $\alpha>0$. Khi gửi tín hiệu $s_T\in\overline M$ qua kênh AWGN với mật độ phổ công suất nhiễu $N_0/2$, nhận được $r=s_T+n$, với $n$ là nhiễu Gaussian có phương sai $\sigma^2=N_0/2$. Sử dụng tiêu chuẩn ML, xác suất lỗi ký hiệu $P_s(e)$ dưới dạng hàm của tỉ số $E_b/N_0$ là bao nhiêu?
+$P_s(e)=\frac{15}8\mathrm{erfc}\left(\sqrt{\frac{2E_b}{5N_0}}\right)$
+$P_s(e)=\frac{15}{16}\mathrm{erfc}\left(\sqrt{\frac{4E_b}{85N_0}}\right)$
+$P_s(e)=\frac{15}{16}\mathrm{erfc}\left(\sqrt{\frac{E_b}{85N_0}}\right)$
+$P_s(e)=\frac{15}8\mathrm{erfc}\left(\sqrt{\frac{4E_b}{5N_0}}\right)$
+#c7:10|A
+Xét một hệ thống có chùm tín hiệu trong cơ sở trực chuẩn hai chiều ($d=2$) gồm bốn tín hiệu ($m=4$), được biểu diễn như sau: $\overline M=\{s_1=(\alpha,0),\ s_2=(0,\alpha),\ s_3=(-\alpha,0),\ s_4=(0,-\alpha)\}$, trong đó $\alpha>0$. Khi gửi tín hiệu $s_T\in\overline M$ qua kênh AWGN với mật độ phổ công suất nhiễu $N_0/2$, nhận được $r=s_T+n$, với $n$ là nhiễu Gaussian có phương sai $\sigma^2=N_0/2$ trên mỗi trục. Sử dụng tiêu chuẩn ML, xác suất lỗi ký hiệu $P_s(e)$ biểu diễn dưới dạng hàm của tỉ số $E_b/N_0$ là bao nhiêu khi $E_b/N_0\to+\infty$?
+$P_s(e)=\mathrm{erfc}\left(\sqrt{\frac{E_b}{N_0}}\right)$
+$P_s(e)=\frac34\mathrm{erfc}\left(\sqrt{\frac{E_b}{N_0}}\right)$
+$P_s(e)=\frac32\mathrm{erfc}\left(\sqrt{\frac{E_b}{N_0}}\right)$
+$P_s(e)=2\,\mathrm{erfc}\left(\sqrt{\frac{E_b}{N_0}}\right)$

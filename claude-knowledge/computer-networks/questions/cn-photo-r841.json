@@ -1,0 +1,370 @@
+{
+ "doc": "cn-photo-r841",
+ "source": "computer-networks/past-exams/đề chụp/Hình rnh841.jpg",
+ "questions": [
+  {
+   "id": "cn-photo-r841:01",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Điều khiển truy nhập đường truyền",
+   "type": "single",
+   "stem": "Trong slotted ALOHA với N trạm hoạt động, xác suất không có trạm nào truyền dữ liệu trong một khe thời gian nào đó là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "$(1-p)^N$"
+    },
+    {
+     "key": "B",
+     "text": "$1-p$"
+    },
+    {
+     "key": "C",
+     "text": "$(1-p)^{N-2}$"
+    },
+    {
+     "key": "D",
+     "text": "$p^N$"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-r841",
+     "pages": [
+      1
+     ],
+     "no": "01"
+    },
+    {
+     "doc": "cn-photo-mmt10",
+     "pages": [
+      1
+     ],
+     "no": "1–4, 8–11"
+    }
+   ],
+   "note": "Số mũ in mờ trong ảnh (\"(1-p)N\"); phương án C có sửa tay, đọc theo phỏng đoán."
+  },
+  {
+   "id": "cn-photo-r841:02",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Đóng khung và tầng liên kết",
+   "type": "single",
+   "stem": "Ethernet với lớp con LLC cung cấp các dịch vụ nào sau đây cho lớp mạng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Reliable data transfer"
+    },
+    {
+     "key": "B",
+     "text": "Flow control"
+    },
+    {
+     "key": "C",
+     "text": "Error control"
+    },
+    {
+     "key": "D",
+     "text": "All of the above"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-r841",
+     "pages": [
+      1
+     ],
+     "no": "02"
+    },
+    {
+     "doc": "cn-photo-r843",
+     "pages": [
+      1
+     ],
+     "no": "2"
+    },
+    {
+     "doc": "cn-photo-mmt12",
+     "pages": [
+      1
+     ],
+     "no": "2–5, 10–13"
+    }
+   ],
+   "student_selected": [
+    "B"
+   ],
+   "explanation": "LLC (802.2) hỗ trợ cả dịch vụ hướng kết nối có báo nhận: kiểm soát luồng, kiểm soát lỗi, truyền tin cậy.",
+   "note": "Độ tin cậy trung bình; bài làm chọn B."
+  },
+  {
+   "id": "cn-photo-r841:03",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Truyền thông hướng liên kết",
+   "type": "single",
+   "stem": "Các giao thức nào sau đây phải thiết lập kết nối trước khi truyền dữ liệu",
+   "options": [
+    {
+     "key": "A",
+     "text": "Giao thức lớp liên kết dữ liệu"
+    },
+    {
+     "key": "B",
+     "text": "Giao thức lớp mạng"
+    },
+    {
+     "key": "C",
+     "text": "Giao thức tầng giao vận"
+    },
+    {
+     "key": "D",
+     "text": "Giao thức định tuyến"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-r841",
+     "pages": [
+      1
+     ],
+     "no": "03"
+    },
+    {
+     "doc": "cn-photo-r843",
+     "pages": [
+      1
+     ],
+     "no": "3"
+    }
+   ]
+  },
+  {
+   "id": "cn-photo-r841:04",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Giao thức",
+   "type": "single",
+   "stem": "Khái niệm nào sau đây định nghĩa khuôn dạng và thứ tự các bản tin trao đổi giữa 2 thiết bị truyền thông?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Frame"
+    },
+    {
+     "key": "B",
+     "text": "Packet"
+    },
+    {
+     "key": "C",
+     "text": "Protocol"
+    },
+    {
+     "key": "D",
+     "text": "Header"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-r841",
+     "pages": [
+      1
+     ],
+     "no": "04"
+    },
+    {
+     "doc": "cn-photo-r843",
+     "pages": [
+      1
+     ],
+     "no": "4"
+    }
+   ]
+  },
+  {
+   "id": "cn-photo-r841:08",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Mạng LAN: Ethernet, không dây, WAN",
+   "type": "single",
+   "stem": "Đơn vị dữ liệu 802.11 (WLAN) bao gồm:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Trường ACK."
+    },
+    {
+     "key": "B",
+     "text": "Trường sequence number"
+    },
+    {
+     "key": "C",
+     "text": "4 trường địa chỉ"
+    },
+    {
+     "key": "D",
+     "text": "Tất cả các đáp án trên"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-r841",
+     "pages": [
+      1
+     ],
+     "no": "08"
+    }
+   ],
+   "note": "Khung 802.11 có 4 trường địa chỉ và trường sequence control; ACK là một loại khung điều khiển riêng nên phương án D cần đối chiếu bài giảng."
+  },
+  {
+   "id": "cn-photo-r841:09",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Mạng LAN: Ethernet, không dây, WAN",
+   "type": "single",
+   "stem": "Lớp vật lý 802.11 có thể sử dụng",
+   "options": [
+    {
+     "key": "A",
+     "text": "Trải phổ nhảy tần FHSS"
+    },
+    {
+     "key": "B",
+     "text": "Trải phổ chuỗi trực tiếp DSSS"
+    },
+    {
+     "key": "C",
+     "text": "Ghép kênh theo tần số trực giao OFDM"
+    },
+    {
+     "key": "D",
+     "text": "Tất cả các đáp án trên"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-r841",
+     "pages": [
+      1
+     ],
+     "no": "09"
+    }
+   ]
+  },
+  {
+   "id": "cn-photo-r841:10",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Điều khiển truy nhập đường truyền",
+   "type": "single",
+   "stem": "Kỹ thuật truy nhập nào được sử dụng trong 802.11 (WLAN)",
+   "options": [
+    {
+     "key": "A",
+     "text": "CSMA"
+    },
+    {
+     "key": "B",
+     "text": "CSMA/CD"
+    },
+    {
+     "key": "C",
+     "text": "CSMA/CA"
+    },
+    {
+     "key": "D",
+     "text": "ALOHA"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-r841",
+     "pages": [
+      1
+     ],
+     "no": "10"
+    }
+   ]
+  },
+  {
+   "id": "cn-photo-r841:11",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Định tuyến",
+   "type": "single",
+   "stem": "Phát biểu nào sau đây đúng:",
+   "options": [
+    {
+     "key": "A",
+     "text": "OSPF, RIP và BGP cùng hoạt động ở lớp 3"
+    },
+    {
+     "key": "B",
+     "text": "OSPF và RIP cùng hoạt động ở lớp 3"
+    },
+    {
+     "key": "C",
+     "text": "OSPF và BGP cùng hoạt động ở lớp ứng dụng"
+    },
+    {
+     "key": "D",
+     "text": "Cả ba ý trên đều sai"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-r841",
+     "pages": [
+      1
+     ],
+     "no": "11"
+    }
+   ],
+   "note": "Tuỳ quan điểm: chức năng định tuyến thuộc lớp 3, nhưng thông điệp RIP chạy trên UDP và BGP chạy trên TCP. Cần đối chiếu bài giảng."
+  }
+ ],
+ "shared_question_refs": []
+}

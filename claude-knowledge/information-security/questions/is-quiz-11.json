@@ -1,0 +1,443 @@
+{
+ "doc": "is-quiz-11",
+ "source": "information-security/exercises/Quiz 11 - Xác thực danh tính _ Quiz 11 - Xác thực danh tính _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+ "questions": [
+  {
+   "id": "is-quiz-11:01",
+   "subject": "information-security",
+   "chapter": 5,
+   "topic": "Xác thực danh tính",
+   "type": "multiple",
+   "stem": "Những nguyên nhân nào sau đây làm giảm tính an toàn và tin cậy của hệ xác thực bằng mật khẩu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Người dùng không thể nhớ được mật khẩu phức tạp"
+    },
+    {
+     "key": "B",
+     "text": "Không sử dụng cơ chế mật mã để bảo vệ đường truyền khi người dùng truy cập"
+    },
+    {
+     "key": "C",
+     "text": "Người dùng sử dụng mật khẩu giống nhau cho nhiều tài khoản"
+    },
+    {
+     "key": "D",
+     "text": "Không có cơ chế để người dùng xác minh đang truy cập vào đúng hệ thống"
+    },
+    {
+     "key": "E",
+     "text": "Hệ thống không sử dung cơ chế hạn chế số lần đăng nhập sai"
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-11",
+     "pages": [
+      1
+     ],
+     "no": 1,
+     "platform_id": "#9013b3"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-11:02",
+   "subject": "information-security",
+   "chapter": 5,
+   "topic": "Xác thực danh tính",
+   "type": "single",
+   "stem": "Mật khẩu là yếu tố xác thực thuộc loại nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Yếu tố tài sản"
+    },
+    {
+     "key": "B",
+     "text": "Yếu tố tri thức"
+    },
+    {
+     "key": "C",
+     "text": "Yếu tố sinh trắc"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-11",
+     "pages": [
+      1
+     ],
+     "no": 2,
+     "platform_id": "#b51caa"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-11:03",
+   "subject": "information-security",
+   "chapter": 5,
+   "topic": "Xác thực danh tính",
+   "type": "single",
+   "stem": "Mục đích chính khi áp dụng hàm băm lên mật khẩu người dùng trước khi lưu trữ là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tiết kiệm dung lượng bộ nhớ để lưu trữ mật khẩu"
+    },
+    {
+     "key": "B",
+     "text": "Chống tấn công phát lại"
+    },
+    {
+     "key": "C",
+     "text": "Ngăn cản kẻ tấn công biết được mật khẩu dạng bản rõ"
+    },
+    {
+     "key": "D",
+     "text": "Giảm độ phức tạp tính toán khi mã hóa bảo vệ mật khẩu bằng hệ mật khóa bất đối xứng"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-11",
+     "pages": [
+      1
+     ],
+     "no": 3,
+     "platform_id": "#d63e3e"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-11:04",
+   "subject": "information-security",
+   "chapter": 5,
+   "topic": "Xác thực danh tính",
+   "type": "single",
+   "stem": "Mục đích của việc thêm giá trị salt ngẫu nhiên vào mật khẩu trước khi băm là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Giảm thời gian tính toán"
+    },
+    {
+     "key": "B",
+     "text": "Giảm thiểu rủi ro tấn công vét cạn"
+    },
+    {
+     "key": "C",
+     "text": "Giảm thiểu rủi ro tấn công từ điển/tấn công cầu vồng"
+    },
+    {
+     "key": "D",
+     "text": "Giảm tốc độ dò tìm mật khẩu"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-11",
+     "pages": [
+      1,
+      2
+     ],
+     "no": 4,
+     "platform_id": "#db9068"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-11:05",
+   "subject": "information-security",
+   "chapter": 5,
+   "topic": "Xác thực danh tính",
+   "type": "single",
+   "stem": "Trong các cách thức sau mật khẩu được lưu trữ như thế nào là an toàn nhất?",
+   "options": [
+    {
+     "key": "A",
+     "text": "MD5(Password)"
+    },
+    {
+     "key": "B",
+     "text": "MD5(Password, Salt)"
+    },
+    {
+     "key": "C",
+     "text": "SHA-1(Password, Salt)"
+    },
+    {
+     "key": "D",
+     "text": "SHA-1(SHA-256(Password))"
+    },
+    {
+     "key": "E",
+     "text": "SHA-256(Password, Salt)"
+    },
+    {
+     "key": "F",
+     "text": "SHA-256(Password, Salt, Pepper)"
+    }
+   ],
+   "answer": [
+    "F"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-11",
+     "pages": [
+      2
+     ],
+     "no": 5,
+     "platform_id": "#d00603"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-11:06",
+   "subject": "information-security",
+   "chapter": 5,
+   "topic": "Xác thực danh tính",
+   "type": "multiple",
+   "stem": "Biện pháp nào sau đây được sử dụng để làm giảm tốc độ dò tìm mật khẩu của kẻ tấn công?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Quy định độ dài tối thiểu cho mật khẩu"
+    },
+    {
+     "key": "B",
+     "text": "Yêu cầu hoàn thành CAPTCHA mỗi khi đăng nhập"
+    },
+    {
+     "key": "C",
+     "text": "Quy định các dạng ký tự phải có mặt trong mật khẩu"
+    },
+    {
+     "key": "D",
+     "text": "Khóa tài khoản trong một khoảng thời gian nhất định sau một số lần đăng nhập sai"
+    },
+    {
+     "key": "E",
+     "text": "Quy định thời hạn sử dụng mật khẩu"
+    }
+   ],
+   "answer": [
+    "B",
+    "D"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-11",
+     "pages": [
+      2
+     ],
+     "no": 6,
+     "platform_id": "#6f2313"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-11:07",
+   "subject": "information-security",
+   "chapter": 5,
+   "topic": "Xác thực danh tính",
+   "type": "single",
+   "stem": "Khi sử dụng mã xác thực để khôi phục mật khẩu, biện nào nào sau đây nên được áp dụng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Kích hoạt sớm các cơ chế thách thức nếu người dùng cung cấp mã xác thực sai"
+    },
+    {
+     "key": "B",
+     "text": "Kích hoạt sớm các cơ chế chờ xác thực lại nếu người dùng cung cấp mã xác thực sai"
+    },
+    {
+     "key": "C",
+     "text": "Thiết lập thời hạn sử dụng ngắn cho mã xác thực"
+    },
+    {
+     "key": "D",
+     "text": "Tạo mã xác thực ngẫu nhiên"
+    },
+    {
+     "key": "E",
+     "text": "Tất cả các biện pháp trên"
+    }
+   ],
+   "answer": [
+    "E"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-11",
+     "pages": [
+      2
+     ],
+     "no": 7,
+     "platform_id": "#411477"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-11:08",
+   "subject": "information-security",
+   "chapter": 5,
+   "topic": "Xác thực danh tính",
+   "type": "single",
+   "stem": "Tại sao giao thức xác thực CHAP an toàn hơn so với PAP?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sử dụng cơ chế thách thức khi xác thực thất bại"
+    },
+    {
+     "key": "B",
+     "text": "Yêu cầu phải băm mật khẩu cùng salt khi lưu trữ"
+    },
+    {
+     "key": "C",
+     "text": "Không lộ mật khẩu trên kênh truyền"
+    },
+    {
+     "key": "D",
+     "text": "Tất cả đáp án trên đều đúng"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-11",
+     "pages": [
+      2
+     ],
+     "no": 8,
+     "platform_id": "#d0a825"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-11:09",
+   "subject": "information-security",
+   "chapter": 5,
+   "topic": "Xác thực danh tính",
+   "type": "single",
+   "stem": "Tại sao sử dụng phương pháp xác thực đa yếu tố nâng cao an toàn cho hệ xác thực bằng mật khẩu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Kẻ tấn công mất nhiều thời gian để vét cạn mật khẩu hơn"
+    },
+    {
+     "key": "B",
+     "text": "Mật khẩu được lưu trữ an toàn hơn"
+    },
+    {
+     "key": "C",
+     "text": "Tài sản của người dùng khó bị đánh cắp hơn"
+    },
+    {
+     "key": "D",
+     "text": "Vân tay khó bị làm giả hơn"
+    },
+    {
+     "key": "E",
+     "text": "Kẻ tấn công phải chiếm đoạt được tất cả các yếu tố xác thực"
+    }
+   ],
+   "answer": [
+    "E"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-11",
+     "pages": [
+      3
+     ],
+     "no": 9,
+     "platform_id": "#ef8eb2"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-11:10",
+   "subject": "information-security",
+   "chapter": 5,
+   "topic": "Xác thực danh tính",
+   "type": "multiple",
+   "stem": "Ưu điểm của TOPT so với HOTP là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tự động sinh và thay đổi OTP theo thời gian"
+    },
+    {
+     "key": "B",
+     "text": "Có thể tạo OTP với độ dài tùy ý"
+    },
+    {
+     "key": "C",
+     "text": "Khó bị mất đồng bộ hơn"
+    },
+    {
+     "key": "D",
+     "text": "Thuật toán sinh OTP đơn giản hơn"
+    }
+   ],
+   "answer": [
+    "A",
+    "C"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-11",
+     "pages": [
+      3
+     ],
+     "no": 10,
+     "platform_id": "#feb707"
+    }
+   ]
+  }
+ ]
+}

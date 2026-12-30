@@ -1,0 +1,761 @@
+{
+ "doc": "ce-exam-ck20231",
+ "source": "communication-engineering/past-exams/Bản sao của Kỹ thuật truyền thông - cuối kì 20231.pdf",
+ "questions": [
+  {
+   "id": "ce-exam-ck20231:902042",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Điều chế ASK",
+   "type": "single",
+   "stem": "Tín hiệu điều chế ASK có băng thông",
+   "options": [
+    {
+     "key": "A",
+     "text": "Một nửa băng tần cơ sở"
+    },
+    {
+     "key": "B",
+     "text": "Bằng băng tần cơ sở"
+    },
+    {
+     "key": "C",
+     "text": "Gấp đôi băng tần cơ sở"
+    },
+    {
+     "key": "D",
+     "text": "Không có đáp án đúng"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20231",
+     "pages": [
+      1
+     ],
+     "no": "902042"
+    },
+    {
+     "doc": "ce-exam-ck20232",
+     "pages": [
+      3,
+      11
+     ],
+     "no": null
+    }
+   ],
+   "explanation": "Dời phổ lên $\\pm f_0$ khiến cả hai dải biên đều chiếm băng thông: $B_{ASK}=2B_{PAM}$."
+  },
+  {
+   "id": "ce-exam-ck20231:3d020f",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Nhiễu AWGN",
+   "type": "single",
+   "stem": "Nhiễu Gauss được gọi là (chọn câu trả lời đúng nhất)",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nhiễu xanh"
+    },
+    {
+     "key": "B",
+     "text": "Nhiễu tuân theo phân bố chuẩn"
+    },
+    {
+     "key": "C",
+     "text": "Nhiễu trắng"
+    },
+    {
+     "key": "D",
+     "text": "Nhiễu đỏ"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20231",
+     "pages": [
+      1,
+      2
+     ],
+     "no": "3d020f"
+    }
+   ],
+   "explanation": "\"Gauss\" mô tả phân bố biên độ (phân bố chuẩn); \"trắng\" mô tả phổ phẳng — hai tính chất độc lập."
+  },
+  {
+   "id": "ce-exam-ck20231:fe0658",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Định lý lấy mẫu",
+   "type": "single",
+   "stem": "Với tín hiệu $s(t)=1+\\sin(3000\\pi t)+\\cos(5000\\pi t)$, chu kỳ lấy mẫu Nyquist là",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.2 ms"
+    },
+    {
+     "key": "B",
+     "text": "0.4 ms"
+    },
+    {
+     "key": "C",
+     "text": "0.3 ms"
+    },
+    {
+     "key": "D",
+     "text": "0.1 ms"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20231",
+     "pages": [
+      2,
+      3,
+      4
+     ],
+     "no": "fe0658"
+    },
+    {
+     "doc": "ce-exam-ck20232",
+     "pages": [
+      4,
+      12
+     ],
+     "no": null
+    }
+   ],
+   "explanation": "$f_{max}=2500$ Hz ⇒ $f_s=5000$ Hz ⇒ $T_s=0.2$ ms."
+  },
+  {
+   "id": "ce-exam-ck20231:896ae3",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Tốc độ bit",
+   "type": "single",
+   "stem": "Số bit dữ liệu được truyền trong một giây được gọi là",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tốc độ báo hiệu dữ liệu"
+    },
+    {
+     "key": "B",
+     "text": "Tốc độ điều chế"
+    },
+    {
+     "key": "C",
+     "text": "Mã hóa"
+    },
+    {
+     "key": "D",
+     "text": "Không có đáp án đúng"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20231",
+     "pages": [
+      3,
+      4
+     ],
+     "no": "896ae3"
+    }
+   ],
+   "explanation": "Data signaling rate = số bit truyền mỗi giây; tốc độ điều chế là số ký hiệu mỗi giây (baud)."
+  },
+  {
+   "id": "ce-exam-ck20231:e66750",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Mục đích điều chế",
+   "type": "single",
+   "stem": "Điều chế dùng để",
+   "options": [
+    {
+     "key": "A",
+     "text": "Truyền tải khác nhau riêng biệt"
+    },
+    {
+     "key": "B",
+     "text": "Đảm bảo rằng thông tin có thể được truyền đi trên một khoảng cách dài"
+    },
+    {
+     "key": "C",
+     "text": "Cho phép sử dụng ăng-ten khả thi"
+    },
+    {
+     "key": "D",
+     "text": "Giảm băng thông"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20231",
+     "pages": [
+      4,
+      5,
+      6
+     ],
+     "no": "e66750"
+    },
+    {
+     "doc": "ce-exam-ck20232",
+     "pages": [
+      5,
+      13
+     ],
+     "no": null
+    }
+   ],
+   "explanation": "A, B và C đều là mục đích của điều chế; điều chế không nhằm giảm băng thông.",
+   "note": "Độ tin cậy thấp: nhiều phương án cùng đúng, có thể đề gốc hỏi \"KHÔNG dùng để\" (khi đó là D)."
+  },
+  {
+   "id": "ce-exam-ck20231:a6a5bb",
+   "subject": "communication-engineering",
+   "chapter": 6,
+   "topic": "So sánh các bộ thu",
+   "type": "single",
+   "stem": "Cho một hệ thống sử dụng chòm sao điều chế gồm 512 tín hiệu điều chế được xây dựng từ cơ sở trực chuẩn gồm 2 véc tơ cơ sở. Nhận định nào sau đây là đúng.",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hệ thống này không tồn tại trong thực tế vì từ 2 véc tơ cơ sở chỉ xây dựng được 2 tín hiệu điều chế"
+    },
+    {
+     "key": "B",
+     "text": "Bộ thu với bộ lọc phối hợp (matched filter) cần sử dụng 512 bộ lọc thông thấp tương ứng với 512 tín hiệu"
+    },
+    {
+     "key": "C",
+     "text": "Bộ thu tương quan phức tạp hơn bộ thu sử dụng bộ lọc phối hợp (matched filter)"
+    },
+    {
+     "key": "D",
+     "text": "Bộ thu với bộ lọc phối hợp (matched filter) cần sử dụng 514 bộ lọc thông thấp (512 bộ lọc cho tín hiệu điều chế và 2 bộ lọc cho các véc tơ cơ sở) để khôi phục tín hiệu"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20231",
+     "pages": [
+      6,
+      7,
+      8
+     ],
+     "no": "a6a5bb"
+    },
+    {
+     "doc": "ce-exam-ck20232",
+     "pages": [
+      8,
+      16
+     ],
+     "no": null
+    }
+   ],
+   "explanation": "Bộ thu dùng bộ lọc phối hợp chỉ cần số bộ lọc bằng số chiều cơ sở (2), nên B và D sai; 2 véc-tơ cơ sở biểu diễn được vô số tín hiệu nên A sai."
+  },
+  {
+   "id": "ce-exam-ck20231:bdb9f2",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Định lý lấy mẫu",
+   "type": "single",
+   "stem": "Ta định nghĩa $f_s$ và $f_m$ lần lượt là tần số lấy mẫu và tần số thông tin. Phổ tín hiệu lấy mẫu có thể không bị chồng chéo khi và chỉ khi",
+   "options": [
+    {
+     "key": "A",
+     "text": "$f_s>f_m$"
+    },
+    {
+     "key": "B",
+     "text": "$f_s>0.5f_m$"
+    },
+    {
+     "key": "C",
+     "text": "$f_s\\le f_m$"
+    },
+    {
+     "key": "D",
+     "text": "$f_s\\ge2f_m$"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20231",
+     "pages": [
+      8,
+      9
+     ],
+     "no": "bdb9f2"
+    }
+   ],
+   "explanation": "Định lý Nyquist–Shannon."
+  },
+  {
+   "id": "ce-exam-ck20231:d32601",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Cơ sở trực chuẩn",
+   "type": "single",
+   "stem": "Phát biểu nào sau đây đúng về một cơ sở trong kỹ thuật truyền thông",
+   "options": [
+    {
+     "key": "A",
+     "text": "Không gian tín hiệu có thể được xác định đầy đủ bởi một tập hợp con của các tín hiệu cơ sở"
+    },
+    {
+     "key": "B",
+     "text": "Nó có tính chất trực giao và không gian tín hiệu được xác định dựa trên tổ hợp tuyến tính của tất cả các tín hiệu cơ sở"
+    },
+    {
+     "key": "C",
+     "text": "Các tín hiệu cơ sở có thể không trực giao nhưng phải có năng lượng đơn vị"
+    },
+    {
+     "key": "D",
+     "text": "Không có đáp án đúng"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20231",
+     "pages": [
+      9
+     ],
+     "no": "d32601"
+    }
+   ],
+   "explanation": "Cơ sở trực chuẩn gồm các tín hiệu trực giao, năng lượng đơn vị; $S$ là tập mọi tổ hợp tuyến tính của chúng."
+  },
+  {
+   "id": "ce-exam-ck20231:x-p11",
+   "subject": "communication-engineering",
+   "chapter": 5,
+   "topic": "Quyết định tại bộ thu",
+   "type": "essay",
+   "stem": "(Chỉ chụp được phương án cuối) … Tối đa hóa hiệu suất phát hiện cho quá trình $s(t)\\to u_T$",
+   "options": [],
+   "answer": null,
+   "answer_source": null,
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20231",
+     "pages": [
+      11
+     ],
+     "no": "x-p11"
+    }
+   ],
+   "partial": true
+  },
+  {
+   "id": "ce-exam-ck20231:e03ff3",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Điều chế ASK",
+   "type": "single",
+   "stem": "ASK hiếm khi được sử dụng trong modem vì",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nó rất nhạy cảm với nhiễu"
+    },
+    {
+     "key": "B",
+     "text": "Nó chỉ quan tâm đến biên độ"
+    },
+    {
+     "key": "C",
+     "text": "Nó chỉ chuyển giữa trạng thái ON và OFF"
+    },
+    {
+     "key": "D",
+     "text": "Không có đáp án đúng"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20231",
+     "pages": [
+      11
+     ],
+     "no": "e03ff3"
+    },
+    {
+     "doc": "ce-exam-ck20232",
+     "pages": [
+      5,
+      13
+     ],
+     "no": null
+    }
+   ],
+   "explanation": "Thông tin nằm ở biên độ, đại lượng bị nhiễu cộng tác động trực tiếp."
+  },
+  {
+   "id": "ce-exam-ck20231:f3d4ce",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Gram-Schmidt",
+   "type": "single",
+   "stem": "Phát biểu nào sau đây đúng với cơ sở trực chuẩn",
+   "options": [
+    {
+     "key": "A",
+     "text": "B: Cùng một tập độc lập tuyến tính, nếu viết theo một thứ tự khác thì sẽ tạo ra cùng một cơ sở trực chuẩn"
+    },
+    {
+     "key": "B",
+     "text": "A: Cùng một tập độc lập tuyến tính, nếu viết theo một thứ tự khác thì sẽ tạo ra một cơ sở trực chuẩn khác"
+    },
+    {
+     "key": "C",
+     "text": "C: Bất kỳ cơ sở nào trong không gian vectơ hữu hạn chiều cũng có thể xác định \"inner product\" mà với nó cơ sở trở thành trực chuẩn"
+    },
+    {
+     "key": "D",
+     "text": "Cả A và C đều đúng"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20231",
+     "pages": [
+      12
+     ],
+     "no": "f3d4ce"
+    },
+    {
+     "doc": "ce-exam-ck20232",
+     "pages": [
+      3,
+      11
+     ],
+     "no": null
+    }
+   ],
+   "explanation": "Gram–Schmidt phụ thuộc thứ tự đầu vào; và với mọi cơ sở hữu hạn chiều có thể định nghĩa tích vô hướng $\\langle e_i,e_j\\rangle=\\delta_{ij}$."
+  },
+  {
+   "id": "ce-exam-ck20231:d22c72",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "Xác suất lỗi m-PSK",
+   "type": "single",
+   "stem": "Trong $m$-PSK, khi $m\\to\\infty$, xác suất lỗi sẽ tiến tới",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "Giới hạn"
+    },
+    {
+     "key": "C",
+     "text": "0"
+    },
+    {
+     "key": "D",
+     "text": "Không có đáp án đúng"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20231",
+     "pages": [
+      13,
+      14,
+      15
+     ],
+     "no": "d22c72"
+    }
+   ],
+   "explanation": "Khoảng cách giữa các điểm trên đường tròn tiến tới 0 nên vùng quyết định thu hẹp về 0."
+  },
+  {
+   "id": "ce-exam-ck20231:f7ec09",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tín hiệu năng lượng",
+   "type": "single",
+   "stem": "Phát biểu nào sau đây đúng với tín hiệu năng lượng $g(t)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tín hiệu năng lượng là một hàm không liên tục"
+    },
+    {
+     "key": "B",
+     "text": "Tín hiệu năng lượng có biên độ tiệm cận 0 khi $t\\to\\infty$"
+    },
+    {
+     "key": "C",
+     "text": "Tín hiệu năng lượng có biên độ không giới hạn khi $t\\to\\infty$"
+    },
+    {
+     "key": "D",
+     "text": "Không có đáp án đúng"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20231",
+     "pages": [
+      14,
+      15
+     ],
+     "no": "f7ec09"
+    }
+   ],
+   "explanation": "Để $\\int|g|^2dt$ hữu hạn, biên độ (theo nghĩa thông thường) phải tắt dần về 0."
+  },
+  {
+   "id": "ce-exam-ck20231:e5fec0",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Tốc độ bit",
+   "type": "single",
+   "stem": "Tốc độ dữ liệu được định nghĩa là",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thông tin trên một đơn vị thời gian"
+    },
+    {
+     "key": "B",
+     "text": "Tỷ lệ thông tin"
+    },
+    {
+     "key": "C",
+     "text": "Số bit thông tin trung bình mỗi giây"
+    },
+    {
+     "key": "D",
+     "text": "Tất cả đáp án trên"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20231",
+     "pages": [
+      16
+     ],
+     "no": "e5fec0"
+    }
+   ]
+  },
+  {
+   "id": "ce-exam-ck20231:c8062d",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Biểu đồ mắt",
+   "type": "single",
+   "stem": "Thời gian rung chuyển (time jitter) là",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thay đổi tần số"
+    },
+    {
+     "key": "B",
+     "text": "Thay đổi biên độ"
+    },
+    {
+     "key": "C",
+     "text": "Độ lệch vị trí của các xung"
+    },
+    {
+     "key": "D",
+     "text": "Tất cả đáp án trên"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20231",
+     "pages": [
+      17
+     ],
+     "no": "c8062d"
+    }
+   ],
+   "explanation": "Jitter là sai lệch thời điểm của xung/cạnh tín hiệu so với vị trí lý tưởng."
+  },
+  {
+   "id": "ce-exam-ck20231:45c9d2",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "Băng thông m-PSK",
+   "type": "single",
+   "stem": "Đối với một hệ thống truyền thông kỹ thuật số với tốc độ bit $M$ kbps, mức điều chế 16-PSK, và bộ lọc RRC với hệ số roll-off $\\alpha$, băng thông hệ thống là",
+   "options": [
+    {
+     "key": "A",
+     "text": "$2M(1+\\alpha)$ kHz"
+    },
+    {
+     "key": "B",
+     "text": "$M(1+\\alpha)$ kHz"
+    },
+    {
+     "key": "C",
+     "text": "$2M(1+\\alpha)/2$ kHz"
+    },
+    {
+     "key": "D",
+     "text": "$M(1+\\alpha)/4$ kHz"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20231",
+     "pages": [
+      17,
+      19,
+      20
+     ],
+     "no": "45c9d2"
+    }
+   ],
+   "explanation": "$R_s=M/\\log_216=M/4$; điều chế thông dải $B=R_s(1+\\alpha)$."
+  },
+  {
+   "id": "ce-exam-ck20231:1cc19",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Biến đổi Fourier",
+   "type": "single",
+   "stem": "Biểu thức liên hệ giữa tín hiệu $x(t)$ với phổ của nó $X(f)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "Không có mối quan hệ giữa $x(t)$ và $X(f)$"
+    },
+    {
+     "key": "B",
+     "text": "$|x(t)|^2=|X(f)|^2,\\forall t,f$"
+    },
+    {
+     "key": "C",
+     "text": "$\\int_{-\\infty}^{\\infty}|x(t)|^2dt=\\int_{-\\infty}^{\\infty}|X(f)|^2df$"
+    },
+    {
+     "key": "D",
+     "text": "$|x(t)|^2\\le|X(f)|^2,\\forall t,f$"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-exam-ck20231",
+     "pages": [
+      21
+     ],
+     "no": "1cc19"
+    },
+    {
+     "doc": "ce-exam-ck20232",
+     "pages": [
+      4,
+      12
+     ],
+     "no": null
+    }
+   ],
+   "explanation": "Định lý Parseval (bảo toàn năng lượng)."
+  }
+ ],
+ "shared_question_refs": [
+  "ce-exam-chua-de:x-noise",
+  "ce-exam-chua-de:3b6d0f",
+  "ce-exam-chua-de:x-bpsk",
+  "ce-exam-chua-de:x-conv",
+  "ce-exam-ck20241:8f7d5a"
+ ]
+}

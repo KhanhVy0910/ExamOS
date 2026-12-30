@@ -1,0 +1,859 @@
+[
+ {
+  "id": "formula-is-ch01-01",
+  "subject": "information-security",
+  "chapter": 1,
+  "name": "Tỉ lệ cảnh báo sai và bỏ sót",
+  "latex": "FPR=\\frac{FP}{FP+TN},\\quad FNR=\\frac{FN}{FN+TP}",
+  "conditions": "Slide chỉ nêu định nghĩa bằng lời; công thức là dạng chuẩn do Claude viết",
+  "variables": [
+   "FP: báo sai",
+   "FN: bỏ sót",
+   "TP: phát hiện đúng",
+   "TN: bình thường, không báo"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "is-lec-b01",
+    "pages": [
+     21
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-is-ch02-01",
+  "subject": "information-security",
+  "chapter": 2,
+  "name": "Mã dịch vòng",
+  "latex": "c=(m+k)\\bmod26,\\quad m=(c-k)\\bmod26",
+  "conditions": "1 ≤ k ≤ 25, ký tự đánh số 0–25",
+  "variables": [
+   "m: ký tự rõ",
+   "c: ký tự mã",
+   "k: khóa"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     28
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-is-ch02-02",
+  "subject": "information-security",
+  "chapter": 2,
+  "name": "Điều kiện hệ mật hoàn hảo",
+  "latex": "\\Pr(M=m\\mid C=c)=\\Pr(M=m)",
+  "conditions": "Với mọi m và mọi c có Pr(C = c) > 0",
+  "variables": [
+   "M: bản rõ",
+   "C: bản mã"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     15
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-is-ch02-03",
+  "subject": "information-security",
+  "chapter": 2,
+  "name": "Khoảng cách unicity",
+  "latex": "u=\\frac{l_K\\log_2N}{\\log_2N-H(m)}",
+  "conditions": "Khóa và bản mã ngẫu nhiên, chung bảng chữ cái N ký tự",
+  "variables": [
+   "l_K: độ dài khóa",
+   "H(m): entropy mỗi ký tự bản rõ"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     19
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-is-ch02-04",
+  "subject": "information-security",
+  "chapter": 2,
+  "name": "Entropy của ký tự bản rõ",
+  "latex": "H(m)=-\\sum_ip(m_i)\\log_2p(m_i)",
+  "conditions": "Biết phân bố xác suất của các ký tự",
+  "variables": [
+   "p(m_i): xác suất ký tự m_i"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     19
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-is-ch02-05",
+  "subject": "information-security",
+  "chapter": 2,
+  "name": "Dùng lại khóa OTP",
+  "latex": "c_1\\oplus c_2=m_1\\oplus m_2",
+  "conditions": "Hai bản tin mã cùng khóa k",
+  "variables": [
+   "c_i = m_i ⊕ k"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     35
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-is-ch02-06",
+  "subject": "information-security",
+  "chapter": 2,
+  "name": "Mã hóa và giải mã CBC",
+  "latex": "c_i=E(k,m_i\\oplus c_{i-1}),\\quad m_i=D(k,c_i)\\oplus c_{i-1}",
+  "conditions": "c_0 = IV ngẫu nhiên, bản tin đã padding",
+  "variables": [
+   "i: số thứ tự khối"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     42,
+     43
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-is-ch02-07",
+  "subject": "information-security",
+  "chapter": 2,
+  "name": "Mã hóa CTR",
+  "latex": "c_i=m_i\\oplus E(k,IV+i)",
+  "conditions": "IV không lặp lại với cùng khóa",
+  "variables": [
+   "IV: nonce ghép bộ đếm"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     44
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-is-ch02-08",
+  "subject": "information-security",
+  "chapter": 2,
+  "name": "Giới hạn an toàn CBC",
+  "latex": "\\frac{q^2L^2}{X}\\le2^{-80}",
+  "conditions": "Chống CPA, IV ngẫu nhiên",
+  "variables": [
+   "q: số bản tin cùng khóa",
+   "L: số khối dài nhất",
+   "X = 2^n với n là số bit của khối"
+  ],
+  "example": "AES: qL ≤ 2^24 khối, tức 256 MB",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     45
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-is-ch02-09",
+  "subject": "information-security",
+  "chapter": 2,
+  "name": "Số khóa của hệ khóa đối xứng",
+  "latex": "\\frac{n(n-1)}2",
+  "conditions": "Mỗi cặp trong n bên có một khóa riêng",
+  "variables": [
+   "n: số bên"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     52
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-is-ch02-10",
+  "subject": "information-security",
+  "chapter": 2,
+  "name": "Tham số khóa RSA",
+  "latex": "n=pq,\\quad\\Phi(n)=(p-1)(q-1),\\quad ed\\equiv1\\pmod{\\Phi(n)}",
+  "conditions": "p, q nguyên tố ngẫu nhiên; UCLN(e, Φ(n)) = 1",
+  "variables": [
+   "e: số mũ công khai",
+   "d: số mũ riêng"
+  ],
+  "example": "p = 5, q = 11, e = 7 cho d = 23",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     54
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-is-ch02-11",
+  "subject": "information-security",
+  "chapter": 2,
+  "name": "Mã hóa và giải mã RSA",
+  "latex": "c=m^e\\bmod n,\\quad m=c^d\\bmod n",
+  "conditions": "m < n",
+  "variables": [
+   "(e, n): khóa công khai người nhận",
+   "(d, n): khóa riêng"
+  ],
+  "example": "6^7 mod 55 = 41",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     54,
+     55
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-is-ch03-01",
+  "subject": "information-security",
+  "chapter": 3,
+  "name": "Xác minh MAC",
+  "latex": "V(k,m,t)=\\text{true}\\iff S(k,m)=t",
+  "conditions": "Hai bên cùng khóa k",
+  "variables": [
+   "S: hàm sinh mã",
+   "t: tag"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     10
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-is-ch03-02",
+  "subject": "information-security",
+  "chapter": 3,
+  "name": "Chống phát lại",
+  "latex": "t=S(k,m\\,\\|\\,nonce)\\ \\text{hoặc}\\ S(k,m\\,\\|\\,timestamp)",
+  "conditions": "Bên nhận phải kiểm tra nonce chưa dùng hoặc thời gian còn hiệu lực",
+  "variables": [],
+  "example": null,
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     25
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-is-ch03-03",
+  "subject": "information-security",
+  "chapter": 3,
+  "name": "Giới hạn an toàn CBC-MAC",
+  "latex": "P\\le\\frac{2q^2}{X}",
+  "conditions": "Cùng khóa cho q bản tin",
+  "variables": [
+   "q: số bản tin",
+   "X: số giá trị có thể của tag"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     24
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-is-ch03-04",
+  "subject": "information-security",
+  "chapter": 3,
+  "name": "HMAC",
+  "latex": "H\\big((k\\oplus opad)\\,\\|\\,H((k\\oplus ipad)\\,\\|\\,m)\\big)",
+  "conditions": "H là hàm băm mật mã",
+  "variables": [
+   "ipad, opad: hằng số cố định"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     53,
+     54
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-is-ch03-05",
+  "subject": "information-security",
+  "chapter": 3,
+  "name": "Nghịch lý ngày sinh",
+  "latex": "P=1-\\frac{365\\cdot364\\cdots(365-n+1)}{365^n}",
+  "conditions": "Ngày sinh phân bố đều, độc lập",
+  "variables": [
+   "n: số người"
+  ],
+  "example": "n = 23 cho P > 0,5",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     57
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-is-ch03-06",
+  "subject": "information-security",
+  "chapter": 3,
+  "name": "Số bản tin để tìm đụng độ",
+  "latex": "2^{n/2}",
+  "conditions": "Xác suất thành công khoảng 0,5",
+  "variables": [
+   "n: số bit của mã băm"
+  ],
+  "example": "128 bit cần khoảng 2^64",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     59
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-is-ch03-07",
+  "subject": "information-security",
+  "chapter": 3,
+  "name": "Chữ ký RSA",
+  "latex": "sig=H(m)^d\\bmod n,\\quad H(m)\\stackrel?=sig^e\\bmod n",
+  "conditions": "(d, n) của người ký; (e, n) dùng để thẩm tra",
+  "variables": [
+   "H: hàm băm"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     71
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-is-ch03-08",
+  "subject": "information-security",
+  "chapter": 3,
+  "name": "Chữ ký mù RSA",
+  "latex": "m'=H(x)\\,r^e\\bmod n,\\quad s'=(m')^d\\bmod n,\\quad s=s'\\,r^{-1}\\bmod n",
+  "conditions": "r ngẫu nhiên, nguyên tố cùng nhau với n",
+  "variables": [
+   "x: văn bản",
+   "s: chữ ký thật"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     76
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-is-ch04-01",
+  "subject": "information-security",
+  "chapter": 4,
+  "name": "Khóa công khai Diffie–Hellman",
+  "latex": "Y_A=g^{X_A}\\bmod p,\\quad Y_B=g^{X_B}\\bmod p",
+  "conditions": "p nguyên tố; g là căn nguyên thủy của p; X < p giữ bí mật",
+  "variables": [
+   "X: khóa riêng",
+   "Y: khóa công khai"
+  ],
+  "example": "7^5 mod 71 = 51",
+  "refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     19
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-is-ch04-02",
+  "subject": "information-security",
+  "chapter": 4,
+  "name": "Khóa chung Diffie–Hellman",
+  "latex": "k_S=Y_B^{X_A}=Y_A^{X_B}=g^{X_AX_B}\\bmod p",
+  "conditions": "Kênh đã được xác thực, nếu không sẽ bị man-in-the-middle",
+  "variables": [
+   "k_S: khóa phiên"
+  ],
+  "example": "4^5 mod 71 = 30",
+  "refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     19,
+     20
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-is-ch04-03",
+  "subject": "information-security",
+  "chapter": 4,
+  "name": "Chứng thư số",
+  "latex": "Cert_A=E(k_{RCA},\\,ID_A\\,\\|\\,k_{UA}\\,\\|\\,Time_A)",
+  "conditions": "Bên kiểm tra có khóa công khai của CA một cách tin cậy",
+  "variables": [
+   "k_RCA: khóa cá nhân của CA",
+   "k_UA: khóa công khai của A",
+   "Time: thời hạn"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     40,
+     41
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-is-ch05-01",
+  "subject": "information-security",
+  "chapter": 5,
+  "name": "Xác suất dò mật khẩu thành công",
+  "latex": "P\\ge\\frac{T\\times G}{N}",
+  "conditions": "Dò trực tuyến, mật khẩu chọn trong N khả năng",
+  "variables": [
+   "T: thời gian dò",
+   "G: số lần thử mỗi đơn vị thời gian",
+   "N: số mật khẩu có thể có"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     6
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-is-ch05-02",
+  "subject": "information-security",
+  "chapter": 5,
+  "name": "Lưu mật khẩu có salt",
+  "latex": "[salt,\\ Hash(password\\,\\|\\,salt)]",
+  "conditions": "Salt ngẫu nhiên, riêng cho mỗi tài khoản",
+  "variables": [],
+  "example": null,
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     8
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-is-ch05-03",
+  "subject": "information-security",
+  "chapter": 5,
+  "name": "Trả lời thách đố CHAP",
+  "latex": "Hash(ID\\,\\|\\,Hash(password)\\,\\|\\,challenge)",
+  "conditions": "Challenge ngẫu nhiên, mới cho mỗi lần",
+  "variables": [
+   "Hash: MD5"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     13
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-is-ch05-04",
+  "subject": "information-security",
+  "chapter": 5,
+  "name": "Kiểm tra Feige–Fiat–Shamir",
+  "latex": "y^2\\equiv x\\,v^b\\pmod n",
+  "conditions": "v = s² mod n; x = r² mod n; y = r·s^b mod n",
+  "variables": [
+   "s: bí mật",
+   "r: ngẫu nhiên mỗi vòng",
+   "b: bit thử thách"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     17
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-is-ch05-05",
+  "subject": "information-security",
+  "chapter": 5,
+  "name": "Xác suất giả mạo sau n vòng ZKP",
+  "latex": "2^{-n}",
+  "conditions": "Mỗi vòng bit b chọn ngẫu nhiên độc lập",
+  "variables": [
+   "n: số vòng"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     18
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-is-ch05-06",
+  "subject": "information-security",
+  "chapter": 5,
+  "name": "Xác minh S/Key",
+  "latex": "Hash(H_{i-1})=H_i",
+  "conditions": "Server đang lưu H_i, client gửi H_{i−1}",
+  "variables": [
+   "H_i: băm i lần giá trị bí mật W"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     21,
+     22
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-is-ch05-07",
+  "subject": "information-security",
+  "chapter": 5,
+  "name": "Mã HOTP",
+  "latex": "HOTP=DT(HMAC(K,C))\\bmod10^k",
+  "conditions": "K đã chia sẻ trước, C đồng bộ",
+  "variables": [
+   "DT: trích 4 byte",
+   "k: số chữ số"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     22,
+     23
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-is-ch05-08",
+  "subject": "information-security",
+  "chapter": 5,
+  "name": "Bộ đếm TOTP",
+  "latex": "C=\\left\\lfloor\\frac{UnixTime-T_0}{X}\\right\\rfloor",
+  "conditions": "Đồng hồ hai bên lệch trong khoảng cho phép",
+  "variables": [
+   "T_0: mốc thời gian",
+   "X: bước thời gian"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     24
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-is-ch06-01",
+  "subject": "information-security",
+  "chapter": 6,
+  "name": "Điều kiện đọc, ghi Bell–LaPadula",
+  "latex": "\\text{đọc}: L(s)\\ge L(o);\\quad\\text{ghi}: L(s)\\le L(o)",
+  "conditions": "Mô hình bí mật nhiều mức",
+  "variables": [
+   "L: mức bí mật",
+   "s: chủ thể",
+   "o: đối tượng"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     10
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-is-ch06-02",
+  "subject": "information-security",
+  "chapter": 6,
+  "name": "Điều kiện đọc, ghi Biba",
+  "latex": "\\text{đọc}: I(s)\\le I(o);\\quad\\text{ghi}: I(s)\\ge I(o)",
+  "conditions": "Mô hình toàn vẹn nhiều mức",
+  "variables": [
+   "I: mức toàn vẹn"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     11
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-is-ch06-03",
+  "subject": "information-security",
+  "chapter": 6,
+  "name": "Quyền Unix dạng số",
+  "latex": "4r+2w+x",
+  "conditions": "Tính riêng cho chủ sở hữu, nhóm và người khác",
+  "variables": [
+   "r, w, x: bằng 1 nếu có quyền"
+  ],
+  "example": "rw-r----- là 640",
+  "refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     17
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-is-ch07-01",
+  "subject": "information-security",
+  "chapter": 7,
+  "name": "Khoảng cách tới địa chỉ trả về",
+  "latex": "\\Delta=S_{buf}+4",
+  "conditions": "x86 32 bit, bộ đệm nằm sát SFP, không có canary hay byte căn lề",
+  "variables": [
+   "S_buf: kích thước bộ đệm",
+   "4: kích thước SFP"
+  ],
+  "example": "name[20] cần 24 byte",
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     23,
+     25
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-is-ch07-02",
+  "subject": "information-security",
+  "chapter": 7,
+  "name": "Điều kiện an toàn không gian",
+  "latex": "b\\le p\\le e-s",
+  "conditions": "Mọi thao tác đọc, ghi qua con trỏ",
+  "variables": [
+   "b, e: đầu và cuối vùng nhớ",
+   "p: con trỏ",
+   "s: số byte truy cập"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     49
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-is-ch07-03",
+  "subject": "information-security",
+  "chapter": 7,
+  "name": "Số bit phải đoán khi có ASLR",
+  "latex": "n-12",
+  "conditions": "Trang 4 KB nên 12 bit cuối không đổi",
+  "variables": [
+   "n: số bit địa chỉ"
+  ],
+  "example": "32 bit còn 20; 48 bit còn 36",
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     40
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-is-ch07-04",
+  "subject": "information-security",
+  "chapter": 7,
+  "name": "Dải số nguyên n bit",
+  "latex": "[-2^{n-1},\\,2^{n-1}-1]\\quad\\text{và}\\quad[0,\\,2^n-1]",
+  "conditions": "Có dấu (bù 2) và không dấu",
+  "variables": [
+   "n: số bit"
+  ],
+  "example": null,
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     44
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "formula-is-ch09-01",
+  "subject": "information-security",
+  "chapter": 9,
+  "name": "Hệ số khuếch đại",
+  "latex": "A=\\frac{\\text{kích thước trả lời}}{\\text{kích thước yêu cầu}}",
+  "conditions": "Giao thức có phản hồi, không xác thực địa chỉ nguồn, thường trên UDP",
+  "variables": [
+   "A: hệ số khuếch đại"
+  ],
+  "example": "DNS: 3000/60 = 50 lần",
+  "refs": [
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     34
+    ]
+   },
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     37
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ }
+]

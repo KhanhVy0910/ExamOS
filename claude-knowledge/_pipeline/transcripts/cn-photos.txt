@@ -1,0 +1,623 @@
+@doc cn-photo-t01
+Q|b1a|1|1|Kiến trúc phân tầng
+(Đề 1, 03/06/2015 – Bài 1a, 1 điểm) Giải thích khái niệm phân lớp trong mô hình OSI? Đồng thời giải thích vì sao đó là ý tưởng tốt?
+ans=Các chức năng trong mạng được phân loại và nhóm lại thành một số tầng theo chiều dọc, gọi là phân lớp. Lợi ích: đơn giản hoá hệ thống phức tạp bằng cách chia chức năng; cho phép xác định rõ nhiệm vụ của mỗi bộ phận và quan hệ giữa chúng; dễ dàng bảo trì và nâng cấp hệ thống.|src=student
+Q|b1b|1|3|Kiểm soát luồng và lỗi ARQ
+(Đề 1, 03/06/2015 – Bài 1b, 2 điểm) Một tuyến truyền dẫn STM-1 (155 Mbps) kết nối Hà Nội và TP HCM (có khoảng cách tương ứng với thời gian truyền là 10 ms ở tốc độ ánh sáng). Giả thiết giao thức truyền dữ liệu ở lớp 2 trên liên kết này sử dụng kỹ thuật cửa sổ trượt với kích thước cửa sổ là 10 khung. Hỏi giao thức này cần sử dụng kích thước khung là bao nhiêu byte để liên kết có hệ số sử dụng băng thông ~100%?
+ans=38750 byte (≈ 310000 bit)|src=student
+exp=RTT = 2×10 ms = 20 ms. Để dùng ~100% băng thông: (10·L)/RTT = 155 Mbps → L = 155·10⁶·0,02/10 = 310000 bit = 38750 byte. (Bổ sung: nếu tính cả thời gian phát một khung, 10·L/R ≥ RTT + L/R → L ≈ 43056 byte.)
+Q|b2a|1|5|TCP
+(Đề 1, 03/06/2015 – Bài 2a, 1 điểm) Hình bên là lưu đồ thiết lập kết nối TCP: bản tin 1 (máy trạm → máy chủ) có ACK=0, SYN=1, FIN=0, Seq=500. Hãy hoàn thiện các thông tin còn thiếu (ACK, SYN, FIN, Payload Length, Sequence No., Ack No.) cho các bản tin 2 và 3; biết bản tin 2 có Sequence No. = 1000.
+ans=Bản tin 2: ACK=1, SYN=1, FIN=0, Payload=0, Seq=1000, Ack=501. Bản tin 3: ACK=1, SYN=0, FIN=0, Payload=0, Seq=501, Ack=1001.|src=derived
+exp=Bắt tay 3 bước; cờ SYN tiêu thụ một số thứ tự nên Ack = Seq nhận được + 1.
+note=Bài làm viết tay trong ảnh cn-photo-t02 điền khác và không đúng quy tắc.
+fig=1:0.02,0.73,0.98,0.95
+@doc cn-photo-t02
+Q|b2b|1|5|TCP
+(Đề 1, 03/06/2015 – Bài 2b, 1 điểm) Hình dưới đây thể hiện một đoạn trong quá trình truyền các đoạn dữ liệu của TCP: bản tin 4 (trạm → chủ, Payload = 50 byte, Seq = 501, Ack = 1001), bản tin 5 (chủ → trạm), bản tin 6 (trạm → chủ, Payload = 100 byte), bản tin 7 (chủ → trạm). Hãy hoàn thiện nốt các thông tin còn thiếu trong bảng.
+ans=Bản tin 5: ACK=1, SYN=0, FIN=0, Payload=0, Seq=1001, Ack=551. Bản tin 6: ACK=1, Payload=100, Seq=551, Ack=1001. Bản tin 7: ACK=1, Payload=0, Seq=1001, Ack=651.|src=derived
+exp=Ack = Seq + độ dài dữ liệu của đoạn vừa nhận: 501+50 = 551; 551+100 = 651.
+note=Một số ô viết tay trong ảnh mờ và không đúng quy tắc.
+fig=1:0.05,0.2,0.98,0.56
+Q|b2c|1|5|TCP
+(Đề 1, 03/06/2015 – Bài 2c, 1 điểm) Hình dưới đây thể hiện quá trình giải phóng kết nối TCP: bản tin 8 (trạm → chủ) ACK=0, SYN=0, FIN=1, Seq=2000, Ack=3000; bản tin 9 và 10 (chủ → trạm); bản tin 11 (trạm → chủ). Hãy hoàn thiện các thông tin còn thiếu trong bảng.
+ans=Bản tin 9: ACK=1, FIN=0, Seq=3000, Ack=2001. Bản tin 10: ACK=1, FIN=1, Seq=3000, Ack=2001. Bản tin 11: ACK=1, FIN=0, Seq=2001, Ack=3001. (Payload đều bằng 0)|src=derived
+exp=Cờ FIN tiêu thụ một số thứ tự nên bên nhận báo nhận Seq + 1.
+fig=1:0.05,0.56,0.98,0.97
+@doc cn-photo-t03
+Q|01|1|1|Kiến trúc phân tầng
+HTTP thuộc lớp nào trong mô hình OSI?
+A) Transport layer
+B) Application layer
+C) Data link layer
+D) Network layer
+ans=B|src=student
+Q|02|1|5|Tổng quan tầng giao vận
+Giao thức và cổng nào ở lớp vận chuyển (transport layer) được sử dụng bởi ứng dụng duyệt web?
+A) TCP, port 80
+B) UDP, port 80
+C) TCP, port 21
+D) UDP, port 21
+ans=A|src=derived|sel=A,B
+exp=HTTP chạy trên TCP cổng 80; cổng 21 là FTP.
+Q|03|1|1|Hình trạng mạng
+Topology mạng nào yêu cầu một bộ tập trung (Hub)?
+A) Mesh
+B) Star
+C) Bus
+D) Ring
+ans=B|src=student
+Q|04|1|2|Tín hiệu và kênh truyền
+Trong ______ transmission, dung lượng kênh được chia sẻ bởi hai thiết bị trong toàn bộ thời gian truyền thông.
+A) simplex
+B) half-duplex
+C) full-duplex
+D) half-simplex
+ans=C|src=student
+Q|05|1|1|Giao thức
+Khái niệm ______ để chỉ hai tính chất: khi nào dữ liệu có thể được truyền đi và tốc độ mà nó có thể được truyền.
+A) Semantics
+B) Syntax
+C) Timing
+D) Không lựa chọn nào đúng
+ans=C|src=derived|sel=D
+exp=Ba yếu tố của giao thức: cú pháp (syntax), ngữ nghĩa (semantics), thời gian (timing: khi nào gửi và gửi nhanh thế nào).
+Q|06|1|1|Kiến trúc phân tầng
+Khi gói dữ liệu chuyển từ lớp dưới lên lớp trên, phần tiêu đề được ______.
+A) Thêm vào
+B) Loại bỏ
+C) Sắp xếp lại
+D) Thay đổi
+ans=B|src=student
+Q|07|1|1|Kiến trúc phân tầng
+Khi dữ liệu được truyền từ thiết bị A đến thiết bị B, phần header trong gói tin ở lớp 4 (theo mô hình TCP 5 lớp) của A được đọc bởi lớp ______ của B.
+A) Physical
+B) Transport
+C) Application
+D) Không lựa chọn nào đúng
+ans=B|src=student
+Q|08|1|5|UDP
+Giao thức ______ là giao thức từ tiến trình tới tiến trình (process-to-process protocol), nó chỉ gắn thêm địa chỉ cổng, checksum, và chiều dài gói vào dữ liệu từ lớp cao hơn gửi xuống.
+A) TCP
+B) UDP
+C) IP
+D) Không lựa chọn nào đúng
+ans=B|src=derived|sel=C
+Q|09|1|3|Điều khiển truy nhập đường truyền
+Trong phương pháp ______, sau khi trạm nhận thấy kênh truyền rỗi, trạm gửi frame ngay lập tức. Nếu kênh truyền bận, nó tiếp tục "cảm nhận" kênh cho đến khi nhận thấy kênh truyền rỗi.
+A) nonpersistent
+B) 1-persistent
+C) p-persistent
+D) none of the above
+ans=B|src=student
+Q|10|1|3|Điều khiển truy nhập đường truyền
+Trong phương pháp ______, máy trạm tiếp tục "lắng nghe" kênh truyền sau khi gửi khung để chắc chắn khung được truyền thành công và nếu xảy ra va chạm, khung đó được truyền lại.
+A) CSMA/CA
+B) CSMA/CD
+C) (a) hoặc (b)
+D) (a) và (b)
+ans=B|src=student
+Q|11|1|3|Mạng LAN: Ethernet, không dây, WAN
+Chiều dài frame tối thiểu của 10-Mbps Ethernet là ______ bytes.
+A) 32
+B) 80
+C) 128
+D) không lựa chọn nào đúng
+ans=D|src=student
+exp=Khung Ethernet tối thiểu 64 byte.
+Q|12|1|3|Mạng LAN: Ethernet, không dây, WAN
+Trong Ethernet, trường ______ được thêm vào ở lớp vật lý và không phải là một phần của frame.
+A) CRC
+B) preamble
+C) address
+D) không lựa chọn nào đúng
+ans=B|src=derived|sel=D
+exp=Preamble (7 byte + SFD) được thêm ở lớp vật lý để đồng bộ.
+Q|13|1|4|Địa chỉ IP
+Tìm tổng số địa chỉ trong một block nếu biết một địa chỉ trong block đó là 12.2.2.7/24.
+A) 32
+B) 64
+C) 256
+D) không lựa chọn nào đúng
+ans=C|src=student
+Q|14|1|4|Địa chỉ IP
+Đâu là địa chỉ cuối cùng trong block nếu biết một địa chỉ trong block đó là 12.2.2.6/30?
+A) 12.2.2.2
+B) 12.2.2.6
+C) 12.2.2.7
+D) không lựa chọn nào đúng
+ans=C|src=student
+exp=Khối /30 chứa 12.2.2.4 – 12.2.2.7.
+Q|15|1|4|Phân mảnh IP
+Một IPv4 datagram được chia thành 3 datagrams nhỏ hơn. Mệnh đề nào sau đây là đúng?
+A) Bit DM (Do Not Fragmentation) được thiết lập cho tất cả các datagram
+partial=1
+note=Các phương án còn lại nằm ở trang 4 của đề, không có trong bộ ảnh.
+@doc cn-photo-t04
+Q|b1a|1|3|Mạng LAN: Ethernet, không dây, WAN
+(Đề 2, 03/06/2015 – Bài 1a, 1 điểm) Hãy tính khả thông lớn nhất (max. throughput) của dịch vụ chuyển tiếp khung ở lớp liên kết dữ liệu sử dụng công nghệ Ethernet (10 Mbps)?
+ans=≈ 9,75 Mbps|src=derived
+exp=Khung lớn nhất mang 1500 byte dữ liệu; mỗi khung chiếm trên đường truyền 1518 + 8 (preamble/SFD) + 12 (khoảng cách liên khung) = 1538 byte. Khả thông = 10·1500/1538 ≈ 9,75 Mbps.
+note=Đề không ghi giả thiết về phần phụ trội; đáp án suy ra theo tham số chuẩn 802.3.
+Q|b1b|1|3|Điều khiển truy nhập đường truyền
+(Đề 2, 03/06/2015 – Bài 1b, 2 điểm) Trong một liên kết dữ liệu sử dụng kỹ thuật Ethernet (10 Mbps), băng thông vật lý của liên kết sẽ bị lãng phí do va chạm xảy ra khi nhiều hơn hai máy cùng gửi dữ liệu. Giả thiết hoạt động của thuật toán điều khiển truy nhập ở đây chia trục thời gian thành các khe rời rạc và giả thiết mạng có 10 máy trạm trên liên kết này. Hãy tính phần trăm băng thông lãng phí nếu xác suất một máy trạm sẽ phát dữ liệu vào liên kết là P (với xác suất P phân bố độc lập và đồng nhất)?
+ans=$1-(1-P)^{10}-10P(1-P)^9$|src=derived
+exp=Va chạm khi có từ 2 máy trở lên cùng phát trong một khe: 1 − P(không máy nào) − P(đúng 1 máy).
+@doc cn-photo-t05
+Q|b2|1|5|Kiểm soát tắc nghẽn TCP
+(Đề 2, 03/06/2015 – Bài 2, 3 điểm) Xem đồ thị thể hiện hoạt động của thuật toán điều khiển tắc nghẽn của giao thức TCP. Hãy trả lời các câu hỏi sau đây có kèm giải thích ngắn gọn.
+a) Xác định khoảng thời gian SS (Slow Start) của kết nối TCP 1?
+b) Xác định khoảng thời gian SS (Slow Start) của kết nối TCP 2?
+c) Xác định khoảng thời gian CA (Congestion Avoidance) của kết nối TCP 1?
+d) Hãy xác định việc mất gói ở kết nối TCP 2 được phát hiện bởi Triple Duplicate ACK hay Time out?
+e) Giá trị ngưỡng ssthresh khởi tạo là bao nhiêu?
+f) Cho biết phiên bản TCP trong kết nối TCP 1 là Tahoe hay Reno?
+ans=a) khoảng 0–250 ms; b) khoảng 0–500 ms và từ khoảng 1000 ms trở đi; c) khoảng 250–650 ms và từ 700 ms trở đi; d) Time out; e) 32 segment; f) Reno|src=derived
+exp=SS: cửa sổ tăng theo hàm mũ; CA: tăng tuyến tính. Cả hai đường chuyển sang tuyến tính ở 32 → ssthresh = 32. TCP 2 rơi về 1 → time-out. TCP 1 giảm từ 40 xuống 20 (một nửa) rồi tăng tuyến tính → fast recovery của Reno.
+note=Ảnh đen trắng khó phân biệt hai nét; quy ước TCP 1 là đường tăng nhanh và giảm một nửa (phù hợp với câu f), TCP 2 là đường rơi về 1.
+fig=1:0.03,0.06,0.98,0.4
+@doc cn-photo-t06
+Q|01|1|3|Đóng khung và tầng liên kết
+Dịch vụ nào được cung cấp bởi Link layer cho Internetwork layer?
+A) Next hop delivery
+B) Framing
+C) Error Control
+D) Flow Control
+ans=A|src=derived
+exp=Dịch vụ cung cấp cho tầng mạng là chuyển gói tới nút kế tiếp; đóng khung, kiểm soát lỗi/luồng là chức năng nội bộ của tầng liên kết.
+note=Độ tin cậy trung bình: đề ghi "có thể có nhiều lựa chọn đúng".
+Q|02|1|5|UDP
+Vì sao chức năng điều khiển luồng được thực hiện trong UDP?
+A) Giảm trễ
+B) Đảm bảo độ tin cậy
+C) Tránh tắc nghẽn
+D) Không sử dụng
+ans=D|src=student
+Q|03|1|1|Hình trạng mạng
+Topology nào hoạt động ở chế độ broadcasting?
+A) Mesh
+B) Star
+C) Bus
+D) Ring
+ans=C|src=derived|sel=C,D
+exp=Trong bus mọi trạm dùng chung một môi trường nên tín hiệu tới tất cả. Bài làm chọn thêm Ring.
+Q|04|1|2|Tín hiệu và kênh truyền
+Truyền hình quảng bá tương tự là một ví dụ của ______ transmission.
+A) simplex
+B) half-duplex
+C) full-duplex
+D) automatic
+ans=A|src=derived
+Q|05|1|1|Hình trạng mạng
+Khái niệm ______ chỉ sự sắp xếp vật lý của một mạng.
+A) Data flow
+B) Mode of operation
+C) Topology
+D) Không lựa chọn nào đúng
+ans=C|src=derived
+Q|06|1|1|Giao thức
+Khái niệm ______ là một tập hợp các quy tắc điều chỉnh việc trao đổi dữ liệu
+A) forum
+B) protocol
+C) standard
+D) không lựa chọn nào đúng
+ans=B|src=derived
+Q|07|1|1|Kiến trúc phân tầng
+Khi gói dữ liệu chuyển từ lớp trên xuống lớp dưới, phần tiêu đề được ______.
+A) Thêm vào
+B) Bớt đi
+C) Sắp xếp lại
+D) Thay đổi
+ans=A|src=derived
+Q|08|1|5|Tổng quan tầng giao vận
+Để chuyển một bản tin đến đúng một trình ứng dụng đang chạy trên một host, địa chỉ ______ phải được sử dụng.
+A) port
+B) IP
+C) physical
+D) không lựa chọn nào đúng
+ans=A|src=derived
+Q|09|1|1|Kiến trúc phân tầng
+Lớp ______ là lớp gần nhất với môi trường truyền dẫn.
+A) Physical
+B) Data link
+C) Network
+D) Transport
+ans=A|src=derived
+Q|10|1|5|Tổng quan tầng giao vận
+Lớp ______ chịu trách nhiệm vận chuyển một bản tin từ tiến trình này đến tiến trình khác.
+A) physical
+B) transport (host-to-host)
+C) network
+D) không lựa chọn nào đúng
+ans=B|src=derived
+Q|11|1|3|Điều khiển truy nhập đường truyền
+Trong phương pháp ______, một trạm có frame cần gửi sẽ "lắng nghe" đường truyền. Nếu đường truyền rỗi, nó truyền ngay lập tức. Nếu đường truyền bận, nó đợi một khoảng thời gian ngẫu nhiên và sau đó tiếp tục cảm nhận đường truyền.
+A) non-persistent
+B) 1-persistent
+C) p-persistent
+D) không lựa chọn nào đúng
+ans=A|src=derived
+Q|12|1|3|Điều khiển truy nhập đường truyền
+Phương pháp ______ yêu cầu mỗi trạm lắng nghe kênh truyền trước khi gửi.
+A) MA
+B) CSMA
+C) FDMA
+D) CDMA
+ans=B|src=derived
+Q|13|1|3|Mạng LAN: Ethernet, không dây, WAN
+Chiều dài frame tối đa của 10-Mbps Ethernet là ______ bytes.
+A) 1518
+B) 1500
+C) 1200
+D) không lựa chọn nào đúng
+ans=A|src=derived
+exp=1500 byte dữ liệu + 14 byte tiêu đề + 4 byte FCS.
+Q|14|1|3|Đóng khung và tầng liên kết
+Trong mạng Ethernet, mục đích của ______ là để cung cấp dịch vụ điều khiển luồng và kiểm soát lỗi cho các giao thức lớp trên có yêu cầu các dịch vụ đó.
+A) MAC
+B) LLC
+C) LLU
+D) không lựa chọn nào đúng
+ans=B|src=derived
+Q|15|1|4|Địa chỉ IP
+Tìm tổng số địa chỉ trong một block nếu biết một địa chỉ trong block đó là 12.2.2.7/30.
+A) 2
+B) 4
+C) 8
+D) không lựa chọn nào đúng
+ans=B|src=derived
+Q|16|1|4|Địa chỉ IP
+Đâu là địa chỉ cuối cùng trong block nếu biết một địa chỉ trong block đó là 12.2.2.127/28?
+A) 12.2.2.16
+B) 12.2.2.112
+C) 12.2.2.127
+D) không lựa chọn nào đúng
+ans=C|src=derived
+exp=Khối /28 chứa 12.2.2.112 – 12.2.2.127.
+Q|17|1|4|Phân mảnh IP
+Trong IPv4, nếu trường fragment offset có giá trị là 100, nghĩa là ______.
+A) Gói dữ liệu đã không bị chia đoạn
+B) Gói dữ liệu có kích thước 100B
+C) Byte đầu tiên của gói dữ liệu là byte thứ 100
+D) Byte đầu tiên của gói dữ liệu là byte thứ 800
+ans=D|src=derived
+exp=Offset tính theo đơn vị 8 byte: 100×8 = 800.
+@doc cn-photo-t07
+Q|18|1|4|Tổng quan tầng mạng
+Nhiệm vụ chuyển packet từ input queue sang output queue trong một router được thực hiện bởi ______.
+A) input and output ports
+B) routing processor
+C) switching fabrics
+D) không lựa chọn nào đúng
+ans=C|src=derived
+Q|19|1|4|Định tuyến
+Trong định tuyến ______, đường có chi phí nhỏ nhất giữa hai nút bất kỳ là đường có số chặng tối thiểu.
+A) path vector
+B) distance vector
+C) link state
+D) không lựa chọn nào đúng
+ans=B|src=derived
+Q|20|1|5|UDP
+Để sử dụng các dịch vụ của UDP, ta cần ______ địa chỉ socket.
+A) 4
+B) 2
+C) 3
+D) không lựa chọn nào đúng
+ans=B|src=derived
+exp=Một cặp địa chỉ socket: của client và của server.
+@doc cn-photo-r837
+Q|b1a|1|4|Địa chỉ IP
+(Bài 1a – trong bài 4 điểm) Cho đồ hình mạng như hình vẽ. Sử dụng địa chỉ 192.168.9.0/24 để chia mạng con. Cho biết số lượng mạng con cần chia, gán địa chỉ mạng, mặt nạ mạng, và dải địa chỉ có thể sử dụng cho mỗi mạng con.
+ans=Cần 6 mạng con, mượn 3 bit, mặt nạ 255.255.255.224 (/27). Các mạng: .0 (dùng được .1–.30), .32 (.33–.62), .64 (.65–.94), .96 (.97–.126), .128 (.129–.158), .160 (.161–.190); còn dư .192 (.193–.222), .224 (.225–.254).|src=student
+note=Lời giải chép từ hai bài làm viết tay (ảnh nhóm r837–r845 và mmt*), khớp nhau và đúng quy tắc.
+fig=1:0,0.38,1,0.94
+@doc cn-photo-r838
+Q|b1b|1|4|Địa chỉ IP
+(Bài 1b) Cho đồ hình như câu trước (192.168.9.0/24, /27). Gán địa chỉ IP cho mỗi giao diện và hoàn thành bảng sau (dòng 2 trong bảng là một ví dụ): Thiết bị, Giao diện, Địa chỉ IP, Địa chỉ Broadcast, Default Gateway.
+
+Ví dụ lời giải (theo ảnh cn-photo-mmt2, mmt3):
+
+| Thiết bị | Giao diện | Địa chỉ IP | Broadcast | Default Gateway |
+|---|---|---|---|---|
+| R1 | Fa0/0 | 192.168.9.1 | 192.168.9.31 | – |
+| R1 | S0/0/0 | 192.168.9.33 | 192.168.9.63 | – |
+| R1 | S0/0/1 | 192.168.9.65 | 192.168.9.95 | – |
+| R2 | S0/0/0 | 192.168.9.34 | 192.168.9.63 | – |
+| R2 | Fa0/0 | 192.168.9.97 | 192.168.9.127 | – |
+| R2 | Fa0/1 | 192.168.9.129 | 192.168.9.159 | – |
+| R3 | Fa0/1 | 192.168.9.130 | 192.168.9.159 | – |
+| R3 | Fa0/0 | 192.168.9.161 | 192.168.9.191 | – |
+| PC1 | – | 192.168.9.2 | 192.168.9.31 | 192.168.9.1 |
+| PC2 | – | 192.168.9.98 | 192.168.9.127 | 192.168.9.97 |
+| PC3 | – | 192.168.9.162 | 192.168.9.191 | 192.168.9.161 |
+ans=Xem bảng ở trên; R3 S0/0/1 = 192.168.9.66 (broadcast .95)|src=derived
+exp=Mỗi giao diện nhận một địa chỉ khác nhau trong mạng con của nó; PC dùng địa chỉ giao diện router cùng mạng làm default gateway.
+note=Bài làm mmt3 ghi R3 S0/0/1 = 192.168.9.65, trùng với R1 S0/0/1 nên đã sửa thành .66. Bài làm trong ảnh này (r838) điền địa chỉ mạng (…/27) thay cho địa chỉ giao diện nên không dùng.
+@doc cn-photo-r839
+Q|b2|1|4|Phân mảnh IP
+(Bài 2, 2 điểm) Giả sử router nhận được một gói tin IP có chứa 1200 byte dữ liệu và chuyển tiếp nó đến mạng có kích thước gói tối đa (MTU) là 400 byte. Giả sử IP header có kích thước 20 byte.
+a) Router cần phải tạo bao nhiêu mảnh (fragment) cho mỗi gói tin trên?
+b) Tính tổng chiều dài các gói tin được gửi đến mạng kế tiếp?
+c) Giá trị offset và more bit trong mỗi fragment gửi đi?
+d) Thực hiện ghép các mảnh ở các router trung gian có hiệu quả không? Giải thích?
+ans=a) 4 mảnh; b) 396×3 + 92 = 1280 byte; c) offset 0, 47, 94, 141; MF = 1, 1, 1, 0; d) Không hiệu quả|src=derived
+exp=Dữ liệu mỗi mảnh tối đa ⌊380/8⌋·8 = 376 byte → 376, 376, 376, 72. Tổng = 1200 + 4×20 = 1280 byte. Ghép ở router trung gian tốn thời gian, bộ nhớ, làm giảm hiệu năng; các mảnh có thể đi đường khác nhau; và nếu mạng sau có MTU nhỏ lại phải phân mảnh lần nữa → chỉ ghép ở đích.
+note=Hai bài làm trong ảnh đều có lỗi: r839/r840 chia đều 300 byte (offset lẻ 37,5) và đảo cờ MF; mmt1 chia đúng 376 byte nhưng cộng tổng thành 1260.
+@doc cn-photo-r841
+Q|01|1|3|Điều khiển truy nhập đường truyền
+Trong slotted ALOHA với N trạm hoạt động, xác suất không có trạm nào truyền dữ liệu trong một khe thời gian nào đó là:
+A) $(1-p)^N$
+B) $1-p$
+C) $(1-p)^{N-2}$
+D) $p^N$
+ans=A|src=student
+note=Số mũ in mờ trong ảnh ("(1-p)N"); phương án C có sửa tay, đọc theo phỏng đoán.
+Q|02|1|3|Đóng khung và tầng liên kết
+Ethernet với lớp con LLC cung cấp các dịch vụ nào sau đây cho lớp mạng?
+A) Reliable data transfer
+B) Flow control
+C) Error control
+D) All of the above
+ans=D|src=derived|sel=B
+exp=LLC (802.2) hỗ trợ cả dịch vụ hướng kết nối có báo nhận: kiểm soát luồng, kiểm soát lỗi, truyền tin cậy.
+note=Độ tin cậy trung bình; bài làm chọn B.
+Q|03|1|1|Truyền thông hướng liên kết
+Các giao thức nào sau đây phải thiết lập kết nối trước khi truyền dữ liệu
+A) Giao thức lớp liên kết dữ liệu
+B) Giao thức lớp mạng
+C) Giao thức tầng giao vận
+D) Giao thức định tuyến
+ans=C|src=student
+Q|04|1|1|Giao thức
+Khái niệm nào sau đây định nghĩa khuôn dạng và thứ tự các bản tin trao đổi giữa 2 thiết bị truyền thông?
+A) Frame
+B) Packet
+C) Protocol
+D) Header
+ans=C|src=student
+Q|08|1|3|Mạng LAN: Ethernet, không dây, WAN
+Đơn vị dữ liệu 802.11 (WLAN) bao gồm:
+A) Trường ACK.
+B) Trường sequence number
+C) 4 trường địa chỉ
+D) Tất cả các đáp án trên
+ans=D|src=student
+note=Khung 802.11 có 4 trường địa chỉ và trường sequence control; ACK là một loại khung điều khiển riêng nên phương án D cần đối chiếu bài giảng.
+Q|09|1|3|Mạng LAN: Ethernet, không dây, WAN
+Lớp vật lý 802.11 có thể sử dụng
+A) Trải phổ nhảy tần FHSS
+B) Trải phổ chuỗi trực tiếp DSSS
+C) Ghép kênh theo tần số trực giao OFDM
+D) Tất cả các đáp án trên
+ans=D|src=student
+Q|10|1|3|Điều khiển truy nhập đường truyền
+Kỹ thuật truy nhập nào được sử dụng trong 802.11 (WLAN)
+A) CSMA
+B) CSMA/CD
+C) CSMA/CA
+D) ALOHA
+ans=C|src=student
+Q|11|1|4|Định tuyến
+Phát biểu nào sau đây đúng:
+A) OSPF, RIP và BGP cùng hoạt động ở lớp 3
+B) OSPF và RIP cùng hoạt động ở lớp 3
+C) OSPF và BGP cùng hoạt động ở lớp ứng dụng
+D) Cả ba ý trên đều sai
+ans=A|src=student
+note=Tuỳ quan điểm: chức năng định tuyến thuộc lớp 3, nhưng thông điệp RIP chạy trên UDP và BGP chạy trên TCP. Cần đối chiếu bài giảng.
+@doc cn-photo-r842
+Q|05|1|1|Hình trạng mạng
+Ethernet 10baseT có thể dùng cho đồ hình mạng nào?
+A) Linear topology
+B) Star topology
+C) Ring topology
+D) Tất cả các đáp án trên
+ans=B|src=student
+Q|06|1|3|Điều khiển truy nhập đường truyền
+Trong CSMA/CD, sau lần xung đột thứ ba, xác suất một node chọn giá trị K=2 là:
+A) 0.25
+B) 0.33
+C) 0.125
+D) 0
+ans=C|src=student
+exp=Sau xung đột thứ 3, K chọn đều trong {0,…,7} → 1/8.
+Q|07|1|3|Điều khiển truy nhập đường truyền
+Trong giao thức CSMA/CD, khi một nút có nhu cầu truy nhập kênh truyền nhưng phát hiện kênh truyền đang bận, nó sẽ:
+A) đợi cho đến khi kênh truyền rỗi thì bắt đầu gửi gói
+B) back-off theo hàm mũ
+C) bắt đầu gửi gói
+D) không có đáp án nào trong các đáp án trên
+ans=A|src=student
+Q|12|1|3|Mạng LAN: Ethernet, không dây, WAN
+Khoảng cách liên khung dài nhất trong 802.11 là:
+A) SIFS
+B) DIFS
+C) PIFS
+D) None of the above
+ans=B|src=student
+exp=SIFS < PIFS < DIFS (chưa xét EIFS).
+Q|13|1|3|Mạng LAN: Ethernet, không dây, WAN
+WiFi là công nghệ mạng nào sau đây:
+A) Wireless LAN
+B) Wireless MAN
+C) Broadband Wireless
+D) 802.16
+ans=A|src=student
+Q|14|1|4|Địa chỉ IP
+Một mạng thuộc lớp B trên Internet có địa chỉ mặt nạ mạng là 255.255.240.0. Tính số lượng host có thể có trong mạng này?
+A) 4096
+B) 4094
+C) 65534
+D) (đáp án khác)
+ans=B|src=student
+exp=12 bit host → 2^12 − 2 = 4094.
+Q|15|1|4|Địa chỉ IP
+Tính địa chỉ kết hợp (CIDR) cho các địa chỉ IP sau: 128.56.24.0/24; 128.56.25.0/24; 128.56.26.0/24; 128.56.27.0/24.
+A) 128.56.24.0/24
+B) 128.56.0.0/24
+C) 128.56.24.0/22
+D) (đáp án khác)
+ans=C|src=student
+@doc cn-photo-r844
+=|cn-photo-r842:15|1|15
+Q|16|1|1|Kiến trúc phân tầng
+Trong mô hình Internet, các bộ định tuyến xử lý dữ liệu ở lớp nào?
+A) Lớp 2
+B) Lớp 3
+C) Lớp 1 đến 3
+D) (đáp án khác)
+ans=C|src=derived|sel=B
+exp=Router thực hiện chức năng của các lớp vật lý, liên kết và mạng khi chuyển tiếp gói.
+note=Độ tin cậy trung bình; bài làm chọn B (lớp 3 là lớp cao nhất router xử lý).
+Q|17|1|1|Kiến trúc phân tầng
+Trong mô hình Internet, các host xử lý những lớp nào?
+A) Lớp 4
+B) Lớp 5
+C) Lớp 1 đến 5
+D) (đáp án khác)
+ans=C|src=derived|sel=A
+exp=Hệ thống đầu cuối cài đặt đầy đủ cả 5 lớp.
+@doc cn-photo-r845
+Q|18|1|1|Kiến trúc phân tầng
+Trong mô hình OSI, lớp nào chịu trách nhiệm cung cấp dịch vụ truyền tin cậy từ node đến node?
+A) Lớp liên kết dữ liệu
+B) Lớp mạng
+C) Lớp giao vận
+D) (đáp án khác)
+ans=A|src=derived|sel=C
+exp="Node đến node" (hop-to-hop) là chức năng của lớp liên kết dữ liệu; lớp giao vận là đầu cuối đến đầu cuối.
+Q|19|1|4|Địa chỉ IP
+Đâu là số lượng mạng con và host có thể có cho địa chỉ IP 192.168.35.0 khi được chia mạng con với mặt nạ /28?
+A) 6 networks / 64 hosts;
+B) 14 networks / 32 hosts;
+C) 14 networks / 14 hosts;
+D) 30 networks / 64 hosts.
+ans=C|src=student
+exp=4 bit mạng con, 4 bit host: 2^4−2 = 14 host. Theo quy ước cũ (bỏ mạng con toàn 0 và toàn 1) có 14 mạng; theo quy ước hiện nay là 16 mạng.
+Q|20|1|3|Chuyển mạch LAN
+Thiết bị nào tạo ra nhiều vùng xung đột (collision domains) trong mạng Ethernet? (chọn 2)
+A) NIC
+B) Hub
+C) Switch
+D) Router
+E) Repeater.
+ans=C,D|src=student
+@doc cn-photo-r840
+=|cn-photo-r839:b2|1|Bài 2 (c, d)
+@doc cn-photo-r843
+=|cn-photo-r841:02|1|2
+=|cn-photo-r841:03|1|3
+=|cn-photo-r841:04|1|4
+=|cn-photo-r842:05|1|5
+=|cn-photo-r842:12|1|12
+=|cn-photo-r842:13|1|13
+@doc cn-photo-mmt
+=|cn-photo-r837:b1a|1|Bài 1a
+@doc cn-photo-mmt6
+=|cn-photo-r837:b1a|1|Bài 1a
+@doc cn-photo-mmt7
+=|cn-photo-r838:b1b|1|Bài 1b
+@doc cn-photo-mmt2
+=|cn-photo-r838:b1b|1|Bài 1b
+@doc cn-photo-mmt3
+=|cn-photo-r838:b1b|1|Bài 1b
+@doc cn-photo-mmt5
+=|cn-photo-r838:b1b|1|Bài 1b
+@doc cn-photo-mmt1
+=|cn-photo-r839:b2|1|Bài 2
+@doc cn-photo-mmt8
+=|cn-photo-r839:b2|1|Bài 2
+@doc cn-photo-mmt9
+=|cn-photo-r839:b2|1|Bài 2 (c, d)
+@doc cn-photo-mmt10
+=|cn-photo-r841:01|1|1–4, 8–11
+@doc cn-photo-mmt11
+=|cn-photo-r842:05|1|5–7, 12–15
+@doc cn-photo-mmt12
+=|cn-photo-r841:02|1|2–5, 10–13
+@doc cn-photo-mmt13
+=|cn-photo-r844:16|1|15–18
+@doc cn-photo-mmt14
+=|cn-photo-r845:18|1|18–20
+@doc cn-photo-s02
+Q|b1c1|1|4|Địa chỉ IP
+(Báo cáo thực hành – Bài 1, câu 1) Cho sơ đồ mạng như hình vẽ, sử dụng địa chỉ mạng 167.203.0.0 để gán cho các giao diện và thiết bị. Xác định: lớp của dải địa chỉ; mặt nạ mặc định; số lượng mạng con ở topology (không tính kết nối Internet); số bit cần mượn tối thiểu (không dùng VLSM); subnet mask của các mạng con; số mạng con tạo ra; số địa chỉ IP dùng được trong mỗi mạng con.
+ans=Lớp B; 255.255.0.0; 6 mạng con; 3 bit; 255.255.224.0; 8 mạng con; 8190 địa chỉ|src=student
+exp=2^3 = 8 ≥ 6; còn 13 bit host → 2^13 − 2 = 8190.
+note=Ảnh chụp ngang; hình là toàn bộ ảnh nguồn.
+fig=1:0,0,1,1
+@doc cn-photo-s09
+Q|b1c2|1|4|Địa chỉ IP
+(Báo cáo thực hành – Bài 1, câu 2) Lập bảng chia địa chỉ IP của 8 mạng con đầu tiên cho mạng 167.203.0.0 với mặt nạ 255.255.224.0 (địa chỉ mạng con, dải IP dùng được, địa chỉ quảng bá).
+ans=0: 167.203.0.0 (0.1–31.254, quảng bá 31.255); 1: 167.203.32.0 (32.1–63.254, 63.255); 2: 167.203.64.0 (64.1–95.254, 95.255); 3: 167.203.96.0 (96.1–127.254, 127.255); 4: 167.203.128.0 (128.1–159.254, 159.255); 5: 167.203.160.0 (160.1–191.254, 191.255); 6: 167.203.192.0 (192.1–223.254, 223.255); 7: 167.203.224.0 (224.1–255.254, 255.255)|src=student
+Q|b1c3|1|4|Địa chỉ IP
+(Báo cáo thực hành – Bài 1, câu 3) Hãy gán địa chỉ IP, default gateway và địa chỉ mạng con cho các thiết bị: PC1 (00:A5:17:EA:21:32), PC3 (00:A5:17:EC:18:44), Printer server 2, Mail server, Web server trong sơ đồ (xem hình ở câu 1).
+ans=PC1: 167.203.160.8, gw 167.203.160.1, mạng 167.203.160.0; PC3: 167.203.0.7, gw 167.203.0.1, mạng 167.203.0.0; Printer server 2: 167.203.32.128, gw 167.203.32.1, mạng 167.203.32.0; Mail server: 167.203.0.10, gw 167.203.0.1, mạng 167.203.0.0; Web server: 167.203.64.2, gw 167.203.64.1, mạng 167.203.64.0|src=student
+note=Đây là một phương án gán hợp lệ, không phải duy nhất.
+Q|b1c4|1|4|Định tuyến
+(Báo cáo thực hành – Bài 1, câu 4) Giả sử các router trong hình vẽ sử dụng giao thức định tuyến RIP để cập nhật bảng định tuyến và trên Router 1 sử dụng 1 default route để cho phép các gói tin đi ra mạng Internet qua cổng S0. Hãy viết những thông tin cơ bản của bảng định tuyến trên Router 2.
+
+| Mạng đích | Metric | Cổng ra / chặng kế tiếp (theo bài làm) |
+|---|---|---|
+| 167.203.0.0/19 | 0 | E0 – connected |
+| 167.203.32.0/19 | 0 | S1 – connected |
+| 0.0.0.0/0 | 1 | E0 – Router 1 |
+| 167.203.128.0/19 | 1 | E0 – Router 3 |
+| 167.203.160.0/19 | 2 | E0 – Router 3 |
+| 167.203.64.0/19 | 1 | S1 – Router 4 |
+| 167.203.96.0/19 | 1 | S1 – Router 4 |
+ans=Xem bảng ở trên|src=student
+note=Bài làm ghi địa chỉ chặng kế tiếp phía E0 là "167.2.0.1" và "167.2.0.3" — có vẻ viết nhầm của 167.203.0.1 và 167.203.0.3.
+@doc cn-photo-s08
+=|cn-photo-s09:b1c4|1|Bài 1, câu 3–4
+@doc cn-photo-s03
+Q|b1|1|4|Địa chỉ IP
+(Báo cáo thực hành – biến thể với mạng 170.5.0.0) Xác định các thông số chia mạng con và lập bảng 8 mạng con đầu tiên.
+ans=Lớp B; mặt nạ mặc định 255.255.0.0; 6 mạng con; mượn 3 bit; mặt nạ 255.255.224.0; 8 mạng con; 8190 địa chỉ/mạng. Các mạng: 170.5.0.0, .32.0, .64.0, .96.0, .128.0, .160.0, .192.0, .224.0; quảng bá lần lượt 170.5.31.255, .63.255, .95.255, .127.255, .159.255, .191.255, .223.255, .255.255|src=derived
+note=Bài làm ghi mặt nạ 255.255.240.0 — sai, vì mượn 3 bit cho 255.255.224.0 (bảng địa chỉ của họ cũng theo /19).
+@doc cn-photo-t12
+=|cn-photo-s03:b1|1|Bài 1
+@doc cn-photo-t10
+Q|ping|1|4|ICMP
+(Báo cáo thực hành) Giả sử PC3 thực hiện lệnh Ping tới địa chỉ của PC1, hãy điền thông tin còn thiếu trong gói tin được gửi từ PC3 (5 ô bỏ trống): MAC đích, MAC nguồn, IP nguồn, IP đích, kiểu bản tin ICMP (xem sơ đồ ở cn-photo-s02).
+ans=MAC đích: MAC của router chặng kế tiếp trong LAN của PC3 (Router 3, E0: 0A:11:17:B2:5E:77); MAC nguồn: 00:A5:17:EC:18:44 (PC3); IP nguồn: 167.203.0.7; IP đích: 167.203.160.8; ICMP: Echo Request (type 8)|src=derived
+exp=PC1 ở mạng khác nên khung được gửi tới router trong cùng LAN; IP nguồn/đích giữ nguyên đầu cuối. Gói PC3 gửi đi là yêu cầu (Request).
+note=Bài làm ghi MAC đích là 0A:11:17:B4:6E:12 (Router 5) và ICMP "Reply" — không đúng.
+fig=1:0,0,1,1
+@doc cn-photo-s01
+Q|sw|1|3|Chuyển mạch LAN
+(Báo cáo thực hành) Bảng chuyển mạch của switch (A ở cổng 1, C ở cổng 2, D ở cổng 3) thay đổi thế nào sau lần lượt: 1. D gửi cho C; 2. C gửi cho D; 3. A gửi cho C?
+ans=Sau 1: {D→3}; sau 2: {C→2, D→3}; sau 3: {A→1, C→2, D→3}|src=student
+exp=Switch học địa chỉ nguồn của mỗi khung nhận được.
+@doc cn-photo-s04
+Q|5.1|1|3|Mạng LAN: Ethernet, không dây, WAN
+(Báo cáo thực hành 5.1) Hãy phân tích header của frame Ethernet.
+ans=Preamble 8 byte (đồng bộ, đánh dấu bắt đầu khung); Destination 6 byte (địa chỉ MAC đích); Source 6 byte (địa chỉ MAC nguồn); Type 2 byte (giao thức lớp trên nhận dữ liệu); Data 46–1500 byte (PDU lớp trên, thường là gói IPv4); Frame Check Sequence 4 byte (kiểm tra lỗi khung)|src=student
+@doc cn-photo-t14
+Q|5.2|1|4|Tổng quan tầng mạng
+(Báo cáo thực hành 5.2) Nêu cấu trúc gói tin IP.
+ans=VERS (4 bit): phiên bản IP; HLEN (4 bit): độ dài tiêu đề theo đơn vị 32 bit; Type of service (8 bit); Total length (16 bit): độ dài toàn gói; Identification (16 bit): định danh các mảnh của cùng một datagram; Flags (3 bit): liên quan phân mảnh; Fragment offset (13 bit): vị trí mảnh theo đơn vị 64 bit; Time to live (8 bit): thời gian tồn tại; Protocol (8 bit): giao thức tầng trên; Header checksum (16 bit); Source address (32 bit); Destination address (32 bit); Options + Padding (đệm cho đủ bội 32 bit); Data (gói tối đa 65535 byte)|src=student
+@doc cn-photo-s05
+Q|5.3|1|5|TCP
+(Báo cáo thực hành 5.3) Nêu cấu trúc gói tin TCP.
+ans=Gồm header và dữ liệu. Header có 11 trường, 10 trường bắt buộc: Source port; Destination port; Sequence Number (nếu có SYN là số thứ tự khởi đầu, byte dữ liệu đầu tiên có số này cộng 1; nếu không là số thứ tự byte đầu tiên của đoạn); Acknowledgement Number (khi bật ACK: số thứ tự byte tiếp theo bên nhận chờ); Data offset (4 bit, độ dài header theo từ 32 bit, từ 5 đến 15 từ, tức 160–480 bit); Reserved (bằng 0); Flags; Window (số byte sẵn sàng nhận); Checksum (16 bit, cả header và dữ liệu); Urgent pointer (khi bật URG); Options (tuỳ chọn)|src=student
+@doc cn-photo-t13
+Q|5.4|1|6|HTTP và Web
+(Báo cáo thực hành 5.4) Trình bày giao thức HTTP.
+ans=HTTP (HyperText Transfer Protocol) thuộc họ TCP/IP, dùng phổ biến trên Internet. Các bước truyền tải một trang web: người dùng gõ địa chỉ; trình duyệt phân tích địa chỉ thành giao thức, tên máy chủ, tên tệp tin; phân giải tên máy chủ thành địa chỉ IP; mở kết nối tới web server theo IP; gửi lệnh GET yêu cầu tệp; web server gửi tệp HTML; trình duyệt đọc các thẻ HTML và hiển thị trang|src=student
+@doc cn-photo-s06
+Q|b4c1|1|4|Địa chỉ IP
+(Báo cáo thực hành – Bài 4, câu 1) Cho một mạng có địa chỉ mạng 172.203.1.0, cần thiết lập một mạng con trong đó số máy tính kết nối mạng khoảng 200 máy. Địa chỉ trên thuộc lớp địa chỉ IP nào? Tại sao? Hãy thiết kế và tìm subnet mask để chia địa chỉ IP trên thành 32 mạng con? Tại sao? Với cách đặt cấu hình như trên, có thể địa chỉ hóa tối đa bao nhiêu mạng con? Tại sao?
+ans=Lớp B vì byte đầu nằm trong khoảng 128–191; 32 mạng con cần 5 bit → 255.255.248.0; tối đa 2^8 = 256 mạng con, vì 200 máy cần 8 bit host nên còn 8 bit cho mạng con|src=student
+Q|b4c2|1|4|Địa chỉ IP
+(Báo cáo thực hành – Bài 4, câu 2) Cho một mạng có subnet thuộc miền địa chỉ IP lớp C. Nếu phần subnet ID trong trường địa chỉ của mạng này là 0110: tìm subnet mask; địa chỉ 213.34.23.129 có thể thuộc subnet trên không; có thể đánh địa chỉ bao nhiêu subnet và số máy tối đa trên mỗi subnet?
+ans=255.255.255.240 (mượn 4 bit); không, vì subnet 0110 có byte cuối từ 96 đến 111; 16 subnet, mỗi subnet tối đa 2^4 − 2 = 14 host|src=student
+@doc cn-photo-t15
+=|cn-photo-s06:b4c1|1|Bài 4
+@doc cn-photo-s07
+Q|b2|1|1|Thiết kế mạng
+(Báo cáo thực hành – Bài 2) Thiết kế 1 mạng Ethernet lõi có kết nối Internet (giống như mạng trường ĐHBK), sử dụng phần mềm mô phỏng Packet Tracer để kiểm thử, viết báo cáo mô tả công việc trên có sơ đồ thiết kế. Yêu cầu: thiết lập các địa chỉ IP theo địa chỉ mạng 192.168.1.0 cho tất cả các thiết bị; thực hiện kiểm tra độ thông suốt và xem thông tin của mạng, sử dụng một số lệnh như: ping, ipconfig.
+note=Bài làm là sơ đồ vẽ tay; xem hình.
+fig=1:0,0,1,1
+@doc cn-photo-t11
+=|cn-photo-s07:b2|1|Bài 2

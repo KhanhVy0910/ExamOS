@@ -1,0 +1,357 @@
+{
+ "doc": "is-quiz-04",
+ "source": "information-security/exercises/Quiz 4 - Mật mã khóa đối xứng _ Quiz 4 - Mật mã khóa đối xứng _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+ "questions": [
+  {
+   "id": "is-quiz-04:01",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa đối xứng",
+   "type": "short",
+   "stem": "Kết quả mã hóa bản tin \"SECURITY\" bằng mật mã dịch vòng với giá trị khóa k = 10 là gì?(Viết hoa toàn bộ)",
+   "options": [],
+   "answer": "COMEBSDI",
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-04",
+     "pages": [
+      1
+     ],
+     "no": 1,
+     "platform_id": "#35b113"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-04:02",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa đối xứng",
+   "type": "short",
+   "stem": "Nếu sử dụng mật mã dịch vòng mã hóa bản gốc là \"HELLO\" thành bản mật là \"BYFFI\" thì giá trị khóa đã sử dụng là bao nhiêu?",
+   "options": [],
+   "answer": "20",
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-04",
+     "pages": [
+      1
+     ],
+     "no": 2,
+     "platform_id": "#31e605"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-04:03",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa đối xứng",
+   "type": "short",
+   "stem": "Nếu sử dụng bản chữ cái tiếng Anh, số lượng giá trị khóa khả dụng của mã dịch vòng là bao nhiêu?",
+   "options": [],
+   "answer": "25",
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-04",
+     "pages": [
+      1
+     ],
+     "no": 3,
+     "platform_id": "#7e8972"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-04:04",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa đối xứng",
+   "type": "single",
+   "stem": "Mật mã dịch vòng(Shift cipher) là an toàn trước (những) dạng tấn công nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tấn công chỉ biết bản mật"
+    },
+    {
+     "key": "B",
+     "text": "Tấn công biết trước bản rõ"
+    },
+    {
+     "key": "C",
+     "text": "Tấn công chọn trước bản rõ"
+    },
+    {
+     "key": "D",
+     "text": "Tấn công chọn trước bản mật"
+    },
+    {
+     "key": "E",
+     "text": "Không an toàn trước tất cả các dạng tấn công"
+    }
+   ],
+   "answer": [
+    "E"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-04",
+     "pages": [
+      1,
+      2
+     ],
+     "no": 4,
+     "platform_id": "#d9f7ad"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-04:05",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa đối xứng",
+   "type": "short",
+   "stem": "Khi sử dụng mật mã one-time-pad, nếu chuỗi bit mã là c = 01010011 và khóa k = 00110001 thì kết quả giải mã là gì?",
+   "options": [],
+   "answer": "01100010",
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-04",
+     "pages": [
+      2
+     ],
+     "no": 5,
+     "platform_id": "#9d2e04"
+    }
+   ],
+   "source_feedback": "01100010"
+  },
+  {
+   "id": "is-quiz-04:06",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa đối xứng",
+   "type": "short",
+   "stem": "Khi sử dụng mật mã one-time-pad, nếu chuỗi bit bản rõ m = 11101000 và bản mã c = 01010011 thì khóa k bằng bao nhiêu?",
+   "options": [],
+   "answer": "10111011",
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-04",
+     "pages": [
+      2
+     ],
+     "no": 6,
+     "platform_id": "#3c4899"
+    }
+   ],
+   "source_feedback": "10111011"
+  },
+  {
+   "id": "is-quiz-04:07",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa đối xứng",
+   "type": "short",
+   "stem": "Hệ mật DES sử dụng khóa có kích thước bao nhiêu bit?(Câu trả lời chỉ chứa giá trị số)",
+   "options": [],
+   "answer": "56",
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-04",
+     "pages": [
+      2
+     ],
+     "no": 7,
+     "platform_id": "#034266"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-04:08",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa đối xứng",
+   "type": "short",
+   "stem": "Kích thước khối dữ liệu trong mật mã DES là bao nhiêu bít?(Chỉ viết đáp án là số)",
+   "options": [],
+   "answer": "64",
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-04",
+     "pages": [
+      2,
+      3
+     ],
+     "no": 8,
+     "platform_id": "#a8c894"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-04:09",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa đối xứng",
+   "type": "multiple",
+   "stem": "Nếu ký hiệu E(K) là phép mã hóa DES, D(K) là phép giải mã DES thì trình tự mã hóa theo 3DES có thể là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "E(K1) - E(K2) - D(K3)"
+    },
+    {
+     "key": "B",
+     "text": "E(K1) - E(K2) - D(K1)"
+    },
+    {
+     "key": "C",
+     "text": "E(K1) - D(K2) - E(K3)"
+    },
+    {
+     "key": "D",
+     "text": "E(K1) - D(K2) - E(K1)"
+    }
+   ],
+   "answer": [
+    "C",
+    "D"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-04",
+     "pages": [
+      3
+     ],
+     "no": 9,
+     "platform_id": "#06e701"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-04:10",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa đối xứng",
+   "type": "multiple",
+   "stem": "Mật mã AES sử dụng khóa có kích thước bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "64"
+    },
+    {
+     "key": "B",
+     "text": "128"
+    },
+    {
+     "key": "C",
+     "text": "192"
+    },
+    {
+     "key": "D",
+     "text": "256"
+    }
+   ],
+   "answer": [
+    "B",
+    "C",
+    "D"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-04",
+     "pages": [
+      3
+     ],
+     "no": 10,
+     "platform_id": "#4337df"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-04:11",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa đối xứng",
+   "type": "short",
+   "stem": "Kích thước khối dữ liệu của mật mã AES là bao nhiêu bit?(Chỉ viết đáp án số)",
+   "options": [],
+   "answer": "128",
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-04",
+     "pages": [
+      3
+     ],
+     "no": 11,
+     "platform_id": "#1d3600"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-04:12",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa đối xứng",
+   "type": "single",
+   "stem": "(Những) Phương pháp mật mã nào sau đây còn an toàn để sử dụng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "DES"
+    },
+    {
+     "key": "B",
+     "text": "2DES"
+    },
+    {
+     "key": "C",
+     "text": "3DES"
+    },
+    {
+     "key": "D",
+     "text": "AES"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-04",
+     "pages": [
+      4
+     ],
+     "no": 12,
+     "platform_id": "#ddedd5"
+    }
+   ]
+  }
+ ]
+}

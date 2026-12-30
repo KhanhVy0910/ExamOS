@@ -1,0 +1,124 @@
+{
+ "doc": "ce-bt02b",
+ "source": "communication-engineering/exercises/(bổ sung) BT_KTTT_20261_02.pdf",
+ "questions": [
+  {
+   "id": "ce-bt02b:1",
+   "subject": "communication-engineering",
+   "chapter": 5,
+   "topic": "Xác suất hậu nghiệm",
+   "type": "short",
+   "stem": "Xét kênh nhị phân với các xác suất tiên nghiệm $P(0)=0,3$, $P(1)=0,7$: $P_{01}=P(\\text{thu }1\\mid\\text{phát }0)=0,01$; $P_{00}=1-P_{01}=0,99$; $P_{10}=P(\\text{thu }0\\mid\\text{phát }1)=0,1$; $P_{11}=1-P_{10}=0,9$.\n1) Xác suất bộ thu nhận được bit 1 là bao nhiêu?\n2) Biết đã thu được bit 1, tính xác suất bit phát là 1 và xác suất bit phát là 0.\n3) Khi thu được bit 1, ta nên quyết định bit phát là gì? Quyết định đó theo tiêu chuẩn nào ở Chương 5?",
+   "options": [],
+   "answer": "1) 0,633; 2) ≈ 0,9953 và ≈ 0,0047; 3) bit 1, tiêu chuẩn MAP",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt02b",
+     "pages": [
+      3
+     ],
+     "no": "1"
+    }
+   ],
+   "explanation": "$P(\\text{thu }1)=0{,}3\\cdot0{,}01+0{,}7\\cdot0{,}9=0{,}633$. Bayes: $\\frac{0{,}63}{0{,}633}=0{,}9953$; $\\frac{0{,}003}{0{,}633}=0{,}0047$. Chọn bit có xác suất hậu nghiệm lớn nhất là MAP; ML ($0{,}9>0{,}01$) ở đây cho cùng kết quả. Bài giảng: ce-lec tr. 93–97."
+  },
+  {
+   "id": "ce-bt02b:2",
+   "subject": "communication-engineering",
+   "chapter": 5,
+   "topic": "Tổng hai biến Gauss",
+   "type": "short",
+   "stem": "Cho hai biến ngẫu nhiên Gauss độc lập $X_1\\sim\\mathcal N(0,9)$ và $X_2\\sim\\mathcal N(4,81)$. Đặt $X=X_1+X_2$.\n1) Tính kỳ vọng $E\\{X\\}$.\n2) Tính phương sai $\\sigma_X^2$ và moment bậc hai $E\\{X^2\\}$.\n3) $X$ có phân phối gì? Tính $\\Pr(X>10)$ (dùng hàm Q).\nGợi ý: $E\\{X^2\\}=\\sigma_X^2+(E\\{X\\})^2$; $\\Pr(X>x)=Q\\left(\\frac{x-\\mu}\\sigma\\right)$.",
+   "options": [],
+   "answer": "1) 4; 2) 90 và 106; 3) $\\mathcal N(4,90)$, Q(0,632) ≈ 0,264",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt02b",
+     "pages": [
+      4
+     ],
+     "no": "2"
+    },
+    {
+     "doc": "ce-lec",
+     "pages": [
+      100
+     ],
+     "no": "BT5.3"
+    }
+   ],
+   "explanation": "$\\sigma^2=9+81=90$; $E\\{X^2\\}=90+16=106$; $\\frac{10-4}{\\sqrt{90}}=0{,}632$."
+  },
+  {
+   "id": "ce-bt02b:3",
+   "subject": "communication-engineering",
+   "chapter": 7,
+   "topic": "Xác suất lỗi bit BPSK",
+   "type": "short",
+   "stem": "Hệ BPSK truyền qua kênh AWGN với $E_b/N_0=7$ [dB]. Xác suất lỗi bit của BPSK là $P_b=Q\\left(\\sqrt{\\frac{2E_b}{N_0}}\\right)$, $Q(x)=\\frac1{\\sqrt{2\\pi}}\\int_x^\\infty e^{-t^2/2}dt$.\n1) Tính xác suất lỗi bit $P_b$.\n2) Truyền 1000 bit (các bit lỗi độc lập). Tính xác suất có ít nhất một bit lỗi.\n3) Tính xác suất có đúng hai bit lỗi trong 1000 bit.\nGợi ý: số bit lỗi trong $n$ bit có phân phối nhị thức: $\\Pr(k)=\\binom nkP_b^k(1-P_b)^{n-k}$.",
+   "options": [],
+   "answer": "1) ≈ $7{,}73\\cdot10^{-4}$; 2) ≈ 0,538; 3) ≈ 0,138",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt02b",
+     "pages": [
+      5
+     ],
+     "no": "3"
+    }
+   ],
+   "explanation": "$E_b/N_0=5{,}01$; $P_b=Q(3{,}166)$. $1-(1-P_b)^{1000}=0{,}538$. $\\binom{1000}2P_b^2(1-P_b)^{998}=0{,}138$."
+  },
+  {
+   "id": "ce-bt02b:4",
+   "subject": "communication-engineering",
+   "chapter": 5,
+   "topic": "Định lý giới hạn trung tâm",
+   "type": "short",
+   "stem": "Nhiễu tại đầu vào bộ thu là tổng của 100 nguồn nhiễu độc lập, mỗi nguồn phân phối đều trên $[-0,1;0,1]$ [V].\n1) Tính kỳ vọng và phương sai của tổng nhiễu.\n2) Xấp xỉ phân phối của tổng nhiễu bằng một phân phối Gauss (nêu định lý được dùng).\n3) Tính xác suất tổng nhiễu vượt quá 1 [V].\nGợi ý: biến phân phối đều trên $[a,b]$ có phương sai $(b-a)^2/12$.",
+   "options": [],
+   "answer": "1) 0 và 1/3 V²; 2) $\\mathcal N(0,1/3)$; 3) Q(1,732) ≈ 0,042",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt02b",
+     "pages": [
+      6
+     ],
+     "no": "4"
+    }
+   ],
+   "explanation": "Mỗi nguồn có phương sai $0{,}2^2/12=1/300$, tổng 100 nguồn được $1/3$. Định lý giới hạn trung tâm cho phân phối xấp xỉ Gauss. $\\sigma=0{,}577$ V nên $\\Pr(N>1)=Q(1/0{,}577)$. Nếu xét độ lớn $|N|>1$ thì gấp đôi, ≈ 0,083."
+  },
+  {
+   "id": "ce-bt02b:5",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Quá trình ergodic",
+   "type": "short",
+   "stem": "Cho quá trình ngẫu nhiên $X(t)=A\\cos(2\\pi f_ct+\\Theta)$, với $A$ là hằng số và $\\Theta$ phân phối đều trên $[0,2\\pi]$.\n1) Tính trung bình tập hợp (ensemble average) $E\\{X(t)\\}$.\n2) Tính trung bình theo thời gian $\\overline{x(t)}$ của một mẫu $x_n(t)=A\\cos(2\\pi f_ct+\\theta_n)$.\n3) Quá trình này có ergodic không? Giải thích vì sao tính chất này quan trọng trong thực tế.",
+   "options": [],
+   "answer": "1) 0; 2) 0; 3) có, ergodic về giá trị trung bình",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt02b",
+     "pages": [
+      7
+     ],
+     "no": "5"
+    }
+   ],
+   "explanation": "1) $\\frac A{2\\pi}\\int_0^{2\\pi}\\cos(2\\pi f_ct+\\theta)d\\theta=0$. 2) Trung bình của cosin qua nhiều chu kỳ bằng 0. 3) Hai trung bình bằng nhau; hàm tự tương quan theo hai cách cũng bằng $\\frac{A^2}2\\cos2\\pi f_c\\tau$. Nhờ ergodic, chỉ cần đo một mẫu đủ dài là ước lượng được thống kê của cả quá trình. Bài giảng: ce-lec tr. 70–71."
+  }
+ ],
+ "shared_question_refs": []
+}

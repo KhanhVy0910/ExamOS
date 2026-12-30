@@ -1,0 +1,489 @@
+@q cn-bank-a-fixed:001
+ref=cn-lec-ch01:13
+why=BER là tỉ lệ bit bị lỗi khi truyền; BER càng thấp thì đường truyền càng đáng tin.
+A=Tốc độ truyền tối đa là băng thông.
+B=Thông lượng là tốc độ truyền thực tế qua một điểm.
+D=Suy hao là mức giảm tín hiệu.
+E=Độ trễ là thời gian, không phải tỉ lệ lỗi.
+@q cn-bank-a-fixed:002
+ref=cn-lec-ch01:83
+why=RTT là thời gian từ lúc gửi tới lúc nhận được trả lời, tức trễ hai chiều.
+A=Trễ hàng đợi chỉ là một thành phần.
+B=Thời gian chọn đường chỉ là một thành phần.
+C=Trễ lan truyền chỉ là một thành phần, và chỉ tính một chiều.
+@q cn-bank-a-fixed:003
+ref=cn-lec-ch01:79;cn-lec-ch01:66
+why=Mỗi nút nhận đủ file rồi mới chuyển tiếp: 80 Mb/4 + 80 Mb/1 + 80 Mb/2 = 20 + 80 + 40 = 140 s.
+A=80 s chỉ là thời gian trên liên kết 1 Mbps (đúng nếu file được chia nhỏ và truyền gối nhau).
+B=20 s chỉ là thời gian trên liên kết 4 Mbps.
+C=40 s chỉ là thời gian trên liên kết 2 Mbps.
+E=11,4 s là 80 chia cho tổng băng thông 7 Mbps; các liên kết nối tiếp nên không cộng băng thông.
+@q cn-bank-a-fixed:004
+ref=cn-lec-ch05:12;cn-lec-ch01:98
+why=Best-effort: gửi một lần với khả năng tốt nhất, không đảm bảo thành công.
+B=Thiết lập liên kết là đặc điểm của truyền hướng liên kết.
+C=Báo nhận là cơ chế của truyền tin cậy.
+@q cn-bank-a-fixed:005
+ref=cn-lec-ch01:84
+why=Gói càng lớn càng dễ chứa bit lỗi và mỗi lần lỗi phải truyền lại nhiều dữ liệu.
+A=Đụng độ do nhiều nút cùng truyền.
+B=BER là đặc trưng của đường truyền, không phụ thuộc kích thước gói.
+D=Gói nhỏ làm tỉ lệ tiêu đề tăng, không tăng tốc độ.
+@q cn-bank-a-fixed:006
+ref=cn-lec-ch01:84
+why=Giới hạn kích thước gói làm giảm khả năng một gói có bit lỗi và phải truyền lại.
+B=Trễ hàng đợi do tải của mạng.
+C=MTU nhỏ làm giảm hiệu suất vì tỉ lệ tiêu đề lớn hơn.
+D=Tắc nghẽn do lưu lượng quá lớn, không do kích thước một gói.
+@q cn-bank-a-fixed:007
+ref=cn-lec-ch01:13;cn-lec-ch01:75
+why=Hai thông số này đo phần dữ liệu bị hỏng hoặc bị mất.
+A=Băng thông đo tốc độ tối đa.
+B=Độ trễ đo thời gian.
+C=Suy hao đo mức giảm tín hiệu, chỉ là nguyên nhân có thể gây lỗi.
+@q cn-bank-a-fixed:008
+ref=cn-lec-ch01:14;cn-lec-ch01:96
+why=Phát biểu này sai: các giao thức trong chồng giao thức phối hợp, giao thức tầng trên dùng dịch vụ của giao thức tầng dưới.
+A=Phát biểu đúng: giao thức quy định khuôn dạng.
+B=Phát biểu đúng: giao thức quy định cách xử lý.
+C=Phát biểu đúng: giao thức quy định thứ tự.
+@q cn-bank-a-fixed:009
+ref=cn-lec-ch01:89-90;cn-lec-ch01:103-105
+why=Tầng trên dùng dịch vụ qua SAP; router chỉ cần tới tầng mạng, switch chỉ tới tầng liên kết dữ liệu.
+A=Thứ tự tầng cố định.
+B=Tầng trên không quan tâm cách tầng dưới thực hiện.
+E=Giao thức tầng trên phải dùng dịch vụ của giao thức tầng dưới.
+@q cn-bank-a-fixed:010
+ref=cn-lec-ch01:91-97
+why=Hai bên phải nói cùng giao thức ở mỗi tầng; bên gửi thêm tiêu đề lần lượt từ trên xuống.
+C=Mỗi tầng có giao thức riêng.
+D=Mỗi tầng dùng dịch vụ của tầng dưới.
+@q cn-bank-a-fixed:011
+ref=cn-lec-ch01:92-97
+why=PDU (Protocol Data Unit) là đơn vị dữ liệu của mỗi tầng: segment, packet, frame.
+A=PDU là dữ liệu, không phải giao thức.
+B=PDU không phải một tầng.
+D=Điểm truy cập dịch vụ là SAP.
+@q cn-bank-a-fixed:012
+ref=cn-lec-ch01:92-95
+why=Tầng dưới coi toàn bộ gói của tầng trên là dữ liệu và thêm tiêu đề của mình.
+A=Tầng dưới không đụng tới tiêu đề của tầng trên.
+B=Bỏ tiêu đề là việc của bên nhận.
+D=Tiêu đề cũ được giữ nguyên bên trong.
+@q cn-bank-a-fixed:013
+ref=cn-lec-ch01:92-95
+why=Mỗi tầng thêm tiêu đề mới vào gói nhận từ tầng trên.
+B=Tiêu đề cũ không bị thay.
+C=Đóng gói không nén dữ liệu.
+D=Tầng nào cũng thêm tiêu đề.
+@q cn-bank-a-fixed:014
+ref=cn-lec-ch01:90;cn-lec-ch01:132
+why=Trong suốt nghĩa là tầng trên không cần biết tầng dưới làm thế nào.
+B=Đúng nhưng không phải ý nghĩa của tính trong suốt.
+C=Đây là việc đóng gói.
+D=Đây là sự phân chia chức năng.
+E=Đây là yêu cầu để hai bên hiểu nhau.
+@q cn-bank-a-fixed:015
+ref=cn-lec-ch01:101-107;cn-lec-ch03:4-7
+why=Tầng liên kết dữ liệu điều khiển truyền khung tin giữa hai nút trên một liên kết vật lý.
+A=Tầng vật lý chỉ truyền tín hiệu của dòng bit.
+C=Tầng mạng truyền dữ liệu qua nhiều mạng.
+D=Tầng giao vận truyền giữa hai tiến trình.
+@q cn-bank-a-fixed:016
+ref=cn-lec-ch05:5;cn-lec-ch01:103-105
+why=Router và switch không cài đặt tầng giao vận và tầng ứng dụng.
+C=Router cũng có tầng mạng.
+D=Switch và router cũng có tầng này.
+E=Mọi thiết bị đều có tầng vật lý.
+@q cn-bank-a-fixed:017
+ref=cn-lec-ch01:101
+why=TCP/IP gộp ba tầng trên của OSI (ứng dụng, trình diễn, phiên) thành một tầng ứng dụng.
+A=Thiếu tầng trình diễn.
+B=Thiếu tầng phiên.
+D=Tầng giao vận và tầng mạng là hai tầng riêng trong TCP/IP.
+E=Tầng giao vận và tầng mạng là hai tầng riêng trong TCP/IP.
+@q cn-bank-a-fixed:018
+ref=cn-lec-ch05:5
+why=Tầng giao vận chỉ cài trên hệ thống cuối, không cài trên router hay switch.
+B=Router có tầng mạng.
+C=Switch có tầng liên kết dữ liệu.
+D=Mọi thiết bị đều có tầng vật lý.
+@q cn-bank-a-fixed:019
+ans=C
+ref=cn-lec-ch01:54;cn-lec-ch01:58
+why=Phát biểu C sai: kênh đã thiết lập sẵn nên trễ khi chuyển mạch rất thấp, nhanh hơn chuyển mạch gói. Nguồn đánh dấu cả A, nhưng A là phát biểu đúng.
+A=Phát biểu đúng: phải thiết lập kênh trước khi truyền nên là hướng kết nối.
+B=Phát biểu đúng: tài nguyên dùng chung cho mọi kết nối.
+D=Phát biểu đúng: router có thể xếp ưu tiên trong hàng đợi.
+E=Phát biểu đúng: tài nguyên dành riêng và không đổi.
+@q cn-bank-a-fixed:020
+ref=cn-lec-ch01:54;cn-lec-ch01:58
+why=Tài nguyên dành riêng cho kênh từ lúc thiết lập, và được trả lại khi một bên ngắt.
+A=Tài nguyên cấp theo yêu cầu của mỗi kết nối.
+B=Chuyển mạch kênh là hướng kết nối; giao thức tầng trên không bị ràng buộc bởi điều này.
+D=Không có kênh dự phòng.
+@q cn-bank-a-fixed:021
+ref=cn-lec-ch01:65-68
+why=Nhiều kết nối dùng chung đường truyền nên ít lãng phí, và gửi được ngay không cần thiết lập kênh.
+A=Gói phải chờ ở hàng đợi nên thường chậm hơn.
+C=Chuyển mạch gói vẫn bị tắc nghẽn khi tải lớn.
+D=Đảm bảo chất lượng dịch vụ là ưu điểm của chuyển mạch kênh.
+@q cn-bank-a-fixed:022
+ref=cn-lec-ch01:65;cn-lec-ch01:69-74;cn-lec-ch01:81
+why=B sai vì tải lớn làm trễ hàng đợi tăng. D sai vì mỗi gói được xử lý độc lập, có thể đi đường khác nhau.
+A=Phát biểu đúng: tài nguyên dùng chung.
+C=Phát biểu đúng: tốc độ truyền là băng thông của liên kết.
+E=Phát biểu đúng: có thể xếp ưu tiên trong hàng đợi.
+@q cn-bank-a-fixed:023
+ref=cn-lec-ch05:67;cn-lec-ch01:81
+why=Khi tắc nghẽn, thông lượng giảm và độ trễ tăng vọt.
+C=Thông lượng tăng theo tải là khi mạng chưa tắc nghẽn.
+D=Băng thông là đặc tính của đường truyền, không đổi theo tải.
+@q cn-bank-a-fixed:024
+ref=cn-lec-ch01:106-107
+why=TCP thuộc tầng giao vận, ICMP thuộc tầng mạng; các giao thức còn lại thuộc tầng ứng dụng.
+A=HTTP thuộc tầng ứng dụng.
+B=FTP thuộc tầng ứng dụng.
+C=SMTP thuộc tầng ứng dụng.
+@q cn-bank-a-fixed:025
+ref=cn-lec-ch06:69;cn-lec-ch06:74;cn-lec-ch05:7
+why=FTP dùng TCP cổng 20, 21; POP dùng TCP cổng 110.
+A=DNS thường dùng UDP cổng 53 (vẫn có thể dùng TCP trong một số trường hợp).
+B=DHCP dùng UDP.
+E=IP nằm dưới tầng giao vận.
+F=OSPF đóng gói trực tiếp trong IP.
+@q cn-bank-a-fixed:026
+ref=cn-lec-ch01:108-119;cn-lec-ch06:38-39
+why=Đóng gói từ trên xuống: HTTP, TCP, IP, Ethernet.
+A=Dịch vụ Web dùng HTTP; FTP cũng không dùng UDP.
+B=HTTP (1.x, 2) chạy trên TCP.
+D=Ngược thứ tự, đây là thứ tự mở gói ở bên nhận.
+E=Ngược thứ tự và sai giao thức.
+@q cn-bank-a-fixed:027
+ref=cn-lec-ch01:109-119;cn-lec-ch06:27
+why=DNS chạy trên UDP, rồi IP, rồi Ethernet.
+A=IP phải được đóng gói trước Ethernet.
+B=Ngược thứ tự.
+C=SMTP chạy trên TCP.
+@q cn-bank-a-fixed:028
+ref=cn-lec-ch06:67-70
+why=Trình duyệt dùng HTTP tới máy chủ web mail, máy chủ dùng DNS tìm máy chủ thư của yahoo.com và dùng SMTP để chuyển thư.
+B=POP dùng để lấy thư về, không dùng khi gửi.
+C=IMAP dùng để đọc thư trên máy chủ, không dùng khi gửi.
+F=TCP thuộc tầng giao vận.
+@q cn-bank-a-fixed:029
+ref=cn-lec-ch06:67-70
+why=Cần HTTP (trình duyệt), DNS (tìm máy chủ thư đích) và SMTP (chuyển thư). Đề ghi "chọn 2" nhưng đây là bản chép lại của câu trước, vẫn có 3 đáp án.
+B=POP dùng để lấy thư về, không dùng khi gửi.
+C=IMAP dùng để đọc thư trên máy chủ, không dùng khi gửi.
+F=TCP thuộc tầng giao vận.
+@q cn-bank-a-fixed:030
+ref=cn-lec-ch06:23-26;cn-lec-ch06:32-33
+why=Phát biểu D sai: trong phân giải tương tác, máy chủ thường chỉ trả về địa chỉ của máy chủ cần hỏi tiếp.
+A=Phát biểu đúng: không gian tên miền hình cây.
+B=Được coi là đúng theo khóa: máy chủ gốc chỉ tới máy chủ của tên miền cấp 1 trước. Nói chặt chẽ thì truy vấn bắt đầu từ gốc.
+C=Được coi là đúng theo khóa: chuỗi truy vấn đi qua máy chủ gốc. Thực tế có thể bỏ qua nếu đã có trong bộ đệm.
+@q cn-bank-a-fixed:031
+ref=cn-lec-ch06:23-26;cn-lec-ch06:32-33
+why=Một máy chủ có thể phục vụ nhiều tên miền trên cùng địa chỉ IP; việc tìm đi từ gốc xuống nhánh.
+A=Một tên miền có thể có nhiều địa chỉ IP.
+C=Máy chủ gốc chỉ quản lý vùng gốc và phân quyền cho cấp dưới.
+E=Hai cơ chế dùng ở hai loại máy chủ khác nhau, không phải vì độ tin cậy.
+@q cn-bank-a-fixed:032
+ref=cn-lec-ch06:69
+why=POP lấy toàn bộ email về máy.
+A=HTTP không phải giao thức nhận thư chuyên dụng.
+B=SMTP dùng để gửi thư.
+D=IMAP để thư trên máy chủ, có thể tải riêng tiêu đề trước.
+@q cn-bank-a-fixed:033
+ref=cn-lec-ch04:11-20;cn-lec-ch06:21-24
+why=Sang mạng mới phải có địa chỉ IP mới, và bản ghi DNS phải trỏ về địa chỉ đó.
+B=Router của mạng mới đã có đường tới mạng của nó.
+D=DHCP cấp địa chỉ cho máy trạm, không liên quan ánh xạ tên miền.
+@q cn-bank-a-fixed:034
+ref=cn-lec-ch06:41
+why=GET và POST đều yêu cầu máy chủ trả về nội dung tài nguyên.
+C=PUT dùng để đưa tài nguyên lên máy chủ.
+D=HEAD chỉ yêu cầu phần tiêu đề, không lấy nội dung.
+@q cn-bank-a-fixed:035
+ref=cn-lec-ch06:46-47
+why=1 yêu cầu cho file HTML và 20 yêu cầu cho 20 ảnh.
+A=Mỗi đối tượng cần một yêu cầu riêng.
+B=Mỗi đối tượng cần một yêu cầu riêng.
+C=Quên yêu cầu cho file HTML.
+@q cn-bank-a-fixed:036
+ref=cn-lec-ch06:45-47
+why=HTTP/1.1 giữ kết nối nên mỗi máy chủ chỉ cần một kết nối: 2 máy chủ, 2 kết nối.
+A=10 kết nối cho ảnh là cách của HTTP/1.0, và còn thiếu file HTML.
+B=11 kết nối là của HTTP/1.0.
+C=Hai máy chủ khác nhau không thể dùng chung một kết nối TCP.
+E=Đề cho đủ dữ kiện để xác định.
+@q cn-bank-a-fixed:037
+ref=cn-lec-ch06:46-47
+why=1 file HTML và 4 ảnh: 5 yêu cầu, 5 trả lời.
+A=Mỗi ảnh cần một cặp yêu cầu/trả lời riêng.
+B=Mỗi trả lời ứng với một yêu cầu.
+D=Mỗi yêu cầu có một trả lời.
+E=Đề cho đủ dữ kiện để xác định.
+@q cn-bank-a-fixed:038
+ref=cn-lec-ch06:74
+why=Cổng 21 cho kết nối điều khiển, cổng 20 cho kết nối dữ liệu.
+C=22 là cổng của SSH.
+D=25 là cổng của SMTP.
+E=53 là cổng của DNS.
+@q cn-bank-a-fixed:039
+ref=cn-lec-ch06:74
+why=FTP tách riêng kết nối điều khiển (cổng 21) và kết nối dữ liệu (cổng 20).
+A=Không có kết nối dự phòng.
+B=Chỉ một kết nối mang dữ liệu file.
+C=Cùng một kết nối dữ liệu dùng cho cả hai chiều.
+@q cn-bank-a-fixed:040
+ref=cn-lec-ch05:9-10;cn-lec-ch01:126
+why=Tầng giao vận dùng số hiệu cổng đích để đưa dữ liệu tới đúng tiến trình.
+A=Cổng nguồn cho biết tiến trình đã gửi.
+C=Địa chỉ IP đích chỉ xác định máy.
+D=Giao thức giao vận chưa cho biết tiến trình nào.
+@q cn-bank-a-fixed:041
+ref=cn-lec-ch05:9-14
+why=Cùng gửi tới một tiến trình nên cùng cổng đích; UDP không kiểm soát luồng hay tắc nghẽn nên gửi nhanh nhất có thể.
+A=Mỗi tiến trình có socket riêng.
+B=Với UDP, tiến trình trên B dùng một socket để nhận từ nhiều nguồn.
+D=Hai tiến trình trên A có hai cổng khác nhau.
+@q cn-bank-a-fixed:042
+ref=cn-lec-ch05:6-7;cn-lec-ch05:12
+why=Hai ứng dụng này cần nhanh, mất vài gói cũng không sao.
+A=Dữ liệu quan trắc cần đủ và đúng.
+B=Lệnh điều khiển không được mất.
+E=Sao lưu phải chính xác tuyệt đối.
+@q cn-bank-a-fixed:043
+ref=cn-lec-ch05:12-14
+why=UDP ở tầng giao vận, truyền theo datagram, gửi liên tục không chờ báo nhận. (Nguồn bỏ trống phương án B.)
+D=UDP không tin cậy.
+E=UDP không có time-out vì không phát lại.
+@q cn-bank-a-fixed:044
+ref=cn-lec-ch05:12;cn-lec-ch05:15
+why=Không có báo nhận thì bên gửi không biết dữ liệu có tới hay không.
+A=Không thiết lập liên kết chỉ cho thấy UDP là không hướng kết nối.
+C=UDP có kiểm tra lỗi bằng checksum.
+D=Đây là thiếu kiểm soát luồng.
+@q cn-bank-a-fixed:045
+ref=cn-lec-ch05:14
+why=Bên gửi đóng gói dữ liệu ứng dụng rồi chuyển xuống tầng mạng.
+B=UDP không thiết lập liên kết.
+C=UDP không phát lại.
+E=UDP không có time-out.
+@q cn-bank-a-fixed:046
+ref=cn-lec-ch05:12-14
+why=UDP không báo nhận và không kiểm tra thứ tự.
+A=Có thực hiện: kiểm tra checksum.
+D=Có thực hiện: phân kênh theo cổng đích.
+@q cn-bank-a-fixed:047
+ref=cn-lec-ch05:12-14
+why=Nút nhận kiểm tra checksum rồi chuyển dữ liệu theo cổng đích.
+A=Đây là việc của nút gửi.
+D=UDP không báo nhận.
+E=UDP không quan tâm thứ tự.
+F=UDP không có liên kết để hủy.
+@q cn-bank-a-fixed:048
+ref=cn-lec-ch05:12-14
+why=Chỉ gói không lỗi mới được đưa vào socket; gói lỗi bị hủy.
+A=UDP không chuyển gói lỗi lên trên.
+C=UDP không gửi trả gói tin.
+D=UDP không có báo nhận.
+@q cn-bank-a-fixed:049
+ans=A,B,C
+ref=cn-lec-ch05:12
+why=Tiêu đề UDP chỉ 8 byte, không phải quản lý liên kết, không phải chờ bắt tay hay báo nhận nên nhanh hơn. Đề yêu cầu chọn 3 nhưng nguồn chỉ đánh dấu A, B.
+D=Không phát lại khiến dữ liệu có thể bị mất, đây là hạn chế về độ tin cậy.
+@q cn-bank-a-fixed:050
+ref=cn-lec-ch05:39;cn-lec-ch05:62-69
+why=TCP có báo nhận và phát lại, có kiểm soát luồng và kiểm soát tắc nghẽn.
+A=TCP chậm hơn UDP vì phải bắt tay, báo nhận.
+@q cn-bank-a-fixed:051
+ref=cn-lec-ch05:39
+why=Bài giảng nêu: checksum kiểm soát lỗi, phát lại khi time-out, ACK cho biết dữ liệu đã được nhận.
+D=Kiểm soát luồng để không làm quá tải bên nhận.
+E=Kiểm soát tắc nghẽn để không làm quá tải mạng.
+@q cn-bank-a-fixed:052
+ref=cn-lec-ch05:43-45
+why=Hai dấu hiệu mất gói là time-out và 3 ACK trùng lặp.
+C=ACK bị lỗi thì bỏ qua, chờ ACK sau hoặc time-out.
+D=ACK nằm ngoài cửa sổ bị bỏ qua.
+@q cn-bank-a-fixed:053
+ref=cn-lec-ch05:41-42
+why=Cờ ACK được bật và ACK Number là số thứ tự byte tiếp theo muốn nhận.
+B=SYN dùng để thiết lập liên kết.
+D=Bên nhận không gửi trả gói đã nhận.
+@q cn-bank-a-fixed:054
+ref=cn-lec-ch05:64-65
+why=Window size mang Rwnd: lượng dữ liệu tối đa bên nhận còn có thể nhận.
+A=Phát hiện lỗi là việc của checksum.
+B=Lượng bên gửi được gửi là min{Rwnd, Cwnd}, không chỉ do trường này quyết định. (Bài quiz 12 lại nhận cả phương án này.)
+D=Thiết lập liên kết dùng cờ SYN.
+@q cn-bank-a-fixed:055
+ans=C
+ref=cn-lec-ch05:38;cn-lec-ch06:68
+why=16 bit đầu là cổng nguồn 1000100000010001 = 34833, 16 bit sau là cổng đích 0000000000011001 = 25, cổng của SMTP. Nguồn đánh dấu cả B, nhưng HTTPS dùng cổng 443.
+A=HTTP dùng cổng 80.
+B=HTTPS dùng cổng 443.
+D=POP dùng cổng 110.
+E=FTP dùng cổng 20, 21.
+@q cn-bank-a-fixed:056
+ref=cn-lec-ch05:38-39
+why=Checksum dùng để phát hiện lỗi bit.
+B=Đây là vai trò của trường Window size.
+C=Đây là vai trò của cờ SYN.
+D=Checksum chỉ phát hiện, không sửa được lỗi.
+@q cn-bank-a-fixed:057
+ref=cn-lec-ch05:38-39;cn-lec-ch03:11
+why=Trường checksum trong tiêu đề TCP dài 16 bit.
+A=Parity quá yếu, không dùng trong TCP.
+C=Trường checksum chỉ có 16 bit.
+D=CRC dùng ở tầng liên kết dữ liệu.
+E=CRC 32 bit dùng trong khung Ethernet.
+@q cn-bank-a-fixed:058
+ref=cn-lec-ch05:46
+why=FIN báo bên gửi không còn dữ liệu để gửi; bên đó vẫn nhận được dữ liệu.
+A=Yêu cầu thiết lập dùng SYN.
+B=Đồng ý thiết lập dùng SYN và ACK.
+D=Gửi FIN xong vẫn tiếp tục nhận được.
+@q cn-bank-a-fixed:059
+ref=cn-lec-ch05:9-10;cn-lec-ch05:48-53
+why=Với TCP, mỗi liên kết có một socket riêng ở phía C.
+A=Nhiều máy kết nối tới cùng một cổng được, ví dụ cổng 80.
+B=A và B ở hai máy khác nhau nên trùng cổng cũng không sao.
+C=Mỗi liên kết kiểm soát tắc nghẽn riêng.
+E=Mỗi liên kết có bộ đệm và cửa sổ nhận riêng.
+@q cn-bank-a-fixed:060
+ref=cn-lec-ch05:48-53;cn-lec-ch05:46
+why=Hai liên kết độc lập, đóng liên kết này không ảnh hưởng liên kết kia.
+A=Cùng máy nên hai tiến trình phải dùng cổng khác nhau.
+B=Hai liên kết hoạt động đồng thời được.
+D=Mỗi liên kết có cửa sổ tắc nghẽn riêng.
+@q cn-bank-a-fixed:061
+ref=cn-lec-ch05:64-65
+why=Hết chỗ nên phải bỏ gói tin; ACK báo lại phần đã nhận và Rwnd = 0 để bên gửi dừng.
+A=Dữ liệu trong bộ đệm chưa được ứng dụng đọc, không được xóa.
+D=Gói vừa tới bị loại nên không được xác nhận.
+E=Rwnd là chỗ còn trống, không phải lượng dữ liệu đang có.
+@q cn-bank-a-fixed:062
+ans=E
+ref=cn-lec-ch05:34-35
+why=Gửi 0, 1, 2; nhận ACK 0 gửi 3; nhận ACK 1 gửi 4. Gói 2 mất nên 3, 4 bị loại; hết giờ phải gửi lại 2, 3, 4. Tổng 5 + 3 = 8.
+A=Riêng 5 gói đầu đã nhiều hơn 4.
+B=5 là khi không mất gói nào.
+C=6 là của Selective Repeat, chỉ gửi lại gói 2.
+D=Phải gửi lại cả ba gói 2, 3, 4, không phải hai.
+@q cn-bank-a-fixed:063
+ref=cn-lec-ch05:45;cn-lec-ch05:69
+why=Ba ACK trùng cho biết mất gói sớm hơn nhiều so với chờ time-out.
+B=Gói thiếu tới sớm hơn là kết quả; nguyên nhân là phát hiện sớm.
+C=Lượng gửi luôn bị giới hạn bởi cửa sổ nhận.
+D=Vẫn phải tuân theo cửa sổ gửi.
+E=Sau hồi phục nhanh, TCP chuyển sang chính giai đoạn tránh tắc nghẽn.
+@q cn-bank-a-fixed:064
+ref=cn-lec-ch05:68-69
+why=Vượt ngưỡng thì cwnd vẫn tăng, chỉ tăng chậm hơn (1 MSS mỗi lượt).
+A=Có thực hiện: time-out đưa cwnd về 1 MSS.
+B=Có thực hiện: Slow Start bắt đầu với 1 MSS.
+D=Có thực hiện: ssthresh giảm còn một nửa cwnd.
+@q cn-bank-a-fixed:065
+ref=cn-lec-ch05:68-69
+why=B sai vì giai đoạn tránh tắc nghẽn vẫn tăng 1 MSS mỗi lượt. C sai vì time-out đưa về Slow Start.
+A=Phát biểu đúng: mỗi ACK thêm 1 MSS nên mỗi lượt cwnd gấp đôi.
+D=Phát biểu đúng.
+@q cn-bank-a-fixed:066
+ref=cn-lec-ch05:68-70
+why=Cwnd rơi về 1 ở lượt 10 và lượt 23, sau đó tăng gấp đôi.
+A=Lượt 14 chuyển sang tăng đều, tức tránh tắc nghẽn.
+B=Lượt 14 và 19 đều bắt đầu tránh tắc nghẽn.
+D=Lượt 19 giảm còn một nửa (20 xuống 10) rồi tăng đều: hồi phục nhanh.
+@q cn-bank-a-fixed:067
+ref=cn-lec-ch05:68-70
+why=Tránh tắc nghẽn là các đoạn cwnd tăng 1 mỗi lượt: từ lượt 6 tới 9, 14 tới 18 và 19 tới 22.
+A=Từ lượt 10 tới 14 là Slow Start.
+B=Thiếu đoạn 19 tới 22.
+D=Thiếu hai đoạn đầu.
+@q cn-bank-a-fixed:068
+ref=cn-lec-ch05:69-70
+why=Sau lượt 9 và lượt 22, cwnd rơi về 1: đó là phản ứng với time-out.
+B=Lượt 14 là lúc đạt ngưỡng, không mất gói.
+C=Sau lượt 18 cwnd chỉ giảm một nửa: nhận 3 ACK trùng.
+@q cn-bank-a-fixed:069
+ref=cn-lec-ch05:41-43
+why=Gói lỗi bị hủy, bên nhận vẫn chờ byte 5600 nên báo ACK = 5600 (đề ghi nhầm "bên nhận", đúng là bên gửi).
+A=Checksum không sửa được lỗi.
+D=Các gói trước đó vẫn hợp lệ.
+E=Dữ liệu lỗi không được chuyển lên.
+@q cn-bank-a-fixed:070
+ref=cn-lec-ch05:69
+why=Time-out đưa cwnd về 1 MSS = 1400 byte.
+A=Vẫn được gửi 1 MSS.
+C=4200 = 3 MSS không khớp quy tắc nào khi time-out.
+D=5600 là cwnd trước time-out.
+E=7000 là tăng thêm 1 MSS, ngược với xử lý time-out.
+@q cn-bank-a-fixed:071
+ref=cn-lec-ch05:69;cn-lec-ch05:71
+why=Nhận 3 ACK trùng: cwnd = 8400/2 = 4200. Lượng gửi = min(4200, 65000) = 4200 byte.
+A=1400 (1 MSS) là khi time-out.
+B=65000 là cửa sổ nhận, lớn hơn cwnd nên không quyết định.
+D=2800 không khớp quy tắc nào.
+E=7000 = giảm 1 MSS, không phải giảm một nửa.
+@q cn-bank-a-fixed:072
+ref=cn-lec-ch05:44;cn-lec-ch05:69
+why=Bên gửi đặt lại cwnd về 1 MSS và phát lại dữ liệu chưa được báo nhận.
+B=Cửa sổ kiểm soát luồng do bên nhận thông báo.
+D=Phát lại ngay khi time-out, không chờ thêm.
+E=Liên kết vẫn được giữ.
+@q cn-bank-a-fixed:073
+ref=cn-lec-ch05:64-65
+why=Hết chỗ nên phải bỏ gói tin, gửi lại ACK cũ với Rwnd = 0 để bên gửi dừng.
+A=Dữ liệu trong bộ đệm chưa được ứng dụng đọc, không được xóa.
+D=Gói vừa tới bị loại nên không được xác nhận.
+E=Rwnd là chỗ còn trống, không phải lượng dữ liệu đang có.
+@q cn-bank-a-fixed:074
+ref=cn-lec-ch04:16;cn-lec-ch04:18-21
+why=116 nằm trong khoảng lớp A (1 đến 126). Mạng là 116.12.34.112/28, địa chỉ .113 là máy đầu tiên nên gán được.
+B=28 bit là phần mạng, phần máy trạm chỉ có 4 bit.
+D=Không thuộc dải địa chỉ riêng nên dùng được trên Internet.
+E=Mạng .128/28 gồm .128 đến .143.
+@q cn-bank-a-fixed:075
+ref=cn-lec-ch04:22-27
+why=Câu dùng dữ kiện chia 160.12.64.0/19 bằng mặt nạ 255.255.252.0 (/22): mượn 22 - 19 = 3 bit, được 2^3 = 8 mạng con.
+A=22 là độ dài phần mạng mới.
+B=19 là độ dài phần mạng cũ.
+C=3 là số bit mượn.
+E=6 = 2^3 - 2, cách trừ hai mạng con đầu cuối không còn dùng.
+@q cn-bank-a-fixed:076
+ref=cn-lec-ch04:21-27
+why=Mạng con /22 còn 10 bit máy trạm: 2^10 - 2 = 1022.
+A=3 là số bit mượn.
+B=8 là số mạng con.
+C=22 là độ dài phần mạng.
+E=1024 quên trừ địa chỉ mạng và địa chỉ quảng bá.
+@q cn-bank-a-fixed:077
+ref=cn-lec-ch04:22-27
+why=Mỗi mạng con /22 cách nhau 4 ở octet thứ ba: 64, 68, 72, 76, ... Số 70 và 74 không chia hết cho 4.
+A=68 chia hết cho 4 nên là địa chỉ mạng con.
+C=72 chia hết cho 4 nên là địa chỉ mạng con.
+E=76 chia hết cho 4 nên là địa chỉ mạng con.
+@q cn-bank-a-fixed:078
+ref=cn-lec-ch04:18-21
+why=Với /20, octet thứ ba chia theo khối 16: 100 và 110 cùng thuộc khối 96 đến 111, mạng 172.16.96.0/20.
+C=120 thuộc khối 112 đến 127.
+D=130/21 thuộc mạng 172.16.128.0/21.
+E=140/21 thuộc mạng 172.16.136.0/21.
+F=150/21 thuộc mạng 172.16.144.0/21.
+@q cn-bank-a-fixed:079
+ref=cn-lec-ch04:28
+why=127/8 là loopback, 169.254/16 là liên kết nội bộ, 192.168/16 là địa chỉ riêng.
+D=12.34.56.78 là địa chỉ công cộng.
+E=203.147.12.156 là địa chỉ công cộng.
+F=172.12 nằm ngoài dải riêng 172.16 đến 172.31.
+@q cn-bank-a-fixed:080
+ref=cn-lec-ch04:16
+why=Octet đầu 148 nằm trong khoảng 128 đến 191: lớp B.
+A=Lớp A có octet đầu từ 1 đến 126.
+C=Lớp C có octet đầu từ 192 đến 223.
+D=Lớp D có octet đầu từ 224 đến 239.
+E=Lớp E có octet đầu từ 240 trở lên.

@@ -1,0 +1,2209 @@
+{
+ "doc": "os-exam-gk-hai",
+ "source": "operating-systems/past-exams/OS - giữa kì thầy Hải.pdf",
+ "questions": [
+  {
+   "id": "os-exam-gk-hai:D1-01",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Khái niệm hệ điều hành",
+   "type": "single",
+   "stem": "Quan điểm: \"Hệ điều hành là hệ thống chương trình nhằm tạo ra một máy ảo trên một máy vật lý\" là của:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Người dùng"
+    },
+    {
+     "key": "B",
+     "text": "Quản lý"
+    },
+    {
+     "key": "C",
+     "text": "Tất cả các quan niệm trên"
+    },
+    {
+     "key": "D",
+     "text": "Hệ thống"
+    },
+    {
+     "key": "E",
+     "text": "Kỹ thuật"
+    }
+   ],
+   "answer": [
+    "E"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      1,
+      7
+     ],
+     "no": "D1-01"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      5
+     ],
+     "no": "D2-08"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      11
+     ],
+     "no": "D3-01"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      17
+     ],
+     "no": "D4-01"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      38
+     ],
+     "no": "T-44"
+    }
+   ],
+   "student_selected": [
+    "E"
+   ]
+  },
+  {
+   "id": "os-exam-gk-hai:D1-05",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Cấp phát vùng nhớ",
+   "type": "single",
+   "stem": "Hãy chỉ ra thuật ngữ không nằm cùng nhóm với các thuật ngữ còn lại",
+   "options": [
+    {
+     "key": "A",
+     "text": "First-Fit"
+    },
+    {
+     "key": "B",
+     "text": "Buddy - Allocation"
+    },
+    {
+     "key": "C",
+     "text": "Next-Fit"
+    },
+    {
+     "key": "D",
+     "text": "LRU"
+    },
+    {
+     "key": "E",
+     "text": "Best-Fit"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      1,
+      7
+     ],
+     "no": "D1-05"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      5
+     ],
+     "no": "D2-02"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      17
+     ],
+     "no": "D4-05"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      19,
+      20
+     ],
+     "no": "T-08"
+    },
+    {
+     "doc": "os-note-hai",
+     "pages": [
+      32
+     ],
+     "no": "85"
+    }
+   ],
+   "student_selected": [
+    "D"
+   ]
+  },
+  {
+   "id": "os-exam-gk-hai:D1-06",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Thay thế trang",
+   "type": "single",
+   "stem": "Hãy cho biết các trang còn lại trong bộ nhớ sau khi kết thúc dãy truy nhập sau: 1, 2, 3, 4, 2, 5, 4, 1, 3, 5, 3, 2, 3, 2; nếu hệ thống có 3 trang vật lý và sử dụng thuật toán đổi trang FIFO:",
+   "options": [
+    {
+     "key": "A",
+     "text": "1, 2, 5"
+    },
+    {
+     "key": "B",
+     "text": "1, 3, 5"
+    },
+    {
+     "key": "C",
+     "text": "Không có câu trả lời đúng"
+    },
+    {
+     "key": "D",
+     "text": "2, 3, 5"
+    },
+    {
+     "key": "E",
+     "text": "1, 2, 3"
+    }
+   ],
+   "answer": [
+    "E"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      1,
+      7
+     ],
+     "no": "D1-06"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      6
+     ],
+     "no": "D2-29"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      17
+     ],
+     "no": "D4-06"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      35,
+      36
+     ],
+     "no": "T-40"
+    },
+    {
+     "doc": "os-note-hai",
+     "pages": [
+      32
+     ],
+     "no": "84"
+    }
+   ],
+   "student_selected": [
+    "E"
+   ]
+  },
+  {
+   "id": "os-exam-gk-hai:D1-07",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Thay thế trang",
+   "type": "single",
+   "stem": "Hãy cho biết các trang còn lại trong bộ nhớ sau khi kết thúc dãy truy nhập sau: 1, 2, 3, 4, 2, 5, 4, 1, 3, 5, 3, 2, 3, 2; nếu hệ thống có 3 trang vật lý và sử dụng thuật toán đổi trang LRU:",
+   "options": [
+    {
+     "key": "A",
+     "text": "1, 3, 4"
+    },
+    {
+     "key": "B",
+     "text": "2, 4, 5"
+    },
+    {
+     "key": "C",
+     "text": "Không có câu trả lời đúng"
+    },
+    {
+     "key": "D",
+     "text": "1, 3, 5"
+    },
+    {
+     "key": "E",
+     "text": "2, 3, 5"
+    }
+   ],
+   "answer": [
+    "E"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      1,
+      7
+     ],
+     "no": "D1-07"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      6
+     ],
+     "no": "D2-30"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      17
+     ],
+     "no": "D4-07"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      23,
+      24
+     ],
+     "no": "T-16"
+    },
+    {
+     "doc": "os-note-hai",
+     "pages": [
+      33
+     ],
+     "no": "92"
+    }
+   ],
+   "student_selected": [
+    "E"
+   ]
+  },
+  {
+   "id": "os-exam-gk-hai:D1-12",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Điều phối CPU",
+   "type": "single",
+   "stem": "Giả thiết có 5 tiến trình đang trong trạng thái sẵn sàng thực hiện với các tham số như sau (thời gian tính theo đơn vị ms):\n| Tiến trình | Thời gian thực hiện | Thời điểm xuất hiện |\n|---|---|---|\n| P1 | 7 | 0 |\n| P2 | 3 | 1 |\n| P3 | 4 | 2 |\n| P4 | 2 | 3 |\n| P5 | 5 | 4 |\nThời gian chờ đợi trung bình khi áp dụng thuật toán điều độ FCFS là",
+   "options": [
+    {
+     "key": "A",
+     "text": "7,4"
+    },
+    {
+     "key": "B",
+     "text": "8,4"
+    },
+    {
+     "key": "C",
+     "text": "Tất cả các giá trị trên đều sai"
+    },
+    {
+     "key": "D",
+     "text": "9,0"
+    },
+    {
+     "key": "E",
+     "text": "9,4"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      1,
+      7
+     ],
+     "no": "D1-12"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      5
+     ],
+     "no": "D2-04"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      12
+     ],
+     "no": "D3-08"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      17
+     ],
+     "no": "D4-14"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      32
+     ],
+     "no": "T-33"
+    }
+   ],
+   "student_selected": [
+    "A"
+   ]
+  },
+  {
+   "id": "os-exam-gk-hai:D1-13",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Điều phối CPU",
+   "type": "single",
+   "stem": "Giả thiết có 5 tiến trình đang trong trạng thái sẵn sàng thực hiện với các tham số như sau (thời gian tính theo đơn vị ms):\n| Tiến trình | Thời gian thực hiện | Thời điểm xuất hiện |\n|---|---|---|\n| P1 | 7 | 0 |\n| P2 | 3 | 1 |\n| P3 | 4 | 2 |\n| P4 | 2 | 3 |\n| P5 | 5 | 4 |\nThời gian chờ đợi trung bình khi áp dụng thuật toán điều độ SJF là",
+   "options": [
+    {
+     "key": "A",
+     "text": "7,0"
+    },
+    {
+     "key": "B",
+     "text": "8,8"
+    },
+    {
+     "key": "C",
+     "text": "Tất cả các giá trị trên đều sai"
+    },
+    {
+     "key": "D",
+     "text": "6,8"
+    },
+    {
+     "key": "E",
+     "text": "5,0"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      1,
+      7
+     ],
+     "no": "D1-13"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      5
+     ],
+     "no": "D2-03"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      17
+     ],
+     "no": "D4-15"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      30,
+      31
+     ],
+     "no": "T-31"
+    },
+    {
+     "doc": "os-note-hai",
+     "pages": [
+      30
+     ],
+     "no": "80"
+    }
+   ],
+   "student_selected": [
+    "D"
+   ]
+  },
+  {
+   "id": "os-exam-gk-hai:D1-14",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Luồng (thread)",
+   "type": "single",
+   "stem": "Chọn giải thích hợp lý nhất cho phát biểu: Tiến trình đa luồng nhanh hơn tiến trình đơn luồng",
+   "options": [
+    {
+     "key": "A",
+     "text": "Luôn đúng. Do vậy trong các hệ điều hành tiên tiến mới sử dụng mô hình này"
+    },
+    {
+     "key": "B",
+     "text": "Đúng khi tiến trình thực hiện nhiều tính toán."
+    },
+    {
+     "key": "C",
+     "text": "Đúng khi tiến trình thực hiện nhiều vào ra."
+    },
+    {
+     "key": "D",
+     "text": "Sai do tiến trình đa luồng và tiến trình đơn luồng có tốc độ thực hiện như nhau"
+    },
+    {
+     "key": "E",
+     "text": "Luôn sai, do phải tốn thời gian chuyển đổi giữa các luồng trong tiến trình đa luồng"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      1,
+      7
+     ],
+     "no": "D1-14"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      6
+     ],
+     "no": "D2-20"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      13
+     ],
+     "no": "D3-13"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      17
+     ],
+     "no": "D4-12"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      34,
+      35
+     ],
+     "no": "T-39"
+    },
+    {
+     "doc": "os-note-hai",
+     "pages": [
+      34
+     ],
+     "no": "93"
+    }
+   ],
+   "student_selected": [
+    "D"
+   ]
+  },
+  {
+   "id": "os-exam-gk-hai:D1-16",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Lời gọi hệ thống",
+   "type": "single",
+   "stem": "Hãy chọn phát biểu hợp lý nhất. Lời gọi hệ thống trong hệ điều hành nhằm mục đích",
+   "options": [
+    {
+     "key": "A",
+     "text": "Khởi tạo, hủy bỏ và đồng bộ các tiến trình trong hệ thống"
+    },
+    {
+     "key": "B",
+     "text": "Cấp phát, thu hồi bộ nhớ đã cấp"
+    },
+    {
+     "key": "C",
+     "text": "Sử dụng các dịch vụ của hệ điều hành"
+    },
+    {
+     "key": "D",
+     "text": "Quản lý tài nguyên trong hệ thống"
+    },
+    {
+     "key": "E",
+     "text": "Không có câu trả lời nào đúng"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      2,
+      8
+     ],
+     "no": "D1-16"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      5
+     ],
+     "no": "D2-05"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      14
+     ],
+     "no": "D3-16"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      37,
+      38
+     ],
+     "no": "T-43"
+    },
+    {
+     "doc": "os-note-hai",
+     "pages": [
+      20
+     ],
+     "no": "45"
+    }
+   ],
+   "student_selected": [
+    "A"
+   ]
+  },
+  {
+   "id": "os-exam-gk-hai:D1-17",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Tính chất cơ bản của hệ điều hành",
+   "type": "single",
+   "stem": "Yêu cầu nào dưới đây thuộc về tính an toàn của hệ điều hành",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thích nghi với thay đổi trong tương lai"
+    },
+    {
+     "key": "B",
+     "text": "Nhiều mức khai thác với hiệu quả khác nhau"
+    },
+    {
+     "key": "C",
+     "text": "Thiết bị chậm không ảnh hưởng tới hệ thống"
+    },
+    {
+     "key": "D",
+     "text": "Hoạt động phải chính xác tuyệt đối"
+    },
+    {
+     "key": "E",
+     "text": "Không bị truy nhập bất hợp lệ"
+    }
+   ],
+   "answer": [
+    "E"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      2,
+      8
+     ],
+     "no": "D1-17"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      5
+     ],
+     "no": "D2-06"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      17
+     ],
+     "no": "D4-17"
+    }
+   ],
+   "student_selected": [
+    "E"
+   ]
+  },
+  {
+   "id": "os-exam-gk-hai:D1-18",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Phân đoạn",
+   "type": "single",
+   "stem": "Một chương trình có cấu trúc theo chiến lược phân đoạn. Khi thực hiện, bảng quản lý đoạn của chương trình có giá trị như bảng SCB dưới đây:\n| Đoạn | M | A | L |\n|---|---|---|---|\n| 0 | 1 | 252 | 600 |\n| 1 | 1 | 2300 | 14 |\n| 2 | 1 | 90 | 100 |\n| 3 | 1 | 1327 | 580 |\n| 4 | 1 | 1952 | 96 |\nCác địa chỉ logic: A = <3,400>; B = <0,430>; C = <1,10>; D = <4,112>.\nHãy cho biết địa chỉ logic nào sinh ra kết quả: địa chỉ vật lý 980 (câu trả lời là E nếu không có địa chỉ logic nào thỏa mãn)",
+   "options": [
+    {
+     "key": "A",
+     "text": "<3,400>"
+    },
+    {
+     "key": "B",
+     "text": "<0,430>"
+    },
+    {
+     "key": "C",
+     "text": "<1,10>"
+    },
+    {
+     "key": "D",
+     "text": "<4,112>"
+    },
+    {
+     "key": "E",
+     "text": "Không có địa chỉ logic nào thỏa mãn"
+    }
+   ],
+   "answer": [
+    "E"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      2,
+      8
+     ],
+     "no": "D1-18"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      6
+     ],
+     "no": "D2-16"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      17
+     ],
+     "no": "D4-18"
+    }
+   ],
+   "student_selected": [
+    "E"
+   ]
+  },
+  {
+   "id": "os-exam-gk-hai:D1-19",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Phân đoạn",
+   "type": "single",
+   "stem": "Một chương trình có cấu trúc theo chiến lược phân đoạn, bảng SCB: đoạn 0 (A = 252, L = 600); đoạn 1 (2300, 14); đoạn 2 (90, 100); đoạn 3 (1327, 580); đoạn 4 (1952, 96), tất cả M = 1. Các địa chỉ logic: A = <3,400>; B = <0,430>; C = <1,10>; D = <4,112>.\nHãy cho biết địa chỉ logic nào sinh ra kết quả: lỗi truy nhập (câu trả lời là E nếu không có địa chỉ logic nào thỏa mãn)",
+   "options": [
+    {
+     "key": "A",
+     "text": "<3,400>"
+    },
+    {
+     "key": "B",
+     "text": "<0,430>"
+    },
+    {
+     "key": "C",
+     "text": "<1,10>"
+    },
+    {
+     "key": "D",
+     "text": "<4,112>"
+    },
+    {
+     "key": "E",
+     "text": "Không có địa chỉ logic nào thỏa mãn"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      2,
+      8
+     ],
+     "no": "D1-19"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      6
+     ],
+     "no": "D2-17"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      17
+     ],
+     "no": "D4-19"
+    }
+   ],
+   "student_selected": [
+    "D"
+   ]
+  },
+  {
+   "id": "os-exam-gk-hai:D1-20",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Phân đoạn",
+   "type": "single",
+   "stem": "Một chương trình có cấu trúc theo chiến lược phân đoạn, bảng SCB: đoạn 0 (A = 252, L = 600); đoạn 1 (2300, 14); đoạn 2 (90, 100); đoạn 3 (1327, 580); đoạn 4 (1952, 96), tất cả M = 1. Các địa chỉ logic: A = <3,400>; B = <0,430>; C = <1,10>; D = <4,112>.\nHãy cho biết địa chỉ logic nào sinh ra kết quả: địa chỉ vật lý 682 (câu trả lời là E nếu không có địa chỉ logic nào thỏa mãn)",
+   "options": [
+    {
+     "key": "A",
+     "text": "<3,400>"
+    },
+    {
+     "key": "B",
+     "text": "<0,430>"
+    },
+    {
+     "key": "C",
+     "text": "<1,10>"
+    },
+    {
+     "key": "D",
+     "text": "<4,112>"
+    },
+    {
+     "key": "E",
+     "text": "Không có địa chỉ logic nào thỏa mãn"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      2,
+      8
+     ],
+     "no": "D1-20"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      6
+     ],
+     "no": "D2-15"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      17
+     ],
+     "no": "D4-20"
+    }
+   ],
+   "student_selected": [
+    "B"
+   ]
+  },
+  {
+   "id": "os-exam-gk-hai:D1-21",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Phân đoạn",
+   "type": "single",
+   "stem": "Một chương trình có cấu trúc theo chiến lược phân đoạn, bảng SCB: đoạn 0 (A = 252, L = 600); đoạn 1 (2300, 14); đoạn 2 (90, 100); đoạn 3 (1327, 580); đoạn 4 (1952, 96), tất cả M = 1. Địa chỉ logic <2, 70> sinh ra địa chỉ vật lý",
+   "options": [
+    {
+     "key": "A",
+     "text": "100"
+    },
+    {
+     "key": "B",
+     "text": "Lỗi truy nhập"
+    },
+    {
+     "key": "C",
+     "text": "Không có câu trả lời đúng"
+    },
+    {
+     "key": "D",
+     "text": "160"
+    },
+    {
+     "key": "E",
+     "text": "190"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      2,
+      8
+     ],
+     "no": "D1-21"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      17
+     ],
+     "no": "D4-21"
+    }
+   ],
+   "student_selected": [
+    "D"
+   ]
+  },
+  {
+   "id": "os-exam-gk-hai:D1-23",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Phân loại hệ điều hành",
+   "type": "single",
+   "stem": "\"Hệ thống thực hiện nạp lần lượt từng chương trình vào bộ nhớ để thực hiện. Khi một chương trình kết thúc hệ thống sẽ tự động nạp chương trình tiếp theo vào bộ nhớ\" được gọi là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hệ thống xử lý theo lô đơn chương trình"
+    },
+    {
+     "key": "B",
+     "text": "Hệ thống xử lý theo lô đa chương trình"
+    },
+    {
+     "key": "C",
+     "text": "Hệ thống phân chia thời gian"
+    },
+    {
+     "key": "D",
+     "text": "Hệ thống thời gian thực"
+    },
+    {
+     "key": "E",
+     "text": "Hệ thống song song"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      2,
+      8
+     ],
+     "no": "D1-23"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      5
+     ],
+     "no": "D2-13"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      18
+     ],
+     "no": "D4-24"
+    }
+   ],
+   "student_selected": [
+    "A"
+   ]
+  },
+  {
+   "id": "os-exam-gk-hai:D1-25",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Tính chất cơ bản của hệ điều hành",
+   "type": "single",
+   "stem": "\"Hệ điều hành cần phải có nhiều mức khai thác khác nhau với hiệu quả ứng với trình độ và kinh nghiệm của người dùng\" là tính chất",
+   "options": [
+    {
+     "key": "A",
+     "text": "An toàn"
+    },
+    {
+     "key": "B",
+     "text": "Thuận tiện"
+    },
+    {
+     "key": "C",
+     "text": "Tổng quát theo thời gian"
+    },
+    {
+     "key": "D",
+     "text": "Hiệu quả"
+    },
+    {
+     "key": "E",
+     "text": "Tin cậy cao"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      2,
+      8
+     ],
+     "no": "D1-25"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      5
+     ],
+     "no": "D2-07"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      13
+     ],
+     "no": "D3-18"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      17
+     ],
+     "no": "D4-23"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      25
+     ],
+     "no": "T-19"
+    }
+   ],
+   "student_selected": [
+    "B"
+   ],
+   "note": "Cùng câu này, bài thi trên Teams trong tệp (câu 19) thí sinh chọn \"Hiệu quả\"; bài giảng xếp ý này vào tính thuận tiện."
+  },
+  {
+   "id": "os-exam-gk-hai:D1-TL1",
+   "subject": "operating-systems",
+   "chapter": 3,
+   "topic": "Đèn báo (semaphore)",
+   "type": "short",
+   "stem": "(10 điểm) Cho 3 luồng P1, P2, P3 thực hiện song song như bên dưới. Giả thiết S1, S2, S3 là các biến Semaphore được khởi tạo giá trị bằng 0. Các biến a, b kiểu nguyên và có giá trị ban đầu là: a = 3, b = 2.\n| P1 | P2 | P3 |\n|---|---|---|\n| P(S2) | b = b + a | P(S1) |\n| P(S3) | V(S1) | a = a + b |\n| b = b * a | b = b * 2 | a = a * 2 |\n|  | V(S2) | V(S3) |\nHãy cho biết giá trị có thể của các biến a, b khi cả 3 tiến trình/luồng cùng kết thúc và giải thích lý do.",
+   "options": [],
+   "answer": "(a = 16, b = 160) hoặc (a = 26, b = 260)",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      3
+     ],
+     "no": "D1-TL1"
+    }
+   ],
+   "explanation": "P2 chạy trước: b = 2 + 3 = 5 rồi V(S1) cho P3 chạy. Lệnh a = a + b của P3 và b = b * 2 của P2 chạy song song. Nếu P3 đọc b trước khi nhân đôi: a = 3 + 5 = 8, a = 16; nếu sau: a = 3 + 10 = 13, a = 26. P1 chờ cả S2 và S3 nên chạy cuối với b = 10: b = 10·16 = 160 hoặc 10·26 = 260. Đã kiểm tra bằng cách duyệt mọi thứ tự thực hiện."
+  },
+  {
+   "id": "os-exam-gk-hai:D1-TL2",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Trang nhiều mức",
+   "type": "short",
+   "stem": "(15 điểm) Một hệ thống máy tính có 32 bit địa chỉ vật lý và dùng chiến lược phân trang để quản lý bộ nhớ với kích thước của trang là 4KB. Giả thiết rằng mỗi phần tử trong bảng quản lý trang của một chương trình sẽ cần 1 bit cho trường dấu hiệu, 2 bit cho mức đặc quyền, 1 bit cho biết kiểu truy xuất trang (read/write) và 8 bit ghi lại số lần truy nhập tới trang. Hãy cho biết:\n- Hệ thống cần bao nhiêu bit để đánh địa chỉ một trang vật lý? Lý do.\n- Mỗi phần tử trong bảng quản lý trang chiếm bao nhiêu byte? Lý do.\n- Nếu hệ thống hỗ trợ một không gian địa chỉ logic lên tới 36 bit, hãy cho biết kích thước vùng nhớ cần thiết để lưu trữ bảng quản lý trang trong trường hợp chương trình sử dụng toàn bộ bộ nhớ logic cho phép.\n- Để giảm kích thước bộ nhớ dành cho bảng quản lý trang, hệ thống sử dụng trang nhiều mức. Biết rằng kích thước mỗi phần tử trong bảng quản lý trang và các bảng trang ngoài là bằng nhau, các bảng trang ngoài luôn nằm gọn trong một trang. Vậy hệ thống nên sử dụng trang bao nhiêu mức và 36 bit địa chỉ logic nên được phân chia tham chiếu tới các bảng trang như thế nào?",
+   "options": [],
+   "answer": "20 bit; 4 byte; 64MB; trang 3 mức, chia 4 – 10 – 10 – 12 bit",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      4
+     ],
+     "no": "D1-TL2"
+    }
+   ],
+   "note": "Mép phải trang ảnh bị cắt vài chữ; các chữ bị cắt được đoán theo ngữ cảnh.",
+   "explanation": "Trang 4KB = 2^12 nên độ lệch 12 bit, số hiệu trang vật lý 32 − 12 = 20 bit. Mỗi phần tử: 20 + 1 + 2 + 1 + 8 = 32 bit = 4 byte. Địa chỉ logic 36 bit có 2^24 trang, bảng trang 2^24 × 4B = 2^26 = 64MB. Một trang chứa 4096/4 = 1024 = 2^10 phần tử nên mỗi mức dùng tối đa 10 bit; 24 bit số hiệu trang cần 3 mức: mức ngoài cùng 4 bit, hai mức sau mỗi mức 10 bit, còn 12 bit độ lệch. Lý thuyết: os-lec-ch04 trang 209–213."
+  },
+  {
+   "id": "os-exam-gk-hai:D2-18",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Phân đoạn",
+   "type": "single",
+   "stem": "Một chương trình có cấu trúc theo chiến lược phân đoạn, bảng SCB: đoạn 0 (A = 252, L = 600); đoạn 1 (2300, 14); đoạn 2 (90, 100); đoạn 3 (1327, 580); đoạn 4 (1952, 96), tất cả M = 1. Địa chỉ vật lý 1530 thuộc về đoạn nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Đoạn 0"
+    },
+    {
+     "key": "B",
+     "text": "Đoạn 1"
+    },
+    {
+     "key": "C",
+     "text": "Không thuộc về chương trình trên"
+    },
+    {
+     "key": "D",
+     "text": "Đoạn 2"
+    },
+    {
+     "key": "E",
+     "text": "Đoạn 3"
+    }
+   ],
+   "answer": [
+    "E"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      6
+     ],
+     "no": "D2-18"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      17
+     ],
+     "no": "D4-22"
+    }
+   ],
+   "student_selected": [
+    "E"
+   ]
+  },
+  {
+   "id": "os-exam-gk-hai:D2-TL1",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Kết hợp phân trang – phân đoạn",
+   "type": "short",
+   "stem": "(10 điểm) Xét một hệ thống được quản lý theo chiến lược kết hợp phân trang – phân đoạn với kích thước trang vật lý là 1000 bytes (để đơn giản trong tính toán). Một chương trình gồm 5 đoạn có kích thước lần lượt là 6745 byte, 8434 byte, 4668 byte, 12456 byte và 9910 byte. Biết rằng khi thực hiện chương trình, bảng quản lý đoạn và các bảng quản lý trang luôn được nạp vào các trang riêng biệt.\n- Hãy điền thông tin còn thiếu ở trong bảng quản lý đoạn:\n| M | A | L |\n|---|---|---|\n| 1 | 17 | … |\n| 1 | 18 | … |\n| 1 | 10 | … |\n| 1 | 16 | … |\n| 1 | 19 | 10 |\n- Nếu sử dụng chiến lược nạp toàn bộ chương trình khi thực hiện, hãy cho biết để thực hiện chương trình này cần bao nhiêu trang vật lý (kể cả các trang dành cho phần quản lý). Giải thích lý do.\n- Địa chỉ vật lý tương ứng với địa chỉ tương đối 2356 của đoạn số 2 là bao nhiêu nếu các phần tử bảng quản lý trang của đoạn 2 có giá trị lần lượt là 7, 4, 12, 9, 6. Giải thích lý do.",
+   "options": [],
+   "answer": "L = 7, 9, 5, 13, 10; cần 50 trang vật lý; địa chỉ vật lý 12356",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      9,
+      10
+     ],
+     "no": "D2-TL1"
+    }
+   ],
+   "explanation": "L là số trang của đoạn, làm tròn lên: 6745 → 7, 8434 → 9, 4668 → 5, 12456 → 13, 9910 → 10 (khớp giá trị 10 cho sẵn). Số trang = 44 trang nội dung + 5 trang chứa bảng trang (mỗi đoạn một bảng) + 1 trang chứa bảng đoạn = 50. Địa chỉ 2356 = trang 2, độ lệch 356; phần tử số 2 của bảng trang là 12 nên địa chỉ vật lý = 12 × 1000 + 356 = 12356. Lý thuyết: os-lec-ch04 trang 225–229."
+  },
+  {
+   "id": "os-exam-gk-hai:D2-TL2",
+   "subject": "operating-systems",
+   "chapter": 3,
+   "topic": "Đèn báo (semaphore)",
+   "type": "essay",
+   "stem": "(15 điểm) Giả thiết 3 tiến trình P1, P2, P3 sử dụng chung 2 tài nguyên R1 và R2. Tài nguyên R1 có khả năng phục vụ bằng 2 và được điều độ bằng đèn báo S1. Tài nguyên R2 có khả năng phục vụ bằng 1 và được điều độ bởi đèn báo S2. (Phần còn lại của đề và bảng thời điểm – tiến trình/sự kiện – đèn báo bị cắt khỏi ảnh.)",
+   "options": [],
+   "answer": null,
+   "answer_source": null,
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      10
+     ],
+     "no": "D2-TL2"
+    }
+   ],
+   "partial": true,
+   "images": [
+    "assets/questions/os-exam-gk-hai_D2-TL2-1.webp"
+   ]
+  },
+  {
+   "id": "os-exam-gk-hai:D3-02",
+   "subject": "operating-systems",
+   "chapter": 3,
+   "topic": "Xử lý bế tắc",
+   "type": "single",
+   "stem": "Các giải thuật xử lý bế tắc được áp dụng cho các hệ thống mà tổn hại do bế tắc gây ra lớn là",
+   "options": [
+    {
+     "key": "A",
+     "text": "Phòng ngừa"
+    },
+    {
+     "key": "B",
+     "text": "Phòng tránh"
+    },
+    {
+     "key": "C",
+     "text": "Nhận biết và khắc phục"
+    },
+    {
+     "key": "D",
+     "text": "Cả 2 phương pháp (A) và (B)"
+    },
+    {
+     "key": "E",
+     "text": "Cả 3 phương pháp (A) (B) và (C)"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      11
+     ],
+     "no": "D3-02"
+    }
+   ]
+  },
+  {
+   "id": "os-exam-gk-hai:D3-07",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Điều phối CPU",
+   "type": "single",
+   "stem": "Giả thiết có 5 tiến trình đang trong trạng thái sẵn sàng thực hiện với các tham số như sau (thời gian tính theo đơn vị ms):\n| Tiến trình | Thời gian thực hiện | Thời điểm xuất hiện |\n|---|---|---|\n| P1 | 7 | 0 |\n| P2 | 3 | 1 |\n| P3 | 4 | 2 |\n| P4 | 2 | 3 |\n| P5 | 5 | 4 |\nThời gian chờ đợi trung bình khi áp dụng thuật toán điều độ SRT là",
+   "options": [
+    {
+     "key": "A",
+     "text": "7,0"
+    },
+    {
+     "key": "B",
+     "text": "8,8"
+    },
+    {
+     "key": "C",
+     "text": "Tất cả các giá trị trên đều sai"
+    },
+    {
+     "key": "D",
+     "text": "6,8"
+    },
+    {
+     "key": "E",
+     "text": "5,0"
+    }
+   ],
+   "answer": [
+    "E"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      12
+     ],
+     "no": "D3-07"
+    }
+   ],
+   "student_selected": [
+    "E"
+   ],
+   "note": "Bảng số liệu bị che một phần ở trang này; lấy theo bảng giống hệt ở câu 12–13 đề 1 cùng tệp."
+  },
+  {
+   "id": "os-exam-gk-hai:D3-12",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Phân loại hệ điều hành",
+   "type": "single",
+   "stem": "Hệ thống nạp nhiều chương trình vào bộ nhớ tại một thời điểm, mỗi chương trình được sử dụng Processor trong một khoảng thời gian nhất định, rồi chuyển sang tiến trình khác là",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hệ thống xử lý theo lô đơn chương trình"
+    },
+    {
+     "key": "B",
+     "text": "Hệ thống xử lý theo lô đa chương trình"
+    },
+    {
+     "key": "C",
+     "text": "Hệ thống phân chia thời gian"
+    },
+    {
+     "key": "D",
+     "text": "Hệ thống thời gian thực"
+    },
+    {
+     "key": "E",
+     "text": "Hệ thống song song"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      13
+     ],
+     "no": "D3-12"
+    }
+   ]
+  },
+  {
+   "id": "os-exam-gk-hai:D3-15",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Điều phối CPU",
+   "type": "single",
+   "stem": "Trong các chiến lược điều phối CPU sau, chiến lược nào được chờ đợi đưa ra thời gian chờ đợi trung bình nhỏ nhất",
+   "options": [
+    {
+     "key": "A",
+     "text": "Đến trước phục vụ trước"
+    },
+    {
+     "key": "B",
+     "text": "Đến sau phục vụ trước"
+    },
+    {
+     "key": "C",
+     "text": "Tiến trình dài phục vụ sau"
+    },
+    {
+     "key": "D",
+     "text": "Chiến lược vòng tròn"
+    },
+    {
+     "key": "E",
+     "text": "Các chiến lược có thời gian chờ đợi tương đương"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      13,
+      14
+     ],
+     "no": "D3-15"
+    }
+   ]
+  },
+  {
+   "id": "os-exam-gk-hai:D3-TL1",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Buddy Allocation",
+   "type": "short",
+   "stem": "(1,0 điểm) Giả thiết hệ thống có bộ nhớ kích thước 256K và được quản lý theo phương pháp phân chương động với thuật toán cung cấp nhớ Buddy allocation. Hãy vẽ trạng thái bộ nhớ sau khi chuỗi yêu cầu bộ nhớ 14K, 26K, 9K và 44K được đáp ứng. Tổng phí tổn bộ nhớ gây ra do hiện tượng phân đoạn trong là bao nhiêu?",
+   "options": [],
+   "answer": "Các khối cấp: 16K, 32K, 16K, 64K; tổng phân đoạn trong 35K",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      16,
+      18
+     ],
+     "no": "D3-TL1"
+    }
+   ],
+   "explanation": "14K cần khối 16K: chia 256 → 128 → 64 → 32 → 16, cấp 0–16K. 26K cần 32K: cấp 32–64K. 9K cần 16K: cấp 16–32K. 44K cần 64K: cấp 64–128K. Trạng thái: 0–16K (14K), 16–32K (9K), 32–64K (26K), 64–128K (44K), 128–256K trống. Phân đoạn trong: 2 + 7 + 6 + 20 = 35K. Lý thuyết: os-lec-ch04 trang 99–113."
+  },
+  {
+   "id": "os-exam-gk-hai:D4-26",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Bảng quản lý trang",
+   "type": "single",
+   "stem": "Một hệ thống hỗ trợ địa chỉ vật lý và địa chỉ logic 32 bit. Hệ thống dùng chiến lược phân trang một mức với kích thước trang là 4KB. Giả thiết rằng mỗi phần tử trong bảng trang cần 1 bit cho trường dấu hiệu, 2 bit cho mức đặc quyền và 1 bit cho biết kiểu truy xuất trang (read/write). Hãy cho biết mỗi phần tử trong PCB chiếm bao nhiêu bit",
+   "options": [
+    {
+     "key": "A",
+     "text": "16"
+    },
+    {
+     "key": "B",
+     "text": "18"
+    },
+    {
+     "key": "C",
+     "text": "20"
+    },
+    {
+     "key": "D",
+     "text": "22"
+    },
+    {
+     "key": "E",
+     "text": "24"
+    }
+   ],
+   "answer": [
+    "E"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      18
+     ],
+     "no": "D4-26"
+    }
+   ]
+  },
+  {
+   "id": "os-exam-gk-hai:D4-29",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Kết hợp phân trang – phân đoạn",
+   "type": "single",
+   "stem": "Một hệ thống được quản lý theo chiến lược kết hợp phân trang – phân đoạn với kích thước trang vật lý là 1000 bytes (để đơn giản trong tính toán). Một chương trình gồm 5 đoạn lần lượt có kích thước là 6745byte, 8434byte, 4668byte, 12456byte và 9910byte. Biết rằng khi thực hiện chương trình, bảng quản lý đoạn và các bảng quản lý trang luôn được nạp vào các trang riêng biệt. Hãy cho biết, nếu nạp toàn bộ chương trình khi thực hiện, cần bao nhiêu trang vật lý (kể cả các trang dành cho phần quản lý)",
+   "options": [
+    {
+     "key": "A",
+     "text": "44"
+    },
+    {
+     "key": "B",
+     "text": "49"
+    },
+    {
+     "key": "C",
+     "text": "Tất cả các đáp án khác đều sai"
+    },
+    {
+     "key": "D",
+     "text": "61"
+    },
+    {
+     "key": "E",
+     "text": "50"
+    }
+   ],
+   "answer": [
+    "E"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      18
+     ],
+     "no": "D4-29"
+    }
+   ]
+  },
+  {
+   "id": "os-exam-gk-hai:T-06",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Điều phối CPU",
+   "type": "multiple",
+   "stem": "Những giải thuật điều phối processor nào dưới đây là điều phối độc quyền",
+   "options": [
+    {
+     "key": "A",
+     "text": "SRTF"
+    },
+    {
+     "key": "B",
+     "text": "SJF"
+    },
+    {
+     "key": "C",
+     "text": "FCFS"
+    },
+    {
+     "key": "D",
+     "text": "RR"
+    }
+   ],
+   "answer": [
+    "B",
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      19
+     ],
+     "no": "T-06"
+    }
+   ],
+   "student_selected": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "id": "os-exam-gk-hai:T-07",
+   "subject": "operating-systems",
+   "chapter": 3,
+   "topic": "Kiểm tra và xác lập (Test and Set)",
+   "type": "single",
+   "stem": "Phát biểu nào dưới đây KHÔNG chính xác: Thuật toán Test And Set mở rộng, phiên bản điều độ cho nhiều tiến trình cho phép:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tiến trình phải chờ đợi khi yêu cầu tới một tài nguyên đang bị sử dụng"
+    },
+    {
+     "key": "B",
+     "text": "Đảm bảo các tài nguyên không phải phục vụ nhiều hơn 1 tiến trình tại 1 thời điểm"
+    },
+    {
+     "key": "C",
+     "text": "Hủy bỏ hiện tượng chờ đợi tài nguyên vô hạn"
+    },
+    {
+     "key": "D",
+     "text": "Loại bỏ hiện tượng chờ đợi tích cực"
+    },
+    {
+     "key": "E",
+     "text": "Khi tài nguyên tự do, tiến trình cần sẽ được quyền sử dụng ngay lập tức"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      19
+     ],
+     "no": "T-07"
+    }
+   ],
+   "student_selected": [
+    "D"
+   ]
+  },
+  {
+   "id": "os-exam-gk-hai:T-11",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Hệ thống phân chia thời gian",
+   "type": "multiple",
+   "stem": "Trong một hệ thống phân chia thời gian, processor buộc phải chuyển cho một tiến trình khác khi",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tiến trình đang thực hiện thực hiện một chương trình con"
+    },
+    {
+     "key": "B",
+     "text": "Tiến trình đang thực hiện hết thời gian sử dụng processor"
+    },
+    {
+     "key": "C",
+     "text": "Một yêu cầu vào ra thực hiện xong"
+    },
+    {
+     "key": "D",
+     "text": "Một tiến trình mới xuất hiện trong hệ thống"
+    },
+    {
+     "key": "E",
+     "text": "Tiến trình đang thực hiện kết thúc"
+    }
+   ],
+   "answer": [
+    "B",
+    "E"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      20,
+      21
+     ],
+     "no": "T-11"
+    },
+    {
+     "doc": "os-note-hai",
+     "pages": [
+      30
+     ],
+     "no": "79"
+    }
+   ],
+   "student_selected": [
+    "A",
+    "B",
+    "E"
+   ]
+  },
+  {
+   "id": "os-exam-gk-hai:T-14",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Phân mảnh bộ nhớ",
+   "type": "single",
+   "stem": "Trong các chiến lược quản lý bộ nhớ, hiện tượng các vùng nhớ tự do, được quản lý đầy đủ nhưng không dùng được do nằm rải rác trong bộ nhớ được gọi là hiện tượng",
+   "options": [
+    {
+     "key": "A",
+     "text": "Phân đoạn trong"
+    },
+    {
+     "key": "B",
+     "text": "Tất cả các đáp án đều đúng"
+    },
+    {
+     "key": "C",
+     "text": "Phân đoạn ngoài"
+    },
+    {
+     "key": "D",
+     "text": "Lỗi trang"
+    },
+    {
+     "key": "E",
+     "text": "Rác trong bộ nhớ"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      22
+     ],
+     "no": "T-14"
+    }
+   ],
+   "student_selected": [
+    "C"
+   ]
+  },
+  {
+   "id": "os-exam-gk-hai:T-17",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Phân mảnh bộ nhớ",
+   "type": "single",
+   "stem": "Khái niệm phân mảnh bộ nhớ là",
+   "options": [
+    {
+     "key": "A",
+     "text": "Vùng nhớ không sử dụng nằm giữa 2 tiến trình bất kỳ"
+    },
+    {
+     "key": "B",
+     "text": "Vùng nhớ được cấp cho tiến trình nhưng không được tiến trình sử dụng"
+    },
+    {
+     "key": "C",
+     "text": "Vùng nhớ không được sử dụng nhưng không được quản lý đầy đủ"
+    },
+    {
+     "key": "D",
+     "text": "Vùng nhớ tự do, được quản lý đầy đủ nhưng nằm rải rác nên không dùng được"
+    },
+    {
+     "key": "E",
+     "text": "Vùng nhớ mà tiến trình không được phép truy cập tới"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      24
+     ],
+     "no": "T-17"
+    },
+    {
+     "doc": "os-note-hai",
+     "pages": [
+      32
+     ],
+     "no": "86"
+    }
+   ],
+   "student_selected": [
+    "D"
+   ]
+  },
+  {
+   "id": "os-exam-gk-hai:T-20",
+   "subject": "operating-systems",
+   "chapter": 3,
+   "topic": "Tài nguyên găng",
+   "type": "multiple",
+   "stem": "Tài nguyên găng của hệ thống là",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tài nguyên có khả năng phục vụ hạn chế"
+    },
+    {
+     "key": "B",
+     "text": "Tài nguyên mà các tiến trình cần cho công việc của mình"
+    },
+    {
+     "key": "C",
+     "text": "Tài nguyên cần đồng thời cho nhiều tiến trình"
+    },
+    {
+     "key": "D",
+     "text": "Tài nguyên luôn được các tiến trình hệ thống sử dụng"
+    }
+   ],
+   "answer": [
+    "A",
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      25
+     ],
+     "no": "T-20"
+    }
+   ],
+   "student_selected": [
+    "A",
+    "C"
+   ]
+  },
+  {
+   "id": "os-exam-gk-hai:T-21",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Phân chương cố định",
+   "type": "single",
+   "stem": "Đặc điểm KHÔNG thuộc về chiến lược quản lý bộ nhớ theo phương pháp phân chương cố định là",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tồn tại hiện tượng phân đoạn ngoài"
+    },
+    {
+     "key": "B",
+     "text": "Không cho phép thực hiện chương trình lớn hơn kích thước bộ nhớ vật lý"
+    },
+    {
+     "key": "C",
+     "text": "Hệ số song song không đổi"
+    },
+    {
+     "key": "D",
+     "text": "Chiến lược phân chương cố định có tất cả đặc điểm này"
+    },
+    {
+     "key": "E",
+     "text": "Tồn tại hiện tượng phân đoạn trong"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      25,
+      26
+     ],
+     "no": "T-21"
+    },
+    {
+     "doc": "os-note-hai",
+     "pages": [
+      30
+     ],
+     "no": "81"
+    }
+   ],
+   "student_selected": [
+    "D"
+   ]
+  },
+  {
+   "id": "os-exam-gk-hai:T-26",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Phân loại hệ điều hành",
+   "type": "single",
+   "stem": "Hệ thống xử lý theo lô đa chương trình KHÔNG thực hiện nhiệm vụ nào dưới đây?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chuyển processor cho tiến trình khác khi tiến trình đang thực hiện yêu cầu vào ra"
+    },
+    {
+     "key": "B",
+     "text": "Nạp một phần chương trình cần thực thi vào bộ nhớ khi thực hiện"
+    },
+    {
+     "key": "C",
+     "text": "Bảo vệ không gian nhớ giữa các tiến trình"
+    },
+    {
+     "key": "D",
+     "text": "Chuyển processor cho tiến trình khác sau mỗi khoảng thời gian xác định"
+    },
+    {
+     "key": "E",
+     "text": "Duy trì nhiều chương trình trong bộ nhớ"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      28
+     ],
+     "no": "T-26"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      11
+     ],
+     "no": "D3-06"
+    },
+    {
+     "doc": "os-note-hai",
+     "pages": [
+      32
+     ],
+     "no": "88"
+    }
+   ],
+   "student_selected": [
+    "C"
+   ]
+  },
+  {
+   "id": "os-exam-gk-hai:T-29",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Cấu trúc nạp động",
+   "type": "single",
+   "stem": "Phát biểu nào là KHÔNG chính xác với cấu trúc nạp động",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hiệu quả sử dụng bộ nhớ phụ thuộc kinh nghiệm của người dùng"
+    },
+    {
+     "key": "B",
+     "text": "Không nhất thiết phải đưa toàn bộ chương trình vào bộ nhớ khi thực hiện."
+    },
+    {
+     "key": "C",
+     "text": "Khi cần thiết có thể đưa một số modul ra ngoài để giải phóng vùng nhớ"
+    },
+    {
+     "key": "D",
+     "text": "Tốc độ thực hiện chậm hơn so với cấu trúc tuyến tính"
+    },
+    {
+     "key": "E",
+     "text": "Hiệu quả sử dụng chương trình không đổi khi tăng kích thước bộ nhớ vật lý"
+    }
+   ],
+   "answer": [
+    "E"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      29
+     ],
+     "no": "T-29"
+    },
+    {
+     "doc": "os-note-hai",
+     "pages": [
+      21
+     ],
+     "no": "47"
+    }
+   ],
+   "student_selected": [
+    "E"
+   ]
+  },
+  {
+   "id": "os-exam-gk-hai:T-38",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Tính chất cơ bản của hệ điều hành",
+   "type": "multiple",
+   "stem": "Các yêu cầu nào dưới đây thuộc về tính hiệu quả của hệ điều hành?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hoạt động phải chính xác tuyệt đối"
+    },
+    {
+     "key": "B",
+     "text": "Giải quyết được bài toán phức tạp dù hạn chế tài nguyên"
+    },
+    {
+     "key": "C",
+     "text": "Dễ sử dụng, có hệ thống trợ giúp người dùng"
+    },
+    {
+     "key": "D",
+     "text": "Thích nghi với thay đổi trong tương lai"
+    },
+    {
+     "key": "E",
+     "text": "Thiết bị chậm không ảnh hưởng tới các thiết bị hoạt động nhanh trong hệ thống"
+    }
+   ],
+   "answer": [
+    "B",
+    "E"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      34,
+      35
+     ],
+     "no": "T-38"
+    }
+   ],
+   "student_selected": [
+    "B",
+    "E"
+   ],
+   "partial": true,
+   "note": "Đề bài bị che trong ảnh; câu hỏi được đoán lại theo các phương án và hai phương án thí sinh chọn."
+  },
+  {
+   "id": "os-exam-gk-hai:T-42",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Phân trang",
+   "type": "single",
+   "stem": "Giả thiết trang vật lý có kích thước 1000B. Địa chỉ tương đối 2356 của một chương trình kích thước 3872B là bao nhiêu nếu các trang logic của chương trình đã được nạp theo thứ tự vào bộ nhớ vật lý tại các trang 7, 4, 9, 6",
+   "options": [
+    {
+     "key": "A",
+     "text": "9356"
+    },
+    {
+     "key": "B",
+     "text": "Lỗi truy nhập"
+    },
+    {
+     "key": "C",
+     "text": "4356"
+    },
+    {
+     "key": "D",
+     "text": "Đáp án khác"
+    },
+    {
+     "key": "E",
+     "text": "6356"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "student",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      36,
+      37
+     ],
+     "no": "T-42"
+    },
+    {
+     "doc": "os-note-hai",
+     "pages": [
+      33
+     ],
+     "no": "90"
+    }
+   ],
+   "student_selected": [
+    "A"
+   ]
+  },
+  {
+   "id": "os-exam-gk-hai:T-45",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Tiêu chuẩn điều phối",
+   "type": "single",
+   "stem": "Tiêu chuẩn thời gian chờ đợi trong các giải thuật điều độ CPU đề cập tới tổng thời gian tiến trình ở trạng thái",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sẵn sàng thực hiện"
+    },
+    {
+     "key": "B",
+     "text": "Sẵn sàng thực hiện và thực hiện"
+    },
+    {
+     "key": "C",
+     "text": "Chờ đợi kết quả vào ra"
+    },
+    {
+     "key": "D",
+     "text": "Chờ đợi kết quả vào ra và thực hiện"
+    },
+    {
+     "key": "E",
+     "text": "Chờ đợi tới lượt sử dụng processor và chờ đợi kết quả vào ra"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      38
+     ],
+     "no": "T-45"
+    },
+    {
+     "doc": "os-exam-gk-hai",
+     "pages": [
+      13
+     ],
+     "no": "D3-19"
+    },
+    {
+     "doc": "os-note-hai",
+     "pages": [
+      31
+     ],
+     "no": "83"
+    }
+   ],
+   "note": "Ảnh cắt mất hai phương án D, E; lấy theo cùng câu này ở os-note-hai trang 31."
+  }
+ ],
+ "shared_question_refs": [
+  "os-exam-ck20241:91b56e",
+  "os-exam-ck20241:cpusched",
+  "os-exam-ck20241:33e5ef",
+  "os-exam-ck20221:deadlock",
+  "os-exam-ck20221:busywait",
+  "os-exam-ck20221:thread",
+  "os-exam-gk-hai:D1-05",
+  "os-exam-gk-hai:D1-13",
+  "os-exam-gk-hai:D1-12",
+  "os-exam-gk-hai:D1-16",
+  "os-exam-gk-hai:D1-17",
+  "os-exam-gk-hai:D1-25",
+  "os-exam-gk-hai:D1-01",
+  "os-exam-ck20221:busywait",
+  "os-exam-gk-hai:D1-23",
+  "os-exam-gk-hai:D1-20",
+  "os-exam-gk-hai:D1-18",
+  "os-exam-gk-hai:D1-19",
+  "os-exam-ck20221:deadlock",
+  "os-exam-gk-hai:D1-14",
+  "os-exam-ck20241:33e5ef",
+  "os-exam-ck20241:cpusched",
+  "os-exam-ck20221:thread",
+  "os-exam-gk-hai:D1-06",
+  "os-exam-gk-hai:D1-07",
+  "os-exam-gk-hai:D1-01",
+  "os-exam-ck20241:cpusched",
+  "os-exam-gk-hai:T-26",
+  "os-exam-gk-hai:D1-12",
+  "os-exam-ck20221:busywait",
+  "os-exam-ck20221:thread",
+  "os-exam-gk-hai:D1-14",
+  "os-exam-gk-hai:D1-16",
+  "os-exam-gk-hai:D1-25",
+  "os-exam-gk-hai:T-45",
+  "os-exam-ck20241:555aed",
+  "os-exam-gk-hai:D1-01",
+  "os-exam-gk-hai:D1-05",
+  "os-exam-gk-hai:D1-06",
+  "os-exam-gk-hai:D1-07",
+  "os-exam-ck20241:cpusched",
+  "os-exam-ck20221:deadlock",
+  "os-exam-gk-hai:D1-14",
+  "os-exam-gk-hai:D1-12",
+  "os-exam-gk-hai:D1-13",
+  "os-exam-gk-hai:D1-17",
+  "os-exam-gk-hai:D1-18",
+  "os-exam-gk-hai:D1-19",
+  "os-exam-gk-hai:D1-20",
+  "os-exam-gk-hai:D1-21",
+  "os-exam-gk-hai:D2-18",
+  "os-exam-gk-hai:D1-25",
+  "os-exam-gk-hai:D1-23",
+  "os-exam-ck20221:thread",
+  "os-exam-gk-hai:D1-05",
+  "os-exam-gk-hai:D1-07",
+  "os-exam-gk-hai:D1-25",
+  "os-exam-ck20221:thread",
+  "os-exam-ck20241:cpusched",
+  "os-exam-ck20241:555aed",
+  "os-exam-ck20221:deadlock",
+  "os-exam-gk-hai:D1-13",
+  "os-exam-gk-hai:D1-12",
+  "os-exam-gk-hai:D1-14",
+  "os-exam-gk-hai:D1-06",
+  "os-exam-gk-hai:D1-16",
+  "os-exam-gk-hai:D1-01"
+ ]
+}

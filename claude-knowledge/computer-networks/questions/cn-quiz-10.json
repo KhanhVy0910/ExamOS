@@ -1,0 +1,294 @@
+{
+ "doc": "cn-quiz-10",
+ "source": "computer-networks/exercises/quizzz hằng tuần/Quiz 10_ DHCP - ARP - ICMP _ Quiz 10_ DHCP - ARP - ICMP _ Chương trình học của IT3080 _ MOOC daotao.ai.pdf",
+ "questions": [
+  {
+   "id": "cn-quiz-10:01",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "DHCP - ARP - ICMP",
+   "type": "single",
+   "stem": "Thông điệp DHCP nào được máy trạm gửi đi để tìm kiếm máy chủ DHCP?",
+   "options": [
+    {
+     "key": "A",
+     "text": "DHCP Discover"
+    },
+    {
+     "key": "B",
+     "text": "DHCP Offer"
+    },
+    {
+     "key": "C",
+     "text": "DHCP Release"
+    },
+    {
+     "key": "D",
+     "text": "DHCP Request"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-10",
+     "pages": [
+      1
+     ],
+     "no": 1,
+     "platform_id": "#0c6b3b"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-10:02",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "DHCP - ARP - ICMP",
+   "type": "single",
+   "stem": "Thông điệp DHCP nào chứa bộ thông số địa chỉ IP của mà server giới thiệu tới client?",
+   "options": [
+    {
+     "key": "A",
+     "text": "DHCP Offer"
+    },
+    {
+     "key": "B",
+     "text": "DHCP Request"
+    },
+    {
+     "key": "C",
+     "text": "DHCP NAK"
+    },
+    {
+     "key": "D",
+     "text": "DHCP ACK"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-10",
+     "pages": [
+      1
+     ],
+     "no": 2,
+     "platform_id": "#d78cff"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-10:03",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "DHCP - ARP - ICMP",
+   "type": "short",
+   "stem": "Nếu thời hạn sử dụng bộ thông số địa chỉ IP được máy chủ DHCP quy định là 12 tiếng thì sau bao nhiêu tiếng, máy trạm cần phải gửi yêu cầu đăng ký gia hạn?",
+   "options": [],
+   "answer": "6",
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-10",
+     "pages": [
+      1
+     ],
+     "no": 3,
+     "platform_id": "#cf59a1"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-10:04",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "DHCP - ARP - ICMP",
+   "type": "single",
+   "stem": "Giao thức ARP thực hiện chức năng gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Gửi thông tin báo lỗi khi chuyển tiếp gói tin IP"
+    },
+    {
+     "key": "B",
+     "text": "Tìm địa chỉ MAC của một nút trong cùng mạng"
+    },
+    {
+     "key": "C",
+     "text": "Tìm địa chỉ IP của một nút trong cùng mạng"
+    },
+    {
+     "key": "D",
+     "text": "Tìm đường đi tới các mạng"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-10",
+     "pages": [
+      1,
+      2
+     ],
+     "no": 4,
+     "platform_id": "#154451"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-10:05",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "DHCP - ARP - ICMP",
+   "type": "single",
+   "stem": "Thông điệp ARP Request được gửi đi theo phương thức nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Multicast"
+    },
+    {
+     "key": "B",
+     "text": "Broadcast"
+    },
+    {
+     "key": "C",
+     "text": "Unicast"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-10",
+     "pages": [
+      2
+     ],
+     "no": 5,
+     "platform_id": "#5389d9"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-10:06",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "DHCP - ARP - ICMP",
+   "type": "single",
+   "stem": "Công cụ ping gửi đi thông điệp nào sau đây?",
+   "options": [
+    {
+     "key": "A",
+     "text": "ICMP Echo Request"
+    },
+    {
+     "key": "B",
+     "text": "ICMP Echo Reply"
+    },
+    {
+     "key": "C",
+     "text": "Destination Network Unknow"
+    },
+    {
+     "key": "D",
+     "text": "Destination Network Unreachable"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-10",
+     "pages": [
+      2
+     ],
+     "no": 6,
+     "platform_id": "#50d84d"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-10:07",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "DHCP - ARP - ICMP",
+   "type": "short",
+   "stem": "Thông điệp ICMP Echo Reply có giá trị trường Type là bao nhiêu?",
+   "options": [],
+   "answer": "0",
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-10",
+     "pages": [
+      2
+     ],
+     "no": 7,
+     "platform_id": "#89e150"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-10:08",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "DHCP - ARP - ICMP",
+   "type": "single",
+   "stem": "Thông điệp ICMP Time Exceeded được một nút gửi đi khi nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nhận được gói tin IP bị phân mảnh"
+    },
+    {
+     "key": "B",
+     "text": "Nhận được gói tin có giá trị TTL = 0"
+    },
+    {
+     "key": "C",
+     "text": "Hàng đợi chờ chuyển tiếp gói tin bị đầy"
+    },
+    {
+     "key": "D",
+     "text": "Không tìm thấy đường đi để chuyển tiếp gói tin"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-10",
+     "pages": [
+      2,
+      3
+     ],
+     "no": 8,
+     "platform_id": "#84736b"
+    }
+   ]
+  }
+ ]
+}

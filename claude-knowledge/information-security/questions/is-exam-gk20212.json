@@ -1,0 +1,121 @@
+{
+ "doc": "is-exam-gk20212",
+ "source": "information-security/past-exams/An-toàn-thông-tin-giữa-kì-20212.pdf",
+ "questions": [
+  {
+   "id": "is-exam-gk20212:01a",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã cổ điển",
+   "type": "short",
+   "stem": "(Làm câu a nếu chữ số hàng chục của MSSV là lẻ, câu b nếu chẵn.) a) Bên cạnh cách phá giải mã Vigenere bằng sử dụng IC vẫn còn cách làm khác. Em hãy trình bày ý tưởng và đưa ra ví dụ cụ thể một cách làm khác.",
+   "options": [],
+   "answer": "Phép thử Kasiski: tìm các cụm ký tự lặp lại trong bản mã, độ dài khoá nhiều khả năng là ước của các khoảng cách giữa chúng.",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20212",
+     "pages": [
+      2
+     ],
+     "no": "01a"
+    }
+   ],
+   "explanation": "Ý tưởng: nếu cùng một cụm bản rõ rơi vào cùng vị trí của khoá thì cho cùng một cụm bản mã, khi đó khoảng cách giữa hai lần xuất hiện là bội của độ dài khoá. Các bước: (1) tìm các cụm ≥ 3 ký tự lặp lại; (2) lấy khoảng cách, tính ƯCLN để đoán độ dài khoá d; (3) chia bản mã thành d nhóm theo vị trí mod d, mỗi nhóm là một mã dịch vòng, phá bằng phân tích tần suất. Ví dụ: khoá ABC (d = 3), bản rõ THEXYZTHE → bản mã TIGXZBTIG; cụm TIG lặp với khoảng cách 6, các ước 2, 3, 6 là ứng viên, trong đó có 3 đúng. Mật mã Vigenère: is-lec-b02 trang 9."
+  },
+  {
+   "id": "is-exam-gk20212:01b",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã cổ điển",
+   "type": "short",
+   "stem": "b) Hãy viết một chương trình con bằng C, Pascal hay một đoạn pseudo-code hoặc vẽ flowchart để tính IC cho một chuỗi ký tự được lưu trong một biến S, sao cho chỉ cần một lần duy nhất duyệt qua chuỗi ký tự.",
+   "options": [],
+   "answer": "double IC(const char *S){ long f[26]={0}, n=0, t=0; for(; *S; S++){ int c=toupper((unsigned char)*S)-'A'; if(c>=0 && c<26){ t+=f[c]; f[c]++; n++; } } return n<2 ? 0 : 2.0*t/(n*(double)(n-1)); }",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20212",
+     "pages": [
+      2
+     ],
+     "no": "01b"
+    }
+   ],
+   "explanation": "$IC = \\dfrac{\\sum_i f_i(f_i-1)}{n(n-1)}$. Khi gặp ký tự c lần thứ $f_c+1$, số cặp trùng tăng thêm $f_c$; do đó cộng dồn t += f[c] trước khi tăng f[c], cuối vòng lặp t = Σ f(f−1)/2. Chỉ duyệt chuỗi một lần, không cần biết trước độ dài."
+  },
+  {
+   "id": "is-exam-gk20212:02a",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Mật mã khóa công khai",
+   "type": "short",
+   "stem": "(Làm câu a nếu chữ số hàng đơn vị ĐV của MSSV là lẻ, câu b nếu chẵn.) a) Alice tạo ra một hệ RSA có e=111. Cô \"trót\" lộ ra với Eve là đã chọn p và q nằm trong khoảng (ĐV%4+2)*10 và (ĐV%4+4)*10. Hãy phân tích khả năng Eve có thể đoán ra được d? Xác suất đoán thành công là bao nhiêu?",
+   "options": [],
+   "answer": "Eve đoán được chắc chắn (xác suất 1). ĐV ∈ {1,5,9}: p, q = 41, 47, d = 431. ĐV ∈ {3,7}: p, q = 53, 59, d = 951.",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20212",
+     "pages": [
+      2
+     ],
+     "no": "02a"
+    }
+   ],
+   "explanation": "Điều kiện gcd(e, φ(n)) = 1 với e = 111 = 3·37 loại mọi số nguyên tố p mà p−1 chia hết cho 3 hoặc 37. ĐV lẻ nên ĐV%4 = 1 hoặc 3. Khoảng (30, 50): các số nguyên tố 31, 37, 41, 43, 47; loại 31, 37, 43 (p−1 chia hết cho 3) → chỉ còn 41 và 47, φ = 40·46 = 1840, d = 111^{-1} mod 1840 = 431. Khoảng (50, 70): 53, 59, 61, 67; loại 61, 67 → 53 và 59, φ = 52·58 = 3016, d = 951. Mỗi trường hợp chỉ có một cặp (p ≠ q) nên xác suất là 1."
+  },
+  {
+   "id": "is-exam-gk20212:02b",
+   "subject": "information-security",
+   "chapter": 2,
+   "topic": "Số học đồng dư",
+   "type": "short",
+   "stem": "b) Để tính toán nghịch đảo modulo, một học sinh đã viết ra giấy nháp bảng tính theo thuật toán GCD mở rộng nhưng hàng thứ hai đã vô tình bị hỏng vì một vài giọt nước rơi làm nhòe; nội dung bảng như dưới đây. Hãy khôi phục lại bảng đầy đủ và nêu hai số được cho trong phép tính nghịch đảo modulo.\n| n1 | n2 | r | q | a1 | b1 | a2 | b2 |\n|---|---|---|---|---|---|---|---|\n| ? | ? | ? | ? | ? | ? | ? | ? |\n| 11 | 4 | 3 | 2 | 0 | 1 | 1 | −3 |\n| 4 | 3 | 1 | 1 | 1 | −3 | −2 | 7 |\n| 2 | 1 | 0 | 3 | −2 | 7 | 3 | −10 |",
+   "options": [],
+   "answer": "Hàng bị nhòe: n1 = 37, n2 = 11, r = 4, q = 3, a1 = 1, b1 = 0, a2 = 0, b2 = 1. Phép tính là 11⁻¹ mod 37 = −10 ≡ 27.",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20212",
+     "pages": [
+      2
+     ],
+     "no": "02b"
+    }
+   ],
+   "explanation": "Mỗi hàng: n1 = q·n2 + r; hàng sau có n1' = n2, n2' = r, a1' = a2, a2' = a1 − q·a2 (tương tự b). Từ hàng dưới (n1 = 11, n2 = 4) suy ra n2 = 11, r = 4. Hàng đầu luôn có a1 = 1, b1 = 0, a2 = 0, b2 = 1; vì b2' = 0 − q·1 = −3 nên q = 3, n1 = 3·11 + 4 = 37. Kết thúc: 3·37 − 10·11 = 1 nên 11⁻¹ mod 37 = −10 ≡ 27 (11·27 = 297 = 8·37 + 1).",
+   "note": "Ô n1 của hàng cuối trong đề in là 2; theo thuật toán phải là 3 (= n2 của hàng trên, và 3 = 3·1 + 0). Đây là lỗi in của đề, bảng ở trên giữ nguyên bản gốc.",
+   "images": [
+    "assets/questions/is-exam-gk20212_02b-1.webp"
+   ]
+  },
+  {
+   "id": "is-exam-gk20212:03",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Xác thực thông điệp",
+   "type": "short",
+   "stem": "Một thầy giáo nêu lên một vấn đề chung là cần xây dưng giải pháp xác thực thông tin (thông điệp) trong hầu hết các dich vụ và ứng dụng mạng trong thực tế, tuy nhiên tùy theo từng tình huống thực tế, công cụ mật mã được lựa chọn để xây dựng giải pháp xác thực có thể khác nhau. Thầy yêu cầu sinh viên thử nêu lên những vấn đề ứng dụng cụ thể và công cụ mật mã cho xác thực thông điệp phù hợp. Alice nêu ứng dụng thư điện tử email và Bob nêu một ứng dụng truyền thông đa phương tiện với những giải pháp xác thực sử dụng công cụ mật mã khác nhau. Thầy giáo đồng ý với cả 2 bạn. Em hãy thử suy đoán xem các công cụ mật mã nào được 2 bạn đề xuất cho bài toán ứng dụng tương ứng và phân tích sự hợp lý của mỗi lựa chọn.",
+   "options": [],
+   "answer": "Email: chữ ký số (kết hợp hàm băm). Truyền thông đa phương tiện: MAC/HMAC (hoặc mật mã có xác thực AEAD) với khoá phiên.",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20212",
+     "pages": [
+      3
+     ],
+     "no": "03"
+    }
+   ],
+   "explanation": "Email: hai bên không cùng trực tuyến và thường chưa có khoá chung; một thư gửi được cho nhiều người; cần chống phủ nhận; số thông điệp ít nên chi phí mật mã khoá công khai chấp nhận được. Chữ ký số đáp ứng đủ. Đa phương tiện: luồng nhiều gói nhỏ, yêu cầu thời gian thực; hai bên đang có phiên nên thoả thuận được khoá đối xứng; thường không cần chống phủ nhận. MAC tính nhanh hơn chữ ký nhiều lần và tag ngắn nên hợp lý; cần thêm số thứ tự để chống phát lại. Bài giảng: is-lec-b03 trang 17, 25, 53, 74."
+  }
+ ],
+ "shared_question_refs": []
+}

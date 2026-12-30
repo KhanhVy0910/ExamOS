@@ -1,0 +1,1249 @@
+[
+ {
+  "id": "cn-lab",
+  "kind": "lab",
+  "source": "input-materials/computer-networks/exercises/tài liệu thực hành.pdf",
+  "status": "PROCESSED",
+  "pages": 49,
+  "unprocessed": [],
+  "questions": 22,
+  "note": "",
+  "outputs": [
+   "sources/cn-lab.md",
+   "questions/cn-lab.json"
+  ]
+ },
+ {
+  "id": "cn-quiz-10",
+  "kind": "mooc-quiz",
+  "source": "input-materials/computer-networks/exercises/quizzz hằng tuần/Quiz 10_ DHCP - ARP - ICMP _ Quiz 10_ DHCP - ARP - ICMP _ Chương trình học của IT3080 _ MOOC daotao.ai.pdf",
+  "status": "PROCESSED",
+  "pages": 3,
+  "unprocessed": [],
+  "questions": 8,
+  "note": "",
+  "outputs": [
+   "sources/cn-quiz-10.md",
+   "questions/cn-quiz-10.json"
+  ]
+ },
+ {
+  "id": "cn-quiz-11",
+  "kind": "mooc-quiz",
+  "source": "input-materials/computer-networks/exercises/quizzz hằng tuần/Quiz 11_ Giao thức UDP và TCP (1) _ Quiz 11_ Giao thức UDP và TCP _ Chương trình học của IT3080 _ MOOC daotao.ai.pdf",
+  "status": "PROCESSED",
+  "pages": 4,
+  "unprocessed": [],
+  "questions": 13,
+  "note": "",
+  "outputs": [
+   "sources/cn-quiz-11.md",
+   "questions/cn-quiz-11.json"
+  ]
+ },
+ {
+  "id": "cn-quiz-12",
+  "kind": "mooc-quiz",
+  "source": "input-materials/computer-networks/exercises/quizzz hằng tuần/Quiz 12_ Giao thức TCP (2) _ Quiz 12_ Giao thức TCP (2) _ Chương trình học của IT3080 _ MOOC daotao.ai.pdf",
+  "status": "PROCESSED",
+  "pages": 5,
+  "unprocessed": [],
+  "questions": 15,
+  "note": "",
+  "outputs": [
+   "sources/cn-quiz-12.md",
+   "questions/cn-quiz-12.json"
+  ]
+ },
+ {
+  "id": "cn-quiz-01",
+  "kind": "mooc-quiz",
+  "source": "input-materials/computer-networks/exercises/quizzz hằng tuần/Quiz 1_ Các khái niệm cơ bản trong Mạng máy tính _ Quiz 1_ Các khái niệm cơ bản trong Mạng máy tính _ Chương trình học của IT3080 _ MOOC daotao.ai.pdf",
+  "status": "PROCESSED",
+  "pages": 2,
+  "unprocessed": [],
+  "questions": 4,
+  "note": "",
+  "outputs": [
+   "sources/cn-quiz-01.md",
+   "questions/cn-quiz-01.json"
+  ]
+ },
+ {
+  "id": "cn-quiz-02",
+  "kind": "mooc-quiz",
+  "source": "input-materials/computer-networks/exercises/quizzz hằng tuần/Quiz 2_ Kỹ thuật chuyển mạch gói và kiến trúc phân tầng _ Quiz 2_ Kỹ thuật chuyển mạch gói và kiến trúc phân tầng _ Chương trình học của IT3080 _ MOOC daotao.ai.pdf",
+  "status": "PROCESSED",
+  "pages": 4,
+  "unprocessed": [],
+  "questions": 11,
+  "note": "",
+  "outputs": [
+   "sources/cn-quiz-02.md",
+   "questions/cn-quiz-02.json"
+  ]
+ },
+ {
+  "id": "cn-quiz-03",
+  "kind": "mooc-quiz",
+  "source": "input-materials/computer-networks/exercises/quizzz hằng tuần/Quiz 3_ Tầng vật lý _ Quiz 3_ Tầng vật lý _ Chương trình học của IT3080 _ MOOC daotao.ai.pdf",
+  "status": "PROCESSED",
+  "pages": 3,
+  "unprocessed": [],
+  "questions": 7,
+  "note": "",
+  "outputs": [
+   "sources/cn-quiz-03.md",
+   "questions/cn-quiz-03.json"
+  ]
+ },
+ {
+  "id": "cn-quiz-04",
+  "kind": "mooc-quiz",
+  "source": "input-materials/computer-networks/exercises/quizzz hằng tuần/Quiz 4 - Tầng liên kết dữ liệu (1) _ Quiz 4 - Tầng liên kết dữ liệu (1) _ Chương trình học của IT3080 _ MOOC daotao.ai.pdf",
+  "status": "PROCESSED",
+  "pages": 2,
+  "unprocessed": [],
+  "questions": 6,
+  "note": "",
+  "outputs": [
+   "sources/cn-quiz-04.md",
+   "questions/cn-quiz-04.json"
+  ]
+ },
+ {
+  "id": "cn-quiz-05",
+  "kind": "mooc-quiz",
+  "source": "input-materials/computer-networks/exercises/quizzz hằng tuần/Quiz 5 - Tầng liên kết dữ liệu (2) _ Quiz 5 - Tầng liên kết dữ liệu (2) _ Chương trình học của IT3080 _ MOOC daotao.ai.pdf",
+  "status": "PROCESSED",
+  "pages": 3,
+  "unprocessed": [],
+  "questions": 8,
+  "note": "",
+  "outputs": [
+   "sources/cn-quiz-05.md",
+   "questions/cn-quiz-05.json"
+  ]
+ },
+ {
+  "id": "cn-quiz-06",
+  "kind": "mooc-quiz",
+  "source": "input-materials/computer-networks/exercises/quizzz hằng tuần/Quiz 6_ Tổng quan về tầng mạng và giao thức IP(1) _ Quiz 6_ Tổng quan về tầng mạng và giao thức IP(1) _ Chương trình học của IT3080 _ MOOC daotao.ai.pdf",
+  "status": "PROCESSED",
+  "pages": 2,
+  "unprocessed": [],
+  "questions": 6,
+  "note": "",
+  "outputs": [
+   "sources/cn-quiz-06.md",
+   "questions/cn-quiz-06.json"
+  ]
+ },
+ {
+  "id": "cn-quiz-07",
+  "kind": "mooc-quiz",
+  "source": "input-materials/computer-networks/exercises/quizzz hằng tuần/Quiz 7_ Giao thức IPv4 (2) _ Quiz 7_ Giao thức IPv4 (2) _ Chương trình học của IT3080 _ MOOC daotao.ai.pdf",
+  "status": "PROCESSED",
+  "pages": 5,
+  "unprocessed": [],
+  "questions": 12,
+  "note": "",
+  "outputs": [
+   "sources/cn-quiz-07.md",
+   "questions/cn-quiz-07.json"
+  ]
+ },
+ {
+  "id": "cn-quiz-08",
+  "kind": "mooc-quiz",
+  "source": "input-materials/computer-networks/exercises/quizzz hằng tuần/Quiz _ Quiz 8_ Giao thức IPv4 (3) _ Chương trình học của IT3080 _ MOOC daotao.ai.pdf",
+  "status": "PROCESSED",
+  "pages": 3,
+  "unprocessed": [],
+  "questions": 9,
+  "note": "",
+  "outputs": [
+   "sources/cn-quiz-08.md",
+   "questions/cn-quiz-08.json"
+  ]
+ },
+ {
+  "id": "cn-link-quiz",
+  "kind": "bookmark",
+  "source": "input-materials/computer-networks/exercises/quizzz khác/IT3080 - Quiz.html",
+  "status": "NOT_PROCESSED",
+  "pages": null,
+  "unprocessed": [
+   "liên kết Google Drive ngoài"
+  ],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/cn-link-quiz.md"
+  ]
+ },
+ {
+  "id": "cn-bank-a-fixed",
+  "kind": "question-bank",
+  "source": "input-materials/computer-networks/exercises/quizzz khác/IT3080_MMT_Quiz_Bank-đaz-sửa.pdf",
+  "status": "PROCESSED",
+  "pages": 30,
+  "unprocessed": [],
+  "questions": 159,
+  "note": "",
+  "outputs": [
+   "sources/cn-bank-a-fixed.md",
+   "questions/cn-bank-a-fixed.json"
+  ]
+ },
+ {
+  "id": "cn-bank-a",
+  "kind": "question-bank",
+  "source": "input-materials/computer-networks/exercises/quizzz khác/IT3080_MMT_Quiz_Bank.pdf",
+  "status": "PROCESSED",
+  "pages": 30,
+  "unprocessed": [],
+  "questions": 159,
+  "note": "Bản cũ của cn-bank-a-fixed",
+  "outputs": [
+   "sources/cn-bank-a.md"
+  ]
+ },
+ {
+  "id": "cn-bank-crypto",
+  "kind": "question-bank",
+  "source": "input-materials/computer-networks/exercises/quizzz khác/Ngan_hang_de_thi_trac_nghiem_mon_mang_ma.pdf",
+  "status": "PROCESSED",
+  "pages": 8,
+  "unprocessed": [],
+  "questions": 100,
+  "note": "",
+  "outputs": [
+   "sources/cn-bank-crypto.md",
+   "questions/cn-bank-crypto.json"
+  ]
+ },
+ {
+  "id": "cn-lec-ch01",
+  "kind": "slides",
+  "source": "input-materials/computer-networks/lectures/IT3080_Chap01.pdf",
+  "status": "PROCESSED",
+  "pages": 134,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/cn-lec-ch01.md"
+  ]
+ },
+ {
+  "id": "cn-lec-ch02",
+  "kind": "slides",
+  "source": "input-materials/computer-networks/lectures/asset-v1_SoICT+IT3080+TungBT+type@asset+block@IT3080_Chap02.pdf",
+  "status": "PROCESSED",
+  "pages": 34,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/cn-lec-ch02.md"
+  ]
+ },
+ {
+  "id": "cn-lec-ch03",
+  "kind": "slides",
+  "source": "input-materials/computer-networks/lectures/asset-v1_SoICT+IT3080+TungBT+type@asset+block@IT3080_Chap03.pdf",
+  "status": "PROCESSED",
+  "pages": 76,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/cn-lec-ch03.md"
+  ]
+ },
+ {
+  "id": "cn-lec-ch04",
+  "kind": "slides",
+  "source": "input-materials/computer-networks/lectures/asset-v1_SoICT+IT3080+TungBT+type@asset+block@IT3080_Chap04.pdf",
+  "status": "PROCESSED",
+  "pages": 159,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/cn-lec-ch04.md"
+  ]
+ },
+ {
+  "id": "cn-lec-ch05",
+  "kind": "slides",
+  "source": "input-materials/computer-networks/lectures/asset-v1_SoICT+IT3080+TungBT+type@asset+block@IT3080_Chap05.pdf",
+  "status": "PROCESSED",
+  "pages": 76,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/cn-lec-ch05.md"
+  ]
+ },
+ {
+  "id": "cn-lec-ch06",
+  "kind": "slides",
+  "source": "input-materials/computer-networks/lectures/asset-v1_SoICT+IT3080+TungBT+type@asset+block@IT3080_Chap06.pdf",
+  "status": "PROCESSED",
+  "pages": 76,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/cn-lec-ch06.md"
+  ]
+ },
+ {
+  "id": "cn-ol-mmt",
+  "kind": "outline",
+  "source": "input-materials/computer-networks/lectures/đề cương ôn tập/MMT.docx",
+  "status": "PROCESSED",
+  "pages": 25,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/cn-ol-mmt.md"
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop",
+  "kind": "outline",
+  "source": "input-materials/computer-networks/lectures/đề cương ôn tập/MMT_tonghop-1.pdf",
+  "status": "PROCESSED",
+  "pages": 27,
+  "unprocessed": [],
+  "questions": 79,
+  "note": "",
+  "outputs": [
+   "sources/cn-ol-tonghop.md",
+   "questions/cn-ol-tonghop.json"
+  ]
+ },
+ {
+  "id": "cn-ol-ledung",
+  "kind": "outline",
+  "source": "input-materials/computer-networks/lectures/đề cương ôn tập/mang-may-tinh_le-dung_mang-may-tinh_k47 - [cuuduongthancong.com].pdf",
+  "status": "PROCESSED",
+  "pages": 7,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "",
+  "outputs": [
+   "sources/cn-ol-ledung.md"
+  ]
+ },
+ {
+  "id": "cn-ol-decuong",
+  "kind": "outline",
+  "source": "input-materials/computer-networks/lectures/đề cương ôn tập/Đề-cương-ôn-tập-MMT.docx",
+  "status": "PROCESSED",
+  "pages": 13,
+  "unprocessed": [],
+  "questions": 79,
+  "note": "79 câu trùng cn-ol-tonghop",
+  "outputs": [
+   "sources/cn-ol-decuong.md"
+  ]
+ },
+ {
+  "id": "cn-exam-20181",
+  "kind": "exam",
+  "source": "input-materials/computer-networks/past-exams/20181-D1.pdf",
+  "status": "PROCESSED",
+  "pages": 4,
+  "unprocessed": [],
+  "questions": 13,
+  "note": "",
+  "outputs": [
+   "sources/cn-exam-20181.md",
+   "questions/cn-exam-20181.json"
+  ]
+ },
+ {
+  "id": "cn-exam-final-scan",
+  "kind": "scan-exam",
+  "source": "input-materials/computer-networks/past-exams/Computer Network final exam.pdf",
+  "status": "PROCESSED",
+  "pages": 36,
+  "unprocessed": [],
+  "questions": 60,
+  "note": "",
+  "outputs": [
+   "sources/cn-exam-final-scan.md",
+   "questions/cn-exam-final-scan.json"
+  ]
+ },
+ {
+  "id": "cn-exam-dapan1",
+  "kind": "exam",
+  "source": "input-materials/computer-networks/past-exams/DapAnDe1.pdf",
+  "status": "PROCESSED",
+  "pages": 7,
+  "unprocessed": [],
+  "questions": 2,
+  "note": "",
+  "outputs": [
+   "sources/cn-exam-dapan1.md",
+   "questions/cn-exam-dapan1.json"
+  ]
+ },
+ {
+  "id": "cn-exam-dapan2",
+  "kind": "exam",
+  "source": "input-materials/computer-networks/past-exams/DapAnDe2.pdf",
+  "status": "PROCESSED",
+  "pages": 7,
+  "unprocessed": [],
+  "questions": 13,
+  "note": "",
+  "outputs": [
+   "sources/cn-exam-dapan2.md",
+   "questions/cn-exam-dapan2.json"
+  ]
+ },
+ {
+  "id": "cn-exam-20212",
+  "kind": "exam",
+  "source": "input-materials/computer-networks/past-exams/De-thi_MMT_20212- Lớp CNTT.doc",
+  "status": "PROCESSED",
+  "pages": 2,
+  "unprocessed": [],
+  "questions": 10,
+  "note": "",
+  "outputs": [
+   "sources/cn-exam-20212.md",
+   "questions/cn-exam-20212.json"
+  ]
+ },
+ {
+  "id": "cn-exam-de1-final-docx",
+  "kind": "exam",
+  "source": "input-materials/computer-networks/past-exams/De1_DapAn_Final.docx",
+  "status": "PROCESSED",
+  "pages": 3,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "Trùng cn-exam-de1-final",
+  "outputs": [
+   "sources/cn-exam-de1-final-docx.md"
+  ]
+ },
+ {
+  "id": "cn-exam-de1-final",
+  "kind": "exam",
+  "source": "input-materials/computer-networks/past-exams/De1_DapAn_Final.pdf",
+  "status": "PROCESSED",
+  "pages": 3,
+  "unprocessed": [],
+  "questions": 5,
+  "note": "",
+  "outputs": [
+   "sources/cn-exam-de1-final.md",
+   "questions/cn-exam-de1-final.json"
+  ]
+ },
+ {
+  "id": "cn-exam-gk20211",
+  "kind": "exam",
+  "source": "input-materials/computer-networks/past-exams/GK 20211.pdf",
+  "status": "PROCESSED",
+  "pages": 2,
+  "unprocessed": [],
+  "questions": 7,
+  "note": "",
+  "outputs": [
+   "sources/cn-exam-gk20211.md",
+   "questions/cn-exam-gk20211.json"
+  ]
+ },
+ {
+  "id": "cn-exam-gk20211-giai",
+  "kind": "scan-exam",
+  "source": "input-materials/computer-networks/past-exams/Giải đề GK 20211.pdf",
+  "status": "PROCESSED",
+  "pages": 6,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "Lời giải, đã gắn vào câu của cn-exam-gk20211",
+  "outputs": [
+   "sources/cn-exam-gk20211-giai.md"
+  ]
+ },
+ {
+  "id": "cn-exam-k53",
+  "kind": "exam",
+  "source": "input-materials/computer-networks/past-exams/MTT k53.pdf",
+  "status": "PROCESSED",
+  "pages": 7,
+  "unprocessed": [],
+  "questions": 70,
+  "note": "",
+  "outputs": [
+   "sources/cn-exam-k53.md",
+   "questions/cn-exam-k53.json"
+  ]
+ },
+ {
+  "id": "cn-exam-gk20202",
+  "kind": "exam",
+  "source": "input-materials/computer-networks/past-exams/Midterm-20202-online.pdf",
+  "status": "PROCESSED",
+  "pages": 2,
+  "unprocessed": [],
+  "questions": 6,
+  "note": "",
+  "outputs": [
+   "sources/cn-exam-gk20202.md",
+   "questions/cn-exam-gk20202.json"
+  ]
+ },
+ {
+  "id": "cn-exam-ck20221",
+  "kind": "scan-exam",
+  "source": "input-materials/computer-networks/past-exams/Mạng máy tính - cuối kì 20221.pdf",
+  "status": "PROCESSED",
+  "pages": 13,
+  "unprocessed": [],
+  "questions": 45,
+  "note": "",
+  "outputs": [
+   "sources/cn-exam-ck20221.md",
+   "questions/cn-exam-ck20221.json"
+  ]
+ },
+ {
+  "id": "cn-exam-ck20222",
+  "kind": "exam",
+  "source": "input-materials/computer-networks/past-exams/mmt-cki(2022.2).docx",
+  "status": "PROCESSED",
+  "pages": 16,
+  "unprocessed": [],
+  "questions": 45,
+  "note": "",
+  "outputs": [
+   "sources/cn-exam-ck20222.md",
+   "questions/cn-exam-ck20222.json"
+  ]
+ },
+ {
+  "id": "cn-exam-ck20241",
+  "kind": "exam",
+  "source": "input-materials/computer-networks/past-exams/mmt-cki(2024.1).docx",
+  "status": "PROCESSED",
+  "pages": 25,
+  "unprocessed": [],
+  "questions": 142,
+  "note": "",
+  "outputs": [
+   "sources/cn-exam-ck20241.md",
+   "questions/cn-exam-ck20241.json"
+  ]
+ },
+ {
+  "id": "cn-exam-ck20231",
+  "kind": "exam",
+  "source": "input-materials/computer-networks/past-exams/mmt-cki-2023.1.docx",
+  "status": "PROCESSED",
+  "pages": 2,
+  "unprocessed": [],
+  "questions": 2,
+  "note": "",
+  "outputs": [
+   "sources/cn-exam-ck20231.md",
+   "questions/cn-exam-ck20231.json"
+  ]
+ },
+ {
+  "id": "cn-exam-ck-tuluan",
+  "kind": "exam",
+  "source": "input-materials/computer-networks/past-exams/mmt-cki-tluan.docx",
+  "status": "PROCESSED",
+  "pages": 2,
+  "unprocessed": [],
+  "questions": 6,
+  "note": "",
+  "outputs": [
+   "sources/cn-exam-ck-tuluan.md",
+   "questions/cn-exam-ck-tuluan.json"
+  ]
+ },
+ {
+  "id": "cn-bank-b",
+  "kind": "question-bank",
+  "source": "input-materials/computer-networks/past-exams/mmt-ngan-hang-cau-hoi.docx",
+  "status": "PROCESSED",
+  "pages": 30,
+  "unprocessed": [],
+  "questions": 159,
+  "note": "Trùng cn-bank-c",
+  "outputs": [
+   "sources/cn-bank-b.md"
+  ]
+ },
+ {
+  "id": "cn-bank-c",
+  "kind": "question-bank",
+  "source": "input-materials/computer-networks/past-exams/trac-nghiem-tong-hop.pdf",
+  "status": "PROCESSED",
+  "pages": 45,
+  "unprocessed": [],
+  "questions": 233,
+  "note": "",
+  "outputs": [
+   "sources/cn-bank-c.md",
+   "questions/cn-bank-c.json"
+  ]
+ },
+ {
+  "id": "cn-photo-s01",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/01.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 1,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-s01.md",
+   "questions/cn-photo-s01.json"
+  ]
+ },
+ {
+  "id": "cn-photo-s02",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/02.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 1,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-s02.md",
+   "questions/cn-photo-s02.json"
+  ]
+ },
+ {
+  "id": "cn-photo-s03",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/03.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 1,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-s03.md",
+   "questions/cn-photo-s03.json"
+  ]
+ },
+ {
+  "id": "cn-photo-s04",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/04.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 1,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-s04.md",
+   "questions/cn-photo-s04.json"
+  ]
+ },
+ {
+  "id": "cn-photo-s05",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/05.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 1,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-s05.md",
+   "questions/cn-photo-s05.json"
+  ]
+ },
+ {
+  "id": "cn-photo-s06",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/06.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 2,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-s06.md",
+   "questions/cn-photo-s06.json"
+  ]
+ },
+ {
+  "id": "cn-photo-s07",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/07.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 1,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-s07.md",
+   "questions/cn-photo-s07.json"
+  ]
+ },
+ {
+  "id": "cn-photo-s08",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/08.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 1,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-s08.md",
+   "questions/cn-photo-s08.json"
+  ]
+ },
+ {
+  "id": "cn-photo-s09",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/09.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 3,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-s09.md",
+   "questions/cn-photo-s09.json"
+  ]
+ },
+ {
+  "id": "cn-photo-t01",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/1.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 3,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-t01.md",
+   "questions/cn-photo-t01.json"
+  ]
+ },
+ {
+  "id": "cn-photo-t10",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/10.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 1,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-t10.md",
+   "questions/cn-photo-t10.json"
+  ]
+ },
+ {
+  "id": "cn-photo-t11",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/11.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 1,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-t11.md",
+   "questions/cn-photo-t11.json"
+  ]
+ },
+ {
+  "id": "cn-photo-t12",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/12.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 1,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-t12.md",
+   "questions/cn-photo-t12.json"
+  ]
+ },
+ {
+  "id": "cn-photo-t13",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/13.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 1,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-t13.md",
+   "questions/cn-photo-t13.json"
+  ]
+ },
+ {
+  "id": "cn-photo-t14",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/14.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 1,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-t14.md",
+   "questions/cn-photo-t14.json"
+  ]
+ },
+ {
+  "id": "cn-photo-t15",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/15.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 1,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-t15.md",
+   "questions/cn-photo-t15.json"
+  ]
+ },
+ {
+  "id": "cn-photo-t02",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/2.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 2,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-t02.md",
+   "questions/cn-photo-t02.json"
+  ]
+ },
+ {
+  "id": "cn-photo-t03",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/3.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 15,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-t03.md",
+   "questions/cn-photo-t03.json"
+  ]
+ },
+ {
+  "id": "cn-photo-t04",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/4.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 2,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-t04.md",
+   "questions/cn-photo-t04.json"
+  ]
+ },
+ {
+  "id": "cn-photo-t05",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/5.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 1,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-t05.md",
+   "questions/cn-photo-t05.json"
+  ]
+ },
+ {
+  "id": "cn-photo-t06",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/6.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 17,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-t06.md",
+   "questions/cn-photo-t06.json"
+  ]
+ },
+ {
+  "id": "cn-photo-t07",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/7.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 3,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-t07.md",
+   "questions/cn-photo-t07.json"
+  ]
+ },
+ {
+  "id": "cn-photo-r837",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/Hình rnh837.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 1,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-r837.md",
+   "questions/cn-photo-r837.json"
+  ]
+ },
+ {
+  "id": "cn-photo-r838",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/Hình rnh838.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 1,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-r838.md",
+   "questions/cn-photo-r838.json"
+  ]
+ },
+ {
+  "id": "cn-photo-r839",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/Hình rnh839.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 1,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-r839.md",
+   "questions/cn-photo-r839.json"
+  ]
+ },
+ {
+  "id": "cn-photo-r840",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/Hình rnh840.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 1,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-r840.md",
+   "questions/cn-photo-r840.json"
+  ]
+ },
+ {
+  "id": "cn-photo-r841",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/Hình rnh841.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 8,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-r841.md",
+   "questions/cn-photo-r841.json"
+  ]
+ },
+ {
+  "id": "cn-photo-r842",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/Hình rnh842.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 7,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-r842.md",
+   "questions/cn-photo-r842.json"
+  ]
+ },
+ {
+  "id": "cn-photo-r843",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/Hình rnh843.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 6,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-r843.md",
+   "questions/cn-photo-r843.json"
+  ]
+ },
+ {
+  "id": "cn-photo-r844",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/Hình rnh844.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 3,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-r844.md",
+   "questions/cn-photo-r844.json"
+  ]
+ },
+ {
+  "id": "cn-photo-r845",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/Hình rnh845.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 3,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-r845.md",
+   "questions/cn-photo-r845.json"
+  ]
+ },
+ {
+  "id": "cn-photo-mmt",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/MMT.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 1,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-mmt.md",
+   "questions/cn-photo-mmt.json"
+  ]
+ },
+ {
+  "id": "cn-photo-mmt1",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/MMT1.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 1,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-mmt1.md",
+   "questions/cn-photo-mmt1.json"
+  ]
+ },
+ {
+  "id": "cn-photo-mmt10",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/MMT10.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 1,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-mmt10.md",
+   "questions/cn-photo-mmt10.json"
+  ]
+ },
+ {
+  "id": "cn-photo-mmt11",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/MMT11.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 1,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-mmt11.md",
+   "questions/cn-photo-mmt11.json"
+  ]
+ },
+ {
+  "id": "cn-photo-mmt12",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/MMT12.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 1,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-mmt12.md",
+   "questions/cn-photo-mmt12.json"
+  ]
+ },
+ {
+  "id": "cn-photo-mmt13",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/MMT13.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 1,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-mmt13.md",
+   "questions/cn-photo-mmt13.json"
+  ]
+ },
+ {
+  "id": "cn-photo-mmt14",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/MMT14.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 1,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-mmt14.md",
+   "questions/cn-photo-mmt14.json"
+  ]
+ },
+ {
+  "id": "cn-photo-mmt2",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/MMT2.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 1,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-mmt2.md",
+   "questions/cn-photo-mmt2.json"
+  ]
+ },
+ {
+  "id": "cn-photo-mmt3",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/MMT3.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 1,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-mmt3.md",
+   "questions/cn-photo-mmt3.json"
+  ]
+ },
+ {
+  "id": "cn-photo-mmt5",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/MMT5.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 1,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-mmt5.md",
+   "questions/cn-photo-mmt5.json"
+  ]
+ },
+ {
+  "id": "cn-photo-mmt6",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/MMT6.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 1,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-mmt6.md",
+   "questions/cn-photo-mmt6.json"
+  ]
+ },
+ {
+  "id": "cn-photo-mmt7",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/MMT7.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 1,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-mmt7.md",
+   "questions/cn-photo-mmt7.json"
+  ]
+ },
+ {
+  "id": "cn-photo-mmt8",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/MMT8.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 1,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-mmt8.md",
+   "questions/cn-photo-mmt8.json"
+  ]
+ },
+ {
+  "id": "cn-photo-mmt9",
+  "kind": "photo-exam",
+  "source": "input-materials/computer-networks/past-exams/đề chụp/MMT9.jpg",
+  "status": "PROCESSED",
+  "pages": 1,
+  "unprocessed": [],
+  "questions": 1,
+  "note": "",
+  "outputs": [
+   "sources/cn-photo-mmt9.md",
+   "questions/cn-photo-mmt9.json"
+  ]
+ },
+ {
+  "id": "cn-textbook-it3180",
+  "kind": "textbook",
+  "source": "input-materials/computer-networks/textbooks/03.-Tai-Lieu-Doc-IT3180.pdf",
+  "status": "PROCESSED",
+  "pages": 246,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "Giáo trình IT3180 (Công nghệ phần mềm), nằm nhầm thư mục; giữ nguyên văn để tra cứu",
+  "outputs": [
+   "sources/cn-textbook-it3180.md"
+  ]
+ }
+]

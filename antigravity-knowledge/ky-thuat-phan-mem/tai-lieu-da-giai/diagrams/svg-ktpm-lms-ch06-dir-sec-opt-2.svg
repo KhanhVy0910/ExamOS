@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 220" width="310" height="220">
+  <rect width="310" height="220" fill="#ffffff" rx="6"/>
+  <defs>
+    <marker id="arrow-solid" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arrow-open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+    </marker>
+    <marker id="arrow-gen" viewBox="0 0 14 12" refX="13" refY="6" markerWidth="11" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#65a30d"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrow-navy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f296b"/>
+    </marker>
+  </defs>
+  <rect x="6" y="6" width="298" height="208" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+  <rect x="132" y="16" width="162" height="188" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <ellipse cx="213" cy="86" rx="64" ry="34" fill="#f1f5f9" stroke="#334155" stroke-width="1.6"/>
+  <text x="213" y="82" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#0f172a">make</text>
+  <text x="213" y="99" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#0f172a">appointment</text>
+  <circle cx="74" cy="28.24" r="9.120000000000001" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="74" y1="37.36" x2="74" y2="58.64" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="61.84" y1="44.96" x2="86.16" y2="44.96" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="74" y1="58.64" x2="64.12" y2="72.32" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="74" y1="58.64" x2="83.88" y2="72.32" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="74" y="83.72" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.120000000000001" font-weight="600" fill="#0f172a">staff</text>
+  <circle cx="40" cy="144.76" r="8.879999999999999" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="40" y1="153.64" x2="40" y2="174.35999999999999" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="28.16" y1="161.04" x2="51.84" y2="161.04" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="40" y1="174.35999999999999" x2="30.380000000000003" y2="187.67999999999998" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="40" y1="174.35999999999999" x2="49.62" y2="187.67999999999998" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="40" y="198.77999999999997" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.879999999999999" font-weight="600" fill="#0f172a">secretary</text>
+  <circle cx="102" cy="144.76" r="8.879999999999999" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="102" y1="153.64" x2="102" y2="174.35999999999999" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="90.16" y1="161.04" x2="113.84" y2="161.04" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="102" y1="174.35999999999999" x2="92.38" y2="187.67999999999998" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="102" y1="174.35999999999999" x2="111.62" y2="187.67999999999998" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="102" y="198.77999999999997" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.879999999999999" font-weight="600" fill="#0f172a">director</text>
+  <line x1="46" y1="135" x2="66" y2="92" stroke="#1e293b" stroke-width="1.4" marker-end="url(#arrow-gen)"/>
+  <line x1="96" y1="135" x2="80" y2="92" stroke="#1e293b" stroke-width="1.4" marker-end="url(#arrow-gen)"/>
+  <line x1="96" y1="48" x2="154" y2="75" stroke="#1e293b" stroke-width="1.3"/>
+</svg>

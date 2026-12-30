@@ -1,0 +1,306 @@
+# ch03 | Quay lui | w04:5-6;w05:5-6
+Q[d] Trong hàm `Try(k)`, vì sao phải khôi phục trạng thái sau lời gọi `Try(k + 1)`?
++ Để giá trị thử tiếp theo của `x[k]` bắt đầu từ đúng trạng thái trước đó | Các biến đánh dấu dùng chung cho mọi nhánh; không hoàn tác thì nhánh sau bị ảnh hưởng bởi nhánh trước.
+- Để giảm độ sâu đệ quy | Độ sâu do số biến quyết định, không liên quan đến khôi phục.
+- Để in được nghiệm | In nghiệm diễn ra khi `k = n`, trước khi khôi phục.
+- Để tránh lặp vô hạn | Vòng lặp trên tập giá trị vẫn hữu hạn; thiếu khôi phục chỉ làm mất nghiệm.
+%%
+Q[t] Đoạn mã sau in ra gì?
+```cpp
+int n = 4, cnt = 0;
+vector<int> x(n + 1);
+function<void(int)> Try = [&](int k) {
+    for (int v = 0; v <= 1; v++) {
+        if (k > 1 && v == 1 && x[k - 1] == 1) continue;
+        x[k] = v;
+        if (k == n) cnt++;
+        else Try(k + 1);
+    }
+};
+Try(1);
+cout << cnt;
+```
++ 8 | Đếm xâu nhị phân độ dài 4 không có hai số 1 liền nhau: 2, 3, 5, 8.
+- 16 | Là tổng số xâu nhị phân khi không có ràng buộc.
+- 5 | Là kết quả với n = 3.
+- 7 | Thiếu một trường hợp; chuỗi đếm là 2, 3, 5, 8.
+R
+%%
+Q[t] Liệt kê mọi hoán vị của n phần tử bằng quay lui có số nghiệm và độ sâu đệ quy là bao nhiêu?
++ n! nghiệm, độ sâu n | Mỗi mức chọn một phần tử chưa dùng cho đến khi đủ n phần tử.
+- 2^n nghiệm, độ sâu n | Đó là liệt kê tập con (xâu nhị phân).
+- n! nghiệm, độ sâu n! | Độ sâu chỉ bằng số vị trí cần điền.
+- n^n nghiệm, độ sâu n | Đó là chỉnh hợp lặp, không đánh dấu phần tử đã dùng.
+%%
+# ch03 | Nhánh và cận | w04:7-8;w05:7-8
+Q[d] Bài toán tìm **min**. Nhánh có cận dưới `g` bị cắt khi nào, nếu `fBest` là giá trị tốt nhất đã tìm được?
++ Khi `g ≥ fBest` | Mọi nghiệm trong nhánh có giá trị ít nhất là g nên không thể tốt hơn kỷ lục.
+- Khi `g < fBest` | Đây là lúc nhánh còn hy vọng, phải đi tiếp.
+- Khi `g > 0` | Dấu của cận không quyết định việc cắt.
+- Khi `g` lớn hơn chi phí hiện tại `f` | Cận luôn không nhỏ hơn f; so sánh này không nói gì về kỷ lục.
+%%
+Q[t] Điều gì xảy ra nếu "cận dưới" dùng để cắt nhánh đôi khi **lớn hơn** chi phí thật của nghiệm tốt nhất trong nhánh?
++ Có thể cắt mất nghiệm tối ưu | Khi cận bị đánh giá quá cao, nhánh chứa nghiệm tốt nhất có thể bị loại.
+- Thuật toán chạy chậm hơn nhưng vẫn đúng | Đó là hậu quả của cận quá thấp (yếu).
+- Thuật toán lặp vô hạn | Không gian tìm kiếm vẫn hữu hạn.
+- Không ảnh hưởng gì | Tính đúng đắn phụ thuộc vào việc cận không vượt quá giá trị thật.
+%%
+# ch03 | CBUS | w04:9-12
+Q[d] Trong bài CBUS với `n` khách, điều kiện để được đi tới điểm trả `v` (`v > n`) là gì?
++ `v` chưa thăm và khách `v - n` đã lên xe | Chỉ trả được khách đang ở trên xe.
+- `v` chưa thăm và xe còn chỗ | Điều kiện còn chỗ áp dụng cho điểm đón (`v ≤ n`).
+- `v` chưa thăm và `v - 1` đã thăm | Không có ràng buộc thứ tự giữa các khách khác nhau.
+- `v` chưa thăm và xe đầy | Có thể trả khách bất cứ lúc nào.
+%%
+Q[t] Ở bước `k` của CBUS (đã gán `X[k]`, chi phí `f`), cận dưới đúng là gì, với `Cmin` là khoảng cách nhỏ nhất giữa hai điểm khác nhau?
++ `f + Cmin × (2n + 1 − k)` | Lộ trình có 2n + 1 chặng tính cả chặng quay về; đã đi k chặng nên còn 2n + 1 − k chặng.
+- `f + Cmin × (n − k)` | Có 2n điểm đón và trả, không phải n.
+- `f + Cmin × (2n + 1)` | Tính lại cả các chặng đã đi nên cận quá cao, có thể cắt mất nghiệm tối ưu.
+- `f + Cmin × k` | k là số chặng đã đi, không phải số chặng còn lại.
+%%
+Q[t] CBUS với `n = 2`, `K = 1`. Có bao nhiêu thứ tự thăm 4 điểm hợp lệ?
++ 2 | Xe chỉ chở một người nên phải đón rồi trả ngay: 1 3 2 4 hoặc 2 4 1 3.
+- 6 | Là số thứ tự khi K = 2: 4!/(2·2) = 6.
+- 24 | Là số hoán vị của 4 điểm khi bỏ mọi ràng buộc.
+- 4 | Đón khách nào trước thì điểm kế tiếp đã bị quyết định, nên chỉ có 2 lựa chọn.
+V sum(all(p.index(i)<p.index(i+2) for i in(1,2)) and all(sum(1 if x<=2 else -1 for x in p[:k])<=1 for k in range(5)) for p in permutations((1,2,3,4)))
+%%
+# ch03 | Cắt vật liệu 2D | w04:13-20
+Q[d] Trong bài cắt vật liệu 2D, miếng thứ `k` được thử với những lựa chọn nào?
++ Hướng xoay (0 hoặc 1) và tọa độ góc `(vx, vy)` | Mỗi miếng có hai hướng đặt và mọi vị trí còn nằm trong phôi.
+- Chỉ tọa độ góc | Bỏ sót trường hợp phải xoay 90 độ mới vừa.
+- Chỉ hướng xoay | Không biết đặt ở đâu.
+- Thứ tự cắt các miếng khác | Các miếng được xét theo thứ tự cố định 1..n.
+%%
+Q[t] Khi xoay miếng `k` 90 độ (`o[k] = 1`), kích thước dùng để kiểm tra và đánh dấu phải là gì?
++ `wk = h[k]`, `hk = w[k]` | Hai cạnh đổi vai trò cho nhau; dùng w[k], h[k] ban đầu sẽ đánh dấu sai vùng.
+- `wk = w[k]`, `hk = h[k]` | Đây là hướng chưa xoay.
+- `wk = hk = max(w[k], h[k])` | Miếng không biến thành hình vuông.
+- `wk = w[k] / 2`, `hk = h[k] / 2` | Xoay không làm đổi kích thước.
+%%
+# ch03 | CVRP | w05:9-29
+Q[d] Trong CVRP, `y[k]` và `x[s]` có ý nghĩa gì?
++ `y[k]` là điểm giao đầu tiên của xe `k`, `x[s]` là điểm kế tiếp của `s` | Hai mảng này mô tả đủ lộ trình của mọi xe.
+- `y[k]` là số điểm của xe `k`, `x[s]` là xe phục vụ `s` | Cách này chưa cho biết thứ tự thăm.
+- `y[k]` là tải trọng xe `k`, `x[s]` là nhu cầu của `s` | Tải trọng và nhu cầu là `load` và `d`.
+- `y[k]` là điểm cuối của xe `k`, `x[s]` là điểm trước `s` | Slide mô hình theo chiều đi tới.
+%%
+Q[t] Vì sao khi hai xe đều được dùng, thuật toán chỉ duyệt `y[k] > y[k-1]`?
++ Vì các xe giống nhau, đổi tên xe không tạo ra phương án mới | Bắt điểm đầu tăng dần giúp mỗi phương án chỉ xét một lần (phá đối xứng).
+- Vì xe sau phải đi xa hơn xe trước | Chỉ số điểm không phải khoảng cách.
+- Vì xe sau chở nhiều hơn xe trước | Tải trọng các xe như nhau.
+- Vì điểm có chỉ số nhỏ phải giao trước | Đề không yêu cầu thứ tự giao.
+%%
+Q[t] `N = 3`, `d = [3, 2, 1]`, `Q = 4`, 2 xe. Phân chia nào **không** hợp lệ?
++ Xe 1 giao điểm 1 và 2, xe 2 giao điểm 3 | Tổng cầu của điểm 1 và 2 là 3 + 2 = 5, vượt quá Q = 4.
+- Xe 1 giao điểm 1 và 3, xe 2 giao điểm 2 | Tổng cầu là 4 và 2, đều không quá 4.
+- Xe 1 giao điểm 1, xe 2 giao điểm 2 và 3 | Tổng cầu là 3 và 3, hợp lệ.
+- Xe 1 giao điểm 3 và 1, xe 2 giao điểm 2 | Tổng cầu là 4 và 2, hợp lệ; chỉ khác thứ tự giao.
+%%
+# ch04a | Nguyên lý tham lam | w06:4-12
+Q[d] Đặc trưng của thuật toán tham lam là gì?
++ Mỗi bước chọn phương án tốt nhất trước mắt và không xét lại | Nhờ vậy thuật toán đơn giản và nhanh, nhưng phải chứng minh mới biết có tối ưu hay không.
+- Duyệt mọi phương án rồi chọn tốt nhất | Đó là vét cạn.
+- Lưu lời giải bài toán con để dùng lại | Đó là quy hoạch động.
+- Chia bài toán thành các phần độc lập rồi ghép | Đó là chia để trị.
+%%
+Q[t] "Lập luận biến đổi" (exchange argument) chứng minh tham lam tối ưu bằng cách nào?
++ Biến đổi dần một lời giải tối ưu thành lời giải tham lam mà không làm nó xấu đi | Suy ra lời giải tham lam cũng tốt bằng lời giải tối ưu.
+- Chạy thử trên nhiều bộ dữ liệu ngẫu nhiên | Kiểm thử chỉ tìm được phản ví dụ, không chứng minh được.
+- So sánh độ phức tạp với quy hoạch động | Tốc độ không nói lên tính tối ưu.
+- Chứng minh số phương án là hữu hạn | Hữu hạn không kéo theo tham lam đúng.
+%%
+# ch04a | Đổi tiền tham lam | w06:14-20
+Q[d] Với mệnh giá `{1, 5, 10, 25, 100}`, thuật toán Người Thu Ngân đổi 289 cần bao nhiêu đồng?
++ 10 | 289 = 2×100 + 3×25 + 1×10 + 4×1, tổng 2 + 3 + 1 + 4 = 10 đồng.
+- 9 | Còn thiếu một đồng; bốn đồng 1 là bắt buộc để có phần dư 4.
+- 11 | Dùng thừa đồng, ví dụ đổi 10 thành hai đồng 5.
+- 8 | Tổng giá trị sẽ không đủ 289.
+V greedy([100,25,10,5,1],289)
+%%
+Q[t] Bộ mệnh giá `{1, 5, 7}` và số tiền 10. Tham lam và tối ưu lần lượt dùng bao nhiêu đồng?
++ 4 và 2 | Tham lam: 7 + 1 + 1 + 1; tối ưu: 5 + 5.
+- 2 và 2 | Tham lam lấy đồng 7 trước nên không ra 5 + 5.
+- 4 và 3 | Có cách chỉ cần 2 đồng.
+- 3 và 2 | Sau đồng 7 còn 3, phải dùng ba đồng 1.
+%%
+Q[t] Với mệnh giá `{7, 8, 9}`, tham lam đổi 15 gặp vấn đề gì?
++ Bị kẹt: lấy 9, còn 6 không đổi được, dù 15 = 7 + 8 | Bộ mệnh giá không có đồng 1 nên tham lam có thể không tìm ra lời giải nào.
+- Cho kết quả tối ưu 2 đồng | Tham lam lấy 9 trước nên bỏ lỡ 7 + 8.
+- Lặp vô hạn | Khi không còn đồng nào vừa, thuật toán dừng và báo không đổi được.
+- Dùng 3 đồng | Không có cách đổi 15 bằng ba đồng trong bộ này vì 3 × 7 = 21 > 15.
+%%
+# ch04a | Cái túi tham lam | w06:22-30
+Q[d] `Greedy3` cho bài toán cái túi sắp xếp đồ vật theo tiêu chí nào?
++ Tỉ số giá trị trên trọng lượng `C/W` giảm dần | Ưu tiên vật "đáng giá" nhất trên mỗi đơn vị trọng lượng.
+- Giá trị `C` giảm dần | Đây là Greedy1.
+- Trọng lượng `W` tăng dần | Đây là Greedy2.
+- Trọng lượng `W` giảm dần | Không phải tiêu chí nào trong ba chiến lược của slide.
+%%
+Q[t] Túi có `b = 10`; ba vật `(W, C)`: `(6, 13)`, `(5, 10)`, `(5, 9)`. `Greedy3` và tối ưu lần lượt đạt giá trị bao nhiêu?
++ 13 và 19 | Tỉ số 2.17, 2, 1.8: Greedy3 lấy vật 1 rồi không còn chỗ; tối ưu lấy vật 2 và 3 được 19.
+- 19 và 19 | Greedy3 lấy vật 1 trước vì tỉ số cao nhất.
+- 13 và 23 | Vật 1 và 2 nặng 11, vượt quá túi.
+- 10 và 19 | Vật có tỉ số cao nhất là vật 1, không phải vật 2.
+%%
+Q[t] Slide nêu gì về chất lượng của `Greedy4` (lấy kết quả tốt nhất trong ba chiến lược)?
++ Luôn đạt ít nhất một nửa giá trị tối ưu | Định lý ở s29: tổng giá trị ≥ ½ OPT (khi mọi vật đều vừa túi).
+- Luôn đạt đúng giá trị tối ưu | s30 đưa phản ví dụ, cái túi 0/1 không giải được bằng tham lam.
+- Không có bảo đảm nào | Có bảo đảm tỉ lệ ½.
+- Luôn đạt ít nhất 90% giá trị tối ưu | Không có kết quả như vậy.
+%%
+# ch04a | Chọn công việc không giao nhau | w06:32-37
+Q[d] Chiến lược tham lam nào cho kết quả tối ưu với bài toán chọn nhiều công việc không giao nhau nhất?
++ Kết thúc sớm xét trước | Chừa lại nhiều thời gian nhất cho các việc còn lại; chứng minh bằng lập luận biến đổi.
+- Bắt đầu sớm xét trước | Một việc bắt đầu sớm nhưng rất dài có thể chặn mọi việc khác.
+- Ngắn hơn xét trước | Một việc ngắn có thể chen giữa và làm hỏng hai việc dài.
+- Ít mâu thuẫn hơn xét trước | Slide s34 có phản ví dụ chỉ chọn được 3 thay vì 4.
+%%
+Q[t] Các công việc `[1,4], [3,5], [0,6], [5,7], [3,8], [5,9], [6,10], [8,11]` (chạm đầu mút được phép). Chọn được nhiều nhất bao nhiêu việc?
++ 3 | Chọn [1,4], [5,7], [8,11] theo thứ tự kết thúc sớm.
+- 2 | Có thể thêm [8,11] sau [5,7].
+- 4 | Không có bốn việc nào đôi một không giao nhau.
+- 5 | Nhiều việc chồng lên nhau trong khoảng 3 đến 8.
+V max(k for k in range(1,9) for c in combinations([(1,4),(3,5),(0,6),(5,7),(3,8),(5,9),(6,10),(8,11)],k) if all(a[1]<=b[0] or b[1]<=a[0] for a,b in combinations(c,2)))
+%%
+Q[t] Độ phức tạp của thuật toán "kết thúc sớm xét trước" với n công việc là gì?
++ O(n log n) | Chủ yếu do sắp xếp; bước duyệt chỉ cần so với thời điểm kết thúc của việc chọn cuối cùng, O(n).
+- O(n²) | Chỉ khi so mỗi việc với toàn bộ các việc đã chọn; điều này không cần thiết.
+- O(n) | Còn bước sắp xếp nếu dữ liệu chưa có thứ tự.
+- O(2^n) | Là chi phí vét cạn mọi tập con.
+%%
+# ch04b | Chia để trị và định lý thợ | w07:4-11
+Q[d] Ba bước của mô hình chia để trị theo thứ tự là gì?
++ Chia bài toán, trị bài toán con, kết hợp kết quả | Đây là mô hình chung ở s5.
+- Kết hợp, chia, trị | Không thể kết hợp khi chưa có kết quả con.
+- Sắp xếp, tìm kiếm, in kết quả | Không phải mô hình tổng quát.
+- Thử, kiểm tra, quay lui | Đó là thuật toán quay lui.
+%%
+Q[t] `T(n) = 2T(n/2) + O(n)` có nghiệm nào?
++ O(n log n) | a = 2, b = 2, k = 1: a = b^k nên T(n) = O(n^k log n). Đây là công thức của Merge Sort.
+- O(n) | Xảy ra khi phần kết hợp chỉ tốn O(1): T(n) = 2T(n/2) + O(1).
+- O(n²) | Cần phần đệ quy hoặc kết hợp lớn hơn, ví dụ 4T(n/2) + O(n).
+- O(log n) | Ứng với T(n) = T(n/2) + O(1).
+%%
+Q[t] `T(n) = 4T(n/2) + O(n)` có nghiệm nào?
++ O(n²) | a = 4 > b^k = 2 nên T(n) = O(n^(log₂4)) = O(n²).
+- O(n log n) | Đúng khi a = b^k, ở đây 4 ≠ 2.
+- O(n) | Đúng khi a < b^k.
+- O(n² log n) | Hệ số log chỉ xuất hiện khi a = b^k, ví dụ 4T(n/2) + O(n²).
+%%
+# ch04b | Merge Sort | w07:12-15
+Q[d] Trộn hai dãy đã sắp xếp có độ dài `p` và `q` mất bao lâu?
++ O(p + q) | Mỗi bước đưa một phần tử vào dãy kết quả.
+- O(p × q) | Không cần so mọi cặp vì hai dãy đã sắp xếp.
+- O(log(p + q)) | Phải chép tất cả phần tử.
+- O((p + q) log(p + q)) | Là chi phí sắp xếp lại từ đầu, không tận dụng thứ tự sẵn có.
+%%
+Q[t] Khi trộn nửa trái `[2, 6, 9]` với nửa phải `[1, 5, 7]`, có bao nhiêu cặp nghịch thế giữa hai nửa?
++ 6 | Phần tử 1 nhỏ hơn cả 3 phần tử trái, 5 nhỏ hơn 6 và 9, 7 nhỏ hơn 9: 3 + 2 + 1 = 6.
+- 3 | Mới tính các cặp với phần tử 1.
+- 9 | Là tổng số cặp, có cặp không phải nghịch thế như (2, 5).
+- 5 | Bỏ sót cặp (9, 7).
+V sum(x>y for x in(2,6,9) for y in(1,5,7))
+%%
+Q[t] Trong hàm trộn, dùng `if (A[i] <= A[j])` thay vì `<` có tác dụng gì?
++ Giữ tính ổn định: phần tử bằng nhau ở nửa trái được lấy trước | Thứ tự ban đầu của các phần tử bằng nhau không đổi.
+- Làm thuật toán nhanh hơn | Số bước trộn như nhau.
+- Tránh vượt chỉ số mảng | Biên được kiểm tra bằng điều kiện của vòng lặp.
+- Cho phép sắp xếp giảm dần | Muốn giảm dần phải đảo chiều so sánh.
+%%
+# ch04b | Đoạn con tổng lớn nhất (chia để trị) | w07:16-19
+Q[d] Đoạn con tổng lớn nhất đi qua điểm giữa `m` được tính thế nào?
++ Tổng lớn nhất của đoạn kết thúc tại `m` cộng tổng lớn nhất của đoạn bắt đầu tại `m + 1` | Hai phần độc lập nên tối ưu riêng rồi cộng lại, tổng O(n).
+- Tổng của hai kết quả đệ quy trái và phải | Hai đoạn tối ưu đó có thể không liền nhau.
+- Giá trị lớn hơn trong hai kết quả đệ quy | Bỏ sót đoạn vắt qua điểm giữa.
+- Tổng toàn bộ dãy | Dãy có số âm nên đoạn tốt nhất không nhất thiết là cả dãy.
+%%
+Q[t] Dãy `[4, -5, 3, 2 | -1, 6, -8, 1]` chia ở giữa. Tổng lớn nhất của đoạn đi qua điểm giữa là bao nhiêu?
++ 10 | Bên trái tốt nhất 3 + 2 = 5, bên phải tốt nhất −1 + 6 = 5.
+- 5 | Mới là tổng của một bên.
+- 11 | Không thể bỏ −1 vì đoạn phải liên tiếp.
+- 9 | Lấy cả 4 và −5 làm tổng bên trái giảm còn 4.
+V max(sum([4,-5,3,2][-i:]) for i in range(1,5))+max(sum([-1,6,-8,1][:i]) for i in range(1,5))
+%%
+# ch04b | Tìm kiếm nhị phân | w07:21-30
+Q[d] Điều kiện để tìm kiếm nhị phân trên câu trả lời dùng được là gì?
++ Vị từ `P(x)` đơn điệu: chỉ đổi giá trị đúng/sai một lần | Nhờ vậy mỗi lần thử loại được một nửa khoảng.
+- Miền tìm kiếm là số nguyên | Áp dụng được cả với số thực.
+- Dãy đầu vào đã sắp xếp | Chỉ cần vị từ đơn điệu, dữ liệu gốc không cần có thứ tự.
+- Chỉ có một nghiệm duy nhất | Có thể có nhiều giá trị thỏa mãn, ta tìm giá trị biên.
+%%
+Q[t] Tìm `x` **lớn nhất** thỏa mãn `P(x)` (dạng T…TF…F) bằng `if (P(mid)) lo = mid; else hi = mid - 1;`. Phải tính `mid` thế nào?
++ `mid = lo + (hi - lo + 1) / 2` | Làm tròn lên; nếu làm tròn xuống thì khi `hi = lo + 1`, `mid = lo` và khoảng không thu hẹp.
+- `mid = lo + (hi - lo) / 2` | Gây lặp vô hạn khi còn hai phần tử và P(lo) đúng.
+- `mid = hi` | Mỗi bước chỉ giảm 1, thành tìm tuần tự.
+- `mid = (hi - lo) / 2` | Quên cộng lo nên mid có thể nằm ngoài khoảng.
+%%
+Q[t] Đoạn mã sau in ra gì?
+```cpp
+vector<int> a = {1, 3, 3, 3, 5, 8};
+int lo = 0, hi = 6;
+while (lo < hi) {
+    int mid = (lo + hi) / 2;
+    if (a[mid] >= 3) hi = mid;
+    else lo = mid + 1;
+}
+cout << lo;
+```
++ 1 | Tìm vị trí đầu tiên có giá trị ≥ 3, chính là chỉ số 1.
+- 3 | Là vị trí cuối cùng của giá trị 3.
+- 2 | mid có thể rơi vào 2 nhưng thuật toán còn thu hẹp tiếp về bên trái.
+- 4 | Là vị trí đầu tiên có giá trị lớn hơn 3.
+R
+%%
+Q[t] Tìm nghiệm thực trên đoạn dài 1000 với sai số 10^−6 bằng chia đôi cần khoảng bao nhiêu bước?
++ 30 | log₂(1000 / 10⁻⁶) = log₂(10⁹) ≈ 29.9.
+- 10 | log₂(1000) ≈ 10 mới chỉ thu đoạn về độ dài 1.
+- 1000 | Độ dài giảm một nửa mỗi bước nên cần ít hơn nhiều.
+- 10^9 | Là số bước nếu duyệt tuần tự với bước 10⁻⁶.
+V ceil(log2(1000/1e-6))
+%%
+# ch04b | Lũy thừa nhị phân | w07:33-37
+Q[d] Vì sao `return Pow(x, n/2) * Pow(x, n/2);` không nhanh hơn vòng lặp thông thường?
++ Vì gọi đệ quy hai lần nên T(n) = 2T(n/2) + O(1) = O(n) | Phải lưu kết quả vào biến rồi bình phương để chỉ gọi một lần.
+- Vì phép nhân tốn O(n) | Phép nhân số nguyên thường là O(1).
+- Vì độ sâu đệ quy là n | Độ sâu chỉ là log₂n; vấn đề là số lời gọi.
+- Vì n/2 bị làm tròn | Làm tròn ảnh hưởng tính đúng khi n lẻ, không ảnh hưởng độ phức tạp.
+%%
+Q[t] Đoạn mã sau in ra gì?
+```cpp
+int calls = 0;
+function<long long(long long, int)> Pow = [&](long long x, int n) -> long long {
+    calls++;
+    if (n == 0) return 1;
+    long long t = Pow(x, n / 2);
+    return n % 2 ? t * t * x : t * t;
+};
+long long r = Pow(3, 5);
+cout << r << ' ' << calls;
+```
++ 243 4 | Các lời gọi với n = 5, 2, 1, 0; 3⁵ = 243.
+- 243 5 | Số lời gọi là ⌊log₂5⌋ + 2 = 4, không phải n.
+- 81 4 | Quên nhân thêm x khi n lẻ.
+- 243 3 | Còn thiếu lời gọi ở trường hợp cơ sở n = 0.
+R
+%%
+Q[t] Tính số Fibonacci thứ `n = 10^18` theo modulo nên dùng cách nào?
++ Lũy thừa nhị phân trên ma trận 2 × 2 | Chỉ cần khoảng 60 bước nhân ma trận.
+- Đệ quy trực tiếp | Số lời gọi tăng theo hàm mũ của n.
+- Quy hoạch động với mảng n phần tử | 10¹⁸ ô nhớ và bước tính là không thể.
+- Vòng lặp cộng dồn hai biến | Vẫn cần 10¹⁸ bước.
+%%
+# ch04b | Xâu Fibonacci | w07:38-41
+Q[t] Với `G(1) = A`, `G(2) = B`, `G(n) = G(n-2) + G(n-1)`, xâu `G(6)` là gì?
++ BABABBAB | G(3) = AB, G(4) = BAB, G(5) = ABBAB, G(6) = G(4) + G(5) = BAB + ABBAB.
+- ABBABBAB | Ghép ngược thứ tự thành G(5) + G(4).
+- ABBAB | Là G(5).
+- BABAB | Độ dài phải là 8, không phải 5.
+V fibs(6)
+%%
+Q[t] Muốn tìm ký tự thứ `i` của `G(n)` khi `i > |G(n-2)|` thì đệ quy tới đâu?
++ Ký tự thứ `i - |G(n-2)|` của `G(n-1)` | G(n-2) đứng trước, bỏ qua phần này rồi tìm trong G(n-1).
+- Ký tự thứ `i` của `G(n-1)` | Quên trừ độ dài phần đứng trước.
+- Ký tự thứ `i - |G(n-1)|` của `G(n-2)` | Đúng nếu định nghĩa ghép theo thứ tự G(n-1) + G(n-2).
+- Ký tự thứ `i` của `G(n-2)` | Đó là trường hợp i ≤ |G(n-2)|.
+%%

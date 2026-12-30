@@ -1,0 +1,215 @@
+{
+ "doc": "os-quiz-hai",
+ "source": "operating-systems/past-exams/drive-download-20261229T133743Z-1-001.zip!/OS - quiz thầy Hải.pdf",
+ "questions": [
+  {
+   "id": "os-quiz-hai:03",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Bảng phân chương",
+   "type": "single",
+   "stem": "Một phần tử trong bảng phân chương có giá trị như sau 80 01 01 00 07 7F BF 67 3F 00 00 00 C1 CB 4B 00. Hãy cho biết phân vùng tương ứng kết thúc ở cylinder số hiệu bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "715"
+    },
+    {
+     "key": "B",
+     "text": "1023"
+    },
+    {
+     "key": "C",
+     "text": "615"
+    },
+    {
+     "key": "D",
+     "text": "414"
+    },
+    {
+     "key": "E",
+     "text": "191"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-quiz-hai",
+     "pages": [
+      1
+     ],
+     "no": "03"
+    },
+    {
+     "doc": "os-note-hai",
+     "pages": [
+      28
+     ],
+     "no": "74"
+    }
+   ]
+  },
+  {
+   "id": "os-quiz-hai:04",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Địa chỉ sector trên đĩa",
+   "type": "single",
+   "stem": "Một đĩa cứng có cấu trúc vật lý: 10 mặt đĩa, 897 cylinder và 63 sector trên một rãnh đĩa. Vậy sector có địa chỉ: H = 2, C = 1, S = 32 sẽ có số hiệu là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "972"
+    },
+    {
+     "key": "B",
+     "text": "788"
+    },
+    {
+     "key": "C",
+     "text": "Option 3"
+    },
+    {
+     "key": "D",
+     "text": "113 117"
+    },
+    {
+     "key": "E",
+     "text": "113 118"
+    },
+    {
+     "key": "F",
+     "text": "789"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-quiz-hai",
+     "pages": [
+      2
+     ],
+     "no": "04"
+    }
+   ],
+   "note": "Khóa của bài kiểm tra là 788. Bản gần giống trong ngân hàng ôn tập (os-bank-ontap:032) có khóa 787, đúng theo công thức đánh số từ 0. \"Option 3\" là phương án người ra đề để nguyên chữ mẫu."
+  },
+  {
+   "id": "os-quiz-hai:06",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Phân phối chỉ mục",
+   "type": "single",
+   "stem": "Phát biểu nào dưới đây là SAI về phương pháp cung cấp vùng lưu trữ cho file theo chỉ mục một mức (Indexed Allocation)",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tồn tại hiện tượng phân đoạn ngoài"
+    },
+    {
+     "key": "B",
+     "text": "Cho phép truy nhập trực tiếp"
+    },
+    {
+     "key": "C",
+     "text": "Bị giới hạn về kích thước của file"
+    },
+    {
+     "key": "D",
+     "text": "Tồn tại hiện tượng phân đoạn trong"
+    },
+    {
+     "key": "E",
+     "text": "Lãng phí vùng lưu trữ khi file có kích thước nhỏ"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-quiz-hai",
+     "pages": [
+      3,
+      4
+     ],
+     "no": "06"
+    },
+    {
+     "doc": "os-note-hai",
+     "pages": [
+      29
+     ],
+     "no": "76"
+    }
+   ],
+   "note": "Các phương án bị cắt đuôi trên màn hình; phần đuôi lấy theo cùng câu này ở os-note-hai trang 29."
+  },
+  {
+   "id": "os-quiz-hai:07",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Thư mục dùng chung",
+   "type": "single",
+   "stem": "Phát biểu nào dưới đây là Sai về tổ chức cây thư mục sử dụng chung",
+   "options": [
+    {
+     "key": "A",
+     "text": "Một file có thể là thành phần (là con) của nhiều thư mục khác nhau"
+    },
+    {
+     "key": "B",
+     "text": "Thư mục là một file chứa thông tin về các file khác trong hệ thống"
+    },
+    {
+     "key": "C",
+     "text": "Khi xóa một thư mục cần phải xóa toàn bộ nội dung (xóa vật lý) tất cả các file và thư mục con của nó"
+    },
+    {
+     "key": "D",
+     "text": "Khi xóa một file, nội dung của file vẫn có thể truy nhập được từ thư mục khác"
+    },
+    {
+     "key": "E",
+     "text": "Khi duyệt hệ thống file, một file có thể bị duyệt nhiều lần"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "os-quiz-hai",
+     "pages": [
+      4,
+      5
+     ],
+     "no": "07"
+    },
+    {
+     "doc": "os-note-hai",
+     "pages": [
+      27
+     ],
+     "no": "71"
+    }
+   ],
+   "note": "Màn hình đánh dấu A là đáp án đúng và 0/10 người chọn, nhưng A là phát biểu đúng theo bài giảng trang 62, nên khóa nhiều khả năng đặt nhầm. Đuôi các phương án bị cắt trên màn hình, lấy theo cùng câu này ở os-note-hai trang 27."
+  }
+ ],
+ "shared_question_refs": [
+  "os-exam-ck20241:f34ca1"
+ ]
+}

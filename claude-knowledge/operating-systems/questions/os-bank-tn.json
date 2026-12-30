@@ -1,0 +1,7223 @@
+{
+ "doc": "os-bank-tn",
+ "source": "operating-systems/exercises/tonghopcauhoitracnghiemhdh-130529183632-phpapp02.pdf",
+ "questions": [
+  {
+   "id": "os-bank-tn:001",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Hệ thống file FAT, Boot và phân vùng",
+   "type": "single",
+   "stem": "Chữ kí của hệ điều hành Windows là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "11BB"
+    },
+    {
+     "key": "B",
+     "text": "AB54"
+    },
+    {
+     "key": "C",
+     "text": "14AD"
+    },
+    {
+     "key": "D",
+     "text": "55AA"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      1
+     ],
+     "no": 1
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:002",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Hệ thống file FAT, Boot và phân vùng",
+   "type": "single",
+   "stem": "Kích thước Cluster có thể thay đổi:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sai"
+    },
+    {
+     "key": "B",
+     "text": "Đúng"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      1
+     ],
+     "no": 2
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:003",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Hệ thống file FAT, Boot và phân vùng",
+   "type": "single",
+   "stem": "Kích thước của một phần tử Root là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "32B"
+    },
+    {
+     "key": "B",
+     "text": "64B"
+    },
+    {
+     "key": "C",
+     "text": "48B"
+    },
+    {
+     "key": "D",
+     "text": "16B"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      1
+     ],
+     "no": 3
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:004",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Hệ thống file FAT, Boot và phân vùng",
+   "type": "single",
+   "stem": "Sự khác nhau giữa FAT12, FAT16, FAT32 là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Kích thước của phần tử FAT"
+    },
+    {
+     "key": "B",
+     "text": "Kích thước của đĩa"
+    },
+    {
+     "key": "C",
+     "text": "Kích thước của cluster."
+    },
+    {
+     "key": "D",
+     "text": "Kích thước lớn nhất có thể quản lí."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      1
+     ],
+     "no": 4
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:005",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Hệ thống file FAT, Boot và phân vùng",
+   "type": "single",
+   "stem": "Kích thước để quản lí một phân vùng chính trong Master Boot là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "16B"
+    },
+    {
+     "key": "B",
+     "text": "32B"
+    },
+    {
+     "key": "C",
+     "text": "128B"
+    },
+    {
+     "key": "D",
+     "text": "64B"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      1
+     ],
+     "no": 5
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:006",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Đĩa từ",
+   "type": "single",
+   "stem": "Theo chuẩn IDE, trên track thường có bao nhiêu sector?",
+   "options": [
+    {
+     "key": "A",
+     "text": "127"
+    },
+    {
+     "key": "B",
+     "text": "63"
+    },
+    {
+     "key": "C",
+     "text": "15"
+    },
+    {
+     "key": "D",
+     "text": "31"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      1
+     ],
+     "no": 6
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:007",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Hệ thống file FAT, Boot và phân vùng",
+   "type": "single",
+   "stem": "Lưu trữ thông tin về danh sách các cluster của file là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cluster Table"
+    },
+    {
+     "key": "B",
+     "text": "Root"
+    },
+    {
+     "key": "C",
+     "text": "Data area"
+    },
+    {
+     "key": "D",
+     "text": "FAT"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      1
+     ],
+     "no": 7
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:008",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Hệ thống file FAT, Boot và phân vùng",
+   "type": "single",
+   "stem": "Lưu trữ thông tin về các phân vùng chính là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Root"
+    },
+    {
+     "key": "B",
+     "text": "Master Boot"
+    },
+    {
+     "key": "C",
+     "text": "Boot Sector"
+    },
+    {
+     "key": "D",
+     "text": "Sector Boot"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      1
+     ],
+     "no": 8
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:009",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "File và thư mục",
+   "type": "single",
+   "stem": "Để đọc dữ liệu của file thì thứ tự truy nhập là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Fat-Data"
+    },
+    {
+     "key": "B",
+     "text": "Root-Data"
+    },
+    {
+     "key": "C",
+     "text": "Root-Fat-Data"
+    },
+    {
+     "key": "D",
+     "text": "Fat-Root-Data"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      1
+     ],
+     "no": 9
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:010",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Hệ thống file FAT, Boot và phân vùng",
+   "type": "single",
+   "stem": "Số lượng phần tử của Root được lưu trữ ở:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Data area"
+    },
+    {
+     "key": "B",
+     "text": "Fat"
+    },
+    {
+     "key": "C",
+     "text": "Root"
+    },
+    {
+     "key": "D",
+     "text": "Boot Sector"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      1
+     ],
+     "no": 10
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:011",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Hệ thống file FAT, Boot và phân vùng",
+   "type": "single",
+   "stem": "Kích thước một phần tử trong FAT32 là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "16B"
+    },
+    {
+     "key": "B",
+     "text": "32B"
+    },
+    {
+     "key": "C",
+     "text": "32b"
+    },
+    {
+     "key": "D",
+     "text": "16b"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      1
+     ],
+     "no": 11
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:012",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "File và thư mục",
+   "type": "single",
+   "stem": "Hệ thống quản lí file bao gồm hệ thống truy nhập mức logic và hệ thống truy nhập mức vật lý??",
+   "options": [
+    {
+     "key": "A",
+     "text": "Đúng"
+    },
+    {
+     "key": "B",
+     "text": "Sai"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      1
+     ],
+     "no": 12
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:013",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "File và thư mục",
+   "type": "single",
+   "stem": "Chức năng chính của hệ điều hành:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Quản lí tài nguyên và giúp cho người sử dụng khai thác chức năng của phần cứng máy tính dễ dàng hơn, hiệu quả hơn."
+    },
+    {
+     "key": "B",
+     "text": "Khai thác chức năng của phần cứng máy tính."
+    },
+    {
+     "key": "C",
+     "text": "Điều hành hệ thống và giúp cho người sử dụng khai thác chức năng của phần cứng máy tính dễ dàng hơn, hiệu quả hơn."
+    },
+    {
+     "key": "D",
+     "text": "Quản lí bộ nhớ, quản lí tập tin, quản lí tiến trình."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      1
+     ],
+     "no": 13
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:014",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Khái niệm tiến trình",
+   "type": "single",
+   "stem": "Tiến trình (process) là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chương trình lưu trong đĩa"
+    },
+    {
+     "key": "B",
+     "text": "Chương trình"
+    },
+    {
+     "key": "C",
+     "text": "Chương trình đang thực hiện"
+    },
+    {
+     "key": "D",
+     "text": "Cả 3 đều sai."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      1
+     ],
+     "no": 14
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:015",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Luồng",
+   "type": "single",
+   "stem": "Tuyến (thread) là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Đơn vị xử lí cơ bản của hệ thống, bao gồm mã code, con trỏ lệnh, tập các thanh ghi và stack."
+    },
+    {
+     "key": "B",
+     "text": "Đơn vị chương trình của tiến trình bao gồm mã code."
+    },
+    {
+     "key": "C",
+     "text": "Là thành phần của tiến trình xử lí mã code của tiến trình"
+    },
+    {
+     "key": "D",
+     "text": "Cả 3 đáp án đều đúng."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      1
+     ],
+     "no": 15
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:016",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Khái niệm và phân loại hệ điều hành",
+   "type": "single",
+   "stem": "Phương pháp dự báo và tránh tắc nghẽn thường được áp dụng với hệ thống có đặc điểm nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Xác suất xảy ra tắc nghẽn lớn, tổn thất do tắc nghẽn gây nên lớn."
+    },
+    {
+     "key": "B",
+     "text": "Xác suất xảy ra tắc nghẽn nhỏ, tổn thất do tắc nghẽn gây nên lớn."
+    },
+    {
+     "key": "C",
+     "text": "Xác suất xảy ra tắc nghẽn lớn, tổn thất do tắc nghẽn gây nên nhỏ."
+    },
+    {
+     "key": "D",
+     "text": "Xác suất xảy ra tắc nghẽn nhỏ, tổn thất do tắc nghẽn gây nên nhỏ."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      1
+     ],
+     "no": 16
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:017",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Cấu trúc hệ điều hành",
+   "type": "single",
+   "stem": "Hệ điều hành là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Là hệ thống chương trình với các chức năng giám sát, điều khiển việc thực hiện của các chương trình, quản lí và phân chia tài nguyên sao cho việc khai thác chức năng hệ thống hiệu quả và thuận lợi."
+    },
+    {
+     "key": "B",
+     "text": "Là một hệ thống mô hình hoá, mô phỏng hoạt động của máy tính, của người sử dụng và của lập trình viên, hoạt động trong chế độ thoại nhằm tạo môi trường khai thác thuận lợi hệ thống máy tính và quản lí tối ưu tài nguyên."
+    },
+    {
+     "key": "C",
+     "text": "Là một chương trình đóng vai trò như một giao diện giữa người sử dụng và phần cứng máy tính, điều khiển việc thực hiện của tất cả các loại chương trình."
+    },
+    {
+     "key": "D",
+     "text": "Cả 3 đáp án."
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      1,
+      2
+     ],
+     "no": 17
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:018",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Cấu trúc hệ điều hành",
+   "type": "single",
+   "stem": "Lời gọi hệ thống (system calls) là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Là môi trường giao tiếp giữa chương trình của người sử dụng và hệ điều hành."
+    },
+    {
+     "key": "B",
+     "text": "Là môi trường giao tiếp giữa phần cứng và hệ điều hành."
+    },
+    {
+     "key": "C",
+     "text": "Là môi trường giao tiếp giữa chương trình và phần cứng."
+    },
+    {
+     "key": "D",
+     "text": "Cả 3 đáp án."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      2
+     ],
+     "no": 18
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:019",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "File và thư mục",
+   "type": "single",
+   "stem": "Thành phần nào không phải là thành phần của hệ điều hành?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chương trình quản lí truy nhập file."
+    },
+    {
+     "key": "B",
+     "text": "Chương trình điều khiển thiết bị."
+    },
+    {
+     "key": "C",
+     "text": "Chương trình lập lịch cho tiến trình."
+    },
+    {
+     "key": "D",
+     "text": "Chương trình quản lí bộ nhớ tự do."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      2
+     ],
+     "no": 19
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:020",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Khái niệm và phân loại hệ điều hành",
+   "type": "single",
+   "stem": "“Hệ điều hành là hệ thống chương trình bao trùm lên máy tính vật lí tạo ra máy logic với những tài nguyên và khả năng mới” là cách nhìn của:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Người quản lí"
+    },
+    {
+     "key": "B",
+     "text": "Người sử dụng"
+    },
+    {
+     "key": "C",
+     "text": "Người lập trình hệ thống"
+    },
+    {
+     "key": "D",
+     "text": "Nhà kĩ thuật"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      2
+     ],
+     "no": 20
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:021",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Khái niệm và phân loại hệ điều hành",
+   "type": "single",
+   "stem": "Tính chất nào không phải tính chất chung của hệ điều hành?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tính thuận tiện"
+    },
+    {
+     "key": "B",
+     "text": "Tính ổn định"
+    },
+    {
+     "key": "C",
+     "text": "Tính hiệu quả"
+    },
+    {
+     "key": "D",
+     "text": "Tính tin cậy."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      2
+     ],
+     "no": 21
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:022",
+   "subject": "operating-systems",
+   "chapter": 6,
+   "topic": "Quản lý vào ra và thiết bị",
+   "type": "single",
+   "stem": "Trong quản lí thiết bị ngoại vi, các máy tính thế hệ thứ ba trở đi làm việc theo nguyên tắc phân cấp nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Processor – Thiết bị ngoại vi – Thiết bị điều khiển."
+    },
+    {
+     "key": "B",
+     "text": "Processor – Thiết bị điều khiển – Thiết bị ngoại vi."
+    },
+    {
+     "key": "C",
+     "text": "Thiết bị điều khiển – Thiết bị ngoại vi – Processor."
+    },
+    {
+     "key": "D",
+     "text": "Không đáp án nào đúng."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      2
+     ],
+     "no": 22
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:023",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Điều phối CPU",
+   "type": "single",
+   "stem": "Mục tiêu nào sau đây nằm trong 5 mục tiêu chính của điều phối tiến trình?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cực tiểu hoá thời gian chờ"
+    },
+    {
+     "key": "B",
+     "text": "Cực tiểu hoá thời gian phản hồi"
+    },
+    {
+     "key": "C",
+     "text": "Sự công bằng"
+    },
+    {
+     "key": "D",
+     "text": "Cả 3 đều sai."
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      2
+     ],
+     "no": 23
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:024",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Khái niệm và phân loại hệ điều hành",
+   "type": "single",
+   "stem": "Phát biểu sau là của nguyên lí nào của HĐH: “Hệ điều hành được chia thành nhiều phần, các thành phần có thể ghép nối với nhau thông qua đầu vào và đầu ra”:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nguyên lí module"
+    },
+    {
+     "key": "B",
+     "text": "Nguyên lí Macroprocessor"
+    },
+    {
+     "key": "C",
+     "text": "Nguyên lí phủ chức năng."
+    },
+    {
+     "key": "D",
+     "text": "Nguyên lí giá trị chuẩn."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      2
+     ],
+     "no": 24
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:025",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Khái niệm và phân loại hệ điều hành",
+   "type": "single",
+   "stem": "Phát biểu sau là của nguyên lí nào của HĐH: “Hệ thống không bao giờ tham chiếu trực tiếp tới đối tượng vật lí”:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bảng tham số điều khiển"
+    },
+    {
+     "key": "B",
+     "text": "Giá trị chuẩn"
+    },
+    {
+     "key": "C",
+     "text": "Bảng tham số tham chiếu"
+    },
+    {
+     "key": "D",
+     "text": "Phủ chức năng."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      2
+     ],
+     "no": 25
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:026",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Khái niệm và phân loại hệ điều hành",
+   "type": "single",
+   "stem": "Phát biểu sau là của nguyên lí nào của HĐH: “Mỗi công việc trong hệ thống thường có thể được thực hiện bằng nhiều cách khác nhau và bằng nhiều công cụ khác nhau”:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nguyên lí phủ chức năng"
+    },
+    {
+     "key": "B",
+     "text": "Nguyên lí giá trị chuẩn"
+    },
+    {
+     "key": "C",
+     "text": "Nguyên lí macroprocessor"
+    },
+    {
+     "key": "D",
+     "text": "Nguyên lí bảng tham số điều khiển."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      2
+     ],
+     "no": 26
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:027",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Khái niệm và phân loại hệ điều hành",
+   "type": "single",
+   "stem": "Hệ điều hành có tính mở về mặt kiến trúc là hệ điều hành được xây dựng dựa trên nguyên lí nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nguyên lí phủ chức năng"
+    },
+    {
+     "key": "B",
+     "text": "Nguyên lí module"
+    },
+    {
+     "key": "C",
+     "text": "Nguyên lí giá trị chuẩn"
+    },
+    {
+     "key": "D",
+     "text": "Nguyên lí Macroprocessor"
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      2
+     ],
+     "no": 27
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:028",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Hệ thống file FAT, Boot và phân vùng",
+   "type": "single",
+   "stem": "Trong FAT32 kích thước file lớn nhất là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "16GB"
+    },
+    {
+     "key": "B",
+     "text": "2GB"
+    },
+    {
+     "key": "C",
+     "text": "8GB"
+    },
+    {
+     "key": "D",
+     "text": "4GB"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      2
+     ],
+     "no": 28
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:029",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Luồng",
+   "type": "single",
+   "stem": "Một tiến trình phải có tối đa bao nhiêu luồng (thread)?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "0"
+    },
+    {
+     "key": "C",
+     "text": "3"
+    },
+    {
+     "key": "D",
+     "text": "Không xác định."
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      2
+     ],
+     "no": 29
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:030",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Cấu trúc chương trình và địa chỉ",
+   "type": "single",
+   "stem": "Nhiệm vụ nào dưới đây không phải là nhiệm vụ của thành phần quản lí bộ nhớ?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tổ chức định vị file trong bộ nhớ"
+    },
+    {
+     "key": "B",
+     "text": "Tổ chức bộ nhớ vật lí"
+    },
+    {
+     "key": "C",
+     "text": "Tổ chức bộ nhớ logic"
+    },
+    {
+     "key": "D",
+     "text": "Tổ chức tái định vị tiến trình."
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      2
+     ],
+     "no": 30
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:031",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Cấu trúc chương trình và địa chỉ",
+   "type": "single",
+   "stem": "Quản lí bộ nhớ logic là quản lí tổ chức cấu trúc chương trình?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Đúng"
+    },
+    {
+     "key": "B",
+     "text": "Sai"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      2
+     ],
+     "no": 31
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:032",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Cấu trúc chương trình và địa chỉ",
+   "type": "single",
+   "stem": "Cấu trúc tuyến tính là một module chương trình chứa đầy đủ thông tin về chương trình?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Đúng"
+    },
+    {
+     "key": "B",
+     "text": "Sai"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      2
+     ],
+     "no": 32
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:033",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Cấu trúc chương trình và địa chỉ",
+   "type": "single",
+   "stem": "Cấu trúc chương trình nào không thể thực hiện được việc chia sẻ dùng chung module?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cấu trúc overlay"
+    },
+    {
+     "key": "B",
+     "text": "Cấu trúc phân trang"
+    },
+    {
+     "key": "C",
+     "text": "Cấu trúc module"
+    },
+    {
+     "key": "D",
+     "text": "Cấu trúc tuyến tính"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      3
+     ],
+     "no": 33
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:034",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Cấu trúc chương trình và địa chỉ",
+   "type": "single",
+   "stem": "Việc phân chia module trong chương trình có cấu trúc module do cái gì thực hiện?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hệ điều hành"
+    },
+    {
+     "key": "B",
+     "text": "Người lập trình"
+    },
+    {
+     "key": "C",
+     "text": "Chương trình dịch"
+    },
+    {
+     "key": "D",
+     "text": "Tự động."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      3
+     ],
+     "no": 34
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:035",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Phân trang và phân đoạn",
+   "type": "single",
+   "stem": "Trong cấu trúc phân trang, bảng quản lí trang được tạo ra bởi:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tự động"
+    },
+    {
+     "key": "B",
+     "text": "Người lập trình"
+    },
+    {
+     "key": "C",
+     "text": "Chương trình dịch"
+    },
+    {
+     "key": "D",
+     "text": "Hệ điều hành."
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      3
+     ],
+     "no": 35
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:036",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Phân vùng bộ nhớ",
+   "type": "single",
+   "stem": "Trong kĩ thuật quản lí bộ nhớ phân vùng cố định sử dụng phương pháp nào để quản lí bộ nhớ tự do:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Danh sách các vùng bộ nhớ tự do."
+    },
+    {
+     "key": "B",
+     "text": "Bản đồ bitmap"
+    },
+    {
+     "key": "C",
+     "text": "Danh sách các vùng bộ nhớ đã cấp phát"
+    },
+    {
+     "key": "D",
+     "text": "Cả 3 đều sai."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      3
+     ],
+     "no": 36
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:037",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Phân vùng bộ nhớ",
+   "type": "single",
+   "stem": "Trong kĩ thuật quản lí bộ nhớ phân vùng động, số lượng chương trình có thể nạp vào bộ nhớ lớn nhất là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hệ số song song"
+    },
+    {
+     "key": "B",
+     "text": "Không xác định"
+    },
+    {
+     "key": "C",
+     "text": "Hệ số vùng cố định"
+    },
+    {
+     "key": "D",
+     "text": "Hệ số nạp"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      3
+     ],
+     "no": 37
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:038",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Phân vùng bộ nhớ",
+   "type": "single",
+   "stem": "Trong kĩ thuật quản lí bộ nhớ phân vùng động, cách thức quản lí bộ nhớ tự do bằng:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bản đồ bitmap"
+    },
+    {
+     "key": "B",
+     "text": "Danh sách các vùng bộ nhớ tự do"
+    },
+    {
+     "key": "C",
+     "text": "Danh sách các vùng bộ nhớ đã cấp phát."
+    },
+    {
+     "key": "D",
+     "text": "Cả 3 đều sai"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      3
+     ],
+     "no": 38
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:039",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Phân trang và phân đoạn",
+   "type": "single",
+   "stem": "Trong kĩ thuật phân đoạn, số lượng phần tử trong bảng quản lí đoạn là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "1024 phần tử"
+    },
+    {
+     "key": "B",
+     "text": "3 đoạn (stack, data, code)"
+    },
+    {
+     "key": "C",
+     "text": "Số lượng module."
+    },
+    {
+     "key": "D",
+     "text": "Cả 3 đều sai."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      3
+     ],
+     "no": 39
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:040",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Phân trang và phân đoạn",
+   "type": "single",
+   "stem": "Kích thước một trang (máy 386) là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "4K"
+    },
+    {
+     "key": "B",
+     "text": "2K"
+    },
+    {
+     "key": "C",
+     "text": "16K"
+    },
+    {
+     "key": "D",
+     "text": "8K"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      3
+     ],
+     "no": 40
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:041",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Phân trang và phân đoạn",
+   "type": "single",
+   "stem": "Trong kĩ thuật giảm bớt số phần tử của bảng trang, nếu sử dụng kĩ thuật bảng trang ngược thì số bảng phải dùng là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "4"
+    },
+    {
+     "key": "B",
+     "text": "2"
+    },
+    {
+     "key": "C",
+     "text": "1"
+    },
+    {
+     "key": "D",
+     "text": "3"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      3
+     ],
+     "no": 41
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:042",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Phân trang và phân đoạn",
+   "type": "single",
+   "stem": "Trong kĩ thuật giảm bớt số phần tử của bảng trang, nếu sử dụng kĩ thuật phân trang nhiều cấp thì số bảng phải dùng là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "3"
+    },
+    {
+     "key": "C",
+     "text": "4"
+    },
+    {
+     "key": "D",
+     "text": "2"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      3
+     ],
+     "no": 42
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:043",
+   "subject": "operating-systems",
+   "chapter": 6,
+   "topic": "Quản lý vào ra và thiết bị",
+   "type": "single",
+   "stem": "Tài nguyên của hệ thống bao gồm:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bộ nhớ, bộ xử lí, bộ nhớ ngoài, máy in."
+    },
+    {
+     "key": "B",
+     "text": "Bộ nhớ, bộ xử lí, hệ điều hành, các thiết bị vào ra."
+    },
+    {
+     "key": "C",
+     "text": "Bộ nhớ, bộ xử lí và các thiết bị vào ra."
+    },
+    {
+     "key": "D",
+     "text": "Cả 3 đều sai."
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      3
+     ],
+     "no": 43
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:044",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Khái niệm và phân loại hệ điều hành",
+   "type": "single",
+   "stem": "Hệ thống tính toán bao gồm các thành phần chính là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Phần cứng, hệ điều hành và người sử dụng."
+    },
+    {
+     "key": "B",
+     "text": "Phần cứng, chương trình ứng dụng và người sử dụng."
+    },
+    {
+     "key": "C",
+     "text": "Phần cứng, hệ điều hành, chương trình ứng dụng và người sử dụng."
+    },
+    {
+     "key": "D",
+     "text": "Phần cứng, hệ điều hành và chương trình ứng dụng."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      3
+     ],
+     "no": 44
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:045",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Cấu trúc hệ điều hành",
+   "type": "single",
+   "stem": "Shell là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Là môi trường giao tiếp giữa phần cứng và hệ điều hành."
+    },
+    {
+     "key": "B",
+     "text": "Là môi trường giao tiếp giữa chương trình và hệ điều hành."
+    },
+    {
+     "key": "C",
+     "text": "Là môi trường giao tiếp giữa người sử dụng và hệ điều hành."
+    },
+    {
+     "key": "D",
+     "text": "Cả 3 đều sai."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      3
+     ],
+     "no": 45
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:046",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Phân trang và phân đoạn",
+   "type": "single",
+   "stem": "Trong chế độ quản lí bộ nhớ phân đoạn kết hợp phân trang, việc truy nhập dữ liệu trên bộ nhớ cần mấy lần truy nhập?",
+   "options": [
+    {
+     "key": "A",
+     "text": "3"
+    },
+    {
+     "key": "B",
+     "text": "2"
+    },
+    {
+     "key": "C",
+     "text": "4"
+    },
+    {
+     "key": "D",
+     "text": "1"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      3
+     ],
+     "no": 46
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:047",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Đĩa từ",
+   "type": "single",
+   "stem": "Sector có địa chỉ vật lí CHS (1,0,1) là sector có địa chỉ tuyệt đối trên ổ đĩa mềm là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "63"
+    },
+    {
+     "key": "B",
+     "text": "31"
+    },
+    {
+     "key": "C",
+     "text": "127"
+    },
+    {
+     "key": "D",
+     "text": "36"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      3
+     ],
+     "no": 47
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:048",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Đĩa từ",
+   "type": "single",
+   "stem": "Sector có địa chỉ tuyệt đối là 66 thì có địa chỉ vật lí CHS (đối với chuẩn IDE) bằng:",
+   "options": [
+    {
+     "key": "A",
+     "text": "0,0,65"
+    },
+    {
+     "key": "B",
+     "text": "1,0,4"
+    },
+    {
+     "key": "C",
+     "text": "0,1,4"
+    },
+    {
+     "key": "D",
+     "text": "Không đáp án nào đúng."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      3
+     ],
+     "no": 48
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:049",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Đĩa từ",
+   "type": "single",
+   "stem": "Sector có địa chỉ tuyệt đối 4960 có địa chỉ vật lí CHS (đối với chuẩn IDE) bằng:",
+   "options": [
+    {
+     "key": "A",
+     "text": "12,5,47"
+    },
+    {
+     "key": "B",
+     "text": "3,78,47"
+    },
+    {
+     "key": "C",
+     "text": "34,6,47"
+    },
+    {
+     "key": "D",
+     "text": "0,78,47"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      3
+     ],
+     "no": 49
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:050",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Hệ thống file FAT, Boot và phân vùng",
+   "type": "single",
+   "stem": "Giá trị của phần tử trong bảng FAT16 là bao nhiêu thì chỉ ra cluster kết thúc?",
+   "options": [
+    {
+     "key": "A",
+     "text": "FFF8"
+    },
+    {
+     "key": "B",
+     "text": "FFF0"
+    },
+    {
+     "key": "C",
+     "text": "0FFF"
+    },
+    {
+     "key": "D",
+     "text": "FFFF"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      3
+     ],
+     "no": 50
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:051",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Cấu trúc chương trình và địa chỉ",
+   "type": "single",
+   "stem": "Đặc điểm nào không phải là của cấu trúc chương trình module?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Phân phối bộ nhớ liên tục khi chương trình hoạt động."
+    },
+    {
+     "key": "B",
+     "text": "Dùng chung module"
+    },
+    {
+     "key": "C",
+     "text": "Tạo bảng quản lí module"
+    },
+    {
+     "key": "D",
+     "text": "Biên tập riêng từng module"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      3,
+      4
+     ],
+     "no": 51
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:052",
+   "subject": "operating-systems",
+   "chapter": 6,
+   "topic": "Quản lý vào ra và thiết bị",
+   "type": "single",
+   "stem": "Phát biểu nào sau đây không phải là vai trò của phòng đệm?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Giảm số lần truy cập vật lí."
+    },
+    {
+     "key": "B",
+     "text": "Tăng hiệu suất hệ thống."
+    },
+    {
+     "key": "C",
+     "text": "Đảm bảo độc lập giữa trao đổi và xử lí."
+    },
+    {
+     "key": "D",
+     "text": "Thực hiện song song giữa trao đổi vào ra và xử lí."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      4
+     ],
+     "no": 52
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:053",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Hệ thống file FAT, Boot và phân vùng",
+   "type": "single",
+   "stem": "Trong FAT32, vùng hệ thống bao gồm:",
+   "options": [
+    {
+     "key": "A",
+     "text": "MB, BS, FAT1, FAT2."
+    },
+    {
+     "key": "B",
+     "text": "MB, BS, ROOT."
+    },
+    {
+     "key": "C",
+     "text": "MB, BS, FAT1, FAT2, ROOT."
+    },
+    {
+     "key": "D",
+     "text": "MB, BS, FAT, ROOT."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      4
+     ],
+     "no": 53
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:054",
+   "subject": "operating-systems",
+   "chapter": 6,
+   "topic": "Quản lý vào ra và thiết bị",
+   "type": "single",
+   "stem": "Chương trình vi điều khiển là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chương trình điều khiển hệ thống."
+    },
+    {
+     "key": "B",
+     "text": "Chương trình điều khiển máy tính."
+    },
+    {
+     "key": "C",
+     "text": "Chương trình điều khiển trực tiếp các thiết bị."
+    },
+    {
+     "key": "D",
+     "text": "Chương trình điều khiển gián tiếp các thiết bị."
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      4
+     ],
+     "no": 54
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:055",
+   "subject": "operating-systems",
+   "chapter": 3,
+   "topic": "Tài nguyên găng và đoạn găng",
+   "type": "single",
+   "stem": "Đoạn găng là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Đoạn chương trình sử dụng tài nguyên trong."
+    },
+    {
+     "key": "B",
+     "text": "Đoạn chương trình sử dụng tài nguyên ngoài."
+    },
+    {
+     "key": "C",
+     "text": "Đoạn chương trình xử lí tài nguyên găng."
+    },
+    {
+     "key": "D",
+     "text": "Đoạn chương trình cho tài nguyên găng."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      4
+     ],
+     "no": 55
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:056",
+   "subject": "operating-systems",
+   "chapter": 3,
+   "topic": "Tài nguyên găng và đoạn găng",
+   "type": "single",
+   "stem": "Tài nguyên găng là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Là tài nguyên của hệ thống."
+    },
+    {
+     "key": "B",
+     "text": "Là tài nguyên bên trong của hệ thống."
+    },
+    {
+     "key": "C",
+     "text": "Là tài nguyên bên ngoài của hệ thống."
+    },
+    {
+     "key": "D",
+     "text": "Là tài nguyên mà khả năng phục vụ đồng thời bị hạn chế."
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      4
+     ],
+     "no": 56
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:057",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Khái niệm tiến trình",
+   "type": "single",
+   "stem": "Tiến trình tồn tại ở mấy trạng thái chính?",
+   "options": [
+    {
+     "key": "A",
+     "text": "2"
+    },
+    {
+     "key": "B",
+     "text": "3"
+    },
+    {
+     "key": "C",
+     "text": "4"
+    },
+    {
+     "key": "D",
+     "text": "6"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      4
+     ],
+     "no": 57
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:058",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Khái niệm và phân loại hệ điều hành",
+   "type": "single",
+   "stem": "Chương trình nào không phải là chương trình hệ thống?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hệ điều hành"
+    },
+    {
+     "key": "B",
+     "text": "Chương trình vi điều khiển"
+    },
+    {
+     "key": "C",
+     "text": "Chương trình dịch."
+    },
+    {
+     "key": "D",
+     "text": "Chương trình biên dịch."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      4
+     ],
+     "no": 58
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:059",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Khái niệm và phân loại hệ điều hành",
+   "type": "single",
+   "stem": "Ý nào sau đấy không phải là ưu điểm của hình thái giao tiếp biểu tượng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tốc độ nhập lệnh nhanh."
+    },
+    {
+     "key": "B",
+     "text": "Chọn nhiều lệnh đồng thời."
+    },
+    {
+     "key": "C",
+     "text": "Dễ dàng bổ sung tham số cho chương trình"
+    },
+    {
+     "key": "D",
+     "text": "Dễ sử dụng, không bị hạn chế về ngôn ngữ giao tiếp."
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      4
+     ],
+     "no": 59
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:060",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Khái niệm và phân loại hệ điều hành",
+   "type": "single",
+   "stem": "Ý nào sau đây không phải là ưu điểm của hình thái giao tiếp bảng chọn?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tốc độ nhập lệnh nhanh."
+    },
+    {
+     "key": "B",
+     "text": "Dễ dàng bổ sung tham số cho chương trình."
+    },
+    {
+     "key": "C",
+     "text": "Không phải nhớ tập lệnh cồng kềnh."
+    },
+    {
+     "key": "D",
+     "text": "Không đòi hỏi cấu hình máy cao."
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      4
+     ],
+     "no": 60
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:061",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Khái niệm tiến trình",
+   "type": "single",
+   "stem": "Tại sao không có chuyển đổi từ trạng thái Ready sang trạng thái Blocked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tiến trình đang chạy."
+    },
+    {
+     "key": "B",
+     "text": "Tiến trình chưa thực hiện."
+    },
+    {
+     "key": "C",
+     "text": "Tiến trình chưa đủ tài nguyên."
+    },
+    {
+     "key": "D",
+     "text": "Cả 3 đều đúng."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      4
+     ],
+     "no": 61
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:062",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Khái niệm tiến trình",
+   "type": "single",
+   "stem": "Tại sao không có chuyển đổi từ trạng thái Blocked sang trạng thái Running?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tiến trình đang chạy."
+    },
+    {
+     "key": "B",
+     "text": "Tiến trình chưa đủ tài nguyên."
+    },
+    {
+     "key": "C",
+     "text": "Tiến trình chưa thực hiện nên không thể bị blocked."
+    },
+    {
+     "key": "D",
+     "text": "Cả 3 đều đúng."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      4
+     ],
+     "no": 62
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:063",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Khái niệm tiến trình",
+   "type": "single",
+   "stem": "Với các máy tính trang bị cặp thanh ghi limit và base để hỗ trợ việc định vị và bảo vệ tiến trình, giá trị nào sẽ được nạp vào thanh ghi cơ sở?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Địa chỉ của ô nhớ đầu tiên của bộ nhớ vật lí."
+    },
+    {
+     "key": "B",
+     "text": "Kích thước chương trình."
+    },
+    {
+     "key": "C",
+     "text": "Địa chỉ bắt đầu của vùng nhớ cấp phát cho chương trình."
+    },
+    {
+     "key": "D",
+     "text": "Địa chỉ tương đối của chương trình."
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      5
+     ],
+     "no": 63
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:064",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Phân trang và phân đoạn",
+   "type": "single",
+   "stem": "Trong kĩ thuật NRU (Not Recently Used), trang được chọn thay ra là trang có cặp giá trị bit M, R là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "1,0"
+    },
+    {
+     "key": "B",
+     "text": "1,1"
+    },
+    {
+     "key": "C",
+     "text": "0,1"
+    },
+    {
+     "key": "D",
+     "text": "0,0"
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      5
+     ],
+     "no": 64
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:065",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Phân trang và phân đoạn",
+   "type": "single",
+   "stem": "Trong thuật toán “cơ hội thứ hai”, trang được chọn để thay thế là trang:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Xuất hiện muộn nhất trong bộ nhớ và có bit Reference = 1."
+    },
+    {
+     "key": "B",
+     "text": "Xuất hiện sớm nhất trong bộ nhớ và có bit Reference = 0."
+    },
+    {
+     "key": "C",
+     "text": "Xuất hiện muộn nhất trong bộ nhớ và có bit Reference = 0."
+    },
+    {
+     "key": "D",
+     "text": "Xuất hiện sớm nhất trong bộ nhớ và có bit Reference = 1."
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      5
+     ],
+     "no": 65
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:066",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Bộ nhớ ảo và thay thế trang",
+   "type": "single",
+   "stem": "Trong các chiến lược nạp trang, tất cả các trang của chương trình được nạp vào bộ nhớ ngay từ đầu là chiến lược nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nạp trước"
+    },
+    {
+     "key": "B",
+     "text": "Nạp theo yêu cầu."
+    },
+    {
+     "key": "C",
+     "text": "Phân phối giản đơn với cấu trúc phân trang."
+    },
+    {
+     "key": "D",
+     "text": "Cả 3 đều đúng."
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      5
+     ],
+     "no": 66
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:067",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Cấu trúc chương trình và địa chỉ",
+   "type": "single",
+   "stem": "Bộ nhớ phân phối cho chương trình trong IBM PC có mấy loại, là những loại nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "2 loại: Bộ nhớ trong và bộ nhớ ngoài."
+    },
+    {
+     "key": "B",
+     "text": "2 loại: bộ nhớ chung và bộ nhớ riêng."
+    },
+    {
+     "key": "C",
+     "text": "3 loại: bộ nhớ ROM, bộ nhớ RAM, bộ nhớ cache."
+    },
+    {
+     "key": "D",
+     "text": "2 loại: bộ nhớ ROM, bộ nhớ RAM."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      5
+     ],
+     "no": 67
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:068",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Phân trang và phân đoạn",
+   "type": "single",
+   "stem": "Bảng quản lí trang của một chương trình được mô tả như sau: Trang Khung trang 0 4 1 7 2 5 3 6 Biết kích thước trang là 4KB. Địa chỉ của dữ liệu trong chương trình là 5457. Địa chỉ vật lý của dữ liệu là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "30033"
+    },
+    {
+     "key": "B",
+     "text": "21841"
+    },
+    {
+     "key": "C",
+     "text": "1936"
+    },
+    {
+     "key": "D",
+     "text": "30936"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      5
+     ],
+     "no": 68
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:069",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Phân trang và phân đoạn",
+   "type": "single",
+   "stem": "Bảng quản lí trang được mô tả như sau: Trang Khung trang 0 4 1 6 2 7 3 6 Địa chỉ của dữ liệu trong chương trình là 6456. Địa chỉ vật lý của dữ liệu là (biết kích thước trang là 4KB):",
+   "options": [
+    {
+     "key": "A",
+     "text": "936"
+    },
+    {
+     "key": "B",
+     "text": "30936"
+    },
+    {
+     "key": "C",
+     "text": "26936"
+    },
+    {
+     "key": "D",
+     "text": "56936"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      5
+     ],
+     "no": 69
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:070",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Phân vùng bộ nhớ",
+   "type": "single",
+   "stem": "Trong kĩ thuật quản lí bộ nhớ phân vùng cố định thì số lượng chương trình có thể nạp vào bộ nhớ lớn nhất là bằng:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hệ số nạp"
+    },
+    {
+     "key": "B",
+     "text": "Hệ số vùng"
+    },
+    {
+     "key": "C",
+     "text": "Hệ số song song"
+    },
+    {
+     "key": "D",
+     "text": "Hệ số vùng cố định."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      5
+     ],
+     "no": 70
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:071",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Phân vùng bộ nhớ",
+   "type": "single",
+   "stem": "Trong kĩ thuật quản lí phân chương (vùng) động, các vùng nhớ sau còn trống có kích thước như sau: 100k, 250k, 260k, 300k, 200k, 260k. Vùng nhớ nào sẽ được chọn để nạp chương trình có kích thước 210k theo giải thuật First Fit:",
+   "options": [
+    {
+     "key": "A",
+     "text": "250k"
+    },
+    {
+     "key": "B",
+     "text": "300k"
+    },
+    {
+     "key": "C",
+     "text": "260k"
+    },
+    {
+     "key": "D",
+     "text": "100k"
+    },
+    {
+     "key": "E",
+     "text": "210k"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      5
+     ],
+     "no": 71
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:072",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Cấu trúc chương trình và địa chỉ",
+   "type": "single",
+   "stem": "Trong cấu trúc Overlay, chương trình được tổ chức các lớp như sau: Lớp 0: 80K Lớp 1: 40K, 60K, 100K Lớp 2: 50K, 70K, 80K Lớp 3: 60K, 70K Lớp 4: 90K, 10K, 20K, 40K Kích thước bộ nhớ yêu cầu để tổ chức cấu trúc chương trình này là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "380K"
+    },
+    {
+     "key": "B",
+     "text": "610K"
+    },
+    {
+     "key": "C",
+     "text": "330K"
+    },
+    {
+     "key": "D",
+     "text": "420K"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      5,
+      6
+     ],
+     "no": 72
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:073",
+   "subject": "operating-systems",
+   "chapter": 3,
+   "topic": "Tài nguyên găng và đoạn găng",
+   "type": "single",
+   "stem": "Có mấy lớp giải thuật điều độ cấp thấp?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "2"
+    },
+    {
+     "key": "C",
+     "text": "3"
+    },
+    {
+     "key": "D",
+     "text": "4"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      6
+     ],
+     "no": 73
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:074",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Cấu trúc chương trình và địa chỉ",
+   "type": "single",
+   "stem": "Nhiệm vụ của trình biên tập (Edit/Linker) là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Biên tập ra file .exe"
+    },
+    {
+     "key": "B",
+     "text": "Biên tập ra file .obj"
+    },
+    {
+     "key": "C",
+     "text": "Liên kết các thư viện"
+    },
+    {
+     "key": "D",
+     "text": "Liên kết các module với nhau."
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      6
+     ],
+     "no": 74
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:075",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Phân trang và phân đoạn",
+   "type": "single",
+   "stem": "Chương trình biên tập theo cấu trúc nào có tốc độ thưc hiện nhanh nhất?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cấu trúc phân trang"
+    },
+    {
+     "key": "B",
+     "text": "Cấu trúc overlay"
+    },
+    {
+     "key": "C",
+     "text": "Cấu trúc tuyến tính."
+    },
+    {
+     "key": "D",
+     "text": "Cấu trúc phân đoạn"
+    },
+    {
+     "key": "E",
+     "text": "Cấu trúc động"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      6
+     ],
+     "no": 75
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:076",
+   "subject": "operating-systems",
+   "chapter": 3,
+   "topic": "Tài nguyên găng và đoạn găng",
+   "type": "single",
+   "stem": "Yêu cầu nào không phải là yêu cầu của giải thuật điều độ tiến trình?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Không đưa các tiến trình vào trạng thái bế tắc."
+    },
+    {
+     "key": "B",
+     "text": "Nếu tài nguyên găng được giải phóng thì nó sẽ được phục vụ ngay cho tiến trình chờ."
+    },
+    {
+     "key": "C",
+     "text": "Không để tiến trình nằm vô hạn trong đoạn găng."
+    },
+    {
+     "key": "D",
+     "text": "Đảm bảo tài nguyên găng không phục vụ quá khả năng của mình."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      6
+     ],
+     "no": 76
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:077",
+   "subject": "operating-systems",
+   "chapter": 3,
+   "topic": "Tài nguyên găng và đoạn găng",
+   "type": "single",
+   "stem": "Giải thuật điều độ nào không làm cho tiến trình phải chờ đợi tích cực?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Semaphore"
+    },
+    {
+     "key": "B",
+     "text": "Khoá trong"
+    },
+    {
+     "key": "C",
+     "text": "Kiểm tra và xác lập"
+    },
+    {
+     "key": "D",
+     "text": "Cả 3 đều đúng."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      6
+     ],
+     "no": 77
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:078",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Điều phối CPU",
+   "type": "single",
+   "stem": "Cho bảng thông tin của các tiến trình Thứ tự Thời điểm kích hoạt Thời gian hoạt động p0 0 7 p1 2 5 p2 5 6 p3 8 4 Thời gian chờ đợi trung bình theo giải thuật FCFS là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "4"
+    },
+    {
+     "key": "B",
+     "text": "5.5"
+    },
+    {
+     "key": "C",
+     "text": "6.33"
+    },
+    {
+     "key": "D",
+     "text": "3"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      6
+     ],
+     "no": 78
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:079",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Điều phối CPU",
+   "type": "single",
+   "stem": "Cho bảng thông tin của các tiến trình Thứ tự Thời điểm kích hoạt Thời gian hoạt động p0 0 7 p1 2 5 p2 4 6 p3 5 4 Thời gian chờ đợi trung bình theo giải thuật SJF là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "5"
+    },
+    {
+     "key": "B",
+     "text": "5.75"
+    },
+    {
+     "key": "C",
+     "text": "6"
+    },
+    {
+     "key": "D",
+     "text": "5.25"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      6
+     ],
+     "no": 79
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:080",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Điều phối CPU",
+   "type": "single",
+   "stem": "Cho bảng thông tin của các tiến trình Thứ tự Thời điểm kích hoạt Thời gian hoạt động p0 0 7 p1 2 5 p2 5 6 Thời gian chờ đợi trung bình theo giải thuật Round Robin với thời gian lượng tử là 3 :",
+   "options": [
+    {
+     "key": "A",
+     "text": "7"
+    },
+    {
+     "key": "B",
+     "text": "7.33"
+    },
+    {
+     "key": "C",
+     "text": "6.66"
+    },
+    {
+     "key": "D",
+     "text": "7.66"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      6
+     ],
+     "no": 80
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:081",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Khái niệm tiến trình",
+   "type": "single",
+   "stem": "Tại một thời điểm, với các hệ thống đơn bộ xử lí, có thể có tối đa bao nhiêu tiến trình ở trạng thái “thực hiện”:",
+   "options": [
+    {
+     "key": "A",
+     "text": "0"
+    },
+    {
+     "key": "B",
+     "text": "1"
+    },
+    {
+     "key": "C",
+     "text": "Không xác định"
+    },
+    {
+     "key": "D",
+     "text": "Cả 3 đều sai."
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      6
+     ],
+     "no": 81
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:082",
+   "subject": "operating-systems",
+   "chapter": 3,
+   "topic": "Tài nguyên găng và đoạn găng",
+   "type": "single",
+   "stem": "Điều kiện nào sau đây không nằm trong nhóm điều kiện xảy ra tắc nghẽn:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tồn tại tài nguyên găng."
+    },
+    {
+     "key": "B",
+     "text": "Có sự chia sẻ tài nguyên dùng chung."
+    },
+    {
+     "key": "C",
+     "text": "Không có sự thu hồi tài nguyên từ tiến trình đang chiếm giữ."
+    },
+    {
+     "key": "D",
+     "text": "Cả 3 đều đúng."
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      6
+     ],
+     "no": 82
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:083",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "File và thư mục",
+   "type": "single",
+   "stem": "Các tham số trong file win.ini, config.sys minh hoạ cho nguyên lí nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nguyên lý phủ chức năng."
+    },
+    {
+     "key": "B",
+     "text": "Nguyên lí giá trị chuẩn."
+    },
+    {
+     "key": "C",
+     "text": "Nguyên lí bảng tham số điều khiển."
+    },
+    {
+     "key": "D",
+     "text": "Nguyên lí Macroprocessor."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      7
+     ],
+     "no": 83
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:084",
+   "subject": "operating-systems",
+   "chapter": 3,
+   "topic": "Bế tắc",
+   "type": "single",
+   "stem": "Lớp giải thuật phòng ngừa thường áp dụng với những hệ thống:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Vừa và nhỏ."
+    },
+    {
+     "key": "B",
+     "text": "Tổn thất khi xảy ra nhỏ."
+    },
+    {
+     "key": "C",
+     "text": "Xuất hiện nhiều bế tắc."
+    },
+    {
+     "key": "D",
+     "text": "Xuất hiện ít bế tắc."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      7
+     ],
+     "no": 84
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:085",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Khái niệm và phân loại hệ điều hành",
+   "type": "single",
+   "stem": "Phát biểu về bộ nhớ của IBM PC: “Một chương trình được quyền truy nhập tới chương trình và dữ liệu của chương trình bằng hoặc kém ưu tiên hơn”.",
+   "options": [
+    {
+     "key": "A",
+     "text": "Đúng"
+    },
+    {
+     "key": "B",
+     "text": "Sai."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      7
+     ],
+     "no": 85
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:086",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Cấu trúc chương trình và địa chỉ",
+   "type": "single",
+   "stem": "Đặc điểm nào không phải là của cấu trúc chương trình overlay:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Phân phối bộ nhớ theo sơ đồ tĩnh."
+    },
+    {
+     "key": "B",
+     "text": "Tiết kiệm bộ nhớ."
+    },
+    {
+     "key": "C",
+     "text": "Module ở lớp thứ i được gọi bởi module ở lớp thứ i-1."
+    },
+    {
+     "key": "D",
+     "text": "Tại một thời điểm có nhiều hơn n module trong bộ nhớ (n là số lượng lớp)."
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      7
+     ],
+     "no": 86
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:087",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Cấu trúc chương trình và địa chỉ",
+   "type": "single",
+   "stem": "Đặc điểm nào không phải là của cấu trúc chương trình tuyến tính:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Không tốn bộ nhớ khi thực hiện."
+    },
+    {
+     "key": "B",
+     "text": "Thời gian thực hiện tối thiểu."
+    },
+    {
+     "key": "C",
+     "text": "Lưu động cao."
+    },
+    {
+     "key": "D",
+     "text": "Không dùng chung module."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      7
+     ],
+     "no": 87
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:088",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Khái niệm và phân loại hệ điều hành",
+   "type": "single",
+   "stem": "BitDiskError = 1 khi không có lỗi truy cập đĩa ở lần truy cập cuối cùng:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Đúng"
+    },
+    {
+     "key": "B",
+     "text": "Sai"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      7
+     ],
+     "no": 88
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:089",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Hệ thống file FAT, Boot và phân vùng",
+   "type": "single",
+   "stem": "Chức năng nào không phải của FAT:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Quản lí truy cập file."
+    },
+    {
+     "key": "B",
+     "text": "Quản lí bộ nhớ tự do trên đĩa."
+    },
+    {
+     "key": "C",
+     "text": "Quản lí bộ nhớ phân phối cho từng file."
+    },
+    {
+     "key": "D",
+     "text": "Quản lí bộ nhớ kém chất lượng."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      7
+     ],
+     "no": 89
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:090",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "File và thư mục",
+   "type": "single",
+   "stem": "Cấu trúc thư mục cây là của hệ thống nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "MS-DOS"
+    },
+    {
+     "key": "B",
+     "text": "UNIX"
+    },
+    {
+     "key": "C",
+     "text": "IBM OS"
+    },
+    {
+     "key": "D",
+     "text": "Cả a và c đều đúng"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      7
+     ],
+     "no": 90
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:091",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "File và thư mục",
+   "type": "single",
+   "stem": "Cấu trúc thư mục phân cấp là của hệ thống nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "UNIX"
+    },
+    {
+     "key": "B",
+     "text": "MS-DOS"
+    },
+    {
+     "key": "C",
+     "text": "IBM OS"
+    },
+    {
+     "key": "D",
+     "text": "Windows NT"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      7
+     ],
+     "no": 91
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:092",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Hệ thống file FAT, Boot và phân vùng",
+   "type": "single",
+   "stem": "Trong bảng tham số của Bootsector của FAT16, trường lưu thông tin kích thước của FAT có offset:",
+   "options": [
+    {
+     "key": "A",
+     "text": "1Eh"
+    },
+    {
+     "key": "B",
+     "text": "1Ch"
+    },
+    {
+     "key": "C",
+     "text": "24h"
+    },
+    {
+     "key": "D",
+     "text": "16h"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      7
+     ],
+     "no": 92
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:093",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Hệ thống file FAT, Boot và phân vùng",
+   "type": "single",
+   "stem": "Hệ điều hành phân phối bộ nhớ ngoài cho người dùng với đơn vị là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sector"
+    },
+    {
+     "key": "B",
+     "text": "Cylinder"
+    },
+    {
+     "key": "C",
+     "text": "Track"
+    },
+    {
+     "key": "D",
+     "text": "Cluster"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      7
+     ],
+     "no": 93
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:094",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "File và thư mục",
+   "type": "single",
+   "stem": "Thành phần nào không nằm trong hệ thống quản lí file:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hệ thống điều khiển ổ đĩa."
+    },
+    {
+     "key": "B",
+     "text": "Hệ thống truy nhập vật lí."
+    },
+    {
+     "key": "C",
+     "text": "Hệ thống truy nhập logic."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      7
+     ],
+     "no": 94
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:095",
+   "subject": "operating-systems",
+   "chapter": 6,
+   "topic": "Quản lý vào ra và thiết bị",
+   "type": "single",
+   "stem": "Phòng đệm vòng tròn có mấy phòng đệm?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "2"
+    },
+    {
+     "key": "C",
+     "text": "3"
+    },
+    {
+     "key": "D",
+     "text": "4"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      7
+     ],
+     "no": 95
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:096",
+   "subject": "operating-systems",
+   "chapter": 6,
+   "topic": "Quản lý vào ra và thiết bị",
+   "type": "single",
+   "stem": "Phòng đệm vòng tròn thường được áp dụng cho các hệ quản trị cơ sở dữ liệu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Đúng"
+    },
+    {
+     "key": "B",
+     "text": "Sai"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      7
+     ],
+     "no": 96
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:097",
+   "subject": "operating-systems",
+   "chapter": 6,
+   "topic": "Quản lý vào ra và thiết bị",
+   "type": "single",
+   "stem": "Đặc điểm nào không phải của Phòng đệm truy nhập theo giá trị?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Vạn năng"
+    },
+    {
+     "key": "B",
+     "text": "Tốn bộ nhớ"
+    },
+    {
+     "key": "C",
+     "text": "Tiết kiệm thời gian chuyển thông tin"
+    },
+    {
+     "key": "D",
+     "text": "Hệ số song song cao."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      7
+     ],
+     "no": 97
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:098",
+   "subject": "operating-systems",
+   "chapter": 6,
+   "topic": "Quản lý vào ra và thiết bị",
+   "type": "single",
+   "stem": "Đâu là đặc điểm của Phòng đệm truy nhập theo địa chỉ?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Kém vạn năng"
+    },
+    {
+     "key": "B",
+     "text": "Hệ số song song thấp"
+    },
+    {
+     "key": "C",
+     "text": "Không tốn bộ nhớ và thời gian chuyển thông tin trong bộ nhớ."
+    },
+    {
+     "key": "D",
+     "text": "Cả 3 phương án đều đúng."
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      7
+     ],
+     "no": 98
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:099",
+   "subject": "operating-systems",
+   "chapter": 6,
+   "topic": "Quản lý vào ra và thiết bị",
+   "type": "single",
+   "stem": "Trong kĩ thuật phòng đệm của hệ điều hành thì dữ liệu được đọc và ghi từ:",
+   "options": [
+    {
+     "key": "A",
+     "text": "RAM"
+    },
+    {
+     "key": "B",
+     "text": "Cache"
+    },
+    {
+     "key": "C",
+     "text": "Disk"
+    },
+    {
+     "key": "D",
+     "text": "Buffer"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      7
+     ],
+     "no": 99
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:100",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Khái niệm và phân loại hệ điều hành",
+   "type": "single",
+   "stem": "Phát biểu sau là tính chất nào của hệ điều hành: “Hạn chế truy nhập không hợp thức”?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tin cậy và chuẩn xác."
+    },
+    {
+     "key": "B",
+     "text": "Bảo vệ."
+    },
+    {
+     "key": "C",
+     "text": "Hiệu quả."
+    },
+    {
+     "key": "D",
+     "text": "Kế thừa và thích nghi."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      7
+     ],
+     "no": 100
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:101",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Khái niệm và phân loại hệ điều hành",
+   "type": "single",
+   "stem": "Phát biểu sau là tính chất nào của hệ điều hành: “Mọi công việc trong hệ thống đều phải có kiểm tra”?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tin cậy và chuẩn xác."
+    },
+    {
+     "key": "B",
+     "text": "Bảo vệ."
+    },
+    {
+     "key": "C",
+     "text": "Thuận tiện."
+    },
+    {
+     "key": "D",
+     "text": "Hiệu quả."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      7,
+      8
+     ],
+     "no": 101
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:102",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Khái niệm và phân loại hệ điều hành",
+   "type": "single",
+   "stem": "“Hệ điều hành là môi trường đối thoại giữa Máy – Thao tác viên – Người sử dụng” là cách nhìn của:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Người lập trình hệ thống."
+    },
+    {
+     "key": "B",
+     "text": "Người dùng."
+    },
+    {
+     "key": "C",
+     "text": "Nhà kĩ thuật."
+    },
+    {
+     "key": "D",
+     "text": "Người quản lí."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      8
+     ],
+     "no": 102
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:103",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Khái niệm và phân loại hệ điều hành",
+   "type": "single",
+   "stem": "Phát biểu sau liên quan tới nguyên lí nào của HĐH: “Không phải nhắc lại tới các giá trị thường dùng”?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bảng tham số điều khiển."
+    },
+    {
+     "key": "B",
+     "text": "Macroprocessor."
+    },
+    {
+     "key": "C",
+     "text": "Phủ chức năng."
+    },
+    {
+     "key": "D",
+     "text": "Giá trị chuẩn."
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      8
+     ],
+     "no": 103
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:104",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Khái niệm và phân loại hệ điều hành",
+   "type": "single",
+   "stem": "Chương trình quản lí hoạt động và tài nguyên của máy tính là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chương trình ứng dụng."
+    },
+    {
+     "key": "B",
+     "text": "Chương trình thường trú."
+    },
+    {
+     "key": "C",
+     "text": "Chương trình quản lí."
+    },
+    {
+     "key": "D",
+     "text": "Chương trình hệ thống."
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      8
+     ],
+     "no": 104
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:105",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Cấu trúc hệ điều hành",
+   "type": "single",
+   "stem": "Hệ điều hành thực hiện ở chế độ:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bảo vệ."
+    },
+    {
+     "key": "B",
+     "text": "Độc quyền."
+    },
+    {
+     "key": "C",
+     "text": "Không độc quyền."
+    },
+    {
+     "key": "D",
+     "text": "Thực."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      8
+     ],
+     "no": 105
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:106",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Khái niệm và phân loại hệ điều hành",
+   "type": "single",
+   "stem": "Hệ điều hành được coi như là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thành phần phần cứng."
+    },
+    {
+     "key": "B",
+     "text": "Mở rộng của máy tính điện tử."
+    },
+    {
+     "key": "C",
+     "text": "Hệ thống điều khiển phần cứng."
+    },
+    {
+     "key": "D",
+     "text": "Mở rộng của thành phần phần mềm."
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      8
+     ],
+     "no": 106
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:107",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Hệ thống file FAT, Boot và phân vùng",
+   "type": "single",
+   "stem": "Phát biểu sau đúng hay sai: “FAT là tập hợp các phần tử có kích thước bằng nhau”?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Đúng"
+    },
+    {
+     "key": "B",
+     "text": "Sai"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      8
+     ],
+     "no": 107
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:108",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Hệ thống file FAT, Boot và phân vùng",
+   "type": "single",
+   "stem": "Một phần tử Root có nội dung: 424F4F54 20202020 494E4900 00000000 00000000 0000198F 0AB50400 29A20000 1. Kích thước của file là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "41513B"
+    },
+    {
+     "key": "B",
+     "text": "10898B"
+    },
+    {
+     "key": "C",
+     "text": "41512B"
+    },
+    {
+     "key": "D",
+     "text": "10658B 2. Tên của file là:"
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      8
+     ],
+     "no": 108
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:109",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Hệ thống file FAT, Boot và phân vùng",
+   "type": "single",
+   "stem": "Thông tin của 18 bytes đầu tiên của bảng FAT12 như sau: FF0 FFF 006 FFF 002 000 00A 10A 000 ABA 003 000 Danh sách cluster tạo nên file là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "4-6-2-10-3"
+    },
+    {
+     "key": "B",
+     "text": "4-2-10-6-3"
+    },
+    {
+     "key": "C",
+     "text": "4-2-6-10-3"
+    },
+    {
+     "key": "D",
+     "text": "4-2-10-3-6"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      8
+     ],
+     "no": 109
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:110",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Điều phối CPU",
+   "type": "single",
+   "stem": "Nhận xét nào không chính xác cho thuật toán điều phối Round Robin (RR):",
+   "options": [
+    {
+     "key": "A",
+     "text": "RR điều phối các tiến trình dựa trên thời điểm vào Ready-List."
+    },
+    {
+     "key": "B",
+     "text": "RR là một thuật toán điều phối không độc quyền."
+    },
+    {
+     "key": "C",
+     "text": "RR ưu tiên cho các tiến trình có thời gian sử dụng CPU ngắn."
+    },
+    {
+     "key": "D",
+     "text": "RR rất thích hợp với các hệ điều hành hiện nay vì RR giúp cho tính tương tác giữa ứng dụng và end-user tốt hơn."
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      8
+     ],
+     "no": 110
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:111",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Hệ thống file FAT, Boot và phân vùng",
+   "type": "single",
+   "stem": "Phát biểu nào sau đây không đúng về Master Boot Record (MBR):",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chứa bảng mô tả thông tin các phân vùng."
+    },
+    {
+     "key": "B",
+     "text": "Chứa đoạn chương trình giúp khởi động hệ thống."
+    },
+    {
+     "key": "C",
+     "text": "Nằm tại sector đầu tiên mỗi phân vùng."
+    },
+    {
+     "key": "D",
+     "text": "Có thể phục hồi các thông số của MBR."
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      8
+     ],
+     "no": 111
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:112",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Khái niệm và phân loại hệ điều hành",
+   "type": "single",
+   "stem": "Phát biểu sau là tính chất nào của HĐH: “Hạn chế ảnh hưởng sai sót vô tình hay cố ý”?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bảo vệ."
+    },
+    {
+     "key": "B",
+     "text": "Thuận tiện."
+    },
+    {
+     "key": "C",
+     "text": "Tin cậy và chuẩn xác."
+    },
+    {
+     "key": "D",
+     "text": "Hiệu quả."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      8
+     ],
+     "no": 112
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:113",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Khái niệm và phân loại hệ điều hành",
+   "type": "single",
+   "stem": "Vai trò dưới đây là của nguyên lí nào của HĐH: “Người dùng không cần biết đầy đủ hoặc sâu về hệ thống”?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bảng tham số điều khiển"
+    },
+    {
+     "key": "B",
+     "text": "Giá trị chuẩn"
+    },
+    {
+     "key": "C",
+     "text": "Macroprocessor"
+    },
+    {
+     "key": "D",
+     "text": "Phủ chức năng."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      8
+     ],
+     "no": 113
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:114",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Hệ thống file FAT, Boot và phân vùng",
+   "type": "single",
+   "stem": "Trong FAT16, vùng hệ thống (system area) bao gồm:",
+   "options": [
+    {
+     "key": "A",
+     "text": "MB, BS, FAT1, FAT2"
+    },
+    {
+     "key": "B",
+     "text": "MB, BS, FAT1, FAT2, ROOT"
+    },
+    {
+     "key": "C",
+     "text": "MB, BS, ROOT"
+    },
+    {
+     "key": "D",
+     "text": "MB, BS, FAT, ROOT"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      8
+     ],
+     "no": 114
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:115",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Khái niệm và phân loại hệ điều hành",
+   "type": "single",
+   "stem": "Nguyên lí Giá trị chuẩn còn có cách gọi tên khác là Nguyên tắc ngầm định (default), đúng hay sai?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Đúng"
+    },
+    {
+     "key": "B",
+     "text": "Sai"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      8
+     ],
+     "no": 115
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:116",
+   "subject": "operating-systems",
+   "chapter": 6,
+   "topic": "Quản lý vào ra và thiết bị",
+   "type": "single",
+   "stem": "Trong vai trò đảm bảo độc lập của Phòng đệm, ‘độc lập’ ở đây bao gồm:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thông tin và phương tiện mang."
+    },
+    {
+     "key": "B",
+     "text": "Lưu trữ và xử lí."
+    },
+    {
+     "key": "C",
+     "text": "Bản ghi logic và vật lí."
+    },
+    {
+     "key": "D",
+     "text": "Cả 3 đều đúng."
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      8
+     ],
+     "no": 116
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:117",
+   "subject": "operating-systems",
+   "chapter": 6,
+   "topic": "Quản lý vào ra và thiết bị",
+   "type": "single",
+   "stem": "Đâu không phải là vai trò của SPOOL:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cho phép khai thác tối ưu thiết bị ngoại vi"
+    },
+    {
+     "key": "B",
+     "text": "Tăng độ an toàn thông tin"
+    },
+    {
+     "key": "C",
+     "text": "Giải phóng hệ thống khỏi sự ràng buộc về số lượng thiết bị."
+    },
+    {
+     "key": "D",
+     "text": "Tạo ra kĩ thuật lập trình mới, cho phép giảm số lần duyệt file trong khi xử lý."
+    },
+    {
+     "key": "E",
+     "text": "Tăng hiệu suất hệ thống."
+    }
+   ],
+   "answer": [
+    "E"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      8,
+      9
+     ],
+     "no": 117
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:118",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Khái niệm và phân loại hệ điều hành",
+   "type": "single",
+   "stem": "BitShutdown = 1 nếu ra khỏi hệ thống đúng cách, đúng hay sai??",
+   "options": [
+    {
+     "key": "A",
+     "text": "Đúng"
+    },
+    {
+     "key": "B",
+     "text": "Sai"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      9
+     ],
+     "no": 118
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:119",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Hệ thống file FAT, Boot và phân vùng",
+   "type": "single",
+   "stem": "Từ phần tử thứ mấy trở đi, mỗi phần tử trong FAT tương ứng với một cluster và ngược lại?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "2"
+    },
+    {
+     "key": "C",
+     "text": "3"
+    },
+    {
+     "key": "D",
+     "text": "4"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      9
+     ],
+     "no": 119
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:120",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Hệ thống file FAT, Boot và phân vùng",
+   "type": "single",
+   "stem": "Giá trị của phần tử trong bảng FAT32 là bao nhiêu thì chỉ ra bad cluster?",
+   "options": [
+    {
+     "key": "A",
+     "text": "0FFFFFF8"
+    },
+    {
+     "key": "B",
+     "text": "0FFFFFFF"
+    },
+    {
+     "key": "C",
+     "text": "FFFFFFFF"
+    },
+    {
+     "key": "D",
+     "text": "0FFFFFF7"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      9
+     ],
+     "no": 120
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:121",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Hệ thống file FAT, Boot và phân vùng",
+   "type": "single",
+   "stem": "Với hệ thống FAT16, bảng phân vùng (Master Boot) bắt đầu từ địa chỉ nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1CDh"
+    },
+    {
+     "key": "B",
+     "text": "2BEh"
+    },
+    {
+     "key": "C",
+     "text": "1BEh"
+    },
+    {
+     "key": "D",
+     "text": "000h"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      9
+     ],
+     "no": 121
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:122",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Cấu trúc chương trình và địa chỉ",
+   "type": "single",
+   "stem": "Quản lý bộ nhớ trong IBM PC có mấy mức ưu tiên (Privilege Levels) và mức thấp nhất/cao nhất là?",
+   "options": [
+    {
+     "key": "A",
+     "text": "3 (1/3)"
+    },
+    {
+     "key": "B",
+     "text": "3 (0/2)"
+    },
+    {
+     "key": "C",
+     "text": "4 (1/4)"
+    },
+    {
+     "key": "D",
+     "text": "4 (0/3)"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      9
+     ],
+     "no": 122
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:123",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Cấu trúc chương trình và địa chỉ",
+   "type": "single",
+   "stem": "“Từng module được biên tập riêng biệt, khi thực hiện chỉ việc nạp module đầu tiên vào bộ nhớ” là đặc điểm của cấu trúc chương trình nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cấu trúc động"
+    },
+    {
+     "key": "B",
+     "text": "Cấu trúc tuyến tính"
+    },
+    {
+     "key": "C",
+     "text": "Cấu trúc overlay"
+    },
+    {
+     "key": "D",
+     "text": "Cấu trúc phân trang"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      9
+     ],
+     "no": 123
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:124",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Cấu trúc chương trình và địa chỉ",
+   "type": "single",
+   "stem": "Ý kiến nào không phải là nhược điểm của cấu trúc động?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tốn bộ nhớ"
+    },
+    {
+     "key": "B",
+     "text": "Thời gian thực hiện lớn"
+    },
+    {
+     "key": "C",
+     "text": "Kém linh động"
+    },
+    {
+     "key": "D",
+     "text": "Đòi hỏi người dùng phải hiểu cơ chế của hệ thống."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      9
+     ],
+     "no": 124
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:125",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Đĩa từ",
+   "type": "single",
+   "stem": "Trong cấu trúc phần tử của bảng phân vùng, khi đánh địa chỉ vật lí đầu, cần sử dụng bao nhiêu bit để đánh số hiệu sector/cylinder?",
+   "options": [
+    {
+     "key": "A",
+     "text": "6bit/10bit"
+    },
+    {
+     "key": "B",
+     "text": "8bit/8bit"
+    },
+    {
+     "key": "C",
+     "text": "10bit/6bit"
+    },
+    {
+     "key": "D",
+     "text": "4bit/12bit"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      9
+     ],
+     "no": 125
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:126",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Đĩa từ",
+   "type": "single",
+   "stem": "Cấu trúc một phần tử của bảng phân vùng như sau, tính số sector của phân vùng này: 800001F9 0BFEBF30 B9093D00 387B4C00",
+   "options": [
+    {
+     "key": "A",
+     "text": "3701580"
+    },
+    {
+     "key": "B",
+     "text": "5012280"
+    },
+    {
+     "key": "C",
+     "text": "8388609"
+    },
+    {
+     "key": "D",
+     "text": "5689008"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      9
+     ],
+     "no": 126
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:127",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Đĩa từ",
+   "type": "single",
+   "stem": "Kích thước một sector thường là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "128B"
+    },
+    {
+     "key": "B",
+     "text": "256B"
+    },
+    {
+     "key": "C",
+     "text": "512B"
+    },
+    {
+     "key": "D",
+     "text": "4KB"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      9
+     ],
+     "no": 127
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:128",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Phân trang và phân đoạn",
+   "type": "single",
+   "stem": "Trong chế độ quản lí bộ nhớ phân đoạn kết hợp phân trang, SCB gồm các thành phần nào (theo đúng thứ tự):",
+   "options": [
+    {
+     "key": "A",
+     "text": "Dấu hiệu nạp PCB, địa chỉ nạp PCB, độ dài PCB."
+    },
+    {
+     "key": "B",
+     "text": "Độ dài PCB, địa chỉ nạp PCB, dấu hiệu nạp PCB."
+    },
+    {
+     "key": "C",
+     "text": "Dấu hiệu nạp PCB, độ dài PCB, địa chỉ nạp PCB."
+    },
+    {
+     "key": "D",
+     "text": "Địa chỉ nạp PCB, độ dài PCB, dấu hiệu nạp PCB."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      9
+     ],
+     "no": 128
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:129",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Phân trang và phân đoạn",
+   "type": "single",
+   "stem": "Đâu không phải đặc điểm của chế độ phân trang?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Không cần phân phối bộ nhớ liên tục."
+    },
+    {
+     "key": "B",
+     "text": "Bị phân đoạn ngoài."
+    },
+    {
+     "key": "C",
+     "text": "Không sử dụng chung module giữa các chương trình."
+    },
+    {
+     "key": "D",
+     "text": "Bảng PCB có thể rất lớn."
+    },
+    {
+     "key": "E",
+     "text": "Hiệu quả không phụ thuộc vào cấu trúc chương trình nguồn."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      9
+     ],
+     "no": 129
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:130",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Cấu trúc chương trình và địa chỉ",
+   "type": "single",
+   "stem": "Trong chế độ quản lí bộ nhớ theo module, để đọc/ghi dữ liệu cần mấy lần truy nhập?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "2"
+    },
+    {
+     "key": "C",
+     "text": "3"
+    },
+    {
+     "key": "D",
+     "text": "4"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      9
+     ],
+     "no": 130
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:131",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Phân trang và phân đoạn",
+   "type": "single",
+   "stem": "Trong chế độ phân trang, để đọc/ghi dữ liệu cần mấy lần truy nhập?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "2"
+    },
+    {
+     "key": "C",
+     "text": "3"
+    },
+    {
+     "key": "D",
+     "text": "4"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      9
+     ],
+     "no": 131
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:132",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Cấu trúc chương trình và địa chỉ",
+   "type": "single",
+   "stem": "Đâu là đặc điểm của chế độ quản lí bộ nhớ theo module?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Không cần phân phối bộ nhớ liên tục."
+    },
+    {
+     "key": "B",
+     "text": "Tồn tại hiện tượng phân đoạn ngoài."
+    },
+    {
+     "key": "C",
+     "text": "Hiệu quả phụ thuộc vào cấu trúc chương trình nguồn."
+    },
+    {
+     "key": "D",
+     "text": "Dễ dàng dùng chung module giữa các chương trình."
+    },
+    {
+     "key": "E",
+     "text": "Tất cả các ý trên."
+    }
+   ],
+   "answer": [
+    "E"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      9
+     ],
+     "no": 132
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:133",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Hệ thống file FAT, Boot và phân vùng",
+   "type": "single",
+   "stem": "Cấu trúc một phần tử ROOT cho như sau: 52454144 4D425220 43202020 003C865B A53EA53E 0000CF79 A53E402E BD0A0000 1. Kích thước file là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "3034B"
+    },
+    {
+     "key": "B",
+     "text": "2749B"
+    },
+    {
+     "key": "C",
+     "text": "2855B"
+    },
+    {
+     "key": "D",
+     "text": "3603B 2. Số hiệu cluster bắt đầu là: 3. Thời điểm (h/m/s) tạo file: 4. Tên file là: 5. Ngày (d/m/y) truy nhập cuối là: 6. Ngày (d/m/y) tạo file là: 7. Thời điểm (h/m/s) cập nhật cuối là: 8. Ngày (d/m/y) cập nhật cuối là:"
+    }
+   ],
+   "answer": null,
+   "answer_source": null,
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      9,
+      10
+     ],
+     "no": 133
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:134",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Hệ thống file FAT, Boot và phân vùng",
+   "type": "single",
+   "stem": "Trong bảng tham số đĩa hệ thống FAT, Bootsector mở rộng luôn có giá trị là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "24h"
+    },
+    {
+     "key": "B",
+     "text": "29h"
+    },
+    {
+     "key": "C",
+     "text": "2Eh"
+    },
+    {
+     "key": "D",
+     "text": "32h"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      10
+     ],
+     "no": 134
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:135",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Phân vùng bộ nhớ",
+   "type": "single",
+   "stem": "Trong kĩ thuật quản lí phân chương (vùng) động, các vùng nhớ sau còn trống có kích thước như sau: 100k, 250k, 260k, 300k, 200k, 260k. Vùng nhớ nào sẽ được chọn để nạp chương trình có kích thước 210k theo giải thuật Worst Fit:",
+   "options": [
+    {
+     "key": "A",
+     "text": "250k"
+    },
+    {
+     "key": "B",
+     "text": "300k"
+    },
+    {
+     "key": "C",
+     "text": "260k"
+    },
+    {
+     "key": "D",
+     "text": "100k"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      10
+     ],
+     "no": 135
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:136",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Hệ thống file FAT, Boot và phân vùng",
+   "type": "single",
+   "stem": "Thông tin 18 bytes đầu tiên của bảng FAT12 như sau: FF0 FFF FF0 005 FFF 004 009 003 007 008 ABC FF3 Cho biết số hiệu cluster bắt đầu là 6. Danh sách cluster tạo nên file là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "6-8-9-7-3-4-5"
+    },
+    {
+     "key": "B",
+     "text": "6-7-3-5-4-8-9"
+    },
+    {
+     "key": "C",
+     "text": "6-9-8-7-3-5-4"
+    },
+    {
+     "key": "D",
+     "text": "6-7-5-4-8-9-3"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      10
+     ],
+     "no": 136
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:137",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Cấu trúc hệ điều hành",
+   "type": "single",
+   "stem": "Chương trình dịch thực hiện ở chế độ:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Độc quyền"
+    },
+    {
+     "key": "B",
+     "text": "Không độc quyền"
+    },
+    {
+     "key": "C",
+     "text": "Thực"
+    },
+    {
+     "key": "D",
+     "text": "Bảo vệ"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      10
+     ],
+     "no": 137
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:138",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Hệ thống file FAT, Boot và phân vùng",
+   "type": "single",
+   "stem": "Trong FAT16, BitDiskError là bit nào trong xyztFF8 (x,y,z,t là các bit)",
+   "options": [
+    {
+     "key": "A",
+     "text": "x"
+    },
+    {
+     "key": "B",
+     "text": "y"
+    },
+    {
+     "key": "C",
+     "text": "z"
+    },
+    {
+     "key": "D",
+     "text": "t"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      10
+     ],
+     "no": 138
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:139",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Hệ thống file FAT, Boot và phân vùng",
+   "type": "single",
+   "stem": "Trong FAT16, BitShutdown là bit nào trong xyztFF8 (x,y,z,t là các bit)",
+   "options": [
+    {
+     "key": "A",
+     "text": "x"
+    },
+    {
+     "key": "B",
+     "text": "y"
+    },
+    {
+     "key": "C",
+     "text": "z"
+    },
+    {
+     "key": "D",
+     "text": "t"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      10
+     ],
+     "no": 139
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:140",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Hệ thống file FAT, Boot và phân vùng",
+   "type": "single",
+   "stem": "Trong phần tử FAT32, trường lưu thông tin kích thước của FAT có offset:",
+   "options": [
+    {
+     "key": "A",
+     "text": "1Ch"
+    },
+    {
+     "key": "B",
+     "text": "24h"
+    },
+    {
+     "key": "C",
+     "text": "0Eh"
+    },
+    {
+     "key": "D",
+     "text": "16h"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      10
+     ],
+     "no": 140
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:141",
+   "subject": "operating-systems",
+   "chapter": 6,
+   "topic": "Quản lý vào ra và thiết bị",
+   "type": "single",
+   "stem": "Ai tạo ra SPOOL, người đó xử lí kết thúc, đúng hay sai?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Đúng"
+    },
+    {
+     "key": "B",
+     "text": "Sai"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      10
+     ],
+     "no": 141
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:142",
+   "subject": "operating-systems",
+   "chapter": 6,
+   "topic": "Quản lý vào ra và thiết bị",
+   "type": "single",
+   "stem": "Trong tổ chức SPOOL, với mỗi phép trao đổi vào ra, hệ thống tạo ra mấy chương trình kênh?",
+   "options": [
+    {
+     "key": "A",
+     "text": "5"
+    },
+    {
+     "key": "B",
+     "text": "4"
+    },
+    {
+     "key": "C",
+     "text": "3"
+    },
+    {
+     "key": "D",
+     "text": "2"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      10
+     ],
+     "no": 142
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:143",
+   "subject": "operating-systems",
+   "chapter": 6,
+   "topic": "Quản lý vào ra và thiết bị",
+   "type": "single",
+   "stem": "SPOOL có can thiệp vào chương trình người dùng không?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Có"
+    },
+    {
+     "key": "B",
+     "text": "Không"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      10
+     ],
+     "no": 143
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:144",
+   "subject": "operating-systems",
+   "chapter": 6,
+   "topic": "Quản lý vào ra và thiết bị",
+   "type": "single",
+   "stem": "SPOOL có mấy giai đoạn, là những giai đoạn nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "3 giai đoạn: khởi tạo, thực hiện, kết thúc."
+    },
+    {
+     "key": "B",
+     "text": "4 giai đoạn: khởi tạo, thực hiện, xử lí, kết thúc."
+    },
+    {
+     "key": "C",
+     "text": "2 giai đoạn: thực hiện, xử lí kết thúc."
+    },
+    {
+     "key": "D",
+     "text": "3 giai đoạn: khởi tạo, xử lí, kết thúc."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      10
+     ],
+     "no": 144
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:145",
+   "subject": "operating-systems",
+   "chapter": 6,
+   "topic": "Quản lý vào ra và thiết bị",
+   "type": "single",
+   "stem": "Phép trao đổi vào ra của các thiết bị ngoại vi được thực hiện thao nguyên lí nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bảng tham số điều khiển"
+    },
+    {
+     "key": "B",
+     "text": "Phủ chức năng."
+    },
+    {
+     "key": "C",
+     "text": "Hai loại tham số"
+    },
+    {
+     "key": "D",
+     "text": "Macroprocessor"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      10
+     ],
+     "no": 145
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:146",
+   "subject": "operating-systems",
+   "chapter": 6,
+   "topic": "Quản lý vào ra và thiết bị",
+   "type": "single",
+   "stem": "Thiết bị ngoại vi trong các máy tính thế hệ I và II có hạn chế gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tốc độ"
+    },
+    {
+     "key": "B",
+     "text": "Chủng loại"
+    },
+    {
+     "key": "C",
+     "text": "Số lượng"
+    },
+    {
+     "key": "D",
+     "text": "Cả 3 đều đúng."
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      10
+     ],
+     "no": 146
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:147",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Khái niệm và phân loại hệ điều hành",
+   "type": "single",
+   "stem": "Nguyên lí hai loại tham số gồm hai tham số nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tham số địa chỉ và tham số dữ liệu"
+    },
+    {
+     "key": "B",
+     "text": "Tham số dữ liệu và tham số khoá"
+    },
+    {
+     "key": "C",
+     "text": "Tham số vị trí và tham số khoá."
+    },
+    {
+     "key": "D",
+     "text": "Tham số địa chỉ và tham số vị trí."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      10
+     ],
+     "no": 147
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:148",
+   "subject": "operating-systems",
+   "chapter": 5,
+   "topic": "Đĩa từ",
+   "type": "single",
+   "stem": "Theo nguyên lí bảng tham số điều khiển, bảng tham số cấu hình hệ thống được lưu trữ ở đâu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "ROM"
+    },
+    {
+     "key": "B",
+     "text": "Đĩa cứng"
+    },
+    {
+     "key": "C",
+     "text": "CMOS"
+    },
+    {
+     "key": "D",
+     "text": "RAM"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      10
+     ],
+     "no": 148
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:149",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Khái niệm và phân loại hệ điều hành",
+   "type": "single",
+   "stem": "Phát biểu sau là của nguyên lí nào: “Hệ thống tự tạo ra chương trình và thực hiện chương trình tạo ra”?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bảng tham số điều khiển"
+    },
+    {
+     "key": "B",
+     "text": "Macroprocessor"
+    },
+    {
+     "key": "C",
+     "text": "Phủ chức năng."
+    },
+    {
+     "key": "D",
+     "text": "Hai loại tham số."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      10
+     ],
+     "no": 149
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:150",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Khái niệm và phân loại hệ điều hành",
+   "type": "single",
+   "stem": "“Đảm bảo thuận tiện cho người dùng” là vai trò của nguyên lí nào của HĐH:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nguyên lí phủ chức năng."
+    },
+    {
+     "key": "B",
+     "text": "Nguyên lí giá trị chuẩn"
+    },
+    {
+     "key": "C",
+     "text": "Nguyên lí macroprocessor"
+    },
+    {
+     "key": "D",
+     "text": "Nguyên lí bảng tham số điều khiển."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      10
+     ],
+     "no": 150
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:151",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Khái niệm và phân loại hệ điều hành",
+   "type": "single",
+   "stem": "Với các đĩa từ, CD, bảng tham số được ghi ở đâu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Header"
+    },
+    {
+     "key": "B",
+     "text": "System area"
+    },
+    {
+     "key": "C",
+     "text": "Data area"
+    },
+    {
+     "key": "D",
+     "text": "Cả 3 đều sai."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      10
+     ],
+     "no": 151
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:152",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Khái niệm và phân loại hệ điều hành",
+   "type": "single",
+   "stem": "Chương trình mồi là như nhau với mỗi hệ điều hành?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Đúng"
+    },
+    {
+     "key": "B",
+     "text": "Sai"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      10,
+      11
+     ],
+     "no": 152
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:153",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Cấu trúc hệ điều hành",
+   "type": "single",
+   "stem": "Kích thước của phần tử MCB trong chế độ Protected Mode là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "16B"
+    },
+    {
+     "key": "B",
+     "text": "32B"
+    },
+    {
+     "key": "C",
+     "text": "8B"
+    },
+    {
+     "key": "D",
+     "text": "4B"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      11
+     ],
+     "no": 153
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:154",
+   "subject": "operating-systems",
+   "chapter": 3,
+   "topic": "Bế tắc",
+   "type": "single",
+   "stem": "Có mấy lớp giải thuật chống bế tắc, là những giải thuật nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "2 (phòng ngừa, nhận biết và khắc phục)"
+    },
+    {
+     "key": "B",
+     "text": "3 (phòng ngừa, dự báo và tránh, nhận biết và khắc phục)"
+    },
+    {
+     "key": "C",
+     "text": "3 (phòng ngừa, điều hoà, nhận biết, khắc phục)"
+    },
+    {
+     "key": "D",
+     "text": "2 (điều hoà, nhận biết và khắc phục)"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      11
+     ],
+     "no": 154
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:155",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Khái niệm và phân loại hệ điều hành",
+   "type": "single",
+   "stem": "Trong thiết kế và xây dựng hệ thống, nguyên lí Tập trung là của hệ thống nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Windows"
+    },
+    {
+     "key": "B",
+     "text": "UNIX"
+    },
+    {
+     "key": "C",
+     "text": "IBM OS"
+    },
+    {
+     "key": "D",
+     "text": "Cả 3 đều đúng."
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      11
+     ],
+     "no": 155
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:156",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Khái niệm và phân loại hệ điều hành",
+   "type": "single",
+   "stem": "Trong thiết kế và xây dựng hệ thống, nguyên lí Thử và sai là của hệ thống nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "IBM OS"
+    },
+    {
+     "key": "B",
+     "text": "UNIX"
+    },
+    {
+     "key": "C",
+     "text": "Linux"
+    },
+    {
+     "key": "D",
+     "text": "Windows"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      11
+     ],
+     "no": 156
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:157",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Khái niệm và phân loại hệ điều hành",
+   "type": "single",
+   "stem": "Trong IBM PC có bao nhiêu loại sự kiện?",
+   "options": [
+    {
+     "key": "A",
+     "text": "7 loại"
+    },
+    {
+     "key": "B",
+     "text": "128 loại"
+    },
+    {
+     "key": "C",
+     "text": "256 loại"
+    },
+    {
+     "key": "D",
+     "text": "3 loại"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      11
+     ],
+     "no": 157
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:158",
+   "subject": "operating-systems",
+   "chapter": 6,
+   "topic": "Quản lý vào ra và thiết bị",
+   "type": "single",
+   "stem": "Cơ chế “sự kiện và ngắt” được áp dụng cho các máy tính từ thế hệ thứ mấy?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thế hệ I"
+    },
+    {
+     "key": "B",
+     "text": "Thế hệ III"
+    },
+    {
+     "key": "C",
+     "text": "Thế hệ II"
+    },
+    {
+     "key": "D",
+     "text": "Cả 3 đều sai."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      11
+     ],
+     "no": 158
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:159",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Khái niệm và phân loại hệ điều hành",
+   "type": "single",
+   "stem": "Với người lập trình, chương trình và thực hiện chương trình là ánh xạ từ tên sang giá trị ??",
+   "options": [
+    {
+     "key": "A",
+     "text": "Đúng"
+    },
+    {
+     "key": "B",
+     "text": "Sai"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      11
+     ],
+     "no": 159
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:160",
+   "subject": "operating-systems",
+   "chapter": 4,
+   "topic": "Cấu trúc chương trình và địa chỉ",
+   "type": "single",
+   "stem": "Bộ nhớ logic bị giới hạn về kích thước ??",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sai"
+    },
+    {
+     "key": "B",
+     "text": "Đúng"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      11
+     ],
+     "no": 160
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:161",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Điều phối CPU",
+   "type": "single",
+   "stem": "Cho bảng thông tin của các tiến trình Thứ tự Thời điểm kích hoạt Thời gian hoạt động (ms) p1 3 37 p2 10 20 p3 24 14 Thời gian chờ đợi trung bình (ms) theo giải thuật Round Robin với thời gian lượng tử 20ms là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "25"
+    },
+    {
+     "key": "B",
+     "text": "25.67"
+    },
+    {
+     "key": "C",
+     "text": "36.67"
+    },
+    {
+     "key": "D",
+     "text": "25.33"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      11
+     ],
+     "no": 161
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:162",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Điều phối CPU",
+   "type": "single",
+   "stem": "Đâu không phải là đặc điểm của thuật giải FCFS (First Come – First Serve)?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thời gian chờ trung bình nhỏ"
+    },
+    {
+     "key": "B",
+     "text": "Không cần input bổ sung"
+    },
+    {
+     "key": "C",
+     "text": "Đơn giản"
+    },
+    {
+     "key": "D",
+     "text": "Mọi tiến trình đều kết thúc được"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      11
+     ],
+     "no": 162
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:163",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Điều phối CPU",
+   "type": "single",
+   "stem": "Đâu không phải là đặc điểm của thuật giải SJF (Shortest Job First)?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Non-preemptive (độc quyền)"
+    },
+    {
+     "key": "B",
+     "text": "Dễ dàng dự báo thời điểm phục vụ tiến trình"
+    },
+    {
+     "key": "C",
+     "text": "Tiến trình dài có nguy cơ không kết thúc được."
+    },
+    {
+     "key": "D",
+     "text": "Thời gian chờ trung bình nhỏ."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      11
+     ],
+     "no": 163
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:164",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Điều phối CPU",
+   "type": "single",
+   "stem": "Đâu là đặc điểm của thuật giải RR (Round Robin)?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mọi tiến trình đều kết thúc được."
+    },
+    {
+     "key": "B",
+     "text": "Không cần tham số lượng tử thời gian"
+    },
+    {
+     "key": "C",
+     "text": "Non-preemptive (độc quyền)"
+    },
+    {
+     "key": "D",
+     "text": "Thời gian chờ đợi trung bình lớn."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      11
+     ],
+     "no": 164
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:165",
+   "subject": "operating-systems",
+   "chapter": 3,
+   "topic": "Tài nguyên găng và đoạn găng",
+   "type": "single",
+   "stem": "Đâu không phải là giải thuật điều độ cấp thấp?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Khoá trong"
+    },
+    {
+     "key": "B",
+     "text": "Kiểm tra và xác lập"
+    },
+    {
+     "key": "C",
+     "text": "Semaphore"
+    },
+    {
+     "key": "D",
+     "text": "Dự báo và phòng ngừa."
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      11
+     ],
+     "no": 165
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:166",
+   "subject": "operating-systems",
+   "chapter": 3,
+   "topic": "Tài nguyên găng và đoạn găng",
+   "type": "single",
+   "stem": "Công cụ điều độ cấp cao nằm ngoài tiến trình được điều độ, do hệ thống đảm nhiệm ??",
+   "options": [
+    {
+     "key": "A",
+     "text": "Đúng"
+    },
+    {
+     "key": "B",
+     "text": "Sai"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      11
+     ],
+     "no": 166
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:167",
+   "subject": "operating-systems",
+   "chapter": 3,
+   "topic": "Tài nguyên găng và đoạn găng",
+   "type": "single",
+   "stem": "Công cụ điều độ cấp thấp được cài đặt ngay vào trong tiến trình được điều độ ??",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sai"
+    },
+    {
+     "key": "B",
+     "text": "Đúng"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      11
+     ],
+     "no": 167
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:168",
+   "subject": "operating-systems",
+   "chapter": 3,
+   "topic": "Bế tắc",
+   "type": "single",
+   "stem": "Trong lớp giải thuật phòng ngừa, để chống tài nguyên găng ta có thể:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tổ chức hệ thống tài nguyên logic"
+    },
+    {
+     "key": "B",
+     "text": "Tổ chức 2 mức truy nhập"
+    },
+    {
+     "key": "C",
+     "text": "Tổ chức SPOOL"
+    },
+    {
+     "key": "D",
+     "text": "Cả 3 đều đúng."
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      11
+     ],
+     "no": 168
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:169",
+   "subject": "operating-systems",
+   "chapter": 3,
+   "topic": "Tài nguyên găng và đoạn găng",
+   "type": "single",
+   "stem": "“Mỗi tài nguyên găng được đặt tương ứng với 1 biến nguyên đặc biệt” là đặc điểm của giải thuật điều độ nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Khoá trong"
+    },
+    {
+     "key": "B",
+     "text": "Semaphore"
+    },
+    {
+     "key": "C",
+     "text": "Kiểm tra và xác lập"
+    },
+    {
+     "key": "D",
+     "text": "Cả 3 đều đúng"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      11
+     ],
+     "no": 169
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:170",
+   "subject": "operating-systems",
+   "chapter": 3,
+   "topic": "Bế tắc",
+   "type": "single",
+   "stem": "Giải thuật “Người chủ ngân hàng” thuộc lớp giải thuật chống bế tắc nào sau đây?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nhận biết và khắc phục"
+    },
+    {
+     "key": "B",
+     "text": "Phòng ngừa"
+    },
+    {
+     "key": "C",
+     "text": "Dự báo và tránh"
+    },
+    {
+     "key": "D",
+     "text": "Cả 3 đều sai."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      11
+     ],
+     "no": 170
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:171",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Khái niệm và phân loại hệ điều hành",
+   "type": "single",
+   "stem": "Trong máy IBM 360/370 có bao nhiêu loại sự kiện?",
+   "options": [
+    {
+     "key": "A",
+     "text": "128"
+    },
+    {
+     "key": "B",
+     "text": "7"
+    },
+    {
+     "key": "C",
+     "text": "64"
+    },
+    {
+     "key": "D",
+     "text": "256"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      12
+     ],
+     "no": 171
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:172",
+   "subject": "operating-systems",
+   "chapter": 1,
+   "topic": "Khái niệm và phân loại hệ điều hành",
+   "type": "single",
+   "stem": "Trong các đáp án dưới đây, đâu là cấu hình trong hệ thống nhiều processor?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cấu hình phân cấp"
+    },
+    {
+     "key": "B",
+     "text": "Liên kết linh hoạt"
+    },
+    {
+     "key": "C",
+     "text": "Đẳng cấu"
+    },
+    {
+     "key": "D",
+     "text": "Cả 3 đều đúng."
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      12
+     ],
+     "no": 172
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:173",
+   "subject": "operating-systems",
+   "chapter": 6,
+   "topic": "Quản lý vào ra và thiết bị",
+   "type": "single",
+   "stem": "Trong xử lý ngắt của IBM PC, ngắt thường trú chương trình là?",
+   "options": [
+    {
+     "key": "A",
+     "text": "INT 20"
+    },
+    {
+     "key": "B",
+     "text": "INT 11"
+    },
+    {
+     "key": "C",
+     "text": "INT 27"
+    },
+    {
+     "key": "D",
+     "text": "INT 13"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      12
+     ],
+     "no": 173
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:174",
+   "subject": "operating-systems",
+   "chapter": 6,
+   "topic": "Quản lý vào ra và thiết bị",
+   "type": "single",
+   "stem": "Trong xử lý ngắt của IBM PC, ngắt kiểm tra chương trình là?",
+   "options": [
+    {
+     "key": "A",
+     "text": "INT 20"
+    },
+    {
+     "key": "B",
+     "text": "INT 13"
+    },
+    {
+     "key": "C",
+     "text": "INT 26"
+    },
+    {
+     "key": "D",
+     "text": "INT 11"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      12
+     ],
+     "no": 174
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:175",
+   "subject": "operating-systems",
+   "chapter": 6,
+   "topic": "Quản lý vào ra và thiết bị",
+   "type": "single",
+   "stem": "Trong xử lý ngắt của IBM PC, kích thước một con trỏ ngắt là?",
+   "options": [
+    {
+     "key": "A",
+     "text": "4KB"
+    },
+    {
+     "key": "B",
+     "text": "16KB"
+    },
+    {
+     "key": "C",
+     "text": "4B"
+    },
+    {
+     "key": "D",
+     "text": "16B"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      12
+     ],
+     "no": 175
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:176",
+   "subject": "operating-systems",
+   "chapter": 6,
+   "topic": "Quản lý vào ra và thiết bị",
+   "type": "single",
+   "stem": "Trong xử lý ngắt của IBM PC, kích thước một vector ngắt là?",
+   "options": [
+    {
+     "key": "A",
+     "text": "4KB"
+    },
+    {
+     "key": "B",
+     "text": "32B"
+    },
+    {
+     "key": "C",
+     "text": "1KB"
+    },
+    {
+     "key": "D",
+     "text": "16KB"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      12
+     ],
+     "no": 176
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:177",
+   "subject": "operating-systems",
+   "chapter": 3,
+   "topic": "Bế tắc",
+   "type": "single",
+   "stem": "“Khi chuyển lớp, cần phải giải phóng tài nguyên lớp cũ” là cách gọi của nguyên tắc nào trong lớp giải thuật phòng ngừa?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nguyên tắc phân phối"
+    },
+    {
+     "key": "B",
+     "text": "Nguyên tắc xử lý"
+    },
+    {
+     "key": "C",
+     "text": "Nguyên tắc điều độ"
+    },
+    {
+     "key": "D",
+     "text": "Nguyên tắc phòng ngừa"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      12
+     ],
+     "no": 177
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:178",
+   "subject": "operating-systems",
+   "chapter": 3,
+   "topic": "Bế tắc",
+   "type": "single",
+   "stem": "Công cụ để chống xếp hàng chờ đợi trong lớp giải thuật phòng ngừa là?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Điểm gác (control points)"
+    },
+    {
+     "key": "B",
+     "text": "Điểm tựa (adjcency points)"
+    },
+    {
+     "key": "C",
+     "text": "Điểm ngắt (break points)"
+    },
+    {
+     "key": "D",
+     "text": "Cả a và c đều đúng."
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      12
+     ],
+     "no": 178
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:179",
+   "subject": "operating-systems",
+   "chapter": 3,
+   "topic": "Tài nguyên găng và đoạn găng",
+   "type": "single",
+   "stem": "Trong phương pháp kiểm tra và xác lập, IBM PC sử dụng nhóm lệnh BTS (Binary Test and Set) đúng hay sai?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sai"
+    },
+    {
+     "key": "B",
+     "text": "Đúng"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      12
+     ],
+     "no": 179
+    }
+   ],
+   "chapter_source": "auto"
+  },
+  {
+   "id": "os-bank-tn:180",
+   "subject": "operating-systems",
+   "chapter": 2,
+   "topic": "Khái niệm tiến trình",
+   "type": "single",
+   "stem": "Quản lý tài nguyên cho tiến trình con bao gồm Hệ thống quản lý tài nguyên tập trung và Hệ thống quản lý tài nguyên phân tán??",
+   "options": [
+    {
+     "key": "A",
+     "text": "Đúng"
+    },
+    {
+     "key": "B",
+     "text": "Sai"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "key",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "os-bank-tn",
+     "pages": [
+      12
+     ],
+     "no": 180
+    }
+   ],
+   "chapter_source": "auto"
+  }
+ ]
+}

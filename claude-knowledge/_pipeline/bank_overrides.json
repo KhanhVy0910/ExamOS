@@ -1,0 +1,166 @@
+{
+"cn-bank-a-fixed:003": {
+"note": "140 s là thời gian theo cơ chế lưu-và-chuyển tiếp toàn bộ file (20+80+40). Câu tương tự cn-quiz-02:04 được hệ thống chấm đúng với 80 s (thời gian quyết định bởi liên kết thắt cổ chai 1 Mbps, khi file được chia thành nhiều gói)."
+},
+"cn-bank-a-fixed:023": {
+"options": [
+{
+"key": "A",
+"text": "Đồ thị Thông lượng – Tải: giảm dần khi tải tăng (hình 1)"
+},
+{
+"key": "B",
+"text": "Đồ thị Độ trễ – Tải: tăng nhanh khi tải tăng (hình 2)"
+},
+{
+"key": "C",
+"text": "Đồ thị Thông lượng – Tải: tăng khi tải tăng (hình 3)"
+},
+{
+"key": "D",
+"text": "Đồ thị Băng thông – Tải: giảm dần khi tải tăng (hình 4)"
+}
+],
+"answer": [
+"A",
+"B"
+],
+"answer_source": "derived",
+"type": "multiple",
+"explanation": "Khi tắc nghẽn, độ trễ tăng vọt và thông lượng giảm. Băng thông là đặc tính của đường truyền, không đổi theo tải.",
+"note": "Phương án trong nguồn là 4 hình vẽ; phần mô tả bằng chữ do người biên tập bổ sung."
+},
+"cn-bank-a-fixed:043": {
+"options": [
+{
+"key": "A",
+"text": "Là một giao thức thuộc tầng giao vận"
+},
+{
+"key": "C",
+"text": "Truyền dữ liệu theo datagram"
+},
+{
+"key": "D",
+"text": "Cung cấp các cơ chế truyền thông tin cậy"
+},
+{
+"key": "E",
+"text": "Sử dụng time-out riêng cho mỗi datagram gửi đi"
+},
+{
+"key": "F",
+"text": "Gửi liên tục các datagram mà không cần chờ báo nhận"
+}
+],
+"answer": [
+"A",
+"C",
+"F"
+],
+"note": "Nguồn đánh nhãn thiếu phương án b."
+},
+"cn-bank-a-fixed:066": {
+"stem": "Giả sử trong một khoảng thời gian nào đó quan sát quá trình truyền dữ liệu giữa hai ứng dụng được điều khiển bởi giao thức TCP, ta thu được đồ thị điều khiển tắc nghẽn như hình.\nGiai đoạn Slow Start bắt đầu tại những lượt gửi nào?",
+"fig": [
+13,
+0.1,
+0.31,
+0.86,
+0.62
+]
+},
+"cn-bank-a-fixed:067": {
+"context": "Giả sử trong một khoảng thời gian nào đó quan sát quá trình truyền dữ liệu giữa hai ứng dụng được điều khiển bởi giao thức TCP, ta thu được đồ thị điều khiển tắc nghẽn như hình.",
+"fig": [
+13,
+0.1,
+0.31,
+0.86,
+0.62
+]
+},
+"cn-bank-a-fixed:068": {
+"context": "Giả sử trong một khoảng thời gian nào đó quan sát quá trình truyền dữ liệu giữa hai ứng dụng được điều khiển bởi giao thức TCP, ta thu được đồ thị điều khiển tắc nghẽn như hình.",
+"fig": [
+13,
+0.1,
+0.31,
+0.86,
+0.62
+]
+},
+"cn-bank-a-fixed:074": {
+"fix_last": "Nằm trong mạng có địa chỉ 116.12.34.128 /28"
+},
+"cn-bank-a-fixed:075": {
+"context": "Sử dụng mặt nạ 255.255.252.0 để chia mạng 160.12.64.0 /19 thành các mạng con."
+},
+"cn-bank-a-fixed:076": {
+"context": "Sử dụng mặt nạ 255.255.252.0 để chia mạng 160.12.64.0 /19 thành các mạng con."
+},
+"cn-bank-a-fixed:077": {
+"context": "Sử dụng mặt nạ 255.255.252.0 để chia mạng 160.12.64.0 /19 thành các mạng con."
+},
+"cn-bank-a-fixed:116": {
+"context": "Cho đồ thị mô hình hóa một hệ thống mạng, trong đó mỗi đỉnh là một router và mỗi liên kết có chi phí như hình vẽ.",
+"images": [
+"assets/questions/cn-bank-c_115_1.png"
+]
+},
+"cn-bank-crypto:077": {
+"type": "multiple",
+"options": [
+{
+"key": "A",
+"text": "địa chỉ IP 101.10.10.0 thuộc lớp B."
+},
+{
+"key": "B",
+"text": "địa chỉ IP 192.10.10.1 thuộc lớp C."
+},
+{
+"key": "C",
+"text": "địa chỉ IP 129.10.10.5 thuộc lớp A."
+},
+{
+"key": "D",
+"text": "địa chỉ IP 225.10.10.11 thuộc lớp D."
+},
+{
+"key": "E",
+"text": "địa chỉ IP 223.10.10.0 thuộc lớp C."
+}
+],
+"answer": [
+"B",
+"E"
+],
+"note": "Trong nguồn, B và E được tô vàng ở ô chọn; có lượt tô thứ hai (màu cam) ở B, D, E."
+},
+"cn-bank-crypto:078": {
+"type": "multiple",
+"options": [
+{
+"key": "A",
+"text": "địa chỉ IP 10.20.10.0 thuộc lớp B."
+},
+{
+"key": "B",
+"text": "địa chỉ IP 160.10.10.1 thuộc lớp C."
+},
+{
+"key": "C",
+"text": "địa chỉ IP 192.168.10.5 thuộc lớp A."
+},
+{
+"key": "D",
+"text": "địa chỉ IP 203.162.10.11 thuộc lớp D."
+},
+{
+"key": "E",
+"text": "địa chỉ IP 225.10.10.0 thuộc lớp C."
+}
+]
+}
+}

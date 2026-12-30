@@ -1,0 +1,3719 @@
+[
+ {
+  "id": "ce-bt02b",
+  "subject_id": "ce",
+  "kind": "exercise-slides",
+  "source_path": "input-materials/communication-engineering/exercises/(bổ sung) BT_KTTT_20261_02.pdf",
+  "pages": 7,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/communication-engineering/sources/ce-bt02b.md"
+  ]
+ },
+ {
+  "id": "ce-bt02",
+  "subject_id": "ce",
+  "kind": "exercise-slides",
+  "source_path": "input-materials/communication-engineering/exercises/(updated)_BT_KTTT_20261_02.pdf",
+  "pages": 17,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/communication-engineering/sources/ce-bt02.md"
+  ]
+ },
+ {
+  "id": "ce-bt01",
+  "subject_id": "ce",
+  "kind": "exercise-slides",
+  "source_path": "input-materials/communication-engineering/exercises/BT01_KTTT_20261.pdf",
+  "pages": 27,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/communication-engineering/sources/ce-bt01.md"
+  ]
+ },
+ {
+  "id": "ce-bt03",
+  "subject_id": "ce",
+  "kind": "exercise-slides",
+  "source_path": "input-materials/communication-engineering/exercises/BT03_KTTT_20261.pdf",
+  "pages": 19,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/communication-engineering/sources/ce-bt03.md"
+  ]
+ },
+ {
+  "id": "ce-bt04",
+  "subject_id": "ce",
+  "kind": "exercise-slides",
+  "source_path": "input-materials/communication-engineering/exercises/BT04_KTTT_20261.pdf",
+  "pages": 13,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/communication-engineering/sources/ce-bt04.md"
+  ]
+ },
+ {
+  "id": "ce-bt05",
+  "subject_id": "ce",
+  "kind": "exercise-slides",
+  "source_path": "input-materials/communication-engineering/exercises/BT05_KTTT_20261.pdf",
+  "pages": 14,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/communication-engineering/sources/ce-bt05.md"
+  ]
+ },
+ {
+  "id": "ce-ontap",
+  "subject_id": "ce",
+  "kind": "question-bank",
+  "source_path": "input-materials/communication-engineering/exercises/Bản sao của Kỹ thuật truyền thông - ôn tập.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/communication-engineering/sources/ce-ontap.md"
+  ]
+ },
+ {
+  "id": "ce-ex-ch1-3",
+  "subject_id": "ce",
+  "kind": "exercise",
+  "source_path": "input-materials/communication-engineering/exercises/Exercise_Chap1-Chap3 (1).pdf",
+  "pages": 4,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Bản tiếng Anh của bài tập chương 1–3, tham chiếu tới câu đã nhập",
+  "transcript": [
+   "claude-knowledge/communication-engineering/sources/ce-ex-ch1-3.md"
+  ]
+ },
+ {
+  "id": "ce-bank-md",
+  "subject_id": "ce",
+  "kind": "question-bank",
+  "source_path": "input-materials/communication-engineering/exercises/IT4593_Ngan_hang_cau_hoi_tong_hop.md",
+  "pages": null,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Bản tổng hợp từ quiz MOOC và đề thi đã nhập; không có câu mới",
+  "transcript": [
+   "claude-knowledge/communication-engineering/sources/ce-bank-md.md"
+  ]
+ },
+ {
+  "id": "ce-quiz-c4",
+  "subject_id": "ce",
+  "kind": "mooc-quiz",
+  "source_path": "input-materials/communication-engineering/exercises/Quiz 4 _ Bài tập luyện tập Chương 4 _ Chương trình học của IT4593 _ MOOC daotao.ai.pdf",
+  "pages": 6,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/communication-engineering/sources/ce-quiz-c4.md"
+  ]
+ },
+ {
+  "id": "ce-quiz-c2",
+  "subject_id": "ce",
+  "kind": "mooc-quiz",
+  "source_path": "input-materials/communication-engineering/exercises/Quiz C2 _ Bài tập luyện tập Chương 2 _ Chương trình học của IT4593 _ MOOC daotao.ai.pdf",
+  "pages": 5,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/communication-engineering/sources/ce-quiz-c2.md"
+  ]
+ },
+ {
+  "id": "ce-quiz-c7",
+  "subject_id": "ce",
+  "kind": "mooc-quiz",
+  "source_path": "input-materials/communication-engineering/exercises/Quiz C7 _ Quiz luyện tập _ Chương trình học của IT4593 _ MOOC daotao.ai.pdf",
+  "pages": 4,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/communication-engineering/sources/ce-quiz-c7.md"
+  ]
+ },
+ {
+  "id": "ce-quiz-c5",
+  "subject_id": "ce",
+  "kind": "mooc-quiz",
+  "source_path": "input-materials/communication-engineering/exercises/Quiz _ Quiz luyện tập _ Chương trình học của IT4593 _ MOOC daotao.ai.pdf",
+  "pages": 4,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/communication-engineering/sources/ce-quiz-c5.md"
+  ]
+ },
+ {
+  "id": "ce-quiz-c1",
+  "subject_id": "ce",
+  "kind": "mooc-quiz",
+  "source_path": "input-materials/communication-engineering/exercises/Quiz-1-_-Bài-tập-luyện-tập-Chương-1-_-IT4593-Courseware-_-MOOC-daotao.ai.pdf",
+  "pages": 6,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/communication-engineering/sources/ce-quiz-c1.md"
+  ]
+ },
+ {
+  "id": "ce-quiz-c3",
+  "subject_id": "ce",
+  "kind": "mooc-quiz",
+  "source_path": "input-materials/communication-engineering/exercises/Quiz_w3.pdf",
+  "pages": 5,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/communication-engineering/sources/ce-quiz-c3.md"
+  ]
+ },
+ {
+  "id": "ce-lec",
+  "subject_id": "ce",
+  "kind": "lecture-notes",
+  "source_path": "input-materials/communication-engineering/lectures/IT4593_LectureNotes_Nhap_mon_ky_thuat_truyen_thong (2).pdf",
+  "pages": 286,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/communication-engineering/sources/ce-lec.md"
+  ]
+ },
+ {
+  "id": "ce-exam-chua-de",
+  "subject_id": "ce",
+  "kind": "scan-exam",
+  "source_path": "input-materials/communication-engineering/past-exams/Bản sao của Kỹ thuật truyền thông - chữa đề các kì.pdf",
+  "pages": 12,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/communication-engineering/sources/ce-exam-chua-de.md"
+  ]
+ },
+ {
+  "id": "ce-exam-ck20211",
+  "subject_id": "ce",
+  "kind": "scan-exam",
+  "source_path": "input-materials/communication-engineering/past-exams/Bản sao của Kỹ thuật truyền thông - cuối kì 20211.pdf",
+  "pages": 13,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/communication-engineering/sources/ce-exam-ck20211.md"
+  ]
+ },
+ {
+  "id": "ce-exam-ck20221",
+  "subject_id": "ce",
+  "kind": "scan-exam",
+  "source_path": "input-materials/communication-engineering/past-exams/Bản sao của Kỹ thuật truyền thông - cuối kì 20221.pdf",
+  "pages": 44,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/communication-engineering/sources/ce-exam-ck20221.md"
+  ]
+ },
+ {
+  "id": "ce-exam-ck20231",
+  "subject_id": "ce",
+  "kind": "scan-exam",
+  "source_path": "input-materials/communication-engineering/past-exams/Bản sao của Kỹ thuật truyền thông - cuối kì 20231.pdf",
+  "pages": 21,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/communication-engineering/sources/ce-exam-ck20231.md"
+  ]
+ },
+ {
+  "id": "ce-exam-ck20232",
+  "subject_id": "ce",
+  "kind": "scan-exam",
+  "source_path": "input-materials/communication-engineering/past-exams/Bản sao của Kỹ thuật truyền thông - cuối kì 20232.pdf",
+  "pages": 16,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/communication-engineering/sources/ce-exam-ck20232.md"
+  ]
+ },
+ {
+  "id": "ce-exam-ck20241",
+  "subject_id": "ce",
+  "kind": "scan-exam",
+  "source_path": "input-materials/communication-engineering/past-exams/Bản sao của Kỹ thuật truyền thông - cuối kì 20241.pdf",
+  "pages": 54,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/communication-engineering/sources/ce-exam-ck20241.md"
+  ]
+ },
+ {
+  "id": "ce-exam-gk20221",
+  "subject_id": "ce",
+  "kind": "scan-exam",
+  "source_path": "input-materials/communication-engineering/past-exams/Bản sao của Kỹ thuật truyền thông - giữa kì 20221.pdf",
+  "pages": 8,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/communication-engineering/sources/ce-exam-gk20221.md"
+  ]
+ },
+ {
+  "id": "ce-exam-gk20231",
+  "subject_id": "ce",
+  "kind": "scan-exam",
+  "source_path": "input-materials/communication-engineering/past-exams/Bản sao của Kỹ thuật truyền thông - giữa kì 20231.pdf",
+  "pages": 4,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/communication-engineering/sources/ce-exam-gk20231.md"
+  ]
+ },
+ {
+  "id": "cn-lab",
+  "subject_id": "cn",
+  "kind": "lab",
+  "source_path": "input-materials/computer-networks/exercises/tài liệu thực hành.pdf",
+  "pages": 49,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-lab.md"
+  ]
+ },
+ {
+  "id": "cn-quiz-10",
+  "subject_id": "cn",
+  "kind": "mooc-quiz",
+  "source_path": "input-materials/computer-networks/exercises/quizzz hằng tuần/Quiz 10_ DHCP - ARP - ICMP _ Quiz 10_ DHCP - ARP - ICMP _ Chương trình học của IT3080 _ MOOC daotao.ai.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-quiz-10.md"
+  ]
+ },
+ {
+  "id": "cn-quiz-11",
+  "subject_id": "cn",
+  "kind": "mooc-quiz",
+  "source_path": "input-materials/computer-networks/exercises/quizzz hằng tuần/Quiz 11_ Giao thức UDP và TCP (1) _ Quiz 11_ Giao thức UDP và TCP _ Chương trình học của IT3080 _ MOOC daotao.ai.pdf",
+  "pages": 4,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-quiz-11.md"
+  ]
+ },
+ {
+  "id": "cn-quiz-12",
+  "subject_id": "cn",
+  "kind": "mooc-quiz",
+  "source_path": "input-materials/computer-networks/exercises/quizzz hằng tuần/Quiz 12_ Giao thức TCP (2) _ Quiz 12_ Giao thức TCP (2) _ Chương trình học của IT3080 _ MOOC daotao.ai.pdf",
+  "pages": 5,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-quiz-12.md"
+  ]
+ },
+ {
+  "id": "cn-quiz-01",
+  "subject_id": "cn",
+  "kind": "mooc-quiz",
+  "source_path": "input-materials/computer-networks/exercises/quizzz hằng tuần/Quiz 1_ Các khái niệm cơ bản trong Mạng máy tính _ Quiz 1_ Các khái niệm cơ bản trong Mạng máy tính _ Chương trình học của IT3080 _ MOOC daotao.ai.pdf",
+  "pages": 2,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-quiz-01.md"
+  ]
+ },
+ {
+  "id": "cn-quiz-02",
+  "subject_id": "cn",
+  "kind": "mooc-quiz",
+  "source_path": "input-materials/computer-networks/exercises/quizzz hằng tuần/Quiz 2_ Kỹ thuật chuyển mạch gói và kiến trúc phân tầng _ Quiz 2_ Kỹ thuật chuyển mạch gói và kiến trúc phân tầng _ Chương trình học của IT3080 _ MOOC daotao.ai.pdf",
+  "pages": 4,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-quiz-02.md"
+  ]
+ },
+ {
+  "id": "cn-quiz-03",
+  "subject_id": "cn",
+  "kind": "mooc-quiz",
+  "source_path": "input-materials/computer-networks/exercises/quizzz hằng tuần/Quiz 3_ Tầng vật lý _ Quiz 3_ Tầng vật lý _ Chương trình học của IT3080 _ MOOC daotao.ai.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-quiz-03.md"
+  ]
+ },
+ {
+  "id": "cn-quiz-04",
+  "subject_id": "cn",
+  "kind": "mooc-quiz",
+  "source_path": "input-materials/computer-networks/exercises/quizzz hằng tuần/Quiz 4 - Tầng liên kết dữ liệu (1) _ Quiz 4 - Tầng liên kết dữ liệu (1) _ Chương trình học của IT3080 _ MOOC daotao.ai.pdf",
+  "pages": 2,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-quiz-04.md"
+  ]
+ },
+ {
+  "id": "cn-quiz-05",
+  "subject_id": "cn",
+  "kind": "mooc-quiz",
+  "source_path": "input-materials/computer-networks/exercises/quizzz hằng tuần/Quiz 5 - Tầng liên kết dữ liệu (2) _ Quiz 5 - Tầng liên kết dữ liệu (2) _ Chương trình học của IT3080 _ MOOC daotao.ai.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-quiz-05.md"
+  ]
+ },
+ {
+  "id": "cn-quiz-06",
+  "subject_id": "cn",
+  "kind": "mooc-quiz",
+  "source_path": "input-materials/computer-networks/exercises/quizzz hằng tuần/Quiz 6_ Tổng quan về tầng mạng và giao thức IP(1) _ Quiz 6_ Tổng quan về tầng mạng và giao thức IP(1) _ Chương trình học của IT3080 _ MOOC daotao.ai.pdf",
+  "pages": 2,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-quiz-06.md"
+  ]
+ },
+ {
+  "id": "cn-quiz-07",
+  "subject_id": "cn",
+  "kind": "mooc-quiz",
+  "source_path": "input-materials/computer-networks/exercises/quizzz hằng tuần/Quiz 7_ Giao thức IPv4 (2) _ Quiz 7_ Giao thức IPv4 (2) _ Chương trình học của IT3080 _ MOOC daotao.ai.pdf",
+  "pages": 5,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-quiz-07.md"
+  ]
+ },
+ {
+  "id": "cn-quiz-08",
+  "subject_id": "cn",
+  "kind": "mooc-quiz",
+  "source_path": "input-materials/computer-networks/exercises/quizzz hằng tuần/Quiz _ Quiz 8_ Giao thức IPv4 (3) _ Chương trình học của IT3080 _ MOOC daotao.ai.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-quiz-08.md"
+  ]
+ },
+ {
+  "id": "cn-link-quiz",
+  "subject_id": "cn",
+  "kind": "bookmark",
+  "source_path": "input-materials/computer-networks/exercises/quizzz khác/IT3080 - Quiz.html",
+  "pages": null,
+  "status": "NOT_PROCESSED",
+  "unprocessed": [
+   "liên kết Google Drive ngoài"
+  ],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-link-quiz.md"
+  ]
+ },
+ {
+  "id": "cn-bank-a-fixed",
+  "subject_id": "cn",
+  "kind": "question-bank",
+  "source_path": "input-materials/computer-networks/exercises/quizzz khác/IT3080_MMT_Quiz_Bank-đaz-sửa.pdf",
+  "pages": 30,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-bank-a-fixed.md"
+  ]
+ },
+ {
+  "id": "cn-bank-a",
+  "subject_id": "cn",
+  "kind": "question-bank",
+  "source_path": "input-materials/computer-networks/exercises/quizzz khác/IT3080_MMT_Quiz_Bank.pdf",
+  "pages": 30,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Bản cũ của cn-bank-a-fixed",
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-bank-a.md"
+  ]
+ },
+ {
+  "id": "cn-bank-crypto",
+  "subject_id": "cn",
+  "kind": "question-bank",
+  "source_path": "input-materials/computer-networks/exercises/quizzz khác/Ngan_hang_de_thi_trac_nghiem_mon_mang_ma.pdf",
+  "pages": 8,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-bank-crypto.md"
+  ]
+ },
+ {
+  "id": "cn-lec-ch01",
+  "subject_id": "cn",
+  "kind": "slides",
+  "source_path": "input-materials/computer-networks/lectures/IT3080_Chap01.pdf",
+  "pages": 134,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-lec-ch01.md"
+  ]
+ },
+ {
+  "id": "cn-lec-ch02",
+  "subject_id": "cn",
+  "kind": "slides",
+  "source_path": "input-materials/computer-networks/lectures/asset-v1_SoICT+IT3080+TungBT+type@asset+block@IT3080_Chap02.pdf",
+  "pages": 34,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-lec-ch02.md"
+  ]
+ },
+ {
+  "id": "cn-lec-ch03",
+  "subject_id": "cn",
+  "kind": "slides",
+  "source_path": "input-materials/computer-networks/lectures/asset-v1_SoICT+IT3080+TungBT+type@asset+block@IT3080_Chap03.pdf",
+  "pages": 76,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-lec-ch03.md"
+  ]
+ },
+ {
+  "id": "cn-lec-ch04",
+  "subject_id": "cn",
+  "kind": "slides",
+  "source_path": "input-materials/computer-networks/lectures/asset-v1_SoICT+IT3080+TungBT+type@asset+block@IT3080_Chap04.pdf",
+  "pages": 159,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-lec-ch04.md"
+  ]
+ },
+ {
+  "id": "cn-lec-ch05",
+  "subject_id": "cn",
+  "kind": "slides",
+  "source_path": "input-materials/computer-networks/lectures/asset-v1_SoICT+IT3080+TungBT+type@asset+block@IT3080_Chap05.pdf",
+  "pages": 76,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-lec-ch05.md"
+  ]
+ },
+ {
+  "id": "cn-lec-ch06",
+  "subject_id": "cn",
+  "kind": "slides",
+  "source_path": "input-materials/computer-networks/lectures/asset-v1_SoICT+IT3080+TungBT+type@asset+block@IT3080_Chap06.pdf",
+  "pages": 76,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-lec-ch06.md"
+  ]
+ },
+ {
+  "id": "cn-ol-mmt",
+  "subject_id": "cn",
+  "kind": "outline",
+  "source_path": "input-materials/computer-networks/lectures/đề cương ôn tập/MMT.docx",
+  "pages": 25,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-ol-mmt.md"
+  ]
+ },
+ {
+  "id": "cn-ol-tonghop",
+  "subject_id": "cn",
+  "kind": "outline",
+  "source_path": "input-materials/computer-networks/lectures/đề cương ôn tập/MMT_tonghop-1.pdf",
+  "pages": 27,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-ol-tonghop.md"
+  ]
+ },
+ {
+  "id": "cn-ol-ledung",
+  "subject_id": "cn",
+  "kind": "outline",
+  "source_path": "input-materials/computer-networks/lectures/đề cương ôn tập/mang-may-tinh_le-dung_mang-may-tinh_k47 - [cuuduongthancong.com].pdf",
+  "pages": 7,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-ol-ledung.md"
+  ]
+ },
+ {
+  "id": "cn-ol-decuong",
+  "subject_id": "cn",
+  "kind": "outline",
+  "source_path": "input-materials/computer-networks/lectures/đề cương ôn tập/Đề-cương-ôn-tập-MMT.docx",
+  "pages": 13,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "79 câu trùng cn-ol-tonghop",
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-ol-decuong.md"
+  ]
+ },
+ {
+  "id": "cn-exam-20181",
+  "subject_id": "cn",
+  "kind": "exam",
+  "source_path": "input-materials/computer-networks/past-exams/20181-D1.pdf",
+  "pages": 4,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-exam-20181.md"
+  ]
+ },
+ {
+  "id": "cn-exam-final-scan",
+  "subject_id": "cn",
+  "kind": "scan-exam",
+  "source_path": "input-materials/computer-networks/past-exams/Computer Network final exam.pdf",
+  "pages": 36,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-exam-final-scan.md"
+  ]
+ },
+ {
+  "id": "cn-exam-dapan1",
+  "subject_id": "cn",
+  "kind": "exam",
+  "source_path": "input-materials/computer-networks/past-exams/DapAnDe1.pdf",
+  "pages": 7,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-exam-dapan1.md"
+  ]
+ },
+ {
+  "id": "cn-exam-dapan2",
+  "subject_id": "cn",
+  "kind": "exam",
+  "source_path": "input-materials/computer-networks/past-exams/DapAnDe2.pdf",
+  "pages": 7,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-exam-dapan2.md"
+  ]
+ },
+ {
+  "id": "cn-exam-20212",
+  "subject_id": "cn",
+  "kind": "exam",
+  "source_path": "input-materials/computer-networks/past-exams/De-thi_MMT_20212- Lớp CNTT.doc",
+  "pages": 2,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-exam-20212.md"
+  ]
+ },
+ {
+  "id": "cn-exam-de1-final-docx",
+  "subject_id": "cn",
+  "kind": "exam",
+  "source_path": "input-materials/computer-networks/past-exams/De1_DapAn_Final.docx",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Trùng cn-exam-de1-final",
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-exam-de1-final-docx.md"
+  ]
+ },
+ {
+  "id": "cn-exam-de1-final",
+  "subject_id": "cn",
+  "kind": "exam",
+  "source_path": "input-materials/computer-networks/past-exams/De1_DapAn_Final.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-exam-de1-final.md"
+  ]
+ },
+ {
+  "id": "cn-exam-gk20211",
+  "subject_id": "cn",
+  "kind": "exam",
+  "source_path": "input-materials/computer-networks/past-exams/GK 20211.pdf",
+  "pages": 2,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-exam-gk20211.md"
+  ]
+ },
+ {
+  "id": "cn-exam-gk20211-giai",
+  "subject_id": "cn",
+  "kind": "scan-exam",
+  "source_path": "input-materials/computer-networks/past-exams/Giải đề GK 20211.pdf",
+  "pages": 6,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Lời giải, đã gắn vào câu của cn-exam-gk20211",
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-exam-gk20211-giai.md"
+  ]
+ },
+ {
+  "id": "cn-exam-k53",
+  "subject_id": "cn",
+  "kind": "exam",
+  "source_path": "input-materials/computer-networks/past-exams/MTT k53.pdf",
+  "pages": 7,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-exam-k53.md"
+  ]
+ },
+ {
+  "id": "cn-exam-gk20202",
+  "subject_id": "cn",
+  "kind": "exam",
+  "source_path": "input-materials/computer-networks/past-exams/Midterm-20202-online.pdf",
+  "pages": 2,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-exam-gk20202.md"
+  ]
+ },
+ {
+  "id": "cn-exam-ck20221",
+  "subject_id": "cn",
+  "kind": "scan-exam",
+  "source_path": "input-materials/computer-networks/past-exams/Mạng máy tính - cuối kì 20221.pdf",
+  "pages": 13,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-exam-ck20221.md"
+  ]
+ },
+ {
+  "id": "cn-exam-ck20222",
+  "subject_id": "cn",
+  "kind": "exam",
+  "source_path": "input-materials/computer-networks/past-exams/mmt-cki(2022.2).docx",
+  "pages": 16,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-exam-ck20222.md"
+  ]
+ },
+ {
+  "id": "cn-exam-ck20241",
+  "subject_id": "cn",
+  "kind": "exam",
+  "source_path": "input-materials/computer-networks/past-exams/mmt-cki(2024.1).docx",
+  "pages": 25,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-exam-ck20241.md"
+  ]
+ },
+ {
+  "id": "cn-exam-ck20231",
+  "subject_id": "cn",
+  "kind": "exam",
+  "source_path": "input-materials/computer-networks/past-exams/mmt-cki-2023.1.docx",
+  "pages": 2,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-exam-ck20231.md"
+  ]
+ },
+ {
+  "id": "cn-exam-ck-tuluan",
+  "subject_id": "cn",
+  "kind": "exam",
+  "source_path": "input-materials/computer-networks/past-exams/mmt-cki-tluan.docx",
+  "pages": 2,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-exam-ck-tuluan.md"
+  ]
+ },
+ {
+  "id": "cn-bank-b",
+  "subject_id": "cn",
+  "kind": "question-bank",
+  "source_path": "input-materials/computer-networks/past-exams/mmt-ngan-hang-cau-hoi.docx",
+  "pages": 30,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Trùng cn-bank-c",
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-bank-b.md"
+  ]
+ },
+ {
+  "id": "cn-bank-c",
+  "subject_id": "cn",
+  "kind": "question-bank",
+  "source_path": "input-materials/computer-networks/past-exams/trac-nghiem-tong-hop.pdf",
+  "pages": 45,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-bank-c.md"
+  ]
+ },
+ {
+  "id": "cn-photo-s01",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/01.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-s01.md"
+  ]
+ },
+ {
+  "id": "cn-photo-s02",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/02.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-s02.md"
+  ]
+ },
+ {
+  "id": "cn-photo-s03",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/03.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-s03.md"
+  ]
+ },
+ {
+  "id": "cn-photo-s04",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/04.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-s04.md"
+  ]
+ },
+ {
+  "id": "cn-photo-s05",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/05.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-s05.md"
+  ]
+ },
+ {
+  "id": "cn-photo-s06",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/06.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-s06.md"
+  ]
+ },
+ {
+  "id": "cn-photo-s07",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/07.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-s07.md"
+  ]
+ },
+ {
+  "id": "cn-photo-s08",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/08.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-s08.md"
+  ]
+ },
+ {
+  "id": "cn-photo-s09",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/09.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-s09.md"
+  ]
+ },
+ {
+  "id": "cn-photo-t01",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/1.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-t01.md"
+  ]
+ },
+ {
+  "id": "cn-photo-t10",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/10.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-t10.md"
+  ]
+ },
+ {
+  "id": "cn-photo-t11",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/11.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-t11.md"
+  ]
+ },
+ {
+  "id": "cn-photo-t12",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/12.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-t12.md"
+  ]
+ },
+ {
+  "id": "cn-photo-t13",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/13.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-t13.md"
+  ]
+ },
+ {
+  "id": "cn-photo-t14",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/14.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-t14.md"
+  ]
+ },
+ {
+  "id": "cn-photo-t15",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/15.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-t15.md"
+  ]
+ },
+ {
+  "id": "cn-photo-t02",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/2.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-t02.md"
+  ]
+ },
+ {
+  "id": "cn-photo-t03",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/3.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-t03.md"
+  ]
+ },
+ {
+  "id": "cn-photo-t04",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/4.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-t04.md"
+  ]
+ },
+ {
+  "id": "cn-photo-t05",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/5.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-t05.md"
+  ]
+ },
+ {
+  "id": "cn-photo-t06",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/6.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-t06.md"
+  ]
+ },
+ {
+  "id": "cn-photo-t07",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/7.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-t07.md"
+  ]
+ },
+ {
+  "id": "cn-photo-r837",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/Hình rnh837.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-r837.md"
+  ]
+ },
+ {
+  "id": "cn-photo-r838",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/Hình rnh838.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-r838.md"
+  ]
+ },
+ {
+  "id": "cn-photo-r839",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/Hình rnh839.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-r839.md"
+  ]
+ },
+ {
+  "id": "cn-photo-r840",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/Hình rnh840.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-r840.md"
+  ]
+ },
+ {
+  "id": "cn-photo-r841",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/Hình rnh841.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-r841.md"
+  ]
+ },
+ {
+  "id": "cn-photo-r842",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/Hình rnh842.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-r842.md"
+  ]
+ },
+ {
+  "id": "cn-photo-r843",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/Hình rnh843.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-r843.md"
+  ]
+ },
+ {
+  "id": "cn-photo-r844",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/Hình rnh844.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-r844.md"
+  ]
+ },
+ {
+  "id": "cn-photo-r845",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/Hình rnh845.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-r845.md"
+  ]
+ },
+ {
+  "id": "cn-photo-mmt",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/MMT.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-mmt.md"
+  ]
+ },
+ {
+  "id": "cn-photo-mmt1",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/MMT1.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-mmt1.md"
+  ]
+ },
+ {
+  "id": "cn-photo-mmt10",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/MMT10.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-mmt10.md"
+  ]
+ },
+ {
+  "id": "cn-photo-mmt11",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/MMT11.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-mmt11.md"
+  ]
+ },
+ {
+  "id": "cn-photo-mmt12",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/MMT12.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-mmt12.md"
+  ]
+ },
+ {
+  "id": "cn-photo-mmt13",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/MMT13.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-mmt13.md"
+  ]
+ },
+ {
+  "id": "cn-photo-mmt14",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/MMT14.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-mmt14.md"
+  ]
+ },
+ {
+  "id": "cn-photo-mmt2",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/MMT2.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-mmt2.md"
+  ]
+ },
+ {
+  "id": "cn-photo-mmt3",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/MMT3.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-mmt3.md"
+  ]
+ },
+ {
+  "id": "cn-photo-mmt5",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/MMT5.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-mmt5.md"
+  ]
+ },
+ {
+  "id": "cn-photo-mmt6",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/MMT6.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-mmt6.md"
+  ]
+ },
+ {
+  "id": "cn-photo-mmt7",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/MMT7.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-mmt7.md"
+  ]
+ },
+ {
+  "id": "cn-photo-mmt8",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/MMT8.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-mmt8.md"
+  ]
+ },
+ {
+  "id": "cn-photo-mmt9",
+  "subject_id": "cn",
+  "kind": "photo-exam",
+  "source_path": "input-materials/computer-networks/past-exams/đề chụp/MMT9.jpg",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-photo-mmt9.md"
+  ]
+ },
+ {
+  "id": "cn-textbook-it3180",
+  "subject_id": "cn",
+  "kind": "textbook",
+  "source_path": "input-materials/computer-networks/textbooks/03.-Tai-Lieu-Doc-IT3180.pdf",
+  "pages": 246,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Giáo trình IT3180 (Công nghệ phần mềm), nằm nhầm thư mục; giữ nguyên văn để tra cứu",
+  "transcript": [
+   "claude-knowledge/computer-networks/sources/cn-textbook-it3180.md"
+  ]
+ },
+ {
+  "id": "is-quiz-01",
+  "subject_id": "is",
+  "kind": "mooc-quiz",
+  "source_path": "input-materials/information-security/exercises/Quiz 1 - Các khái niệm cơ bản về ATTT _ Quiz 1 - Các khái niệm cơ bản về ATTT _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-quiz-01.md"
+  ]
+ },
+ {
+  "id": "is-quiz-10",
+  "subject_id": "is",
+  "kind": "mooc-quiz",
+  "source_path": "input-materials/information-security/exercises/Quiz 10. Các giao thức phân phối khóa công khai _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+  "pages": 2,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-quiz-10.md"
+  ]
+ },
+ {
+  "id": "is-quiz-11",
+  "subject_id": "is",
+  "kind": "mooc-quiz",
+  "source_path": "input-materials/information-security/exercises/Quiz 11 - Xác thực danh tính _ Quiz 11 - Xác thực danh tính _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-quiz-11.md"
+  ]
+ },
+ {
+  "id": "is-quiz-12",
+  "subject_id": "is",
+  "kind": "mooc-quiz",
+  "source_path": "input-materials/information-security/exercises/Quiz 12 - Phân quyền _ Quiz 12 - Phân quyền _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-quiz-12.md"
+  ]
+ },
+ {
+  "id": "is-quiz-13",
+  "subject_id": "is",
+  "kind": "mooc-quiz",
+  "source_path": "input-materials/information-security/exercises/Quiz 13 - Lỗ hổng truy cập bộ nhớ _ Quiz 13 - Lỗ hổng truy cập bộ nhớ (1) _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-quiz-13.md"
+  ]
+ },
+ {
+  "id": "is-quiz-14",
+  "subject_id": "is",
+  "kind": "mooc-quiz",
+  "source_path": "input-materials/information-security/exercises/Quiz 14 - Lỗ hổng truy cập bộ nhớ (2) _ Quiz 14 - Lỗ hổng truy cập bộ nhớ (2) _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+  "pages": 2,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-quiz-14.md"
+  ]
+ },
+ {
+  "id": "is-quiz-15a",
+  "subject_id": "is",
+  "kind": "mooc-quiz",
+  "source_path": "input-materials/information-security/exercises/Quiz 15 - An toàn an ninh mạng _ Quiz 15 - An toàn an ninh mạng _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-quiz-15a.md"
+  ]
+ },
+ {
+  "id": "is-quiz-15b",
+  "subject_id": "is",
+  "kind": "mooc-quiz",
+  "source_path": "input-materials/information-security/exercises/Quiz 15 - Phần mềm độc hại _ Quiz 15 - Phần mềm độc hại _ Chương trình học của IT4015 _ MOOC daotao.ai_removed.pdf",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-quiz-15b.md"
+  ]
+ },
+ {
+  "id": "is-quiz-02",
+  "subject_id": "is",
+  "kind": "mooc-quiz",
+  "source_path": "input-materials/information-security/exercises/Quiz 2 - Các nguyên tắc ATBM _ Quiz 2 - Các nguyên tắc ATBM _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+  "pages": 2,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-quiz-02.md"
+  ]
+ },
+ {
+  "id": "is-quiz-03",
+  "subject_id": "is",
+  "kind": "mooc-quiz",
+  "source_path": "input-materials/information-security/exercises/Quiz 3- Cơ bản về mật mã _ Quiz 3- Cơ bản về mật mã _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+  "pages": 2,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-quiz-03.md"
+  ]
+ },
+ {
+  "id": "is-quiz-04",
+  "subject_id": "is",
+  "kind": "mooc-quiz",
+  "source_path": "input-materials/information-security/exercises/Quiz 4 - Mật mã khóa đối xứng _ Quiz 4 - Mật mã khóa đối xứng _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+  "pages": 4,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-quiz-04.md"
+  ]
+ },
+ {
+  "id": "is-quiz-05",
+  "subject_id": "is",
+  "kind": "mooc-quiz",
+  "source_path": "input-materials/information-security/exercises/Quiz 5 - Các chế độ của mật mã khóa đối xứng _ Quiz 5 - Các chế độ của mật mã khóa đối xứng _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+  "pages": 2,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-quiz-05.md"
+  ]
+ },
+ {
+  "id": "is-quiz-06",
+  "subject_id": "is",
+  "kind": "mooc-quiz",
+  "source_path": "input-materials/information-security/exercises/Quiz 6 - Mật mã khóa công khai _ Quiz 6 - Mật mã khóa công khai _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+  "pages": 2,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-quiz-06.md"
+  ]
+ },
+ {
+  "id": "is-quiz-07",
+  "subject_id": "is",
+  "kind": "mooc-quiz",
+  "source_path": "input-materials/information-security/exercises/Quiz 7 - Mã xác thực thông điệp (MAC) _ Quiz 7 - Mã xác thực thông điệp (MAC) _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+  "pages": 2,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-quiz-07.md"
+  ]
+ },
+ {
+  "id": "is-quiz-08",
+  "subject_id": "is",
+  "kind": "mooc-quiz",
+  "source_path": "input-materials/information-security/exercises/Quiz 8 - Hàm băm và ứng dụng _ Quiz 8 - Hàm băm và ứng dụng _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-quiz-08.md"
+  ]
+ },
+ {
+  "id": "is-quiz-09",
+  "subject_id": "is",
+  "kind": "mooc-quiz",
+  "source_path": "input-materials/information-security/exercises/Quiz 9. Các giao thức phân phối khóa _ Quiz 9. Các giao thức phân phối khóa _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+  "pages": 4,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-quiz-09.md"
+  ]
+ },
+ {
+  "id": "is-lec-b00",
+  "subject_id": "is",
+  "kind": "slides",
+  "source_path": "input-materials/information-security/lectures/Bai00.Gioi_thieu_IT4015.pdf",
+  "pages": 23,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-lec-b00.md"
+  ]
+ },
+ {
+  "id": "is-lec-b01",
+  "subject_id": "is",
+  "kind": "slides",
+  "source_path": "input-materials/information-security/lectures/Bai01.TongQuanATANTT.pdf",
+  "pages": 67,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-lec-b01.md"
+  ]
+ },
+ {
+  "id": "is-lec-b01x",
+  "subject_id": "is",
+  "kind": "slides",
+  "source_path": "input-materials/information-security/lectures/Bai01.pdf",
+  "pages": 37,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Bản khác của is-lec-b01",
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-lec-b01x.md"
+  ]
+ },
+ {
+  "id": "is-lec-b02",
+  "subject_id": "is",
+  "kind": "slides",
+  "source_path": "input-materials/information-security/lectures/Bai02.Cac_he_mat_ma.pdf",
+  "pages": 61,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-lec-b02.md"
+  ]
+ },
+ {
+  "id": "is-lec-b03",
+  "subject_id": "is",
+  "kind": "slides",
+  "source_path": "input-materials/information-security/lectures/Bai03.Xac_thuc_thong_diep.pdf",
+  "pages": 83,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-lec-b03.md"
+  ]
+ },
+ {
+  "id": "is-lec-b04",
+  "subject_id": "is",
+  "kind": "slides",
+  "source_path": "input-materials/information-security/lectures/Bai04.Giao_thuc_mat_ma.pdf",
+  "pages": 61,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-lec-b04.md"
+  ]
+ },
+ {
+  "id": "is-lec-b05",
+  "subject_id": "is",
+  "kind": "slides",
+  "source_path": "input-materials/information-security/lectures/Bai05.Xac_thuc_danh_tinh.pdf",
+  "pages": 36,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-lec-b05.md"
+  ]
+ },
+ {
+  "id": "is-lec-b06",
+  "subject_id": "is",
+  "kind": "slides",
+  "source_path": "input-materials/information-security/lectures/Bai06.Phan_quyen.pdf",
+  "pages": 21,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-lec-b06.md"
+  ]
+ },
+ {
+  "id": "is-lec-b07",
+  "subject_id": "is",
+  "kind": "slides",
+  "source_path": "input-materials/information-security/lectures/Bai07.An_toan_tien_trinh.pdf",
+  "pages": 54,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-lec-b07.md"
+  ]
+ },
+ {
+  "id": "is-lec-b08",
+  "subject_id": "is",
+  "kind": "slides",
+  "source_path": "input-materials/information-security/lectures/Bai08.Phan_mem_ma_doc.pdf",
+  "pages": 23,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-lec-b08.md"
+  ]
+ },
+ {
+  "id": "is-lec-b09",
+  "subject_id": "is",
+  "kind": "slides",
+  "source_path": "input-materials/information-security/lectures/Bai09.An_toan_an_ninh_mang.pdf",
+  "pages": 43,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-lec-b09.md"
+  ]
+ },
+ {
+  "id": "is-exam-gk20221",
+  "subject_id": "is",
+  "kind": "exam",
+  "source_path": "input-materials/information-security/past-exams/An toàn thông tin - giữa kì 20221.pdf",
+  "pages": 1,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-exam-gk20221.md"
+  ]
+ },
+ {
+  "id": "is-exam-gk20192",
+  "subject_id": "is",
+  "kind": "exam",
+  "source_path": "input-materials/information-security/past-exams/An-toàn-thông-tin-giữa-kì-20192.pdf",
+  "pages": 4,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-exam-gk20192.md"
+  ]
+ },
+ {
+  "id": "is-exam-gk20212",
+  "subject_id": "is",
+  "kind": "exam",
+  "source_path": "input-materials/information-security/past-exams/An-toàn-thông-tin-giữa-kì-20212.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-exam-gk20212.md"
+  ]
+ },
+ {
+  "id": "is-exam-gk20222",
+  "subject_id": "is",
+  "kind": "exam",
+  "source_path": "input-materials/information-security/past-exams/An-toàn-thông-tin-giữa-kì-20222.pdf",
+  "pages": 6,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-exam-gk20222.md"
+  ]
+ },
+ {
+  "id": "is-exam-gk20231",
+  "subject_id": "is",
+  "kind": "exam",
+  "source_path": "input-materials/information-security/past-exams/An-toàn-thông-tin-giữa-kì-20231.pdf",
+  "pages": 6,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-exam-gk20231.md"
+  ]
+ },
+ {
+  "id": "is-exam-gk20242-p1",
+  "subject_id": "is",
+  "kind": "exam",
+  "source_path": "input-materials/information-security/past-exams/Thi-giữa-kỳ-20242-page-1-of-5-_-SoICT.pdf",
+  "pages": 13,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-exam-gk20242-p1.md"
+  ]
+ },
+ {
+  "id": "is-exam-gk20242-p3",
+  "subject_id": "is",
+  "kind": "exam",
+  "source_path": "input-materials/information-security/past-exams/Thi-giữa-kỳ-20242-page-3-of-5-_-SoICT.pdf",
+  "pages": 2,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-exam-gk20242-p3.md"
+  ]
+ },
+ {
+  "id": "is-exam-gk20242-p5",
+  "subject_id": "is",
+  "kind": "exam",
+  "source_path": "input-materials/information-security/past-exams/Thi-giữa-kỳ-20242-page-5-of-5-_-SoICT.pdf",
+  "pages": 2,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-exam-gk20242-p5.md"
+  ]
+ },
+ {
+  "id": "is-textbook",
+  "subject_id": "is",
+  "kind": "textbook",
+  "source_path": "input-materials/information-security/textbooks/Giáo trình cơ sở an toàn thông tin - thầy Nguyễn Khanh Văn.pdf",
+  "pages": 226,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/information-security/sources/is-textbook.md"
+  ]
+ },
+ {
+  "id": "os-bank-300",
+  "subject_id": "os",
+  "kind": "question-bank",
+  "source_path": "input-materials/operating-systems/exercises/Ngan_hang_300_cau_hoi_Giua_ky_Nguyen_ly_HDH.html",
+  "pages": null,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-bank-300.md"
+  ]
+ },
+ {
+  "id": "os-ol-3f",
+  "subject_id": "os",
+  "kind": "outline",
+  "source_path": "input-materials/operating-systems/exercises/Nguyen_Ly_H_Diu_Hanh.pdf",
+  "pages": 52,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-ol-3f.md"
+  ]
+ },
+ {
+  "id": "os-bank-326",
+  "subject_id": "os",
+  "kind": "question-bank",
+  "source_path": "input-materials/operating-systems/exercises/Quiz_He_Dieu_Hanh_Chuong_2_326_cau.html",
+  "pages": null,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-bank-326.md"
+  ]
+ },
+ {
+  "id": "os-bank-tn",
+  "subject_id": "os",
+  "kind": "question-bank",
+  "source_path": "input-materials/operating-systems/exercises/tonghopcauhoitracnghiemhdh-130529183632-phpapp02.pdf",
+  "pages": 12,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-bank-tn.md"
+  ]
+ },
+ {
+  "id": "os-note-c1-1",
+  "subject_id": "os",
+  "kind": "notes",
+  "source_path": "input-materials/operating-systems/lectures/C1.1 Khái niệm, lịch sử, định nghĩa và phân loại HĐH.txt",
+  "pages": null,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-note-c1-1.md"
+  ]
+ },
+ {
+  "id": "os-note-c1-2",
+  "subject_id": "os",
+  "kind": "notes",
+  "source_path": "input-materials/operating-systems/lectures/C1.2 Các khái niệm trong HĐH.txt",
+  "pages": null,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-note-c1-2.md"
+  ]
+ },
+ {
+  "id": "os-note-c1-3",
+  "subject_id": "os",
+  "kind": "notes",
+  "source_path": "input-materials/operating-systems/lectures/C1.3 Cấu trúc HĐH.txt",
+  "pages": null,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-note-c1-3.md"
+  ]
+ },
+ {
+  "id": "os-note-c1-4",
+  "subject_id": "os",
+  "kind": "notes",
+  "source_path": "input-materials/operating-systems/lectures/C1.4 Tính chất và nguyên tắc xây dựng HĐH.txt",
+  "pages": null,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-note-c1-4.md"
+  ]
+ },
+ {
+  "id": "os-note-c2-1",
+  "subject_id": "os",
+  "kind": "notes",
+  "source_path": "input-materials/operating-systems/lectures/C2.1 Tiến trình - Khái niệm tiến trình.txt",
+  "pages": null,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-note-c2-1.md"
+  ]
+ },
+ {
+  "id": "os-note-c2-2",
+  "subject_id": "os",
+  "kind": "notes",
+  "source_path": "input-materials/operating-systems/lectures/C2.2 Tiến trình - Điều phối tiến trình.txt",
+  "pages": null,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-note-c2-2.md"
+  ]
+ },
+ {
+  "id": "os-note-c2-3",
+  "subject_id": "os",
+  "kind": "notes",
+  "source_path": "input-materials/operating-systems/lectures/C2.3 Tiến trình - Thao tác trên tiến trình.txt",
+  "pages": null,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-note-c2-3.md"
+  ]
+ },
+ {
+  "id": "os-note-c2-4",
+  "subject_id": "os",
+  "kind": "notes",
+  "source_path": "input-materials/operating-systems/lectures/C2.4 Tiến trình - Hợp tác tiến trình và truyền thông liên TT.txt",
+  "pages": null,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-note-c2-4.md"
+  ]
+ },
+ {
+  "id": "os-note-c2-5",
+  "subject_id": "os",
+  "kind": "notes",
+  "source_path": "input-materials/operating-systems/lectures/C2.5 TN Găng và điều độ TT.txt",
+  "pages": null,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-note-c2-5.md"
+  ]
+ },
+ {
+  "id": "os-lec-dta",
+  "subject_id": "os",
+  "kind": "slides",
+  "source_path": "input-materials/operating-systems/lectures/HĐH _ thầy Đỗ Tuấn Anh.pdf",
+  "pages": 36,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-lec-dta.md"
+  ]
+ },
+ {
+  "id": "os-lec-ch05",
+  "subject_id": "os",
+  "kind": "slides",
+  "source_path": "input-materials/operating-systems/lectures/IT3070-Five.pdf",
+  "pages": 243,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-lec-ch05.md"
+  ]
+ },
+ {
+  "id": "os-lec-ch04",
+  "subject_id": "os",
+  "kind": "slides",
+  "source_path": "input-materials/operating-systems/lectures/IT3070-Four.pdf",
+  "pages": 254,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-lec-ch04.md"
+  ]
+ },
+ {
+  "id": "os-lec-ch01",
+  "subject_id": "os",
+  "kind": "slides",
+  "source_path": "input-materials/operating-systems/lectures/IT3070-One.pdf",
+  "pages": 114,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-lec-ch01.md"
+  ]
+ },
+ {
+  "id": "os-lec-ch03",
+  "subject_id": "os",
+  "kind": "slides",
+  "source_path": "input-materials/operating-systems/lectures/IT3070-Three.pdf",
+  "pages": 325,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-lec-ch03.md"
+  ]
+ },
+ {
+  "id": "os-lec-ch02",
+  "subject_id": "os",
+  "kind": "slides",
+  "source_path": "input-materials/operating-systems/lectures/IT3070-Two.pdf",
+  "pages": 158,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-lec-ch02.md"
+  ]
+ },
+ {
+  "id": "os-lec-notes",
+  "subject_id": "os",
+  "kind": "lecture-notes",
+  "source_path": "input-materials/operating-systems/lectures/OS_LectureNotes_20251.pdf",
+  "pages": 173,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-lec-notes.md"
+  ]
+ },
+ {
+  "id": "os-zip-lec",
+  "subject_id": "os",
+  "kind": "archive",
+  "source_path": "input-materials/operating-systems/lectures/drive-download-20261229T133712Z-1-001.zip",
+  "pages": null,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-zip-lec.md"
+  ]
+ },
+ {
+  "id": "os-exam-gk20242",
+  "subject_id": "os",
+  "kind": "scan-exam",
+  "source_path": "input-materials/operating-systems/past-exams/OS - giữa kì 20242.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-exam-gk20242.md"
+  ]
+ },
+ {
+  "id": "os-exam-gk-huy",
+  "subject_id": "os",
+  "kind": "scan-exam",
+  "source_path": "input-materials/operating-systems/past-exams/OS - giữa kì thầy Huy.pdf",
+  "pages": 16,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-exam-gk-huy.md"
+  ]
+ },
+ {
+  "id": "os-exam-gk-hai",
+  "subject_id": "os",
+  "kind": "scan-exam",
+  "source_path": "input-materials/operating-systems/past-exams/OS - giữa kì thầy Hải.pdf",
+  "pages": 38,
+  "status": "PROCESSED",
+  "unprocessed": [
+   33,
+   34
+  ],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-exam-gk-hai.md"
+  ]
+ },
+ {
+  "id": "os-exam-gk-tanh",
+  "subject_id": "os",
+  "kind": "exam",
+  "source_path": "input-materials/operating-systems/past-exams/OS - giữa kì thầy Tuấn Anh.pdf",
+  "pages": 4,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-exam-gk-tanh.md"
+  ]
+ },
+ {
+  "id": "os-exam-gk-hai-studocu",
+  "subject_id": "os",
+  "kind": "scan-exam",
+  "source_path": "input-materials/operating-systems/past-exams/[studocu.com] - OS - giữa kì thầy Hải.pdf",
+  "pages": 35,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Bản sao trang 5–38 của os-exam-gk-hai",
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-exam-gk-hai-studocu.md"
+  ]
+ },
+ {
+  "id": "os-zip-exam",
+  "subject_id": "os",
+  "kind": "archive",
+  "source_path": "input-materials/operating-systems/past-exams/drive-download-20261229T133743Z-1-001.zip",
+  "pages": null,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-zip-exam.md"
+  ]
+ },
+ {
+  "id": "os-exam-thu20202",
+  "subject_id": "os",
+  "kind": "scan-exam",
+  "source_path": "input-materials/operating-systems/past-exams/Đề-thi-thử-nguyên-lý-hệ-điều-hành.pdf",
+  "pages": 7,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-exam-thu20202.md"
+  ]
+ },
+ {
+  "id": "os-ref-a",
+  "subject_id": "os",
+  "kind": "reference",
+  "source_path": "input-materials/operating-systems/references/a.docx",
+  "pages": 20,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-ref-a.md"
+  ]
+ },
+ {
+  "id": "os-textbook",
+  "subject_id": "os",
+  "kind": "textbook",
+  "source_path": "input-materials/operating-systems/textbooks/Abraham-Silberschatz-Operating-System-Concepts-10th-2018.pdf",
+  "pages": 1278,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-textbook.md"
+  ]
+ },
+ {
+  "id": "os-lec19-ch01",
+  "subject_id": "os",
+  "kind": "slides",
+  "source_path": "input-materials/operating-systems/lectures/drive-download-20261229T133712Z-1-001.zip!/HDH_chuong 1_2019_color.pdf",
+  "pages": 111,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-lec19-ch01.md"
+  ]
+ },
+ {
+  "id": "os-lec19-ch02",
+  "subject_id": "os",
+  "kind": "slides",
+  "source_path": "input-materials/operating-systems/lectures/drive-download-20261229T133712Z-1-001.zip!/HDH_chuong 2_2019_color.pdf",
+  "pages": 348,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-lec19-ch02.md"
+  ]
+ },
+ {
+  "id": "os-lec19-ch03",
+  "subject_id": "os",
+  "kind": "slides",
+  "source_path": "input-materials/operating-systems/lectures/drive-download-20261229T133712Z-1-001.zip!/HDH_chuong 3_2019_color.pdf",
+  "pages": 140,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-lec19-ch03.md"
+  ]
+ },
+ {
+  "id": "os-lec19-ch04",
+  "subject_id": "os",
+  "kind": "slides",
+  "source_path": "input-materials/operating-systems/lectures/drive-download-20261229T133712Z-1-001.zip!/HDH_chuong 4_2019_color.pdf",
+  "pages": 200,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-lec19-ch04.md"
+  ]
+ },
+ {
+  "id": "os-lec19-ch05",
+  "subject_id": "os",
+  "kind": "slides",
+  "source_path": "input-materials/operating-systems/lectures/drive-download-20261229T133712Z-1-001.zip!/HDH_chuong 5_2019_color.pdf",
+  "pages": 46,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-lec19-ch05.md"
+  ]
+ },
+ {
+  "id": "os-exam-ck20221",
+  "subject_id": "os",
+  "kind": "scan-exam",
+  "source_path": "input-materials/operating-systems/past-exams/drive-download-20261229T133743Z-1-001.zip!/OS - cuối kì 20221.pdf",
+  "pages": 32,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-exam-ck20221.md"
+  ]
+ },
+ {
+  "id": "os-exam-ck20241",
+  "subject_id": "os",
+  "kind": "scan-exam",
+  "source_path": "input-materials/operating-systems/past-exams/drive-download-20261229T133743Z-1-001.zip!/OS - cuối kì 20241.pdf",
+  "pages": 21,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-exam-ck20241.md"
+  ]
+ },
+ {
+  "id": "os-exam-gk-bang",
+  "subject_id": "os",
+  "kind": "scan-exam",
+  "source_path": "input-materials/operating-systems/past-exams/drive-download-20261229T133743Z-1-001.zip!/OS - giữa kì thầy Bằng.pdf",
+  "pages": 5,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-exam-gk-bang.md"
+  ]
+ },
+ {
+  "id": "os-note-hai",
+  "subject_id": "os",
+  "kind": "notes",
+  "source_path": "input-materials/operating-systems/past-exams/drive-download-20261229T133743Z-1-001.zip!/OS - note thầy Hải.pdf",
+  "pages": 38,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-note-hai.md"
+  ]
+ },
+ {
+  "id": "os-quiz-hai",
+  "subject_id": "os",
+  "kind": "scan-exam",
+  "source_path": "input-materials/operating-systems/past-exams/drive-download-20261229T133743Z-1-001.zip!/OS - quiz thầy Hải.pdf",
+  "pages": 8,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-quiz-hai.md"
+  ]
+ },
+ {
+  "id": "os-exam-thu20232",
+  "subject_id": "os",
+  "kind": "scan-exam",
+  "source_path": "input-materials/operating-systems/past-exams/drive-download-20261229T133743Z-1-001.zip!/OS - thi thử kì 20232.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-exam-thu20232.md"
+  ]
+ },
+ {
+  "id": "os-bank-ontap",
+  "subject_id": "os",
+  "kind": "question-bank",
+  "source_path": "input-materials/operating-systems/past-exams/drive-download-20261229T133743Z-1-001.zip!/OS - ôn tập_tracnghiem.pdf",
+  "pages": 63,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-bank-ontap.md"
+  ]
+ },
+ {
+  "id": "os-ol-tuluan",
+  "subject_id": "os",
+  "kind": "exercise",
+  "source_path": "input-materials/operating-systems/past-exams/drive-download-20261229T133743Z-1-001.zip!/OS-ôn-tập-tự-luận.pdf",
+  "pages": 7,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": null,
+  "transcript": [
+   "claude-knowledge/operating-systems/sources/os-ol-tuluan.md"
+  ]
+ },
+ {
+  "id": "src-ktpm-bo-bai-tap",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/08. Bo Bai Tap.pdf",
+  "pages": 111,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Đã trích xuất 8 chương bài tập thực hành (tr. 9–110) và render 15 trang sơ đồ mẫu.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/exercises/bo-bai-tap.md",
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/exercise-bank.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-w01-02",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/lms-ktpm(tuan-1-2).docx",
+  "pages": null,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Trích xuất toàn bộ 38 ảnh câu hỏi gốc và liên kết vào lms-quizzes.json.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-0301",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 3/Quiz-0301_-Attempt-review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-0302",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 3/Quiz-0302_-Attempt-review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-0303",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 3/Quiz-0303_-Attempt-review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-0304",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 3/Quiz-0304_-Attempt-review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-ch03-end",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 3/Quiz-Kết-thúc-chương-3_-Attempt-review.pdf",
+  "pages": 10,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "20 câu hỏi, 19 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-0401",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 4/Quiz-0401_-Attempt-review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-0402",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 4/Quiz-0402_-Attempt-review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-0403",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 4/Quiz-0403_-Attempt-review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-0404",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 4/Quiz-0404_-Attempt-review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms04-scan",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 4/quizktchuong4.pdf",
+  "pages": 8,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "20 câu hỏi, 20 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-0501",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 5/Quiz 0501_ Attempt review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-0502",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 5/Quiz 0502_ Attempt review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-0503",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 5/Quiz 0503_ Attempt review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-0504",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 5/Quiz 0504_ Attempt review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-ch05-end",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 5/Quiz Kết thúc chương 5_ Attempt review.pdf",
+  "pages": 9,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "20 câu hỏi, 20 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-0601",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 6/Quiz-0601_-Attempt-review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-0602",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 6/Quiz-0602_-Attempt-review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-0603",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 6/Quiz-0603_-Attempt-review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-0604",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 6/Quiz-0604_-Attempt-review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-0605",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 6/Quiz-0605_-Attempt-review.pdf",
+  "pages": 4,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 4 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-0606",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 6/Quiz-0606_-Attempt-review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 4 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-0607",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 6/Quiz-0607_-Attempt-review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 2 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-0608",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 6/Quiz-0608_-Attempt-review.pdf",
+  "pages": 5,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 4 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-0609",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 6/Quiz-0609_-Attempt-review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 4 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-ch06-end",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 6/Quiz-Kết-thúc-chương-6_-Attempt-review.pdf",
+  "pages": 12,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "20 câu hỏi, 19 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-0701",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 7/Quiz 0701_ Attempt review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-0702",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 7/Quiz 0702_ Attempt review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-0703",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 7/Quiz 0703_ Attempt review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-0704",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 7/Quiz 0704_ Attempt review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-0705",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 7/Quiz 0705_ Attempt review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-0706",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 7/Quiz 0706_ Attempt review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-0707",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 7/Quiz 0707_ Attempt review.pdf",
+  "pages": 4,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-0708",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 7/Quiz 0708_ Attempt review.pdf",
+  "pages": 4,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-ch07-end",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 7/Quiz Kết thúc chương 7_ Attempt review.pdf",
+  "pages": 12,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "20 câu hỏi, 20 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-0801",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 8/Quiz 0801_ Attempt review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-0802",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 8/Quiz 0802_ Attempt review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-0803",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 8/Quiz 0803_ Attempt review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 4 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-0804",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 8/Quiz 0804_ Attempt review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-0901",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 9/Quiz 0901_ Attempt review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-0902",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 9/Quiz 0902_ Attempt review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-0903",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 9/Quiz 0903_ Attempt review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-0905",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 9/Quiz 0905_ Attempt review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-0907",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 9/Quiz 0907_ Attempt review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-0908",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 9/Quiz 0908_ Attempt review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-ch09-end",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 9/Quiz Kết thúc chương 9_ Attempt review.pdf",
+  "pages": 9,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "20 câu hỏi, 20 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-0904",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 9/Quiz-0904_-Attempt-review.pdf",
+  "pages": 5,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-0906",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương 9/Quiz-0906_-Attempt-review.pdf",
+  "pages": 4,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-pr01",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương cuối/Quiz-Pr01_-Attempt-review.pdf",
+  "pages": 4,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "10 câu hỏi, 10 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-pr02",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương cuối/Quiz-Pr02_-Attempt-review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-pr03",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương cuối/Quiz-Pr03_-Attempt-review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 2 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-pr04",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương cuối/Quiz-Pr04_-Attempt-review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-pr05",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương cuối/Quiz-Pr05_-Attempt-review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-pr06",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương cuối/Quiz-Pr06_-Attempt-review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 4 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-pr07",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương cuối/Quiz-Pr07_-Attempt-review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-pr08",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương cuối/Quiz-Pr08_-Attempt-review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 0 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-pr09",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương cuối/Quiz-Pr09_-Attempt-review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-pr10",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương cuối/Quiz-Pr10_-Attempt-review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-pr11",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương cuối/Quiz-Pr11_-Attempt-review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-lms-pr12",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/excercies/BT Chương/chương cuối/Quiz-Pr12_-Attempt-review.pdf",
+  "pages": 3,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "5 câu hỏi, 5 đáp án xác thực.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/lms-quizzes.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-it3180",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/lecture-note/03.-Tai-Lieu-Doc-IT3180.pdf",
+  "pages": 308,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Đã lập chỉ mục và biên soạn đầy đủ 9 chương bài học từ giáo trình IT3180 (308 trang).",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/lessons/00-tong-quan.md",
+   "antigravity-knowledge/ky-thuat-phan-mem/lessons/ch01-tong-quan-cnpm.md",
+   "antigravity-knowledge/ky-thuat-phan-mem/lessons/ch02-vong-doi-phan-mem.md",
+   "antigravity-knowledge/ky-thuat-phan-mem/lessons/ch03-agile-va-scrum.md",
+   "antigravity-knowledge/ky-thuat-phan-mem/lessons/ch04-quan-ly-du-an.md",
+   "antigravity-knowledge/ky-thuat-phan-mem/lessons/ch05-quan-ly-cau-hinh-git.md",
+   "antigravity-knowledge/ky-thuat-phan-mem/lessons/ch06-ky-nghe-yeu-cau.md",
+   "antigravity-knowledge/ky-thuat-phan-mem/lessons/ch07-thiet-ke-phan-mem.md",
+   "antigravity-knowledge/ky-thuat-phan-mem/lessons/ch08-xay-dung-phan-mem.md",
+   "antigravity-knowledge/ky-thuat-phan-mem/lessons/ch09-dam-bao-chat-luong-kiem-thu.md"
+  ]
+ },
+ {
+  "id": "src-ktpm-pe-c-ng-ngh-ph-n-m-m-cu-i-k",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20191.pdf",
+  "pages": 7,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Đã trích xuất nội dung và bảo toàn ảnh trang/sơ đồ gốc.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/past-exams.json",
+   "antigravity-knowledge/ky-thuat-phan-mem/exams/past-exam-analysis.md"
+  ]
+ },
+ {
+  "id": "src-ktpm-pe-c-ng-ngh-ph-n-m-m-cu-i-k-20211",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+  "pages": 25,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Đã trích xuất nội dung và bảo toàn ảnh trang/sơ đồ gốc.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/past-exams.json",
+   "antigravity-knowledge/ky-thuat-phan-mem/exams/past-exam-analysis.md"
+  ]
+ },
+ {
+  "id": "src-ktpm-pe-c-ng-ngh-ph-n-m-m-cu-i-k-20221",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20221.pdf",
+  "pages": 19,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Đã trích xuất nội dung và bảo toàn ảnh trang/sơ đồ gốc.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/past-exams.json",
+   "antigravity-knowledge/ky-thuat-phan-mem/exams/past-exam-analysis.md"
+  ]
+ },
+ {
+  "id": "src-ktpm-pe-c-ng-ngh-ph-n-m-m-gi-a-k",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-giữa-kì-20231.pdf",
+  "pages": 7,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Đã trích xuất nội dung và bảo toàn ảnh trang/sơ đồ gốc.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/past-exams.json",
+   "antigravity-knowledge/ky-thuat-phan-mem/exams/past-exam-analysis.md"
+  ]
+ },
+ {
+  "id": "src-ktpm-pe-c-ng-ngh-ph-n-m-m-ph-n-t",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-phần-tự-luận-cuối-kì-20231.pdf",
+  "pages": 2,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Đã trích xuất nội dung và bảo toàn ảnh trang/sơ đồ gốc.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/past-exams.json",
+   "antigravity-knowledge/ky-thuat-phan-mem/exams/past-exam-analysis.md"
+  ]
+ },
+ {
+  "id": "src-ktpm-quiz-100",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-quiz-100-câu.pdf",
+  "pages": 103,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Gồm 2 đề MS Forms: Phần 1 (100 câu, 99 đáp án xác thực) + Phần 2 OCR (96 câu).",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/quiz-collections.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-quiz-maianh",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-quiz-cô-Mai-Anh.pdf",
+  "pages": 61,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Gồm 3 phần: Forms (31 câu, 30 xác thực), Google Forms (17 trang + ảnh), và 31 slide câu hỏi đã render.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/quiz-collections.json"
+  ]
+ },
+ {
+  "id": "src-ktpm-pe-c-ng-ngh-ph-n-m-m-thi-th",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-thi-thử-kì-20221.pdf",
+  "pages": 22,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Đã trích xuất nội dung và bảo toàn ảnh trang/sơ đồ gốc.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/past-exams.json",
+   "antigravity-knowledge/ky-thuat-phan-mem/exams/past-exam-analysis.md"
+  ]
+ },
+ {
+  "id": "src-ktpm-pe-giai-tluan-20232",
+  "subject_id": "ktpm",
+  "kind": null,
+  "source_path": "input-materials/ky-thuat-phan-mem/past-exam/giai_tluan_20232.docx",
+  "pages": null,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Đã trích xuất nội dung và bảo toàn ảnh trang/sơ đồ gốc.",
+  "transcript": [
+   "antigravity-knowledge/ky-thuat-phan-mem/questions/past-exams.json",
+   "antigravity-knowledge/ky-thuat-phan-mem/exams/past-exam-analysis.md"
+  ]
+ },
+ {
+  "id": "src-ttud-w01",
+  "subject_id": "ttud",
+  "kind": null,
+  "source_path": "input-materials/thuat-toan-ung-dung/slide/week 1 - chap1-introduction-library.pdf",
+  "pages": 29,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Đã trích xuất toàn bộ 29 slide; render 0 slide công thức/sơ đồ.",
+  "transcript": [
+   "antigravity-knowledge/thuat-toan-ung-dung/lessons/ch01-gioi-thieu-va-stl.md",
+   "antigravity-knowledge/thuat-toan-ung-dung/questions/question-bank.json"
+  ]
+ },
+ {
+  "id": "src-ttud-w10",
+  "subject_id": "ttud",
+  "kind": null,
+  "source_path": "input-materials/thuat-toan-ung-dung/slide/week10-chap5-graph-algorithms_DFS.pdf",
+  "pages": 50,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Đã trích xuất toàn bộ 50 slide; render 6 slide công thức/sơ đồ.",
+  "transcript": [
+   "antigravity-knowledge/thuat-toan-ung-dung/lessons/ch05a-do-thi-dfs-cay.md",
+   "antigravity-knowledge/thuat-toan-ung-dung/questions/question-bank.json"
+  ]
+ },
+ {
+  "id": "src-ttud-w11",
+  "subject_id": "ttud",
+  "kind": null,
+  "source_path": "input-materials/thuat-toan-ung-dung/slide/week11-chap5-graph-algorithms_sum_path_on_tree.pdf",
+  "pages": 14,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Đã trích xuất toàn bộ 14 slide; render 0 slide công thức/sơ đồ.",
+  "transcript": [
+   "antigravity-knowledge/thuat-toan-ung-dung/lessons/ch05a-do-thi-dfs-cay.md",
+   "antigravity-knowledge/thuat-toan-ung-dung/questions/question-bank.json"
+  ]
+ },
+ {
+  "id": "src-ttud-w12",
+  "subject_id": "ttud",
+  "kind": null,
+  "source_path": "input-materials/thuat-toan-ung-dung/slide/week12-chap5-MaxFlow-max-matching-Hungarian.pdf",
+  "pages": 38,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Đã trích xuất toàn bộ 38 slide; render 7 slide công thức/sơ đồ.",
+  "transcript": [
+   "antigravity-knowledge/thuat-toan-ung-dung/lessons/ch05b-luong-cuc-dai-cap-ghep.md",
+   "antigravity-knowledge/thuat-toan-ung-dung/questions/question-bank.json"
+  ]
+ },
+ {
+  "id": "src-ttud-w13",
+  "subject_id": "ttud",
+  "kind": null,
+  "source_path": "input-materials/thuat-toan-ung-dung/slide/week13-chap6-geometry.pdf",
+  "pages": 33,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Đã trích xuất toàn bộ 33 slide; render 2 slide công thức/sơ đồ.",
+  "transcript": [
+   "antigravity-knowledge/thuat-toan-ung-dung/lessons/ch06-hinh-hoc.md",
+   "antigravity-knowledge/thuat-toan-ung-dung/questions/question-bank.json"
+  ]
+ },
+ {
+  "id": "src-ttud-w14",
+  "subject_id": "ttud",
+  "kind": null,
+  "source_path": "input-materials/thuat-toan-ung-dung/slide/week14-chap7-string-algorithms.pdf",
+  "pages": 48,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Đã trích xuất toàn bộ 48 slide; render 0 slide công thức/sơ đồ.",
+  "transcript": [
+   "antigravity-knowledge/thuat-toan-ung-dung/lessons/ch07-xu-ly-xau.md",
+   "antigravity-knowledge/thuat-toan-ung-dung/questions/question-bank.json"
+  ]
+ },
+ {
+  "id": "src-ttud-w15",
+  "subject_id": "ttud",
+  "kind": null,
+  "source_path": "input-materials/thuat-toan-ung-dung/slide/week15-chap8-np-complete_trungbq.pdf",
+  "pages": 36,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Đã trích xuất toàn bộ 36 slide; render 4 slide công thức/sơ đồ.",
+  "transcript": [
+   "antigravity-knowledge/thuat-toan-ung-dung/lessons/ch08-np-day-du.md",
+   "antigravity-knowledge/thuat-toan-ung-dung/questions/question-bank.json"
+  ]
+ },
+ {
+  "id": "src-ttud-w02",
+  "subject_id": "ttud",
+  "kind": null,
+  "source_path": "input-materials/thuat-toan-ung-dung/slide/week2-chap2-advanced-data-structures.pdf",
+  "pages": 15,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Đã trích xuất toàn bộ 15 slide; render 0 slide công thức/sơ đồ.",
+  "transcript": [
+   "antigravity-knowledge/thuat-toan-ung-dung/lessons/ch02-ctdl-nang-cao.md",
+   "antigravity-knowledge/thuat-toan-ung-dung/questions/question-bank.json"
+  ]
+ },
+ {
+  "id": "src-ttud-w03",
+  "subject_id": "ttud",
+  "kind": null,
+  "source_path": "input-materials/thuat-toan-ung-dung/slide/week3-chap2-advanced-data-structures.pdf",
+  "pages": 21,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Đã trích xuất toàn bộ 21 slide; render 0 slide công thức/sơ đồ.",
+  "transcript": [
+   "antigravity-knowledge/thuat-toan-ung-dung/lessons/ch02-ctdl-nang-cao.md",
+   "antigravity-knowledge/thuat-toan-ung-dung/questions/question-bank.json"
+  ]
+ },
+ {
+  "id": "src-ttud-w04",
+  "subject_id": "ttud",
+  "kind": null,
+  "source_path": "input-materials/thuat-toan-ung-dung/slide/week4-chap3-recursion-branch-and-bound-cbus-binpacking-2D.pdf",
+  "pages": 21,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Đã trích xuất toàn bộ 21 slide; render 0 slide công thức/sơ đồ.",
+  "transcript": [
+   "antigravity-knowledge/thuat-toan-ung-dung/lessons/ch03-quay-lui-nhanh-can.md",
+   "antigravity-knowledge/thuat-toan-ung-dung/questions/question-bank.json"
+  ]
+ },
+ {
+  "id": "src-ttud-w05",
+  "subject_id": "ttud",
+  "kind": null,
+  "source_path": "input-materials/thuat-toan-ung-dung/slide/week5-chap3-recursion-branch-and-bound-cvrp.pdf",
+  "pages": 30,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Đã trích xuất toàn bộ 30 slide; render 0 slide công thức/sơ đồ.",
+  "transcript": [
+   "antigravity-knowledge/thuat-toan-ung-dung/lessons/ch03-quay-lui-nhanh-can.md",
+   "antigravity-knowledge/thuat-toan-ung-dung/questions/question-bank.json"
+  ]
+ },
+ {
+  "id": "src-ttud-w06",
+  "subject_id": "ttud",
+  "kind": null,
+  "source_path": "input-materials/thuat-toan-ung-dung/slide/week6_chap4-greedy.pdf",
+  "pages": 38,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Đã trích xuất toàn bộ 38 slide; render 8 slide công thức/sơ đồ.",
+  "transcript": [
+   "antigravity-knowledge/thuat-toan-ung-dung/lessons/ch04a-tham-lam.md",
+   "antigravity-knowledge/thuat-toan-ung-dung/questions/question-bank.json"
+  ]
+ },
+ {
+  "id": "src-ttud-w07",
+  "subject_id": "ttud",
+  "kind": null,
+  "source_path": "input-materials/thuat-toan-ung-dung/slide/week7_chap4-divide-and-conquer.pdf",
+  "pages": 42,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Đã trích xuất toàn bộ 42 slide; render 8 slide công thức/sơ đồ.",
+  "transcript": [
+   "antigravity-knowledge/thuat-toan-ung-dung/lessons/ch04b-chia-de-tri.md",
+   "antigravity-knowledge/thuat-toan-ung-dung/questions/question-bank.json"
+  ]
+ },
+ {
+  "id": "src-ttud-w08-09",
+  "subject_id": "ttud",
+  "kind": null,
+  "source_path": "input-materials/thuat-toan-ung-dung/slide/week8-9-chap4-dynamic-programming.pdf",
+  "pages": 64,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Đã trích xuất toàn bộ 64 slide; render 7 slide công thức/sơ đồ.",
+  "transcript": [
+   "antigravity-knowledge/thuat-toan-ung-dung/lessons/ch04c-quy-hoach-dong.md",
+   "antigravity-knowledge/thuat-toan-ung-dung/questions/question-bank.json"
+  ]
+ },
+ {
+  "id": "src-tthcm-de-cuong",
+  "subject_id": "tthcm",
+  "kind": null,
+  "source_path": "input-materials/tu-tuong-ho-chi-minh/thi full tự luận/Tư_tưởng_Hồ_Chí_Minh.pdf",
+  "pages": 14,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Đã đọc và kiểm tra toàn bộ 14 trang (Mục lục + 11 câu tự luận thuộc Chương 2–6).",
+  "transcript": [
+   "antigravity-knowledge/tu-tuong-ho-chi-minh/metadata.json",
+   "antigravity-knowledge/tu-tuong-ho-chi-minh/lessons/00-tong-quan.md",
+   "antigravity-knowledge/tu-tuong-ho-chi-minh/lessons/ch02-co-so-ly-luan.md",
+   "antigravity-knowledge/tu-tuong-ho-chi-minh/lessons/ch03-cach-mang-giai-phong-dan-toc.md",
+   "antigravity-knowledge/tu-tuong-ho-chi-minh/lessons/ch04-dang-va-nha-nuoc.md",
+   "antigravity-knowledge/tu-tuong-ho-chi-minh/lessons/ch05-dai-doan-ket-dan-toc.md",
+   "antigravity-knowledge/tu-tuong-ho-chi-minh/lessons/ch06-dao-duc-va-van-hoa.md",
+   "antigravity-knowledge/tu-tuong-ho-chi-minh/questions/question-bank.json"
+  ]
+ },
+ {
+  "id": "src-lichthi-plan-2026-2027",
+  "subject_id": "lichthi",
+  "kind": null,
+  "source_path": "input-materials/lich-thi/Ke_hoach_on_thi_2026_2027_NGHI_FULL_NGAY_TU_2_1.xlsx",
+  "pages": null,
+  "status": "PROCESSED",
+  "unprocessed": [],
+  "note": "Trích xuất đủ 4 sheet; ghi nhận 5 điểm không nhất quán/thiếu dữ liệu từ file gốc.",
+  "transcript": [
+   "antigravity-knowledge/lich-thi/schedule.json",
+   "antigravity-knowledge/lich-thi/overview.md"
+  ]
+ },
+ {
+  "id": "src-ttud-gen-quiz",
+  "subject_id": "ttud",
+  "kind": "generated",
+  "source_path": "claude-knowledge/applied-algorithms/quiz/questions.json",
+  "pages": null,
+  "status": "completed",
+  "unprocessed": [],
+  "note": "Câu trắc nghiệm do Claude soạn, không phải tài liệu của giảng viên",
+  "transcript": []
+ },
+ {
+  "id": "src-ttud-gen-practice",
+  "subject_id": "ttud",
+  "kind": "generated",
+  "source_path": "claude-knowledge/applied-algorithms/practice/all-problems.json",
+  "pages": null,
+  "status": "completed",
+  "unprocessed": [],
+  "note": "Bài luyện code do Claude soạn, kèm 5 test, không có lời giải",
+  "transcript": []
+ },
+ {
+  "id": "src-ttud-ag-practice",
+  "subject_id": "ttud",
+  "kind": "generated",
+  "source_path": "antigravity-knowledge/thuat-toan-ung-dung/luyen-code/problems-index.json",
+  "pages": null,
+  "status": "completed",
+  "unprocessed": [],
+  "note": "33 bài luyện code do Antigravity soạn; Claude đã kiểm lại 165 test",
+  "transcript": []
+ }
+]

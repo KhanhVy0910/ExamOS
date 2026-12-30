@@ -1,0 +1,39 @@
+{
+ "doc": "cn-photo-s07",
+ "source": "computer-networks/past-exams/đề chụp/07.jpg",
+ "questions": [
+  {
+   "id": "cn-photo-s07:b2",
+   "subject": "computer-networks",
+   "chapter": 1,
+   "topic": "Thiết kế mạng",
+   "type": "essay",
+   "stem": "(Báo cáo thực hành – Bài 2) Thiết kế 1 mạng Ethernet lõi có kết nối Internet (giống như mạng trường ĐHBK), sử dụng phần mềm mô phỏng Packet Tracer để kiểm thử, viết báo cáo mô tả công việc trên có sơ đồ thiết kế. Yêu cầu: thiết lập các địa chỉ IP theo địa chỉ mạng 192.168.1.0 cho tất cả các thiết bị; thực hiện kiểm tra độ thông suốt và xem thông tin của mạng, sử dụng một số lệnh như: ping, ipconfig.",
+   "options": [],
+   "answer": null,
+   "answer_source": null,
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-photo-s07",
+     "pages": [
+      1
+     ],
+     "no": "b2"
+    },
+    {
+     "doc": "cn-photo-t11",
+     "pages": [
+      1
+     ],
+     "no": "Bài 2"
+    }
+   ],
+   "note": "Bài làm là sơ đồ vẽ tay; xem hình.",
+   "images": [
+    "assets/questions/cn-photo-s07_b2-1.webp"
+   ]
+  }
+ ],
+ "shared_question_refs": []
+}

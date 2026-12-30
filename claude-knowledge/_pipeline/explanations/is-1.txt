@@ -1,0 +1,269 @@
+@q is-quiz-01:01
+ref=is-lec-b01:32-34
+why=Phần mềm không cập nhật còn nguyên lỗ hổng đã biết; WiFi công cộng cho kẻ khác nghe lén phiên đăng nhập.
+C=Đây là hành vi tấn công từ bên trong, tức khai thác quyền sẵn có, không phải việc tạo ra điểm yếu.
+D=Đây là biện pháp phòng chống.
+@q is-quiz-01:02
+ref=is-lec-b01:19
+why=CIA = Confidentiality (bí mật), Integrity (toàn vẹn), Availability (sẵn sàng).
+A=Ba từ này không phải mục tiêu an toàn.
+B=Chữ C là Confidentiality, không phải Correctness.
+C=Anonymity (ẩn danh) thuộc mô hình AAA.
+D=Không từ nào trong ba từ thuộc mô hình CIA.
+@q is-quiz-01:03
+ref=is-lec-b01:19
+why=Dữ liệu không còn để dùng khi có yêu cầu nên mất tính sẵn sàng.
+A=Mất dữ liệu không có nghĩa là bị lộ.
+B=Toàn vẹn nói về việc sửa đổi trái phép; ở đây dữ liệu không còn chứ không bị sửa.
+D=Không liên quan danh tính.
+E=Không liên quan việc che giấu danh tính.
+@q is-quiz-01:04
+ref=is-lec-b01:19
+why=Số tiền bị sửa bởi người không được phép, vi phạm toàn vẹn.
+A=Bob vốn được xem giá tiền, không có gì bị lộ.
+C=Website vẫn hoạt động.
+D=Bob vẫn đăng nhập đúng danh tính.
+E=Không liên quan ẩn danh.
+@q is-quiz-01:05
+ref=is-lec-b01:19
+why=Chỉ bên được ủy quyền mới tiếp cận được tài nguyên: tính bí mật.
+A=Sẵn sàng là dùng được khi có yêu cầu.
+B=Xác thực là khẳng định danh tính.
+C=Ẩn danh là che giấu danh tính.
+E=Toàn vẹn là chỉ được sửa bởi bên có quyền.
+@q is-quiz-01:06
+ref=is-lec-b01:36-41
+why=Kiểm thử để tìm lỗ hổng và vá lỗ hổng là các bước hợp lệ để khắc phục hệ thống.
+B=Tấn công đáp trả là vi phạm pháp luật và không làm website an toàn hơn.
+D=Cáo buộc khi chưa có bằng chứng, không giải quyết lỗ hổng.
+@q is-quiz-01:07
+ref=is-lec-b01:55;is-lec-b01:19
+why=Sao lưu là nguyên tắc bảo vệ tính sẵn sàng; cần báo người có trách nhiệm để sửa cho toàn hệ thống.
+A=Bỏ qua thì rủi ro mất dữ liệu vẫn còn.
+B=Đưa mã nguồn công ty lên dịch vụ bên ngoài có thể làm lộ thông tin.
+C=Chép ra thiết bị cá nhân cũng có nguy cơ lộ và chỉ cứu được phần của mình.
+@q is-quiz-02:01
+ref=is-lec-b01:58
+why=Nhiều vòng thành bao quanh, kẻ địch phải vượt hết từng lớp: bảo vệ theo chiều sâu.
+A=Kiểm soát hoàn toàn là kiểm tra mọi truy cập.
+B=Phân quyền tối thiểu nói về quyền của từng chủ thể.
+C=Mặc định an toàn nói về cách xử lý khi có ngoại lệ.
+@q is-quiz-02:02
+ref=is-lec-b01:56-57
+why=Cửa chính được khóa nhưng lối vào qua cửa sổ không được kiểm tra, tức không phải mọi truy cập đều bị kiểm soát.
+B=Không liên quan việc cấp thừa quyền.
+C=Thêm lớp bảo vệ có thể giúp, nhưng nguyên nhân trực tiếp là một lối vào bị bỏ sót.
+D=Không có tài nguyên nào bị chia sẻ quá nhiều bên.
+@q is-quiz-02:03
+ref=is-lec-b01:58;is-lec-b01:42-43
+why=Thêm một lớp ngoài thần chú là bảo vệ theo chiều sâu; bỏ nhiều tiền để bảo vệ kho báu là cân nhắc chi phí theo giá trị tài sản.
+C=Thêm lớp bảo vệ làm việc ra vào khó hơn.
+D=Tình huống không nói cơ chế cửa được công khai.
+@q is-quiz-02:04
+ref=is-lec-b01:59
+why=An toàn dựa vào việc giấu vị trí file, trái với thiết kế mở (không dựa vào che giấu).
+A=Tình huống không nói về cấp thừa quyền.
+B=Không ảnh hưởng tới người dùng.
+C=Cách làm này đơn giản, vấn đề là nó dựa vào sự che giấu.
+@q is-quiz-02:05
+ref=is-lec-b01:44-46
+why=Alice không còn làm trưởng nhóm nên quyền không cần thiết bị thu hồi.
+A=Không liên quan độ phức tạp của thiết kế.
+B=Không liên quan việc công khai cơ chế.
+C=Kiểm soát hoàn toàn là kiểm tra mọi truy cập, không nói về việc thu hồi quyền.
+@q is-quiz-02:06
+ref=is-lec-b01:48
+why=Phải có đồng thời cả bốn người mới mở được cửa.
+A=Bốn khóa nằm trên cùng một cánh cửa và mở cùng lúc; điểm chính là cần nhiều người.
+B=Không nói về mức quyền của từng người.
+D=Không nói về xử lý khi có ngoại lệ.
+@q is-quiz-03:01
+ref=is-lec-b02:28
+why=Mỗi ký tự được thay bằng ký tự cách nó k vị trí: c = (m + k) mod 26.
+B=Hoán vị là đổi chỗ các ký tự, dịch vòng giữ nguyên vị trí.
+C=Dịch vòng dùng phép cộng modulo, không dùng XOR.
+@q is-quiz-03:02
+ref=is-lec-b02:10;is-lec-b02:15
+why=Nguyên lý Kerckhoffs: hệ mật phải an toàn dù mọi thứ bị lộ, trừ khóa.
+A=Thuật toán mã hóa có thể công khai.
+B=Thuật toán giải mã có thể công khai.
+C=Khuôn dạng bản tin không phải bí mật.
+D=Thuật toán sinh khóa có thể công khai, chỉ giá trị khóa phải giữ kín.
+@q is-quiz-03:03
+ref=is-lec-b02:16-17
+why=Theo Shannon: khóa có xác suất như nhau, kích thước khóa ít nhất bằng bản tin; hệ an toàn ngay cả khi kẻ tấn công có vô hạn tài nguyên nên cũng an toàn trước thuật toán đa thức.
+A=One-time-pad là hệ mật hoàn hảo dùng được, chỉ là chi phí rất lớn.
+E=Khóa chỉ được dùng một lần, dùng lại là mất an toàn (two-time-pad, trang 36).
+@q is-quiz-03:04
+ref=is-lec-b02:19-20
+why=Khóa lớn làm không gian khóa lớn; khóa ngẫu nhiên khiến kẻ tấn công không thu hẹp được không gian đó.
+A=Đảo ngược là phép cố định, kẻ tấn công chỉ cần đảo lại.
+D=Nén không làm tăng số khóa phải thử.
+@q is-quiz-04:04
+ref=is-lec-b02:28;is-lec-b02:31-34
+why=Chỉ có 25 khóa nên phá được ngay cả khi chỉ có bản mật; các dạng còn lại cho kẻ tấn công nhiều thông tin hơn nên càng không an toàn.
+A=Thử hết 25 khóa là tìm được bản rõ.
+B=Một cặp ký tự rõ/mật cho ngay k = c - m.
+C=Chọn bản rõ rồi trừ là ra khóa.
+D=Chọn bản mật rồi trừ là ra khóa.
+@q is-quiz-04:09
+ref=is-lec-b02:39
+why=3DES dùng trình tự mã hóa - giải mã - mã hóa, với 3 khóa hoặc 2 khóa (K3 = K1).
+A=Giải mã phải nằm ở giữa, không phải ở cuối.
+B=Sai trình tự: giải mã phải nằm ở giữa.
+@q is-quiz-04:10
+ref=is-lec-b02:40
+why=AES có ba kích thước khóa: 128, 192, 256 bit.
+A=64 bit là kích thước khối của DES.
+@q is-quiz-04:12
+ref=is-lec-b02:39-40
+why=AES với khóa từ 128 bit hiện chưa có cách phá nhanh hơn đáng kể so với vét cạn.
+A=Khóa 56 bit quá ngắn, bài giảng ghi không còn an toàn.
+B=Bị tấn công meet-in-the-middle nên không an toàn hơn DES đáng kể.
+C=Khối 64 bit nhỏ, NIST đã ngừng khuyến nghị dùng 3DES; khóa của câu hỏi cũng không nhận phương án này.
+@q is-quiz-05:01
+ref=is-lec-b02:41;is-lec-b02:45
+why=ECB mã hóa xác định: khối giống nhau cho bản mã giống nhau, nên không chống được KPA, và càng không chống được CPA, CCA.
+A=Mã hóa xác định thì không an toàn trước CPA.
+B=Mọi chế độ mã đã học đều không an toàn trước CCA.
+C=Bài giảng ghi rõ ECB không chống được KPA.
+@q is-quiz-05:02
+ref=is-lec-b02:41-42;is-lec-b02:59
+why=ECB làm lộ các khối trùng nhau; dùng ECB được liệt kê là một sai lầm khi dùng mật mã.
+A=ECB không nhanh kém CBC, các khối còn mã hóa song song được.
+C=CBC cũng không có cơ chế kiểm tra toàn vẹn.
+D=Cả hai chế độ đều cần phần đệm.
+@q is-quiz-05:03
+ref=is-lec-b02:44-45
+why=CTR mã hóa các khối độc lập nên chạy song song được, và không cần phần đệm.
+C=Cả hai đều không an toàn trước CCA.
+D=IV của CBC cũng không cần giữ mật, nên đây không phải ưu điểm riêng.
+@q is-quiz-05:06
+ref=is-lec-b02:43-45
+why=Thời gian đoán trước được. Với CBC, đoán được IV là tấn công CPA thành công. Với CTR, IV của các bản tin sát nhau sẽ trùng miền đếm (IV, IV+1, ...) nên lặp lại dòng khóa.
+A=IV đoán được làm cả hai mất an toàn.
+B=CTR cũng không an toàn vì giá trị đếm bị trùng.
+C=CBC không an toàn khi đoán được IV.
+@q is-quiz-05:07
+ref=is-lec-b02:42-45
+why=Mã hóa thời gian bằng khóa bí mật cho ra IV không lặp và không đoán được, tương đương IV ngẫu nhiên.
+B=IV không đoán được nên CBC an toàn.
+C=IV không bị trùng miền đếm nên CTR an toàn.
+D=Trái với kết luận trên; chỉ không an toàn khi dùng thời gian trực tiếp.
+@q is-quiz-06:01
+ref=is-lec-b02:54-55
+why=n = 35, φ(n) = 4·6 = 24. Cần 1 < e < 24 và UCLN(e, 24) = 1: 11, 13, 17 đều thỏa mãn.
+A=UCLN(9, 24) = 3.
+D=UCLN(15, 24) = 3.
+@q is-quiz-06:04
+ref=is-lec-b02:56
+why=OAEP thêm phần đệm và giá trị ngẫu nhiên nên cùng bản tin cho bản mã khác nhau, chống được CCA.
+B=Phải thêm bước băm và XOR nên không nhanh hơn.
+C=Bản tin vẫn phải nhỏ hơn n, thậm chí ngắn hơn vì phải chừa chỗ cho phần đệm.
+D=B và C sai.
+@q is-quiz-06:05
+ref=is-lec-b02:22;is-lec-b02:54
+why=AES với khóa chung: chỉ hai bên giải mã được. RSA với khóa công khai của người nhận: chỉ người nhận có khóa riêng để giải mã.
+B=Ai có khóa công khai của người gửi cũng giải mã được.
+D=Chỉ người gửi giải mã được, người nhận thì không.
+E=Người gửi không có khóa riêng của người nhận.
+@q is-quiz-06:06
+ref=is-lec-b02:53-54
+why=RSA là hệ mật khóa bất đối xứng: mã hóa bằng khóa công khai, giải mã bằng khóa riêng.
+A=AES là hệ khóa đối xứng.
+B=DES là hệ khóa đối xứng.
+C=3DES là hệ khóa đối xứng.
+@q is-quiz-06:07
+ref=is-lec-b02:57-58
+why=Khóa mã hóa là khóa công khai nên không cần chia sẻ bí mật.
+A=Mật mã khóa công khai chậm hơn.
+B=Mọi hệ mật thực tế đều có thể bị vét cạn, chỉ là tốn bao lâu.
+D=Độ an toàn phụ thuộc kích thước khóa và thuật toán, không phải cứ khóa công khai là an toàn hơn.
+@q is-quiz-07:01
+ref=is-lec-b03:13;is-lec-b03:17
+why=Chỉ người dùng có khóa nên chỉ người dùng tạo được MAC hợp lệ; nội dung đổi thì MAC không còn khớp.
+C=MAC không che giấu nội dung.
+D=Không thể khôi phục bản tin từ MAC.
+@q is-quiz-07:02
+ref=is-lec-b03:17
+why=Hai bên có chung khóa nên bên nào cũng tạo được MAC, không thể chứng minh với bên thứ ba ai là người tạo.
+B=MAC an toàn thì không tìm được hai bản tin như vậy.
+C=Tính chất này không liên quan chống từ chối.
+D=B và C không phải nguyên nhân.
+@q is-quiz-07:03
+ref=is-lec-b03:6;is-lec-b03:13-15
+why=Nếu tìm được bản tin khác có cùng MAC thì có thể thay thế bản gốc mà không bị phát hiện.
+B=Đó là tính một chiều, không phải chống trùng.
+C=Kích thước cố định là đặc điểm của thuật toán, không phải mục đích của yêu cầu này.
+D=Yêu cầu này không làm giảm chi phí tính toán.
+@q is-quiz-07:04
+ref=is-lec-b03:29-30
+why=Đây là Encrypt-then-MAC: MAC tính trên bản mã nên kiểm tra trước, chỉ giải mã khi hợp lệ.
+A=MAC tính trên bản mã chứ không trên m; giải mã trước khi kiểm tra tạo cơ hội cho tấn công CCA.
+C=t không nằm trong phần được mã hóa.
+@q is-quiz-07:05
+ref=is-lec-b03:28-30;is-lec-b03:34
+why=Encrypt-then-MAC với hai khóa khác nhau: bản mã bị sửa là phát hiện ngay, luôn an toàn CCA.
+A=MAC-then-encrypt không xác thực bản mã, chỉ an toàn trong một số điều kiện.
+B=Encrypt-and-MAC không xác thực bản mã và MAC có thể lộ thông tin bản rõ.
+C=Dùng chung khóa k1 cho mã hóa và MAC làm giảm an toàn.
+@q is-quiz-07:06
+ref=is-lec-b03:13-15
+why=MAC tính trên toàn bộ hai khối theo thứ tự cố định nên mọi thay đổi đều làm MAC sai.
+A=Hai phần độc lập: đổi chỗ c1 với c2 và đổi chỗ hai MAC thì vẫn hợp lệ.
+D=c2 không được đưa vào MAC nên sửa c2 không bị phát hiện.
+E=c1 XOR c2 không đổi khi đổi chỗ hai khối hoặc cùng XOR cả hai với một giá trị.
+@q is-quiz-08:01
+ref=is-lec-b03:38;is-lec-b03:40
+why=B, D, F dựa trên H nên muốn tìm ngược phải phá H; E dựa trên bài toán logarit rời rạc. D được nhận theo khóa của câu hỏi; lưu ý đầu ra chỉ còn 100 giá trị nên có thể thử để tìm một bản tin cho cùng kết quả.
+A=Lấy căn bậc hai là ra m.
+C=Biết ngay một nửa của m, và tạo được ngay bản tin có đầu ra cho trước.
+@q is-quiz-08:02
+ref=is-lec-b03:39;is-lec-b03:41
+why=Đụng độ của B hay F đều kéo theo đụng độ của H, mà H an toàn.
+A=m và -m cho cùng kết quả.
+C=Hai bản tin giống nhau nửa đầu là đụng độ.
+D=Chỉ có 100 giá trị, thử 101 bản tin chắc chắn có đụng độ.
+E=m và m + (p - 1) cho cùng kết quả.
+@q is-quiz-08:03
+ref=is-lec-b03:37-38;is-lec-b03:17
+why=AES-CBC giữ bí mật nội dung. Hàm băm không có khóa nên không xác thực được gì.
+B=Kẻ tấn công sửa bản mã rồi tự tính lại hàm băm.
+C=Không có khóa trong hàm băm nên không biết ai tạo.
+D=Tính bí mật vẫn được đảm bảo.
+@q is-quiz-08:04
+ref=is-lec-b03:52
+why=H(k || m) với SHA-1 bị tấn công mở rộng kích thước: thêm dữ liệu vào bản mã rồi tính được giá trị băm mới mà không cần k. Chỉ còn tính bí mật.
+B=Có thể nối thêm dữ liệu mà không bị phát hiện.
+C=Kẻ tấn công tạo được bản tin hợp lệ nên không xác thực được người gửi.
+D=B và C không đạt.
+@q is-quiz-08:05
+ref=is-lec-b03:38;is-lec-b03:43
+why=Có 2^50 giá trị băm, xác suất trúng một giá trị cho trước là 2^-50 (nguồn gõ mất dấu mũ).
+A=1/50 nhầm số bit với số giá trị.
+C=2^-25 liên quan mức n/2 của tìm đụng độ, không phải trúng một giá trị cho trước.
+@q is-quiz-08:07
+ref=is-lec-b03:59
+why=Vét cạn cần cỡ 2^160. Tấn công ngày sinh xét 2^80 bản tin mỗi lần, kỳ vọng 2 lần, tức 2^81. Giảm 2^160 / 2^81 = 2^79 lần (nguồn gõ mất dấu mũ).
+B=Số lần lặp kỳ vọng là 2, không phải mức giảm.
+C=80 là số mũ, không phải số lần.
+D=2^80 quên nhân với 2 lần thử kỳ vọng.
+E=2^40 không khớp với đầu ra 160 bit của SHA-1.
+@q is-quiz-08:08
+ref=is-lec-b02:41-42;is-lec-b02:45
+why=IV tính từ m và khóa cố định nên cùng bản tin luôn cho cùng bản mã. Mã hóa xác định thì không an toàn trước CPA.
+B=Biết vài cặp rõ/mật không giúp giải bản mã của bản tin khác, vì IV mỗi bản tin khác nhau.
+C=Không có MAC trên bản mã nên không chống được CCA.
+D=Sơ đồ không chống được CPA.
+@q is-quiz-08:09
+ref=is-lec-b03:70-71
+why=Chỉ người gửi có khóa riêng của mình nên chữ ký chứng minh được nguồn gốc.
+A=Ai cũng có khóa công khai của người gửi, khóa này dùng để kiểm tra chữ ký.
+B=Khóa công khai của người nhận dùng để mã hóa gửi cho người nhận.
+D=Người gửi không có khóa riêng của người nhận.
+@q is-quiz-08:10
+ref=is-lec-b03:74;is-lec-b03:17
+why=Chỉ một người có khóa ký nên không thể phủ nhận; với MAC hai bên có chung khóa.
+B=Cả hai đều không tự chống phát lại.
+C=MAC cũng cung cấp toàn vẹn.
+D=MAC cũng cung cấp xác thực.

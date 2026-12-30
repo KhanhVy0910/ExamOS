@@ -1,0 +1,86 @@
+[
+ {
+  "id": "lesson-ce-ch01",
+  "chapter": 1,
+  "title": "Giới thiệu kỹ thuật truyền thông",
+  "file": "theory/ch01.md",
+  "source": "ce-lec"
+ },
+ {
+  "id": "lesson-ce-ch02",
+  "chapter": 2,
+  "title": "Tín hiệu",
+  "file": "theory/ch02.md",
+  "source": "ce-lec"
+ },
+ {
+  "id": "lesson-ce-ch03",
+  "chapter": 3,
+  "title": "Các hệ thống truyền thông kỹ thuật số",
+  "file": "theory/ch03.md",
+  "source": "ce-lec"
+ },
+ {
+  "id": "lesson-ce-ch04",
+  "chapter": 4,
+  "title": "Không gian tín hiệu",
+  "file": "theory/ch04.md",
+  "source": "ce-lec"
+ },
+ {
+  "id": "lesson-ce-ch05",
+  "chapter": 5,
+  "title": "Quyết định tín hiệu",
+  "file": "theory/ch05.md",
+  "source": "ce-lec"
+ },
+ {
+  "id": "lesson-ce-ch06",
+  "chapter": 6,
+  "title": "Kiến trúc bộ thu",
+  "file": "theory/ch06.md",
+  "source": "ce-lec"
+ },
+ {
+  "id": "lesson-ce-ch07",
+  "chapter": 7,
+  "title": "Hiệu năng của hệ thống truyền thông",
+  "file": "theory/ch07.md",
+  "source": "ce-lec"
+ },
+ {
+  "id": "lesson-ce-ch08",
+  "chapter": 8,
+  "title": "Mật độ phổ công suất của tín hiệu",
+  "file": "theory/ch08.md",
+  "source": "ce-lec"
+ },
+ {
+  "id": "lesson-ce-ch09",
+  "chapter": 9,
+  "title": "Nhiễu liên ký hiệu",
+  "file": "theory/ch09.md",
+  "source": "ce-lec"
+ },
+ {
+  "id": "lesson-ce-ch10",
+  "chapter": 10,
+  "title": "Điều chế biên độ xung",
+  "file": "theory/ch10.md",
+  "source": "ce-lec"
+ },
+ {
+  "id": "lesson-ce-ch11",
+  "chapter": 11,
+  "title": "Điều chế khóa dịch pha",
+  "file": "theory/ch11.md",
+  "source": "ce-lec"
+ },
+ {
+  "id": "lesson-ce-ch12",
+  "chapter": 12,
+  "title": "Thực hành mô phỏng",
+  "file": "theory/ch12.md",
+  "source": "ce-lec"
+ }
+]

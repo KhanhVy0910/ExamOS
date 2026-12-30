@@ -1,0 +1,767 @@
+@q ce-exam-chua-de:c0c15d
+ref=ce-lec:16-17
+why=Chuỗi đầy đủ gồm bộ chuyển đổi đầu vào (bản tin → tín hiệu điện), bộ phát, kênh truyền, bộ thu, bộ chuyển đổi đầu ra. Bài giảng nêu ba khối chính là phát, kênh, thu; hai bộ chuyển đổi là phần mở rộng ở hai đầu.
+A=Thiếu bộ phát, và nguồn tin nằm ngoài hệ thống.
+B=Bản tin là thứ được truyền, không phải khối của hệ thống; thiếu các bộ chuyển đổi.
+D=Đúng ba khối cốt lõi nhưng thiếu hai bộ chuyển đổi nên chưa "hoàn chỉnh".
+@q ce-exam-chua-de:439329
+ref=ce-lec:14-15;ce-lec:148
+why=Theo người chữa: biểu diễn hai miền cho biết phổ của tín hiệu, từ đó xác định băng thông và thiết kế hệ thống phù hợp.
+A=Thông lượng của kênh phụ thuộc băng thông và SNR, không suy ra được chỉ từ dạng tín hiệu.
+B=Nói quá: "đầy đủ" mọi tính chất, ví dụ tính ngẫu nhiên phải mô tả bằng xác suất.
+C=Biểu diễn này là của tín hiệu, không phải của nguồn tin hay kênh truyền.
+@q ce-exam-chua-de:ff02cb
+ref=ce-lec:190
+why=Định nghĩa 10.1: băng thông của tín hiệu là vùng tần số chứa phần quan trọng nhất của mật độ phổ công suất.
+A=Đó là phổ tần được cấp phép, thuộc quản lý tần số.
+B=Đó là tốc độ dữ liệu, đơn vị bit/s chứ không phải Hz.
+D=Đó là dung lượng kênh.
+@q ce-exam-chua-de:x-2psk
+ref=ce-lec:62;ce-lec:226
+why=2-PSK dùng hai sóng cosine cùng tần số, cùng biên độ, pha lệch nhau $\pi$.
+B=Gần đúng nhưng thiếu ý chính: pha của tín hiệu cosine (sóng mang).
+C=Thay đổi tần số là FSK.
+D=Đã có A đúng.
+@q ce-exam-chua-de:x-white
+ref=ce-lec:72
+why="Trắng" nghĩa là mật độ phổ công suất hằng số $N_0/2$ ở mọi tần số.
+A=Đã có C đúng.
+B=Phổ của nhiễu trắng không khác nhau ở vùng tần số thấp.
+D=Phổ của nhiễu trắng không khác nhau ở vùng tần số cao.
+@q ce-exam-chua-de:441358
+ref=ce-lec:74-77
+why=Gram–Schmidt vừa trực giao hoá vừa chuẩn hoá năng lượng về 1 nên cho cơ sở trực chuẩn.
+A=Trực giao mới là một nửa; thuật toán còn chuẩn hoá.
+C=Biểu diễn tổ hợp tuyến tính là việc làm sau khi đã có cơ sở.
+D=Đã có B đúng.
+@q ce-exam-chua-de:8eb338
+ref=ce-lec:108-109
+why=Lọc với $h(t)=b_j(T-t)$ rồi lấy mẫu tại $t=T$ cho đúng hình chiếu $\rho_j$ của tín hiệu nhận lên $b_j$.
+A=Biểu diễn véc-tơ là kết quả ghép các hình chiếu lại, không phải phép tính của từng bộ lọc.
+C=Vùng Voronoi do khối quyết định dùng, không do bộ lọc tính.
+D=Chống ISI là nhiệm vụ của thiết kế xung theo tiêu chuẩn Nyquist.
+@q ce-exam-chua-de:x-bpsk
+ref=ce-lec:227
+why=BPSK có m = 2 ký hiệu nên $k=\log_22=1$ bit/ký hiệu.
+B=4 bit/ký hiệu cần m = 16.
+C=2 bit/ký hiệu là 4-PSK (QPSK).
+D=Đã có A đúng.
+@q ce-exam-chua-de:x-isi
+ref=ce-lec:170
+why=ISI là intersymbol interference: nhiễu liên ký hiệu.
+A="Signaling" là báo hiệu, không phải ký hiệu.
+C="Signal" không đúng: nhiễu xảy ra giữa các ký hiệu.
+D=Đã có B đúng.
+@q ce-exam-chua-de:de6a9f
+ref=ce-lec:217
+why=Điều chế tuyến tính dịch phổ lên tần số sóng mang (A đúng), khiến phổ nằm quanh $+f_0$ và $-f_0$ (B đúng), nên chọn "A và B". Chữ A, B ở đây là nhãn phát biểu trong đề gốc.
+B=Phát biểu này đúng nhưng chưa đủ, vì phát biểu còn lại cũng đúng.
+C=Phát biểu này đúng nhưng chưa đủ, vì phát biểu còn lại cũng đúng.
+D=Đã có đáp án đúng.
+@q ce-exam-chua-de:dde562
+ref=ce-lec:50-52;ce-lec:125
+why=Hệ thống tốt cần cả ba: tốc độ cao, tin cậy (BER thấp) và công suất truyền thấp.
+B=Đúng nhưng chỉ là một trong ba điều kiện.
+C=Đúng nhưng chỉ là một trong ba điều kiện.
+D=Đúng nhưng chỉ là một trong ba điều kiện.
+@q ce-exam-chua-de:x-noise
+ref=ce-lec:72
+why=Bài giảng nêu nhiễu trắng, cộng, tuân theo phân phối Gauss và có tính ergodic.
+B=Thiếu tính ergodic.
+C=Nhiễu nhiệt là tự nhiên, không phải nhân tạo.
+D=Thiếu Gauss và ergodic.
+@q ce-exam-chua-de:a30a8f
+ref=ce-lec:37-40
+why=Tín hiệu lặp lại như sóng sin là ví dụ điển hình của tín hiệu công suất.
+A=Không cần hội tụ về một giá trị: sóng sin dao động mãi vẫn là tín hiệu công suất.
+C=Một tín hiệu không thể vừa là tín hiệu năng lượng vừa là tín hiệu công suất.
+D=Biên độ không cần phân kỳ; điều cần là công suất trung bình hữu hạn khác 0.
+@q ce-exam-chua-de:x-conv
+ref=ce-lec:180
+why=Tích chập theo thời gian tương ứng phép nhân phổ: $x=p\otimes q\Rightarrow X(f)=P(f)Q(f)$.
+A=Không có "miền phẳng" trong phép biến đổi này.
+C=Miền không gian không liên quan tới biến đổi Fourier theo thời gian.
+D=Tích chập đang thực hiện trong miền thời gian, nên phép nhân nằm ở miền tần số.
+@q ce-exam-chua-de:496b27
+ref=ce-lec:177
+why=Bộ lọc thông thấp giữ các tần số dưới tần số cắt và chặn phần cao hơn.
+B=Đó là bộ lọc thông cao.
+C=Đó là bộ lọc thông tất, không chọn tần số.
+D=Đó là bộ lọc thông cao.
+@q ce-exam-chua-de:a9670d
+ref=ce-lec:181
+why=Bộ lọc RRC có đáp ứng xung là hàm root raised cosine, theo đúng tên gọi.
+A=Hàm chữ nhật là đáp ứng tần số của bộ lọc thông thấp lý tưởng.
+B=Đáp ứng xung RRC không phải hàm sin đơn thuần.
+D=Raised cosine là kết quả khi ghép hai bộ lọc RRC phát và thu.
+@q ce-exam-chua-de:3d3464
+ref=ce-lec:181-182
+why=Dùng RRC ở cả hai phía cho đáp ứng tổng thể raised cosine, thoả Nyquist nên triệt ISI tại thời điểm lấy mẫu.
+B=RRC là bộ lọc thông thấp, không khuếch đại thành phần tần số thấp.
+C=Nhiễu nằm trong dải thông vẫn đi qua nên không thể giảm "tất cả".
+D=Đã có A đúng.
+@q ce-exam-chua-de:aa54ce
+ref=ce-lec:178;ce-lec:181-182
+why=Theo người chữa và phần kết luận chương 9, raised cosine và root raised cosine là hai lựa chọn hiện thực hoá điều kiện Nyquist. Chặt chẽ hơn: RRC chỉ thoả khi dùng thành cặp phát–thu.
+B=Raised cosine thoả tiêu chuẩn, nhưng đề coi RRC cũng đúng nên chọn cả hai.
+C=RRC được tính là đúng khi dùng cả hai phía, nhưng chưa đủ vì còn raised cosine.
+D=Không có "bộ lọc cosine" trong bài giảng như một bộ lọc thoả Nyquist.
+@q ce-exam-chua-de:99fd74
+ref=ce-lec:126
+why=Symbol rate $R=1/T$ là tốc độ truyền ký hiệu, tức số ký hiệu mỗi giây.
+A=Tốc độ ký hiệu nói về phía truyền, không phải tỉ lệ nhận.
+C=Băng thông liên quan tới R nhưng là đại lượng khác, đơn vị Hz.
+D=ISI là mức nhiễu giữa các ký hiệu, không đo bằng symbol rate.
+@q ce-exam-chua-de:2c8747
+ref=ce-lec:33
+why=Chồng phổ xảy ra khi $f_s<2f_{\max}$, tức tốc độ lấy mẫu nhỏ hơn hai lần băng thông.
+B=Chính định lý Nyquist–Shannon cho điều kiện này.
+C=Đây là điều kiện để KHÔNG bị aliasing.
+D="Thưa" là cách nói định tính, không nêu được ngưỡng hai lần băng thông.
+@q ce-exam-chua-de:x-snr
+ref=ce-lec:19
+why=SNR = signal to noise ratio, tỉ số tín hiệu trên nhiễu.
+A=S là signal chứ không phải serial; N là noise chứ không phải notch.
+C=S là signal chứ không phải serial.
+D=N là noise (nhiễu) chứ không phải notch.
+@q ce-exam-chua-de:x-mf-shape
+ref=ce-lec:108-110
+why=$h(t)=s(T-t)$: lật $s(t)$ rồi dịch T. Vì s tăng từ 0 đến 1 nên h giảm từ 1 (tại 0) về 0 (tại T).
+A=Dạng tăng rồi giảm không phải bản lật của xung răng cưa.
+B=Đây là chính $s(t)$, chưa lật.
+D=Chỉ dịch sang trái chứ chưa lật, lại nằm ở thời gian âm nên không nhân quả.
+@q ce-exam-chua-de:d4d4f6
+ref=ce-lec:108-110
+why=Cả ba phát biểu đều đúng: bộ lọc tương đương phép tương quan, được thiết kế khớp với tín hiệu vào, và $h(t)=s(T-t)$ phụ thuộc hình dạng tín hiệu.
+A=Đúng nhưng chưa đủ, B và C cũng đúng.
+B=Đúng nhưng chưa đủ, A và C cũng đúng.
+C=Đúng nhưng chưa đủ, A và B cũng đúng.
+@q ce-exam-chua-de:3b6d0f
+ref=none|công thức $SNR_{max}=2E/N_0$ lấy từ lời giải trong nguồn; bài giảng chỉ nêu bộ lọc phối hợp cực đại SNR (tr. 195)
+why=$E=A^2(1+2)=3A^2$, $SNR_{\max}=\frac E{N_0/2}=\frac{6A^2}{N_0}$.
+B=$2A^2/N_0$ ứng với E = A², tức chỉ tính đoạn [0,1].
+C=$4A^2/N_0$ ứng với E = 2A², tức chỉ tính đoạn [2,4].
+D=$A^2/N_0$ vừa thiếu năng lượng vừa thiếu hệ số 2.
+@q ce-exam-chua-de:a48bea
+ref=ce-lec:108-110;ce-lec:180
+why=$S(\omega)=\frac2{1+\omega^2}$ và bộ lọc thích nghi có $|H|=|S|$ nên $|Y|=|S|^2=\frac4{(1+\omega^2)^2}$. Người chữa trong nguồn khoanh A.
+A=Đây mới là phổ của tín hiệu vào, chưa nhân với bộ lọc.
+B=Quên bình phương hệ số 2 ở tử.
+D=Thiếu hệ số 2 và chưa nhân với bộ lọc.
+@q ce-exam-chua-de:x-rx-process
+ref=ce-lec:105-107
+why=Ba bước của bộ thu: chiếu lên cơ sở trực chuẩn, chọn tín hiệu gần nhất, ánh xạ ngược ra bit.
+A=Thiếu bước chiếu để có véc-tơ; Voronoi và ML là cùng một bước quyết định.
+C=Đã có B đúng.
+D=ML chỉ là bước quyết định, thiếu bước chiếu và ánh xạ ngược.
+@q ce-exam-chua-de:x-digital-adv
+ref=ce-lec:14;ce-lec:34
+why=Bài giảng nêu tín hiệu số chống chịu nhiễu tốt và dễ xử lý bằng máy tính, nên áp dụng được các kỹ thuật xử lý tín hiệu tiên tiến.
+B=Hệ thống số thường phức tạp hơn.
+C=Lượng tử hoá gây mất mát nên không nâng độ trung thực so với bản tin gốc.
+D=Bảo mật là lợi ích có thể thêm vào, không phải ưu điểm tổng quát nhất trong các phương án.
+@q ce-exam-chua-de:x-ortho-basis
+ref=ce-lec:73-74
+why=Cơ sở trực chuẩn: trực giao từng đôi, năng lượng đơn vị, số phần tử nhỏ nhất đủ biểu diễn mọi tín hiệu trong chùm.
+A="Năng lượng hữu hạn" chưa đủ, phải bằng 1.
+B=Đã có D đúng.
+C=Thiếu điều kiện năng lượng đơn vị và số phần tử nhỏ nhất.
+@q ce-exam-chua-de:x-digital-dis
+ref=none|theo người chữa trong nguồn; bài giảng không có mục riêng về nhược điểm này
+why=Truyền số thường cần nhiều băng thông hơn (mỗi mẫu thành nhiều bit) và cần thêm số hoá, mã hoá, đồng bộ nên phức tạp hơn.
+A=Chi phí thấp là ưu điểm, không phải nhược điểm.
+B=Đúng nhưng thiếu ý băng thông.
+D=Đúng nhưng thiếu ý phức tạp.
+@q ce-exam-chua-de:x-eye
+ref=ce-lec:196
+why=Biểu đồ mắt cho thấy thời điểm mắt mở rộng nhất, đó là thời điểm lấy mẫu tối ưu ở đầu ra bộ lọc phối hợp.
+A=Đã có B đúng.
+C=Tần suất lấy mẫu do tốc độ ký hiệu R quyết định, không đọc từ biểu đồ mắt.
+D=Biểu đồ mắt quan sát ở phía thu, không quyết định lúc truyền.
+@q ce-exam-chua-de:x-mpsk
+ref=ce-lec:62;ce-lec:252-254
+why=M-PSK dùng m giá trị pha khác nhau của tín hiệu cosine để biểu diễn dữ liệu.
+B=Gần đúng nhưng thiếu ý pha của tín hiệu cosine (sóng mang).
+C=Đã có A đúng.
+D=Thay đổi tần số là FSK.
+@q ce-exam-chua-de:x-why-isi
+ref=ce-lec:166
+why=Giới hạn phổ cho vừa kênh truyền làm xung bị trải ra theo thời gian và chồng lên các ký hiệu bên cạnh.
+B=Tần số cao tự nó không gây ISI.
+C=Biên độ lớn chỉ làm tín hiệu mạnh hơn, không làm xung kéo dài.
+D=Truyền nhanh làm ISI nặng thêm khi băng thông bị giới hạn, nhưng nguyên nhân gốc là việc lọc/giới hạn băng tần.
+@q ce-exam-chua-de:x-tcpip
+ref=none|bài giảng Kỹ thuật truyền thông không trình bày mô hình TCP/IP
+why=Điều chế, dạng sóng, bộ thu là việc truyền bit qua môi trường vật lý, thuộc tầng Vật lý.
+B=Tầng Liên kết dữ liệu lo đóng khung và điều khiển truy nhập, dựa trên dịch vụ của tầng Vật lý.
+C=Đã có A đúng.
+D=Tầng Mạng và Giao vận làm việc với gói tin, không với tín hiệu.
+@q ce-exam-chua-de:x-why-basis
+ref=ce-lec:78;ce-lec:125
+why=Cơ sở trực chuẩn biến mỗi tín hiệu thành một điểm trong $\mathbb R^d$, việc tìm bit đã phát trở thành tìm véc-tơ tương ứng.
+B=Mục đích là tránh phải so sánh trực tiếp dạng sóng.
+C=Nói chung chung, không nêu cơ chế.
+D=Cơ sở phục vụ biểu diễn và quyết định, không tự làm truyền bit hiệu quả hơn.
+@q ce-exam-chua-de:x-4ask
+ref=ce-lec:61-62
+why=4-ASK dùng 4 mức biên độ của sóng mang cosine (hoặc sin).
+A=Thiếu sóng mang: 4 mức biên độ không sóng mang là 4-PAM.
+C=4 mức tần số là 4-FSK.
+D="Mức giá trị" không nói rõ đại lượng nào thay đổi.
+@q ce-exam-chua-de:x-digitize
+ref=ce-lec:14-15
+why=Chuyển tín hiệu tương tự sang dạng số được gọi là số hoá (digitization).
+A=Rời rạc hoá mới chỉ là lấy mẫu theo thời gian.
+B=Lượng tử hoá chỉ là một bước của số hoá, chưa thành chuỗi bit.
+D=Điều chế là đưa dữ liệu lên dạng sóng để truyền.
+@q ce-exam-chua-de:x-diff
+ref=ce-lec:52;ce-lec:72
+why=Theo người chữa: trong mô hình kênh của môn học $r(t)=s(t)+n(t)$, tạp âm là thứ làm r khác s.
+A=Nhiễu nhân tạo không có trong mô hình AWGN.
+C=Chỉ nói nhiễu tự nhiên nói chung, không gọi tên tạp âm.
+D=Trong thực tế D cũng hợp lý và rộng hơn B; người chữa chọn B vì mô hình môn học chỉ xét tạp âm. Câu này có thể gây tranh cãi.
+@q ce-exam-chua-de:x-fsk
+ref=ce-lec:63
+why=FSK (frequency shift keying) dùng hai tần số cho hai giá trị nhị phân.
+A=PSK thay đổi pha.
+B=ASK thay đổi biên độ.
+D=Đã có C đúng.
+@q ce-exam-chua-de:x-env
+ref=ce-lec:14
+why=Tín hiệu số chống chịu nhiễu tốt nên ít bị ảnh hưởng khi môi trường thay đổi.
+A=Vẫn có ảnh hưởng: nhiễu đủ lớn vẫn gây lỗi bit.
+C=Đã có B đúng.
+D=Mẫn cảm là đặc điểm của truyền thông tương tự.
+@q ce-exam-chua-de:x-power-sig
+ref=ce-lec:37
+why=Tín hiệu công suất có năng lượng vô hạn, công suất trung bình hữu hạn.
+A=Năng lượng hữu hạn là tín hiệu năng lượng; tuần hoàn cũng không bắt buộc.
+B=Tồn tại trong khoảng hữu hạn thì năng lượng hữu hạn, không phải tín hiệu công suất.
+C=Đã có D đúng.
+@q ce-exam-chua-de:x-ser-ber
+ref=ce-lec:135;ce-lec:126
+why=Tốc độ ký hiệu bằng tốc độ bit khi mỗi ký hiệu mang 1 bit; sai ký hiệu thì sai bit nên SER = BER.
+A=Đã có C đúng.
+B=Ký hiệu dài gấp nhiều lần bit nghĩa là mang nhiều bit, khi đó SER và BER thường khác nhau.
+D=Bit không thể dài hơn ký hiệu trong các sơ đồ này.
+@q ce-exam-chua-de:x-digital-msg
+ref=ce-lec:14;ce-lec:34
+why=Theo người chữa: file nhạc đã lưu dạng số (chuỗi bit).
+B=Người chữa hiểu là bản ghi trên băng từ, dạng tương tự.
+C=Nhiệt độ đo được biến thiên liên tục, là đại lượng tương tự.
+D=Bản ghi âm thanh theo nghĩa băng/đĩa truyền thống là tương tự.
+@q ce-exam-chua-de:x-temp
+ref=ce-lec:72
+why=Bài giảng nêu $N_0=kT$: nhiệt độ càng thấp thì nhiễu càng nhỏ, SNR càng cao. Người chữa trong nguồn khoanh A nên cần hỏi lại giảng viên.
+A=Trái với $N_0=kT$: nhiễu nhiệt tăng theo nhiệt độ nên có ảnh hưởng.
+C=Nhiệt độ cao làm nhiễu tăng.
+D=Đã có B phù hợp.
+@q ce-exam-chua-de:x-awgn
+ref=ce-lec:72
+why=AWGN = Additive White Gaussian Noise (nhiễu trắng cộng tính theo phân phối Gauss).
+A=Phải là "Additive" và "Gaussian".
+B="Gauss" phải là "Gaussian".
+D="Additional" (thêm) khác nghĩa với "Additive" (có tính cộng).
+@q ce-exam-chua-de:x-bitrate
+ref=ce-lec:51
+why=Số bit truyền trong một giây là tốc độ bit $R_b$, tức tốc độ truyền dữ liệu.
+A=Mã hoá là biến đổi dữ liệu, không phải số bit truyền mỗi giây.
+B=Tốc độ điều chế đếm số ký hiệu mỗi giây.
+D=Đã có C đúng.
+@q ce-exam-chua-de:x-ergodic
+ref=ce-lec:70-71
+why=Theo người chữa: ergodic là trung bình theo thời gian bằng trung bình thống kê, tức hai loại thuộc tính như nhau.
+A=Chiều thực tế là suy thống kê từ thời gian, nhưng câu chữ ở đây lộn xộn và chỉ nêu một chiều.
+B=Ngược với cách dùng: ta suy đặc trưng thống kê từ một mẫu theo thời gian.
+D=A và B không diễn đạt đúng định nghĩa nên không thể "tất cả đều đúng".
+@q ce-exam-chua-de:x-cycle
+ref=ce-lec:51
+why=$f=mR$ nên một chu kỳ dài $1/(mR)$ giây, số bit truyền được là $R\cdot\frac1{mR}=\frac1m$.
+A=Thừa R: kết quả còn đơn vị bit/s.
+B=$1/(mR)$ là độ dài chu kỳ tính bằng giây.
+C=$mR$ là chính tần số tín hiệu.
+@q ce-exam-chua-de:gk2-01
+ref=ce-lec:176-177
+why=Phổ chữ nhật rộng $1/T$ khi lặp lại ghép khít nhau thành hằng số, đúng tiêu chuẩn Nyquist miền tần số.
+B=Không có khoảng trống hay chồng lấn khi $f_{\max}=1/2T$ nên tiêu chuẩn thoả mãn.
+@q ce-exam-chua-de:gk2-02
+ref=ce-lec:175-178
+why=Khi $f_{\max}>1/2T$ (ở đây lớn hơn 1/T), các bản sao phổ chồng nhau và vẫn chọn được x(t) sao cho tổng phẳng, nên loại được ISI.
+A=Chỉ chắc chắn bị ISI khi $f_{\max}<1/2T$, vì có khoảng trống phổ.
+C=B đúng.
+D=A và B trái ngược nhau.
+@q ce-exam-chua-de:gk2-03
+ref=ce-lec:178
+why=Hàm raised cosine thoả Nyquist miền thời gian với mọi $0\le\alpha\le1$, kể cả 0.01.
+A=Đã đủ dữ kiện: chỉ cần $\alpha$ nằm trong [0,1].
+B=$\alpha$ nhỏ chỉ làm phổ gần chữ nhật hơn, vẫn thoả tiêu chuẩn.
+@q ce-exam-chua-de:gk2-04
+ref=ce-lec:194
+why=Bộ lọc RRC làm hiệu quả sử dụng phổ giảm $(1+\alpha)$ lần, nên $\alpha$ lớn thì giảm nhiều.
+B=$\alpha$ tăng thì băng thông tăng, hiệu suất không thể giữ nguyên.
+@q ce-exam-chua-de:gk2-05
+ref=ce-lec:208;ce-lec:217;ce-lec:63
+why=PSK, QAM, FSK đều dùng sóng mang $f_0\ne0$ nên là điều chế dải qua.
+A=M-PAM là băng cơ sở.
+B=2-PAM là băng cơ sở.
+D=Đã có C đúng.
+@q ce-exam-chua-de:gk2-06
+ref=ce-lec:217;ce-lec:165
+why=Nhân với sóng mang dịch phổ tới quanh $f_0\ne0$.
+B=Phổ dịch tới $\pm f_0$, không phải mọi bội $nf_0$.
+C=Quanh tần số 0 là băng cơ sở.
+D=Đã có A đúng.
+@q ce-exam-chua-de:gk2-07
+ref=ce-lec:188-189
+why=2-PAM có 2 dạng sóng nên $k=\log_22=1$ bit.
+B=2 bit cần 4 dạng sóng (4-PAM).
+C=3 bit cần 8 dạng sóng (8-PAM).
+D=4 bit cần 16 dạng sóng (16-PAM).
+@q ce-exam-chua-de:gk2-12
+ref=ce-lec:143-144
+why=2-PAM là đối cực: $\frac12\mathrm{erfc}\sqrt{E_b/N_0}$. 2-FSK là trực giao: $\frac12\mathrm{erfc}\sqrt{E_b/2N_0}$. Đối cực lợi 3 dB nên lỗi nhỏ hơn.
+A=Hai công thức khác nhau hệ số 2 trong căn.
+B=Ngược lại: 2-FSK mới có lỗi lớn hơn.
+D=Hai công thức BER đều đã biết nên so sánh được ở cùng $E_b/N_0$.
+@q ce-exam-chua-de:gk2-16
+ref=ce-lec:226;ce-lec:248
+why=PSK gắn các bit với pha của sóng mang.
+A=Tần số là FSK.
+C=Biên độ là ASK.
+D=Cả pha và biên độ là QAM.
+@q ce-exam-chua-de:gk2-20
+ref=ce-lec:51;ce-lec:211
+why=Theo người chữa: tốc độ bit $R_b$ do nguồn dữ liệu quyết định; thêm số mức chỉ làm tốc độ ký hiệu $R=R_b/k$ giảm. Đề ghi "số lượng sóng mang", nhiều khả năng là số dạng sóng (số mức).
+A=Nếu giữ nguyên tốc độ ký hiệu/băng thông thì tốc độ bit có tăng, nhưng đề không giả thiết điều đó.
+B=Không có lý do làm tốc độ bit giảm.
+D=Theo cách hiểu $R_b$ cố định thì kết luận được.
+@q ce-exam-chua-de:gk2-21
+ref=ce-lec:235;ce-lec:198
+why=2-ASK trong bài giảng là đối cực ($\pm A\cos$), giống 2-PAM và 2-PSK, cùng BER $\frac12\mathrm{erfc}\sqrt{E_b/N_0}$.
+B=Nhân sóng mang chỉ dịch phổ, không đổi khoảng cách giữa hai điểm khi cùng $E_b$.
+C=Cùng lý do với B: hai chòm sao đều là $\pm\alpha$.
+D=Hai công thức BER đã biết nên so sánh được.
+@q ce-exam-chua-de:gk2-22
+ref=ce-lec:217
+why=Phổ của tín hiệu có sóng mang nằm đối xứng quanh $+f_0$ và $-f_0$.
+A=Quanh 0 Hz là phổ của PAM.
+B=Thiếu nửa phổ quanh $-f_0$ (tín hiệu thực có phổ đối xứng).
+D=Đã có C đúng.
+@q ce-exam-chua-de:gk2-23
+ref=ce-lec:218
+why=128-ASK có k = 7, $B=R=R_b/7$. Đề không cho $R_b$ nên không tính được số Hz.
+A=1 Hz chỉ đúng nếu $R_b=7$ bit/s.
+B=2 Hz chỉ đúng nếu $R_b=14$ bit/s.
+C=7 là số bit mỗi ký hiệu, không phải băng thông.
+@q ce-exam-chua-de:gk2-25
+ref=ce-lec:109;ce-lec:112-113
+why=Đầu ra bộ lọc phối hợp đạt giá trị hình chiếu tại $t=(n+1)T$, tức cuối mỗi chu kỳ.
+A=Đầu chu kỳ bộ lọc chưa tích luỹ tín hiệu của ký hiệu này.
+B=Giữa chu kỳ mới tích luỹ một phần năng lượng.
+D=Lấy mẫu lệch thời điểm làm giảm SNR và sinh ISI.
+@q ce-exam-chua-de:gk2-27
+ref=ce-lec:250
+why=4-PSK gồm hai nhánh 2-PSK độc lập trên I và Q, mỗi bit có cùng $E_b$ nên BER như nhau (với nhãn Gray).
+A=2-PSK không tốt hơn về BER theo $E_b/N_0$; nó chỉ có SER thấp hơn.
+C=2-PSK cũng không kém hơn.
+D=Bài giảng đã chứng minh hai BER bằng nhau.
+@q ce-exam-ck20211:01
+ref=ce-lec:34;ce-lec:51
+why=Tín hiệu số rời rạc cả thời gian lẫn biên độ, chỉ hình (4) thoả cả hai.
+A=(2) còn liên tục theo thời gian, (3) còn liên tục theo biên độ.
+B=(4) đúng nhưng (2) vẫn liên tục theo thời gian.
+C=(2) chỉ mới rời rạc biên độ.
+@q ce-exam-ck20211:20
+ref=ce-lec:52
+why=BER = bit error rate, tỉ lệ lỗi bit.
+A="Relay" không đúng.
+B=E là error, không phải evaluation.
+D=E là error, không phải efficient.
+@q ce-exam-ck20231:902042
+ref=ce-lec:217-218
+why=Nhân sóng mang dịch phổ tới $\pm f_0$, cả hai dải biên đều chiếm chỗ nên băng thông gấp đôi băng cơ sở.
+A=Ngược: băng thông tăng gấp đôi chứ không giảm một nửa.
+B=Chỉ bằng nếu bỏ một dải biên, không phải ASK thông thường.
+D=Đã có C đúng.
+@q ce-exam-ck20231:3d020f
+ref=ce-lec:72-73
+why="Gauss" nói về phân phối của biên độ: phân phối chuẩn.
+A=Nhiễu xanh là tên gọi theo dạng phổ, không liên quan phân phối.
+C="Trắng" nói về phổ phẳng. AWGN có cả hai tính chất nhưng nhiễu Gauss không nhất thiết trắng.
+D=Nhiễu đỏ cũng là tên theo dạng phổ.
+@q ce-exam-ck20231:fe0658
+ref=ce-lec:33
+why=Tần số lớn nhất là 2500 Hz, $f_s=5000$ Hz, $T_s=1/5000=0.2$ ms.
+B=0.4 ms ứng với $f_s=2500$ Hz, quên nhân đôi.
+C=0.3 ms xấp xỉ $1/3000$, chỉ tính cho thành phần 1500 Hz.
+D=0.1 ms ứng với 10 kHz, dư gấp đôi mức cần.
+@q ce-exam-ck20231:896ae3
+ref=ce-lec:51
+why=Data signaling rate (tốc độ báo hiệu dữ liệu) là số bit dữ liệu truyền mỗi giây.
+B=Tốc độ điều chế đếm ký hiệu mỗi giây (baud).
+C=Mã hoá là phép biến đổi, không phải tốc độ.
+D=Đã có A đúng.
+@q ce-exam-ck20231:e66750
+ref=ce-lec:165;ce-lec:217
+why=Đưa tín hiệu lên tần số cao để truyền được đi xa là mục đích chung nhất. Độ tin cậy thấp: A và C cũng là mục đích của điều chế, có thể đề gốc hỏi "KHÔNG dùng để" (khi đó chọn D).
+A=Đây cũng là một lợi ích (tách các kênh theo tần số), nhưng không bao quát bằng B.
+C=Đây cũng là một lợi ích (tần số cao cho ăng-ten ngắn), và là cách để đạt B.
+D=Sai: điều chế thông dải làm băng thông tăng gấp đôi so với băng cơ sở.
+@q ce-exam-ck20231:a6a5bb
+ref=ce-lec:109-112;ce-lec:116-117
+why=Bộ thu phối hợp chỉ cần 2 bộ lọc (bằng số chiều), còn bộ thu tương quan phải nhân và tích phân với từng tín hiệu trong 512 tín hiệu nên phức tạp hơn.
+A=2 véc-tơ cơ sở biểu diễn được vô số tín hiệu bằng các tổ hợp tuyến tính khác nhau.
+B=Số bộ lọc bằng số véc-tơ cơ sở (2), không phải số tín hiệu.
+D=Không cần bộ lọc cho từng tín hiệu, chỉ cần 2.
+@q ce-exam-ck20231:bdb9f2
+ref=ce-lec:33
+why=Định lý Nyquist–Shannon: $f_s\ge2f_m$ thì các bản sao phổ không chồng nhau.
+A=$f_s$ giữa $f_m$ và $2f_m$ vẫn chồng phổ.
+B=Còn thấp hơn mức yêu cầu bốn lần.
+C=Lấy mẫu quá thưa, chắc chắn chồng phổ.
+@q ce-exam-ck20231:d32601
+ref=ce-lec:73-77
+why=Các tín hiệu cơ sở trực giao và không gian tín hiệu là tập mọi tổ hợp tuyến tính của tất cả chúng.
+A=Bỏ bớt một tín hiệu cơ sở thì mất một chiều, không sinh đủ không gian.
+C=Định nghĩa trong môn học yêu cầu cả trực giao lẫn năng lượng đơn vị.
+D=Đã có B đúng.
+@q ce-exam-ck20231:e03ff3
+ref=ce-lec:218;ce-lec:231
+why=Dữ liệu nằm ở biên độ, mà nhiễu cộng tác động thẳng vào biên độ nên ASK dễ lỗi.
+B=Đây là đặc điểm của ASK, không phải lý do trực tiếp khiến ít dùng.
+C=ON/OFF chỉ là một dạng (OOK), và cũng không phải lý do.
+D=Đã có A đúng.
+@q ce-exam-ck20231:f3d4ce
+ref=ce-lec:76
+why=Phương án ghi "Cả A và C" theo nhãn trong đề gốc: đổi thứ tự cho cơ sở khác (nhãn A) và luôn định nghĩa được tích vô hướng để một cơ sở thành trực chuẩn (nhãn C); cả hai đều đúng.
+A=Sai: Gram–Schmidt phụ thuộc véc-tơ khởi tạo nên thứ tự khác cho cơ sở khác.
+B=Phát biểu này đúng nhưng chưa đủ, phát biểu về tích vô hướng cũng đúng.
+C=Phát biểu này đúng nhưng chưa đủ, phát biểu về thứ tự cũng đúng.
+@q ce-exam-ck20231:d22c72
+ref=ce-lec:255-260
+why=Khi m tăng vô hạn, các điểm trên đường tròn sát nhau, vùng quyết định co về 0 nên hầu như luôn chọn sai ký hiệu: SER tiến tới 1.
+B="Giới hạn" không nêu giá trị nào.
+C=Ngược: lỗi tăng theo m khi giữ nguyên năng lượng.
+D=Đã có A đúng.
+@q ce-exam-ck20231:f7ec09
+ref=ce-lec:37
+why=Điều kiện cần để năng lượng hữu hạn là biên độ tiến tới 0 theo thời gian (theo bài giảng).
+A=Tín hiệu năng lượng có thể liên tục, ví dụ $e^{-t^2}$.
+C=Biên độ không giới hạn khi $t\to\infty$ làm năng lượng vô hạn.
+D=Đã có B đúng.
+@q ce-exam-ck20231:e5fec0
+ref=ce-lec:51
+why=Ba cách nói đều chỉ lượng thông tin (bit) truyền trong một đơn vị thời gian.
+A=Đúng nhưng B, C cũng đúng.
+B=Đúng nhưng A, C cũng đúng.
+C=Đúng nhưng A, B cũng đúng.
+@q ce-exam-ck20231:c8062d
+ref=ce-lec:196;ce-lec:220
+why=Time jitter là các xung lệch khỏi vị trí thời gian đúng của chúng.
+A=Đó là trôi/lệch tần số.
+B=Đó là nhiễu biên độ.
+D=A và B sai nên không thể chọn tất cả.
+@q ce-exam-ck20231:45c9d2
+ref=ce-lec:229;ce-lec:255-256
+why=16-PSK mang 4 bit/ký hiệu nên $R=M/4$; với RRC, $B=R(1+\alpha)=\frac M4(1+\alpha)$ kHz.
+A=Không chia cho 4 mà còn nhân 2.
+B=Quên chia cho số bit mỗi ký hiệu; đúng cho 2-PSK.
+C=Rút gọn thành $M(1+\alpha)$, cũng quên chia 4.
+@q ce-exam-ck20231:1cc19
+ref=none|bài giảng không trình bày định lý Parseval
+why=Định lý Parseval: năng lượng tính theo thời gian bằng năng lượng tính theo tần số.
+A=x(t) và X(f) là cặp biến đổi Fourier nên có quan hệ chặt.
+B=Đẳng thức chỉ đúng cho tích phân toàn miền, không đúng từng điểm.
+D=Không có bất đẳng thức từng điểm giữa hai miền khác nhau.
+@q ce-exam-ck20232:x-snr-2pam
+ref=ce-lec:126-127;ce-lec:189-194
+why=$\frac SN=\frac{E_b}{N_0}\cdot\frac{R_b}B=10\cdot2=20\approx13$ dB, vì 2-PAM với bộ lọc lý tưởng có hiệu suất phổ 2 bps/Hz.
+A=26 dB là $20\log_{10}20$: SNR công suất phải dùng $10\log_{10}$.
+B=10 dB mới là $E_b/N_0$, chưa nhân hiệu suất phổ.
+C=14 dB ứng với tỉ số khoảng 25, không khớp 20.
+@q ce-exam-ck20232:8d6652
+ref=ce-lec:250
+why=Theo người chữa. C có đối số $E_b/N_0$ và hệ số 1/2 khớp với BER chuẩn $\frac12\mathrm{erfc}\sqrt{E_b/N_0}$; số mũ 2 nhiều khả năng do in sai. Không phương án nào đúng hoàn toàn.
+A=Đối số $E_b/2N_0$ là của tín hiệu trực giao.
+B=Đối số $2E_b/N_0$ là đối số của hàm Q, không phải erfc.
+D=$\frac14\mathrm{erfc}^2$ chỉ là số hạng hiệu chỉnh nhỏ trong $P_s=\mathrm{erfc}-\frac14\mathrm{erfc}^2$.
+@q ce-exam-ck20232:60f737
+ref=ce-lec:33
+why=Tần số lớn nhất là 2500 Hz (từ $\cos5000\pi t$) nên $f_N=5000$ Hz.
+A=1500 Hz là tần số của thành phần sin.
+B=3000 Hz là hai lần 1500 Hz, bỏ sót thành phần 2500 Hz.
+C=2500 Hz là $f_{\max}$, chưa nhân đôi.
+@q ce-exam-ck20241:9fcc80
+ref=ce-lec:188;ce-lec:208
+why=PAM mang dữ liệu trên biên độ xung ở băng cơ sở, tức $f_0=0$.
+B=Biên độ cố định thì không mang được dữ liệu theo kiểu PAM.
+C=Đổi biên độ với $f_0\ne0$ là ASK.
+D=Biên độ cố định trái với định nghĩa PAM.
+@q ce-exam-ck20241:8f7d5a
+ref=ce-lec:196;ce-lec:213-214
+why=Độ mở dọc phản ánh SNR, độ mở ngang phản ánh sai lệch thời gian, số mức/số mắt cho biết kiểu điều chế, nên tất cả đều đúng.
+A=Đúng nhưng chưa đủ.
+B=Đúng nhưng chưa đủ.
+D=Đúng nhưng chưa đủ.
+@q ce-exam-ck20241:x-spectral-unit
+ref=ce-lec:126-127
+why=$\eta=R_b/B$ có đơn vị bit/s/Hz.
+A=Bài giảng ghi rõ đơn vị bit/s/Hz.
+C=Chia cho ký hiệu là số bit mỗi ký hiệu, không phải hiệu suất phổ.
+D=Chia cho công suất là hiệu suất năng lượng.
+@q ce-exam-ck20241:c8ae9b
+ref=ce-lec:93-97
+why=ML chỉ tối ưu khi các tín hiệu đồng xác suất. Nếu biết xác suất tiên nghiệm không đều, MAP cho lỗi nhỏ hơn.
+A=ML duyệt toàn bộ tập tín hiệu hữu hạn nên không kẹt ở cực trị cục bộ.
+B=ML áp dụng cho mọi kênh có hàm khả năng; AWGN chỉ làm nó rút gọn thành khoảng cách ngắn nhất.
+C=ML là quy tắc chọn tín hiệu, không phải cách tính xác suất lỗi nhỏ nhất.
+@q ce-exam-ck20241:413836
+ref=ce-lec:126-127
+why=$N=N_0B=2.5\cdot10^{-3}\cdot4000=10$ W. (Số mũ trong ảnh đề mờ; nếu là $10^{-6}$ thì kết quả là 10 mW.)
+B=5 W là do chia thêm cho 2.
+C=10 mW sai đơn vị một nghìn lần so với dữ kiện đọc được.
+D=Vừa chia 2 vừa sai đơn vị.
+@q ce-exam-ck20241:872d18
+ref=ce-lec:112-113;ce-lec:180
+why=Độ trễ của bộ lọc được bù bằng cách dời thời điểm lấy mẫu nên tự nó không gây ISI. Đáp án suy luận, nguồn không có khoá.
+A=Tiêu chuẩn Nyquist phụ thuộc dạng xung, không "luôn" thoả.
+B=Cũng phụ thuộc dạng xung và thời điểm lấy mẫu, không "luôn" thoả.
+C=Trễ thuần tuý không làm xung chồng nhau tại thời điểm lấy mẫu đã bù.
+@q ce-exam-ck20241:16029a
+ref=ce-lec:208;ce-lec:217-218
+why=PAM là điều chế băng cơ sở, không có sóng mang nên $f_0=0$.
+B=Tần số khác 0 thì đã là điều chế thông dải (ASK).
+C=Tần số khác 0 thì đã là điều chế thông dải (ASK).
+D=Tần số khác 0 thì đã là điều chế thông dải (ASK).
+@q ce-exam-ck20241:fc4853
+ref=ce-lec:148;ce-lec:210
+why=Gray là một cách gán nhãn nhị phân sao cho các ký hiệu liền kề chỉ khác 1 bit.
+B=Giải mã chỉ dùng ánh xạ ngược của nhãn đã chọn ở phía phát.
+C=Vị trí ký hiệu trên chòm sao do kiểu điều chế quyết định; Gray chỉ đặt nhãn bit cho chúng.
+D=Khoảng cách Hamming có định nghĩa riêng, không cần mã Gray.
+@q ce-exam-ck20241:88c018
+ref=ce-lec:195;ce-lec:182
+why=Bộ lọc phối hợp cực đại hoá SNR tại thời điểm lấy mẫu.
+A=Đã có C đúng.
+B=Với nhiễu trắng cộng, đây chính là bộ lọc tối ưu.
+D=Nó tối đa tỉ số tín hiệu/nhiễu, không chỉ hạ công suất nhiễu (lọc hết mọi thứ thì nhiễu bằng 0 nhưng vô dụng).
+@q ce-exam-ck20241:2827c6
+ref=ce-lec:126-127
+why=$\eta=R_b/B$ tính cho một phương pháp điều chế cụ thể: số bit mỗi giây trên mỗi Hz.
+B=Thiếu băng thông, đó là tốc độ bit.
+C=Thiếu thời gian.
+D=Gần giống A nhưng không nói gắn với phương pháp điều chế; A đầy đủ hơn.
+@q ce-exam-ck20241:e3b14e
+ref=ce-lec:208;ce-lec:217
+why=Băng cơ sở nghĩa là phổ nằm quanh 0 Hz, không nhân sóng mang.
+B=$f_0\ne0$ là điều chế thông dải.
+C=10 Hz vẫn là $f_0\ne0$.
+D=50 Hz vẫn là $f_0\ne0$.
+@q ce-exam-ck20241:x-rise-time
+ans=D
+ref=none|đề bài không chụp được, bài giảng không có mục về thời gian chuyển mức
+why=Đáp án suy luận: mạch thực không thể đổi mức điện áp tức thời nên thời gian chuyển giao khác 0. Phần đề bị mất nên cần đối chiếu lại đề gốc.
+A=Chuyển mức lý tưởng (tức thời) không làm được trong thực tế.
+B=Khác 0 là đúng, nhưng sườn lên và sườn xuống không nhất thiết bằng nhau.
+C=Bằng 0 là trường hợp lý tưởng.
+@q ce-exam-ck20241:1ae01b
+ref=ce-lec:36-39
+why=Có tín hiệu không thuộc loại nào, ví dụ $g(t)=t$ có cả năng lượng lẫn công suất vô hạn. Thí sinh trong ảnh chọn A.
+A=Hai loại loại trừ nhau nhưng không phủ hết mọi tín hiệu.
+B=Năng lượng bằng 0 chỉ có ở tín hiệu không; định nghĩa thường yêu cầu $0<E<\infty$.
+C=Năng lượng hữu hạn thì công suất trung bình bằng 0, nên không thể là tín hiệu công suất.
+@q ce-exam-ck20241:7daab
+ref=none|tính chất của kỳ vọng và phương sai, bài giảng dùng nhưng không trình bày riêng
+why=$E[3X]=3\mu$ và $\mathrm{Var}(3X)=9\sigma^2$.
+B=Quên bình phương hệ số khi tính phương sai.
+C=Kỳ vọng cũng phải nhân 3, và phương sai nhân 9.
+D=Phương sai đúng nhưng kỳ vọng phải là $3\mu$.
+@q ce-exam-ck20241:b08d
+ref=ce-lec:178-179
+why=$B=\frac{1+\alpha}{2T}$; với $\alpha=0$ bộ lọc cos nâng trở thành bộ lọc thông thấp lý tưởng.
+A=$\alpha>0$ tốn thêm băng thông nên không bao giờ tốt hơn bộ lọc lý tưởng.
+C=$\alpha=1$ tốn gấp đôi băng thông.
+D=$\alpha=1/2$ tốn thêm 50% băng thông.
+@q ce-exam-ck20241:39e
+ref=ce-lec:126-127
+why=Mật độ $N_0$ phẳng nên $N=N_0\cdot B$ với $B=f_2-f_1$.
+A=Thừa hệ số 2.
+B=Chia 2 chỉ khi dùng mật độ hai phía mà chỉ tính một nửa trục tần số; đề cho mật độ là $N_0$.
+C=Sai thứ nguyên: phải nhân chứ không chia.
+@q ce-exam-ck20241:4f
+ref=ce-lec:127-129
+why=Nhiễu kênh có thể làm bộ thu chọn sai tín hiệu đã phát. Bài giảng nêu nếu $s_R=s_T$ thì chuỗi bit chắc chắn đúng. Thí sinh trong ảnh chọn C.
+B=Ánh xạ ngược là song ánh cố định nên tự nó không sinh lỗi.
+C=Bước ánh xạ ngược chỉ truyền tiếp lỗi đã có, không tạo lỗi mới.
+D=Phần cứng lý tưởng không loại bỏ được nhiễu của kênh.
+@q ce-exam-ck20241:cedc7d
+ref=ce-lec:135;ce-lec:131-134
+why=Kênh nhân biên độ với h nên năng lượng bit thu được là $|h|^2E_b$, thay vào công thức đối cực.
+A=Đặt $|h|^2$ ở mẫu: kênh càng tốt lỗi lại càng tăng, vô lý.
+C=$|h|^2$ phải nằm trong erfc, không phải hệ số nhân bên ngoài.
+D=Trong căn đã là năng lượng, đưa ra ngoài phải là $|h|$ chứ không phải $|h|^2$.
+@q ce-exam-ck20241:35f7c0
+ref=ce-lec:211;ce-lec:228;ce-lec:255-256
+why=Cùng tốc độ ký hiệu, PAM băng cơ sở cần $R/2$, PSK thông dải cần $R$.
+A=Tỉ lệ đúng là 1/2, không phải 1/3.
+B=Ngược chiều.
+D=Ngược chiều và sai tỉ lệ.
+@q ce-exam-ck20241:x-white-noise
+ref=ce-lec:72
+why=Nhiễu tồn tại mãi theo thời gian nên là tín hiệu công suất; mật độ phổ phẳng nên công suất đo được phụ thuộc độ rộng băng tần xét. B gần giống, ảnh đề có hai lựa chọn khác nhau.
+A=Không phải tín hiệu năng lượng: năng lượng vô hạn.
+B=Công thức $N=N_0B$ đúng khi xét trong băng thông B, nhưng không nêu được sự phụ thuộc vào băng tần như D.
+C=Không phải tín hiệu năng lượng, và phổ không phụ thuộc tần số.
+@q ce-exam-ck20241:0cd592
+ref=ce-lec:134-135
+why=$P_e=\frac12\mathrm{erfc}(0)=\frac12$: không còn tín hiệu, bộ thu chỉ đoán giữa hai khả năng.
+A=Luôn sai thì chỉ cần đảo bit là luôn đúng, nên không thể vượt 1/2.
+C=Đoán giữa hai giá trị đồng xác suất sai một nửa, không phải 1/4.
+D=Cùng lý do, không phải 1/8.
+@q ce-exam-ck20241:x-labeling-error
+ref=ce-lec:58;ce-lec:129
+why=Gán nhãn là ánh xạ 1-1 xác định; bài giảng nêu quá trình này không xảy ra lỗi.
+B=Xác suất lỗi bằng 0, không phải một giá trị nhỏ khác 0.
+C=Lỗi nằm ở bước quyết định ML, không ở gán nhãn.
+D=Lỗi nằm ở bước quyết định ML, không ở gán nhãn.
+@q ce-exam-ck20241:f7909c
+ref=ce-lec:126-127
+why=Hiệu suất sử dụng phổ là tỉ số tốc độ bit trên băng thông, đơn vị bps/Hz.
+B=Nó đo mức sử dụng hiệu quả, không phải mức hao phí.
+C=Bài giảng dùng đơn vị bit/s/Hz.
+D=Đã có A đúng.
+@q ce-exam-ck20241:557841
+ref=none|tính chất của phương sai, bài giảng không trình bày riêng
+why=$\mathrm{Var}(Z)=0.5^2(\mathrm{Var}X+\mathrm{Var}Y)=0.25\cdot2=0.5$.
+A=0.25 chỉ tính phương sai của một thành phần.
+C=1 là do nhân 0.5 thay vì $0.5^2$.
+D=2 là do quên hệ số 0.5.
+@q ce-exam-gk20231:d1-01
+ref=ce-lec:34
+why=Biểu đồ giá theo ngày thể hiện giá trị biến thiên theo thời gian, được coi là dạng tương tự. Độ tin cậy thấp: đề không kèm đáp án.
+A=Mã Morse chỉ dùng một tập hữu hạn ký hiệu nên là bản tin số.
+B=Kết quả "có vượt ngưỡng hay không" chỉ có hai giá trị.
+D=Dữ liệu ra LED 7 thanh là các mã chữ số hữu hạn.
+@q ce-exam-gk20231:d1-02
+ref=ce-lec:34-36
+why=Tương tự/số và tuần hoàn/không tuần hoàn là hai cách phân loại độc lập; sóng sin là tín hiệu tương tự và tuần hoàn.
+A=Phản ví dụ: $\sin t$ là tương tự nhưng lặp lại.
+@q ce-exam-gk20231:d1-03
+ref=ce-lec:14
+why=Tín hiệu số chỉ có một số mức hữu hạn nên nhiễu nhỏ không làm bộ thu nhận sai.
+B=Nhiễu cộng vào tín hiệu tương tự không tách ra được.
+C=Bài giảng nêu rõ khả năng chống nhiễu là lý do ưu tiên tín hiệu số.
+@q ce-exam-gk20231:d1-05
+ref=ce-lec:36-37
+why=$E=\int_0^3(1-t/3)^2dt=1$, hữu hạn và khác 0.
+B=Tín hiệu bị chặn và chỉ tồn tại trong [0,3] nên năng lượng không thể vô hạn.
+@q ce-exam-gk20231:d1-10
+ref=ce-lec:17;ce-lec:50
+why=Đường dẫn nhiệt không mang được sóng điện từ hay ánh sáng để truyền dữ liệu.
+A=Cáp đồng trục là kênh có dây.
+B=Cáp quang là kênh có dây, băng thông rất lớn.
+C=Sóng vô tuyến truyền được trong chân không, ví dụ liên lạc vệ tinh.
+@q ce-exam-gk20231:d2-02
+ref=ce-lec:34-36
+why=Tín hiệu số không nhất thiết lặp lại, ví dụ dạng sóng của một chuỗi bit ngẫu nhiên.
+A=Tính số chỉ nói về rời rạc thời gian và biên độ, không nói về chu kỳ.
+@q ce-exam-gk20231:d2-04
+ref=ce-lec:36-39
+why=Tín hiệu có năng lượng hữu hạn (E = 1) nên công suất trung bình bằng 0: là tín hiệu năng lượng.
+A=Tín hiệu công suất phải có năng lượng vô hạn và $0<P<\infty$.
+@q ce-exam-gk20231:d2-05
+ref=none|bài giảng không có mục về bộ chuyển đổi đầu vào
+why=Bộ chuyển đổi đầu vào (như micro, camera) biến bản tin vật lý thành tín hiệu điện.
+A=Chuyển tương tự sang số là bộ ADC, bước sau đó.
+B=Lọc nhiễu là việc của bộ lọc.
+D=Đã có C đúng.
+@q ce-exam-gk20231:d2-10
+ref=ce-lec:33
+why=Định lý Nyquist–Shannon: $f_s\ge2f_{\max}$.
+A=Lấy mẫu bằng $f_{\max}$ gây chồng phổ.
+C=4 lần vẫn khôi phục được nhưng không phải mức tối thiểu.
+D=8 lần vẫn khôi phục được nhưng không phải mức tối thiểu.
+@q ce-exam-gk20231:k2-01
+ref=ce-lec:173;ce-lec:176-178
+why=Đáp ứng xung $\mathrm{sinc}(t/T)$ bằng 1 tại t = 0 và bằng 0 tại mọi $kT$, $k\ne0$.
+B=Các điểm lấy mẫu $kT$ rơi đúng vào các điểm 0 của hàm sinc nên tiêu chuẩn thoả.
+@q ce-exam-gk20231:k2-02
+ref=ce-lec:175-177
+why=Muốn không có ISI thì $f_{\max}\ge1/2T$; trong các phương án chỉ $1/2T$ thoả.
+A=$1/4T<1/2T$ nên phổ có khoảng trống, chắc chắn có ISI.
+B=$1/3T<1/2T$ nên cũng vi phạm.
+C=Nhỏ hơn $1/2T$ chính là trường hợp không thể triệt ISI.
+@q ce-exam-gk20231:k2-03
+ref=ce-lec:178
+why=Bộ lọc cos nâng thoả Nyquist với mọi $\alpha\in[0,1]$, gồm cả 0.99.
+A=$\alpha$ đã cho nằm trong [0,1] nên kết luận được.
+C=$\alpha$ lớn chỉ làm tốn băng thông, không gây ISI.
+@q ce-exam-gk20231:k2-04
+ref=ce-lec:194;ce-lec:179
+why=Với $\alpha=0.5$ băng thông gấp 1.5 lần nên hiệu suất phổ thấp hơn bộ lọc lý tưởng 1.5 lần.
+A=Chỉ bằng nhau khi $\alpha=0$.
+@q ce-exam-gk20231:k2-05
+ref=ce-lec:208;ce-lec:217;ce-lec:63
+why=Trong các kỹ thuật liệt kê chỉ PAM là băng cơ sở, và không phương án nào chỉ gồm PAM.
+A=2-PSK, 2-QAM có sóng mang.
+B=4-QAM, BPSK đều có sóng mang.
+C=PSK, QAM, FSK đều là điều chế dải qua.
+@q ce-exam-gk20231:k2-06
+ref=ce-lec:165;ce-lec:217
+why=Băng cơ sở có phổ tập trung quanh tần số 0.
+A=Quanh $nf_0$ không phải là băng cơ sở.
+B=Dải qua tập trung quanh $\pm f_0$, không phải mọi bội $nf_0$.
+D=Đã có C đúng.
+@q ce-exam-gk20231:k2-07
+ref=ce-lec:188-189;ce-lec:149
+why=$s_1=-\alpha$, $s_2=+\alpha$: hai tín hiệu ngược dấu nhau, tức đối cực.
+A=Trực giao đòi hỏi tích vô hướng bằng 0; ở đây là $-\alpha^2$.
+C=Hai tính chất này không thể cùng xảy ra với tín hiệu khác 0.
+D=Đã biết chùm tín hiệu nên kết luận được.
+@q ce-exam-gk20231:k2-08
+ref=ce-lec:15;ce-lec:164
+why=Xung vuông không tuần hoàn nên phổ là hàm sinc liên tục, trải trên vô số tần số, không đếm được.
+A=Một tần số là phổ của sóng sin thuần.
+B=Phổ xung vuông không gồm hữu hạn vạch.
+C=Phổ xung vuông không gồm hữu hạn vạch.
+@q ce-exam-gk20231:k2-11
+ref=ce-lec:196
+why=Mắt mở rộng nghĩa là SNR cao, ít méo, ít ISI nên xác suất lỗi thấp.
+B=Mắt khép lại mới làm hiệu năng giảm.
+C=Quan hệ này là một chiều: mở càng lớn càng tốt.
+@q ce-exam-gk20231:k2-13
+ref=ce-lec:209
+why=Tám mức đối xứng qua gốc tạo thành bốn cặp trái dấu: $\pm\alpha,\pm3\alpha,\pm5\alpha,\pm7\alpha$.
+B=Tất cả nằm trên một trục nên không có cặp nào trực giao.
+C=Không có cặp trực giao.
+D=Đã biết chòm sao nên kết luận được.
+@q ce-exam-gk20231:k2-16
+ref=ce-lec:188;ce-lec:208
+why=PAM gắn bit với biên độ. (PAM là băng cơ sở nên chính xác là biên độ xung, không phải "sóng mang".)
+A=Tần số là FSK.
+B=Pha là PSK.
+D=Cả pha và biên độ là QAM.
+@q ce-exam-gk20231:k2-17
+ref=ce-lec:63
+why=FSK (frequency shift keying) gắn bit với tần số sóng mang.
+B=Pha là PSK.
+C=Biên độ là ASK.
+D=Cả pha và biên độ là QAM.
+@q ce-exam-gk20231:k2-21
+ref=ce-lec:215-216;ce-lec:81
+why=Hiểu "số lượng sóng mang" là số mức m: muốn giữ nguyên xác suất lỗi, m càng lớn càng cần $E_b/N_0$ cao (256-PAM cần hơn 2-PAM khoảng 34 dB). Đề diễn đạt mơ hồ nên độ tin cậy trung bình.
+B=Ngược: thêm mức thì các điểm sát nhau hơn, phải tăng năng lượng để bù.
+C=$E_b=\frac{(m^2-1)\alpha^2}{3\log_2m}$ thay đổi theo m.
+D=Công thức trên cho thấy $E_b$ tăng theo m khi giữ khoảng cách giữa các điểm.
+@q ce-exam-gk20231:k2-22
+ref=ce-lec:215;ce-lec:217-218
+why=4-ASK có 4 mức như 4-PAM, các điểm gần nhau hơn khi cùng $E_b$ nên lỗi nhiều hơn 2-PAM.
+A=Chỉ giống nhau khi cùng số mức (4-ASK và 4-PAM).
+C=Ít mức hơn thì chống nhiễu tốt hơn, không phải kém hơn.
+D=Bài giảng so sánh được theo $E_b/N_0$.
+@q ce-exam-gk20231:k2-24
+ref=ce-lec:211;ce-lec:218
+why=4-PAM có $\eta=2k=4$ bps/Hz, 4-ASK có $\eta=k=2$ bps/Hz, tức giảm một nửa.
+A=ASK chiếm băng thông gấp đôi nên không bằng nhau.
+C=Hiệu suất giảm chứ không tăng.
+D=Ngược chiều.

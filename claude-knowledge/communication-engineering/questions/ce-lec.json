@@ -1,0 +1,4548 @@
+{
+ "doc": "ce-lec",
+ "source": "communication-engineering/lectures/IT4593_LectureNotes_Nhap_mon_ky_thuat_truyen_thong (2).pdf",
+ "questions": [
+  {
+   "id": "ce-lec:BT1.1",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Dung lượng kênh Shannon",
+   "type": "short",
+   "stem": "Cho hệ thống có băng thông $B=10$ [MHz], tỉ số tín hiệu trên nhiễu $SNR=15$ [dB]. Tính dung lượng kênh.",
+   "options": [],
+   "answer": "≈ 50,3 Mbps",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      25
+     ],
+     "no": "BT1.1"
+    },
+    {
+     "doc": "ce-ex-ch1-3",
+     "pages": [
+      1
+     ],
+     "no": "1.9"
+    }
+   ],
+   "explanation": "$C=10\\log_2(1+10^{1,5})=50{,}28$ Mbps. Bài giảng: tr. 18–19."
+  },
+  {
+   "id": "ce-lec:BT1.2",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Dung lượng kênh Shannon",
+   "type": "short",
+   "stem": "Một kênh truyền sử dụng băng thông $B=5$ [MHz] với công suất tín hiệu truyền là $P=10$ [mW], nhiễu trắng có mật độ phổ công suất $N_0=10^{-9}$ [W/Hz]. Tính dung lượng kênh theo công thức Shannon.",
+   "options": [],
+   "answer": "≈ 7,92 Mbps",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      25
+     ],
+     "no": "BT1.2"
+    },
+    {
+     "doc": "ce-ex-ch1-3",
+     "pages": [
+      1
+     ],
+     "no": "1.10"
+    }
+   ],
+   "explanation": "$SNR=\\frac{10^{-2}}{10^{-9}\\cdot5\\cdot10^6}=2$; $C=5\\log_23=7{,}92$ Mbps."
+  },
+  {
+   "id": "ce-lec:BT1.3",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Dung lượng kênh Shannon",
+   "type": "short",
+   "stem": "So sánh tốc độ truyền dữ liệu lý thuyết tối đa của hai hệ thống truyền thông A và B. Cho biết hệ thống nào có dung lượng lớn hơn?\n- Hệ thống A: băng thông 20 [MHz], SNR = 10 [dB]\n- Hệ thống B: băng thông 10 [MHz], SNR = 20 [dB]",
+   "options": [],
+   "answer": "A ≈ 69,2 Mbps; B ≈ 66,6 Mbps; A lớn hơn",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      25
+     ],
+     "no": "BT1.3"
+    },
+    {
+     "doc": "ce-ex-ch1-3",
+     "pages": [
+      1
+     ],
+     "no": "1.11"
+    }
+   ],
+   "explanation": "$20\\log_2(11)=69{,}19$; $10\\log_2(101)=66{,}58$."
+  },
+  {
+   "id": "ce-lec:BT1.4",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Dung lượng kênh Shannon",
+   "type": "short",
+   "stem": "Một sinh viên nghiên cứu mạng 5G với tốc độ truyền dữ liệu kỳ vọng là 1 [Gbps]. Giả sử $SNR=30$ [dB], hãy tính băng thông tối thiểu cần thiết để đạt tốc độ này.",
+   "options": [],
+   "answer": "≈ 100,3 MHz",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      25
+     ],
+     "no": "BT1.4"
+    },
+    {
+     "doc": "ce-ex-ch1-3",
+     "pages": [
+      1
+     ],
+     "no": "1.12"
+    }
+   ],
+   "explanation": "$B=\\frac{10^9}{\\log_2(1001)}=100{,}33$ MHz."
+  },
+  {
+   "id": "ce-lec:BT1.5",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Sơ đồ hệ thống truyền thông",
+   "type": "essay",
+   "stem": "Cho sơ đồ hệ thống truyền thông cơ bản gồm các khối: nguồn, mã hóa nguồn, mã hóa kênh, điều chế, kênh truyền, giải điều chế, giải mã kênh, giải mã nguồn. Hãy thực hiện các yêu cầu sau\n1. Mô tả chức năng của từng khối.\n2. Nêu ví dụ thực tế tương ứng với mỗi khối (ví dụ: MP3 cho mã hóa nguồn, Hamming code cho mã hóa kênh...).",
+   "options": [],
+   "answer": null,
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      25
+     ],
+     "no": "BT1.5"
+    },
+    {
+     "doc": "ce-ex-ch1-3",
+     "pages": [
+      1
+     ],
+     "no": "1.13"
+    }
+   ],
+   "explanation": "Nguồn: tạo tin (micro, camera). Mã hóa nguồn: nén bỏ dư thừa (MP3, H.264). Mã hóa kênh: thêm bit dư để phát hiện/sửa lỗi (Hamming, Turbo, LDPC). Điều chế: đổi bit thành dạng sóng hợp với kênh (QPSK, QAM). Kênh truyền: cáp, sợi quang, vô tuyến; gây suy hao và nhiễu. Giải điều chế: từ dạng sóng ra bit. Giải mã kênh: sửa lỗi (Viterbi, giải mã hội chứng). Giải mã nguồn: khôi phục dữ liệu gốc (bộ giải nén MP3). Bài giảng: tr. 16–18."
+  },
+  {
+   "id": "ce-lec:BT1.6",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Dung lượng kênh Shannon",
+   "type": "short",
+   "stem": "Một công ty viễn thông triển khai mạng truyền dữ liệu ở khu vực miền núi với kênh truyền có SNR thấp (~5 dB). Hãy trả lời:\n1. Vì sao dung lượng kênh tại đây bị hạn chế?\n2. Những giải pháp nào (kỹ thuật hoặc kiến trúc) có thể cải thiện hiệu suất?",
+   "options": [],
+   "answer": "Hiệu suất phổ tối đa chỉ khoảng 2,06 bit/s/Hz",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      25
+     ],
+     "no": "BT1.6"
+    },
+    {
+     "doc": "ce-ex-ch1-3",
+     "pages": [
+      1
+     ],
+     "no": "1.14"
+    }
+   ],
+   "explanation": "1) $C/B=\\log_2(1+10^{0,5})\\approx2{,}06$. SNR thấp do khoảng cách xa, núi che khuất và đa đường. 2) Thêm trạm hoặc trạm lặp, ăng-ten định hướng, MIMO, băng tần thấp, mã sửa lỗi mạnh với điều chế bậc thấp, tăng băng thông, dùng vệ tinh."
+  },
+  {
+   "id": "ce-lec:BT1.7",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Dung lượng kênh Shannon",
+   "type": "short",
+   "stem": "Cho hệ thống truyền thông có dung lượng kênh Shannon được tính như sau $R=B\\log_2\\left(1+\\frac S{BN_0}\\right)$ (1.5). Biết băng thông $B\\in[B_{min},B_{max}]$, xác định giá trị của băng thông $B$ để dung lượng kênh đạt cực đại.",
+   "options": [],
+   "answer": "$B=B_{max}$",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      25
+     ],
+     "no": "BT1.7"
+    },
+    {
+     "doc": "ce-ex-ch1-3",
+     "pages": [
+      1
+     ],
+     "no": "1.15"
+    }
+   ],
+   "explanation": "$R(B)$ đồng biến: với $x=\\frac S{BN_0}$, $R'(B)=\\log_2e\\left[\\ln(1+x)-\\frac x{1+x}\\right]>0$."
+  },
+  {
+   "id": "ce-lec:BT1.8",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Dung lượng kênh Shannon",
+   "type": "short",
+   "stem": "Cho hệ thống truyền thông có dung lượng kênh Shannon được tính như sau $R=B\\log_2\\left(1+\\frac S{BN_0}\\right)$ (1.6). Giả sử năng lượng của tín hiệu là hữu hạn, tìm giới hạn của dung lượng kênh theo băng thông. Gợi ý: Sử dụng công thức xấp xỉ $\\log_2(1+x)\\approx x\\log_2e$ nếu $x$ đủ lớn.",
+   "options": [],
+   "answer": "$R_\\infty=\\frac S{N_0}\\log_2e\\approx1{,}44\\frac S{N_0}$",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      25
+     ],
+     "no": "BT1.8"
+    },
+    {
+     "doc": "ce-ex-ch1-3",
+     "pages": [
+      1
+     ],
+     "no": "1.16"
+    }
+   ],
+   "explanation": "Khi $B\\to\\infty$, $x=\\frac S{BN_0}\\to0$ nên $R\\approx B\\cdot\\frac S{BN_0}\\log_2e$.",
+   "note": "Gợi ý trong nguồn ghi \"x đủ lớn\" là nhầm; xấp xỉ này đúng khi $x$ đủ nhỏ (ce-bt01 trang 7 đã sửa)."
+  },
+  {
+   "id": "ce-lec:BT2.1",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Phân loại tín hiệu",
+   "type": "essay",
+   "stem": "Phân biệt các khái niệm tín hiệu liên tục, tín hiệu rời rạc (trong miền thời gian) với tín hiệu tương tự - tín hiệu số.",
+   "options": [],
+   "answer": null,
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      43
+     ],
+     "no": "BT2.1"
+    },
+    {
+     "doc": "ce-ex-ch1-3",
+     "pages": [
+      2
+     ],
+     "no": "2.10"
+    }
+   ],
+   "explanation": "Liên tục/rời rạc nói về trục thời gian: xác định tại mọi $t$ hay chỉ tại các thời điểm $nT_s$. Tương tự/số nói về trục biên độ: nhận mọi giá trị trong một khoảng hay chỉ một tập hữu hạn mức. Hai cách phân loại độc lập, ví dụ tín hiệu vừa lấy mẫu mà chưa lượng tử hóa là rời rạc nhưng chưa phải số. Bài giảng: tr. 31–35."
+  },
+  {
+   "id": "ce-lec:BT2.2",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Phân loại tín hiệu",
+   "type": "essay",
+   "stem": "Cho các tín hiệu sau, hãy phân loại theo các tiêu chí đã học (liên tục/rời rạc, tương tự/số, tuần hoàn/không tuần hoàn, năng lượng/công suất, tất định/ngẫu nhiên):\n1. Dữ liệu đo nhiệt độ mỗi phút trong ngày.\n2. Sóng hình sin $x(t)=\\sin(2\\pi t)$.\n3. Chuỗi nhịp tim đo từ cảm biến sinh học.\n4. Dữ liệu nhị phân điều khiển thiết bị: $x[n]=\\{0,1,0,1,\\ldots\\}$.",
+   "options": [],
+   "answer": null,
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      43
+     ],
+     "no": "BT2.2"
+    },
+    {
+     "doc": "ce-ex-ch1-3",
+     "pages": [
+      2
+     ],
+     "no": "2.11"
+    }
+   ],
+   "explanation": "1) Rời rạc, số (khi đã ghi theo độ chia hữu hạn), không tuần hoàn, năng lượng (độ dài hữu hạn), ngẫu nhiên. 2) Liên tục, tương tự, tuần hoàn chu kỳ 1 s, công suất $\\frac12$, tất định. 3) Dạng chuỗi đo: rời rạc, gần tuần hoàn nhưng không tuần hoàn chặt chẽ, công suất nếu kéo dài, ngẫu nhiên. 4) Rời rạc, số, tuần hoàn chu kỳ 2 mẫu, công suất $\\frac12$, tất định."
+  },
+  {
+   "id": "ce-lec:BT2.3",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Phép toán với tín hiệu",
+   "type": "short",
+   "stem": "Cho tín hiệu $x(t)=\\mathrm{rect}(t)$ là hàm hình chữ nhật bằng 1 trong khoảng $[-1,1]$ và bằng 0 ở ngoài khoảng này. Hãy vẽ và mô tả các tín hiệu sau: 1. $x(t-1)$; 2. $x(2t)$; 3. $x(-t+1)$.",
+   "options": [],
+   "answer": "1) bằng 1 trên [0, 2]; 2) bằng 1 trên [−1/2, 1/2]; 3) bằng 1 trên [0, 2]",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      43
+     ],
+     "no": "BT2.3"
+    },
+    {
+     "doc": "ce-ex-ch1-3",
+     "pages": [
+      2
+     ],
+     "no": "2.12"
+    }
+   ],
+   "explanation": "1) Dịch phải 1. 2) Co thời gian 2 lần. 3) $-1\\le1-t\\le1\\Leftrightarrow0\\le t\\le2$; trùng câu 1 vì $x$ là hàm chẵn. Bài giảng: tr. 41–43."
+  },
+  {
+   "id": "ce-lec:BT2.4",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Lấy mẫu",
+   "type": "short",
+   "stem": "Một tín hiệu $x(t)$ có thành phần tần số cao nhất là $f_{max}=6$ kHz.\n1. Hỏi tần số lấy mẫu tối thiểu cần thiết theo định lý Nyquist là bao nhiêu?\n2. Nếu lấy mẫu với $f_s=8$ kHz, điều gì xảy ra? Nếu $f_s=4$ kHz thì sao?",
+   "options": [],
+   "answer": "1) 12 kHz; 2) cả hai đều bị chồng phổ",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      43,
+      44
+     ],
+     "no": "BT2.4"
+    },
+    {
+     "doc": "ce-ex-ch1-3",
+     "pages": [
+      2
+     ],
+     "no": "2.13"
+    }
+   ],
+   "explanation": "$f_s\\ge2f_{max}=12$ kHz. Với 8 kHz, thành phần trên 4 kHz bị gập (6 kHz hiện thành 2 kHz). Với 4 kHz, thành phần trên 2 kHz bị gập, méo nặng hơn (6 kHz hiện thành 2 kHz). Bài giảng: tr. 33."
+  },
+  {
+   "id": "ce-lec:BT2.5",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tín hiệu năng lượng và công suất",
+   "type": "essay",
+   "stem": "Giải thích sự khác nhau giữa tín hiệu công suất và tín hiệu năng lượng. Cho ví dụ minh họa cụ thể cho từng loại.",
+   "options": [],
+   "answer": null,
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      44
+     ],
+     "no": "BT2.5"
+    },
+    {
+     "doc": "ce-ex-ch1-3",
+     "pages": [
+      2
+     ],
+     "no": "2.14"
+    }
+   ],
+   "explanation": "Tín hiệu năng lượng: $0<E<\\infty$, công suất trung bình bằng 0, ví dụ $e^{-t}u(t)$ có $E=\\frac12$. Tín hiệu công suất: $0<P<\\infty$, năng lượng vô hạn, ví dụ $\\cos(2\\pi t)$ có $P=\\frac12$. Một tín hiệu không thể thuộc cả hai loại. Bài giảng: tr. 36–39."
+  },
+  {
+   "id": "ce-lec:BT2.6",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tín hiệu ngẫu nhiên",
+   "type": "short",
+   "stem": "Tín hiệu $x(t)=\\cos(2\\pi t)$ là tín hiệu tất định. Nếu ta cộng thêm nhiễu trắng $n(t)$ vào để tạo thành $y(t)=\\cos(2\\pi t)+n(t)$ thì $y(t)$ có còn là tín hiệu tất định không? Giải thích.",
+   "options": [],
+   "answer": "Không, y(t) là tín hiệu ngẫu nhiên",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      44
+     ],
+     "no": "BT2.6"
+    },
+    {
+     "doc": "ce-ex-ch1-3",
+     "pages": [
+      2
+     ],
+     "no": "2.15"
+    }
+   ],
+   "explanation": "Giá trị $n(t)$ không dự đoán được nên $y(t)$ cũng vậy; chỉ biết được thống kê, ví dụ $E\\{y(t)\\}=\\cos(2\\pi t)$. Bài giảng: tr. 40."
+  },
+  {
+   "id": "ce-lec:BT2.7",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tín hiệu năng lượng và công suất",
+   "type": "short",
+   "stem": "Tín hiệu $x(t)=Ae^{-at}$ với $A>0,\\ a>0$. Hãy kiểm tra xem tín hiệu này là tín hiệu năng lượng hay công suất. Tính năng lượng hoặc công suất (nếu có).",
+   "options": [],
+   "answer": "Xét trên toàn trục thời gian: không thuộc loại nào; nếu chỉ xét $t\\ge0$: tín hiệu năng lượng, $E=\\frac{A^2}{2a}$",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      44
+     ],
+     "no": "BT2.7"
+    },
+    {
+     "doc": "ce-ex-ch1-3",
+     "pages": [
+      2
+     ],
+     "no": "2.16"
+    }
+   ],
+   "explanation": "Khi $t\\to-\\infty$, $x(t)\\to\\infty$ nên cả năng lượng và công suất đều vô hạn. Với $x(t)=Ae^{-at}u(t)$: $\\int_0^\\infty A^2e^{-2at}dt=\\frac{A^2}{2a}$.",
+   "note": "Đề không nêu miền thời gian. ce-bt01 bài 10 tách thành hai câu riêng và xác nhận hai trường hợp này."
+  },
+  {
+   "id": "ce-lec:BT2.8",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Số hóa tín hiệu",
+   "type": "essay",
+   "stem": "Bạn đang phát triển một ứng dụng ghi âm và phát lại tiếng nói. Mô tả ngắn gọn quá trình chuyển đổi tín hiệu từ analog → số → lưu trữ → phát lại (digital → analog). Liên hệ với các khái niệm đã học trong chương.",
+   "options": [],
+   "answer": null,
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      44
+     ],
+     "no": "BT2.8"
+    },
+    {
+     "doc": "ce-ex-ch1-3",
+     "pages": [
+      2
+     ],
+     "no": "2.17"
+    }
+   ],
+   "explanation": "Micro tạo tín hiệu tương tự liên tục; lọc chống chồng phổ; lấy mẫu $f_s\\ge2f_{max}$ (tiếng nói thường 8 kHz) thành tín hiệu rời rạc; lượng tử hóa và mã hóa $n$ bit thành tín hiệu số; nén và lưu. Khi phát: giải nén, DAC, lọc thông thấp khôi phục, khuếch đại ra loa. Sai số lượng tử không khôi phục được, giảm bằng cách tăng số bit. Bài giảng: tr. 14–15, 31–35."
+  },
+  {
+   "id": "ce-lec:BT2.9",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tín hiệu năng lượng và công suất",
+   "type": "essay",
+   "stem": "Cho $x(t)$ là tín hiệu liên tục. Chứng minh các nhận định sau\na) Nếu năng lượng của $x(t)$ là hữu hạn, thì công suất trung bình của $x(t)$ bằng 0.\nb) Nếu công suất trung bình của $x(t)$ khác 0, $x(t)$ có năng lượng vô hạn.",
+   "options": [],
+   "answer": null,
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      44
+     ],
+     "no": "BT2.9"
+    },
+    {
+     "doc": "ce-ex-ch1-3",
+     "pages": [
+      2
+     ],
+     "no": "2.18"
+    }
+   ],
+   "explanation": "a) $P=\\lim_{T\\to\\infty}\\frac1T\\int_{-T/2}^{T/2}|x|^2dt\\le\\lim\\frac ET=0$. b) Là mệnh đề phản đảo của a): nếu $E$ hữu hạn thì $P=0$, nên $P\\ne0$ kéo theo $E=\\infty$."
+  },
+  {
+   "id": "ce-lec:BT3.1",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Gán nhãn và dạng sóng truyền",
+   "type": "short",
+   "stem": "Cho dữ liệu $u_T=(10011100\\ldots)$ với tốc độ bit $R_b=1$ [Mbps] và chùm tín hiệu $M=\\{s_1(t)=-3P_T(t),\\ s_2(t)=-P_T(t),\\ s_3(t)=P_T(t),\\ s_4(t)=3P_T(t)\\}$ (3.23). Giải quyết các vấn đề sau\na) Định nghĩa không gian Hamming và thực hiện quá trình gán nhãn dữ liệu.\nb) Xây dựng và vẽ dạng sóng truyền $s(t)$.",
+   "options": [],
+   "answer": "Với nhãn Gray 00, 01, 11, 10: mức +3, −1, +1, −3, mỗi mức kéo dài T = 2 µs",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      64
+     ],
+     "no": "BT3.1"
+    },
+    {
+     "doc": "ce-ex-ch1-3",
+     "pages": [
+      3
+     ],
+     "no": "3.8"
+    }
+   ],
+   "explanation": "$H_2=\\{00,01,10,11\\}$, $k=2$, $T=2T_b=2$ µs. Nhóm bit: 10, 01, 11, 00. Nhãn Gray $00\\to s_1,01\\to s_2,11\\to s_3,10\\to s_4$. Nếu dùng nhãn tự nhiên ($10\\to s_3$, $11\\to s_4$) thì mức là +1, −1, +3, −3. Bài giảng: tr. 57–60."
+  },
+  {
+   "id": "ce-lec:BT3.2",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Gán nhãn và dạng sóng truyền",
+   "type": "short",
+   "stem": "Cho chuỗi bit nhị phân $u_T=(10011100\\ldots)$ với tốc độ bit $R_b=1$ [Mbps] và chùm tín hiệu $M=\\{s_1(t)=VP_T(t)\\cos(2\\pi f_0t),\\ s_2(t)=VP_T(t)\\sin(2\\pi f_0t),\\ s_3(t)=-VP_T(t)\\cos(2\\pi f_0t),\\ s_4(t)=-VP_T(t)\\sin(2\\pi f_0t)\\}$ (3.24), với $f_0=1$ [MHz]. Giải quyết các vấn đề sau\na) Định nghĩa không gian Hamming và thực hiện quá trình gán nhãn dữ liệu.\nb) Xây dựng và vẽ dạng sóng truyền $s(t)$.",
+   "options": [],
+   "answer": "Với nhãn của bài giảng (3.16): $s_3,s_2,s_4,s_1$, tức −cos, sin, −sin, cos",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      64
+     ],
+     "no": "BT3.2"
+    },
+    {
+     "doc": "ce-ex-ch1-3",
+     "pages": [
+      3
+     ],
+     "no": "3.9"
+    }
+   ],
+   "explanation": "$H_2$, $T=2$ µs, mỗi ký hiệu chứa $f_0T=2$ chu kỳ. Nhãn (3.16): $00\\to s_1,01\\to s_2,10\\to s_3,11\\to s_4$; nhóm bit 10, 01, 11, 00. Nếu dùng nhãn Gray ($11\\to s_3,10\\to s_4$) thì dãy là $s_4,s_2,s_3,s_1$."
+  },
+  {
+   "id": "ce-lec:BT3.3",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Mã đường truyền",
+   "type": "essay",
+   "stem": "Cho chuỗi dữ liệu bit nhị phân $u_T=(10011100\\ldots)$ với tốc độ bit $R_b=1$ [Mbps]. Giải quyết các vấn đề sau\na) Xây dựng và vẽ dạng sóng truyền $s(t)$ sử dụng NRZ lưỡng cực.\nb) Xây dựng và vẽ dạng sóng truyền $s(t)$ sử dụng NRZ đơn cực.\nc) Xây dựng và vẽ dạng sóng truyền $s(t)$ sử dụng RZ lưỡng cực.\nd) Xây dựng và vẽ dạng sóng truyền $s(t)$ sử dụng RZ đơn cực.",
+   "options": [],
+   "answer": null,
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      65
+     ],
+     "no": "BT3.3"
+    },
+    {
+     "doc": "ce-ex-ch1-3",
+     "pages": [
+      3
+     ],
+     "no": "3.10"
+    }
+   ],
+   "explanation": "$T_b=1$ µs, quy ước bit 1 → $+V$. a) $+,-,-,+,+,+,-,-$ (nhân $V$), giữ suốt $T_b$. b) $V,0,0,V,V,V,0,0$. c) Mức như a) trong nửa đầu $T_b$, nửa sau bằng 0. d) Mức như b) trong nửa đầu, nửa sau bằng 0. Bài giảng: tr. 60–62."
+  },
+  {
+   "id": "ce-lec:BT3.4",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Không gian Hamming",
+   "type": "short",
+   "stem": "Cho không gian Hamming $H_3$. Hãy:\na) Liệt kê toàn bộ các véc-tơ trong không gian $H_3$.\nb) Tính khoảng cách Hamming giữa các cặp véc-tơ (000) và (111); (101) và (100); (001) và (011).\nc) Tìm số cặp véc-tơ trong $H_3$ có khoảng cách Hamming bằng 1.",
+   "options": [],
+   "answer": "b) 3, 1, 1; c) 12 cặp",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      65
+     ],
+     "no": "BT3.4"
+    },
+    {
+     "doc": "ce-ex-ch1-3",
+     "pages": [
+      3
+     ],
+     "no": "3.11"
+    }
+   ],
+   "explanation": "a) 000, 001, 010, 011, 100, 101, 110, 111. c) $2^{3-1}\\cdot3=12$, đúng bằng số cạnh của hình lập phương. Bài giảng: tr. 57–58."
+  },
+  {
+   "id": "ce-lec:BT3.5",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Gán nhãn Gray",
+   "type": "short",
+   "stem": "Một hệ thống truyền thông sử dụng sơ đồ điều chế với chùm tín hiệu gồm $m=8$ tín hiệu. Hãy:\na) Xác định số bit $k$ cần thiết để ánh xạ vào chùm tín hiệu này.\nb) Liệt kê không gian Hamming $H_k$ tương ứng.\nc) Đề xuất một sơ đồ gán nhãn nhị phân hợp lý cho 8 tín hiệu trong chùm.",
+   "options": [],
+   "answer": "a) k = 3; c) Gray: 000, 001, 011, 010, 110, 111, 101, 100",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      65
+     ],
+     "no": "BT3.5"
+    },
+    {
+     "doc": "ce-ex-ch1-3",
+     "pages": [
+      3,
+      4
+     ],
+     "no": "3.12"
+    }
+   ],
+   "explanation": "b) $H_3$ gồm 8 véc-tơ 3 bit. c) Với nhãn Gray, hai tín hiệu kề nhau chỉ khác 1 bit nên lỗi sang ký hiệu lân cận chỉ sai 1 bit."
+  },
+  {
+   "id": "ce-lec:BT3.6",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Lấy mẫu và lượng tử hóa",
+   "type": "short",
+   "stem": "Một hệ thống truyền dữ liệu sử dụng lấy mẫu và lượng tử hóa để chuyển tín hiệu tương tự sang tín hiệu số. Hãy:\na) Mô tả vai trò của lấy mẫu và lượng tử hóa trong hệ thống truyền thông số.\nb) Giả sử tín hiệu được lấy mẫu tại tần số $f_s=8$ [kHz] và mỗi mẫu được lượng tử hóa bằng 3 bit. Tính tốc độ dữ liệu (bit rate) của chuỗi nhị phân thu được.",
+   "options": [],
+   "answer": "b) 24 kbps",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      65
+     ],
+     "no": "BT3.6"
+    },
+    {
+     "doc": "ce-ex-ch1-3",
+     "pages": [
+      4
+     ],
+     "no": "3.13"
+    }
+   ],
+   "explanation": "a) Lấy mẫu rời rạc hóa thời gian, không mất thông tin nếu $f_s\\ge2f_{max}$; lượng tử hóa rời rạc hóa biên độ thành $2^n$ mức để biểu diễn bằng bit, có sai số lượng tử. b) $8000\\cdot3=24000$ bit/s."
+  },
+  {
+   "id": "ce-lec:BT3.7",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Khoảng cách Hamming",
+   "type": "short",
+   "stem": "Một chuỗi tín hiệu nhị phân $u_T=(10101010)$ được truyền qua kênh có nhiễu. Tại đầu thu nhận được chuỗi $\\hat u_T=(10100010)$. Hãy:\na) Tính khoảng cách Hamming giữa hai chuỗi.\nb) Cho biết số lỗi truyền xảy ra và đánh giá mức độ sai lệch.",
+   "options": [],
+   "answer": "a) 1; b) 1 bit lỗi (bit thứ 5), tỉ lệ 1/8 = 12,5%",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      65
+     ],
+     "no": "BT3.7"
+    },
+    {
+     "doc": "ce-ex-ch1-3",
+     "pages": [
+      4
+     ],
+     "no": "3.14"
+    }
+   ],
+   "explanation": "Hai chuỗi chỉ khác ở bit thứ 5. Mẫu 8 bit quá ngắn để suy ra BER thật của kênh."
+  },
+  {
+   "id": "ce-lec:BT4.4",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Không gian tín hiệu",
+   "type": "essay",
+   "stem": "(Bài tập tổng hợp). Thực hiện các yêu cầu sau: a) Xây dựng cơ sở trực chuẩn. b) Biểu diễn dạng vecto của chùm tín hiệu. c) Vẽ trên không gian Euclid. d) Xác định không gian tín hiệu $S$? e) Tính $E_s$ và $E_b$ sử dụng các chùm tín hiệu sau đây\n1. NRZ lưỡng cực $M=\\{s_1(t)=+VP_T(t),\\ s_2(t)=-VP_T(t)\\}$, đơn cực $M=\\{s_1(t)=+VP_T(t),\\ s_2(t)=0\\}$\n2. RZ lưỡng cực, đơn cực\n3. Điều chế biên độ xung 4-PAM\n4. Điều chế dịch biên độ 4-ASK\n5. Điều chế dịch pha 2-PSK, 4-PSK\n6. Điều chế dịch tần số 2-FSK",
+   "options": [],
+   "answer": null,
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      82
+     ],
+     "no": "BT4.4"
+    }
+   ],
+   "explanation": "Lời giải từng chùm: NRZ ở ce-bt02 bài 4, RZ bài 5, 4-PAM và 4-ASK bài 6, 2-PSK và 4-PSK bài 7, 2-FSK bài 8. Tóm tắt $E_s$: NRZ lưỡng cực $V^2T$, đơn cực $\\frac{V^2T}2$; RZ lưỡng cực $\\frac{V^2T}2$, đơn cực $\\frac{V^2T}4$; 4-PAM $5V^2T$; 4-ASK $\\frac52V^2T$; PSK và FSK $\\frac{V^2T}2$. $E_b=E_s/\\log_2m$."
+  },
+  {
+   "id": "ce-lec:BT4.5",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Không gian tín hiệu",
+   "type": "short",
+   "stem": "Cho chùm tín hiệu $M=\\{s_1(t)=VP_T(t)\\cos(2\\pi f_0t),\\ s_2(t)=VP_T(t)\\sin(2\\pi f_0t)\\}$. Thực hiện các yêu cầu sau:\na) Kiểm tra tính trực giao giữa $s_1(t)$ và $s_2(t)$.\nb) Chuẩn hóa và xây dựng cơ sở trực chuẩn $B$.\nc) Biểu diễn véc-tơ rời rạc của từng tín hiệu.\nd) Tính năng lượng chùm và năng lượng trên bit nếu giả sử mỗi tín hiệu mang 1 bit.",
+   "options": [],
+   "answer": "$E_s=E_b=\\frac{V^2T}2$",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      82,
+      83
+     ],
+     "no": "BT4.5"
+    }
+   ],
+   "explanation": "Giả thiết $f_0T\\in\\mathbb Z$. a) $\\int_0^T\\cos\\cdot\\sin\\,dt=0$. b) $b_1=\\sqrt{2/T}P_T\\cos2\\pi f_0t$, $b_2=\\sqrt{2/T}P_T\\sin2\\pi f_0t$. c) $s_1=(V\\sqrt{T/2},0)$, $s_2=(0,V\\sqrt{T/2})$."
+  },
+  {
+   "id": "ce-lec:BT4.8",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Không gian tín hiệu",
+   "type": "short",
+   "stem": "Cho 4 tín hiệu $s_i(t)$ có dạng sau: $s_i(t)=\\sqrt{\\frac2T}P_T(t)\\cos(2\\pi f_0t+\\theta_i),\\ i=1,2,3,4$, với $\\theta_i\\in\\{0,\\frac\\pi2,\\pi,\\frac{3\\pi}2\\}$.\na) Xác định cơ sở trực chuẩn phù hợp.\nb) Biểu diễn các véc-tơ $s_i$ trên mặt phẳng Euclid.\nc) Tính khoảng cách Euclid giữa các tín hiệu gần nhất.\nd) Sơ đồ trên tương ứng với loại điều chế nào?",
+   "options": [],
+   "answer": "c) $\\sqrt2$; d) 4-PSK",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      83
+     ],
+     "no": "BT4.8"
+    }
+   ],
+   "explanation": "a) $b_1=\\sqrt{2/T}P_T\\cos2\\pi f_0t$, $b_2=-\\sqrt{2/T}P_T\\sin2\\pi f_0t$. b) $s_i=(\\cos\\theta_i,\\sin\\theta_i)$: $(1,0),(0,1),(-1,0),(0,-1)$."
+  },
+  {
+   "id": "ce-lec:BT5.1",
+   "subject": "communication-engineering",
+   "chapter": 5,
+   "topic": "Tiêu chuẩn MAP và ML",
+   "type": "short",
+   "stem": "Trình bày sự khác nhau và mối liên hệ giữa tiêu chuẩn MAP và ML. Trong trường hợp nào hai tiêu chuẩn này cho kết quả giống nhau?",
+   "options": [],
+   "answer": "Giống nhau khi các ký hiệu đồng xác suất",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      100
+     ],
+     "no": "BT5.1"
+    }
+   ],
+   "explanation": "MAP chọn $s_i$ cực đại hóa $\\Pr(s_i|\\rho)$; ML cực đại hóa $f(\\rho|s_i)$. Theo Bayes $\\Pr(s_i|\\rho)\\propto f(\\rho|s_i)\\Pr(s_i)$, nên MAP là ML có thêm trọng số xác suất tiên nghiệm. MAP tối thiểu hóa xác suất lỗi nhưng cần biết $\\Pr(s_i)$. Bài giảng: tr. 93–97."
+  },
+  {
+   "id": "ce-lec:BT5.2",
+   "subject": "communication-engineering",
+   "chapter": 5,
+   "topic": "Tiêu chuẩn ML",
+   "type": "essay",
+   "stem": "Với tín hiệu Gaussian, chứng minh rằng tiêu chuẩn ML tương đương với tiêu chuẩn khoảng cách Euclid ngắn nhất.",
+   "options": [],
+   "answer": null,
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      100
+     ],
+     "no": "BT5.2"
+    }
+   ],
+   "explanation": "$f(\\rho|s_i)=\\prod_{j=1}^d\\frac1{\\sqrt{\\pi N_0}}e^{-(\\rho_j-s_{ij})^2/N_0}=(\\pi N_0)^{-d/2}e^{-d_E^2(\\rho,s_i)/N_0}$. Hệ số trước không phụ thuộc $i$, hàm mũ giảm theo $d_E^2$, nên $\\arg\\max f(\\rho|s_i)=\\arg\\min d_E^2(\\rho,s_i)$. Bài giảng: tr. 97–99."
+  },
+  {
+   "id": "ce-lec:BT5.4",
+   "subject": "communication-engineering",
+   "chapter": 5,
+   "topic": "Moment của biến Gauss",
+   "type": "short",
+   "stem": "Cho biến ngẫu nhiên $X\\sim\\mathcal N(0,1)$, tính $E\\{X^4\\}$.",
+   "options": [],
+   "answer": "3",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      100
+     ],
+     "no": "BT5.4"
+    }
+   ],
+   "explanation": "Tích phân từng phần: $E\\{X^4\\}=3E\\{X^2\\}=3$."
+  },
+  {
+   "id": "ce-lec:BT5.5",
+   "subject": "communication-engineering",
+   "chapter": 5,
+   "topic": "Quyết định ML",
+   "type": "short",
+   "stem": "Giả sử tập tín hiệu $M=\\{(-1,0),(1,0),(0,1),(0,-1)\\}$, phương sai nhiễu $N_0=0.5$, và tín hiệu nhận được $r=(0.2,0.7)$. Hãy xác định tín hiệu quyết định theo tiêu chuẩn ML.",
+   "options": [],
+   "answer": "(0, 1)",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      100
+     ],
+     "no": "BT5.5"
+    }
+   ],
+   "explanation": "$d^2$: 1,93; 1,13; 0,13; 2,93. Kết quả không phụ thuộc $N_0$."
+  },
+  {
+   "id": "ce-lec:BT5.6",
+   "subject": "communication-engineering",
+   "chapter": 5,
+   "topic": "Vùng Voronoi",
+   "type": "short",
+   "stem": "Vẽ vùng Voronoi trong không gian tín hiệu 2 chiều cho tập tín hiệu $M=\\{(-1,-1),(-1,1),(1,-1),(1,1)\\}$.",
+   "options": [],
+   "answer": "Bốn góc phần tư, biên là hai trục tọa độ",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      100
+     ],
+     "no": "BT5.6"
+    }
+   ],
+   "explanation": "Đường trung trực giữa các điểm kề là $x=0$ và $y=0$; mỗi điểm ứng với góc phần tư chứa nó. Bài giảng: tr. 99."
+  },
+  {
+   "id": "ce-lec:BT5.7",
+   "subject": "communication-engineering",
+   "chapter": 12,
+   "topic": "Mô phỏng ML cho BPSK",
+   "type": "essay",
+   "stem": "Viết chương trình Matlab/Python mô phỏng việc ra quyết định theo tiêu chuẩn ML cho tín hiệu BPSK trong kênh AWGN. Vẽ đồ thị xác suất lỗi bit (BER) theo $E_b/N_0$ và so sánh với công thức lý thuyết.",
+   "options": [],
+   "answer": null,
+   "answer_source": null,
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      100
+     ],
+     "no": "BT5.7"
+    }
+   ],
+   "note": "Bài lập trình. Công thức đối chiếu: $\\frac12\\mathrm{erfc}\\sqrt{E_b/N_0}$; quyết định ML là lấy dấu của mẫu thu."
+  },
+  {
+   "id": "ce-lec:BT5.8",
+   "subject": "communication-engineering",
+   "chapter": 5,
+   "topic": "Vùng Voronoi",
+   "type": "short",
+   "stem": "Giải thích ý nghĩa của đường biên trong các sơ đồ Voronoi đối với khả năng phân biệt tín hiệu ở bộ thu. Điều gì xảy ra với hình dạng vùng Voronoi khi nhiễu tăng?",
+   "options": [],
+   "answer": "Hình dạng vùng Voronoi không đổi khi nhiễu tăng, chỉ xác suất vượt biên tăng",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      100,
+      101
+     ],
+     "no": "BT5.8"
+    }
+   ],
+   "explanation": "Đường biên là tập điểm cách đều hai tín hiệu; điểm thu vượt biên thì bộ thu quyết định sai. Vùng Voronoi chỉ phụ thuộc vị trí các tín hiệu (với ký hiệu đồng xác suất). Nhiễu lớn làm đám mây điểm thu rộng ra nên dễ vượt biên hơn."
+  },
+  {
+   "id": "ce-lec:BT5.9",
+   "subject": "communication-engineering",
+   "chapter": 5,
+   "topic": "Tiêu chuẩn ML trong kênh fading",
+   "type": "short",
+   "stem": "Trong thực tế, chất lượng tín hiệu có thể bị suy hao theo khoảng cách và tán xạ bởi hiệu ứng đa đường được mô tả bằng phân bố Rayleigh. Đối với kênh truyền Rayleigh fading, tiêu chuẩn ML có còn tương đương với khoảng cách Euclid ngắn nhất hay không? Giải thích và đề xuất cách điều chỉnh tiêu chuẩn.",
+   "options": [],
+   "answer": "Không còn tương đương trực tiếp; nếu biết hệ số kênh h thì dùng $\\arg\\min\\|\\rho-hs_i\\|^2$",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      101
+     ],
+     "no": "BT5.9"
+    }
+   ],
+   "explanation": "Mô hình $\\rho=hs_i+n$. Khi biết $h$ (ước lượng bằng tín hiệu hoa tiêu), $\\rho$ có điều kiện vẫn là Gauss quanh $hs_i$ nên ML là khoảng cách tới chùm đã nhân $h$, hoặc cân bằng kênh $\\rho/h$ rồi so với $s_i$. Nếu không biết $h$, phải lấy trung bình hàm hợp lẽ theo phân bố Rayleigh hoặc dùng điều chế vi sai.",
+   "note": "Phần này mở rộng ngoài nội dung bài giảng."
+  },
+  {
+   "id": "ce-lec:BT6.1",
+   "subject": "communication-engineering",
+   "chapter": 6,
+   "topic": "Bộ lọc phối hợp",
+   "type": "short",
+   "stem": "Cho tín hiệu $s(t)$ được định nghĩa như sau $s(t)=1$ nếu $0\\le t\\le T$; $0$ trường hợp khác (6.22). Hãy thực hiện các yêu cầu sau\na) Định nghĩa và vẽ bộ lọc phối hợp $h(t)$ cho tín hiệu $s(t)$.\nb) Cho tín hiệu $s(t)$ qua bộ lọc phối hợp $h(t)$. Định nghĩa và vẽ dạng xung của tín hiệu $y(t)$ sau bộ lọc.",
+   "options": [],
+   "answer": "a) $h(t)=s(T-t)=1$ trên [0, T]; b) $y(t)=t$ trên [0, T], $2T-t$ trên [T, 2T]",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      117,
+      118
+     ],
+     "no": "BT6.1"
+    }
+   ],
+   "explanation": "$y(t)$ là xung tam giác, đỉnh $T$ (bằng năng lượng của $s$) tại $t=T$. Bài giảng: tr. 108–109."
+  },
+  {
+   "id": "ce-lec:BT6.2",
+   "subject": "communication-engineering",
+   "chapter": 6,
+   "topic": "Bộ lọc phối hợp",
+   "type": "short",
+   "stem": "Cho chùm tín hiệu $M=\\{s_1(t)=P_T(t),\\ s_2(t)=-P_T(t)\\}$, thực hiện các yêu cầu sau:\na) Vẽ dạng sóng truyền cho chuỗi $u_T=(101010\\ldots)$.\nb) Xác định bộ lọc phối hợp.\nc) Vẽ đầu ra bộ lọc phối hợp (trong trường hợp không tạp âm).\nd) Kiểm chứng giá trị mẫu đầu ra MF (tại $t=(n+1)T$) với các ký tự đã truyền.",
+   "options": [],
+   "answer": "Mẫu $+\\sqrt T,-\\sqrt T,+\\sqrt T,-\\sqrt T,\\ldots$",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      118
+     ],
+     "no": "BT6.2"
+    }
+   ],
+   "explanation": "Quy ước bit 1 → $s_1$. b) $h(t)=\\frac1{\\sqrt T}P_T(t)$. c) Đường gấp khúc đi từ 0 lên $+\\sqrt T$ tại $T$, xuống $-\\sqrt T$ tại $2T$, … Bài tương tự với chuỗi 110010: ce-bt03 bài 6."
+  },
+  {
+   "id": "ce-lec:BT6.3",
+   "subject": "communication-engineering",
+   "chapter": 6,
+   "topic": "Phép chiếu và quyết định ML",
+   "type": "short",
+   "stem": "Giả sử có chùm tín hiệu nhị phân $M=\\{s_1(t)=A\\cos(2\\pi f_ct),\\ s_2(t)=-A\\cos(2\\pi f_ct)\\}$ với $0\\le t<T$.\na) Xây dựng cơ sở trực chuẩn $B$.\nb) Tính các hệ số chiếu $\\rho_j$ khi tín hiệu nhận được là $s_1(t)$ bị cộng thêm nhiễu trắng Gaussian $n(t)$.\nc) Áp dụng tiêu chuẩn ML để xác định ký tự thu.",
+   "options": [],
+   "answer": "b) $\\rho_1=A\\sqrt{T/2}+n_1$, $n_1\\sim\\mathcal N(0,N_0/2)$; c) chọn $s_1$ nếu $\\rho_1>0$, ngược lại $s_2$",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      118
+     ],
+     "no": "BT6.3"
+    }
+   ],
+   "explanation": "a) $b_1(t)=\\sqrt{2/T}\\cos(2\\pi f_ct)$ (khi $f_cT$ nguyên). c) Hai điểm $\\pm A\\sqrt{T/2}$ đối xứng qua 0 nên ngưỡng là 0."
+  },
+  {
+   "id": "ce-lec:BT6.4",
+   "subject": "communication-engineering",
+   "chapter": 6,
+   "topic": "Bộ thu QPSK",
+   "type": "essay",
+   "stem": "Một hệ thống sử dụng điều chế QPSK với $m=4$ tín hiệu trong chùm $M$, mỗi ký hiệu mang $k=2$ bit.\na) Viết biểu thức toán học của các tín hiệu $s_i(t)$ trong $M$.\nb) Xây dựng sơ đồ bộ thu dùng bộ lọc phối hợp cho hệ thống này.\nc) Mô phỏng tín hiệu thu và đầu ra bộ lọc phối hợp khi có nhiễu AWGN với $E_b/N_0=10$ dB.",
+   "options": [],
+   "answer": null,
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      118
+     ],
+     "no": "BT6.4"
+    }
+   ],
+   "explanation": "a) $s_i(t)=\\sqrt{\\frac{2E_s}T}P_T(t)\\cos\\left(2\\pi f_0t+(2i-1)\\frac\\pi4\\right),\\ i=1..4$. b) Hai nhánh: bộ lọc phối hợp với $\\sqrt{2/T}P_T\\cos2\\pi f_0t$ và $-\\sqrt{2/T}P_T\\sin2\\pi f_0t$, lấy mẫu tại $(n+1)T$, bộ quyết định theo dấu từng nhánh, giải ánh xạ Gray. c) Phần lập trình; mã tham khảo tr. 273–280, BER lý thuyết ở 10 dB là $3{,}9\\cdot10^{-6}$."
+  },
+  {
+   "id": "ce-lec:BT6.5",
+   "subject": "communication-engineering",
+   "chapter": 6,
+   "topic": "Đồng bộ ký hiệu",
+   "type": "short",
+   "stem": "Trong một hệ thống, tốc độ bit $R_b=1$ Mbps và mỗi ký hiệu mang $k=3$ bit.\na) Xác định tốc độ ký hiệu $R$ và chu kỳ ký hiệu $T$.\nb) Cho biết tần suất lấy mẫu cần thiết ở đầu ra bộ lọc phối hợp.\nc) Giải thích vì sao việc đồng bộ ký hiệu là quan trọng trong hệ thống này.",
+   "options": [],
+   "answer": "a) R ≈ 333,3 ksym/s, T = 3 µs; b) 333,3 nghìn mẫu/s (1 mẫu mỗi ký hiệu)",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      118
+     ],
+     "no": "BT6.5"
+    }
+   ],
+   "explanation": "c) Mẫu phải lấy đúng $t=(n+1)T$, khi đầu ra bộ lọc đạt đỉnh; lệch thời điểm làm giảm biên độ mẫu và trộn ký hiệu lân cận. Với 8 mức tín hiệu, các điểm gần nhau nên càng nhạy. Bài giảng: tr. 112–113."
+  },
+  {
+   "id": "ce-lec:BT6.6",
+   "subject": "communication-engineering",
+   "chapter": 6,
+   "topic": "Bộ thu tương quan",
+   "type": "short",
+   "stem": "Một bộ thu tương quan sử dụng $m=3$ tín hiệu trong chùm $M$, mỗi tín hiệu có năng lượng khác nhau: $E_{s_1}=1,\\ E_{s_2}=2,\\ E_{s_3}=1.5$ (đơn vị: Joule).\na) Viết tiêu chuẩn quyết định ML dưới dạng giá trị tương quan và năng lượng tín hiệu.\nb) Với các giá trị tương quan đo được lần lượt là $R_{\\rho,s_1}=0.9,\\ R_{\\rho,s_2}=1.5,\\ R_{\\rho,s_3}=1.0$, xác định tín hiệu được chọn.",
+   "options": [],
+   "answer": "b) $s_2$",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      118
+     ],
+     "no": "BT6.6"
+    }
+   ],
+   "explanation": "a) $s_R=\\arg\\max_i\\left[R_{\\rho,s_i}-\\frac12E_{s_i}\\right]$. b) $0{,}4;\\ 0{,}5;\\ 0{,}25$. Bài giảng: tr. 115–116."
+  },
+  {
+   "id": "ce-lec:BT6.7",
+   "subject": "communication-engineering",
+   "chapter": 6,
+   "topic": "SNR của bộ lọc phối hợp",
+   "type": "short",
+   "stem": "Giả sử tín hiệu phát là $s(t)=\\sqrt{\\frac{2E_b}T}\\cos(2\\pi f_ct)$, truyền qua kênh AWGN với mật độ phổ công suất $N_0/2$.\na) Xây dựng bộ lọc phối hợp tối ưu cho tín hiệu này.\nb) Tính tỷ số SNR tại đầu ra bộ lọc phối hợp.\nc) So sánh SNR đầu ra của bộ lọc phối hợp với SNR khi dùng bộ tích phân thông thường.",
+   "options": [],
+   "answer": "b) $\\frac{2E_b}{N_0}$; c) bộ tích phân thông thường cho SNR ≈ 0",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      119
+     ],
+     "no": "BT6.7"
+    }
+   ],
+   "explanation": "a) $h(t)=s(T-t)$, tỉ lệ với $\\cos(2\\pi f_c(T-t))$ trên $[0,T]$. b) Năng lượng của $s$ là $E_b$, $SNR=\\frac{E_b}{N_0/2}$. c) Tích phân trực tiếp $\\int_0^T\\cos(2\\pi f_ct)dt=0$ khi $f_cT$ nguyên, nên tín hiệu bị triệt; phải nhân với sóng mang trước khi tích phân, khi đó tương đương bộ lọc phối hợp."
+  },
+  {
+   "id": "ce-lec:BT6.8",
+   "subject": "communication-engineering",
+   "chapter": 6,
+   "topic": "Bộ lọc phối hợp",
+   "type": "short",
+   "stem": "Cho hệ thống truyền thông $r(t)=s(t)+n(t)$ với $s(t)$ là tín hiệu phát và $n(t)$ là nhiễu AWGN. Chứng minh nếu lựa chọn bộ lọc phối hợp $h(t)=s(T-t)$ (6.23) thì SNR sẽ đạt cực đại.",
+   "options": [],
+   "answer": "$SNR_{max}=\\frac{2E_s}{N_0}$",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      119
+     ],
+     "no": "BT6.8"
+    }
+   ],
+   "explanation": "Tại $t=T$: phần tín hiệu $\\int s(\\tau)h(T-\\tau)d\\tau$, công suất nhiễu $\\frac{N_0}2\\int h^2$. Cauchy–Schwarz: $\\left(\\int s(\\tau)h(T-\\tau)d\\tau\\right)^2\\le\\int s^2\\int h^2$ nên $SNR\\le\\frac{2E_s}{N_0}$, dấu bằng khi $h(T-\\tau)=c\\,s(\\tau)$, tức $h(t)=c\\,s(T-t)$."
+  },
+  {
+   "id": "ce-lec:BT7.1",
+   "subject": "communication-engineering",
+   "chapter": 7,
+   "topic": "Hàm erfc",
+   "type": "essay",
+   "stem": "Tại sao trong tính toán xác suất lỗi của hệ thống truyền thông với kênh AWGN chúng ta không quan tâm giá trị của hàm $\\mathrm{erfc}(x)$ với miền xác định $x\\in(-\\infty,0)$?",
+   "options": [],
+   "answer": null,
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      137
+     ],
+     "no": "BT7.1"
+    }
+   ],
+   "explanation": "Đối số là $\\frac d{2\\sqrt{N_0}}$ hoặc $\\sqrt{cE_b/N_0}$, luôn không âm vì khoảng cách và năng lượng không âm. Nếu $x<0$ thì $\\frac12\\mathrm{erfc}(x)>\\frac12$, nghĩa là quyết định tệ hơn đoán ngẫu nhiên, không xảy ra với bộ thu ML. Bài giảng: tr. 130–131."
+  },
+  {
+   "id": "ce-lec:BT7.2",
+   "subject": "communication-engineering",
+   "chapter": 7,
+   "topic": "SER 4-PAM",
+   "type": "short",
+   "stem": "Một không gian tín hiệu gồm bốn tín hiệu $M=\\{s_1=-3A,\\ s_2=-s_3=+A,\\ s_4=+3A\\}$. Hệ thống truyền thông $r=s+n$ với $s\\in M$ và $n\\sim\\mathcal N(0,N_0/2)$. Định nghĩa vùng Voronoi và xây dựng công thức tính xác suất lỗi ký hiệu SER của hệ thống.",
+   "options": [],
+   "answer": "SER $=\\frac34\\mathrm{erfc}\\left(\\frac A{\\sqrt{N_0}}\\right)$",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      137
+     ],
+     "no": "BT7.2"
+    }
+   ],
+   "explanation": "Bốn điểm $-3A,-A,+A,+3A$, biên tại $-2A,0,2A$. Điểm rìa: lỗi $p=\\frac12\\mathrm{erfc}\\frac A{\\sqrt{N_0}}$; điểm giữa: $2p$. Trung bình $\\frac{p+2p+2p+p}4=\\frac32p$."
+  },
+  {
+   "id": "ce-lec:BT7.3",
+   "subject": "communication-engineering",
+   "chapter": 7,
+   "topic": "SER 2-FSK",
+   "type": "short",
+   "stem": "Cho chùm tín hiệu gồm 02 tín hiệu trực giao $s_1(t)$ và $s_2(t)$ được định nghĩa như sau $M=\\left\\{s_1(t)=\\sqrt{\\frac{2E_b}T}\\cos(2\\pi f_0t),\\ s_2(t)=\\sqrt{\\frac{2E_b}T}\\cos(2\\pi f_1t)\\right\\}$ (7.41), với ràng buộc $f_2-f_1=\\frac1T$ để đảm bảo tính trực giao của hai tín hiệu. Giải quyết các vấn đề sau đây:\n1. Tính năng lượng của hai tín hiệu trong một chu kỳ.\n2. Xây dựng cơ sở trực chuẩn và định nghĩa không gian tín hiệu.\n3. Rời rạc hóa hai tín hiệu $s_1(t)$ và $s_2(t)$ dạng véc-tơ.\n4. Cho hệ thống $r=s+n$ với $s$ là tín hiệu trực giao dạng rời rạc và $n\\sim\\mathcal N(0,N_0/2)$. Tính xác suất lỗi của hệ thống.",
+   "options": [],
+   "answer": "1) $E_b$; 3) $(\\sqrt{E_b},0),(0,\\sqrt{E_b})$; 4) $\\frac12\\mathrm{erfc}\\sqrt{\\frac{E_b}{2N_0}}$",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      137
+     ],
+     "no": "BT7.3"
+    }
+   ],
+   "explanation": "2) $b_1=\\sqrt{2/T}\\cos2\\pi f_0t$, $b_2=\\sqrt{2/T}\\cos2\\pi f_1t$; $S=\\{a_1b_1+a_2b_2\\}$. 4) $d=\\sqrt{2E_b}$, $\\frac d{2\\sqrt{N_0}}=\\sqrt{\\frac{E_b}{2N_0}}$. Bài giảng: tr. 142–144.",
+   "note": "Đề gọi hai tần số là $f_0,f_1$ nhưng ràng buộc viết $f_2-f_1$; hiểu là $f_1-f_0=1/T$."
+  },
+  {
+   "id": "ce-lec:BT7.4",
+   "subject": "communication-engineering",
+   "chapter": 7,
+   "topic": "Hàm erfc",
+   "type": "short",
+   "stem": "Chứng minh rằng với phân phối Gaussian chuẩn $n\\sim\\mathcal N(0,\\sigma^2)$, xác suất $\\Pr(n>x)$ có thể viết dưới dạng hàm $\\mathrm{erfc}(x)$ như đã trình bày trong chương, và giải thích ý nghĩa vật lý của kết quả này trong bối cảnh kênh AWGN.",
+   "options": [],
+   "answer": "$\\Pr(n>x)=\\frac12\\mathrm{erfc}\\left(\\frac x{\\sqrt2\\sigma}\\right)$",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      137
+     ],
+     "no": "BT7.4"
+    }
+   ],
+   "explanation": "$\\int_x^\\infty\\frac1{\\sqrt{2\\pi}\\sigma}e^{-u^2/2\\sigma^2}du$, đặt $t=\\frac u{\\sqrt2\\sigma}$ được $\\frac1{\\sqrt\\pi}\\int_{x/\\sqrt2\\sigma}^\\infty e^{-t^2}dt$. Với $\\sigma^2=\\frac{N_0}2$ thành $\\frac12\\mathrm{erfc}\\frac x{\\sqrt{N_0}}$: xác suất nhiễu vượt khoảng cách $x$ từ ký hiệu tới đường biên. Bài giảng: tr. 130–131."
+  },
+  {
+   "id": "ce-lec:BT7.5",
+   "subject": "communication-engineering",
+   "chapter": 7,
+   "topic": "Eb/N0 cần thiết",
+   "type": "short",
+   "stem": "Một hệ thống điều chế nhị phân đối cực có BER được cho bởi công thức: $\\Pr_b(e)=\\frac12\\mathrm{erfc}\\sqrt{\\frac{E_b}{N_0}}$ (7.42). Tính giá trị $E_b/N_0$ (theo đơn vị dB) cần thiết để đạt $BER=10^{-5}$. So sánh kết quả này với trường hợp yêu cầu $BER=10^{-3}$ và nhận xét.",
+   "options": [],
+   "answer": "≈ 9,59 dB; với 10⁻³ là ≈ 6,79 dB",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      137
+     ],
+     "no": "BT7.5"
+    }
+   ],
+   "explanation": "Chỉ cần thêm 2,8 dB để giảm BER 100 lần, vì erfc giảm theo hàm mũ. Bài giảng: tr. 135–136."
+  },
+  {
+   "id": "ce-lec:BT7.6",
+   "subject": "communication-engineering",
+   "chapter": 12,
+   "topic": "Mô phỏng BER BPSK",
+   "type": "essay",
+   "stem": "Viết chương trình Matlab hoặc Python để vẽ đường cong BER lý thuyết của hệ thống BPSK trong kênh AWGN và so sánh với kết quả BER thu được từ mô phỏng Monte Carlo. Chú ý:\n- Trục hoành: $E_b/N_0$ từ 0 đến 12 [dB].\n- Trục tung: BER trên thang logarit.\n- Nhận xét sự khớp giữa kết quả mô phỏng và công thức lý thuyết.",
+   "options": [],
+   "answer": null,
+   "answer_source": null,
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      137,
+      138
+     ],
+     "no": "BT7.6"
+    }
+   ],
+   "note": "Bài lập trình. Ở 12 dB, BER lý thuyết là 9,0·10⁻⁹ nên mô phỏng cần trên 10¹⁰ bit; thường chỉ mô phỏng tới khoảng 8–10 dB."
+  },
+  {
+   "id": "ce-lec:BT8.6",
+   "subject": "communication-engineering",
+   "chapter": 8,
+   "topic": "Mật độ phổ công suất",
+   "type": "short",
+   "stem": "Một tín hiệu tắt dần trong miền thời gian có dạng $p(t)=\\frac{\\sin(\\pi t/T)}{\\pi t/T}$. Hãy xác định các yêu cầu sau\n1. Tìm biến đổi Fourier $P(f)$ của $p(t)$ và biểu diễn dưới dạng hàm rect.\n2. Xác định và vẽ hàm mật độ phổ công suất $G_s(f)$ khi $A=1$ và $T=1$ [s].",
+   "options": [],
+   "answer": "1) $P(f)=T\\,\\mathrm{rect}(fT)$; 2) $G_s(f)=\\mathrm{rect}(f)$, bằng 1 trên |f| ≤ 0,5 Hz",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      159
+     ],
+     "no": "BT8.6"
+    }
+   ],
+   "explanation": "Với ký hiệu $\\pm A$: $G_s=\\frac{A^2}T|P(f)|^2=A^2T\\,\\mathrm{rect}(fT)$. Bài giảng: tr. 156–157."
+  },
+  {
+   "id": "ce-lec:BT9.3",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Bộ lọc root raised cosine",
+   "type": "short",
+   "stem": "Cho bộ lọc raised cosine định nghĩa trong (9.28). Biết bộ lọc bên phát và bên thu là giống nhau $p(t)=q(t)$. Tìm $p(t)$.",
+   "options": [],
+   "answer": "$p(t)$ là root raised cosine: $p(t)=\\dfrac{4\\alpha}{\\pi\\sqrt T}\\cdot\\dfrac{\\cos((1+\\alpha)\\pi t/T)+\\frac T{4\\alpha t}\\sin((1-\\alpha)\\pi t/T)}{1-(4\\alpha t/T)^2}$",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      182
+     ],
+     "no": "BT9.3"
+    }
+   ],
+   "explanation": "$P(f)=\\sqrt{X(f)}$ rồi biến đổi Fourier ngược. Bài giảng: tr. 178–181."
+  },
+  {
+   "id": "ce-lec:BT9.7",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Bộ lọc raised cosine",
+   "type": "short",
+   "stem": "Một hệ thống truyền được yêu cầu không gây nhiễu liên ký hiệu và sử dụng băng thông không vượt quá 2.5 MHz. Nếu tốc độ ký hiệu $R=1/T=1$ MHz, hãy giải quyết các vấn đề sau\n1. Xác định giá trị $\\alpha$ tối đa mà hệ thống raised cosine có thể sử dụng.\n2. Nếu sử dụng bộ lọc RRC tại cả phía phát và thu, hãy viết công thức tính $P(f)$ và xác định băng thông mỗi bên.",
+   "options": [],
+   "answer": "1) α = 1; 2) $P(f)=\\sqrt{X(f)}$, băng thông 1 MHz với α = 1",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      183
+     ],
+     "no": "BT9.7"
+    }
+   ],
+   "explanation": "$B=\\frac{1+\\alpha}2R\\le2{,}5$ cho $\\alpha\\le4$, nhưng $\\alpha$ chỉ nằm trong $[0,1]$ nên lấy $\\alpha=1$, $B=1$ MHz. (Tính theo thông dải $B=(1+\\alpha)R=2$ MHz cũng vẫn thỏa mãn.) Với $\\alpha=1$: $P(f)=\\sqrt T\\cos\\frac{\\pi|f|T}2$ khi $|f|\\le\\frac1T$."
+  },
+  {
+   "id": "ce-lec:BT9.8",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Bộ lọc raised cosine",
+   "type": "short",
+   "stem": "Giả sử tín hiệu $x(t)$ có dạng $x(t)=\\frac{\\sin(\\pi t/T)}{\\pi t/T}\\cdot\\frac{\\cos(\\pi t/T)}{1-(2t/T)^2}$. Hãy giải quyết các yêu cầu sau\n1. Tìm phổ của tín hiệu $x(t)$, ký hiệu là $X(f)$.\n2. Kiểm tra tiêu chuẩn Nyquist trong miền tần số với các lựa chọn $f_{max}<\\frac1{2T}$, $f_{max}=\\frac1{2T}$, và $f_{max}>\\frac1{2T}$.",
+   "options": [],
+   "answer": "1) $X(f)=\\frac T2[1+\\cos(\\pi fT)]$ khi $|f|\\le\\frac1T$, 0 khác (raised cosine với α = 1)",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      183
+     ],
+     "no": "BT9.8"
+    }
+   ],
+   "explanation": "2) Phổ thật kéo tới $\\frac1T$. Giữ nguyên phổ ($f_{max}=\\frac1T>\\frac1{2T}$): $X(f)+X(f-\\frac1T)=T$, thỏa mãn. Nếu cắt ở $f_{max}<\\frac1{2T}$ thì tổng có khoảng trống; cắt đúng $\\frac1{2T}$ thì tổng bằng $X(f)$, không phải hằng số. Cả hai trường hợp cắt đều gây ISI. Bài giảng: tr. 174–179."
+  },
+  {
+   "id": "ce-lec:BT9.9",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Bộ lọc raised cosine",
+   "type": "short",
+   "stem": "Giả sử tín hiệu $x(t)$ có dạng $x(t)=\\frac{\\sin(\\pi t/T)}{\\pi t/T}\\cdot\\frac{\\cos(\\alpha\\pi t/T)}{1-(2\\alpha t/T)^2}$. Hãy giải quyết các yêu cầu sau\n1. Tìm phổ của tín hiệu $x(t)$, ký hiệu là $X(f)$.\n2. Kiểm tra tiêu chuẩn Nyquist trong miền tần số với các lựa chọn $f_{max}<\\frac{1+\\alpha}{2T}$, $f_{max}=\\frac{1+\\alpha}{2T}$, và $f_{max}>\\frac{1+\\alpha}{2T}$.",
+   "options": [],
+   "answer": "1) $X(f)=T$ khi $|f|\\le\\frac{1-\\alpha}{2T}$; $\\frac T2\\left[1-\\sin\\left(\\frac{\\pi T}\\alpha\\left(|f|-\\frac1{2T}\\right)\\right)\\right]$ khi $\\frac{1-\\alpha}{2T}<|f|\\le\\frac{1+\\alpha}{2T}$; 0 khác",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      184
+     ],
+     "no": "BT9.9"
+    }
+   ],
+   "explanation": "2) $f_{max}\\ge\\frac{1+\\alpha}{2T}$: giữ đủ phổ, phần chuyển tiếp của hai bản sao kề nhau bù nhau, tổng bằng $T$, không có ISI. $f_{max}<\\frac{1+\\alpha}{2T}$: mất phần đuôi, tổng nhỏ hơn $T$ ở vùng chuyển tiếp, có ISI (ví dụ số ở ce-bt04 bài 9). Bài giảng: tr. 178–179."
+  },
+  {
+   "id": "ce-lec:BT10.1",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Tốc độ bit lớn nhất",
+   "type": "short",
+   "stem": "Cho một kênh băng tần cơ sở với băng thông $B=4000$ [Hz], hãy tính tốc độ truyền bit lớn nhất $R_b$ chúng ta có thể truyền qua kênh này với không gian 2-PAM trong hai trường hợp:\n1. Bộ lọc thông thấp lý tưởng.\n2. Bộ lọc RRC filter với $\\alpha=0.25$.",
+   "options": [],
+   "answer": "1) 8 kbps; 2) 6,4 kbps",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      219
+     ],
+     "no": "BT10.1"
+    }
+   ],
+   "explanation": "$R_b=\\frac{2B}{1+\\alpha}$. Cùng dữ kiện với ce-bt05 bài 1."
+  },
+  {
+   "id": "ce-lec:BT10.2",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Tốc độ bit lớn nhất",
+   "type": "short",
+   "stem": "Cho một kênh băng tần cơ sở với băng thông $B=4000$ [Hz], hãy tính tốc độ truyền bit lớn nhất $R_b$ chúng ta có thể truyền qua kênh này với không gian 256-PAM trong hai trường hợp:\n1. Bộ lọc thông thấp.\n2. Bộ lọc RRC với hệ số cuốn $\\alpha=0.2$.",
+   "options": [],
+   "answer": "1) 64 kbps; 2) ≈ 53,3 kbps",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      219
+     ],
+     "no": "BT10.2"
+    }
+   ],
+   "explanation": "$k=8$: $R_b=\\frac{2\\cdot8\\cdot4000}{1+\\alpha}$. Bài giảng: tr. 215–216."
+  },
+  {
+   "id": "ce-lec:BT10.4",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "BER 2-PAM",
+   "type": "short",
+   "stem": "Xét hệ thống sử dụng điều chế 2-PAM trên kênh AWGN với $E_b/N_0=8$ [dB]. Tính xác suất lỗi bit lý thuyết và giải thích ý nghĩa kết quả.",
+   "options": [],
+   "answer": "≈ 1,91·10⁻⁴",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      219
+     ],
+     "no": "BT10.4"
+    }
+   ],
+   "explanation": "$\\frac12\\mathrm{erfc}\\sqrt{10^{0,8}}$. Trung bình khoảng 5200 bit truyền đi có 1 bit lỗi. Bài giảng: tr. 198."
+  },
+  {
+   "id": "ce-lec:BT10.5",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Năng lượng m-PAM",
+   "type": "short",
+   "stem": "Cho không gian tín hiệu PAM một chiều với cơ sở trực chuẩn $b_1(t)=\\frac1{\\sqrt T}P_T(t)$. Tính năng lượng của từng tín hiệu trong hệ thống 2-PAM và 4-PAM. Hệ số điều chế $k=\\log_2m$.",
+   "options": [],
+   "answer": "2-PAM (±A): $A^2$ mỗi tín hiệu, $E_b=A^2$; 4-PAM (±A, ±3A): $A^2$ và $9A^2$, $E_s=5A^2$, $E_b=2{,}5A^2$",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      219,
+      220
+     ],
+     "no": "BT10.5"
+    }
+   ],
+   "explanation": "Với $s_i=a_iA\\,b_1(t)$ thì $E_{s_i}=a_i^2A^2$ vì $b_1$ có năng lượng 1."
+  },
+  {
+   "id": "ce-lec:BT10.7",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Băng thông 8-PAM",
+   "type": "short",
+   "stem": "Một hệ thống truyền sử dụng 8-PAM và bộ lọc RRC với $\\alpha=0.3$. Tính băng thông chiếm dụng và hiệu quả sử dụng phổ của hệ thống nếu tốc độ bit $R_b=48$ [kbps].",
+   "options": [],
+   "answer": "B = 10,4 kHz; η ≈ 4,62 bps/Hz",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      220
+     ],
+     "no": "BT10.7"
+    }
+   ],
+   "explanation": "$R=\\frac{48}3=16$ kBd; $B=\\frac{16}2\\cdot1{,}3=10{,}4$ kHz; $\\eta=\\frac{2\\cdot3}{1{,}3}$."
+  },
+  {
+   "id": "ce-lec:BT10.8",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Điều chế tuyến tính",
+   "type": "short",
+   "stem": "Xét hệ thống điều chế tuyến tính sử dụng tín hiệu $p(t)\\cos(2\\pi f_0t)$ với $p(t)$ là bộ lọc thông thấp lý tưởng. Hãy xác định phổ công suất tín hiệu truyền đi. Giải thích tại sao BER không đổi nếu thực hiện giải điều chế đúng tại phía thu.",
+   "options": [],
+   "answer": "$G'(f)=\\frac14[G(f-f_0)+G(f+f_0)]$, hai khối chữ nhật rộng $\\frac1T$ quanh $\\pm f_0$",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      220
+     ],
+     "no": "BT10.8"
+    }
+   ],
+   "explanation": "$G(f)$ là phổ băng cơ sở, phẳng trong $|f|\\le\\frac1{2T}$. BER chỉ phụ thuộc khoảng cách giữa các điểm tín hiệu so với $N_0$; nhân sóng mang chỉ đổi véc-tơ cơ sở, với cùng $E_b$ thì chùm tín hiệu không đổi. Giải điều chế đúng tần số và pha đưa tín hiệu về nguyên trạng. Bài giảng: tr. 216–218."
+  },
+  {
+   "id": "ce-lec:BT10.9",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "So sánh hai hệ PAM",
+   "type": "short",
+   "stem": "So sánh hiệu quả sử dụng phổ $\\eta$ và độ nhạy với nhiễu của hai hệ thống sử dụng cùng tốc độ bit:\n- Hệ thống A: 2-PAM sử dụng bộ lọc thông thấp lý tưởng.\n- Hệ thống B: 8-PAM sử dụng bộ lọc RRC với $\\alpha=0.5$.\nThảo luận ưu nhược điểm của mỗi hệ thống trong thực tế.",
+   "options": [],
+   "answer": "$\\eta_A=2$, $\\eta_B=4$ bps/Hz; hệ B cần thêm ≈ 8,45 dB",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      220
+     ],
+     "no": "BT10.9"
+    }
+   ],
+   "explanation": "$\\eta_B=\\frac{2\\cdot3}{1{,}5}$. $d_{min}^2$ của A gấp 7 lần B ở cùng $E_b$. A chống nhiễu tốt nhưng bộ lọc lý tưởng không thực hiện được; B tiết kiệm nửa băng thông, bộ lọc khả thi, nhưng cần SNR cao. Tính tương tự với $\\alpha=0{,}3$: ce-bt05 bài 5."
+  },
+  {
+   "id": "ce-lec:BT11.1",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "Tốc độ bit lớn nhất",
+   "type": "short",
+   "stem": "Cho một hệ thống truyền thông với băng thông $B=4000$ [Hz], tập trung vào tần số $f_0=2$ GHz, xác định tốc độ bit tối đa $R_b$ sử dụng điều chế 2-PSK trong hai trường hợp sau:\n1. Bộ lọc thông thấp lý tưởng.\n2. Bộ lọc RRC với hệ số cuốn $\\alpha=0.2$.",
+   "options": [],
+   "answer": "1) 4 kbps; 2) ≈ 3,33 kbps",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      261
+     ],
+     "no": "BT11.1"
+    }
+   ],
+   "explanation": "Thông dải: $R=\\frac B{1+\\alpha}$, $k=1$."
+  },
+  {
+   "id": "ce-lec:BT11.6",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "BER 16-PSK",
+   "type": "short",
+   "stem": "Một hệ thống truyền dữ liệu sử dụng điều chế 16-PSK trên kênh AWGN với tỷ lệ $E_b/N_0=12$ [dB]. Hãy tính xấp xỉ xác suất lỗi bit sử dụng biểu thức gần đúng trong chương.",
+   "options": [],
+   "answer": "≈ 7,0·10⁻³",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      261
+     ],
+     "no": "BT11.6"
+    }
+   ],
+   "explanation": "$\\frac14\\mathrm{erfc}\\sqrt{4\\sin^2(\\pi/16)\\cdot15{,}85}$. Bài giảng: tr. 259."
+  },
+  {
+   "id": "ce-lec:1.8",
+   "subject": "communication-engineering",
+   "chapter": 1,
+   "topic": "Kênh truyền",
+   "type": "multiple",
+   "stem": "Sóng vô tuyến là các sóng điện từ với các bước sóng nằm trong dải từ 1 mm đến 100,000 km. Các sóng vô tuyến được chia làm 4 loại dựa trên tần số: sóng dài, sóng trung, sóng ngắn và sóng cực ngắn.\n| Loại sóng | Bước sóng | Đặc điểm |\n|---|---|---|\n| Sóng dài | ≥ 1000 m | Có năng lượng thấp, bị các vật trên mặt đất hấp thụ mạnh nhưng nước lại hấp thụ ít. |\n| Sóng trung | 100 – 1000 m | Ban ngày bị tầng điện li hấp thụ mạnh, ban đêm bị tầng điện li phản xạ. |\n| Sóng ngắn | 10 – 100 m | Có năng lượng lớn, bị phản xạ nhiều lần giữa tầng điện li và mặt đất. |\n| Sóng cực ngắn | 1 – 10 m | Có năng lượng rất lớn, xuyên qua tầng điện li vào vũ trụ. |\nDựa vào bảng tính chất của các loại sóng vô tuyến trên, những loại sóng vô tuyến nào phù hợp với việc truyền thông, liên lạc trên mặt đất?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sóng dài."
+    },
+    {
+     "key": "B",
+     "text": "Sóng trung."
+    },
+    {
+     "key": "C",
+     "text": "Sóng ngắn."
+    },
+    {
+     "key": "D",
+     "text": "Sóng cực ngắn."
+    }
+   ],
+   "answer": [
+    "B",
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      27
+     ],
+     "no": "1.8"
+    }
+   ],
+   "note": "Nguồn không có đáp án. C chắc chắn theo bảng; B chỉ đúng vào ban đêm, được chọn vì đề hỏi \"những loại\"."
+  },
+  {
+   "id": "ce-lec:2.13",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tín hiệu ngẫu nhiên",
+   "type": "single",
+   "stem": "Cho tín hiệu rời rạc ngẫu nhiên $x[n]$ được xác định bởi $x[n]=x[n-1]+1,\\ \\forall n\\ge1$; $x[n]=0,\\ \\forall n<0$, trong đó $x[0]\\sim\\mathcal N(0,1)$. Kỳ vọng của tín hiệu $x[n]$ là",
+   "options": [
+    {
+     "key": "A",
+     "text": "$E\\{x[n]\\}=n,\\ \\forall n\\ge1$."
+    },
+    {
+     "key": "B",
+     "text": "$E\\{x[n]\\}=0,\\ \\forall n\\ge1$."
+    },
+    {
+     "key": "C",
+     "text": "$E\\{x[n]\\}=n-1,\\ \\forall n\\ge1$."
+    },
+    {
+     "key": "D",
+     "text": "$E\\{x[n]\\}=1,\\ \\forall n\\ge1$."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      46
+     ],
+     "no": "2.13"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:2.20",
+   "subject": "communication-engineering",
+   "chapter": 2,
+   "topic": "Tín hiệu ngẫu nhiên",
+   "type": "single",
+   "stem": "Cho tín hiệu rời rạc ngẫu nhiên $x[n]$ được xác định bởi $x[n]=\\dfrac{x[n-1]+x[n-2]}2,\\ \\forall n\\ge2$; $x[n]=0,\\ \\forall n<0$, trong đó $x[0],x[1]$ là hai biến ngẫu nhiên độc lập, có phân phối chuẩn tắc ($x[0],x[1]\\sim\\mathcal N(0,1)$). Trong các phát biểu sau đây, những phát biểu nào là chính xác?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Với mọi $n\\ge0$, ta có $E\\{x[n]\\}=0$."
+    },
+    {
+     "key": "B",
+     "text": "Với mọi $n\\ge0$, ta có $x[n]\\sim\\mathcal N(0;1)$."
+    },
+    {
+     "key": "C",
+     "text": "Với mọi $n\\ge0$, ta có $V\\{x[n]\\}=1$."
+    },
+    {
+     "key": "D",
+     "text": "Với mọi $n\\ge2$, ta có $x[n]$ độc lập với $x[n-1]$."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      47,
+      48
+     ],
+     "no": "2.20"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:3.14",
+   "subject": "communication-engineering",
+   "chapter": 3,
+   "topic": "Khoảng cách Hamming",
+   "type": "single",
+   "stem": "Bộ mã sửa lỗi Hamming (7, 4) được định nghĩa như sau: Với mỗi thông điệp $m$ (vector dữ liệu) có chiều dài 4, $m=(m_0,m_1,m_2,m_3)$, ta thêm vào 3 bit kiểm tra để tạo thành từ mã $c=(m_0,m_1,m_2,m_3,p_1,p_2,p_3)$, trong đó $p_1=m_1+m_2+m_3$, $p_2=m_0+m_2+m_3$, $p_3=m_0+m_1+m_2$ (mod 2). Cho hai thông điệp $m_1=(1,0,1,0)$, $m_2=(0,1,0,1)$ thuộc $H_4=\\mathbb Z_2^4$, khoảng cách Hamming giữa hai từ mã tương ứng $c_1$ và $c_2$ là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "3"
+    },
+    {
+     "key": "B",
+     "text": "1"
+    },
+    {
+     "key": "C",
+     "text": "2"
+    },
+    {
+     "key": "D",
+     "text": "7"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      68,
+      69
+     ],
+     "no": "3.14"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:6.1",
+   "subject": "communication-engineering",
+   "chapter": 6,
+   "topic": "Bộ lọc phối hợp",
+   "type": "single",
+   "stem": "Trong một hệ thống truyền thông sử dụng bộ lọc phối hợp, tín hiệu nhận được là $r(t)=s(t)+n(t)$, trong đó $s(t)$ là tín hiệu đã truyền và $n(t)$ là nhiễu Gaussian trắng với mật độ phổ công suất $N_0/2$. Để tối đa hóa tỷ số tín hiệu trên nhiễu SNR tại thời điểm lấy mẫu quyết định, bộ lọc phối hợp nên được thiết kế như thế nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bộ lọc phối hợp nên có đáp ứng xung là dạng đảo thời gian và liên hợp của tín hiệu đã truyền, tức là $h(t)=s^*(T-t)$."
+    },
+    {
+     "key": "B",
+     "text": "Bộ lọc phối hợp nên có đáp ứng xung là chính tín hiệu đã truyền, tức $h(t)=s(t)$."
+    },
+    {
+     "key": "C",
+     "text": "Bộ lọc phối hợp nên có đáp ứng xung là hàm delta $\\delta(t)$."
+    },
+    {
+     "key": "D",
+     "text": "Bộ lọc phối hợp nên có đáp ứng xung là một hàm hằng."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      119
+     ],
+     "no": "6.1"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:6.2",
+   "subject": "communication-engineering",
+   "chapter": 6,
+   "topic": "Bộ lọc phối hợp",
+   "type": "multiple",
+   "stem": "Những phát biểu nào sau đây là chính xác về bộ lọc phối hợp (matched filter)?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bộ lọc phối hợp là một hệ tuyến tính."
+    },
+    {
+     "key": "B",
+     "text": "Bộ lọc phối hợp có thể được sử dụng để xác định hình chiếu trực giao của tín hiệu nhận được lên các tín hiệu trong cơ sở trực giao."
+    },
+    {
+     "key": "C",
+     "text": "Bộ lọc phối hợp được dùng để loại bỏ nhiễu khỏi tín hiệu nhận được."
+    },
+    {
+     "key": "D",
+     "text": "Bộ lọc phối hợp có thể tối đa hóa tỷ số tín hiệu trên nhiễu SNR tại thời điểm lấy mẫu quyết định trong kênh nhiễu Gaussian trắng (AWGN)."
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      119
+     ],
+     "no": "6.2"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:6.3",
+   "subject": "communication-engineering",
+   "chapter": 6,
+   "topic": "Tích chập",
+   "type": "multiple",
+   "stem": "Xét một hệ tuyến tính bất biến với đáp ứng xung là $h(t)$. Với tín hiệu đầu vào $x(t)$, tín hiệu đầu ra $y(t)$ tương ứng được xác định bằng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\int_{-\\infty}^{+\\infty}x(t)\\,h(T-t)\\,dt$"
+    },
+    {
+     "key": "B",
+     "text": "$\\int_{-\\infty}^{+\\infty}x(\\tau)\\,h(t-\\tau)\\,d\\tau$"
+    },
+    {
+     "key": "C",
+     "text": "$\\int_{-\\infty}^{+\\infty}x(t-\\tau)\\,h(\\tau)\\,d\\tau$"
+    },
+    {
+     "key": "D",
+     "text": "$\\int_{-\\infty}^{+\\infty}x(t-\\tau)\\,h(t+\\tau)\\,d\\tau$"
+    }
+   ],
+   "answer": [
+    "B",
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      119,
+      120
+     ],
+     "no": "6.3"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:6.4",
+   "subject": "communication-engineering",
+   "chapter": 6,
+   "topic": "Tích chập",
+   "type": "multiple",
+   "stem": "Phép toán tích chập giữa hai tín hiệu $x(t)$ và $y(t)$ được định nghĩa: $z(t)=(x*y)(t)=\\int_{-\\infty}^{+\\infty}x(\\tau)\\,y(t-\\tau)\\,d\\tau$. Trong các phát biểu sau, phát biểu nào là chính xác?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Phép toán tích chập có tính giao hoán: $x(t)*y(t)=y(t)*x(t)$."
+    },
+    {
+     "key": "B",
+     "text": "Phép toán tích chập có tính kết hợp: $x(t)*[y(t)*z(t)]=[x(t)*y(t)]*z(t)$."
+    },
+    {
+     "key": "C",
+     "text": "Phép toán tích chập có tính phân phối: $x(t)*[y(t)+z(t)]=x(t)*y(t)+x(t)*z(t)$."
+    },
+    {
+     "key": "D",
+     "text": "Phép toán tích chập với hàm delta $\\delta(t)$ giữ nguyên tín hiệu ban đầu: $x(t)*\\delta(t)=x(t)$."
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      120
+     ],
+     "no": "6.4"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:6.5",
+   "subject": "communication-engineering",
+   "chapter": 6,
+   "topic": "Bộ lọc phối hợp",
+   "type": "multiple",
+   "stem": "Đâu là những nhược điểm của việc sử dụng bộ lọc phối hợp trong kiến trúc bộ thu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bộ lọc phối hợp yêu cầu kiến thức trước về dạng sóng của tín hiệu đã truyền."
+    },
+    {
+     "key": "B",
+     "text": "Bộ lọc phối hợp có thể không hiệu quả trong môi trường có nhiều loại nhiễu khác nhau."
+    },
+    {
+     "key": "C",
+     "text": "Bộ lọc phối hợp không thể tối ưu hóa tỷ số tín hiệu trên nhiễu (SNR) trong kênh AWGN."
+    },
+    {
+     "key": "D",
+     "text": "Bộ lọc phối hợp có thể phức tạp về mặt tính toán và yêu cầu tài nguyên xử lý cao."
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      120
+     ],
+     "no": "6.5"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:6.6",
+   "subject": "communication-engineering",
+   "chapter": 6,
+   "topic": "Bộ lọc phối hợp",
+   "type": "single",
+   "stem": "Xét tín hiệu đầu vào: $s(t)=t,\\ 0\\le t<1$; $s(t)=0$ ngược lại. Đáp ứng xung của bộ lọc phối hợp tương ứng là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "$h(t)=t,\\ 0\\le t<1$; $h(t)=0$ ngược lại."
+    },
+    {
+     "key": "B",
+     "text": "$h(t)=1-t,\\ 0\\le t<1$; $h(t)=0$ ngược lại."
+    },
+    {
+     "key": "C",
+     "text": "$h(t)=-t,\\ 0\\le t<1$; $h(t)=0$ ngược lại."
+    },
+    {
+     "key": "D",
+     "text": "$h(t)=t-1,\\ 0\\le t<1$; $h(t)=0$ ngược lại."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      120,
+      121
+     ],
+     "no": "6.6"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:6.7",
+   "subject": "communication-engineering",
+   "chapter": 6,
+   "topic": "Bộ lọc phối hợp",
+   "type": "single",
+   "stem": "Đối với một tín hiệu truyền đi $s(t)=A,\\ 0\\le t<T$; $s(t)=0$ ngược lại, tín hiệu nhận được là $r(t)=s(t)+n(t)$, trong đó $n(t)$ là nhiễu Gaussian trắng có mật độ phổ công suất $N_0/2$. Tỷ số tín hiệu trên nhiễu (SNR) tại thời điểm lấy mẫu $t=T$ khi dùng bộ lọc phối hợp là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\dfrac{2A^2T}{N_0}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\dfrac{A^2T}{N_0}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\dfrac{A^2}{N_0T}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\dfrac{A^2T^2}{N_0}$"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      121
+     ],
+     "no": "6.7"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:6.8",
+   "subject": "communication-engineering",
+   "chapter": 6,
+   "topic": "Bộ thu theo không gian tín hiệu",
+   "type": "multiple",
+   "stem": "Bộ thu theo không gian tín hiệu được thiết kế để khôi phục tín hiệu đã truyền dựa trên cơ sở trực chuẩn $B=\\{b_j(t)\\}_{j=1}^d$. Điều nào sau đây là đúng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bộ thu thực hiện $d$ phép chiếu tín hiệu nhận được $r(t)$ lên $d$ vector cơ sở để thu được vector rời rạc $\\mathbf r=(r_1,r_2,\\ldots,r_d)$."
+    },
+    {
+     "key": "B",
+     "text": "Quá trình chiếu tín hiệu $r(t)$ lên $b_j(t)$ có thể thực hiện bằng bộ tích phân trong khoảng $[0,T]$."
+    },
+    {
+     "key": "C",
+     "text": "Vector nhận được $\\mathbf r$ sau đó được đưa vào bộ quyết định để chọn tín hiệu khôi phục $s_R\\in M$ theo tiêu chuẩn ML."
+    },
+    {
+     "key": "D",
+     "text": "Bộ thu theo không gian tín hiệu là cấu trúc tối ưu trong môi trường nhiễu Gaussian trắng (AWGN)."
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      121
+     ],
+     "no": "6.8"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:6.9",
+   "subject": "communication-engineering",
+   "chapter": 6,
+   "topic": "Bộ thu theo không gian tín hiệu",
+   "type": "single",
+   "stem": "Trong bộ thu tín hiệu theo không gian tín hiệu, tiêu chuẩn quyết định tối ưu trong môi trường AWGN là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chọn tín hiệu có năng lượng lớn nhất trong tập tín hiệu $M$."
+    },
+    {
+     "key": "B",
+     "text": "Chọn tín hiệu có độ tương quan nhỏ nhất với nhiễu kênh."
+    },
+    {
+     "key": "C",
+     "text": "Chọn tín hiệu có khoảng cách Euclid nhỏ nhất tới vector thu $\\mathbf r=(r_1,r_2,\\ldots,r_d)$."
+    },
+    {
+     "key": "D",
+     "text": "Chọn tín hiệu có biên độ đỉnh lớn nhất khi đi qua bộ lọc phối hợp."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      121
+     ],
+     "no": "6.9"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:6.10",
+   "subject": "communication-engineering",
+   "chapter": 6,
+   "topic": "Bộ thu tương quan",
+   "type": "single",
+   "stem": "Bộ thu tương quan là một cấu trúc bộ thu thay thế, tương đương về toán học với bộ lọc phối hợp. Chọn những phát biểu đúng:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bộ thu tương quan thực hiện tính $\\int_0^Tr(t)s_i(t)\\,dt$ để đo độ tương đồng giữa tín hiệu thu và từng tín hiệu mẫu."
+    },
+    {
+     "key": "B",
+     "text": "Công thức quyết định ML cho bộ thu tương quan là: $s_R=\\arg\\max_{s_i\\in M}\\left[\\int_0^Tr(t)s_i(t)\\,dt+E_{s_i}\\right]$."
+    },
+    {
+     "key": "C",
+     "text": "Bộ thu tương quan cần sử dụng $d$ bộ tương quan (với $M$ là số tín hiệu) và một bộ quyết định dựa trên giá trị ML."
+    },
+    {
+     "key": "D",
+     "text": "Bộ thu tương quan tối ưu cho kênh AWGN nhưng đòi hỏi ít tính toán hơn so với Bộ Lọc Phối Hợp."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      121,
+      122
+     ],
+     "no": "6.10"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:6.11",
+   "subject": "communication-engineering",
+   "chapter": 6,
+   "topic": "Đồng bộ ký hiệu",
+   "type": "multiple",
+   "stem": "Khi mở rộng sơ đồ bộ thu để xử lý chuỗi tín hiệu, ta xét từng chu kỳ $T$. Chọn các phát biểu đúng:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tại chu kỳ thứ $n$, bộ thu cần dùng cơ sở trực chuẩn dịch đi $nT$ so với cơ sở gốc."
+    },
+    {
+     "key": "B",
+     "text": "Để tính phép chiếu $\\rho_j[n]$ bằng bộ lọc phối hợp, cần lấy mẫu đầu ra tại thời điểm $t=nT$."
+    },
+    {
+     "key": "C",
+     "text": "Đồng bộ ký hiệu yêu cầu bộ thu khôi phục chính xác tốc độ ký hiệu $R=\\frac1T$ và pha tín hiệu thu."
+    },
+    {
+     "key": "D",
+     "text": "Lấy mẫu không chính xác gây sai lệch $\\rho_j[n]$, dẫn tới lỗi khôi phục tín hiệu."
+    }
+   ],
+   "answer": [
+    "A",
+    "C",
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      122
+     ],
+     "no": "6.11"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:6.12",
+   "subject": "communication-engineering",
+   "chapter": 6,
+   "topic": "So sánh các bộ thu",
+   "type": "multiple",
+   "stem": "Chọn những phát biểu đúng khi so sánh các kiến trúc bộ thu:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bộ lọc phối hợp tối ưu duy nhất cho AWGN; trong fading hoặc nhiễu màu hiệu suất giảm đáng kể."
+    },
+    {
+     "key": "B",
+     "text": "Bộ thu tương quan trực quan, dễ hiểu và ít nhánh xử lý hơn so với bộ thu dùng cơ sở trực chuẩn."
+    },
+    {
+     "key": "C",
+     "text": "Bộ lọc phối hợp yêu cầu biết dạng sóng, pha và thời điểm truyền của tín hiệu."
+    },
+    {
+     "key": "D",
+     "text": "Về toán học, bộ lọc phối hợp và bộ thu tương quan tương đương và đều tối ưu ML trong AWGN."
+    }
+   ],
+   "answer": [
+    "A",
+    "C",
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      122
+     ],
+     "no": "6.12"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:6.13",
+   "subject": "communication-engineering",
+   "chapter": 6,
+   "topic": "Phép chiếu",
+   "type": "single",
+   "stem": "Giả sử hệ thống dùng cơ sở trực chuẩn $b(t)=\\frac1{\\sqrt T}P_T(t)$, với $P_T(t)$ là xung chữ nhật độ rộng $T$. Tín hiệu phát: $s_1(t)=5P_T(t)$, không có nhiễu. Tính phép chiếu $r_1$ tại $t=T$.",
+   "options": [
+    {
+     "key": "A",
+     "text": "$r_1=\\frac1{\\sqrt5}$"
+    },
+    {
+     "key": "B",
+     "text": "$r_1=\\frac5{\\sqrt{10}}$"
+    },
+    {
+     "key": "C",
+     "text": "$r_1=5\\sqrt T$"
+    },
+    {
+     "key": "D",
+     "text": "$r_1=5$"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      122,
+      123
+     ],
+     "no": "6.13"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:6.14",
+   "subject": "communication-engineering",
+   "chapter": 6,
+   "topic": "Bộ lọc phối hợp",
+   "type": "single",
+   "stem": "Cho tín hiệu $\\rho(t)=A,\\ 0\\le t\\le T$; $\\rho(t)=0$, khác. Định nghĩa bộ lọc phối hợp với $A=1$.",
+   "options": [
+    {
+     "key": "A",
+     "text": "$h(t)=\\rho(T-t)$"
+    },
+    {
+     "key": "B",
+     "text": "$h(t)=\\dfrac{\\rho(T-t)}{\\sqrt T}$"
+    },
+    {
+     "key": "C",
+     "text": "$h(t)=\\dfrac{\\rho(t)}{\\sqrt T}$"
+    },
+    {
+     "key": "D",
+     "text": "$h(t)=P(t)$"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      123
+     ],
+     "no": "6.14"
+    }
+   ],
+   "note": "Nguồn không có đáp án. Chọn A vì câu 6.15 dùng cùng bộ lọc $h(t)=\\rho(T-t)$ (đầu ra có đỉnh $A^2T$). Nếu bài yêu cầu bộ lọc chuẩn hóa năng lượng đơn vị thì B cũng hợp lệ, chỉ khác một hằng số."
+  },
+  {
+   "id": "ce-lec:6.15",
+   "subject": "communication-engineering",
+   "chapter": 6,
+   "topic": "Bộ lọc phối hợp",
+   "type": "single",
+   "stem": "Cho tín hiệu $\\rho(t)=A,\\ 0\\le t\\le T$; $\\rho(t)=0$, khác. Xác định đầu ra bộ lọc phối hợp $y(t)=\\rho(t)\\otimes h(t)$.",
+   "options": [
+    {
+     "key": "A",
+     "text": "$y(t)=\\{A^2t,\\ 0\\le t\\le T;\\ A^2T,\\ T<t\\le2T;\\ 0,\\ \\text{khác}\\}$"
+    },
+    {
+     "key": "B",
+     "text": "$y(t)=\\{A^2t,\\ 0\\le t\\le T;\\ A^2(T-t),\\ T<t\\le2T;\\ 0,\\ \\text{khác}\\}$"
+    },
+    {
+     "key": "C",
+     "text": "$y(t)=\\{A^2t,\\ 0\\le t\\le T;\\ A^2(2T-t),\\ T<t\\le2T;\\ 0,\\ \\text{khác}\\}$"
+    },
+    {
+     "key": "D",
+     "text": "$y(t)=\\{A^2t,\\ 0\\le t\\le T;\\ A^2(t-T),\\ T<t\\le2T;\\ 0,\\ \\text{khác}\\}$"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      123
+     ],
+     "no": "6.15"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:8.1",
+   "subject": "communication-engineering",
+   "chapter": 8,
+   "topic": "Biến đổi Fourier",
+   "type": "single",
+   "stem": "Xét tín hiệu có dạng $s(t)=e^{-|t|}$. Biểu thức của phổ biên độ $|S(f)|$ của tín hiệu này là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$|S(f)|=\\dfrac1{\\pi(1+4\\pi^2f^2)}$"
+    },
+    {
+     "key": "B",
+     "text": "$|S(f)|=\\dfrac2{1+4\\pi^2f^2}$"
+    },
+    {
+     "key": "C",
+     "text": "$|S(f)|=\\dfrac1{1+4\\pi^2f^2}$"
+    },
+    {
+     "key": "D",
+     "text": "$|S(f)|=\\dfrac{2\\pi}{1+4\\pi^2f^2}$"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      159
+     ],
+     "no": "8.1"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:8.2",
+   "subject": "communication-engineering",
+   "chapter": 8,
+   "topic": "Biến đổi Fourier",
+   "type": "single",
+   "stem": "Xét tín hiệu có dạng $s(t)=A\\cos(2\\pi f_0t)\\,e^{-2\\pi f_1t}$. Biểu thức của biến đổi Fourier $S(f)$ của tín hiệu này là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$S(f)=\\frac A2[\\delta(f+f_1-f_0)+\\delta(f+f_1+f_0)]$"
+    },
+    {
+     "key": "B",
+     "text": "$S(f)=A[\\delta(f-f_1-f_0)+\\delta(f-f_1+f_0)]$"
+    },
+    {
+     "key": "C",
+     "text": "$S(f)=\\frac A2[\\delta(f-f_1-f_0)+\\delta(f-f_1+f_0)]$"
+    },
+    {
+     "key": "D",
+     "text": "$S(f)=A[\\delta(f+f_1-f_0)+\\delta(f+f_1+f_0)]$"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      159
+     ],
+     "no": "8.2"
+    }
+   ],
+   "note": "Đề in $e^{-2\\pi f_1t}$ (thiếu $j$). Các phương án chỉ có nghĩa khi hiểu là $e^{-j2\\pi f_1t}$; với hàm mũ thực thì biến đổi Fourier không tồn tại."
+  },
+  {
+   "id": "ce-lec:8.3",
+   "subject": "communication-engineering",
+   "chapter": 8,
+   "topic": "Mật độ phổ công suất",
+   "type": "single",
+   "stem": "Xét tín hiệu có dạng $s(t)=A\\cos(2\\pi f_0t),\\ 0\\le t\\le T$. Biểu thức của hàm mật độ phổ công suất (Power Spectral Density – PSD) $S_s(f)$ của tín hiệu này là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$S_s(f)=\\frac{A^2T}4\\left[\\mathrm{sinc}^2(T(f-f_0))+\\mathrm{sinc}^2(T(f+f_0))\\right]$"
+    },
+    {
+     "key": "B",
+     "text": "$S_s(f)=\\frac{A^2T}2\\left[\\mathrm{sinc}^2(T(f-f_0))+\\mathrm{sinc}^2(T(f+f_0))\\right]$"
+    },
+    {
+     "key": "C",
+     "text": "$S_s(f)=\\frac{A^2}{4T}\\left[\\mathrm{sinc}^2(T(f-f_0))+\\mathrm{sinc}^2(T(f+f_0))\\right]$"
+    },
+    {
+     "key": "D",
+     "text": "$S_s(f)=\\frac{A^2}{2T}\\left[\\mathrm{sinc}^2(T(f-f_0))+\\mathrm{sinc}^2(T(f+f_0))\\right]$"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      159,
+      160
+     ],
+     "no": "8.3"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:8.4",
+   "subject": "communication-engineering",
+   "chapter": 8,
+   "topic": "Mật độ phổ công suất",
+   "type": "multiple",
+   "stem": "Xét hàm mật độ phổ công suất (Power Spectral Density – PSD) của tín hiệu ngẫu nhiên dừng rộng. Trong các phát biểu sau đây, phát biểu nào đúng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hàm mật độ phổ công suất của một tín hiệu có thể được xác định bằng cách lấy biến đổi Fourier của hàm tự tương quan của tín hiệu đó."
+    },
+    {
+     "key": "B",
+     "text": "Hàm mật độ phổ công suất của nhiễu trắng là như nhau ở mọi tần số."
+    },
+    {
+     "key": "C",
+     "text": "Hàm mật độ phổ công suất của một tín hiệu có thể được dùng để tính toán năng lượng của tín hiệu."
+    },
+    {
+     "key": "D",
+     "text": "Hàm mật độ phổ công suất của một tín hiệu có thể được dùng để tính toán công suất trung bình của tín hiệu."
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      160
+     ],
+     "no": "8.4"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:8.5",
+   "subject": "communication-engineering",
+   "chapter": 8,
+   "topic": "Gán nhãn Gray",
+   "type": "multiple",
+   "stem": "Xét một hệ thống có chùm tín hiệu trong cơ sở trực chuẩn một chiều ($d=1$) gồm 16 tín hiệu ($m=16$), đối xứng qua gốc tọa độ: $M=\\{s_k=(2k-1-m)\\alpha,\\ k=1,2,\\ldots,m\\},\\ \\alpha>0$. Đâu có thể là một cách gán nhãn Gray hợp lệ cho các tín hiệu trong $M$?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$s_1\\to0000,\\ s_2\\to0001,\\ s_3\\to0010,\\ldots,\\ s_{16}\\to1111$"
+    },
+    {
+     "key": "B",
+     "text": "$s_1\\to0000,\\ s_2\\to1000,\\ s_3\\to1100,\\ s_4\\to0100,\\ldots,\\ s_{16}\\to0001$"
+    },
+    {
+     "key": "C",
+     "text": "$s_1\\to0000,\\ s_2\\to0011,\\ s_3\\to0110,\\ldots,\\ s_{16}\\to0111$"
+    },
+    {
+     "key": "D",
+     "text": "$s_1\\to0000,\\ s_2\\to0001,\\ s_3\\to0011,\\ s_4\\to0010,\\ldots,\\ s_{16}\\to1000$"
+    }
+   ],
+   "answer": [
+    "B",
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      160
+     ],
+     "no": "8.5"
+    }
+   ],
+   "note": "Nếu bài chỉ nhận một đáp án thì D là mã Gray chuẩn."
+  },
+  {
+   "id": "ce-lec:8.6",
+   "subject": "communication-engineering",
+   "chapter": 8,
+   "topic": "Xác suất lỗi tiệm cận",
+   "type": "single",
+   "stem": "Xét một hệ thống có chùm tín hiệu trong cơ sở trực chuẩn hai chiều ($d=2$) gồm 8 tín hiệu ($m=8$), được biểu diễn như sau: $M=\\{s_1=(\\alpha,\\alpha),\\ s_2=(\\alpha,0),\\ s_3=(\\alpha,-\\alpha),\\ s_4=(0,-\\alpha),\\ s_5=(-\\alpha,-\\alpha),\\ s_6=(-\\alpha,0),\\ s_7=(-\\alpha,\\alpha),\\ s_8=(0,\\alpha)\\}$, trong đó $\\alpha>0$. Khi gửi tín hiệu $s_T\\in M$ qua kênh AWGN với mật độ phổ công suất nhiễu $N_0/2$, nhận được tín hiệu $r=s_T+n$, trong đó $n$ là nhiễu Gaussian với phương sai $\\sigma^2=N_0/2$ trên mỗi trục. Sử dụng tiêu chuẩn ML, xác suất lỗi ký hiệu $P_s(e)$ dưới dạng hàm của tỉ số $\\frac{E_b}{N_0}$ khi $\\frac{E_b}{N_0}\\to+\\infty$ là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "$P_s(e)=\\frac12\\mathrm{erfc}\\left(\\sqrt{\\frac{E_b}{2N_0}}\\right)$"
+    },
+    {
+     "key": "B",
+     "text": "$P_s(e)=2\\,\\mathrm{erfc}\\left(\\sqrt{\\frac{E_b}{2N_0}}\\right)$"
+    },
+    {
+     "key": "C",
+     "text": "$P_s(e)=\\mathrm{erfc}\\left(\\sqrt{\\frac{E_b}{2N_0}}\\right)$"
+    },
+    {
+     "key": "D",
+     "text": "$P_s(e)=\\mathrm{erfc}\\left(\\sqrt{\\frac{E_b}{N_0}}\\right)$"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      160,
+      161
+     ],
+     "no": "8.6"
+    }
+   ],
+   "note": "Đề in tràn lề, mất phần sau $s_7=(-$; hai điểm $s_7,s_8$ suy ra từ tính đối xứng của chùm 8 điểm."
+  },
+  {
+   "id": "ce-lec:8.7",
+   "subject": "communication-engineering",
+   "chapter": 8,
+   "topic": "So sánh tỉ lệ lỗi bit",
+   "type": "single",
+   "stem": "Trong môi trường nhiễu AWGN, phát biểu nào sau đây là ĐÚNG khi so sánh hiệu năng xác suất lỗi bit (BER) giữa hệ thống sử dụng chùm tín hiệu nhị phân đối cực và chùm tín hiệu trực giao?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tín hiệu trực giao có hiệu năng tốt hơn tín hiệu đối cực ở mọi mức $\\frac{E_b}{N_0}$."
+    },
+    {
+     "key": "B",
+     "text": "Tín hiệu đối cực có hiệu năng tốt hơn, cụ thể là có lợi khoảng 3 dB về tỉ số $\\frac{E_b}{N_0}$ so với tín hiệu trực giao để đạt cùng một mức BER."
+    },
+    {
+     "key": "C",
+     "text": "Hai loại tín hiệu này có hiệu năng tương đương nhau về mặt lý thuyết."
+    },
+    {
+     "key": "D",
+     "text": "Tín hiệu trực giao yêu cầu công suất thu thấp hơn một nửa so với tín hiệu đối cực để đạt cùng một xác suất lỗi."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      161
+     ],
+     "no": "8.7"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:8.8",
+   "subject": "communication-engineering",
+   "chapter": 8,
+   "topic": "Mật độ phổ công suất",
+   "type": "single",
+   "stem": "Cho tín hiệu truyền có dạng $s(t)=\\sum_{n=-\\infty}^{\\infty}a[n]\\,p(t-nT)$, trong đó chuỗi ký hiệu $a[n]$ là các biến ngẫu nhiên độc lập thống kê, có kỳ vọng bằng 0 và phương sai $\\sigma_a^2$. Gọi $P(f)$ là biến đổi Fourier của $p(t)$. Hàm mật độ phổ công suất $G_s(f)$ của tín hiệu này được tính theo công thức nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$G_s(f)=\\frac{\\sigma_a^2}T|P(f)|^2$"
+    },
+    {
+     "key": "B",
+     "text": "$G_s(f)=\\sigma_a^2T|P(f)|^2$"
+    },
+    {
+     "key": "C",
+     "text": "$G_s(f)=\\frac{\\sigma_a^2}TP(f)$"
+    },
+    {
+     "key": "D",
+     "text": "$G_s(f)=\\sigma_a^2T\\,P(f)$"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      161
+     ],
+     "no": "8.8"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:8.9",
+   "subject": "communication-engineering",
+   "chapter": 8,
+   "topic": "Gán nhãn Gray",
+   "type": "single",
+   "stem": "Trong các sơ đồ điều chế tín hiệu, phương pháp gán nhãn Gray (Gray labeling) được sử dụng với mục đích chính là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Để đảm bảo rằng các ký hiệu lân cận nhau (có khoảng cách Euclid nhỏ nhất) chỉ khác nhau 1 bit, giúp giảm thiểu tỷ lệ lỗi bit (BER) khi xảy ra lỗi chọn nhầm sang ký hiệu hàng xóm."
+    },
+    {
+     "key": "B",
+     "text": "Để tăng khoảng cách Euclid giữa các điểm tín hiệu trong chùm tín hiệu."
+    },
+    {
+     "key": "C",
+     "text": "Để làm cho phổ công suất của tín hiệu phẳng hơn trong miền tần số."
+    },
+    {
+     "key": "D",
+     "text": "Để đơn giản hóa cấu trúc của bộ lọc phối hợp tại phía thu."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      161,
+      162
+     ],
+     "no": "8.9"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:8.10",
+   "subject": "communication-engineering",
+   "chapter": 8,
+   "topic": "Xác suất lỗi tiệm cận",
+   "type": "multiple",
+   "stem": "Xét một hệ thống có chùm tín hiệu trong cơ sở trực chuẩn hai chiều ($d=2$) với 4 điểm tín hiệu ($m=4$) được định nghĩa như sau: $s_1=(A,A),\\ s_2=(-A,A),\\ s_3=(-A,-A),\\ s_4=(A,-A)$. Giả sử ta gán nhãn Gray theo phương pháp sau: $s_1\\leftrightarrow00,\\ s_2\\leftrightarrow01,\\ s_3\\leftrightarrow11,\\ s_4\\leftrightarrow10$. Kết luận nào sau đây là ĐÚNG khi $\\frac{E_b}{N_0}\\to+\\infty$?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$d_{min}=2A$"
+    },
+    {
+     "key": "B",
+     "text": "$A_{min}=2$"
+    },
+    {
+     "key": "C",
+     "text": "$w_{min}=2$"
+    },
+    {
+     "key": "D",
+     "text": "$P_b(e)=\\frac12\\mathrm{erfc}\\left(\\frac A{\\sqrt{N_0}}\\right)$"
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      162
+     ],
+     "no": "8.10"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:8.11",
+   "subject": "communication-engineering",
+   "chapter": 8,
+   "topic": "Xác suất lỗi tiệm cận",
+   "type": "single",
+   "stem": "Xét hệ thống ở câu 8.10: $s_1=(A,A),\\ s_2=(-A,A),\\ s_3=(-A,-A),\\ s_4=(A,-A)$ với nhãn ban đầu $s_1\\leftrightarrow00,\\ s_2\\leftrightarrow01,\\ s_3\\leftrightarrow11,\\ s_4\\leftrightarrow10$. Tính xác suất lỗi bit (BER) của hệ thống trên khi sử dụng gán nhãn nếu đổi nhãn của $s_3$ cho $s_4$.",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac34\\mathrm{erfc}\\left(\\frac A{\\sqrt{N_0}}\\right)$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac12\\mathrm{erfc}\\left(\\frac A{\\sqrt{N_0}}\\right)$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac58\\mathrm{erfc}\\left(\\frac A{\\sqrt{N_0}}\\right)$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac78\\mathrm{erfc}\\left(\\frac A{\\sqrt{N_0}}\\right)$"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      162
+     ],
+     "no": "8.11"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:9.1",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Nhiễu liên ký hiệu",
+   "type": "single",
+   "stem": "Khái niệm ISI là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Inter Signaling Interference."
+    },
+    {
+     "key": "B",
+     "text": "Inter Symbol Interference."
+    },
+    {
+     "key": "C",
+     "text": "Inter Signal Interference."
+    },
+    {
+     "key": "D",
+     "text": "Inter System Interference."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      184
+     ],
+     "no": "9.1"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:9.2",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Nhiễu liên ký hiệu",
+   "type": "multiple",
+   "stem": "Trong các phát biểu dưới đây, đâu có thể là nguyên nhân khiến xảy ra hiện tượng nhiễu liên ký hiệu (ISI)?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Do lọc tín hiệu không phù hợp kênh truyền."
+    },
+    {
+     "key": "B",
+     "text": "Do tần số quá cao."
+    },
+    {
+     "key": "C",
+     "text": "Do tốc độ truyền dữ liệu quá nhanh."
+    },
+    {
+     "key": "D",
+     "text": "Do biên độ tín hiệu truyền đi quá lớn."
+    }
+   ],
+   "answer": [
+    "A",
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      184
+     ],
+     "no": "9.2"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:9.3",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Bộ lọc root raised cosine",
+   "type": "single",
+   "stem": "Đâu là hàm đáp ứng xung của bộ lọc root raised cosine với hệ số roll–off là $\\alpha$?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$h(t)=\\dfrac{4\\alpha}{\\pi\\sqrt T}\\cdot\\dfrac{\\cos((1+\\alpha)\\pi t/T)+\\frac{4\\alpha t}T\\sin((1-\\alpha)\\pi t/T)}{1-\\left(\\frac{4\\alpha t}T\\right)^2}$"
+    },
+    {
+     "key": "B",
+     "text": "$h(t)=\\dfrac{\\sin(\\pi t/T)}{\\pi t/T}\\cdot\\dfrac{\\cos(\\alpha\\pi t/T)}{1-(2\\alpha t/T)^2}$"
+    },
+    {
+     "key": "C",
+     "text": "$h(t)=\\dfrac{\\sin((1-\\alpha)\\pi t/T)+2\\alpha\\frac tT\\cos((1+\\alpha)\\pi t/T)}{\\pi t/T\\,[1-(2\\alpha t/T)^2]}$"
+    },
+    {
+     "key": "D",
+     "text": "$h(t)=\\dfrac{\\sin((1+\\alpha)\\pi t/T)}{\\pi t/T}$"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      184,
+      185
+     ],
+     "no": "9.3"
+    }
+   ],
+   "note": "Phương án A in nhầm một hệ số: công thức đúng có $\\frac{T}{4\\alpha t}\\sin(\\cdot)$ thay cho $\\frac{4\\alpha t}T\\sin(\\cdot)$. A vẫn là phương án duy nhất có dạng của RRC."
+  },
+  {
+   "id": "ce-lec:9.4",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Tiêu chuẩn Nyquist",
+   "type": "single",
+   "stem": "Tiêu chuẩn Nyquist trong miền thời gian là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Phổ của tín hiệu phải bị giới hạn hoàn toàn trong băng tần hữu hạn để tránh hiện tượng chồng phổ."
+    },
+    {
+     "key": "B",
+     "text": "Tín hiệu sau khi qua bộ lọc phải có đáp ứng xung sao cho tại các thời điểm lấy mẫu, giá trị bằng 0 với mọi ký hiệu khác ngoại trừ tại thời điểm trung tâm."
+    },
+    {
+     "key": "C",
+     "text": "Chu kỳ lấy mẫu phải lớn hơn hai lần tần số cao nhất của tín hiệu."
+    },
+    {
+     "key": "D",
+     "text": "Đáp ứng biên độ của bộ lọc phải bằng phẳng hoàn toàn trong dải thông."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      185
+     ],
+     "no": "9.4"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:9.5",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Bộ lọc thông thấp lý tưởng",
+   "type": "single",
+   "stem": "Biểu diễn của đáp ứng xung của bộ lọc thông thấp lý tưởng trong miền thời gian là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$h(t)=e^{-j2\\pi f_0t}$"
+    },
+    {
+     "key": "B",
+     "text": "$h(t)=\\dfrac{\\sin(\\pi t)}{\\pi t}$"
+    },
+    {
+     "key": "C",
+     "text": "$h(t)=2f_0,\\ t=0$ và $h(t)=\\dfrac{\\sin(2\\pi f_0t)}{\\pi t},\\ t\\ne0$"
+    },
+    {
+     "key": "D",
+     "text": "$h(t)=1,\\ t=0$ và $h(t)=0,\\ t\\ne0$"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      185
+     ],
+     "no": "9.5"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:9.6",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Bộ lọc thông thấp lý tưởng",
+   "type": "multiple",
+   "stem": "Tại sao bộ lọc thông thấp lý tưởng không thể được thực hiện trên thực tế?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bộ lọc thông thấp lý tưởng có đáp ứng xung kéo dài vô hạn theo thời gian nên không thể thực hiện được về mặt vật lý."
+    },
+    {
+     "key": "B",
+     "text": "Bộ lọc thông thấp lý tưởng là hệ thống nhân quả nên có thể thực hiện được trong thực tế."
+    },
+    {
+     "key": "C",
+     "text": "Bộ lọc thông thấp lý tưởng có băng thông quá hẹp so với tín hiệu thực tế."
+    },
+    {
+     "key": "D",
+     "text": "Bộ lọc thông thấp lý tưởng yêu cầu khả năng cắt tần số tuyệt đối (độ dốc vô hạn), điều này không thể đạt được với linh kiện thực."
+    }
+   ],
+   "answer": [
+    "A",
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      185
+     ],
+     "no": "9.6"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:9.7",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Băng thông",
+   "type": "single",
+   "stem": "Tần số cắt (−3 dB) của bộ lọc thông thấp được định nghĩa là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Là tần số tại đó đáp ứng tần số của bộ lọc bằng 0."
+    },
+    {
+     "key": "B",
+     "text": "Là tần số cao nhất của tín hiệu đầu vào."
+    },
+    {
+     "key": "C",
+     "text": "Là tần số tại đó công suất tín hiệu đầu ra bằng 0."
+    },
+    {
+     "key": "D",
+     "text": "Là tần số tại đó biên độ đáp ứng tần số của bộ lọc giảm xuống còn $\\frac1{\\sqrt2}$ so với giá trị cực đại trong dải thông."
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      185
+     ],
+     "no": "9.7"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:9.8",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Bộ lọc root raised cosine",
+   "type": "single",
+   "stem": "Trong các phát biểu sau đây, phát biểu nào là đúng về ứng dụng của bộ lọc root raised cosine?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Loại bỏ các thành phần tần số cao trong tín hiệu nhận được."
+    },
+    {
+     "key": "B",
+     "text": "Giảm nhiễu liên ký tự (ISI) trong tín hiệu nhận được."
+    },
+    {
+     "key": "C",
+     "text": "Tăng thành phần tần số thấp của tín hiệu mong muốn."
+    },
+    {
+     "key": "D",
+     "text": "Giảm thiểu tất cả nhiễu tần số trong tín hiệu nhận được."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      185,
+      186
+     ],
+     "no": "9.8"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:9.9",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Tiêu chuẩn Nyquist",
+   "type": "single",
+   "stem": "Cho không gian tín hiệu $M$ được sinh bởi cơ sở trực chuẩn $B=\\{b(t)\\}$. Giả sử ta sử dụng bộ lọc phối hợp với đáp ứng xung $h(t)=p(T-t)$. Xét $x(t)=p(t)*h(t)$. Trong trường hợp nào dưới đây thì hệ thống truyền thông không có nhiễu liên ký hiệu (ISI)?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tần số lớn nhất trong phổ tín hiệu của $x(t)$ bằng $\\frac1{4T}$."
+    },
+    {
+     "key": "B",
+     "text": "Tần số lớn nhất trong phổ tín hiệu của $x(t)$ bằng $\\frac1{3T}$."
+    },
+    {
+     "key": "C",
+     "text": "Tần số lớn nhất trong phổ tín hiệu của $x(t)$ nhỏ hơn $\\frac1{2T}$."
+    },
+    {
+     "key": "D",
+     "text": "Tần số lớn nhất trong phổ tín hiệu của $x(t)$ bằng $\\frac1{2T}$."
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      186
+     ],
+     "no": "9.9"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:9.10",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Tiêu chuẩn Nyquist",
+   "type": "single",
+   "stem": "Để hệ thống truyền dẫn không xảy ra hiện tượng nhiễu liên ký hiệu (Zero ISI), đáp ứng tần số tổng hợp $X(f)$ của hệ thống phải thỏa mãn điều kiện nào sau đây theo tiêu chuẩn Nyquist (trong miền tần số)?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tổng các phiên bản dịch chuyển của phổ $X(f)$ theo các khoảng $\\frac1T$ phải là một hằng số (cụ thể là $T$)."
+    },
+    {
+     "key": "B",
+     "text": "Phổ $X(f)$ phải có dạng hình chữ nhật lý tưởng với độ rộng là $\\frac1T$."
+    },
+    {
+     "key": "C",
+     "text": "Phổ $X(f)$ phải bằng 0 tại tất cả các tần số $f>\\frac1{2T}$."
+    },
+    {
+     "key": "D",
+     "text": "Tổng các mẫu của tín hiệu trong miền thời gian phải bằng 1."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      186
+     ],
+     "no": "9.10"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:9.11",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Bộ lọc raised cosine",
+   "type": "single",
+   "stem": "Một hệ thống truyền thông sử dụng bộ lọc Raised Cosine để định hình xung nhằm giảm thiểu ISI. Biết tốc độ truyền ký hiệu là $R=\\frac1T=2$ MHz và hệ số cuốn (roll–off factor) $\\alpha=0.25$. Băng thông dải cơ sở (baseband bandwidth) tuyệt đối cần thiết cho bộ lọc này là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1 MHz"
+    },
+    {
+     "key": "B",
+     "text": "1.25 MHz"
+    },
+    {
+     "key": "C",
+     "text": "2 MHz"
+    },
+    {
+     "key": "D",
+     "text": "2.25 MHz"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      186,
+      187
+     ],
+     "no": "9.11"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:9.12",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Bộ lọc root raised cosine",
+   "type": "single",
+   "stem": "Trong các hệ thống thực tế, tại sao người ta thường sử dụng bộ lọc Root Raised Cosine (RRC) chia đều cho cả phía phát và phía thu, thay vì dùng một bộ lọc Raised Cosine duy nhất ở phía phát hoặc phía thu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Để giảm độ phức tạp tính toán tại phía thu."
+    },
+    {
+     "key": "B",
+     "text": "Để đảm bảo phía thu có thể khôi phục được sóng mang (carrier recovery) dễ dàng hơn."
+    },
+    {
+     "key": "C",
+     "text": "Để hệ thống vừa thỏa mãn điều kiện Nyquist (không có ISI) cho đáp ứng tổng thể, vừa đóng vai trò là bộ lọc phối hợp (Matched Filter) giúp tối đa hóa tỉ số tín hiệu trên nhiễu (SNR) tại bộ thu."
+    },
+    {
+     "key": "D",
+     "text": "Để loại bỏ hoàn toàn nhiễu màu (colored noise) sinh ra từ kênh truyền."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      187
+     ],
+     "no": "9.12"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:9.13",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Tiêu chuẩn Nyquist",
+   "type": "multiple",
+   "stem": "Kết luận nào sau đây là ĐÚNG?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bộ lọc cos nâng (RRC) thỏa mãn tiêu chuẩn Nyquist với mọi hệ số cuốn (roll–off factor) $\\alpha$ trong khoảng từ 0 đến 1."
+    },
+    {
+     "key": "B",
+     "text": "Tín hiệu $y(t)=s(t)\\otimes h(t)$ (với $h(t)$ là bộ lọc phối hợp và $s(t)$ là tín hiệu truyền đi, $s(t)=1,\\ 0\\le t<T$) sẽ thỏa mãn định lý Nyquist trong miền thời gian."
+    },
+    {
+     "key": "C",
+     "text": "Tín hiệu $x(t)=Ae^{j(2\\pi f_0t+\\theta)}$ có công suất bằng $A^2$."
+    },
+    {
+     "key": "D",
+     "text": "Tín hiệu $x(t)=Ae^{j(2\\pi f_0t+\\theta)}$ có năng lượng bằng $A^2$."
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      187
+     ],
+     "no": "9.13"
+    }
+   ],
+   "note": "Phương án A ghi \"cos nâng (RRC)\". Tiêu chuẩn Nyquist đúng cho cos nâng (RC); nếu hiểu là một bộ lọc RRC đơn lẻ thì A sai. Ở đây hiểu theo chữ \"cos nâng\"."
+  },
+  {
+   "id": "ce-lec:9.14",
+   "subject": "communication-engineering",
+   "chapter": 9,
+   "topic": "Bộ lọc thông thấp lý tưởng",
+   "type": "single",
+   "stem": "Băng thông của bộ lọc thông thấp lý tưởng được xác định là:",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\dfrac{1+\\alpha}{2T}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\dfrac{1+\\alpha}T$"
+    },
+    {
+     "key": "C",
+     "text": "$\\dfrac1T$"
+    },
+    {
+     "key": "D",
+     "text": "$\\dfrac1{2T}$"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      187
+     ],
+     "no": "9.14"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:10.1",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Điều chế m-PAM",
+   "type": "single",
+   "stem": "Số chiều của không gian tín hiệu khi sử dụng phương pháp điều chế biên độ xung m-PAM là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "2"
+    },
+    {
+     "key": "C",
+     "text": "3"
+    },
+    {
+     "key": "D",
+     "text": "4"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      220
+     ],
+     "no": "10.1"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:10.2",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Biểu đồ mắt",
+   "type": "single",
+   "stem": "Hiện tượng Time jitter là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Là sự thay đổi biên độ của tín hiệu theo thời gian."
+    },
+    {
+     "key": "B",
+     "text": "Là sự dao động ngẫu nhiên của thời điểm lấy mẫu hoặc thời điểm chuyển mức của tín hiệu so với vị trí lý tưởng theo thời gian."
+    },
+    {
+     "key": "C",
+     "text": "Là hiện tượng méo pha tuyến tính của hệ thống."
+    },
+    {
+     "key": "D",
+     "text": "Là sự suy giảm công suất tín hiệu khi truyền qua kênh."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      220
+     ],
+     "no": "10.2"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:10.3",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Điều chế tuyến tính",
+   "type": "single",
+   "stem": "Điều chế tuyến tính (Linear modulation) là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Là kỹ thuật điều chế trong đó tín hiệu phát là tổng tuyến tính của các xung mang dữ liệu, với biên độ hoặc pha thay đổi tỷ lệ tuyến tính theo chuỗi ký hiệu."
+    },
+    {
+     "key": "B",
+     "text": "Là kỹ thuật điều chế trong đó tần số sóng mang thay đổi theo dữ liệu."
+    },
+    {
+     "key": "C",
+     "text": "Là kỹ thuật điều chế trong đó biên độ tín hiệu phát luôn không đổi theo thời gian."
+    },
+    {
+     "key": "D",
+     "text": "Là kỹ thuật điều chế chỉ áp dụng cho tín hiệu tương tự."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      220,
+      221
+     ],
+     "no": "10.3"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:10.4",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Điều chế tuyến tính",
+   "type": "multiple",
+   "stem": "Trong các phương pháp điều chế dưới đây, những phương pháp nào thuộc loại điều chế tuyến tính (Linear modulation)?",
+   "options": [
+    {
+     "key": "A",
+     "text": "PAM"
+    },
+    {
+     "key": "B",
+     "text": "ASK"
+    },
+    {
+     "key": "C",
+     "text": "PSK"
+    },
+    {
+     "key": "D",
+     "text": "FSK"
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      221
+     ],
+     "no": "10.4"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:10.5",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Điều chế băng tần cơ sở",
+   "type": "single",
+   "stem": "Điều chế băng tần cơ sở (Baseband modulation) là gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Là kỹ thuật điều chế trong đó tần số sóng mang được dịch lên dải tần cao để truyền đi."
+    },
+    {
+     "key": "B",
+     "text": "Là kỹ thuật điều chế chỉ thay đổi pha của sóng mang."
+    },
+    {
+     "key": "C",
+     "text": "Là kỹ thuật điều chế trong đó tín hiệu được truyền trực tiếp ở băng tần thấp quanh tần số 0 Hz, không sử dụng sóng mang cao tần."
+    },
+    {
+     "key": "D",
+     "text": "Là kỹ thuật điều chế chỉ áp dụng cho tín hiệu tương tự."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      221
+     ],
+     "no": "10.5"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:10.6",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Biểu đồ mắt",
+   "type": "single",
+   "stem": "Đồ thị mắt (Eye diagram) có thể cho ta thông tin về điều gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Phương thức điều chế đã được sử dụng."
+    },
+    {
+     "key": "B",
+     "text": "Sự thay đổi thời gian giữa các tín hiệu."
+    },
+    {
+     "key": "C",
+     "text": "Tỷ số tín hiệu trên nhiễu (SNR)."
+    },
+    {
+     "key": "D",
+     "text": "Tất cả các đáp án đều đúng."
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      221
+     ],
+     "no": "10.6"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:10.7",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Biểu đồ mắt",
+   "type": "single",
+   "stem": "Trong đồ thị mắt (Eye-diagram), mắt mở to có ý nghĩa gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Biên độ tín hiệu trung bình lớn hơn so với giá trị danh định."
+    },
+    {
+     "key": "B",
+     "text": "Nhiễu liên ký hiệu ISI nhỏ, vùng lấy mẫu rộng và hệ thống ít nhạy với nhiễu."
+    },
+    {
+     "key": "C",
+     "text": "Thời điểm lấy mẫu bị lệch nhiều so với vị trí tối ưu."
+    },
+    {
+     "key": "D",
+     "text": "Nhiễu pha (phase noise) chiếm ưu thế trong hệ thống."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      221
+     ],
+     "no": "10.7"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:10.8",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Điều chế m-ASK",
+   "type": "multiple",
+   "stem": "Đâu là lý do khiến phương pháp điều chế m-ASK thường ít được sử dụng trên thực tế?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Kém chống chịu nhiễu biên độ và suy hao kênh truyền (fading)."
+    },
+    {
+     "key": "B",
+     "text": "Băng thông yêu cầu lớn hơn nhiều so với các phương pháp điều chế khác."
+    },
+    {
+     "key": "C",
+     "text": "Không thể thực hiện được trong các hệ thống truyền thông số."
+    },
+    {
+     "key": "D",
+     "text": "Hiệu quả sử dụng phổ thấp hơn so với m-PAM và các sơ đồ điều chế hiện đại như m-QAM."
+    }
+   ],
+   "answer": [
+    "A",
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      221,
+      222
+     ],
+     "no": "10.8"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:10.9",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Biểu đồ mắt",
+   "type": "multiple",
+   "stem": "Những đặc trưng cơ bản của đồ thị mắt (eye-diagram) bao gồm những yếu tố nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Peak distortion, phản ánh mức méo biên độ lớn nhất của tín hiệu."
+    },
+    {
+     "key": "B",
+     "text": "Noise margin, thể hiện khả năng chống nhiễu tại thời điểm lấy mẫu."
+    },
+    {
+     "key": "C",
+     "text": "Distortion of zero crossings, phản ánh sai lệch thời gian và jitter."
+    },
+    {
+     "key": "D",
+     "text": "Độ mở mắt theo phương đứng và phương ngang, liên quan đến ISI và sai lệch thời gian."
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      222
+     ],
+     "no": "10.9"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:10.10",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Hiệu suất sử dụng phổ",
+   "type": "single",
+   "stem": "Xét kênh truyền băng tần cơ sở (baseband channel) có băng thông $B$, khi sử dụng điều chế 4-PAM và bộ lọc thu/phát là bộ lọc root-raised cosine (RRC) với hệ số roll–off $\\alpha$. Tốc độ truyền bit tối đa $R_b$ và hiệu suất sử dụng phổ $\\eta$ đạt được lần lượt là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$R_b=\\dfrac{2B}{1+\\alpha},\\ \\eta=\\dfrac2{1+\\alpha}$ (bit/s/Hz)"
+    },
+    {
+     "key": "B",
+     "text": "$R_b=\\dfrac{4B}{1+\\alpha},\\ \\eta=\\dfrac4{1+\\alpha}$ (bit/s/Hz)"
+    },
+    {
+     "key": "C",
+     "text": "$R_b=2B(1+\\alpha),\\ \\eta=2(1+\\alpha)$ (bit/s/Hz)"
+    },
+    {
+     "key": "D",
+     "text": "$R_b=\\dfrac B{1+\\alpha},\\ \\eta=\\dfrac1{1+\\alpha}$ (bit/s/Hz)"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      222
+     ],
+     "no": "10.10"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:10.11",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Biểu đồ mắt",
+   "type": "single",
+   "stem": "(Một đáp án đúng) Trong biểu đồ mắt tại phía thu, độ mở theo phương đứng (vertical opening) của \"mắt\" phản ánh đặc tính nào của hệ thống?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mức độ nhạy cảm của hệ thống đối với sai số định thời gian (timing jitter)."
+    },
+    {
+     "key": "B",
+     "text": "Tốc độ chuyển mức và băng thông của hệ thống."
+    },
+    {
+     "key": "C",
+     "text": "Khả năng chống nhiễu (liên quan trực tiếp đến tỉ số SNR); mắt càng mở rộng thì tín hiệu càng ít bị ảnh hưởng bởi nhiễu."
+    },
+    {
+     "key": "D",
+     "text": "Độ méo dạng tín hiệu tại các điểm qua không (zero crossings)."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      222
+     ],
+     "no": "10.11"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:10.12",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Cân bằng phổ và xác suất lỗi",
+   "type": "single",
+   "stem": "(Một đáp án đúng) Khi tăng số mức điều chế $m$ trong hệ thống m-PAM (ví dụ từ 2-PAM lên 4-PAM, 8-PAM) trên cùng một kênh băng tần cơ sở, điều gì sẽ xảy ra đối với hiệu quả sử dụng phổ và độ tin cậy (xác suất lỗi) của hệ thống?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hiệu quả sử dụng phổ tăng, và độ tin cậy của hệ thống cũng tăng (xác suất lỗi giảm)."
+    },
+    {
+     "key": "B",
+     "text": "Hiệu quả sử dụng phổ giảm, nhưng độ tin cậy của hệ thống tăng."
+    },
+    {
+     "key": "C",
+     "text": "Hiệu quả sử dụng phổ tăng, nhưng độ tin cậy của hệ thống giảm (xác suất lỗi tăng với cùng tỉ số $\\frac{E_b}{N_0}$)."
+    },
+    {
+     "key": "D",
+     "text": "Hiệu quả sử dụng phổ giảm, và độ tin cậy của hệ thống không thay đổi."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      222,
+      223
+     ],
+     "no": "10.12"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:10.13",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Hiệu suất sử dụng phổ",
+   "type": "single",
+   "stem": "(Một đáp án đúng) Đối với hệ thống điều chế m-PAM sử dụng bộ lọc Raised Cosine (RRC) với hệ số cuốn (roll–off factor) là $\\alpha$, mỗi ký hiệu mang $k$ bits ($m=2^k$), hiệu suất sử dụng phổ (spectral efficiency) $\\eta$ được tính theo công thức nào sau đây?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\eta=2k$"
+    },
+    {
+     "key": "B",
+     "text": "$\\eta=\\dfrac k{1+\\alpha}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\eta=\\dfrac{2k}{1+\\alpha}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\eta=\\dfrac k{2(1+\\alpha)}$"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      223
+     ],
+     "no": "10.13"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:10.14",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Tính trực giao và năng lượng",
+   "type": "multiple",
+   "stem": "(Nhiều đáp án đúng) Cho ba tín hiệu PAM sau đây: $s_1(t)=\\frac12$ khi $0\\le t<2$, $-\\frac12$ khi $2\\le t<4$, 0 khác; $s_2(t)=\\frac12$ khi $0\\le t<4$, 0 khác; $s_3(t)=\\frac12$ khi $0\\le t\\le1$ và $2\\le t\\le3$, $-\\frac12$ khi $1\\le t\\le2$ và $3\\le t\\le4$, 0 khác. Hãy chọn các phát biểu ĐÚNG.",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tín hiệu $s_1$ có năng lượng $E_{s_1}=1$."
+    },
+    {
+     "key": "B",
+     "text": "Các tín hiệu $s_1,s_2,s_3$ trực giao nhau."
+    },
+    {
+     "key": "C",
+     "text": "Tín hiệu $s_3$ có năng lượng $E_{s_3}=1$."
+    },
+    {
+     "key": "D",
+     "text": "Tín hiệu $s_2$ có năng lượng $E_{s_2}=1$."
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      223
+     ],
+     "no": "10.14"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:10.15",
+   "subject": "communication-engineering",
+   "chapter": 10,
+   "topic": "Xác suất lỗi 4-PAM",
+   "type": "multiple",
+   "stem": "(Nhiều đáp án đúng) Cho tín hiệu 4-PAM $M=\\{-3\\alpha,-\\alpha,\\alpha,3\\alpha\\}$. Kết luận nào sau đây là ĐÚNG?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nhãn Gray khả thi là $00\\leftrightarrow-3\\alpha,\\ 01\\leftrightarrow-\\alpha,\\ 11\\leftrightarrow\\alpha,\\ 10\\leftrightarrow3\\alpha$."
+    },
+    {
+     "key": "B",
+     "text": "Xác suất lỗi ký hiệu của hệ thống là $P_s(e)=\\frac34\\mathrm{erfc}\\left(\\frac\\alpha{\\sqrt{N_0}}\\right)$."
+    },
+    {
+     "key": "C",
+     "text": "Xác suất lỗi bit của hệ thống với nhãn ở A là $P_b(e)\\approx\\frac38\\mathrm{erfc}\\left(\\frac\\alpha{\\sqrt{N_0}}\\right)$."
+    },
+    {
+     "key": "D",
+     "text": "Nhãn Gray khả thi là $00\\leftrightarrow-3\\alpha,\\ 10\\leftrightarrow-\\alpha,\\ 11\\leftrightarrow\\alpha,\\ 01\\leftrightarrow3\\alpha$."
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      223,
+      224
+     ],
+     "no": "10.15"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:11.1",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "Chùm tín hiệu m-PSK",
+   "type": "multiple",
+   "stem": "(Nhiều đáp án đúng) Trong các chùm tín hiệu dưới đây, những chùm tín hiệu nào có thể được tạo ra từ phương pháp điều chế m-PSK?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\{s_k=Ae^{j(\\pi/7+2\\pi k/8)},\\ k=0,1,\\ldots,7\\}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\{s_k=Ae^{j(\\pi/5+2\\pi k/16)},\\ k=0,1,\\ldots,15\\}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\{s_k=Ae^{j(\\pi/6)},\\ k=0,1,\\ldots,7\\}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\{s_{k_1,k_2}=(2k_1-1)+j(2k_2-1),\\ k_1,k_2\\in\\{0,1\\}\\}$"
+    }
+   ],
+   "answer": [
+    "A",
+    "B",
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      261,
+      262
+     ],
+     "no": "11.1"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:11.2",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "Điều chế 2-PSK",
+   "type": "single",
+   "stem": "(Một đáp án đúng) Phương pháp BPSK điều chế với bao nhiêu bit trên mỗi ký hiệu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "2 bit/ký hiệu."
+    },
+    {
+     "key": "B",
+     "text": "1 bit/ký hiệu."
+    },
+    {
+     "key": "C",
+     "text": "8 bit/ký hiệu."
+    },
+    {
+     "key": "D",
+     "text": "4 bit/ký hiệu."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      262
+     ],
+     "no": "11.2"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:11.3",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "Mục đích của điều chế",
+   "type": "single",
+   "stem": "(Một đáp án đúng) Các phương pháp điều chế dùng để làm gì?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Truyền tải các tín hiệu khác nhau một cách riêng biệt."
+    },
+    {
+     "key": "B",
+     "text": "Đảm bảo rằng thông tin có thể được truyền đi trên một khoảng cách dài."
+    },
+    {
+     "key": "C",
+     "text": "Cho phép sử dụng ăng-ten khả thi."
+    },
+    {
+     "key": "D",
+     "text": "Giảm băng thông."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      262
+     ],
+     "no": "11.3"
+    }
+   ],
+   "note": "Nguồn không có đáp án. Trùng câu ce-exam-ck20231:e66750 (cũng chọn B). A và C cũng là lợi ích thật của điều chế, chỉ là hẹp hơn B."
+  },
+  {
+   "id": "ce-lec:11.4",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "Điều chế m-PSK",
+   "type": "single",
+   "stem": "(Một đáp án đúng) Phương pháp điều chế m-PSK là loại điều chế nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Điều chế thông cao."
+    },
+    {
+     "key": "B",
+     "text": "Điều chế thông dải."
+    },
+    {
+     "key": "C",
+     "text": "Điều chế thông thấp."
+    },
+    {
+     "key": "D",
+     "text": "Điều chế chặn dải."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      262
+     ],
+     "no": "11.4"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:11.5",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "Cơ sở trực chuẩn",
+   "type": "single",
+   "stem": "(Một đáp án đúng) Trong những phát biểu sau về một cơ sở của không gian tín hiệu trong kỹ thuật truyền thông, phát biểu nào là chính xác?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Không gian tín hiệu có thể được xác định đầy đủ bởi một tập hợp con của các tín hiệu cơ sở."
+    },
+    {
+     "key": "B",
+     "text": "Các tín hiệu trong cơ sở có tính chất trực giao và mọi tín hiệu trong không gian tín hiệu đều có thể biểu diễn dưới dạng một tổ hợp tuyến tính của các tín hiệu cơ sở."
+    },
+    {
+     "key": "C",
+     "text": "Các tín hiệu cơ sở có thể không trực giao nhưng phải có năng lượng đơn vị."
+    },
+    {
+     "key": "D",
+     "text": "Không có đáp án nào chính xác."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      262
+     ],
+     "no": "11.5"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:11.6",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "Cơ sở trực chuẩn",
+   "type": "multiple",
+   "stem": "(Nhiều đáp án đúng) Cơ sở trực chuẩn là một trong những khái niệm cơ bản của kỹ thuật truyền thông. Trong các phát biểu dưới đây về một cơ sở trực chuẩn của không gian vector, phát biểu nào là chính xác?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cùng một tập hợp các vector độc lập tuyến tính, nếu sắp xếp theo một thứ tự khác thì sẽ tạo ra một cơ sở trực chuẩn khác."
+    },
+    {
+     "key": "B",
+     "text": "Cùng một tập hợp các vector độc lập tuyến tính, nếu sắp xếp theo một thứ tự khác thì sẽ tạo ra cùng một cơ sở trực chuẩn."
+    },
+    {
+     "key": "C",
+     "text": "Với mọi cơ sở của không gian vector hữu hạn chiều, tồn tại một tích vô hướng sao cho xét với tích vô hướng đó thì cơ sở đang xét là một cơ sở trực chuẩn."
+    },
+    {
+     "key": "D",
+     "text": "Với mọi cơ sở của không gian vector hữu hạn chiều, luôn tồn tại một phép biến đổi tuyến tính để biến nó thành một cơ sở trực chuẩn."
+    }
+   ],
+   "answer": [
+    "A",
+    "C",
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      262,
+      263
+     ],
+     "no": "11.6"
+    }
+   ],
+   "note": "A đúng theo nghĩa tổng quát của Gram–Schmidt; ngoại lệ là khi tập ban đầu đã trực giao, khi đó các véc-tơ cơ sở chỉ đổi thứ tự."
+  },
+  {
+   "id": "ce-lec:11.7",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "Xác suất lỗi m-PSK",
+   "type": "single",
+   "stem": "(Một đáp án đúng) Trong phương pháp điều chế m-PSK, khi $m$ tăng thì xác suất lỗi sẽ như thế nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tăng."
+    },
+    {
+     "key": "B",
+     "text": "Giảm."
+    },
+    {
+     "key": "C",
+     "text": "Không thay đổi."
+    },
+    {
+     "key": "D",
+     "text": "Không xác định."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      263
+     ],
+     "no": "11.7"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:11.8",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "Xác suất lỗi 4-PSK",
+   "type": "single",
+   "stem": "(Một đáp án đúng) Với mức điều chế 4-PSK, xác suất lỗi ký hiệu là bao nhiêu khi $\\frac{E_b}{N_0}\\to+\\infty$?",
+   "options": [
+    {
+     "key": "A",
+     "text": "$P_s(e)\\approx\\frac14\\mathrm{erfc}\\left(\\sqrt{\\frac{E_b}{2N_0}}\\right)$"
+    },
+    {
+     "key": "B",
+     "text": "$P_s(e)\\approx\\frac14\\mathrm{erfc}\\left(\\sqrt{\\frac{2E_b}{N_0}}\\right)$"
+    },
+    {
+     "key": "C",
+     "text": "$P_s(e)\\approx\\frac12\\mathrm{erfc}\\left(\\sqrt{\\frac{E_b}{N_0}}\\right)$"
+    },
+    {
+     "key": "D",
+     "text": "$P_s(e)\\approx\\mathrm{erfc}\\left(\\sqrt{\\frac{E_b}{N_0}}\\right)$"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      263
+     ],
+     "no": "11.8"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:11.9",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "Chùm tín hiệu m-PSK",
+   "type": "single",
+   "stem": "(Một đáp án đúng) Đâu là đặc điểm chính xác mô tả chùm tín hiệu của điều chế m-PSK trong không gian tín hiệu hai chiều?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Các điểm tín hiệu nằm trên một đường thẳng và đối xứng qua gốc tọa độ."
+    },
+    {
+     "key": "B",
+     "text": "Các điểm tín hiệu nằm trên các hình vuông đồng tâm với biên độ khác nhau."
+    },
+    {
+     "key": "C",
+     "text": "Các điểm tín hiệu nằm cách đều nhau trên một vòng tròn (cùng biên độ, khác pha)."
+    },
+    {
+     "key": "D",
+     "text": "Các điểm tín hiệu có pha giống nhau nhưng biên độ khác nhau."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      263
+     ],
+     "no": "11.9"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:11.10",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "Cân bằng phổ và xác suất lỗi",
+   "type": "single",
+   "stem": "(Một đáp án đúng) Khi tăng số mức điều chế $m$ trong hệ thống m-PSK (ví dụ từ 4-PSK lên 8-PSK, 16-PSK) mà giữ nguyên năng lượng bit $E_b$, điều gì sẽ xảy ra?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hiệu quả sử dụng phổ giảm, xác suất lỗi giảm."
+    },
+    {
+     "key": "B",
+     "text": "Hiệu quả sử dụng phổ tăng, nhưng xác suất lỗi bit (BER) tăng (hiệu năng kém đi)."
+    },
+    {
+     "key": "C",
+     "text": "Hiệu quả sử dụng phổ tăng và xác suất lỗi bit giảm."
+    },
+    {
+     "key": "D",
+     "text": "Không có gì thay đổi về hiệu suất và xác suất lỗi."
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      263,
+      264
+     ],
+     "no": "11.10"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:11.11",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "Hiệu suất sử dụng phổ",
+   "type": "single",
+   "stem": "(Một đáp án đúng) Trong điều kiện lý tưởng (bộ lọc Nyquist), hiệu suất sử dụng phổ $\\eta$ của hệ thống điều chế 4-PSK là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1 bps/Hz"
+    },
+    {
+     "key": "B",
+     "text": "2 bps/Hz"
+    },
+    {
+     "key": "C",
+     "text": "4 bps/Hz"
+    },
+    {
+     "key": "D",
+     "text": "0.5 bps/Hz"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      264
+     ],
+     "no": "11.11"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:11.12",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "Năng lượng và xác suất lỗi 2-PSK",
+   "type": "multiple",
+   "stem": "(Nhiều đáp án đúng) Cho chòm sao điều chế $M=\\{s_1(t)=10\\cos(2\\pi f_0t),\\ s_2(t)=10\\cos(2\\pi f_0t-\\pi)\\}$. Hãy chọn các phát biểu ĐÚNG.",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cơ sở trực chuẩn của chòm sao là $b(t)=\\frac{10}{\\sqrt{50T}}\\cos(2\\pi f_0t)$."
+    },
+    {
+     "key": "B",
+     "text": "Năng lượng của tín hiệu $s_1$ là $E_{s_1}=100T$."
+    },
+    {
+     "key": "C",
+     "text": "Năng lượng của tín hiệu $s_2$ là $E_{s_2}=50T$."
+    },
+    {
+     "key": "D",
+     "text": "Xác suất lỗi ký hiệu của hệ thống là $P_s(e)=\\frac12\\mathrm{erfc}\\left(\\sqrt{\\frac{50T}{2N_0}}\\right)$, biết nhiễu $n\\sim\\mathcal N(0,2N_0)$."
+    }
+   ],
+   "answer": [
+    "A",
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      264
+     ],
+     "no": "11.12"
+    }
+   ]
+  },
+  {
+   "id": "ce-lec:11.13",
+   "subject": "communication-engineering",
+   "chapter": 11,
+   "topic": "Xác suất lỗi 4-PSK",
+   "type": "multiple",
+   "stem": "(Nhiều đáp án đúng) Cho chòm sao điều chế 4-PSK với $s_1=\\alpha_1b_1(t)+\\beta_1b_2(t)$, $s_2=-\\alpha_1b_1(t)+\\beta_1b_2(t)$, $s_3=-\\alpha_1b_1(t)-\\beta_1b_2(t)$, $s_4=\\alpha_1b_1(t)-\\beta_1b_2(t)$, với nhiễu $n_{b_1}(t)\\sim\\mathcal N(0,\\frac{N_0}2)$, $n_{b_2}(t)\\sim\\mathcal N(0,\\frac{N_0}2)$. Kết luận nào sau đây là ĐÚNG?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Năng lượng ký hiệu của hệ thống là $E_s=\\alpha_1^2+\\beta_1^2$."
+    },
+    {
+     "key": "B",
+     "text": "Năng lượng ký hiệu của hệ thống là $E_s=\\frac{\\alpha_1^2+\\beta_1^2}2$."
+    },
+    {
+     "key": "C",
+     "text": "Xác suất lỗi ký hiệu của hệ thống là $P_s(e)=\\frac12\\mathrm{erfc}\\sqrt{\\frac{\\alpha_1^2}{N_0}}+\\frac12\\mathrm{erfc}\\sqrt{\\frac{\\beta_1^2}{N_0}}-\\frac14\\mathrm{erfc}\\sqrt{\\frac{\\alpha_1^2}{N_0}}\\,\\mathrm{erfc}\\sqrt{\\frac{\\beta_1^2}{N_0}}$."
+    },
+    {
+     "key": "D",
+     "text": "Xác suất lỗi ký hiệu của hệ thống là $P_s(e)=\\frac12\\mathrm{erfc}\\sqrt{\\frac{\\alpha_1^2}{N_0}}+\\frac12\\mathrm{erfc}\\sqrt{\\frac{\\beta_1^2}{N_0}}$."
+    }
+   ],
+   "answer": [
+    "A",
+    "C"
+   ],
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-lec",
+     "pages": [
+      264,
+      265
+     ],
+     "no": "11.13"
+    }
+   ]
+  }
+ ],
+ "shared_question_refs": [
+  "ce-bt02:1",
+  "ce-bt02:2",
+  "ce-bt02:3",
+  "ce-bt02:10",
+  "ce-bt02:11",
+  "ce-bt02:12",
+  "ce-bt02b:2",
+  "ce-bt03:14",
+  "ce-bt04:1",
+  "ce-bt04:2",
+  "ce-bt04:3",
+  "ce-bt04:4",
+  "ce-bt04:6",
+  "ce-bt04:7",
+  "ce-bt04:5",
+  "ce-bt04:8",
+  "ce-bt05:2",
+  "ce-bt05:4",
+  "ce-bt05:6",
+  "ce-bt05:7",
+  "ce-bt05:8",
+  "ce-bt05:9"
+ ]
+}

@@ -1,0 +1,2666 @@
+[
+ {
+  "id": "fc-os-ch01-q01",
+  "subject": "operating-systems",
+  "chapter": 1,
+  "front": "Hai chức năng chính của hệ điều hành?",
+  "back": "Giả lập máy tính mở rộng và quản lý tài nguyên.",
+  "refs": [
+   {
+    "doc": "os-lec-ch01",
+    "pages": [
+     16
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch01-q02",
+  "subject": "operating-systems",
+  "chapter": 1,
+  "front": "Processor và máy in khác nhau thế nào về khả năng dùng chung?",
+  "back": "Cả hai đều không dùng chung đồng thời; processor phân chia được, máy in thì không.",
+  "refs": [
+   {
+    "doc": "os-lec-ch01",
+    "pages": [
+     52
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch01-q03",
+  "subject": "operating-systems",
+  "chapter": 1,
+  "front": "Đa chương trình giải quyết vấn đề gì của xử lý lô đơn chương trình?",
+  "back": "CPU rỗi trong lúc chương trình duy nhất chờ vào ra.",
+  "refs": [
+   {
+    "doc": "os-lec-ch01",
+    "pages": [
+     66,
+     67
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch01-q04",
+  "subject": "operating-systems",
+  "chapter": 1,
+  "front": "Kể năm tính chất cơ bản của hệ điều hành.",
+  "back": "Tin cậy cao, an toàn, hiệu quả, tổng quát theo thời gian, thuận tiện.",
+  "refs": [
+   {
+    "doc": "os-lec-ch01",
+    "pages": [
+     73,
+     82
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch01-q05",
+  "subject": "operating-systems",
+  "chapter": 1,
+  "front": "Kể các kiến trúc hệ điều hành và ví dụ.",
+  "back": "Đơn giản (MS-DOS), phân lớp (UNIX, OS/2), máy ảo (Java), Client–Server (Windows NT).",
+  "refs": [
+   {
+    "doc": "os-lec-ch01",
+    "pages": [
+     105
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch01-01t",
+  "subject": "operating-systems",
+  "chapter": 1,
+  "front": "Hệ điều hành là gì?",
+  "back": "Hệ chương trình nằm giữa phần cứng và người dùng/ứng dụng, giả lập máy tính mở rộng và quản lý tài nguyên",
+  "refs": [
+   {
+    "doc": "os-lec-ch01",
+    "pages": [
+     16
+    ]
+   },
+   {
+    "doc": "os-lec-ch01",
+    "pages": [
+     62,
+     63
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch01-02t",
+  "subject": "operating-systems",
+  "chapter": 1,
+  "front": "Tài nguyên hệ thống là gì?",
+  "back": "Tất cả những gì cần thiết để một tiến trình có thể thực hiện được",
+  "refs": [
+   {
+    "doc": "os-lec-ch01",
+    "pages": [
+     48
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch01-03t",
+  "subject": "operating-systems",
+  "chapter": 1,
+  "front": "Tài nguyên ảo là gì?",
+  "back": "Tài nguyên cung cấp cho tiến trình dưới dạng đã biến đổi, không phải tài nguyên vật lý trực tiếp, ví dụ máy in ảo",
+  "refs": [
+   {
+    "doc": "os-lec-ch01",
+    "pages": [
+     53
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch01-04t",
+  "subject": "operating-systems",
+  "chapter": 1,
+  "front": "Shell (bộ xử lý lệnh) là gì?",
+  "back": "Chương trình nhận lệnh của người dùng và yêu cầu hệ điều hành thực hiện",
+  "refs": [
+   {
+    "doc": "os-lec-ch01",
+    "pages": [
+     55
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch01-05t",
+  "subject": "operating-systems",
+  "chapter": 1,
+  "front": "Lời gọi hệ thống (system call) là gì?",
+  "back": "Giao diện để tiến trình yêu cầu dịch vụ của hệ điều hành",
+  "refs": [
+   {
+    "doc": "os-lec-ch01",
+    "pages": [
+     57
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch01-06t",
+  "subject": "operating-systems",
+  "chapter": 1,
+  "front": "Xử lý theo lô (batch) là gì?",
+  "back": "Các công việc được gom lại và thực hiện lần lượt, người dùng không tương tác",
+  "refs": [
+   {
+    "doc": "os-lec-ch01",
+    "pages": [
+     66
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch01-07t",
+  "subject": "operating-systems",
+  "chapter": 1,
+  "front": "Đa chương trình là gì?",
+  "back": "Giữ nhiều chương trình trong bộ nhớ, khi một chương trình chờ vào ra thì CPU chuyển sang chương trình khác",
+  "refs": [
+   {
+    "doc": "os-lec-ch01",
+    "pages": [
+     67
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch01-08t",
+  "subject": "operating-systems",
+  "chapter": 1,
+  "front": "Phân chia thời gian là gì?",
+  "back": "CPU luân chuyển thường xuyên giữa các tiến trình theo khoảng thời gian ngắn, cho phép tương tác",
+  "refs": [
+   {
+    "doc": "os-lec-ch01",
+    "pages": [
+     68
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch01-09t",
+  "subject": "operating-systems",
+  "chapter": 1,
+  "front": "Hệ song song (SMP) là gì?",
+  "back": "Nhiều processor cùng dùng chung bộ nhớ và thiết bị",
+  "refs": [
+   {
+    "doc": "os-lec-ch01",
+    "pages": [
+     69
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch01-10t",
+  "subject": "operating-systems",
+  "chapter": 1,
+  "front": "Hệ phân tán là gì?",
+  "back": "Các máy có bộ nhớ riêng, phối hợp qua mạng truyền thông",
+  "refs": [
+   {
+    "doc": "os-lec-ch01",
+    "pages": [
+     70
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch01-11t",
+  "subject": "operating-systems",
+  "chapter": 1,
+  "front": "Hệ thời gian thực là gì?",
+  "back": "Hệ thống phải đưa ra kết quả trong khoảng thời gian xác định trước",
+  "refs": [
+   {
+    "doc": "os-lec-ch01",
+    "pages": [
+     71
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch02-q01",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "front": "Vì sao không có chuyển trạng thái Waiting → Running?",
+  "back": "Xong vào ra tiến trình chỉ về Ready, phải được bộ điều phối chọn mới được chạy.",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     22,
+     23
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch02-q02",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "front": "Bộ điều phối nào quyết định mức đa chương trình?",
+  "back": "Bộ điều phối dài hạn.",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     36
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch02-q03",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "front": "Luồng trong cùng tiến trình dùng chung gì, có riêng gì?",
+  "back": "Chung mã, dữ liệu, file; riêng ID, bộ đếm lệnh, thanh ghi, ngăn xếp.",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     89
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch02-q04",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "front": "Nhược điểm của mô hình luồng nhiều–một?",
+  "back": "Một luồng bị chặn thì cả tiến trình bị chặn, không chạy song song trên nhiều processor.",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     112
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch02-q05",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "front": "Bốn thời điểm điều phối CPU, thời điểm nào không trưng dụng?",
+  "back": "Running→Waiting, Running→Ready, Waiting→Ready, kết thúc; trường hợp đầu và cuối là không trưng dụng.",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     137
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch02-q06",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "front": "Chọn lượng tử τ quá lớn hoặc quá nhỏ thì sao?",
+  "back": "Quá lớn: RR thành FCFS. Quá nhỏ: tốn nhiều thời gian chuyển ngữ cảnh.",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     149
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch02-q07",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "front": "Khắc phục nạn đói trong điều phối ưu tiên?",
+  "back": "Tăng dần độ ưu tiên theo thời gian tiến trình ở trong hệ thống.",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     148
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch02-q08",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "front": "Đa mức và hồi tiếp đa mức khác nhau ở đâu?",
+  "back": "Đa mức gắn cố định tiến trình vào một hàng đợi; hồi tiếp cho phép chuyển giữa các hàng đợi.",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     150,
+     152
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch02-01t",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "front": "Tiến trình (process) là gì?",
+  "back": "Chương trình đang được thực hiện, có trạng thái và ngữ cảnh riêng",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     7
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch02-02t",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "front": "PCB là gì?",
+  "back": "Khối điều khiển tiến trình, cấu trúc dữ liệu hệ điều hành dùng để lưu mọi thông tin về một tiến trình",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     25
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch02-03t",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "front": "Mức đa chương trình là gì?",
+  "back": "Số tiến trình cùng nằm trong bộ nhớ, do bộ điều phối dài hạn kiểm soát",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     36
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch02-04t",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "front": "Chuyển ngữ cảnh là gì?",
+  "back": "Cất ngữ cảnh tiến trình đang chạy và nạp ngữ cảnh tiến trình được chọn",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     39
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch02-05t",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "front": "Swapping là gì?",
+  "back": "Đưa tiến trình ra bộ nhớ ngoài rồi nạp lại sau để giảm mức đa chương trình",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     38
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch02-06t",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "front": "Tiến trình hợp tác là gì?",
+  "back": "Tiến trình có thể ảnh hưởng hoặc bị ảnh hưởng bởi tiến trình khác, thường do dùng chung dữ liệu",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     51
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch02-07t",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "front": "IPC là gì?",
+  "back": "Cơ chế để tiến trình trao đổi thông điệp và đồng bộ mà không cần dùng chung biến",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     57,
+     59
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch02-08t",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "front": "Socket là gì?",
+  "back": "Đầu mút truyền thông, xác định bởi địa chỉ IP và số hiệu cổng",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     68,
+     70
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch02-09t",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "front": "Luồng (thread) là gì?",
+  "back": "Đơn vị sử dụng CPU cơ bản, có ID, bộ đếm lệnh, thanh ghi và ngăn xếp riêng, dùng chung phần còn lại của tiến trình",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     89
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch02-10t",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "front": "Luồng mức người dùng là gì?",
+  "back": "Luồng do thư viện quản lý, nhân không biết; nhanh nhưng một luồng chờ thì cả tiến trình chờ",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     108
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch02-11t",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "front": "Luồng mức nhân là gì?",
+  "back": "Luồng do nhân hệ điều hành quản lý và điều phối",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     109
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch02-12t",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "front": "Điều phối trưng dụng là gì?",
+  "back": "CPU có thể bị thu hồi khi tiến trình chưa tự nhường",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     137
+    ]
+   },
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     140
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch02-13t",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "front": "Lượng tử thời gian là gì?",
+  "back": "Khoảng thời gian CPU tối đa cấp cho tiến trình mỗi lượt trong Round Robin, thường 10–100 ms",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     149
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch02-14t",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "front": "Đói CPU (starvation) là gì?",
+  "back": "Tiến trình ưu tiên thấp chờ rất lâu, có thể không bao giờ được thực hiện",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     148
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch02-01f",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "front": "Công thức: Thời gian lưu lại trong hệ thống",
+  "back": "$$t_{ht}=t_{kết\\,thúc}-t_{đến}$$\n\nĐiều kiện: Mọi thuật toán",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     143
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch02-02f",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "front": "Công thức: Thời gian chờ đợi",
+  "back": "$$t_{chờ}=t_{ht}-t_{CPU}$$\n\nĐiều kiện: Tiến trình chỉ có một chu kỳ CPU, không vào ra (giả thiết của slide)",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     144
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch02-03f",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "front": "Công thức: Thời gian chờ trung bình",
+  "back": "$$\\bar t_{chờ}=\\frac1n\\sum_{i=1}^{n}t_{chờ,i}$$\n\nĐiều kiện: Dùng để so sánh các thuật toán",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     144
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch02-04f",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "front": "Công thức: Chờ tối đa giữa hai lượt trong RR",
+  "back": "$$t_{max}=(n-1)\\tau$$\n\nĐiều kiện: Có n tiến trình trong hàng đợi sẵn sàng, bỏ qua thời gian chuyển ngữ cảnh",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     149
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch02-05f",
+  "subject": "operating-systems",
+  "chapter": 2,
+  "front": "Công thức: Tỉ lệ CPU lãng phí do điều phối",
+  "back": "$$\\frac{t_s}{t_s+t_p}$$\n\nĐiều kiện: Mỗi lần điều phối mất t_s, sau đó tiến trình chạy t_p",
+  "refs": [
+   {
+    "doc": "os-lec-ch02",
+    "pages": [
+     37
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch03-q01",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "front": "Ba yêu cầu của giải thuật điều độ đoạn găng?",
+  "back": "Loại trừ lẫn nhau, tiến triển, chờ đợi hữu hạn.",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     28
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch03-q02",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "front": "Đèn báo dùng để loại trừ và để ép thứ tự được khởi tạo bằng mấy?",
+  "back": "Loại trừ: 1. Ép thứ tự: 0.",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     49,
+     50
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch03-q03",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "front": "S.value = −3 nghĩa là gì?",
+  "back": "Có ba tiến trình đang chờ ở đèn báo S.",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     55,
+     60
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch03-q04",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "front": "Giá trị đầu của full, empty, mutex trong Producer–Consumer?",
+  "back": "0, N (kích thước bộ đệm), 1.",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     97
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch03-q05",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "front": "Bốn điều kiện cần của bế tắc?",
+  "back": "Có tài nguyên găng, giữ và chờ, không trưng dụng, chờ đợi vòng tròn.",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     158
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch03-q06",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "front": "Đồ thị có chu trình thì chắc chắn bế tắc không?",
+  "back": "Chỉ chắc chắn khi mỗi tài nguyên có một đơn vị; nhiều đơn vị thì mới là có thể.",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     174
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch03-q07",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "front": "Trạng thái không an toàn có phải là bế tắc?",
+  "back": "Không, chỉ là có khả năng dẫn tới bế tắc.",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     216
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch03-q08",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "front": "Khác biệt giữa thuật toán Banker và thuật toán nhận biết bế tắc?",
+  "back": "Banker dùng Need (nhu cầu tối đa còn lại), nhận biết dùng Request (yêu cầu hiện tại).",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     236
+    ]
+   },
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     285
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch03-q09",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "front": "Cách phá điều kiện chờ đợi vòng tròn?",
+  "back": "Đánh số các tài nguyên và chỉ cho xin theo thứ tự tăng dần.",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     184,
+     188
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch03-01t",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "front": "Race condition là gì?",
+  "back": "Tình huống kết quả phụ thuộc vào trật tự truy nhập dữ liệu dùng chung của các tiến trình",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     26
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch03-02t",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "front": "Tài nguyên găng là gì?",
+  "back": "Tài nguyên hạn chế về khả năng sử dụng chung, cần cho nhiều tiến trình cùng lúc",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     23
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch03-03t",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "front": "Đoạn găng (critical section) là gì?",
+  "back": "Đoạn chương trình sử dụng tài nguyên găng",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     27
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch03-04t",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "front": "Loại trừ lẫn nhau là gì?",
+  "back": "Không để số tiến trình trong đoạn găng vượt quá khả năng phục vụ của tài nguyên",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     28
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch03-05t",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "front": "Chờ đợi tích cực (busy waiting) là gì?",
+  "back": "Tiến trình liên tục kiểm tra điều kiện trong vòng lặp nên vẫn tốn CPU khi đang chờ",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     39
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch03-06t",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "front": "Test-and-Set là gì?",
+  "back": "Lệnh phần cứng nguyên tử vừa đọc giá trị cũ vừa đặt khóa bằng true",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     42
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch03-07t",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "front": "Đèn báo (semaphore) là gì?",
+  "back": "Biến nguyên chỉ truy nhập được qua hai thao tác nguyên tử P và V",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     48
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch03-08t",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "front": "block và wakeup là gì?",
+  "back": "Thao tác tạm dừng tiến trình đang chạy và đánh thức tiến trình đang chờ",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     51
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch03-09t",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "front": "Monitor là gì?",
+  "back": "Kiểu dữ liệu trừu tượng bảo đảm mỗi thời điểm chỉ một tiến trình thực hiện bên trong",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     130,
+     131
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch03-10t",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "front": "Bế tắc (deadlock) là gì?",
+  "back": "Tình trạng các tiến trình chờ đợi lẫn nhau một sự kiện không bao giờ xảy ra",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     156
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch03-11t",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "front": "Trạng thái an toàn là gì?",
+  "back": "Trạng thái có thể cấp tài nguyên cho từng tiến trình theo một thứ tự nào đó mà không bế tắc",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     205
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch03-12t",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "front": "Chuỗi an toàn là gì?",
+  "back": "Thứ tự tiến trình mà nhu cầu còn lại của mỗi tiến trình được đáp ứng bởi tài nguyên rỗi và tài nguyên các tiến trình trước nó trả lại",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     206
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch03-13t",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "front": "Đồ thị cung cấp tài nguyên là gì?",
+  "back": "Đồ thị có hướng gồm đỉnh tiến trình, đỉnh tài nguyên, cung yêu cầu và cung sử dụng",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     161,
+     165
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch03-14t",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "front": "Đồ thị chờ đợi là gì?",
+  "back": "Đồ thị chỉ gồm tiến trình; cung Pi → Pj nghĩa là Pi chờ tài nguyên Pj đang giữ",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     274,
+     276
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch03-01f",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "front": "Công thức: Nhu cầu còn lại",
+  "back": "$$Need_{i,j}=Max_{i,j}-Allocation_{i,j}$$\n\nĐiều kiện: Biết trước nhu cầu tối đa của mọi tiến trình",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     233,
+     234
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch03-02f",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "front": "Công thức: Tài nguyên còn rỗi",
+  "back": "$$Available_j=Total_j-\\sum_i Allocation_{i,j}$$\n\nĐiều kiện: Tính tại thời điểm xét",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     237
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch03-03f",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "front": "Công thức: Điều kiện chọn tiến trình trong Banker",
+  "back": "$$Need_i\\le Work$$\n\nĐiều kiện: So sánh theo từng thành phần, mọi loại tài nguyên đều phải thỏa",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     235,
+     236
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch03-04f",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "front": "Công thức: Cập nhật Work",
+  "back": "$$Work\\leftarrow Work+Allocation_i$$\n\nĐiều kiện: Sau khi giả định Pi hoàn thành và trả tài nguyên",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     236
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch03-05f",
+  "subject": "operating-systems",
+  "chapter": 3,
+  "front": "Công thức: Số tiến trình đang chờ ở đèn báo",
+  "back": "$$n_{chờ}=\\max(0,-S.value)$$\n\nĐiều kiện: Cài đặt có block/wakeup, giá trị được phép âm",
+  "refs": [
+   {
+    "doc": "os-lec-ch03",
+    "pages": [
+     55,
+     60
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch04-q01",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "front": "Phân chương cố định và động gây loại mảnh nào?",
+  "back": "Cố định: phân đoạn trong. Động: phân đoạn ngoài.",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     83,
+     127
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch04-q02",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "front": "Điều kiện để bố trí lại bộ nhớ?",
+  "back": "Địa chỉ phải được xác định khi thực hiện chương trình.",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     124
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch04-q03",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "front": "Khi nào phân đoạn báo lỗi truy nhập?",
+  "back": "Số hiệu đoạn vượt bảng, hoặc độ lệch d ≥ độ dài đoạn L.",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     163
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch04-q04",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "front": "Phân trang loại bỏ loại mảnh nào, còn loại nào?",
+  "back": "Hết phân đoạn ngoài; còn phân đoạn trong ở trang cuối.",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     198
+    ]
+   },
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     209
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch04-q05",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "front": "Trang hai mức cần mấy lần truy nhập bộ nhớ cho một dữ liệu?",
+  "back": "Ba lần (hai lần bảng trang, một lần dữ liệu), nếu không có TLB.",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     214
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch04-q06",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "front": "Vì sao OPT không cài đặt được?",
+  "back": "Cần biết trước dãy truy nhập trong tương lai.",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     245
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch04-q07",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "front": "Thuật toán đổi trang nào có nghịch lý Belady?",
+  "back": "FIFO; LRU và OPT không có.",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     244,
+     247
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch04-q08",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "front": "Phân đoạn và phân trang khác nhau về cách chia thế nào?",
+  "back": "Đoạn theo cấu trúc logic, độ dài khác nhau; trang có kích thước cố định do phần cứng quyết định.",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     186
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch04-01t",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "front": "Địa chỉ logic là gì?",
+  "back": "Địa chỉ do CPU sinh ra khi thực hiện chương trình",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     46
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch04-02t",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "front": "Địa chỉ vật lý là gì?",
+  "back": "Địa chỉ của ô nhớ thật, đưa tới bộ điều khiển bộ nhớ",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     46
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch04-03t",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "front": "MMU là gì?",
+  "back": "Phần cứng chuyển địa chỉ logic thành địa chỉ vật lý khi thực hiện",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     46
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch04-04t",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "front": "Stub là gì?",
+  "back": "Đoạn mã nhỏ trong chương trình dùng để tìm và gọi modul thư viện liên kết động",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     58
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch04-05t",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "front": "Overlay là gì?",
+  "back": "Cấu trúc cho các modul không dùng đồng thời thay nhau chiếm cùng một vùng nhớ",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     61
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch04-06t",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "front": "Phân đoạn trong (internal fragmentation) là gì?",
+  "back": "Phần nhớ thừa nằm trong vùng đã cấp cho tiến trình, ví dụ ở trang cuối khi phân trang",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     209
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch04-07t",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "front": "Phân đoạn ngoài (external fragmentation) là gì?",
+  "back": "Tổng vùng trống đủ nhưng bị chia nhỏ, không liên tục nên không cấp được",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     127
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch04-08t",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "front": "Buddy allocation là gì?",
+  "back": "Cấp phát theo khối kích thước lũy thừa của 2, chia đôi khi cấp và hợp lại khi thu hồi",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     99
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch04-09t",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "front": "SCB là gì?",
+  "back": "Bảng quản lý đoạn, mỗi phần tử gồm dấu hiệu M, địa chỉ đầu A và độ dài L",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     137
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch04-10t",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "front": "Frame (trang vật lý) là gì?",
+  "back": "Khối kích thước cố định của bộ nhớ vật lý, bằng kích thước trang",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     175
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch04-11t",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "front": "Lỗi trang (page fault) là gì?",
+  "back": "Sự kiện truy nhập trang chưa có trong bộ nhớ vật lý (M = 0)",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     190
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch04-12t",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "front": "TLB là gì?",
+  "back": "Tập thanh ghi liên kết lưu ánh xạ trang → frame của các trang mới truy nhập",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     218
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch04-13t",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "front": "Trang nhiều mức là gì?",
+  "back": "Kỹ thuật phân trang chính bảng quản lý trang",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     212
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch04-14t",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "front": "Bộ nhớ ảo là gì?",
+  "back": "Kỹ thuật cho phép thực hiện chương trình khi chỉ một phần nằm trong bộ nhớ thật",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     238
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch04-15t",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "front": "Nghịch lý Belady là gì?",
+  "back": "Tăng số frame mà số lỗi trang lại tăng, xảy ra với FIFO",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     244
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch04-01f",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "front": "Công thức: Địa chỉ vật lý khi phân đoạn",
+  "back": "$$ĐCVL=SCB[s].A+d$$\n\nĐiều kiện: s hợp lệ, M = 1 và d < SCB[s].L",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     163
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch04-02f",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "front": "Công thức: Tách địa chỉ khi phân trang",
+  "back": "$$p=\\left\\lfloor\\frac{ĐC}{2^k}\\right\\rfloor,\\quad d=ĐC\\bmod 2^k$$\n\nĐiều kiện: Kích thước trang bằng 2^k byte",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     182,
+     186
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch04-03f",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "front": "Công thức: Địa chỉ vật lý khi phân trang",
+  "back": "$$ĐCVL=f\\times2^k+d$$\n\nĐiều kiện: Trang p đã nạp (M = 1) vào frame f",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     182,
+     190
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch04-04f",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "front": "Công thức: Số phần tử của bảng trang",
+  "back": "$$\\frac{2^n}{2^k}=2^{n-k}$$\n\nĐiều kiện: Bảng trang một mức phủ hết không gian địa chỉ n bit",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     209
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch04-05f",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "front": "Công thức: Phân đoạn trong khi phân trang",
+  "back": "$$\\left\\lceil\\frac{S}{2^k}\\right\\rceil2^k-S$$\n\nĐiều kiện: Chỉ phát sinh ở trang cuối cùng",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     209
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch04-06f",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "front": "Công thức: Bộ nhớ cần cho overlay",
+  "back": "$$\\sum_{i}\\max_j(S_{i,j})$$\n\nĐiều kiện: Mỗi mức chỉ có một modul trong bộ nhớ tại một thời điểm",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     61,
+     74
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch04-07f",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "front": "Công thức: Kích thước khối Buddy",
+  "back": "$$2^{\\lceil\\log_2 S\\rceil}$$\n\nĐiều kiện: Khối nhỏ nhất là lũy thừa của 2 không nhỏ hơn S",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     99,
+     123
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch04-08f",
+  "subject": "operating-systems",
+  "chapter": 4,
+  "front": "Công thức: Địa chỉ chế độ thực Intel",
+  "back": "$$ĐCVL=Seg\\times16+Ofs$$\n\nĐiều kiện: Chế độ thực, thanh ghi 16 bit, địa chỉ tối đa 20 bit",
+  "refs": [
+   {
+    "doc": "os-lec-ch04",
+    "pages": [
+     252
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch05-q01",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "front": "Phương pháp phân phối nào không truy nhập trực tiếp được?",
+  "back": "Phân phối liên kết.",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     83,
+     84
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch05-q02",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "front": "Phương pháp phân phối nào gây phân đoạn ngoài?",
+  "back": "Phân phối liên tục.",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     72,
+     75
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch05-q03",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "front": "Bảng phân chương trong MBR có bao nhiêu phần tử, mỗi phần tử bao nhiêu byte?",
+  "back": "4 phần tử, mỗi phần tử 16 byte.",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     133
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch05-q04",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "front": "Phần tử FAT12 bằng FF7, FFF, 000 nghĩa là gì?",
+  "back": "Cluster hỏng; cluster cuối của file; cluster rỗi.",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     199
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch05-q05",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "front": "Cluster dữ liệu đầu tiên mang số mấy?",
+  "back": "Số 2.",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     205
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch05-q06",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "front": "Byte thuộc tính 0Fh cho biết điều gì?",
+  "back": "Phần tử này dùng cho tên file dài (LFN).",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     218
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch05-q07",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "front": "Byte đầu tên file là E5h và 00h khác nhau thế nào?",
+  "back": "E5h: phần tử đã bị xóa; 00h: phần tử chưa từng dùng.",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     211
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch05-q08",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "front": "Thư mục gốc của FAT16 và FAT32 khác nhau thế nào?",
+  "back": "FAT16 có vùng ROOT riêng kích thước cố định; FAT32 đặt trong vùng dữ liệu như file thường.",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     144
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch05-q09",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "front": "Ưu điểm chính của GPT so với MBR?",
+  "back": "128 phân vùng và địa chỉ 8 byte, dùng được đĩa lớn hơn.",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     141
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch05-01t",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "front": "File là gì?",
+  "back": "Tập hợp thông tin có liên quan, có tên, lưu trên bộ nhớ ngoài",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     11
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch05-02t",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "front": "Bảng file mở là gì?",
+  "back": "Bảng chứa thông tin các file đang mở để không phải tìm lại trong thư mục mỗi lần truy nhập",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     51
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch05-03t",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "front": "Phân phối liên tục là gì?",
+  "back": "File chiếm dãy khối liên tiếp trên thiết bị",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     72,
+     75
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch05-04t",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "front": "Phân phối liên kết là gì?",
+  "back": "Mỗi khối chứa con trỏ tới khối tiếp theo",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     83
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch05-05t",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "front": "Phân phối chỉ mục là gì?",
+  "back": "Các con trỏ tới khối dữ liệu tập trung trong khối chỉ mục",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     90
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch05-06t",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "front": "Cylinder là gì?",
+  "back": "Tập các rãnh cùng bán kính trên mọi mặt đĩa",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     124
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch05-07t",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "front": "Sector là gì?",
+  "back": "Đơn vị thông tin nhỏ nhất hệ thống dùng làm việc với đĩa",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     121
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch05-08t",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "front": "MBR là gì?",
+  "back": "Sector đầu tiên của đĩa, chứa chương trình nhận biết, bảng phân chương và chữ ký 55AA",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     133
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch05-09t",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "front": "GPT là gì?",
+  "back": "Bảng phân vùng dùng địa chỉ LBA 8 byte, 128 phần tử, khắc phục giới hạn của MBR",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     141
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch05-10t",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "front": "Boot sector là gì?",
+  "back": "Sector đầu tiên của phân vùng, gồm bảng tham số đĩa, chương trình mồi và chữ ký 55AA",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     146
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch05-11t",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "front": "Cluster là gì?",
+  "back": "Nhóm sector liên tiếp, đơn vị cấp phát cho file",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     143
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch05-12t",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "front": "Bảng FAT là gì?",
+  "back": "Bảng mà mỗi phần tử cho biết trạng thái và cluster kế tiếp của cluster tương ứng",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     197,
+     199
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch05-13t",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "front": "Long File Name là gì?",
+  "back": "Tên dài lưu trong các phần tử thư mục có thuộc tính 0Fh, mỗi phần tử 13 ký tự",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     221,
+     222
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch05-01f",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "front": "Công thức: Số hiệu sector từ tọa độ",
+  "back": "$$\\#=(S-1)+N_S\\,(H+N_H\\,C)$$\n\nĐiều kiện: S đánh số từ 1; H, C từ 0; thứ tự Sector → Header → Cylinder",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     121
+    ]
+   },
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     124
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch05-02f",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "front": "Công thức: Truy nhập khối i khi phân phối liên tục",
+  "back": "$$khối=b+i-1$$\n\nĐiều kiện: i tính từ 1, 1 ≤ i ≤ số khối của file",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     75
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch05-03f",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "front": "Công thức: Sector đầu vùng dữ liệu FAT12/16",
+  "back": "$$D=R+n_F\\,S_F+\\frac{32\\,E}{B}$$\n\nĐiều kiện: Tính từ đầu phân vùng",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     144
+    ]
+   },
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     147
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch05-04f",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "front": "Công thức: Sector đầu của cluster N",
+  "back": "$$s=D+(N-2)\\,S_C$$\n\nĐiều kiện: N ≥ 2",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     144,
+     147
+    ]
+   },
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     205
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch05-05f",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "front": "Công thức: Trường thời gian",
+  "back": "$$T=h\\cdot2^{11}+m\\cdot2^5+\\left\\lfloor\\frac{s}{2}\\right\\rfloor$$\n\nĐiều kiện: Số 16 bit: 5 bit giờ, 6 bit phút, 5 bit giây/2",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     219
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch05-06f",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "front": "Công thức: Trường ngày tháng",
+  "back": "$$D=(Y-1980)\\cdot2^9+M\\cdot2^5+d$$\n\nĐiều kiện: Số 16 bit: 7 bit năm, 4 bit tháng, 5 bit ngày",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     220
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch05-07f",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "front": "Công thức: Số khối tối đa của file UNIX",
+  "back": "$$12+k+k^2+k^3$$\n\nĐiều kiện: Có đủ gián tiếp đơn, đôi, ba",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     92
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch05-08f",
+  "subject": "operating-systems",
+  "chapter": 5,
+  "front": "Công thức: Số cluster của file",
+  "back": "$$\\left\\lceil\\frac{kích\\ thước\\ file}{kích\\ thước\\ cluster}\\right\\rceil$$\n\nĐiều kiện: Cluster cuối có thể dùng không hết",
+  "refs": [
+   {
+    "doc": "os-lec-ch05",
+    "pages": [
+     143
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch06-q01",
+  "subject": "operating-systems",
+  "chapter": 6,
+  "front": "Khi nào thăm dò kém hơn ngắt?",
+  "back": "Khi thao tác vào ra không thường xuyên, CPU tốn chu kỳ thăm dò vô ích.",
+  "refs": [
+   {
+    "doc": "os-lec19-ch05",
+    "pages": [
+     14
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch06-q02",
+  "subject": "operating-systems",
+  "chapter": 6,
+  "front": "Năm bước xử lý ngắt?",
+  "back": "Ghi đặc trưng sự kiện, lưu trạng thái tiến trình, nạp địa chỉ chương trình xử lý, thực hiện, khôi phục.",
+  "refs": [
+   {
+    "doc": "os-lec19-ch05",
+    "pages": [
+     18
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch06-q03",
+  "subject": "operating-systems",
+  "chapter": 6,
+  "front": "Vì sao vùng đệm gắn với hệ thống phải được điều độ?",
+  "back": "Vì nhiều file và thiết bị dùng chung nên nó là tài nguyên găng.",
+  "refs": [
+   {
+    "doc": "os-lec19-ch05",
+    "pages": [
+     23
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch06-q04",
+  "subject": "operating-systems",
+  "chapter": 6,
+  "front": "SPOOL đem lại lợi ích gì cho máy in?",
+  "back": "Nhiều tiến trình in đồng thời vào máy in ảo, dữ liệu xếp hàng rồi mới ra máy in thật.",
+  "refs": [
+   {
+    "doc": "os-lec19-ch05",
+    "pages": [
+     29,
+     30
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch06-q05",
+  "subject": "operating-systems",
+  "chapter": 6,
+  "front": "Thuật toán điều phối đĩa nào có thể gây đói?",
+  "back": "SSTF.",
+  "refs": [
+   {
+    "doc": "os-lec19-ch05",
+    "pages": [
+     40
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch06-q06",
+  "subject": "operating-systems",
+  "chapter": 6,
+  "front": "SCAN và LOOK khác nhau ở đâu?",
+  "back": "SCAN đi tới tận cylinder biên; LOOK quay lại ngay sau yêu cầu xa nhất.",
+  "refs": [
+   {
+    "doc": "os-lec19-ch05",
+    "pages": [
+     41,
+     44
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch06-q07",
+  "subject": "operating-systems",
+  "chapter": 6,
+  "front": "C-SCAN khác SCAN ở điểm nào?",
+  "back": "Chiều quay về không phục vụ yêu cầu nào, nên thời gian chờ đồng đều hơn.",
+  "refs": [
+   {
+    "doc": "os-lec19-ch05",
+    "pages": [
+     42
+    ]
+   }
+  ],
+  "kind": "question",
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "fc-os-ch06-01t",
+  "subject": "operating-systems",
+  "chapter": 6,
+  "front": "Thiết bị điều khiển (controller) là gì?",
+  "back": "Vi mạch điều khiển hoạt động và trao đổi dữ liệu với thiết bị ngoại vi",
+  "refs": [
+   {
+    "doc": "os-lec19-ch05",
+    "pages": [
+     7,
+     10
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch06-02t",
+  "subject": "operating-systems",
+  "chapter": 6,
+  "front": "Driver là gì?",
+  "back": "Phần mềm trong nhân làm việc trực tiếp với một loại thiết bị",
+  "refs": [
+   {
+    "doc": "os-lec19-ch05",
+    "pages": [
+     12
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch06-03t",
+  "subject": "operating-systems",
+  "chapter": 6,
+  "front": "Ngắt (interrupt) là gì?",
+  "back": "Hiện tượng dừng đột xuất chương trình để chuyển sang chương trình khác ứng với một sự kiện",
+  "refs": [
+   {
+    "doc": "os-lec19-ch05",
+    "pages": [
+     16
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch06-04t",
+  "subject": "operating-systems",
+  "chapter": 6,
+  "front": "Thăm dò (polling) là gì?",
+  "back": "Hệ điều hành định kỳ kiểm tra thanh ghi trạng thái của thiết bị",
+  "refs": [
+   {
+    "doc": "os-lec19-ch05",
+    "pages": [
+     14
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch06-05t",
+  "subject": "operating-systems",
+  "chapter": 6,
+  "front": "Vector ngắt là gì?",
+  "back": "Địa chỉ dùng để tìm chương trình xử lý tương ứng với tín hiệu ngắt",
+  "refs": [
+   {
+    "doc": "os-lec19-ch05",
+    "pages": [
+     14
+    ]
+   },
+   {
+    "doc": "os-lec19-ch05",
+    "pages": [
+     18
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch06-06t",
+  "subject": "operating-systems",
+  "chapter": 6,
+  "front": "Vùng đệm (buffer) là gì?",
+  "back": "Vùng nhớ trung gian lưu thông tin trong các thao tác vào ra",
+  "refs": [
+   {
+    "doc": "os-lec19-ch05",
+    "pages": [
+     21
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch06-07t",
+  "subject": "operating-systems",
+  "chapter": 6,
+  "front": "SPOOL là gì?",
+  "back": "Kỹ thuật mô phỏng thiết bị ngoại vi bằng phần mềm để dùng song song thiết bị tuần tự",
+  "refs": [
+   {
+    "doc": "os-lec19-ch05",
+    "pages": [
+     29
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch06-08t",
+  "subject": "operating-systems",
+  "chapter": 6,
+  "front": "Seek time là gì?",
+  "back": "Thời gian dịch chuyển đầu từ tới cylinder chứa sector cần truy nhập",
+  "refs": [
+   {
+    "doc": "os-lec19-ch05",
+    "pages": [
+     35
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch06-09t",
+  "subject": "operating-systems",
+  "chapter": 6,
+  "front": "Trễ quay (rotational latency) là gì?",
+  "back": "Thời gian chờ đĩa quay tới sector cần truy nhập",
+  "refs": [
+   {
+    "doc": "os-lec19-ch05",
+    "pages": [
+     35
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch06-10t",
+  "subject": "operating-systems",
+  "chapter": 6,
+  "front": "SSTF là gì?",
+  "back": "Phục vụ yêu cầu có thời gian định vị từ vị trí hiện tại nhỏ nhất",
+  "refs": [
+   {
+    "doc": "os-lec19-ch05",
+    "pages": [
+     40
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch06-11t",
+  "subject": "operating-systems",
+  "chapter": 6,
+  "front": "C-SCAN là gì?",
+  "back": "Quét một chiều, coi các cylinder như danh sách vòng",
+  "refs": [
+   {
+    "doc": "os-lec19-ch05",
+    "pages": [
+     42
+    ]
+   }
+  ],
+  "kind": "term",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch06-01f",
+  "subject": "operating-systems",
+  "chapter": 6,
+  "front": "Công thức: Thời gian truy nhập đĩa",
+  "back": "$$t=t_{seek}+t_{quay}$$\n\nĐiều kiện: Chưa kể thời gian truyền dữ liệu",
+  "refs": [
+   {
+    "doc": "os-lec19-ch05",
+    "pages": [
+     35
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ },
+ {
+  "id": "fc-os-ch06-02f",
+  "subject": "operating-systems",
+  "chapter": 6,
+  "front": "Công thức: Tổng dịch chuyển đầu từ",
+  "back": "$$\\sum_{i=1}^{n}|c_i-c_{i-1}|$$\n\nĐiều kiện: c_0 là vị trí đầu từ ban đầu; SCAN và C-SCAN phải tính cả điểm biên",
+  "refs": [
+   {
+    "doc": "os-lec19-ch05",
+    "pages": [
+     36,
+     41
+    ]
+   }
+  ],
+  "kind": "formula",
+  "origin": "derived"
+ }
+]

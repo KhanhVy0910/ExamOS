@@ -1,0 +1,46 @@
+{
+ "doc": "is-exam-gk20242-p3",
+ "questions": [
+  {
+   "id": "is-exam-gk20242-p3:40",
+   "subject": "information-security",
+   "chapter": 1,
+   "topic": "Nguyên tắc ATBM",
+   "type": "single",
+   "stem": "Nguyên tắc “Dễ sử dụng” (Usable) và “Mặc định an toàn” (Fail-safe Default) phối hợp như thế nào để tăng cường AT-ANTT?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Dễ sử dụng làm hệ thống phức tạp hơn, còn mặc định an toàn chỉ cần danh sách đen."
+    },
+    {
+     "key": "B",
+     "text": "Dễ sử dụng và mặc định an toàn đều tập trung vào kiểm soát toàn diện."
+    },
+    {
+     "key": "C",
+     "text": "Dễ sử dụng giảm lỗi người dùng, còn mặc định an toàn đảm bảo hệ thống từ chối truy cập không hợp lệ khi có lỗi."
+    },
+    {
+     "key": "D",
+     "text": "Dễ sử dụng yêu cầu hệ thống luôn cho phép truy cập, còn mặc định an toàn ngăn chặn mọi truy cập."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "student",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-exam-gk20242-p3",
+     "pages": [
+      1
+     ],
+     "no": 40
+    }
+   ],
+   "images": []
+  }
+ ]
+}

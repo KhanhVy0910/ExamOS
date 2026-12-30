@@ -1,0 +1,5480 @@
+[
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-exam-chua-de:x-temp",
+  "where": "ce-lec-mcq.txt:581",
+  "occ": {
+   "doc": "ce-ontap",
+   "pages": [
+    1
+   ],
+   "no": "I.9"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-exam-chua-de:dde562",
+  "where": "ce-lec-mcq.txt:589",
+  "occ": {
+   "doc": "ce-ontap",
+   "pages": [
+    2
+   ],
+   "no": "I.11"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-exam-chua-de:x-digital-dis",
+  "where": "ce-lec-mcq.txt:590",
+  "occ": {
+   "doc": "ce-ontap",
+   "pages": [
+    2
+   ],
+   "no": "I.12"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c1:11",
+  "where": "ce-lec-mcq.txt:684",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    26
+   ],
+   "no": "Câu 1.1"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c1:12",
+  "where": "ce-lec-mcq.txt:685",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    26
+   ],
+   "no": "Câu 1.2"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c1:13",
+  "where": "ce-lec-mcq.txt:686",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    26
+   ],
+   "no": "Câu 1.3"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c1:14",
+  "where": "ce-lec-mcq.txt:687",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    26
+   ],
+   "no": "Câu 1.4"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c1:15",
+  "where": "ce-lec-mcq.txt:688",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    26
+   ],
+   "no": "Câu 1.5"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c1:16",
+  "where": "ce-lec-mcq.txt:689",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    27
+   ],
+   "no": "Câu 1.6"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c1:17",
+  "where": "ce-lec-mcq.txt:690",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    27
+   ],
+   "no": "Câu 1.7"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c1:18",
+  "where": "ce-lec-mcq.txt:691",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    27
+   ],
+   "no": "Câu 1.9"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c1:01",
+  "where": "ce-lec-mcq.txt:692",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    28
+   ],
+   "no": "Câu 1.10"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c1:02",
+  "where": "ce-lec-mcq.txt:693",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    28
+   ],
+   "no": "Câu 1.11"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c1:03",
+  "where": "ce-lec-mcq.txt:694",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    28
+   ],
+   "no": "Câu 1.12"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c1:04",
+  "where": "ce-lec-mcq.txt:695",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    28
+   ],
+   "no": "Câu 1.13"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c1:05",
+  "where": "ce-lec-mcq.txt:696",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    28
+   ],
+   "no": "Câu 1.14"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c1:06",
+  "where": "ce-lec-mcq.txt:697",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    29
+   ],
+   "no": "Câu 1.15"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c1:07",
+  "where": "ce-lec-mcq.txt:698",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    29
+   ],
+   "no": "Câu 1.16"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c1:08",
+  "where": "ce-lec-mcq.txt:699",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    29
+   ],
+   "no": "Câu 1.17"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c1:09",
+  "where": "ce-lec-mcq.txt:700",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    29
+   ],
+   "no": "Câu 1.18"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c1:10",
+  "where": "ce-lec-mcq.txt:701",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    29
+   ],
+   "no": "Câu 1.19"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c2:01",
+  "where": "ce-lec-mcq.txt:702",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    44
+   ],
+   "no": "Câu 2.1"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c2:02",
+  "where": "ce-lec-mcq.txt:703",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    44
+   ],
+   "no": "Câu 2.2"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c2:03",
+  "where": "ce-lec-mcq.txt:704",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    44
+   ],
+   "no": "Câu 2.3"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c2:04",
+  "where": "ce-lec-mcq.txt:705",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    45
+   ],
+   "no": "Câu 2.4"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c2:05",
+  "where": "ce-lec-mcq.txt:706",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    45
+   ],
+   "no": "Câu 2.5"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c2:06",
+  "where": "ce-lec-mcq.txt:707",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    45
+   ],
+   "no": "Câu 2.6"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c2:07",
+  "where": "ce-lec-mcq.txt:708",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    45
+   ],
+   "no": "Câu 2.7"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c2:08",
+  "where": "ce-lec-mcq.txt:709",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    45
+   ],
+   "no": "Câu 2.8"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c2:09",
+  "where": "ce-lec-mcq.txt:710",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    45
+   ],
+   "no": "Câu 2.9"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c2:10",
+  "where": "ce-lec-mcq.txt:711",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    46
+   ],
+   "no": "Câu 2.10"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c2:11",
+  "where": "ce-lec-mcq.txt:712",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    46
+   ],
+   "no": "Câu 2.11"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c2:12",
+  "where": "ce-lec-mcq.txt:713",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    46
+   ],
+   "no": "Câu 2.12"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c2:14",
+  "where": "ce-lec-mcq.txt:714",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    46
+   ],
+   "no": "Câu 2.14"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c2:15",
+  "where": "ce-lec-mcq.txt:715",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    46
+   ],
+   "no": "Câu 2.15"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c2:16",
+  "where": "ce-lec-mcq.txt:716",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    47
+   ],
+   "no": "Câu 2.16"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c2:17",
+  "where": "ce-lec-mcq.txt:717",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    47
+   ],
+   "no": "Câu 2.17"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c2:18",
+  "where": "ce-lec-mcq.txt:718",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    47
+   ],
+   "no": "Câu 2.18"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c2:13",
+  "where": "ce-lec-mcq.txt:719",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    47
+   ],
+   "no": "Câu 2.19"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c3:01",
+  "where": "ce-lec-mcq.txt:720",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    65
+   ],
+   "no": "Câu 3.1"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c3:02",
+  "where": "ce-lec-mcq.txt:721",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    65
+   ],
+   "no": "Câu 3.2"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c3:03",
+  "where": "ce-lec-mcq.txt:722",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    66
+   ],
+   "no": "Câu 3.3"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c3:04",
+  "where": "ce-lec-mcq.txt:723",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    66
+   ],
+   "no": "Câu 3.4"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c3:05",
+  "where": "ce-lec-mcq.txt:724",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    66
+   ],
+   "no": "Câu 3.5"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c3:06",
+  "where": "ce-lec-mcq.txt:725",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    66
+   ],
+   "no": "Câu 3.6"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c3:07",
+  "where": "ce-lec-mcq.txt:726",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    66
+   ],
+   "no": "Câu 3.7"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c3:08",
+  "where": "ce-lec-mcq.txt:727",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    67
+   ],
+   "no": "Câu 3.8"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c3:09",
+  "where": "ce-lec-mcq.txt:728",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    67
+   ],
+   "no": "Câu 3.9"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c3:10",
+  "where": "ce-lec-mcq.txt:729",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    67
+   ],
+   "no": "Câu 3.10"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c3:11",
+  "where": "ce-lec-mcq.txt:730",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    68
+   ],
+   "no": "Câu 3.11"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c3:12",
+  "where": "ce-lec-mcq.txt:731",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    68
+   ],
+   "no": "Câu 3.12"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c3:13",
+  "where": "ce-lec-mcq.txt:732",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    68
+   ],
+   "no": "Câu 3.13"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c3:14",
+  "where": "ce-lec-mcq.txt:733",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    69
+   ],
+   "no": "Câu 3.15"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c3:15",
+  "where": "ce-lec-mcq.txt:734",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    69
+   ],
+   "no": "Câu 3.16"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c3:16",
+  "where": "ce-lec-mcq.txt:735",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    69
+   ],
+   "no": "Câu 3.17"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c4:01",
+  "where": "ce-lec-mcq.txt:736",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    84
+   ],
+   "no": "Câu 4.1"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c4:02",
+  "where": "ce-lec-mcq.txt:737",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    84
+   ],
+   "no": "Câu 4.2"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c4:03",
+  "where": "ce-lec-mcq.txt:738",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    84
+   ],
+   "no": "Câu 4.3"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c4:04",
+  "where": "ce-lec-mcq.txt:739",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    84
+   ],
+   "no": "Câu 4.4"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c4:05",
+  "where": "ce-lec-mcq.txt:740",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    84
+   ],
+   "no": "Câu 4.5"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c4:06",
+  "where": "ce-lec-mcq.txt:741",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    84
+   ],
+   "no": "Câu 4.6"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c4:07",
+  "where": "ce-lec-mcq.txt:742",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    85
+   ],
+   "no": "Câu 4.7"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c4:08",
+  "where": "ce-lec-mcq.txt:743",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    85
+   ],
+   "no": "Câu 4.8"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c4:09",
+  "where": "ce-lec-mcq.txt:744",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    85
+   ],
+   "no": "Câu 4.9"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c4:10",
+  "where": "ce-lec-mcq.txt:745",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    85
+   ],
+   "no": "Câu 4.10"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c4:11",
+  "where": "ce-lec-mcq.txt:746",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    86
+   ],
+   "no": "Câu 4.11"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c4:12",
+  "where": "ce-lec-mcq.txt:747",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    86
+   ],
+   "no": "Câu 4.12"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c4:13",
+  "where": "ce-lec-mcq.txt:748",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    86
+   ],
+   "no": "Câu 4.13"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c4:14",
+  "where": "ce-lec-mcq.txt:749",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    86
+   ],
+   "no": "Câu 4.14"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c4:15",
+  "where": "ce-lec-mcq.txt:750",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    86
+   ],
+   "no": "Câu 4.15"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c4:16",
+  "where": "ce-lec-mcq.txt:751",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    86
+   ],
+   "no": "Câu 4.16"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c5:01",
+  "where": "ce-lec-mcq.txt:752",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    101
+   ],
+   "no": "Câu 5.1"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c5:02",
+  "where": "ce-lec-mcq.txt:753",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    101
+   ],
+   "no": "Câu 5.2"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c5:03",
+  "where": "ce-lec-mcq.txt:754",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    101
+   ],
+   "no": "Câu 5.3"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c5:04",
+  "where": "ce-lec-mcq.txt:755",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    102
+   ],
+   "no": "Câu 5.4"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c5:05",
+  "where": "ce-lec-mcq.txt:756",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    102
+   ],
+   "no": "Câu 5.5"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c5:06",
+  "where": "ce-lec-mcq.txt:757",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    102
+   ],
+   "no": "Câu 5.6"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c5:07",
+  "where": "ce-lec-mcq.txt:758",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    103
+   ],
+   "no": "Câu 5.7"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c5:08",
+  "where": "ce-lec-mcq.txt:759",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    103
+   ],
+   "no": "Câu 5.8"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c5:09",
+  "where": "ce-lec-mcq.txt:760",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    103
+   ],
+   "no": "Câu 5.9"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c5:10",
+  "where": "ce-lec-mcq.txt:761",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    103
+   ],
+   "no": "Câu 5.10"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c5:11",
+  "where": "ce-lec-mcq.txt:762",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    104
+   ],
+   "no": "Câu 5.11"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c5:12",
+  "where": "ce-lec-mcq.txt:763",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    104
+   ],
+   "no": "Câu 5.12"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c7:01",
+  "where": "ce-lec-mcq.txt:764",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    138
+   ],
+   "no": "Câu 7.1"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c7:02",
+  "where": "ce-lec-mcq.txt:765",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    138
+   ],
+   "no": "Câu 7.2"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c7:03",
+  "where": "ce-lec-mcq.txt:766",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    139
+   ],
+   "no": "Câu 7.3"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c7:04",
+  "where": "ce-lec-mcq.txt:767",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    139
+   ],
+   "no": "Câu 7.4"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c7:05",
+  "where": "ce-lec-mcq.txt:768",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    139
+   ],
+   "no": "Câu 7.5"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c7:06",
+  "where": "ce-lec-mcq.txt:769",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    139
+   ],
+   "no": "Câu 7.6"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c7:07",
+  "where": "ce-lec-mcq.txt:770",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    140
+   ],
+   "no": "Câu 7.7"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c7:08",
+  "where": "ce-lec-mcq.txt:771",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    140
+   ],
+   "no": "Câu 7.8"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c7:09",
+  "where": "ce-lec-mcq.txt:772",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    140
+   ],
+   "no": "Câu 7.9"
+  }
+ },
+ {
+  "subject": "communication-engineering",
+  "stem": "@ce-quiz-c7:10",
+  "where": "ce-lec-mcq.txt:773",
+  "occ": {
+   "doc": "ce-lec",
+   "pages": [
+    141
+   ],
+   "no": "Câu 7.10"
+  }
+ },
+ {
+  "subject": "computer-networks",
+  "stem": "Phát biểu nào sau đây là sai trong hoạt động của phương pháp điều khiển truy nhập đường truyền Slotted Aloha",
+  "where": "cn-exam-ck.txt:268",
+  "occ": {
+   "doc": "cn-exam-ck20241",
+   "pages": [
+    1
+   ],
+   "no": "3"
+  }
+ },
+ {
+  "subject": "computer-networks",
+  "stem": "Giao thức FTP sử dụng số hiệu cổng ứng dụng nào",
+  "where": "cn-exam-ck.txt:373",
+  "occ": {
+   "doc": "cn-exam-ck20241",
+   "pages": [
+    4
+   ],
+   "no": "18"
+  }
+ },
+ {
+  "subject": "computer-networks",
+  "stem": "Ưu điểm của phương pháp CSMA/CD so với Token Passing là gì",
+  "where": "cn-exam-ck.txt:374",
+  "occ": {
+   "doc": "cn-exam-ck20241",
+   "pages": [
+    4
+   ],
+   "no": "19"
+  }
+ },
+ {
+  "subject": "computer-networks",
+  "stem": "Trong một mạng sử dụng định tuyến theo vec-tơ khoảng cách, router A có các hàng xóm",
+  "where": "cn-exam-ck.txt:440",
+  "occ": {
+   "doc": "cn-exam-ck20241",
+   "pages": [
+    7
+   ],
+   "no": "33"
+  }
+ },
+ {
+  "subject": "computer-networks",
+  "stem": "Khi một nút mạng nhận được yêu cầu gửi gói tin tới một nút khác cùng mạng",
+  "where": "cn-exam-ck.txt:461",
+  "occ": {
+   "doc": "cn-exam-ck20241",
+   "pages": [
+    7,
+    8
+   ],
+   "no": "37"
+  }
+ },
+ {
+  "subject": "computer-networks",
+  "stem": "Tầng ứng dụng của mô hình TCP/IP đảm nhận chức năng những tầng nào",
+  "where": "cn-exam-ck.txt:462",
+  "occ": {
+   "doc": "cn-exam-ck20241",
+   "pages": [
+    8
+   ],
+   "no": "38"
+  }
+ },
+ {
+  "subject": "computer-networks",
+  "stem": "Phát biểu nào sau đây là SAI về định tuyến theo trạng thái liên kết",
+  "where": "cn-exam-ck.txt:487",
+  "occ": {
+   "doc": "cn-exam-ck20241",
+   "pages": [
+    8,
+    9
+   ],
+   "no": "43"
+  }
+ },
+ {
+  "subject": "computer-networks",
+  "stem": "Trong các mô tả sau về hoạt động của giao thức điều khiển truy nhập đường truyền Token Passing",
+  "where": "cn-exam-ck.txt:649",
+  "occ": {
+   "doc": "cn-exam-ck20241",
+   "pages": [
+    12
+   ],
+   "no": "66"
+  }
+ },
+ {
+  "subject": "computer-networks",
+  "stem": "Phát biểu nào sau đây là đúng đối với gói tin IP có địa chỉ đích là 255.255.255.255",
+  "where": "cn-exam-ck.txt:650",
+  "occ": {
+   "doc": "cn-exam-ck20241",
+   "pages": [
+    13
+   ],
+   "no": "67"
+  }
+ },
+ {
+  "subject": "computer-networks",
+  "stem": "Có bao nhiêu địa chỉ có thể sử dụng để gán cho các nút mạng trong mạng 204.16.156.32",
+  "where": "cn-exam-ck.txt:651",
+  "occ": {
+   "doc": "cn-exam-ck20241",
+   "pages": [
+    13
+   ],
+   "no": "68"
+  }
+ },
+ {
+  "subject": "computer-networks",
+  "stem": "Phát biểu nào sau đây là đúng về phương pháp điều khiển truy nhập đường truyền Pure Aloha",
+  "where": "cn-exam-ck.txt:697",
+  "occ": {
+   "doc": "cn-exam-ck20241",
+   "pages": [
+    14
+   ],
+   "no": "75"
+  }
+ },
+ {
+  "subject": "computer-networks",
+  "stem": "Cơ chế nào được sử dụng để chuyển đổi địa chỉ IP khi chuyển tiếp gói tin IP giữa mạng cục bộ và mạng công cộng",
+  "where": "cn-exam-ck.txt:729",
+  "occ": {
+   "doc": "cn-exam-ck20241",
+   "pages": [
+    15
+   ],
+   "no": "83"
+  }
+ },
+ {
+  "subject": "computer-networks",
+  "stem": "Trong hình trạng (topology) mạng nào sau đây, sự cố xảy ra trên đường truyền vật lý",
+  "where": "cn-exam-ck.txt:745",
+  "occ": {
+   "doc": "cn-exam-ck20241",
+   "pages": [
+    16
+   ],
+   "no": "87"
+  }
+ },
+ {
+  "subject": "computer-networks",
+  "stem": "Địa chỉ 148.37.21.104 thuộc phân lớp nào",
+  "where": "cn-exam-ck.txt:760",
+  "occ": {
+   "doc": "cn-exam-ck20241",
+   "pages": [
+    16,
+    17
+   ],
+   "no": "90"
+  }
+ },
+ {
+  "subject": "computer-networks",
+  "stem": "Khi nào cần phân mảnh gói tin IP trong quá trình truyền",
+  "where": "cn-exam-ck.txt:769",
+  "occ": {
+   "doc": "cn-exam-ck20241",
+   "pages": [
+    17
+   ],
+   "no": "92"
+  }
+ },
+ {
+  "subject": "computer-networks",
+  "stem": "Phát biểu nào sau đây là đúng về thẻ bài trong phương pháp truy nhập đường truyền Token Passing",
+  "where": "cn-exam-ck.txt:816",
+  "occ": {
+   "doc": "cn-exam-ck20241",
+   "pages": [
+    18
+   ],
+   "no": "100"
+  }
+ },
+ {
+  "subject": "computer-networks",
+  "stem": "Những mô tả nào sau đây là đúng với chuẩn Ethernet 1000BASE-T",
+  "where": "cn-exam-ck.txt:824",
+  "occ": {
+   "doc": "cn-exam-ck20241",
+   "pages": [
+    19
+   ],
+   "no": "102"
+  }
+ },
+ {
+  "subject": "computer-networks",
+  "stem": "Tầng liên kết dữ liệu không thực hiện chức năng nào",
+  "where": "cn-exam-ck.txt:825",
+  "occ": {
+   "doc": "cn-exam-ck20241",
+   "pages": [
+    19
+   ],
+   "no": "103"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:002",
+  "where": "os-exam-ck20221.txt:128",
+  "occ": {
+   "doc": "os-exam-ck20221",
+   "pages": [
+    1,
+    14,
+    20,
+    22
+   ],
+   "no": null
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:039",
+  "where": "os-exam-ck20221.txt:129",
+  "occ": {
+   "doc": "os-exam-ck20221",
+   "pages": [
+    1,
+    20
+   ],
+   "no": null
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:037",
+  "where": "os-exam-ck20221.txt:130",
+  "occ": {
+   "doc": "os-exam-ck20221",
+   "pages": [
+    5
+   ],
+   "no": null
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:023",
+  "where": "os-exam-ck20221.txt:131",
+  "occ": {
+   "doc": "os-exam-ck20221",
+   "pages": [
+    6,
+    24
+   ],
+   "no": null
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:014",
+  "where": "os-exam-ck20221.txt:132",
+  "occ": {
+   "doc": "os-exam-ck20221",
+   "pages": [
+    3,
+    7
+   ],
+   "no": null
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:003",
+  "where": "os-exam-ck20221.txt:133",
+  "occ": {
+   "doc": "os-exam-ck20221",
+   "pages": [
+    3,
+    13
+   ],
+   "no": null
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:033",
+  "where": "os-exam-ck20221.txt:134",
+  "occ": {
+   "doc": "os-exam-ck20221",
+   "pages": [
+    3,
+    13
+   ],
+   "no": null
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:004",
+  "where": "os-exam-ck20221.txt:135",
+  "occ": {
+   "doc": "os-exam-ck20221",
+   "pages": [
+    9
+   ],
+   "no": "22"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:040",
+  "where": "os-exam-ck20221.txt:136",
+  "occ": {
+   "doc": "os-exam-ck20221",
+   "pages": [
+    10,
+    16,
+    32
+   ],
+   "no": null
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:043",
+  "where": "os-exam-ck20221.txt:137",
+  "occ": {
+   "doc": "os-exam-ck20221",
+   "pages": [
+    10,
+    16
+   ],
+   "no": "20"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:015",
+  "where": "os-exam-ck20221.txt:138",
+  "occ": {
+   "doc": "os-exam-ck20221",
+   "pages": [
+    12,
+    25
+   ],
+   "no": null
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:042",
+  "where": "os-exam-ck20221.txt:139",
+  "occ": {
+   "doc": "os-exam-ck20221",
+   "pages": [
+    2,
+    12,
+    25
+   ],
+   "no": null
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:005",
+  "where": "os-exam-ck20221.txt:140",
+  "occ": {
+   "doc": "os-exam-ck20221",
+   "pages": [
+    15
+   ],
+   "no": "11"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:006",
+  "where": "os-exam-ck20221.txt:141",
+  "occ": {
+   "doc": "os-exam-ck20221",
+   "pages": [
+    15
+   ],
+   "no": "12"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:220",
+  "where": "os-exam-ck20221.txt:142",
+  "occ": {
+   "doc": "os-exam-ck20221",
+   "pages": [
+    8,
+    23
+   ],
+   "no": null
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:012",
+  "where": "os-exam-ck20221.txt:143",
+  "occ": {
+   "doc": "os-exam-ck20221",
+   "pages": [
+    17
+   ],
+   "no": "28"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:021",
+  "where": "os-exam-ck20221.txt:144",
+  "occ": {
+   "doc": "os-exam-ck20221",
+   "pages": [
+    17,
+    28
+   ],
+   "no": "29"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:022",
+  "where": "os-exam-ck20221.txt:145",
+  "occ": {
+   "doc": "os-exam-ck20221",
+   "pages": [
+    19
+   ],
+   "no": null
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:032",
+  "where": "os-exam-ck20221.txt:146",
+  "occ": {
+   "doc": "os-exam-ck20221",
+   "pages": [
+    3,
+    29
+   ],
+   "no": null
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:007",
+  "where": "os-exam-ck20221.txt:147",
+  "occ": {
+   "doc": "os-exam-ck20221",
+   "pages": [
+    21,
+    29,
+    31
+   ],
+   "no": null
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:218",
+  "where": "os-exam-ck20221.txt:148",
+  "occ": {
+   "doc": "os-exam-ck20221",
+   "pages": [
+    31
+   ],
+   "no": "5"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:020",
+  "where": "os-exam-ck20221.txt:149",
+  "occ": {
+   "doc": "os-exam-ck20221",
+   "pages": [
+    26,
+    27,
+    32
+   ],
+   "no": null
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:031",
+  "where": "os-exam-ck20221.txt:150",
+  "occ": {
+   "doc": "os-exam-ck20221",
+   "pages": [
+    2,
+    6,
+    21,
+    24
+   ],
+   "no": null
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:025",
+  "where": "os-exam-ck20221.txt:151",
+  "occ": {
+   "doc": "os-exam-ck20221",
+   "pages": [
+    2,
+    30
+   ],
+   "no": null
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "Trong kĩ thuật quản lí phân chương động, các vùng nhớ sau còn trống có kích thước như sau: 50k",
+  "where": "os-exam-ck20241.txt:210",
+  "occ": {
+   "doc": "os-exam-ck20241",
+   "pages": [
+    2,
+    8,
+    19
+   ],
+   "no": "#233b71, #71ec68"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:004",
+  "where": "os-exam-ck20241.txt:211",
+  "occ": {
+   "doc": "os-exam-ck20241",
+   "pages": [
+    2,
+    19
+   ],
+   "no": "#2d575e"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:105",
+  "where": "os-exam-ck20241.txt:212",
+  "occ": {
+   "doc": "os-exam-ck20241",
+   "pages": [
+    4
+   ],
+   "no": "#b4bf20"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "Trong đồ thị cung cấp tài nguyên, một cung đi từ đỉnh tiến trình P tới đỉnh tài nguyên R và biểu diễn bởi",
+  "where": "os-exam-ck20241.txt:213",
+  "occ": {
+   "doc": "os-exam-ck20241",
+   "pages": [
+    5
+   ],
+   "no": "#08d372"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "Theo quan điểm kỹ thuật, hệ điều hành là",
+  "where": "os-exam-ck20241.txt:214",
+  "occ": {
+   "doc": "os-exam-ck20241",
+   "pages": [
+    5
+   ],
+   "no": "#0f0a80"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "Đặc trưng nào dưới đây KHÔNG thuộc về vùng đệm (Buffer) gắn với hệ thống",
+  "where": "os-exam-ck20241.txt:215",
+  "occ": {
+   "doc": "os-exam-ck20241",
+   "pages": [
+    7
+   ],
+   "no": "#98fcaf"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:055",
+  "where": "os-exam-ck20241.txt:216",
+  "occ": {
+   "doc": "os-exam-ck20241",
+   "pages": [
+    9,
+    21
+   ],
+   "no": "#ee4942"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "Giải thuật điều độ tiến trình qua chỗ hẹp KHÔNG đòi hỏi điều kiện nào",
+  "where": "os-exam-ck20241.txt:217",
+  "occ": {
+   "doc": "os-exam-ck20241",
+   "pages": [
+    14
+   ],
+   "no": "#14fc63"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "Trong quản lý bộ nhớ, khái niệm phân đoạn trong đề cập",
+  "where": "os-exam-ck20241.txt:218",
+  "occ": {
+   "doc": "os-exam-ck20241",
+   "pages": [
+    15,
+    20
+   ],
+   "no": null
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "Ngày 13 tháng 01 năm 2021 khi mã hóa",
+  "where": "os-exam-ck20241.txt:219",
+  "occ": {
+   "doc": "os-exam-ck20241",
+   "pages": [
+    17,
+    21
+   ],
+   "no": "#2b6cdc"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "Trong chiến lược quản lý bộ nhớ theo chiến lược phân chương động, giả thiết đang có tập vùng trống",
+  "where": "os-exam-ck20241.txt:220",
+  "occ": {
+   "doc": "os-exam-ck20241",
+   "pages": [
+    17
+   ],
+   "no": "#91b7ad"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "Chiến lược quản lý bộ nhớ theo phương pháp _PHÂN CHƯƠNG CỐ ĐỊNH_",
+  "where": "os-exam-ck20241.txt:221",
+  "occ": {
+   "doc": "os-exam-ck20241",
+   "pages": [
+    18
+   ],
+   "no": "#d350cd"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "Lời gọi hệ thống (system calls) là Là môi trường",
+  "where": "os-exam-ck20241.txt:222",
+  "occ": {
+   "doc": "os-exam-ck20241",
+   "pages": [
+    21
+   ],
+   "no": null
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:001",
+  "where": "os-exam-scan.txt:659",
+  "occ": {
+   "doc": "os-exam-gk20242",
+   "pages": [
+    1
+   ],
+   "no": "C06"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:002",
+  "where": "os-exam-scan.txt:660",
+  "occ": {
+   "doc": "os-exam-gk20242",
+   "pages": [
+    1
+   ],
+   "no": "C09"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:003",
+  "where": "os-exam-scan.txt:661",
+  "occ": {
+   "doc": "os-exam-gk20242",
+   "pages": [
+    2
+   ],
+   "no": "C21"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:004",
+  "where": "os-exam-scan.txt:662",
+  "occ": {
+   "doc": "os-exam-gk20242",
+   "pages": [
+    2
+   ],
+   "no": "C22"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:005",
+  "where": "os-exam-scan.txt:663",
+  "occ": {
+   "doc": "os-exam-gk20242",
+   "pages": [
+    2
+   ],
+   "no": "C23"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:006",
+  "where": "os-exam-scan.txt:664",
+  "occ": {
+   "doc": "os-exam-gk20242",
+   "pages": [
+    2
+   ],
+   "no": "C24"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:007",
+  "where": "os-exam-scan.txt:665",
+  "occ": {
+   "doc": "os-exam-gk20242",
+   "pages": [
+    2
+   ],
+   "no": "C25"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:037",
+  "where": "os-exam-scan.txt:666",
+  "occ": {
+   "doc": "os-exam-gk20242",
+   "pages": [
+    1
+   ],
+   "no": "C01"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:038",
+  "where": "os-exam-scan.txt:667",
+  "occ": {
+   "doc": "os-exam-gk20242",
+   "pages": [
+    1
+   ],
+   "no": "C03"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:039",
+  "where": "os-exam-scan.txt:668",
+  "occ": {
+   "doc": "os-exam-gk20242",
+   "pages": [
+    1
+   ],
+   "no": "C11"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:040",
+  "where": "os-exam-scan.txt:669",
+  "occ": {
+   "doc": "os-exam-gk20242",
+   "pages": [
+    1
+   ],
+   "no": "C12"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:041",
+  "where": "os-exam-scan.txt:670",
+  "occ": {
+   "doc": "os-exam-gk20242",
+   "pages": [
+    1
+   ],
+   "no": "C13"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:042",
+  "where": "os-exam-scan.txt:671",
+  "occ": {
+   "doc": "os-exam-gk20242",
+   "pages": [
+    1
+   ],
+   "no": "C15"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:043",
+  "where": "os-exam-scan.txt:672",
+  "occ": {
+   "doc": "os-exam-gk20242",
+   "pages": [
+    2
+   ],
+   "no": "C18"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:044",
+  "where": "os-exam-scan.txt:673",
+  "occ": {
+   "doc": "os-exam-gk20242",
+   "pages": [
+    2
+   ],
+   "no": "C19"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:101",
+  "where": "os-exam-scan.txt:674",
+  "occ": {
+   "doc": "os-exam-gk20242",
+   "pages": [
+    1
+   ],
+   "no": "C14"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:102",
+  "where": "os-exam-scan.txt:675",
+  "occ": {
+   "doc": "os-exam-gk20242",
+   "pages": [
+    1,
+    2
+   ],
+   "no": "C17"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:108",
+  "where": "os-exam-scan.txt:676",
+  "occ": {
+   "doc": "os-exam-gk20242",
+   "pages": [
+    1
+   ],
+   "no": "C05"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:109",
+  "where": "os-exam-scan.txt:677",
+  "occ": {
+   "doc": "os-exam-gk20242",
+   "pages": [
+    1
+   ],
+   "no": "C07"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:110",
+  "where": "os-exam-scan.txt:678",
+  "occ": {
+   "doc": "os-exam-gk20242",
+   "pages": [
+    1
+   ],
+   "no": "C08"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:111",
+  "where": "os-exam-scan.txt:679",
+  "occ": {
+   "doc": "os-exam-gk20242",
+   "pages": [
+    1
+   ],
+   "no": "C10"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:112",
+  "where": "os-exam-scan.txt:680",
+  "occ": {
+   "doc": "os-exam-gk20242",
+   "pages": [
+    2
+   ],
+   "no": "C20"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:136",
+  "where": "os-exam-scan.txt:681",
+  "occ": {
+   "doc": "os-exam-gk20242",
+   "pages": [
+    1
+   ],
+   "no": "C02"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:137",
+  "where": "os-exam-scan.txt:682",
+  "occ": {
+   "doc": "os-exam-gk20242",
+   "pages": [
+    1
+   ],
+   "no": "C16"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:202",
+  "where": "os-exam-scan.txt:683",
+  "occ": {
+   "doc": "os-exam-gk20242",
+   "pages": [
+    2
+   ],
+   "no": "C26"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:203",
+  "where": "os-exam-scan.txt:684",
+  "occ": {
+   "doc": "os-exam-gk20242",
+   "pages": [
+    2
+   ],
+   "no": "C27"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:213",
+  "where": "os-exam-scan.txt:685",
+  "occ": {
+   "doc": "os-exam-gk20242",
+   "pages": [
+    1
+   ],
+   "no": "C04"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:214",
+  "where": "os-exam-scan.txt:686",
+  "occ": {
+   "doc": "os-exam-gk20242",
+   "pages": [
+    2
+   ],
+   "no": "C29"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:219",
+  "where": "os-exam-scan.txt:687",
+  "occ": {
+   "doc": "os-exam-gk20242",
+   "pages": [
+    2
+   ],
+   "no": "C28"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:008",
+  "where": "os-exam-scan.txt:689",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    1
+   ],
+   "no": "C02"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:009",
+  "where": "os-exam-scan.txt:690",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    1
+   ],
+   "no": "C03"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:010",
+  "where": "os-exam-scan.txt:691",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    1
+   ],
+   "no": "C04"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:011",
+  "where": "os-exam-scan.txt:692",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    1
+   ],
+   "no": "C06"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:012",
+  "where": "os-exam-scan.txt:693",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    1
+   ],
+   "no": "C07"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:013",
+  "where": "os-exam-scan.txt:694",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    1
+   ],
+   "no": "C08"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:014",
+  "where": "os-exam-scan.txt:695",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    1
+   ],
+   "no": "C09"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:015",
+  "where": "os-exam-scan.txt:696",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    1,
+    2
+   ],
+   "no": "C10"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:016",
+  "where": "os-exam-scan.txt:697",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    2
+   ],
+   "no": "C14"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:017",
+  "where": "os-exam-scan.txt:698",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    2
+   ],
+   "no": "C15"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:018",
+  "where": "os-exam-scan.txt:699",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    3
+   ],
+   "no": "C21"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:019",
+  "where": "os-exam-scan.txt:700",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    4
+   ],
+   "no": "C38"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:045",
+  "where": "os-exam-scan.txt:701",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    1
+   ],
+   "no": "C01"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:046",
+  "where": "os-exam-scan.txt:702",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    1
+   ],
+   "no": "C05"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:047",
+  "where": "os-exam-scan.txt:703",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    2
+   ],
+   "no": "C12"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:048",
+  "where": "os-exam-scan.txt:704",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    2
+   ],
+   "no": "C17"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:049",
+  "where": "os-exam-scan.txt:705",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    2
+   ],
+   "no": "C19"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:050",
+  "where": "os-exam-scan.txt:706",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    3
+   ],
+   "no": "C22"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:051",
+  "where": "os-exam-scan.txt:707",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    3
+   ],
+   "no": "C23"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:052",
+  "where": "os-exam-scan.txt:708",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    3
+   ],
+   "no": "C24"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:053",
+  "where": "os-exam-scan.txt:709",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    3
+   ],
+   "no": "C25"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:054",
+  "where": "os-exam-scan.txt:710",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    3
+   ],
+   "no": "C27"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:055",
+  "where": "os-exam-scan.txt:711",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    3,
+    4
+   ],
+   "no": "C28"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:056",
+  "where": "os-exam-scan.txt:712",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    4
+   ],
+   "no": "C31"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:057",
+  "where": "os-exam-scan.txt:713",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    4
+   ],
+   "no": "C32"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:058",
+  "where": "os-exam-scan.txt:714",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    4
+   ],
+   "no": "C33"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:059",
+  "where": "os-exam-scan.txt:715",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    4
+   ],
+   "no": "C34"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:060",
+  "where": "os-exam-scan.txt:716",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    4
+   ],
+   "no": "C35"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:113",
+  "where": "os-exam-scan.txt:717",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    2
+   ],
+   "no": "C13"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:114",
+  "where": "os-exam-scan.txt:718",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    2
+   ],
+   "no": "C16"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:115",
+  "where": "os-exam-scan.txt:719",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    2,
+    3
+   ],
+   "no": "C20"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:138",
+  "where": "os-exam-scan.txt:720",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    2
+   ],
+   "no": "C11"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:139",
+  "where": "os-exam-scan.txt:721",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    3
+   ],
+   "no": "C26"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:147",
+  "where": "os-exam-scan.txt:722",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    4
+   ],
+   "no": "C37"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:148",
+  "where": "os-exam-scan.txt:723",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    4
+   ],
+   "no": "C39"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:149",
+  "where": "os-exam-scan.txt:724",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    5
+   ],
+   "no": "C40"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:201",
+  "where": "os-exam-scan.txt:725",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    4
+   ],
+   "no": "C36"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:204",
+  "where": "os-exam-scan.txt:726",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    5
+   ],
+   "no": "C44"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:205",
+  "where": "os-exam-scan.txt:727",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    5
+   ],
+   "no": "C45"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:220",
+  "where": "os-exam-scan.txt:728",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    5
+   ],
+   "no": "C41"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:221",
+  "where": "os-exam-scan.txt:729",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    5
+   ],
+   "no": "C42"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:222",
+  "where": "os-exam-scan.txt:730",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    5
+   ],
+   "no": "C43"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:137",
+  "where": "os-exam-scan.txt:731",
+  "occ": {
+   "doc": "os-exam-gk-bang",
+   "pages": [
+    4
+   ],
+   "no": "C30"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:020",
+  "where": "os-exam-scan.txt:733",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    2,
+    14
+   ],
+   "no": "A-C24"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:021",
+  "where": "os-exam-scan.txt:734",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    3,
+    15
+   ],
+   "no": "A-C25"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:022",
+  "where": "os-exam-scan.txt:735",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    3,
+    15
+   ],
+   "no": "A-C26"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:023",
+  "where": "os-exam-scan.txt:736",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    3,
+    15
+   ],
+   "no": "A-C36"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:024",
+  "where": "os-exam-scan.txt:737",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    3,
+    15
+   ],
+   "no": "A-C37"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:025",
+  "where": "os-exam-scan.txt:738",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    4,
+    16
+   ],
+   "no": "A-C39"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:026",
+  "where": "os-exam-scan.txt:739",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    4,
+    16
+   ],
+   "no": "A-C40"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:027",
+  "where": "os-exam-scan.txt:740",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    5,
+    9
+   ],
+   "no": "B-C02"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:028",
+  "where": "os-exam-scan.txt:741",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    5,
+    9
+   ],
+   "no": "B-C03"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:029",
+  "where": "os-exam-scan.txt:742",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    5,
+    9
+   ],
+   "no": "B-C04"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:030",
+  "where": "os-exam-scan.txt:743",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    8,
+    12
+   ],
+   "no": "B-C40"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:103",
+  "where": "os-exam-scan.txt:744",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    3,
+    15
+   ],
+   "no": "A-C30"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:104",
+  "where": "os-exam-scan.txt:745",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    7,
+    11
+   ],
+   "no": "B-C36"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:105",
+  "where": "os-exam-scan.txt:746",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    7,
+    11
+   ],
+   "no": "B-C37"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:116",
+  "where": "os-exam-scan.txt:747",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    1,
+    13
+   ],
+   "no": "A-C04"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:117",
+  "where": "os-exam-scan.txt:748",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    1,
+    13
+   ],
+   "no": "A-C08"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:118",
+  "where": "os-exam-scan.txt:749",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    1,
+    2,
+    13,
+    14
+   ],
+   "no": "A-C09"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:119",
+  "where": "os-exam-scan.txt:750",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    2,
+    14
+   ],
+   "no": "A-C12"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:120",
+  "where": "os-exam-scan.txt:751",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    2,
+    14
+   ],
+   "no": "A-C14"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:121",
+  "where": "os-exam-scan.txt:752",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    2,
+    14
+   ],
+   "no": "A-C15"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:122",
+  "where": "os-exam-scan.txt:753",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    2,
+    14
+   ],
+   "no": "A-C16"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:123",
+  "where": "os-exam-scan.txt:754",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    2,
+    14
+   ],
+   "no": "A-C17"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:124",
+  "where": "os-exam-scan.txt:755",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    2,
+    14
+   ],
+   "no": "A-C19"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:125",
+  "where": "os-exam-scan.txt:756",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    3,
+    15
+   ],
+   "no": "A-C33"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:126",
+  "where": "os-exam-scan.txt:757",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    5,
+    9
+   ],
+   "no": "B-C07"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:127",
+  "where": "os-exam-scan.txt:758",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    6,
+    10
+   ],
+   "no": "B-C12"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:128",
+  "where": "os-exam-scan.txt:759",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    6,
+    10
+   ],
+   "no": "B-C14"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:129",
+  "where": "os-exam-scan.txt:760",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    6,
+    10
+   ],
+   "no": "B-C15"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:130",
+  "where": "os-exam-scan.txt:761",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    6,
+    10
+   ],
+   "no": "B-C23"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:131",
+  "where": "os-exam-scan.txt:762",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    7,
+    11
+   ],
+   "no": "B-C32"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:132",
+  "where": "os-exam-scan.txt:763",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    7,
+    11
+   ],
+   "no": "B-C33"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:133",
+  "where": "os-exam-scan.txt:764",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    7,
+    8,
+    11,
+    12
+   ],
+   "no": "B-C38"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:140",
+  "where": "os-exam-scan.txt:765",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    1,
+    13
+   ],
+   "no": "A-C05"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:141",
+  "where": "os-exam-scan.txt:766",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    6,
+    10
+   ],
+   "no": "B-C13"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:142",
+  "where": "os-exam-scan.txt:767",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    6,
+    10
+   ],
+   "no": "B-C22"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:143",
+  "where": "os-exam-scan.txt:768",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    6,
+    7,
+    10,
+    11
+   ],
+   "no": "B-C25"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:150",
+  "where": "os-exam-scan.txt:769",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    1,
+    13
+   ],
+   "no": "A-C06"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:151",
+  "where": "os-exam-scan.txt:770",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    2,
+    14
+   ],
+   "no": "A-C10"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:152",
+  "where": "os-exam-scan.txt:771",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    2,
+    14
+   ],
+   "no": "A-C11"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:153",
+  "where": "os-exam-scan.txt:772",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    2,
+    14
+   ],
+   "no": "A-C18"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:154",
+  "where": "os-exam-scan.txt:773",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    2,
+    14
+   ],
+   "no": "A-C20"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:155",
+  "where": "os-exam-scan.txt:774",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    3,
+    15
+   ],
+   "no": "A-C27"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:156",
+  "where": "os-exam-scan.txt:775",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    3,
+    15
+   ],
+   "no": "A-C29"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:157",
+  "where": "os-exam-scan.txt:776",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    3,
+    15
+   ],
+   "no": "A-C34"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:158",
+  "where": "os-exam-scan.txt:777",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    3,
+    15
+   ],
+   "no": "A-C35"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:159",
+  "where": "os-exam-scan.txt:778",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    5,
+    9
+   ],
+   "no": "B-C01"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:160",
+  "where": "os-exam-scan.txt:779",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    5,
+    9
+   ],
+   "no": "B-C06"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:206",
+  "where": "os-exam-scan.txt:780",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    2,
+    14
+   ],
+   "no": "A-C21"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:207",
+  "where": "os-exam-scan.txt:781",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    2,
+    14
+   ],
+   "no": "A-C22"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:208",
+  "where": "os-exam-scan.txt:782",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    3,
+    15
+   ],
+   "no": "A-C31"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:209",
+  "where": "os-exam-scan.txt:783",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    3,
+    15
+   ],
+   "no": "A-C32"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:210",
+  "where": "os-exam-scan.txt:784",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    7,
+    11
+   ],
+   "no": "B-C26"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:211",
+  "where": "os-exam-scan.txt:785",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    7,
+    11
+   ],
+   "no": "B-C27"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:215",
+  "where": "os-exam-scan.txt:786",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    1,
+    13
+   ],
+   "no": "A-C07"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:216",
+  "where": "os-exam-scan.txt:787",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    3,
+    15
+   ],
+   "no": "A-C28"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:217",
+  "where": "os-exam-scan.txt:788",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    7,
+    11
+   ],
+   "no": "B-C28"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:218",
+  "where": "os-exam-scan.txt:789",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    8,
+    12
+   ],
+   "no": "B-C39"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:223",
+  "where": "os-exam-scan.txt:790",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    7,
+    11
+   ],
+   "no": "B-C29"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:224",
+  "where": "os-exam-scan.txt:791",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    7,
+    11
+   ],
+   "no": "B-C30"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:110",
+  "where": "os-exam-scan.txt:792",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    5,
+    9
+   ],
+   "no": "B-C05"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:137",
+  "where": "os-exam-scan.txt:793",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    5,
+    9
+   ],
+   "no": "B-C08"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:083",
+  "where": "os-exam-scan.txt:794",
+  "occ": {
+   "doc": "os-exam-gk-huy",
+   "pages": [
+    6,
+    10
+   ],
+   "no": "B-C21"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:030",
+  "where": "os-exam-scan.txt:796",
+  "occ": {
+   "doc": "os-exam-thu20202",
+   "pages": [
+    1
+   ],
+   "no": "1"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:031",
+  "where": "os-exam-scan.txt:797",
+  "occ": {
+   "doc": "os-exam-thu20202",
+   "pages": [
+    1
+   ],
+   "no": "2"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:011",
+  "where": "os-exam-scan.txt:798",
+  "occ": {
+   "doc": "os-exam-thu20202",
+   "pages": [
+    2
+   ],
+   "no": "4"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:017",
+  "where": "os-exam-scan.txt:799",
+  "occ": {
+   "doc": "os-exam-thu20202",
+   "pages": [
+    2
+   ],
+   "no": "5"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:040",
+  "where": "os-exam-scan.txt:800",
+  "occ": {
+   "doc": "os-exam-thu20202",
+   "pages": [
+    2
+   ],
+   "no": "6"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:016",
+  "where": "os-exam-scan.txt:801",
+  "occ": {
+   "doc": "os-exam-thu20202",
+   "pages": [
+    3
+   ],
+   "no": "7"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:039",
+  "where": "os-exam-scan.txt:802",
+  "occ": {
+   "doc": "os-exam-thu20202",
+   "pages": [
+    3
+   ],
+   "no": "8"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:034",
+  "where": "os-exam-scan.txt:803",
+  "occ": {
+   "doc": "os-exam-thu20202",
+   "pages": [
+    3
+   ],
+   "no": "9"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:010",
+  "where": "os-exam-scan.txt:804",
+  "occ": {
+   "doc": "os-exam-thu20202",
+   "pages": [
+    4
+   ],
+   "no": "10"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:037",
+  "where": "os-exam-scan.txt:805",
+  "occ": {
+   "doc": "os-exam-thu20202",
+   "pages": [
+    4
+   ],
+   "no": "11"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:009",
+  "where": "os-exam-scan.txt:806",
+  "occ": {
+   "doc": "os-exam-thu20202",
+   "pages": [
+    4
+   ],
+   "no": "12"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:025",
+  "where": "os-exam-scan.txt:807",
+  "occ": {
+   "doc": "os-exam-thu20202",
+   "pages": [
+    5
+   ],
+   "no": "13"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:021",
+  "where": "os-exam-scan.txt:808",
+  "occ": {
+   "doc": "os-exam-thu20202",
+   "pages": [
+    5
+   ],
+   "no": "14"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:022",
+  "where": "os-exam-scan.txt:809",
+  "occ": {
+   "doc": "os-exam-thu20202",
+   "pages": [
+    5
+   ],
+   "no": "15"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:027",
+  "where": "os-exam-scan.txt:810",
+  "occ": {
+   "doc": "os-exam-thu20202",
+   "pages": [
+    6
+   ],
+   "no": "16"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:001",
+  "where": "os-exam-scan.txt:811",
+  "occ": {
+   "doc": "os-exam-thu20202",
+   "pages": [
+    6
+   ],
+   "no": "17"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:018",
+  "where": "os-exam-scan.txt:812",
+  "occ": {
+   "doc": "os-exam-thu20202",
+   "pages": [
+    6
+   ],
+   "no": "18"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:038",
+  "where": "os-exam-scan.txt:813",
+  "occ": {
+   "doc": "os-exam-thu20202",
+   "pages": [
+    7
+   ],
+   "no": "19"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:005",
+  "where": "os-exam-scan.txt:814",
+  "occ": {
+   "doc": "os-exam-thu20202",
+   "pages": [
+    7
+   ],
+   "no": "20"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:044",
+  "where": "os-exam-scan.txt:816",
+  "occ": {
+   "doc": "os-exam-thu20232",
+   "pages": [
+    1
+   ],
+   "no": "0373ee"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:092",
+  "where": "os-exam-scan.txt:817",
+  "occ": {
+   "doc": "os-exam-thu20232",
+   "pages": [
+    1
+   ],
+   "no": "282ae8"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:184",
+  "where": "os-exam-scan.txt:818",
+  "occ": {
+   "doc": "os-exam-thu20232",
+   "pages": [
+    1
+   ],
+   "no": "805ab8"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:072",
+  "where": "os-exam-scan.txt:819",
+  "occ": {
+   "doc": "os-exam-thu20232",
+   "pages": [
+    1
+   ],
+   "no": "8a7981"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:194",
+  "where": "os-exam-scan.txt:820",
+  "occ": {
+   "doc": "os-exam-thu20232",
+   "pages": [
+    2
+   ],
+   "no": "09f8cd"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:185",
+  "where": "os-exam-scan.txt:821",
+  "occ": {
+   "doc": "os-exam-thu20232",
+   "pages": [
+    2
+   ],
+   "no": "c3ecd2"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:089",
+  "where": "os-exam-scan.txt:822",
+  "occ": {
+   "doc": "os-exam-thu20232",
+   "pages": [
+    2
+   ],
+   "no": "1a1852"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:070",
+  "where": "os-exam-scan.txt:823",
+  "occ": {
+   "doc": "os-exam-thu20232",
+   "pages": [
+    2
+   ],
+   "no": "e5ecb4"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:074",
+  "where": "os-exam-scan.txt:824",
+  "occ": {
+   "doc": "os-exam-thu20232",
+   "pages": [
+    2,
+    3
+   ],
+   "no": "2c3b7f"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:086",
+  "where": "os-exam-scan.txt:825",
+  "occ": {
+   "doc": "os-exam-thu20232",
+   "pages": [
+    3
+   ],
+   "no": "fefebd"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:196",
+  "where": "os-exam-scan.txt:826",
+  "occ": {
+   "doc": "os-exam-thu20232",
+   "pages": [
+    3
+   ],
+   "no": "0251b5"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:036",
+  "where": "os-exam-scan.txt:828",
+  "occ": {
+   "doc": "os-quiz-hai",
+   "pages": [
+    1
+   ],
+   "no": "02"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:031",
+  "where": "os-exam-scan.txt:829",
+  "occ": {
+   "doc": "os-quiz-hai",
+   "pages": [
+    5,
+    6
+   ],
+   "no": "08"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:029",
+  "where": "os-exam-scan.txt:830",
+  "occ": {
+   "doc": "os-quiz-hai",
+   "pages": [
+    6,
+    7
+   ],
+   "no": "09"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:059",
+  "where": "os-exam-scan.txt:831",
+  "occ": {
+   "doc": "os-quiz-hai",
+   "pages": [
+    7,
+    8
+   ],
+   "no": "10"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:205",
+  "where": "os-exam-scan.txt:833",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    1,
+    7
+   ],
+   "no": "D1-02"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:121",
+  "where": "os-exam-scan.txt:834",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    1,
+    7
+   ],
+   "no": "D1-03"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:006",
+  "where": "os-exam-scan.txt:835",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    1,
+    7
+   ],
+   "no": "D1-04"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:118",
+  "where": "os-exam-scan.txt:838",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    1,
+    7
+   ],
+   "no": "D1-10"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:013",
+  "where": "os-exam-scan.txt:841",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    2,
+    8
+   ],
+   "no": "D1-22"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:028",
+  "where": "os-exam-scan.txt:842",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    2,
+    8
+   ],
+   "no": "D1-24"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:019",
+  "where": "os-exam-scan.txt:843",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    2,
+    8
+   ],
+   "no": "D1-26"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:005",
+  "where": "os-exam-scan.txt:844",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    2,
+    8
+   ],
+   "no": "D1-27"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:008",
+  "where": "os-exam-scan.txt:845",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    2,
+    8
+   ],
+   "no": "D1-28"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:117",
+  "where": "os-exam-scan.txt:846",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    2,
+    8
+   ],
+   "no": "D1-29"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:205",
+  "where": "os-exam-scan.txt:848",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    5
+   ],
+   "no": "D2-01"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:005",
+  "where": "os-exam-scan.txt:856",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    5
+   ],
+   "no": "D2-09"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:008",
+  "where": "os-exam-scan.txt:857",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    5
+   ],
+   "no": "D2-10"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:028",
+  "where": "os-exam-scan.txt:858",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    5
+   ],
+   "no": "D2-11"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:121",
+  "where": "os-exam-scan.txt:861",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    5
+   ],
+   "no": "D2-14"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:019",
+  "where": "os-exam-scan.txt:869",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    6
+   ],
+   "no": "D2-23"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:013",
+  "where": "os-exam-scan.txt:870",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    6
+   ],
+   "no": "D2-24"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:118",
+  "where": "os-exam-scan.txt:872",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    6
+   ],
+   "no": "D2-26"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:006",
+  "where": "os-exam-scan.txt:873",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    6
+   ],
+   "no": "D2-27"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:117",
+  "where": "os-exam-scan.txt:874",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    6
+   ],
+   "no": "D2-28"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:006",
+  "where": "os-exam-scan.txt:878",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    11
+   ],
+   "no": "D3-03"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:117",
+  "where": "os-exam-scan.txt:879",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    11
+   ],
+   "no": "D3-04"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:005",
+  "where": "os-exam-scan.txt:885",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    11
+   ],
+   "no": "D3-11"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:118",
+  "where": "os-exam-scan.txt:887",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    14
+   ],
+   "no": "D3-14"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:009",
+  "where": "os-exam-scan.txt:892",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    15
+   ],
+   "no": "D3-21"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:121",
+  "where": "os-exam-scan.txt:893",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    15
+   ],
+   "no": "D3-22"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:089",
+  "where": "os-exam-scan.txt:894",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    14
+   ],
+   "no": "D3-17"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:205",
+  "where": "os-exam-scan.txt:896",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    17
+   ],
+   "no": "D4-02"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:121",
+  "where": "os-exam-scan.txt:897",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    17
+   ],
+   "no": "D4-03"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:006",
+  "where": "os-exam-scan.txt:898",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    17
+   ],
+   "no": "D4-04"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:021",
+  "where": "os-exam-scan.txt:903",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    17
+   ],
+   "no": "D4-09"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:118",
+  "where": "os-exam-scan.txt:904",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    17
+   ],
+   "no": "D4-10"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:002",
+  "where": "os-exam-scan.txt:907",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    17
+   ],
+   "no": "D4-13"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:192",
+  "where": "os-exam-scan.txt:910",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    17
+   ],
+   "no": "D4-16"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:005",
+  "where": "os-exam-scan.txt:919",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    18
+   ],
+   "no": "D4-25"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:117",
+  "where": "os-exam-scan.txt:920",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    18
+   ],
+   "no": "D4-27"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:013",
+  "where": "os-exam-scan.txt:921",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    18
+   ],
+   "no": "D4-28"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:117",
+  "where": "os-exam-scan.txt:924",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    20
+   ],
+   "no": "T-09"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:019",
+  "where": "os-exam-scan.txt:925",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    20
+   ],
+   "no": "T-10"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:120",
+  "where": "os-exam-scan.txt:926",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    21
+   ],
+   "no": "T-12"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:021",
+  "where": "os-exam-scan.txt:927",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    21,
+    22
+   ],
+   "no": "T-13"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:008",
+  "where": "os-exam-scan.txt:928",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    22,
+    23
+   ],
+   "no": "T-15"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:022",
+  "where": "os-exam-scan.txt:930",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    24
+   ],
+   "no": "T-18"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:016",
+  "where": "os-exam-scan.txt:935",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    27,
+    28
+   ],
+   "no": "T-25"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:118",
+  "where": "os-exam-scan.txt:936",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    28,
+    29
+   ],
+   "no": "T-27"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:015",
+  "where": "os-exam-scan.txt:938",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    30
+   ],
+   "no": "T-30"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:020",
+  "where": "os-exam-scan.txt:940",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    31
+   ],
+   "no": "T-32"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:005",
+  "where": "os-exam-scan.txt:942",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    32,
+    33
+   ],
+   "no": "T-34"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:121",
+  "where": "os-exam-scan.txt:943",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    33
+   ],
+   "no": "T-35"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:006",
+  "where": "os-exam-scan.txt:944",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    33
+   ],
+   "no": "T-36"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:119",
+  "where": "os-exam-scan.txt:947",
+  "occ": {
+   "doc": "os-exam-gk-hai",
+   "pages": [
+    36
+   ],
+   "no": "T-41"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:022",
+  "where": "os-outline.txt:227",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    1
+   ],
+   "no": "1"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:038",
+  "where": "os-outline.txt:228",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    1
+   ],
+   "no": "2"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:010",
+  "where": "os-outline.txt:229",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    2
+   ],
+   "no": "3"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:133",
+  "where": "os-outline.txt:230",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    2
+   ],
+   "no": "4"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:026",
+  "where": "os-outline.txt:231",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    2
+   ],
+   "no": "5"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:005",
+  "where": "os-outline.txt:232",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    3
+   ],
+   "no": "6"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:036",
+  "where": "os-outline.txt:233",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    3
+   ],
+   "no": "7"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:043",
+  "where": "os-outline.txt:234",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    4
+   ],
+   "no": "8"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:023",
+  "where": "os-outline.txt:235",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    4
+   ],
+   "no": "9"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:006",
+  "where": "os-outline.txt:236",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    5
+   ],
+   "no": "10"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:009",
+  "where": "os-outline.txt:237",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    5
+   ],
+   "no": "11"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:012",
+  "where": "os-outline.txt:238",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    6
+   ],
+   "no": "12"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:008",
+  "where": "os-outline.txt:239",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    6
+   ],
+   "no": "13"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:040",
+  "where": "os-outline.txt:240",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    7
+   ],
+   "no": "14"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:030",
+  "where": "os-outline.txt:241",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    7
+   ],
+   "no": "15"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:034",
+  "where": "os-outline.txt:242",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    7
+   ],
+   "no": "16"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:032",
+  "where": "os-outline.txt:243",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    8
+   ],
+   "no": "17"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:028",
+  "where": "os-outline.txt:244",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    8
+   ],
+   "no": "18"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:001",
+  "where": "os-outline.txt:245",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    9
+   ],
+   "no": "19"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:039",
+  "where": "os-outline.txt:246",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    10
+   ],
+   "no": "21"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:041",
+  "where": "os-outline.txt:247",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    10
+   ],
+   "no": "22"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:033",
+  "where": "os-outline.txt:248",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    10
+   ],
+   "no": "23"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:002",
+  "where": "os-outline.txt:249",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    11
+   ],
+   "no": "24"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:024",
+  "where": "os-outline.txt:250",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    11
+   ],
+   "no": "25"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:037",
+  "where": "os-outline.txt:251",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    11
+   ],
+   "no": "26"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:004",
+  "where": "os-outline.txt:252",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    11
+   ],
+   "no": "27"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:019",
+  "where": "os-outline.txt:253",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    12
+   ],
+   "no": "28"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:014",
+  "where": "os-outline.txt:254",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    12
+   ],
+   "no": "32"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:011",
+  "where": "os-outline.txt:255",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    12
+   ],
+   "no": "29"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:018",
+  "where": "os-outline.txt:256",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    13
+   ],
+   "no": "30"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:015",
+  "where": "os-outline.txt:257",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    13
+   ],
+   "no": "31"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:017",
+  "where": "os-outline.txt:258",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    13
+   ],
+   "no": "32b"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:027",
+  "where": "os-outline.txt:259",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    14
+   ],
+   "no": "33"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:035",
+  "where": "os-outline.txt:260",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    15
+   ],
+   "no": "34"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:020",
+  "where": "os-outline.txt:261",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    15
+   ],
+   "no": "35"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:003",
+  "where": "os-outline.txt:262",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    16
+   ],
+   "no": "36"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:021",
+  "where": "os-outline.txt:263",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    16
+   ],
+   "no": "37"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:031",
+  "where": "os-outline.txt:264",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    16
+   ],
+   "no": "38"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:013",
+  "where": "os-outline.txt:265",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    17
+   ],
+   "no": "39"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:042",
+  "where": "os-outline.txt:266",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    17
+   ],
+   "no": "40"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:007",
+  "where": "os-outline.txt:267",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    18
+   ],
+   "no": "41"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:016",
+  "where": "os-outline.txt:268",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    18
+   ],
+   "no": "42"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:029",
+  "where": "os-outline.txt:269",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    19
+   ],
+   "no": "43"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:122",
+  "where": "os-outline.txt:274",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    21
+   ],
+   "no": "49"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:123",
+  "where": "os-outline.txt:275",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    22
+   ],
+   "no": "50"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:252",
+  "where": "os-outline.txt:276",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    22
+   ],
+   "no": "51"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:082",
+  "where": "os-outline.txt:277",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    22
+   ],
+   "no": "52"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:103",
+  "where": "os-outline.txt:278",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    22
+   ],
+   "no": "53"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-exam-gk-tanh:030",
+  "where": "os-outline.txt:279",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    23
+   ],
+   "no": "54"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:248",
+  "where": "os-outline.txt:280",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    23
+   ],
+   "no": "55"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:107",
+  "where": "os-outline.txt:281",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    23
+   ],
+   "no": "56"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:255",
+  "where": "os-outline.txt:282",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    23
+   ],
+   "no": "57"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:250",
+  "where": "os-outline.txt:283",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    23
+   ],
+   "no": "58"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:249",
+  "where": "os-outline.txt:284",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    24
+   ],
+   "no": "59"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:113",
+  "where": "os-outline.txt:285",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    24
+   ],
+   "no": "60"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:185",
+  "where": "os-outline.txt:286",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    24
+   ],
+   "no": "61"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:247",
+  "where": "os-outline.txt:287",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    25
+   ],
+   "no": "62"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:257",
+  "where": "os-outline.txt:288",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    25
+   ],
+   "no": "63"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:242",
+  "where": "os-outline.txt:289",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    25
+   ],
+   "no": "64"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:256",
+  "where": "os-outline.txt:290",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    25
+   ],
+   "no": "65"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:105",
+  "where": "os-outline.txt:291",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    26
+   ],
+   "no": "66"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-300:135",
+  "where": "os-outline.txt:292",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    26
+   ],
+   "no": "67"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:109",
+  "where": "os-outline.txt:293",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    27
+   ],
+   "no": "69"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:110",
+  "where": "os-outline.txt:294",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    27
+   ],
+   "no": "70"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:059",
+  "where": "os-outline.txt:296",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    27
+   ],
+   "no": "72"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:031",
+  "where": "os-outline.txt:297",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    28
+   ],
+   "no": "73"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:036",
+  "where": "os-outline.txt:301",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    29
+   ],
+   "no": "77"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:118",
+  "where": "os-outline.txt:302",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    29
+   ],
+   "no": "78"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:008",
+  "where": "os-outline.txt:306",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    31
+   ],
+   "no": "82"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:121",
+  "where": "os-outline.txt:311",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    32
+   ],
+   "no": "87"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:120",
+  "where": "os-outline.txt:319",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    34
+   ],
+   "no": "95"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:119",
+  "where": "os-outline.txt:320",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    34
+   ],
+   "no": "96"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:054",
+  "where": "os-outline.txt:321",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    9,
+    10
+   ],
+   "no": "SCAN"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:034",
+  "where": "os-outline.txt:322",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    36
+   ],
+   "no": "98b"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:040",
+  "where": "os-outline.txt:323",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    36
+   ],
+   "no": "100"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:037",
+  "where": "os-outline.txt:324",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    36
+   ],
+   "no": "101"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:038",
+  "where": "os-outline.txt:325",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    36
+   ],
+   "no": "102"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:106",
+  "where": "os-outline.txt:326",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    26
+   ],
+   "no": "util"
+  }
+ },
+ {
+  "subject": "operating-systems",
+  "stem": "@os-bank-ontap:011",
+  "where": "os-outline.txt:327",
+  "occ": {
+   "doc": "os-note-hai",
+   "pages": [
+    18
+   ],
+   "no": "RR"
+  }
+ }
+]

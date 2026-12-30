@@ -1,0 +1,2036 @@
+[
+ {
+  "id": "concept-is-ch01-01",
+  "subject": "information-security",
+  "chapter": 1,
+  "term": "Confidentiality (bí mật)",
+  "definition": "Tài nguyên chỉ được tiếp cận bởi các bên được ủy quyền",
+  "refs": [
+   {
+    "doc": "is-lec-b01",
+    "pages": [
+     19
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch01-02",
+  "subject": "information-security",
+  "chapter": 1,
+  "term": "Integrity (toàn vẹn)",
+  "definition": "Tài nguyên chỉ được sửa đổi bởi các bên được ủy quyền",
+  "refs": [
+   {
+    "doc": "is-lec-b01",
+    "pages": [
+     19
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch01-03",
+  "subject": "information-security",
+  "chapter": 1,
+  "term": "Availability (sẵn sàng)",
+  "definition": "Tài nguyên sẵn sàng khi có yêu cầu",
+  "refs": [
+   {
+    "doc": "is-lec-b01",
+    "pages": [
+     19
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch01-04",
+  "subject": "information-security",
+  "chapter": 1,
+  "term": "Chính sách an toàn (security policy)",
+  "definition": "Tuyên bố về các mục tiêu, yêu cầu an toàn của hệ thống",
+  "refs": [
+   {
+    "doc": "is-lec-b01",
+    "pages": [
+     18
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch01-05",
+  "subject": "information-security",
+  "chapter": 1,
+  "term": "Cơ chế an toàn",
+  "definition": "Kỹ thuật, thủ tục để thi hành và đảm bảo chính sách được thực hiện",
+  "refs": [
+   {
+    "doc": "is-lec-b01",
+    "pages": [
+     21
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch01-06",
+  "subject": "information-security",
+  "chapter": 1,
+  "term": "Mô hình đe dọa (threat model)",
+  "definition": "Mô tả những mối đe dọa kẻ tấn công có thể gây ra và hậu quả",
+  "refs": [
+   {
+    "doc": "is-lec-b01",
+    "pages": [
+     23
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch01-07",
+  "subject": "information-security",
+  "chapter": 1,
+  "term": "Lỗ hổng (vulnerability)",
+  "definition": "Điểm yếu trong hệ thống có thể bị khai thác, lợi dụng",
+  "refs": [
+   {
+    "doc": "is-lec-b01",
+    "pages": [
+     23
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch01-08",
+  "subject": "information-security",
+  "chapter": 1,
+  "term": "Tấn công thụ động",
+  "definition": "Tấn công không can thiệp, không làm thay đổi hoạt động của hệ thống",
+  "refs": [
+   {
+    "doc": "is-lec-b01",
+    "pages": [
+     34
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch01-09",
+  "subject": "information-security",
+  "chapter": 1,
+  "term": "Tấn công chủ động",
+  "definition": "Tấn công can thiệp, làm thay đổi hoạt động của hệ thống",
+  "refs": [
+   {
+    "doc": "is-lec-b01",
+    "pages": [
+     34
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch01-10",
+  "subject": "information-security",
+  "chapter": 1,
+  "term": "Tối thiểu hóa quyền (least privilege)",
+  "definition": "Không cấp nhiều quyền hơn mức cần để hoàn thành nhiệm vụ",
+  "refs": [
+   {
+    "doc": "is-lec-b01",
+    "pages": [
+     44
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch01-11",
+  "subject": "information-security",
+  "chapter": 1,
+  "term": "TOCTTOU",
+  "definition": "Lỗ hổng do trạng thái thay đổi giữa lúc kiểm tra và lúc sử dụng",
+  "refs": [
+   {
+    "doc": "is-lec-b01",
+    "pages": [
+     57
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch01-12",
+  "subject": "information-security",
+  "chapter": 1,
+  "term": "TCB",
+  "definition": "Tập con phần cứng, phần mềm mà hệ thống dựa vào để đạt mục tiêu an toàn",
+  "refs": [
+   {
+    "doc": "is-lec-b01",
+    "pages": [
+     62
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch01-13",
+  "subject": "information-security",
+  "chapter": 1,
+  "term": "Trusted path",
+  "definition": "Kênh truyền thông mà các thành phần trên đó có thể tin cậy lẫn nhau",
+  "refs": [
+   {
+    "doc": "is-lec-b01",
+    "pages": [
+     62
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch02-01",
+  "subject": "information-security",
+  "chapter": 2,
+  "term": "Nguyên lý Kerckhoffs",
+  "definition": "Hệ mật mã cần an toàn ngay cả khi đối phương biết mọi thông tin về hệ, trừ khóa bí mật",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     15
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch02-02",
+  "subject": "information-security",
+  "chapter": 2,
+  "term": "Hệ mật hoàn hảo",
+  "definition": "Hệ mà biết bản mã không làm thay đổi xác suất của bản rõ",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     15
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch02-03",
+  "subject": "information-security",
+  "chapter": 2,
+  "term": "An toàn theo tính toán",
+  "definition": "Kẻ tấn công chỉ thành công với xác suất không đáng kể trong thời gian giới hạn",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     17,
+     18
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch02-04",
+  "subject": "information-security",
+  "chapter": 2,
+  "term": "KPA (tấn công biết trước bản rõ)",
+  "definition": "Kẻ tấn công có các cặp bản rõ, bản mã được mã bằng cùng khóa",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     24
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch02-05",
+  "subject": "information-security",
+  "chapter": 2,
+  "term": "CPA (tấn công chọn trước bản rõ)",
+  "definition": "Kẻ tấn công được mã hóa các bản rõ tùy ý chọn",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     25
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch02-06",
+  "subject": "information-security",
+  "chapter": 2,
+  "term": "CCA (tấn công chọn trước bản mã)",
+  "definition": "Kẻ tấn công được cả mã hóa và giải mã tùy ý, trừ bản mã thử thách",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     26
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch02-07",
+  "subject": "information-security",
+  "chapter": 2,
+  "term": "One-time-pad",
+  "definition": "XOR bản tin với khóa ngẫu nhiên cùng độ dài, khóa chỉ dùng một lần",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     35
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch02-08",
+  "subject": "information-security",
+  "chapter": 2,
+  "term": "Mật mã dòng (stream cipher)",
+  "definition": "Mã hóa bằng XOR bản rõ với dòng khóa giả ngẫu nhiên",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     37
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch02-09",
+  "subject": "information-security",
+  "chapter": 2,
+  "term": "Mật mã khối (block cipher)",
+  "definition": "Mã hóa từng khối dữ liệu có kích thước cố định bằng khóa có kích thước cố định",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     38
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch02-10",
+  "subject": "information-security",
+  "chapter": 2,
+  "term": "Meet-in-the-middle",
+  "definition": "Tấn công gặp nhau ở giữa, làm 2DES không an toàn hơn DES đáng kể",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     39
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch02-11",
+  "subject": "information-security",
+  "chapter": 2,
+  "term": "IV (vector khởi tạo)",
+  "definition": "Giá trị đầu vào thêm để cùng bản rõ, cùng khóa cho bản mã khác nhau",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     42,
+     44
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch02-12",
+  "subject": "information-security",
+  "chapter": 2,
+  "term": "Padding PKCS#7",
+  "definition": "Phần đệm n byte, mỗi byte mang giá trị n; luôn có ít nhất một byte",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     44
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch02-13",
+  "subject": "information-security",
+  "chapter": 2,
+  "term": "Tấn công kênh bên",
+  "definition": "Suy ra khóa từ thời gian, điện năng, bức xạ khi thiết bị mã hóa hoặc giải mã",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     47
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch02-14",
+  "subject": "information-security",
+  "chapter": 2,
+  "term": "Entropy",
+  "definition": "Độ đo tính bất định của thông tin, đơn vị bit",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     48
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch02-15",
+  "subject": "information-security",
+  "chapter": 2,
+  "term": "PBKDF2",
+  "definition": "Hàm dẫn xuất khóa từ mật khẩu, thêm giá trị ngẫu nhiên và lặp nhiều vòng",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     48
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch02-16",
+  "subject": "information-security",
+  "chapter": 2,
+  "term": "PRNG",
+  "definition": "Bộ sinh số giả ngẫu nhiên, kéo dài seed ngắn thành chuỗi trông như ngẫu nhiên",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     50
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch02-17",
+  "subject": "information-security",
+  "chapter": 2,
+  "term": "Mật mã khóa công khai",
+  "definition": "Hệ dùng cặp khóa: khóa công khai và khóa cá nhân, mã bằng khóa này thì giải bằng khóa kia",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     53
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch02-18",
+  "subject": "information-security",
+  "chapter": 2,
+  "term": "Sơ đồ lai",
+  "definition": "Kết hợp: khóa công khai bảo vệ khóa phiên, khóa phiên đối xứng bảo vệ dữ liệu",
+  "refs": [
+   {
+    "doc": "is-lec-b02",
+    "pages": [
+     58
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch03-01",
+  "subject": "information-security",
+  "chapter": 3,
+  "term": "Xác thực thông điệp",
+  "definition": "Xác minh nội dung toàn vẹn, nguồn gốc tin cậy và đúng thời điểm của bản tin",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     5
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch03-02",
+  "subject": "information-security",
+  "chapter": 3,
+  "term": "MAC",
+  "definition": "Mã tính từ bản tin và khóa bí mật chung để kiểm tra toàn vẹn và nguồn gốc",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     10
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch03-03",
+  "subject": "information-security",
+  "chapter": 3,
+  "term": "CBC-MAC",
+  "definition": "MAC xây dựng từ mật mã khối theo kiểu móc xích",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     18
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch03-04",
+  "subject": "information-security",
+  "chapter": 3,
+  "term": "Tấn công phát lại (replay attack)",
+  "definition": "Gửi lại bản tin hợp lệ đã được chứng thực trong phiên trước đó",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     25
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch03-05",
+  "subject": "information-security",
+  "chapter": 3,
+  "term": "Nonce",
+  "definition": "Giá trị chỉ dùng một lần, thêm vào để chống phát lại",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     25
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch03-06",
+  "subject": "information-security",
+  "chapter": 3,
+  "term": "Encrypt-then-MAC",
+  "definition": "Mã hóa trước rồi tính MAC trên bản mã; luôn bảo đảm an toàn CCA",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     29,
+     30
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch03-07",
+  "subject": "information-security",
+  "chapter": 3,
+  "term": "AEAD",
+  "definition": "Mật mã có xác thực kèm dữ liệu bổ sung, gộp bí mật và toàn vẹn trong một thuật toán",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     35
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch03-08",
+  "subject": "information-security",
+  "chapter": 3,
+  "term": "Hàm băm mật mã",
+  "definition": "Hàm một chiều, chống đụng độ, cho đầu ra kích thước cố định",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     38
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch03-09",
+  "subject": "information-security",
+  "chapter": 3,
+  "term": "Đụng độ (collision)",
+  "definition": "Hai bản tin khác nhau có cùng giá trị băm",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     39
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch03-10",
+  "subject": "information-security",
+  "chapter": 3,
+  "term": "Length extension attack",
+  "definition": "Tính được băm của bản tin nối thêm mà không cần biết khóa đứng trước",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     52
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch03-11",
+  "subject": "information-security",
+  "chapter": 3,
+  "term": "HMAC",
+  "definition": "MAC dựa trên hàm băm, băm hai lần với ipad và opad",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     53
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch03-12",
+  "subject": "information-security",
+  "chapter": 3,
+  "term": "Chữ ký số",
+  "definition": "Dữ liệu gắn vào văn bản để chứng thực nguồn gốc và nội dung, tạo bằng khóa cá nhân",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     61
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch03-13",
+  "subject": "information-security",
+  "chapter": 3,
+  "term": "Chữ ký mù",
+  "definition": "Chữ ký mà người ký không biết nội dung văn bản",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     75
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch03-14",
+  "subject": "information-security",
+  "chapter": 3,
+  "term": "Chống từ chối (non-repudiation)",
+  "definition": "Người gửi không thể phủ nhận hành động đã ký",
+  "refs": [
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     61
+    ]
+   },
+   {
+    "doc": "is-lec-b03",
+    "pages": [
+     74
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch04-01",
+  "subject": "information-security",
+  "chapter": 4,
+  "term": "Giao thức mật mã",
+  "definition": "Chuỗi các bước các bên phải thực hiện, có dùng mật mã, để hoàn thành một tác vụ",
+  "refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     4
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch04-02",
+  "subject": "information-security",
+  "chapter": 4,
+  "term": "Perfect forward secrecy",
+  "definition": "Khóa ngắn hạn vẫn an toàn dù trong tương lai khóa dài hạn không còn an toàn",
+  "refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     6
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch04-03",
+  "subject": "information-security",
+  "chapter": 4,
+  "term": "Khóa phiên (session key)",
+  "definition": "Khóa ngắn hạn dùng để mã hóa dữ liệu trao đổi trong một phiên",
+  "refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     16
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch04-04",
+  "subject": "information-security",
+  "chapter": 4,
+  "term": "Khóa chính (master key)",
+  "definition": "Khóa dài hạn đã chia sẻ an toàn, dùng để trao đổi khóa phiên",
+  "refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     16
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch04-05",
+  "subject": "information-security",
+  "chapter": 4,
+  "term": "Man-in-the-middle",
+  "definition": "Kẻ tấn công đứng giữa, tráo khóa và giả làm mỗi bên với bên còn lại",
+  "refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     21
+    ]
+   },
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     33
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch04-06",
+  "subject": "information-security",
+  "chapter": 4,
+  "term": "KDC",
+  "definition": "Trung tâm phân phối khóa, bên thứ ba tin cậy sinh và chuyển khóa phiên",
+  "refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     22
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch04-07",
+  "subject": "information-security",
+  "chapter": 4,
+  "term": "Nhãn thời gian (timestamp)",
+  "definition": "Thời điểm tạo bản tin, dùng để phát hiện bản tin cũ bị phát lại",
+  "refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     26
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch04-08",
+  "subject": "information-security",
+  "chapter": 4,
+  "term": "PKA",
+  "definition": "Bên thứ ba tin cậy trả lời yêu cầu về khóa công khai của các bên",
+  "refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     36
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch04-09",
+  "subject": "information-security",
+  "chapter": 4,
+  "term": "CA",
+  "definition": "Tổ chức phát hành và quản lý chứng thư số",
+  "refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     40
+    ]
+   },
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     43
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch04-10",
+  "subject": "information-security",
+  "chapter": 4,
+  "term": "Chứng thư số",
+  "definition": "Văn bản điện tử chứng thực khóa công khai của một thực thể, có chữ ký của CA",
+  "refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     40
+    ]
+   },
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     43
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch04-11",
+  "subject": "information-security",
+  "chapter": 4,
+  "term": "PKI",
+  "definition": "Phần cứng, phần mềm, chính sách và thủ tục để tạo, quản lý, phân phối và thu hồi chứng thư số",
+  "refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     43
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch04-12",
+  "subject": "information-security",
+  "chapter": 4,
+  "term": "CRL",
+  "definition": "Danh sách chứng thư số bị thu hồi, được CA ký và công bố",
+  "refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     50
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch04-13",
+  "subject": "information-security",
+  "chapter": 4,
+  "term": "OCSP",
+  "definition": "Dịch vụ kiểm tra trực tuyến trạng thái chứng thư số",
+  "refs": [
+   {
+    "doc": "is-lec-b04",
+    "pages": [
+     51
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch05-01",
+  "subject": "information-security",
+  "chapter": 5,
+  "term": "Xác thực danh tính",
+  "definition": "Xác minh liên kết giữa chủ thể thật và danh tính đang truy cập",
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     2
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch05-02",
+  "subject": "information-security",
+  "chapter": 5,
+  "term": "Xác thực đa yếu tố (MFA)",
+  "definition": "Dùng nhiều hơn một yếu tố xác thực",
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     2
+    ]
+   },
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     20
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch05-03",
+  "subject": "information-security",
+  "chapter": 5,
+  "term": "Tấn công từ điển",
+  "definition": "So sánh giá trị băm lấy được với bảng băm của các mật khẩu phổ biến",
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     8
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch05-04",
+  "subject": "information-security",
+  "chapter": 5,
+  "term": "Salt",
+  "definition": "Giá trị ngẫu nhiên băm cùng mật khẩu và lưu kèm, khác nhau cho từng tài khoản",
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     8,
+     9
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch05-05",
+  "subject": "information-security",
+  "chapter": 5,
+  "term": "Pepper",
+  "definition": "Giá trị bí mật băm cùng mật khẩu, ngăn kẻ tấn công tự tạo từ điển",
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     10
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch05-06",
+  "subject": "information-security",
+  "chapter": 5,
+  "term": "PAP",
+  "definition": "Giao thức gửi trực tiếp mật khẩu, không an toàn",
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     13
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch05-07",
+  "subject": "information-security",
+  "chapter": 5,
+  "term": "CHAP",
+  "definition": "Giao thức thách đố – trả lời, mật khẩu không truyền trên kênh",
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     13
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch05-08",
+  "subject": "information-security",
+  "chapter": 5,
+  "term": "Giao thức zero-knowledge",
+  "definition": "Chứng minh mình nắm một thông tin mà không làm lộ nội dung thông tin đó",
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     17
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch05-09",
+  "subject": "information-security",
+  "chapter": 5,
+  "term": "OTP",
+  "definition": "Mật khẩu chỉ dùng cho một phiên hoặc một giao dịch",
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     21
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch05-10",
+  "subject": "information-security",
+  "chapter": 5,
+  "term": "HOTP",
+  "definition": "OTP tính từ khóa chung và bộ đếm bằng HMAC-SHA-1",
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     22
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch05-11",
+  "subject": "information-security",
+  "chapter": 5,
+  "term": "TOTP",
+  "definition": "OTP như HOTP nhưng thay bộ đếm bằng giá trị thời gian",
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     24
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch05-12",
+  "subject": "information-security",
+  "chapter": 5,
+  "term": "Tấn công chuyển tiếp (relay attack)",
+  "definition": "Lấy các yếu tố xác thực qua trang giả rồi dùng ngay trên hệ thống thật",
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     33
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch05-13",
+  "subject": "information-security",
+  "chapter": 5,
+  "term": "SSO",
+  "definition": "Đăng nhập một lần để truy cập nhiều ứng dụng trong một phiên làm việc",
+  "refs": [
+   {
+    "doc": "is-lec-b05",
+    "pages": [
+     35
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch06-01",
+  "subject": "information-security",
+  "chapter": 6,
+  "term": "Điều khiển truy cập",
+  "definition": "Chức năng cho phép chủ thể truy cập tài nguyên ở một mức quyền nhất định",
+  "refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     2
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch06-02",
+  "subject": "information-security",
+  "chapter": 6,
+  "term": "Reference monitor",
+  "definition": "Module kiểm tra quyền của mọi truy cập, không thể vòng tránh",
+  "refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     3
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch06-03",
+  "subject": "information-security",
+  "chapter": 6,
+  "term": "Ma trận điều khiển truy cập (ACM)",
+  "definition": "Bảng thể hiện quyền của từng chủ thể trên từng tài nguyên",
+  "refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     5
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch06-04",
+  "subject": "information-security",
+  "chapter": 6,
+  "term": "ACL",
+  "definition": "Danh sách gắn với tài nguyên, ghi các chủ thể và quyền của họ",
+  "refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     6
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch06-05",
+  "subject": "information-security",
+  "chapter": 6,
+  "term": "Capability list",
+  "definition": "Danh sách gắn với chủ thể, ghi tài nguyên và quyền trên tài nguyên đó",
+  "refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     7
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch06-06",
+  "subject": "information-security",
+  "chapter": 6,
+  "term": "DAC",
+  "definition": "Điều khiển truy cập tùy nghi, chủ sở hữu tài nguyên quyết định quyền",
+  "refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     8
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch06-07",
+  "subject": "information-security",
+  "chapter": 6,
+  "term": "MAC (Mandatory Access Control)",
+  "definition": "Điều khiển truy cập cưỡng bức theo chính sách chung dựa trên phân loại chủ thể và tài nguyên",
+  "refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     10
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch06-08",
+  "subject": "information-security",
+  "chapter": 6,
+  "term": "Bell–LaPadula",
+  "definition": "Mô hình bảo vệ tính bí mật: không đọc lên, không ghi xuống",
+  "refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     10
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch06-09",
+  "subject": "information-security",
+  "chapter": 6,
+  "term": "Biba",
+  "definition": "Mô hình bảo vệ tính toàn vẹn: không ghi lên, không đọc xuống",
+  "refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     11
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch06-10",
+  "subject": "information-security",
+  "chapter": 6,
+  "term": "Chinese Wall",
+  "definition": "Mô hình ngăn một chủ thể truy cập nhiều đối tượng trong cùng nhóm tranh chấp",
+  "refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     12
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch06-11",
+  "subject": "information-security",
+  "chapter": 6,
+  "term": "RBAC",
+  "definition": "Điều khiển truy cập theo vai trò, quyền gán cho vai trò thay vì từng người",
+  "refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     13
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch06-12",
+  "subject": "information-security",
+  "chapter": 6,
+  "term": "Sticky bit",
+  "definition": "Bit trên thư mục, chỉ cho chủ file, chủ thư mục hoặc root xóa và đổi tên file",
+  "refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     18
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch06-13",
+  "subject": "information-security",
+  "chapter": 6,
+  "term": "setuid",
+  "definition": "Bit cho phép tiến trình nhận Effective UID của chủ sở hữu file khi thực thi",
+  "refs": [
+   {
+    "doc": "is-lec-b06",
+    "pages": [
+     19
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch07-01",
+  "subject": "information-security",
+  "chapter": 7,
+  "term": "Stack frame",
+  "definition": "Vùng nhớ trên stack lưu dữ liệu của một lời gọi hàm: tham số, địa chỉ trả về, biến cục bộ",
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     6
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch07-02",
+  "subject": "information-security",
+  "chapter": 7,
+  "term": "RIP (return instruction pointer)",
+  "definition": "Giá trị EIP được lưu trên stack, là địa chỉ lệnh sẽ thực hiện khi hàm trả về",
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     11
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch07-03",
+  "subject": "information-security",
+  "chapter": 7,
+  "term": "SFP (saved frame pointer)",
+  "definition": "Giá trị EBP của hàm gọi được cất trên stack",
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     12
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch07-04",
+  "subject": "information-security",
+  "chapter": 7,
+  "term": "Tràn bộ đệm (buffer overflow)",
+  "definition": "Đưa vào bộ đệm nhiều dữ liệu hơn khả năng chứa của nó",
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     17
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch07-05",
+  "subject": "information-security",
+  "chapter": 7,
+  "term": "Shellcode",
+  "definition": "Mã độc chèn vào bộ nhớ để khai thác lỗ hổng, thường mở shell của hệ điều hành",
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     23
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch07-06",
+  "subject": "information-security",
+  "chapter": 7,
+  "term": "Use-after-free",
+  "definition": "Dùng vùng nhớ đã giải phóng, có thể đã được cấp cho kẻ tấn công",
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     29
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch07-07",
+  "subject": "information-security",
+  "chapter": 7,
+  "term": "Canary (giá trị canh giữ)",
+  "definition": "Giá trị ngẫu nhiên đặt trên stack để phát hiện việc ghi đè trước khi hàm trả về",
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     31,
+     32
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch07-08",
+  "subject": "information-security",
+  "chapter": 7,
+  "term": "Return-to-libc",
+  "definition": "Ghi đè địa chỉ trả về để nhảy tới hàm có sẵn trong thư viện C",
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     33
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch07-09",
+  "subject": "information-security",
+  "chapter": 7,
+  "term": "ROP",
+  "definition": "Ghép các gadget có sẵn trong bộ nhớ thành chuỗi lệnh tấn công",
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     33
+    ]
+   },
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     35
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch07-10",
+  "subject": "information-security",
+  "chapter": 7,
+  "term": "Gadget",
+  "definition": "Đoạn mã nhỏ đã nạp sẵn trong bộ nhớ, thường kết thúc bằng ret",
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     35
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch07-11",
+  "subject": "information-security",
+  "chapter": 7,
+  "term": "ASLR",
+  "definition": "Đặt mỗi vùng nhớ ở địa chỉ khác nhau mỗi lần chạy chương trình",
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     39
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch07-12",
+  "subject": "information-security",
+  "chapter": 7,
+  "term": "PAC",
+  "definition": "Mã xác thực đặt trong các bit không dùng của con trỏ 64 bit",
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     38
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch07-13",
+  "subject": "information-security",
+  "chapter": 7,
+  "term": "Lỗ hổng xâu định dạng",
+  "definition": "Xâu định dạng do người dùng kiểm soát hoặc không khớp danh sách tham số",
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     42
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch07-14",
+  "subject": "information-security",
+  "chapter": 7,
+  "term": "Tràn số nguyên",
+  "definition": "Biến số nguyên nhận giá trị nằm ngoài dải biểu diễn",
+  "refs": [
+   {
+    "doc": "is-lec-b07",
+    "pages": [
+     44
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch08-01",
+  "subject": "information-security",
+  "chapter": 8,
+  "term": "Phần mềm độc hại (malware)",
+  "definition": "Chương trình khi thực thi gây tổn hại tài nguyên hoặc chiếm quyền điều khiển hệ thống",
+  "refs": [
+   {
+    "doc": "is-lec-b08",
+    "pages": [
+     2
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch08-02",
+  "subject": "information-security",
+  "chapter": 8,
+  "term": "Virus",
+  "definition": "Mã độc cần hành động của người dùng để kích hoạt và lây nhiễm",
+  "refs": [
+   {
+    "doc": "is-lec-b08",
+    "pages": [
+     2
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch08-03",
+  "subject": "information-security",
+  "chapter": 8,
+  "term": "Worm (sâu máy tính)",
+  "definition": "Mã độc tự lây nhiễm, không cần hành động của người dùng",
+  "refs": [
+   {
+    "doc": "is-lec-b08",
+    "pages": [
+     2
+    ]
+   },
+   {
+    "doc": "is-lec-b08",
+    "pages": [
+     16
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch08-04",
+  "subject": "information-security",
+  "chapter": 8,
+  "term": "Trojan",
+  "definition": "Mã độc ẩn trong tệp có vẻ vô hại, không tự lây nhiễm",
+  "refs": [
+   {
+    "doc": "is-lec-b08",
+    "pages": [
+     2
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch08-05",
+  "subject": "information-security",
+  "chapter": 8,
+  "term": "Ransomware",
+  "definition": "Mã độc mã hóa dữ liệu của nạn nhân để đòi tiền",
+  "refs": [
+   {
+    "doc": "is-lec-b08",
+    "pages": [
+     3
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch08-06",
+  "subject": "information-security",
+  "chapter": 8,
+  "term": "Botnet",
+  "definition": "Mạng các máy bị nhiễm, bị điều khiển để thực hiện tấn công",
+  "refs": [
+   {
+    "doc": "is-lec-b08",
+    "pages": [
+     3
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch08-07",
+  "subject": "information-security",
+  "chapter": 8,
+  "term": "Rootkit",
+  "definition": "Mã độc che giấu sự có mặt bằng cách hook vào thư viện, nhân hoặc tầng ảo hóa",
+  "refs": [
+   {
+    "doc": "is-lec-b08",
+    "pages": [
+     14
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch08-08",
+  "subject": "information-security",
+  "chapter": 8,
+  "term": "Virus đa hình",
+  "definition": "Virus mã hóa thân của nó bằng khóa khác nhau sau mỗi lần lây nhiễm",
+  "refs": [
+   {
+    "doc": "is-lec-b08",
+    "pages": [
+     8
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch08-09",
+  "subject": "information-security",
+  "chapter": 8,
+  "term": "Virus siêu đa hình",
+  "definition": "Virus tự biến đổi mã nguồn nhưng giữ nguyên chức năng",
+  "refs": [
+   {
+    "doc": "is-lec-b08",
+    "pages": [
+     10
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch08-10",
+  "subject": "information-security",
+  "chapter": 8,
+  "term": "Phát hiện dựa trên đặc trưng",
+  "definition": "So sánh nội dung file với cơ sở dữ liệu mẫu mã độc đã biết",
+  "refs": [
+   {
+    "doc": "is-lec-b08",
+    "pages": [
+     7
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch08-11",
+  "subject": "information-security",
+  "chapter": 8,
+  "term": "Phát hiện dựa trên hành vi",
+  "definition": "Quan sát hoạt động của chương trình để nhận ra mã độc",
+  "refs": [
+   {
+    "doc": "is-lec-b08",
+    "pages": [
+     12
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch08-12",
+  "subject": "information-security",
+  "chapter": 8,
+  "term": "Sandbox",
+  "definition": "Môi trường cách ly để chạy và quan sát mã độc",
+  "refs": [
+   {
+    "doc": "is-lec-b08",
+    "pages": [
+     12
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch09-01",
+  "subject": "information-security",
+  "chapter": 9,
+  "term": "BGP hijacking",
+  "definition": "Loan báo thông tin định tuyến giả để điều hướng lưu lượng của mạng khác",
+  "refs": [
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     19,
+     20
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch09-02",
+  "subject": "information-security",
+  "chapter": 9,
+  "term": "RST injection",
+  "definition": "Chèn gói tin RST giả mạo để ngắt kết nối TCP của người dùng",
+  "refs": [
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     21,
+     22
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch09-03",
+  "subject": "information-security",
+  "chapter": 9,
+  "term": "Blind spoofing",
+  "definition": "Giả mạo khi kẻ tấn công không quan sát được gói tin trao đổi, phải đoán số Sequence",
+  "refs": [
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     22,
+     23
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch09-04",
+  "subject": "information-security",
+  "chapter": 9,
+  "term": "DNS cache poisoning",
+  "definition": "Làm máy chủ DNS lưu bản ghi giả nhờ trả lời giả khớp QID đến trước trả lời thật",
+  "refs": [
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     24
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch09-05",
+  "subject": "information-security",
+  "chapter": 9,
+  "term": "IPSec",
+  "definition": "Bộ giao thức bảo mật mở rộng cho IPv4 và IPv6, gồm AH và ESP",
+  "refs": [
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     25
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch09-06",
+  "subject": "information-security",
+  "chapter": 9,
+  "term": "SSL/TLS",
+  "definition": "Giao thức mã mật và xác thực nằm giữa tầng giao vận và tầng ứng dụng",
+  "refs": [
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     26
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch09-07",
+  "subject": "information-security",
+  "chapter": 9,
+  "term": "Do thám (reconnaissance)",
+  "definition": "Hành vi thu thập thông tin về tổ chức và hệ thống trước khi tấn công",
+  "refs": [
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     29
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch09-08",
+  "subject": "information-security",
+  "chapter": 9,
+  "term": "DoS",
+  "definition": "Tấn công ngăn cản dịch vụ cung cấp tới người dùng",
+  "refs": [
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     32
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch09-09",
+  "subject": "information-security",
+  "chapter": 9,
+  "term": "DDoS",
+  "definition": "Tấn công từ chối dịch vụ thực hiện từ nhiều nguồn, thường dùng botnet",
+  "refs": [
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     33
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch09-10",
+  "subject": "information-security",
+  "chapter": 9,
+  "term": "DRDoS",
+  "definition": "Tấn công từ chối dịch vụ phản xạ: gửi yêu cầu giả nguồn là nạn nhân tới các máy phản xạ",
+  "refs": [
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     34
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch09-11",
+  "subject": "information-security",
+  "chapter": 9,
+  "term": "SYN flood",
+  "definition": "Gửi hàng loạt SYN mà không hoàn thành bắt tay ba bước để làm cạn tài nguyên máy chủ",
+  "refs": [
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     36
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch09-12",
+  "subject": "information-security",
+  "chapter": 9,
+  "term": "Tường lửa",
+  "definition": "Hệ thống ngăn chặn truy cập không hợp lệ đã biết giữa bên ngoài và vùng cần bảo vệ",
+  "refs": [
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     39
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch09-13",
+  "subject": "information-security",
+  "chapter": 9,
+  "term": "IDPS",
+  "definition": "Hệ thống giám sát, phát hiện và ngăn chặn hành vi tấn công dựa trên chuỗi gói tin và hành vi",
+  "refs": [
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     42
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ },
+ {
+  "id": "concept-is-ch09-14",
+  "subject": "information-security",
+  "chapter": 9,
+  "term": "Phát hiện dựa trên bất thường",
+  "definition": "Xây dựng mô hình hành vi bình thường và đánh dấu hành vi nằm ngoài mô hình",
+  "refs": [
+   {
+    "doc": "is-lec-b09",
+    "pages": [
+     43
+    ]
+   }
+  ],
+  "origin": "curated_from_source"
+ }
+]

@@ -1,0 +1,154 @@
+{
+ "doc": "cn-exam-dapan2",
+ "source": "computer-networks/past-exams/DapAnDe2.pdf",
+ "questions": [
+  {
+   "id": "cn-exam-dapan2:c01",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Địa chỉ IP",
+   "type": "short",
+   "stem": "(Đề 2 – 20181) Cho sơ đồ một mạng máy tính như hình vẽ. Cổng E0 của bộ định tuyến R có địa chỉ IP 192.168.1.97 /27\na. Địa chỉ trên thuộc phân lớp nào? b. Mạng có địa chỉ là bao nhiêu? c. Hãy cho biết địa chỉ IP có thể gán cho mỗi nút mạng (PC1, PC2, PC3)?",
+   "options": [],
+   "answer": "a. Lớp C. b. 192.168.1.96 /27. c. Các địa chỉ từ 192.168.1.98 đến 192.168.1.126, không trùng nhau. Ví dụ PC1: 192.168.1.98, PC2: 192.168.1.99, PC3: 192.168.1.100.",
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-dapan2",
+     "pages": [
+      1
+     ],
+     "no": "c01"
+    }
+   ],
+   "note": "Đáp án gốc ghi dải bắt đầu từ .97, nhưng .97 đã gán cho cổng E0 của router."
+  },
+  {
+   "id": "cn-exam-dapan2:c02",
+   "subject": "computer-networks",
+   "chapter": 3,
+   "topic": "Chuyển mạch LAN",
+   "type": "short",
+   "stem": "(Đề 2 – 20181) Bảng MAC Table của một Switch có nội dung như sau:\n| Host | Interface |\n|---|---|\n| aa-aa-aa-11-11-11 | Fa0/2 |\n| bb-bb-bb-22-22-22 | Fa0/1 |\n| cc-cc-cc-33-33-33 | Fa0/1 |\nGiải thích xử lý của switch khi nhận được các gói tin Ethernet sau:\nGói tin 1: Địa chỉ nguồn = bb-bb-bb-22-22-22, Địa chỉ đích = ee-ee-ee-55-55-55\nGói tin 2: Địa chỉ nguồn = dd-dd-dd-44-44-44, Địa chỉ đích = cc-cc-cc-33-33-33",
+   "options": [],
+   "answer": "Gói tin 1: địa chỉ đích không có trong MAC Table → quảng bá ra tất cả các cổng, trừ cổng nhận. Gói tin 2: địa chỉ nguồn chưa có → switch tự học, bổ sung vào bảng; chuyển gói tin ra cổng Fa0/1.",
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-dapan2",
+     "pages": [
+      1,
+      2
+     ],
+     "no": "c02"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-dapan2:c04",
+   "subject": "computer-networks",
+   "chapter": 2,
+   "topic": "Mã hóa đường truyền và điều chế",
+   "type": "short",
+   "stem": "(Đề 2 – 20181) Vẽ biểu diễn của xung tín hiệu trong điều chế Manchester và Manchester vi sai cho chuỗi bit 0100 1110",
+   "options": [],
+   "answer": "Xem hình đáp án (trang 2). Manchester: bit 0 = cao→thấp, bit 1 = thấp→cao ở giữa bit. Manchester vi sai: bit 0 có chuyển mức ở đầu bit, bit 1 không; luôn chuyển mức ở giữa bit.",
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-dapan2",
+     "pages": [
+      2
+     ],
+     "no": "c04"
+    }
+   ],
+   "images": [
+    "assets/questions/cn-exam-dapan2_c04-1.webp"
+   ]
+  },
+  {
+   "id": "cn-exam-dapan2:c07",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "TCP",
+   "type": "short",
+   "stem": "(Đề 2 – 20181) Sau một khoảng thời gian quan sát quá trình 2 máy A, B sử dụng giao thức TCP để trao đổi dữ liệu, người ta thu được các gói tin có thông số như sơ đồ. (B→A: ACK = 2800, SEQ = 3700; A→B: ACK = x, SEQ = y; B→A: ACK = z, SEQ = 5800; A→B: ACK = 5800, SEQ = 7700)\na. Các giá trị x, y, z là bao nhiêu?\nb. Tổng kích thước dữ liệu hai bên đã trao đổi thành công trong thời gian quan sát là bao nhiêu byte (không kể tiêu đề)?",
+   "options": [],
+   "answer": "a. x = 5800, y = 2800, z = 7700. b. (5800 − 3700) + (7700 − 2800) + (5800 − 5800) = 7000 byte.",
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-dapan2",
+     "pages": [
+      4
+     ],
+     "no": "c07"
+    }
+   ],
+   "explanation": "Gói tin cuối chưa xác định đã truyền thành công hay chưa do không thấy gói tin báo nhận.",
+   "images": [
+    "assets/questions/cn-exam-dapan2_c07-1.webp"
+   ]
+  },
+  {
+   "id": "cn-exam-dapan2:c10",
+   "subject": "computer-networks",
+   "chapter": 5,
+   "topic": "Kiểm soát tắc nghẽn TCP",
+   "type": "short",
+   "stem": "(Đề 2 – 20181) Bên nhận luôn sử dụng cửa sổ nhận có kích thước 21000 byte. Tại thời điểm quan sát, bên gửi sử dụng cửa sổ kiểm soát tắc nghẽn có kích thước 28000 byte, ngưỡng kiểm soát tắc nghẽn là 21000 byte.\na. Nếu bên gửi nhận được gói tin ACK báo thành công, nó có thể gửi lượng dữ liệu tối đa là bao nhiêu? b. Nếu bên gửi xảy ra time-out thì sao?",
+   "options": [],
+   "answer": "a. Tránh tắc nghẽn: Cwnd = 28000 + MSS; Rwnd = 21000 → Swnd = min{Cwnd, Rwnd} = 21000 byte. b. Trở lại Slow Start: Cwnd = 1 MSS → gửi tối đa 1 MSS.",
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-dapan2",
+     "pages": [
+      5
+     ],
+     "no": "c10"
+    }
+   ]
+  },
+  {
+   "id": "cn-exam-dapan2:c11",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "Định tuyến",
+   "type": "short",
+   "stem": "(Đề 2 – 20181) Cho sơ đồ mạng và địa chỉ của các mạng và router như hình (Mạng 1 1.0.0.0/8 nối R1-E0 1.0.0.1; Mạng 2 2.2.0.0/16 nối R2-E0 2.2.0.1; Mạng 3 3.3.3.0/25 nối R3-E0 3.3.3.1; R1-E2 12.0.0.1 – R2-E2 12.0.0.2; R1-E1 13.0.0.1 – R3-E3 13.0.0.2; R2-E1 – R3-E1 mạng 23.0.0.x; R3-E2 34.0.0.1 – R4-E0 34.0.0.2). Giả sử chi phí của mỗi tuyến đường là số chặng. Hoàn thành các tuyến đường sau trong bảng định tuyến của R1: 1.0.0.0 /8; 2.2.0.0 /16; 3.3.3.0 /25",
+   "options": [],
+   "answer": "1.0.0.0 /8: R1-E0 (1.0.0.1), nối trực tiếp, chi phí 0. 2.2.0.0 /16: R1-E2 (12.0.0.1), next hop 12.0.0.2, chi phí 1. 3.3.3.0 /25: R1-E1 (13.0.0.1), next hop 13.0.0.2, chi phí 1.",
+   "answer_source": "key",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "cn-exam-dapan2",
+     "pages": [
+      5,
+      6
+     ],
+     "no": "c11"
+    }
+   ],
+   "images": [
+    "assets/questions/cn-exam-dapan2_c11-1.webp"
+   ]
+  }
+ ],
+ "shared_question_refs": [
+  "cn-exam-20181:c09",
+  "cn-exam-20181:c01",
+  "cn-exam-20181:c04",
+  "cn-exam-20181:c05",
+  "cn-exam-20181:c12",
+  "cn-exam-20181:c03",
+  "cn-exam-20181:c10"
+ ]
+}

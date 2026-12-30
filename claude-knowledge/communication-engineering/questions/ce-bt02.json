@@ -1,0 +1,380 @@
+{
+ "doc": "ce-bt02",
+ "source": "communication-engineering/exercises/(updated)_BT_KTTT_20261_02.pdf",
+ "questions": [
+  {
+   "id": "ce-bt02:1",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Gram–Schmidt",
+   "type": "short",
+   "stem": "Cho hai chùm tín hiệu ($V>0$):\n(i) $M_1=\\{s_1(t)=0,\\ s_2(t)=+V\\,P_T(t)\\}$\n(ii) $M_2=\\{s_1(t)=+V\\,P_T(t),\\ s_2(t)=-V\\,P_T(t)\\}$\nVới mỗi chùm:\n1) Dùng thuật toán Gram–Schmidt xây dựng cơ sở trực chuẩn $B$.\n2) Biểu diễn véc-tơ $s_1,s_2$, tính $E_{s_1},E_{s_2}$ và khoảng cách Euclid $d$.",
+   "options": [],
+   "answer": "Cả hai chùm: $b_1(t)=\\frac1{\\sqrt T}P_T(t)$; (i) $d=V\\sqrt T$; (ii) $d=2V\\sqrt T$",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt02",
+     "pages": [
+      3
+     ],
+     "no": "1"
+    },
+    {
+     "doc": "ce-lec",
+     "pages": [
+      82
+     ],
+     "no": "BT4.1"
+    }
+   ],
+   "explanation": "(i) $s_1=0$ nên bỏ qua, chuẩn hóa $s_2$: $s_1=(0),\\ s_2=(V\\sqrt T)$; $E_{s_1}=0,\\ E_{s_2}=V^2T$. (ii) $s_2=-s_1$ nên không thêm chiều mới: $s_1=(V\\sqrt T),\\ s_2=(-V\\sqrt T)$; $E_{s_1}=E_{s_2}=V^2T$. Bài giảng: ce-lec tr. 74–79."
+  },
+  {
+   "id": "ce-bt02:2",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Gram–Schmidt",
+   "type": "short",
+   "stem": "Cho chùm $M=\\{s_1(t)=+VP_T(t)\\cos(2\\pi f_0t),\\ s_2(t)=-VP_T(t)\\cos(2\\pi f_0t)\\}$ với $T=T_b$, $f_0=nR_b$ ($n\\in\\mathbb N^*$).\n1) Dùng Gram–Schmidt xây dựng cơ sở trực chuẩn $B$. Số chiều bằng bao nhiêu?\n2) Vì sao đề bài yêu cầu $f_0T\\in\\mathbb Z$ (mỗi ký hiệu chứa số nguyên chu kỳ sóng mang)?\nGợi ý: $\\int_0^T\\cos^2(2\\pi f_0t)dt=\\frac T2+\\frac{\\sin(4\\pi f_0T)}{8\\pi f_0}$.",
+   "options": [],
+   "answer": "1) $b_1(t)=\\sqrt{\\frac2T}P_T(t)\\cos(2\\pi f_0t)$, 1 chiều",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt02",
+     "pages": [
+      4
+     ],
+     "no": "2"
+    },
+    {
+     "doc": "ce-lec",
+     "pages": [
+      82
+     ],
+     "no": "BT4.2"
+    }
+   ],
+   "explanation": "$E_{s_1}=V^2T/2$; $s_1=(V\\sqrt{T/2}),\\ s_2=(-V\\sqrt{T/2})$. 2) Khi $f_0T$ nguyên thì $\\sin(4\\pi f_0T)=0$, năng lượng đúng bằng $V^2T/2$, hệ số chuẩn hóa là $\\sqrt{2/T}$ và $\\cos$, $\\sin$ trực giao trên $[0,T]$."
+  },
+  {
+   "id": "ce-bt02:3",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Không gian tín hiệu",
+   "type": "short",
+   "stem": "Cho $T=T_b$, $f_0=nR_b$ ($n\\in\\mathbb N^*$).\n1) Hệ $B=\\{b_1=\\frac1{\\sqrt T}P_T(t),\\ b_2=\\frac1{\\sqrt T}P_T(t)\\cos(2\\pi f_0t)\\}$ có là cơ sở trực chuẩn không? Nếu không, hãy sửa $b_2$.\n2) Xác định không gian tín hiệu $S$ sinh bởi mỗi cơ sở sau:\n(a) $B=\\{b_1=\\frac1{\\sqrt T}P_T(t)\\}$\n(b) $B=\\{b_1=\\sqrt{\\frac2T}P_T(t)\\cos(2\\pi f_0t)\\}$\n(c) $B=\\{b_1=\\sqrt{\\frac2T}P_T\\cos(2\\pi f_0t),\\ b_2=\\sqrt{\\frac2T}P_T\\sin(2\\pi f_0t)\\}$",
+   "options": [],
+   "answer": "1) Không; sửa thành $b_2=\\sqrt{\\frac2T}P_T(t)\\cos(2\\pi f_0t)$",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt02",
+     "pages": [
+      5
+     ],
+     "no": "3"
+    },
+    {
+     "doc": "ce-lec",
+     "pages": [
+      82
+     ],
+     "no": "BT4.3"
+    }
+   ],
+   "explanation": "1) $\\langle b_1,b_2\\rangle=0$ nhưng $E_{b_2}=\\frac12\\ne1$: trực giao mà chưa chuẩn hóa. 2) (a) $S=\\{a_1\\frac1{\\sqrt T}P_T(t)\\}$: các xung chữ nhật biên độ bất kỳ. (b) $S=\\{a_1\\sqrt{2/T}P_T(t)\\cos2\\pi f_0t\\}$: sóng mang cosin biên độ bất kỳ. (c) $S=\\{a_1b_1+a_2b_2\\}$: sóng mang $f_0$ có biên độ và pha bất kỳ. ($a_1,a_2\\in\\mathbb R$.)"
+  },
+  {
+   "id": "ce-bt02:4",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Năng lượng chùm tín hiệu",
+   "type": "short",
+   "stem": "Hai mã đường truyền NRZ với $R_b=2$ [Mbps] ($T=T_b$), $V=2$ [V]:\n- NRZ lưỡng cực: $M_A=\\{+VP_T(t),-VP_T(t)\\}$; NRZ đơn cực: $M_B=\\{+VP_T(t),0\\}$.\nVới mỗi chùm:\n1) Xây dựng cơ sở trực chuẩn. 2) Biểu diễn dạng véc-tơ của chùm tín hiệu. 3) Vẽ chùm tín hiệu trong không gian Euclid. 4) Xác định không gian tín hiệu $S$. 5) Tính $E_s$ và $E_b$ (ra µJ, chuẩn hóa trên 1 Ω).",
+   "options": [],
+   "answer": "NRZ lưỡng cực: $E_s=E_b=V^2T$ = 2 µJ; NRZ đơn cực: $E_s=E_b=V^2T/2$ = 1 µJ",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt02",
+     "pages": [
+      6
+     ],
+     "no": "4"
+    }
+   ],
+   "explanation": "$T=0{,}5$ µs, $b_1=\\frac1{\\sqrt T}P_T(t)$, $S=\\{a_1b_1(t)\\mid a_1\\in\\mathbb R\\}$. $M_A=\\{(V\\sqrt T),(-V\\sqrt T)\\}$: hai điểm đối xứng qua gốc, cách nhau $2V\\sqrt T$. $M_B=\\{(V\\sqrt T),(0)\\}$: cách nhau $V\\sqrt T$."
+  },
+  {
+   "id": "ce-bt02:5",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Năng lượng chùm tín hiệu",
+   "type": "short",
+   "stem": "Với $V$, $T=T_b$ như Bài 4, xét hai mã RZ:\n- RZ lưỡng cực: $M_C=\\{+VP_{T/2}(t),-VP_{T/2}(t)\\}$;\n- RZ đơn cực: $M_D=\\{+VP_{T/2}(t),0\\}$.\n1) Xây dựng cơ sở trực chuẩn và biểu diễn véc-tơ của mỗi chùm.\n2) Tính $E_s,E_b$ của mỗi chùm.\n3) So sánh $E_b$ của RZ với NRZ tương ứng ở Bài 4.",
+   "options": [],
+   "answer": "RZ lưỡng cực: $E_b=V^2T/2$ = 1 µJ; RZ đơn cực: $E_b=V^2T/4$ = 0,5 µJ; đều bằng nửa NRZ tương ứng",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt02",
+     "pages": [
+      7
+     ],
+     "no": "5"
+    }
+   ],
+   "explanation": "$b_1(t)=\\sqrt{\\frac2T}P_{T/2}(t)$. $M_C=\\{\\pm V\\sqrt{T/2}\\}$, $M_D=\\{V\\sqrt{T/2},0\\}$. RZ chỉ phát trong nửa chu kỳ nên năng lượng giảm một nửa; khoảng cách giữa hai điểm cũng giảm $\\sqrt2$ lần."
+  },
+  {
+   "id": "ce-bt02:6",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Năng lượng chùm tín hiệu",
+   "type": "short",
+   "stem": "Cho $R_b=2$ [Mbps], $T=2T_b$, $V=1$ [V], $f_0=nR_b$ và hai chùm 4 tín hiệu với $a_i\\in\\{+3,+1,-1,-3\\}$:\n- 4-PAM: $s_i(t)=a_iV\\,P_T(t)$; 4-ASK: $s_i(t)=a_iV\\,P_T(t)\\cos(2\\pi f_0t)$.\n1) Xây dựng cơ sở trực chuẩn, biểu diễn véc-tơ, vẽ chùm và xác định $S$ cho mỗi chùm.\n2) Tính $E_s,E_b$ (bằng số, đơn vị µJ).\n3) Giải thích vì sao $E_s$ của 4-ASK chỉ bằng một nửa 4-PAM dù cùng $V$.",
+   "options": [],
+   "answer": "4-PAM: $E_s$ = 5 µJ, $E_b$ = 2,5 µJ; 4-ASK: $E_s$ = 2,5 µJ, $E_b$ = 1,25 µJ",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt02",
+     "pages": [
+      8
+     ],
+     "no": "6"
+    }
+   ],
+   "explanation": "$T=1$ µs. 4-PAM: $b_1=\\frac1{\\sqrt T}P_T$, $s_i=(a_iV\\sqrt T)$, $E_s=\\frac{9+1+1+9}4V^2T=5V^2T$. 4-ASK: $b_1=\\sqrt{2/T}P_T\\cos2\\pi f_0t$, $s_i=(a_iV\\sqrt{T/2})$, $E_s=\\frac52V^2T$. Cả hai một chiều, bốn điểm cách đều. 3) Trung bình của $\\cos^2$ trên một chu kỳ bằng $\\frac12$."
+  },
+  {
+   "id": "ce-bt02:7",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Năng lượng và khoảng cách PSK",
+   "type": "short",
+   "stem": "Cho biên độ $A$, $f_0T\\in\\mathbb Z$. Xét hai chùm:\n- 2-PSK: $\\{\\pm AP_T(t)\\cos(2\\pi f_0t)\\}$, $T=T_b$;\n- 4-PSK: $s_i(t)=AP_T(t)\\cos(2\\pi f_0t+\\theta_i)$, $\\theta_i=\\frac\\pi4+(i-1)\\frac\\pi2$, $i=1,\\ldots,4$, $T=2T_b$.\n1) Xây dựng cơ sở trực chuẩn và biểu diễn véc-tơ, vẽ chùm của mỗi chùm.\n2) Tính $E_s,E_b$ và khoảng cách nhỏ nhất $d_{min}$.\n3) Với cùng $A$ và cùng $R_b$, so sánh $E_b$ và $d_{min}$ của hai chùm. Nhận xét.\nGợi ý: $\\cos(x+\\theta)=\\cos x\\cos\\theta-\\sin x\\sin\\theta$.",
+   "options": [],
+   "answer": "Cả hai: $E_b=\\frac{A^2T_b}2$, $d_{min}=A\\sqrt{2T_b}$",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt02",
+     "pages": [
+      9
+     ],
+     "no": "7"
+    }
+   ],
+   "explanation": "2-PSK: $b_1=\\sqrt{2/T}P_T\\cos2\\pi f_0t$, $s_{1,2}=\\pm A\\sqrt{T_b/2}$, $E_s=E_b=A^2T_b/2$, $d_{min}=2A\\sqrt{T_b/2}=A\\sqrt{2T_b}$. 4-PSK: $b_1$ như trên, $b_2=-\\sqrt{2/T}P_T\\sin2\\pi f_0t$, $s_i=A\\sqrt{T/2}(\\cos\\theta_i,\\sin\\theta_i)=A\\sqrt{T_b}(\\cos\\theta_i,\\sin\\theta_i)$, $E_s=A^2T_b$, $E_b=A^2T_b/2$, $d_{min}=\\sqrt2A\\sqrt{T_b}$. 3) Bằng nhau cả hai đại lượng, nên cùng BER, nhưng 4-PSK chỉ cần nửa tốc độ ký hiệu, tức nửa băng thông."
+  },
+  {
+   "id": "ce-bt02:8",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Tín hiệu trực giao 2-FSK",
+   "type": "short",
+   "stem": "Cho 2-FSK với $R_b=1$ [Mbps], $T=T_b$, $f_1=2$ [MHz], $f_2=3$ [MHz], $V=1$ [V]:\n- $s_1(t)=VP_T(t)\\cos(2\\pi f_1t)$, $s_2(t)=VP_T(t)\\cos(2\\pi f_2t)$.\n1) Chứng minh $s_1\\perp s_2$ bằng cách tính $\\int_0^Ts_1(t)s_2(t)dt$.\n2) Xây dựng cơ sở trực chuẩn, biểu diễn véc-tơ, vẽ chùm, xác định $S$ và tính $E_s,E_b$ (bằng số).",
+   "options": [],
+   "answer": "$E_s=E_b=V^2T/2$ = 0,5 µJ",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt02",
+     "pages": [
+      10
+     ],
+     "no": "8"
+    }
+   ],
+   "explanation": "1) Tích phân $=\\frac{V^2}2\\int_0^T[\\cos2\\pi(f_2-f_1)t+\\cos2\\pi(f_1+f_2)t]dt=0$ vì $(f_2-f_1)T=1$ và $(f_1+f_2)T=5$ đều nguyên. 2) $b_i=\\sqrt{2/T}P_T\\cos2\\pi f_it$; $s_1=(V\\sqrt{T/2},0)$, $s_2=(0,V\\sqrt{T/2})$; hai điểm trên hai trục, cách nhau $V\\sqrt T$; $S=\\{a_1b_1+a_2b_2\\}$."
+  },
+  {
+   "id": "ce-bt02:9",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Gram–Schmidt",
+   "type": "short",
+   "stem": "Cho bốn tín hiệu trên $[0,3)$ µs, hằng số trên $[0,1),[1,2),[2,3)$ (biên độ theo V), ghi dưới dạng $(l_1,l_2,l_3)$: $s_1=(1,1,0)$, $s_2=(0,1,1)$, $s_3=(1,1,1)$, $s_4=(1,2,1)$.\n1) Dùng Gram–Schmidt (theo thứ tự $s_1,\\ldots,s_4$) tìm cơ sở trực chuẩn.\n2) Biểu diễn véc-tơ $s_1,\\ldots,s_4$.\n3) Số chiều của không gian là bao nhiêu? Tín hiệu nào phụ thuộc tuyến tính vào các tín hiệu còn lại?",
+   "options": [],
+   "answer": "3 chiều; $s_4=s_1+s_2$ phụ thuộc tuyến tính",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt02",
+     "pages": [
+      11
+     ],
+     "no": "9"
+    }
+   ],
+   "explanation": "Tính theo đơn vị µs: $b_1=\\frac1{\\sqrt2}(1,1,0)$, $b_2=\\frac1{\\sqrt6}(-1,1,2)$, $b_3=\\frac1{\\sqrt3}(1,-1,1)$. Véc-tơ: $s_1=(\\sqrt2,0,0)$; $s_2=(\\frac1{\\sqrt2},\\sqrt{\\frac32},0)$; $s_3=(\\sqrt2,\\sqrt{\\frac23},\\frac1{\\sqrt3})$; $s_4=(\\frac3{\\sqrt2},\\sqrt{\\frac32},0)$. Đã kiểm tra bằng chương trình."
+  },
+  {
+   "id": "ce-bt02:10",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Khoảng cách Euclid",
+   "type": "short",
+   "stem": "Cho cơ sở trực chuẩn $B=\\{b_1=\\sqrt{\\frac2T}P_T\\cos(2\\pi f_0t),\\ b_2=\\sqrt{\\frac2T}P_T\\sin(2\\pi f_0t)\\}$ ($f_0T\\in\\mathbb Z$) và hai véc-tơ tín hiệu rời rạc $s_1=(1,1)$, $s_2=(-1,1)$.\n1) Viết biểu thức các tín hiệu liên tục $s_1(t)$ và $s_2(t)$.\n2) Tính khoảng cách Euclid giữa hai tín hiệu.\n3) Điều gì xảy ra nếu hoán đổi vị trí của $s_1$ và $s_2$ trên mặt phẳng Euclid?",
+   "options": [],
+   "answer": "2) d = 2",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt02",
+     "pages": [
+      12
+     ],
+     "no": "10"
+    },
+    {
+     "doc": "ce-lec",
+     "pages": [
+      83
+     ],
+     "no": "BT4.6"
+    }
+   ],
+   "explanation": "1) $s_{1,2}(t)=\\sqrt{\\frac2T}P_T(t)[\\pm\\cos2\\pi f_0t+\\sin2\\pi f_0t]$; tương đương $\\frac2{\\sqrt T}P_T\\cos(2\\pi f_0t-\\frac\\pi4)$ và $\\frac2{\\sqrt T}P_T\\cos(2\\pi f_0t-\\frac{3\\pi}4)$. 2) $\\sqrt{2^2+0}=2$. 3) Chỉ đổi tên hai tín hiệu: khoảng cách, năng lượng và xác suất lỗi không đổi; bên thu phải dùng đúng cách gán nhãn mới."
+  },
+  {
+   "id": "ce-bt02:11",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Năng lượng chùm tín hiệu",
+   "type": "short",
+   "stem": "Một sơ đồ điều chế dùng chùm 8 tín hiệu, mỗi tín hiệu là một véc-tơ rời rạc trong $\\mathbb R^2$: $M=\\{(\\pm1,\\pm1),(\\pm3,\\pm1)\\}$.\n1) Vẽ chùm tín hiệu trong không gian Euclid 2 chiều.\n2) Tính năng lượng trung bình $E_s$ và năng lượng trên bit $E_b$.\n3) Đây là sơ đồ điều chế nào? (gợi ý: so sánh với 8-PAM, 8-PSK, QAM…)",
+   "options": [],
+   "answer": "$E_s=6$, $E_b=2$; 8-QAM chữ nhật",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt02",
+     "pages": [
+      13
+     ],
+     "no": "11"
+    },
+    {
+     "doc": "ce-lec",
+     "pages": [
+      83
+     ],
+     "no": "BT4.7"
+    }
+   ],
+   "explanation": "Bốn điểm có năng lượng 2 và bốn điểm có năng lượng 10: $E_s=\\frac{4\\cdot2+4\\cdot10}8=6$, $k=3$. Các điểm nằm trên lưới 4 × 2, biên độ khác nhau và hai chiều nên không phải PSK hay PAM."
+  },
+  {
+   "id": "ce-bt02:12",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "Khoảng cách Euclid",
+   "type": "short",
+   "stem": "Một hệ thống điều chế nhị phân có chùm $M=\\{s_1(t),s_2(t)\\}$ với năng lượng $E_{s_1}=E_{s_2}=2$ và khoảng cách Euclid giữa chúng bằng 2.\n1) Tìm năng lượng trung bình $E_s$ và năng lượng trên bit $E_b$.\n2) Tính tích trong $\\langle s_1,s_2\\rangle$. Hai tín hiệu này là đối cực hay trực giao?\n3) Giải thích vì sao khoảng cách Euclid đóng vai trò quan trọng trong việc đánh giá xác suất lỗi.\nGợi ý: $d^2=E_{s_1}+E_{s_2}-2\\langle s_1,s_2\\rangle$.",
+   "options": [],
+   "answer": "$E_s=E_b=2$; $\\langle s_1,s_2\\rangle=0$, trực giao",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt02",
+     "pages": [
+      14
+     ],
+     "no": "12"
+    },
+    {
+     "doc": "ce-lec",
+     "pages": [
+      83,
+      84
+     ],
+     "no": "BT4.9"
+    }
+   ],
+   "explanation": "$4=2+2-2\\langle s_1,s_2\\rangle$. 3) Trong AWGN, $P(e)=\\frac12\\mathrm{erfc}\\frac d{2\\sqrt{N_0}}$: khoảng cách càng lớn thì nhiễu càng khó đẩy điểm thu qua đường biên. Bài giảng: ce-lec tr. 145."
+  },
+  {
+   "id": "ce-bt02:13",
+   "subject": "communication-engineering",
+   "chapter": 4,
+   "topic": "So sánh năng lượng",
+   "type": "short",
+   "stem": "So sánh năng lượng trung bình trên bit $E_b$ của các sơ đồ sau, giả sử cùng khoảng cách nhỏ nhất $d_{min}=2$: 2-PSK; 4-PSK; 4-QAM (các điểm tạo thành lưới vuông).\n1) Vẽ các chùm tín hiệu (có tọa độ).\n2) Tính $E_s,E_b$ của từng sơ đồ và nhận xét về hiệu quả năng lượng.",
+   "options": [],
+   "answer": "2-PSK: $E_s=E_b=1$; 4-PSK và 4-QAM: $E_s=2$, $E_b=1$",
+   "answer_source": "derived",
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt02",
+     "pages": [
+      15
+     ],
+     "no": "13"
+    }
+   ],
+   "explanation": "2-PSK: $(\\pm1)$. 4-PSK: bốn điểm bán kính $\\sqrt2$, ví dụ $(\\pm\\sqrt2,0),(0,\\pm\\sqrt2)$. 4-QAM: $(\\pm1,\\pm1)$, chính là 4-PSK quay 45°. Cả ba cùng $E_b$ với cùng $d_{min}$ nên hiệu quả năng lượng như nhau; 4-PSK/4-QAM có hiệu suất phổ gấp đôi."
+  },
+  {
+   "id": "ce-bt02:MP",
+   "subject": "communication-engineering",
+   "chapter": 12,
+   "topic": "Mô phỏng 2-ASK",
+   "type": "essay",
+   "stem": "Bài tập mô phỏng. Dựa vào mã nguồn mẫu, mô phỏng điều chế và giải điều chế 2-ASK ($s_1=VP_T\\cos(2\\pi f_0t),\\ s_2=0$):\n1) Sinh chuỗi bit ngẫu nhiên, tạo dạng sóng $s(t)$ và quan sát tín hiệu sau điều chế.\n2) Kênh không tạp âm: giải điều chế bằng phép chiếu lên cơ sở $b_1=\\sqrt{2/T}P_T\\cos(2\\pi f_0t)$, quyết định theo ngưỡng; kiểm tra chuỗi bit thu được.\n3) Kênh có AWGN: thêm nhiễu Gaussian, quan sát dạng sóng thu và so sánh với trường hợp không tạp âm.\n(Sinh viên sử dụng mã nguồn tham khảo trong lecture note, chạy code và giải thích kết quả.)",
+   "options": [],
+   "answer": null,
+   "answer_source": null,
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt02",
+     "pages": [
+      16
+     ],
+     "no": "MP"
+    }
+   ],
+   "note": "Bài thực hành, không có đáp số. Mã tham khảo: ce-lec tr. 269–273. Ngưỡng quyết định là trung điểm $\\frac12V\\sqrt{T/2}$."
+  },
+  {
+   "id": "ce-bt02:VN",
+   "subject": "communication-engineering",
+   "chapter": 12,
+   "topic": "Gram–Schmidt bằng chương trình",
+   "type": "essay",
+   "stem": "Bài tập về nhà.\n1) Viết chương trình Matlab/Python áp dụng Gram–Schmidt cho các tín hiệu ở Bài 9 (tín hiệu lấy mẫu): in ra số chiều và các véc-tơ $s_i$; kiểm tra $E_{s_i(t)}=E_{s_i}$.\n2) Vẽ chùm 8 điểm ở Bài 11 và tính $E_s,E_b$ bằng chương trình; đối chiếu với kết quả giải tích.\n3) Sinh $N=10^5$ mẫu Gaussian $\\mathcal N(0,\\sigma^2)$ và ước lượng lại kỳ vọng, phương sai bằng thực nghiệm (chuẩn bị cho Chương 5).\n(Sinh viên nộp báo cáo gồm mã nguồn có chú thích và giải thích kết quả thu được.)",
+   "options": [],
+   "answer": null,
+   "answer_source": null,
+   "origin": "transcribed",
+   "occurrences": [
+    {
+     "doc": "ce-bt02",
+     "pages": [
+      17
+     ],
+     "no": "VN"
+    }
+   ],
+   "note": "Bài thực hành; kết quả giải tích để đối chiếu nằm ở bài 9 và bài 11 cùng tài liệu."
+  }
+ ],
+ "shared_question_refs": []
+}

@@ -1,0 +1,1296 @@
+{
+  "subject": "ttud",
+  "total_problems": 33,
+  "total_tests": 165,
+  "from_slides": 20,
+  "extra_practice": 13,
+  "problems": [
+    {
+      "id": "TTUD-CH01-01",
+      "chapter": "Ch. 1",
+      "file": "ch01-stl-va-co-ban.md",
+      "title": "Tổng hai số nguyên rất lớn",
+      "source": "Từ slide gốc (P.01.01.01)",
+      "source_type": "Từ slide gốc",
+      "difficulty": "Dễ",
+      "time_limit": "1s",
+      "memory_limit": "256MB",
+      "test_count": 5,
+      "tests": [
+        {
+          "test": 1,
+          "input": "12 34",
+          "output": "46"
+        },
+        {
+          "test": 2,
+          "input": "0 0",
+          "output": "0"
+        },
+        {
+          "test": 3,
+          "input": "99999 1",
+          "output": "100000"
+        },
+        {
+          "test": 4,
+          "input": "9223372036854775807 1",
+          "output": "9223372036854775808"
+        },
+        {
+          "test": 5,
+          "input": "10000000000000000000 10000000000000000000",
+          "output": "20000000000000000000"
+        }
+      ]
+    },
+    {
+      "id": "TTUD-CH01-02",
+      "chapter": "Ch. 1",
+      "file": "ch01-stl-va-co-ban.md",
+      "title": "Kiểm tra dãy ngoặc hợp lệ",
+      "source": "Bổ sung luyện tập",
+      "source_type": "Bổ sung luyện tập",
+      "difficulty": "Dễ",
+      "time_limit": "1s",
+      "memory_limit": "256MB",
+      "test_count": 5,
+      "tests": [
+        {
+          "test": 1,
+          "input": "{[()]}",
+          "output": "YES"
+        },
+        {
+          "test": 2,
+          "input": "([)]",
+          "output": "NO"
+        },
+        {
+          "test": 3,
+          "input": "((({}",
+          "output": "NO"
+        },
+        {
+          "test": 4,
+          "input": ")(",
+          "output": "NO"
+        },
+        {
+          "test": 5,
+          "input": "({[]}[(){[]}])({[]}[(){[]}])({[]}[(){[]}])",
+          "output": "YES"
+        }
+      ]
+    },
+    {
+      "id": "TTUD-CH01-03",
+      "chapter": "Ch. 1",
+      "file": "ch01-stl-va-co-ban.md",
+      "title": "Top-K từ xuất hiện nhiều nhất",
+      "source": "Bổ sung luyện tập",
+      "source_type": "Bổ sung luyện tập",
+      "difficulty": "Trung bình",
+      "time_limit": "1s",
+      "memory_limit": "256MB",
+      "test_count": 5,
+      "tests": [
+        {
+          "test": 1,
+          "input": "7 2\napple banana apple cherry banana apple date",
+          "output": "apple 3\nbanana 2"
+        },
+        {
+          "test": 2,
+          "input": "6 3\ncat dog ant dog cat ant",
+          "output": "ant 2\ncat 2\ndog 2"
+        },
+        {
+          "test": 3,
+          "input": "4 1\nalgo algo algo algo",
+          "output": "algo 4"
+        },
+        {
+          "test": 4,
+          "input": "5 5\necho alpha delta bravo charlie",
+          "output": "alpha 1\nbravo 1\ncharlie 1\ndelta 1\necho 1"
+        },
+        {
+          "test": 5,
+          "input": "15 4\nttud hanoi code ttud algo code code hanoi graph dp ttud graph algo dp hanoi",
+          "output": "code 3\nhanoi 3\nttud 3\nalgo 2"
+        }
+      ]
+    },
+    {
+      "id": "TTUD-CH02-01",
+      "chapter": "Ch. 2",
+      "file": "ch02-ctdl-nang-cao.md",
+      "title": "Tổng các phần tử trên đoạn",
+      "source": "Từ slide gốc (P.02.02.01)",
+      "source_type": "Từ slide gốc",
+      "difficulty": "Dễ",
+      "time_limit": "1s",
+      "memory_limit": "256MB",
+      "test_count": 5,
+      "tests": [
+        {
+          "test": 1,
+          "input": "5\n1 2 3 4 5\n3\n1 5\n2 4\n3 3",
+          "output": "15\n9\n3"
+        },
+        {
+          "test": 2,
+          "input": "6\n-5 10 -3 7 -2 8\n4\n1 1\n1 3\n2 6\n4 5",
+          "output": "-5\n2\n20\n5"
+        },
+        {
+          "test": 3,
+          "input": "1\n-1000000000\n1\n1 1",
+          "output": "-1000000000"
+        },
+        {
+          "test": 4,
+          "input": "4\n1000000000 1000000000 1000000000 1000000000\n2\n1 4\n2 3",
+          "output": "4000000000\n2000000000"
+        },
+        {
+          "test": 5,
+          "input": "8\n3 -7 12 0 -4 9 11 -6\n5\n1 8\n2 5\n3 6\n5 5\n6 8",
+          "output": "18\n1\n17\n-4\n14"
+        }
+      ]
+    },
+    {
+      "id": "TTUD-CH02-02",
+      "chapter": "Ch. 2",
+      "file": "ch02-ctdl-nang-cao.md",
+      "title": "Tổng các phần tử trong hình chữ nhật con",
+      "source": "Từ slide gốc (P.02.02.02)",
+      "source_type": "Từ slide gốc",
+      "difficulty": "Dễ",
+      "time_limit": "1s",
+      "memory_limit": "256MB",
+      "test_count": 5,
+      "tests": [
+        {
+          "test": 1,
+          "input": "2 3\n1 2 3\n4 5 6\n3\n1 1 2 3\n1 2 2 2\n2 1 2 3",
+          "output": "21\n7\n15"
+        },
+        {
+          "test": 2,
+          "input": "3 4\n1 -2 3 -4\n-5 6 -7 8\n9 -10 11 -12\n3\n1 1 3 4\n2 2 3 3\n1 4 3 4",
+          "output": "-2\n0\n-8"
+        },
+        {
+          "test": 3,
+          "input": "1 1\n-42\n1\n1 1 1 1",
+          "output": "-42"
+        },
+        {
+          "test": 4,
+          "input": "2 2\n1000000 1000000\n1000000 1000000\n2\n1 1 2 2\n1 2 2 2",
+          "output": "4000000\n2000000"
+        },
+        {
+          "test": 5,
+          "input": "4 3\n10 -3 7\n0 5 -8\n4 4 2\n-6 9 1\n4\n1 1 4 3\n2 2 4 3\n3 1 3 3\n1 3 4 3",
+          "output": "25\n13\n10\n2"
+        }
+      ]
+    },
+    {
+      "id": "TTUD-CH02-03",
+      "chapter": "Ch. 2",
+      "file": "ch02-ctdl-nang-cao.md",
+      "title": "Đếm cặp phần tử có tổng bằng Q",
+      "source": "Từ slide gốc (P.02.02.03)",
+      "source_type": "Từ slide gốc",
+      "difficulty": "Dễ",
+      "time_limit": "1s",
+      "memory_limit": "256MB",
+      "test_count": 5,
+      "tests": [
+        {
+          "test": 1,
+          "input": "6 10\n1 2 3 4 6 8",
+          "output": "2"
+        },
+        {
+          "test": 2,
+          "input": "5 100\n1 2 3 4 5",
+          "output": "0"
+        },
+        {
+          "test": 3,
+          "input": "1 5\n5",
+          "output": "0"
+        },
+        {
+          "test": 4,
+          "input": "7 0\n-10 -5 -3 0 3 5 9",
+          "output": "2"
+        },
+        {
+          "test": 5,
+          "input": "8 10\n-1000000000 -5 0 4 6 10 15 1000000010",
+          "output": "4"
+        }
+      ]
+    },
+    {
+      "id": "TTUD-CH02-04",
+      "chapter": "Ch. 2",
+      "file": "ch02-ctdl-nang-cao.md",
+      "title": "Dãy con liên tiếp dài nhất có tổng không vượt quá Q",
+      "source": "Từ slide gốc (P.02.02.04)",
+      "source_type": "Từ slide gốc",
+      "difficulty": "Trung bình",
+      "time_limit": "1s",
+      "memory_limit": "256MB",
+      "test_count": 5,
+      "tests": [
+        {
+          "test": 1,
+          "input": "6 7\n1 2 3 1 1 5",
+          "output": "4"
+        },
+        {
+          "test": 2,
+          "input": "4 3\n5 6 7 8",
+          "output": "0"
+        },
+        {
+          "test": 3,
+          "input": "5 0\n1 0 0 2 0",
+          "output": "2"
+        },
+        {
+          "test": 4,
+          "input": "5 100\n10 20 30 15 25",
+          "output": "5"
+        },
+        {
+          "test": 5,
+          "input": "7 3000000000\n1000000000 1000000000 500000000 1000000000 800000000 700000000 1000000000",
+          "output": "4"
+        }
+      ]
+    },
+    {
+      "id": "TTUD-CH02-05",
+      "chapter": "Ch. 2",
+      "file": "ch02-ctdl-nang-cao.md",
+      "title": "Chỉ số phần tử nhỏ nhất trên đoạn tĩnh",
+      "source": "Từ slide gốc (P.02.03.01)",
+      "source_type": "Từ slide gốc",
+      "difficulty": "Trung bình",
+      "time_limit": "1s",
+      "memory_limit": "256MB",
+      "test_count": 5,
+      "tests": [
+        {
+          "test": 1,
+          "input": "16\n2 4 6 1 6 8 7 3 3 5 8 9 1 2 6 4\n4\n4 14\n0 15\n0 2\n7 8",
+          "output": "12\n3\n0\n7"
+        },
+        {
+          "test": 2,
+          "input": "6\n5 2 8 2 9 2\n3\n0 5\n2 5\n3 4",
+          "output": "1\n3\n3"
+        },
+        {
+          "test": 3,
+          "input": "1\n-100\n1\n0 0",
+          "output": "0"
+        },
+        {
+          "test": 4,
+          "input": "7\n-3 -9 4 -9 0 12 -1\n4\n0 6\n2 6\n4 6\n1 3",
+          "output": "1\n3\n6\n1"
+        },
+        {
+          "test": 5,
+          "input": "10\n15 12 18 7 9 3 11 14 2 6\n5\n0 3\n2 6\n5 8\n8 9\n0 9",
+          "output": "3\n5\n8\n8\n8"
+        }
+      ]
+    },
+    {
+      "id": "TTUD-CH02-06",
+      "chapter": "Ch. 2",
+      "file": "ch02-ctdl-nang-cao.md",
+      "title": "Cập nhật điểm và tìm giá trị lớn nhất trên đoạn",
+      "source": "Từ slide gốc (P.02.03.02)",
+      "source_type": "Từ slide gốc",
+      "difficulty": "Trung bình",
+      "time_limit": "1s",
+      "memory_limit": "256MB",
+      "test_count": 5,
+      "tests": [
+        {
+          "test": 1,
+          "input": "5\n1 5 2 4 3\n5\nget-max 1 5\nupdate 2 0\nget-max 1 5\nupdate 5 10\nget-max 3 5",
+          "output": "5\n4\n10"
+        },
+        {
+          "test": 2,
+          "input": "4\n-10 -5 -20 -3\n4\nget-max 1 4\nget-max 1 3\nupdate 4 -100\nget-max 1 4",
+          "output": "-3\n-5\n-5"
+        },
+        {
+          "test": 3,
+          "input": "1\n42\n3\nget-max 1 1\nupdate 1 -7\nget-max 1 1",
+          "output": "42\n-7"
+        },
+        {
+          "test": 4,
+          "input": "6\n3 1 4 1 5 9\n6\nget-max 2 4\nupdate 3 -5\nget-max 1 4\nupdate 6 -2\nget-max 5 6\nget-max 1 6",
+          "output": "4\n3\n5\n5"
+        },
+        {
+          "test": 5,
+          "input": "5\n-1000000000 1000000000 0 -500 500\n5\nget-max 1 5\nupdate 2 -1000000000\nget-max 1 2\nupdate 3 999999999\nget-max 1 5",
+          "output": "1000000000\n-1000000000\n999999999"
+        }
+      ]
+    },
+    {
+      "id": "TTUD-CH03-01",
+      "chapter": "Ch. 3",
+      "file": "ch03-quay-lui-nhanh-can.md",
+      "title": "Liệt kê hoán vị không kề nhau",
+      "source": "Bổ sung luyện tập",
+      "source_type": "Bổ sung luyện tập",
+      "difficulty": "Dễ",
+      "time_limit": "1s",
+      "memory_limit": "256MB",
+      "test_count": 5,
+      "tests": [
+        {
+          "test": 1,
+          "input": "1",
+          "output": "1"
+        },
+        {
+          "test": 2,
+          "input": "2",
+          "output": "NONE"
+        },
+        {
+          "test": 3,
+          "input": "3",
+          "output": "NONE"
+        },
+        {
+          "test": 4,
+          "input": "4",
+          "output": "2 4 1 3\n3 1 4 2"
+        },
+        {
+          "test": 5,
+          "input": "5",
+          "output": "1 3 5 2 4\n1 4 2 5 3\n2 4 1 3 5\n2 4 1 5 3\n2 5 3 1 4\n3 1 4 2 5\n3 1 5 2 4\n3 5 1 4 2\n3 5 2 4 1\n4 1 3 5 2\n4 2 5 1 3\n4 2 5 3 1\n5 2 4 1 3\n5 3 1 4 2"
+        }
+      ]
+    },
+    {
+      "id": "TTUD-CH03-02",
+      "chapter": "Ch. 3",
+      "file": "ch03-quay-lui-nhanh-can.md",
+      "title": "Đếm số cách xếp N quân hậu",
+      "source": "Bổ sung luyện tập",
+      "source_type": "Bổ sung luyện tập",
+      "difficulty": "Trung bình",
+      "time_limit": "1s",
+      "memory_limit": "256MB",
+      "test_count": 5,
+      "tests": [
+        {
+          "test": 1,
+          "input": "1",
+          "output": "1"
+        },
+        {
+          "test": 2,
+          "input": "2",
+          "output": "0"
+        },
+        {
+          "test": 3,
+          "input": "4",
+          "output": "2"
+        },
+        {
+          "test": 4,
+          "input": "8",
+          "output": "92"
+        },
+        {
+          "test": 5,
+          "input": "10",
+          "output": "724"
+        }
+      ]
+    },
+    {
+      "id": "TTUD-CH03-03",
+      "chapter": "Ch. 3",
+      "file": "ch03-quay-lui-nhanh-can.md",
+      "title": "Chu trình người du lịch ngắn nhất",
+      "source": "Từ slide gốc (TSP)",
+      "source_type": "Từ slide gốc",
+      "difficulty": "Khó",
+      "time_limit": "1s",
+      "memory_limit": "256MB",
+      "test_count": 5,
+      "tests": [
+        {
+          "test": 1,
+          "input": "2\n0 7\n13 0",
+          "output": "20"
+        },
+        {
+          "test": 2,
+          "input": "4\n0 10 15 20\n10 0 35 25\n15 35 0 30\n20 25 30 0",
+          "output": "80"
+        },
+        {
+          "test": 3,
+          "input": "4\n0 1 10 10\n10 0 1 10\n10 10 0 1\n1 10 10 0",
+          "output": "4"
+        },
+        {
+          "test": 4,
+          "input": "5\n0 10 15 20 12\n5 0 9 10 8\n6 13 0 12 7\n8 8 9 0 6\n7 11 14 5 0",
+          "output": "38"
+        },
+        {
+          "test": 5,
+          "input": "6\n0 3 0 8 12 7\n9 0 4 5 2 10\n6 11 0 0 9 3\n4 7 13 0 1 8\n5 6 2 10 0 4\n8 3 7 9 6 0",
+          "output": "17"
+        }
+      ]
+    },
+    {
+      "id": "TTUD-CH04A-01",
+      "chapter": "Ch. 4a",
+      "file": "ch04a-tham-lam.md",
+      "title": "Tập công việc không giao nhau lớn nhất",
+      "source": "Từ slide gốc (W6 s32–37)",
+      "source_type": "Từ slide gốc",
+      "difficulty": "Dễ",
+      "time_limit": "1s",
+      "memory_limit": "256MB",
+      "test_count": 5,
+      "tests": [
+        {
+          "test": 1,
+          "input": "5\n1 10\n2 4\n3 6\n5 8\n7 9",
+          "output": "2"
+        },
+        {
+          "test": 2,
+          "input": "4\n0 3\n3 5\n5 7\n7 10",
+          "output": "4"
+        },
+        {
+          "test": 3,
+          "input": "4\n1 10\n2 9\n3 8\n4 7",
+          "output": "1"
+        },
+        {
+          "test": 4,
+          "input": "1\n100 200",
+          "output": "1"
+        },
+        {
+          "test": 5,
+          "input": "8\n1 4\n3 5\n0 6\n5 7\n3 8\n5 9\n6 10\n8 11",
+          "output": "3"
+        }
+      ]
+    },
+    {
+      "id": "TTUD-CH04A-02",
+      "chapter": "Ch. 4a",
+      "file": "ch04a-tham-lam.md",
+      "title": "Lập lịch có hạn chót tối đa lợi nhuận",
+      "source": "Bổ sung luyện tập",
+      "source_type": "Bổ sung luyện tập",
+      "difficulty": "Trung bình",
+      "time_limit": "1s",
+      "memory_limit": "256MB",
+      "test_count": 5,
+      "tests": [
+        {
+          "test": 1,
+          "input": "4\n4 20\n1 10\n1 40\n1 30",
+          "output": "60"
+        },
+        {
+          "test": 2,
+          "input": "5\n2 100\n1 19\n2 27\n1 25\n3 15",
+          "output": "142"
+        },
+        {
+          "test": 3,
+          "input": "4\n1 50\n1 80\n1 20\n1 65",
+          "output": "80"
+        },
+        {
+          "test": 4,
+          "input": "4\n4 1000000000\n4 1000000000\n4 1000000000\n4 1000000000",
+          "output": "4000000000"
+        },
+        {
+          "test": 5,
+          "input": "7\n3 35\n4 30\n4 25\n2 20\n3 15\n1 12\n2 5",
+          "output": "110"
+        }
+      ]
+    },
+    {
+      "id": "TTUD-CH04A-03",
+      "chapter": "Ch. 4a",
+      "file": "ch04a-tham-lam.md",
+      "title": "Nối dây chi phí nhỏ nhất",
+      "source": "Bổ sung luyện tập",
+      "source_type": "Bổ sung luyện tập",
+      "difficulty": "Dễ",
+      "time_limit": "1s",
+      "memory_limit": "256MB",
+      "test_count": 5,
+      "tests": [
+        {
+          "test": 1,
+          "input": "1\n100",
+          "output": "0"
+        },
+        {
+          "test": 2,
+          "input": "4\n4 3 2 6",
+          "output": "29"
+        },
+        {
+          "test": 3,
+          "input": "4\n5 5 5 5",
+          "output": "40"
+        },
+        {
+          "test": 4,
+          "input": "4\n2 2 3 3",
+          "output": "20"
+        },
+        {
+          "test": 5,
+          "input": "5\n1000000000 1000000000 1000000000 1000000000 1000000000",
+          "output": "12000000000"
+        }
+      ]
+    },
+    {
+      "id": "TTUD-CH04B-01",
+      "chapter": "Ch. 4b",
+      "file": "ch04b-chia-de-tri.md",
+      "title": "Lũy thừa theo modulo",
+      "source": "Từ slide gốc (W7 s33–37)",
+      "source_type": "Từ slide gốc",
+      "difficulty": "Dễ",
+      "time_limit": "1s",
+      "memory_limit": "256MB",
+      "test_count": 5,
+      "tests": [
+        {
+          "test": 1,
+          "input": "2 10 1000",
+          "output": "24"
+        },
+        {
+          "test": 2,
+          "input": "0 0 7",
+          "output": "1"
+        },
+        {
+          "test": 3,
+          "input": "123456789 987654321 1",
+          "output": "0"
+        },
+        {
+          "test": 4,
+          "input": "3 1000000000000000000 1000000007",
+          "output": "246336683"
+        },
+        {
+          "test": 5,
+          "input": "1000000000000000000 123456789012345678 998244353",
+          "output": "330004318"
+        }
+      ]
+    },
+    {
+      "id": "TTUD-CH04B-02",
+      "chapter": "Ch. 4b",
+      "file": "ch04b-chia-de-tri.md",
+      "title": "Đếm số cặp nghịch thế",
+      "source": "Bổ sung luyện tập",
+      "source_type": "Bổ sung luyện tập",
+      "difficulty": "Trung bình",
+      "time_limit": "1s",
+      "memory_limit": "256MB",
+      "test_count": 5,
+      "tests": [
+        {
+          "test": 1,
+          "input": "5\n1 2 3 4 5",
+          "output": "0"
+        },
+        {
+          "test": 2,
+          "input": "5\n5 4 3 2 1",
+          "output": "10"
+        },
+        {
+          "test": 3,
+          "input": "6\n3 1 3 1 3 1",
+          "output": "6"
+        },
+        {
+          "test": 4,
+          "input": "5\n-1 -5 0 -10 2",
+          "output": "4"
+        },
+        {
+          "test": 5,
+          "input": "8\n8 4 2 1 7 3 6 5",
+          "output": "15"
+        }
+      ]
+    },
+    {
+      "id": "TTUD-CH04B-03",
+      "chapter": "Ch. 4b",
+      "file": "ch04b-chia-de-tri.md",
+      "title": "Đoạn con liên tiếp có tổng lớn nhất",
+      "source": "Từ slide gốc (W7 s16–19 & W8–9 s19–27)",
+      "source_type": "Từ slide gốc",
+      "difficulty": "Dễ",
+      "time_limit": "1s",
+      "memory_limit": "256MB",
+      "test_count": 5,
+      "tests": [
+        {
+          "test": 1,
+          "input": "9\n-2 1 -3 4 -1 2 1 -5 4",
+          "output": "6"
+        },
+        {
+          "test": 2,
+          "input": "5\n-8 -3 -6 -2 -5",
+          "output": "-2"
+        },
+        {
+          "test": 3,
+          "input": "1\n-1000000000",
+          "output": "-1000000000"
+        },
+        {
+          "test": 4,
+          "input": "4\n1000000000 1000000000 1000000000 1000000000",
+          "output": "4000000000"
+        },
+        {
+          "test": 5,
+          "input": "10\n5 -2 3 -10 4 6 -1 2 -8 7",
+          "output": "11"
+        }
+      ]
+    },
+    {
+      "id": "TTUD-CH04C-01",
+      "chapter": "Ch. 4c",
+      "file": "ch04c-quy-hoach-dong.md",
+      "title": "Bài toán cái túi 0/1",
+      "source": "Từ slide gốc (W6 s22–30)",
+      "source_type": "Từ slide gốc",
+      "difficulty": "Trung bình",
+      "time_limit": "1s",
+      "memory_limit": "256MB",
+      "test_count": 5,
+      "tests": [
+        {
+          "test": 1,
+          "input": "4 11\n4 9\n5 10\n6 18\n10 27",
+          "output": "28"
+        },
+        {
+          "test": 2,
+          "input": "2 10\n1 10\n10 99",
+          "output": "99"
+        },
+        {
+          "test": 3,
+          "input": "3 5\n6 10\n7 20\n8 30",
+          "output": "0"
+        },
+        {
+          "test": 4,
+          "input": "5 10\n2 3\n3 4\n4 5\n5 8\n9 10",
+          "output": "15"
+        },
+        {
+          "test": 5,
+          "input": "4 10\n5 1000000000\n5 1000000000\n5 1000000000\n10 2500000000",
+          "output": "2500000000"
+        }
+      ]
+    },
+    {
+      "id": "TTUD-CH04C-02",
+      "chapter": "Ch. 4c",
+      "file": "ch04c-quy-hoach-dong.md",
+      "title": "Dãy con tăng chặt dài nhất",
+      "source": "Từ slide gốc (W8–9 s35–44)",
+      "source_type": "Từ slide gốc",
+      "difficulty": "Trung bình",
+      "time_limit": "1s",
+      "memory_limit": "256MB",
+      "test_count": 5,
+      "tests": [
+        {
+          "test": 1,
+          "input": "8\n10 9 2 5 3 7 101 18",
+          "output": "4"
+        },
+        {
+          "test": 2,
+          "input": "5\n9 7 5 3 1",
+          "output": "1"
+        },
+        {
+          "test": 3,
+          "input": "6\n4 4 4 4 4 4",
+          "output": "1"
+        },
+        {
+          "test": 4,
+          "input": "7\n-10 -2 -5 -1 0 -3 4",
+          "output": "5"
+        },
+        {
+          "test": 5,
+          "input": "12\n3 10 2 1 20 4 6 7 2 8 9 5",
+          "output": "6"
+        }
+      ]
+    },
+    {
+      "id": "TTUD-CH04C-03",
+      "chapter": "Ch. 4c",
+      "file": "ch04c-quy-hoach-dong.md",
+      "title": "Dãy con chung dài nhất",
+      "source": "Từ slide gốc (W8–9 s45–52)",
+      "source_type": "Từ slide gốc",
+      "difficulty": "Trung bình",
+      "time_limit": "1s",
+      "memory_limit": "256MB",
+      "test_count": 5,
+      "tests": [
+        {
+          "test": 1,
+          "input": "abcb\nbdcab",
+          "output": "3"
+        },
+        {
+          "test": 2,
+          "input": "abc\ndef",
+          "output": "0"
+        },
+        {
+          "test": 3,
+          "input": "algorithm\nalgorithm",
+          "output": "9"
+        },
+        {
+          "test": 4,
+          "input": "axybczd\nabcd",
+          "output": "4"
+        },
+        {
+          "test": 5,
+          "input": "aggtab\ngxtxayb",
+          "output": "4"
+        }
+      ]
+    },
+    {
+      "id": "TTUD-CH04C-04",
+      "chapter": "Ch. 4c",
+      "file": "ch04c-quy-hoach-dong.md",
+      "title": "Đổi tiền với số đồng ít nhất",
+      "source": "Từ slide gốc (W8–9 s29–34)",
+      "source_type": "Từ slide gốc",
+      "difficulty": "Trung bình",
+      "time_limit": "1s",
+      "memory_limit": "256MB",
+      "test_count": 5,
+      "tests": [
+        {
+          "test": 1,
+          "input": "9 140\n1 10 21 34 70 100 350 1225 1500",
+          "output": "2"
+        },
+        {
+          "test": 2,
+          "input": "3 15\n7 8 9",
+          "output": "2"
+        },
+        {
+          "test": 3,
+          "input": "3 7\n2 4 6",
+          "output": "-1"
+        },
+        {
+          "test": 4,
+          "input": "3 0\n1 5 10",
+          "output": "0"
+        },
+        {
+          "test": 5,
+          "input": "4 63\n1 5 21 25",
+          "output": "3"
+        }
+      ]
+    },
+    {
+      "id": "TTUD-CH05A-01",
+      "chapter": "Ch. 5a",
+      "file": "ch05a-do-thi-dfs-cay.md",
+      "title": "Đường đi ngắn nhất trên lưới",
+      "source": "Bổ sung luyện tập",
+      "source_type": "Bổ sung luyện tập",
+      "difficulty": "Dễ",
+      "time_limit": "1s",
+      "memory_limit": "256MB",
+      "test_count": 5,
+      "tests": [
+        {
+          "test": 1,
+          "input": "4 5\nS.#..\n..#..\n.#..#\n....T",
+          "output": "7"
+        },
+        {
+          "test": 2,
+          "input": "3 3\nS#.\n##.\n..T",
+          "output": "-1"
+        },
+        {
+          "test": 3,
+          "input": "1 2\nST",
+          "output": "1"
+        },
+        {
+          "test": 4,
+          "input": "5 5\nS...#\n###.#\n....#\n.###.\n...T.",
+          "output": "13"
+        },
+        {
+          "test": 5,
+          "input": "6 7\nS.#....\n..#.##.\n#...#..\n..#.#.#\n#.#...#\n..#..T.",
+          "output": "10"
+        }
+      ]
+    },
+    {
+      "id": "TTUD-CH05A-02",
+      "chapter": "Ch. 5a",
+      "file": "ch05a-do-thi-dfs-cay.md",
+      "title": "Đếm thành phần liên thông và kiểm tra chu trình",
+      "source": "Bổ sung luyện tập",
+      "source_type": "Bổ sung luyện tập",
+      "difficulty": "Trung bình",
+      "time_limit": "1s",
+      "memory_limit": "256MB",
+      "test_count": 5,
+      "tests": [
+        {
+          "test": 1,
+          "input": "5 4\n1 2\n1 3\n2 4\n3 5",
+          "output": "1 NO"
+        },
+        {
+          "test": 2,
+          "input": "3 3\n1 2\n2 3\n3 1",
+          "output": "1 YES"
+        },
+        {
+          "test": 3,
+          "input": "6 3\n1 2\n3 4\n3 5",
+          "output": "3 NO"
+        },
+        {
+          "test": 4,
+          "input": "7 6\n1 2\n2 3\n4 5\n5 6\n6 7\n7 4",
+          "output": "2 YES"
+        },
+        {
+          "test": 5,
+          "input": "5 0",
+          "output": "5 NO"
+        }
+      ]
+    },
+    {
+      "id": "TTUD-CH05A-03",
+      "chapter": "Ch. 5a",
+      "file": "ch05a-do-thi-dfs-cay.md",
+      "title": "Đường đi ngắn nhất có trọng số không âm",
+      "source": "Bổ sung luyện tập",
+      "source_type": "Bổ sung luyện tập",
+      "difficulty": "Trung bình",
+      "time_limit": "1s",
+      "memory_limit": "256MB",
+      "test_count": 5,
+      "tests": [
+        {
+          "test": 1,
+          "input": "4 5 1\n1 2 4\n1 3 1\n3 2 2\n2 4 1\n3 4 5",
+          "output": "0 3 1 4"
+        },
+        {
+          "test": 2,
+          "input": "4 3 1\n1 2 5\n2 1 3\n3 4 2",
+          "output": "0 5 -1 -1"
+        },
+        {
+          "test": 3,
+          "input": "5 5 1\n1 2 0\n2 3 0\n3 4 0\n4 5 0\n1 5 10",
+          "output": "0 0 0 0 0"
+        },
+        {
+          "test": 4,
+          "input": "4 5 1\n1 2 1\n2 3 1\n3 4 1\n1 4 10\n1 4 5",
+          "output": "0 1 2 3"
+        },
+        {
+          "test": 5,
+          "input": "4 4 1\n1 2 1000000000\n2 3 1000000000\n3 4 1000000000\n1 4 2900000000",
+          "output": "0 1000000000 2000000000 2900000000"
+        }
+      ]
+    },
+    {
+      "id": "TTUD-CH05A-04",
+      "chapter": "Ch. 5a",
+      "file": "ch05a-do-thi-dfs-cay.md",
+      "title": "Cây khung có tổng trọng số nhỏ nhất",
+      "source": "Bổ sung luyện tập",
+      "source_type": "Bổ sung luyện tập",
+      "difficulty": "Trung bình",
+      "time_limit": "1s",
+      "memory_limit": "256MB",
+      "test_count": 5,
+      "tests": [
+        {
+          "test": 1,
+          "input": "4 5\n1 2 1\n1 3 4\n2 3 2\n2 4 5\n3 4 3",
+          "output": "6"
+        },
+        {
+          "test": 2,
+          "input": "4 2\n1 2 3\n3 4 7",
+          "output": "-1"
+        },
+        {
+          "test": 3,
+          "input": "1 0",
+          "output": "0"
+        },
+        {
+          "test": 4,
+          "input": "3 5\n1 1 1\n1 2 10\n1 2 4\n2 3 6\n1 3 5",
+          "output": "9"
+        },
+        {
+          "test": 5,
+          "input": "5 6\n1 2 1000000000\n2 3 1000000000\n3 4 1000000000\n4 5 1000000000\n1 5 1500000000\n2 4 2000000000",
+          "output": "4000000000"
+        }
+      ]
+    },
+    {
+      "id": "TTUD-CH05B-01",
+      "chapter": "Ch. 5b",
+      "file": "ch05b-luong-cuc-dai-cap-ghep.md",
+      "title": "Luồng cực đại trên mạng có hướng",
+      "source": "Từ slide gốc (W12 s6–20)",
+      "source_type": "Từ slide gốc",
+      "difficulty": "Khó",
+      "time_limit": "1s",
+      "memory_limit": "256MB",
+      "test_count": 5,
+      "tests": [
+        {
+          "test": 1,
+          "input": "6 7 1 6\n1 4 10\n1 2 8\n4 3 10\n2 3 4\n2 5 6\n3 6 10\n5 6 4",
+          "output": "14"
+        },
+        {
+          "test": 2,
+          "input": "4 2 1 4\n1 2 10\n3 4 10",
+          "output": "0"
+        },
+        {
+          "test": 3,
+          "input": "4 5 1 4\n1 2 5\n1 2 7\n2 3 10\n3 2 3\n2 4 12",
+          "output": "12"
+        },
+        {
+          "test": 4,
+          "input": "6 10 1 6\n1 2 16\n1 3 13\n2 3 10\n3 2 4\n2 4 12\n3 5 14\n4 3 9\n5 4 7\n4 6 20\n5 6 4",
+          "output": "23"
+        },
+        {
+          "test": 5,
+          "input": "4 4 1 4\n1 2 1000000000\n1 3 1000000000\n2 4 1000000000\n3 4 1000000000",
+          "output": "2000000000"
+        }
+      ]
+    },
+    {
+      "id": "TTUD-CH05B-02",
+      "chapter": "Ch. 5b",
+      "file": "ch05b-luong-cuc-dai-cap-ghep.md",
+      "title": "Cặp ghép cực đại trên đồ thị hai phía",
+      "source": "Từ slide gốc (biến thể không trọng số W12)",
+      "source_type": "Từ slide gốc",
+      "difficulty": "Trung bình",
+      "time_limit": "1s",
+      "memory_limit": "256MB",
+      "test_count": 5,
+      "tests": [
+        {
+          "test": 1,
+          "input": "3 3 3\n1 1\n2 2\n3 3",
+          "output": "3"
+        },
+        {
+          "test": 2,
+          "input": "3 4 5\n1 1\n1 1\n2 2\n2 3\n3 4",
+          "output": "3"
+        },
+        {
+          "test": 3,
+          "input": "3 3 0",
+          "output": "0"
+        },
+        {
+          "test": 4,
+          "input": "4 4 7\n1 1\n1 2\n2 1\n3 2\n3 3\n4 3\n4 4",
+          "output": "4"
+        },
+        {
+          "test": 5,
+          "input": "5 4 6\n1 1\n2 1\n3 1\n4 2\n4 3\n5 4",
+          "output": "3"
+        }
+      ]
+    },
+    {
+      "id": "TTUD-CH06-01",
+      "chapter": "Ch. 6",
+      "file": "ch06-hinh-hoc.md",
+      "title": "Bao lồi và diện tích bao lồi",
+      "source": "Từ slide gốc (P.08.13.05)",
+      "source_type": "Từ slide gốc",
+      "difficulty": "Trung bình",
+      "time_limit": "1s",
+      "memory_limit": "256MB",
+      "test_count": 5,
+      "tests": [
+        {
+          "test": 1,
+          "input": "6\n0 0\n4 0\n4 4\n0 4\n2 2\n1 1",
+          "output": "4\n32\n0 0\n4 0\n4 4\n0 4"
+        },
+        {
+          "test": 2,
+          "input": "8\n0 0\n2 0\n4 0\n4 2\n4 4\n2 4\n0 4\n0 2",
+          "output": "4\n32\n0 0\n4 0\n4 4\n0 4"
+        },
+        {
+          "test": 3,
+          "input": "6\n0 0\n0 0\n3 0\n3 0\n0 4\n1 1",
+          "output": "3\n12\n0 0\n3 0\n0 4"
+        },
+        {
+          "test": 4,
+          "input": "4\n-100000000 -100000000\n100000000 -100000000\n100000000 100000000\n-100000000 100000000",
+          "output": "4\n80000000000000000\n-100000000 -100000000\n100000000 -100000000\n100000000 100000000\n-100000000 100000000"
+        },
+        {
+          "test": 5,
+          "input": "7\n0 0\n5 1\n2 5\n-2 4\n-1 1\n1 2\n3 0",
+          "output": "6\n46\n0 0\n3 0\n5 1\n2 5\n-2 4\n-1 1"
+        }
+      ]
+    },
+    {
+      "id": "TTUD-CH06-02",
+      "chapter": "Ch. 6",
+      "file": "ch06-hinh-hoc.md",
+      "title": "Kiểm tra điểm trong đa giác lồi",
+      "source": "Từ slide gốc (P.08.13.06)",
+      "source_type": "Từ slide gốc",
+      "difficulty": "Khó",
+      "time_limit": "1s",
+      "memory_limit": "256MB",
+      "test_count": 5,
+      "tests": [
+        {
+          "test": 1,
+          "input": "4\n0 0\n4 0\n4 4\n0 4\n5\n2 2\n4 2\n0 0\n5 2\n-1 0",
+          "output": "INSIDE\nBOUNDARY\nBOUNDARY\nOUTSIDE\nOUTSIDE"
+        },
+        {
+          "test": 2,
+          "input": "5\n0 0\n4 0\n6 3\n3 6\n-1 3\n5\n3 3\n5 1\n2 4\n6 3\n1 6",
+          "output": "INSIDE\nOUTSIDE\nINSIDE\nBOUNDARY\nOUTSIDE"
+        },
+        {
+          "test": 3,
+          "input": "3\n-100000000 -100000000\n100000000 -100000000\n0 100000000\n4\n0 0\n0 -100000000\n0 100000001\n50000000 0",
+          "output": "INSIDE\nBOUNDARY\nOUTSIDE\nBOUNDARY"
+        },
+        {
+          "test": 4,
+          "input": "3\n0 0\n10 0\n1 2\n5\n2 1\n5 1\n1 1\n11 0\n0 1",
+          "output": "INSIDE\nINSIDE\nINSIDE\nOUTSIDE\nOUTSIDE"
+        },
+        {
+          "test": 5,
+          "input": "4\n0 0\n6 0\n6 6\n0 6\n5\n8 0\n0 8\n-2 0\n3 6\n3 3",
+          "output": "OUTSIDE\nOUTSIDE\nOUTSIDE\nBOUNDARY\nINSIDE"
+        }
+      ]
+    },
+    {
+      "id": "TTUD-CH07-01",
+      "chapter": "Ch. 7",
+      "file": "ch07-xu-ly-xau.md",
+      "title": "Tìm tất cả vị trí xuất hiện của xâu mẫu",
+      "source": "Từ slide gốc (W14)",
+      "source_type": "Từ slide gốc",
+      "difficulty": "Trung bình",
+      "time_limit": "1s",
+      "memory_limit": "256MB",
+      "test_count": 5,
+      "tests": [
+        {
+          "test": 1,
+          "input": "ababcababa\naba",
+          "output": "1 6 8"
+        },
+        {
+          "test": 2,
+          "input": "aaaaa\naa",
+          "output": "1 2 3 4"
+        },
+        {
+          "test": 3,
+          "input": "abcdefgh\nxyz",
+          "output": "-1"
+        },
+        {
+          "test": 4,
+          "input": "ababababcaab\nabababca",
+          "output": "3"
+        },
+        {
+          "test": 5,
+          "input": "ttud\nttud",
+          "output": "1"
+        }
+      ]
+    },
+    {
+      "id": "TTUD-CH07-02",
+      "chapter": "Ch. 7",
+      "file": "ch07-xu-ly-xau.md",
+      "title": "Đếm số từ có cùng tiền tố",
+      "source": "Bổ sung luyện tập",
+      "source_type": "Bổ sung luyện tập",
+      "difficulty": "Trung bình",
+      "time_limit": "1s",
+      "memory_limit": "256MB",
+      "test_count": 5,
+      "tests": [
+        {
+          "test": 1,
+          "input": "5\napple\napp\napricot\nbanana\nband\n4\nap\napp\nban\ncat",
+          "output": "3\n2\n2\n0"
+        },
+        {
+          "test": 2,
+          "input": "5\ncode\ncode\ncoder\ncoding\ncode\n3\ncode\ncod\ncodex",
+          "output": "4\n5\n0"
+        },
+        {
+          "test": 3,
+          "input": "3\nalpha\nbeta\ngamma\n3\ndelta\nalphab\na",
+          "output": "0\n0\n1"
+        },
+        {
+          "test": 4,
+          "input": "4\na\naa\naaa\naaaa\n4\na\naa\naaaa\naaaaa",
+          "output": "4\n3\n1\n0"
+        },
+        {
+          "test": 5,
+          "input": "6\ntree\ntrie\ntrim\ntrip\ntrack\ntrain\n4\ntr\ntri\ntra\ntree",
+          "output": "6\n3\n2\n1"
+        }
+      ]
+    },
+    {
+      "id": "TTUD-CH07-03",
+      "chapter": "Ch. 7",
+      "file": "ch07-xu-ly-xau.md",
+      "title": "Độ dài chu kỳ nhỏ nhất của xâu",
+      "source": "Bổ sung luyện tập",
+      "source_type": "Bổ sung luyện tập",
+      "difficulty": "Trung bình",
+      "time_limit": "1s",
+      "memory_limit": "256MB",
+      "test_count": 5,
+      "tests": [
+        {
+          "test": 1,
+          "input": "ababab",
+          "output": "2"
+        },
+        {
+          "test": 2,
+          "input": "abcab",
+          "output": "3"
+        },
+        {
+          "test": 3,
+          "input": "zzzzz",
+          "output": "1"
+        },
+        {
+          "test": 4,
+          "input": "abcdef",
+          "output": "6"
+        },
+        {
+          "test": 5,
+          "input": "aabaa",
+          "output": "3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+ "doc": "is-quiz-07",
+ "source": "information-security/exercises/Quiz 7 - Mã xác thực thông điệp (MAC) _ Quiz 7 - Mã xác thực thông điệp (MAC) _ Chương trình học của IT4015 _ MOOC daotao.ai.pdf",
+ "questions": [
+  {
+   "id": "is-quiz-07:01",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Mã xác thực thông điệp (MAC)",
+   "type": "multiple",
+   "stem": "Một hệ thống bán hàng cung cấp tính năng cho phép người dùng tính giá trị MAC cho đơn hàng với khóa bí mật chỉ do người dùng biết. Người sử dụng lưu lại giá trị MAC và khóa này. Sử dụng mã MAC trong trường hợp này có tác dụng gì với người dùng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Khẳng định đơn hàng do chính người dùng tạo ra"
+    },
+    {
+     "key": "B",
+     "text": "Khẳng định đơn hàng không bị người khác sửa đổi"
+    },
+    {
+     "key": "C",
+     "text": "Nội dung đơn hàng là bí mật"
+    },
+    {
+     "key": "D",
+     "text": "Khi dữ liệu trên máy chủ bị mất, người dùng có thể cung cấp lại nội dung đơn hàng"
+    }
+   ],
+   "answer": [
+    "A",
+    "B"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-07",
+     "pages": [
+      1
+     ],
+     "no": 1,
+     "platform_id": "#1e4232"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-07:02",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Mã xác thực thông điệp (MAC)",
+   "type": "single",
+   "stem": "Trong các hệ thống truyền tin, tại sao sử dụng hàm MAC không mang lại khả năng chống từ chối?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Các bên cùng biết khóa để tạo giá trị MAC"
+    },
+    {
+     "key": "B",
+     "text": "Có thể tìm ra các bản tin có cùng giá trị MAC"
+    },
+    {
+     "key": "C",
+     "text": "Không thể xác định được nội dung bản tin gốc từ giá trị MAC"
+    },
+    {
+     "key": "D",
+     "text": "Tất cả các lý do trên"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-07",
+     "pages": [
+      1
+     ],
+     "no": 2,
+     "platform_id": "#f4a661"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-07:03",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Mã xác thực thông điệp (MAC)",
+   "type": "single",
+   "stem": "Tại sao hàm MAC phải được thiết kế để rất khó tìm ra hai bản tin có mã MAC giống nhau?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Kẻ tấn công không thể thay thế nội dung được bản tin gốc"
+    },
+    {
+     "key": "B",
+     "text": "Kẻ tấn công không thể xác định được nội dung bản tin gốc"
+    },
+    {
+     "key": "C",
+     "text": "Để kích thước đầu ra là không đổi với mọi bản tin"
+    },
+    {
+     "key": "D",
+     "text": "Giảm chi phí tính toán"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-07",
+     "pages": [
+      1
+     ],
+     "no": 3,
+     "platform_id": "#74d9c7"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-07:04",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Mã xác thực thông điệp (MAC)",
+   "type": "single",
+   "stem": "Ký hiệu E là hàm mã hóa, D là hàm giải mã, S là hàm tính giá trị MAC, V là hàm kiểm tra MAC. Nếu nhận được bản tin có cấu trúc E(k1, m) || t, trong đó t = S(k2, E(k1, m)) thì xử lý bản tin này như thế nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Giải mã D(k1, E(m)), sau đó kiểm tra V(k2, m, t)"
+    },
+    {
+     "key": "B",
+     "text": "Kiểm tra V(k2, E(k1, m), t), sau đó giải mã D(k1, E(m)) nếu V = true"
+    },
+    {
+     "key": "C",
+     "text": "Giải mã D(k1, E(m) || t), sau đó kiểm tra V(k2, m, t)"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-07",
+     "pages": [
+      1,
+      2
+     ],
+     "no": 4,
+     "platform_id": "#06262e"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-07:05",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Mã xác thực thông điệp (MAC)",
+   "type": "single",
+   "stem": "Giả sử E là hàm mã hóa ở chế độ CBC, S là hàm tính giá trị MAC. Sơ đồ mật mã nào sau đây luôn chống lại được tấn công CCA?",
+   "options": [
+    {
+     "key": "A",
+     "text": "E(k1, m || S(k2, m))"
+    },
+    {
+     "key": "B",
+     "text": "E(k1, m) || S(k2, m)"
+    },
+    {
+     "key": "C",
+     "text": "E(k1, m) || S(k1, E(k1, m))"
+    },
+    {
+     "key": "D",
+     "text": "E(k1, m) || S(k2, E(k1, m))"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-07",
+     "pages": [
+      2
+     ],
+     "no": 5,
+     "platform_id": "#511358"
+    }
+   ]
+  },
+  {
+   "id": "is-quiz-07:06",
+   "subject": "information-security",
+   "chapter": 3,
+   "topic": "Mã xác thực thông điệp (MAC)",
+   "type": "multiple",
+   "stem": "Giả sử bản tin m có kích thước là 2 khối, m1 và m2. Alice mã hóa bản tin m ở chế độ ECB thành bản tin c có 2 khối, c1 và c2. Sau đó Alice tạo mã xác thực t = F(k, c) và gửi c || t cho Bob. Hàm F() nào sau đây cho phép Bob phát hiện bản tin nhận được đã bị sửa đổi bởi kẻ tấn công? Trong đó hàm S là hàm MAC an toàn.",
+   "options": [
+    {
+     "key": "A",
+     "text": "F(k, c) = S(k, c1) || S(k, c2)"
+    },
+    {
+     "key": "B",
+     "text": "F(k, c) = S(k, c1 || c2)"
+    },
+    {
+     "key": "C",
+     "text": "F(k, c) = S(k, c2 || c1)"
+    },
+    {
+     "key": "D",
+     "text": "F(k, c) = S(k, S(k, c1))"
+    },
+    {
+     "key": "E",
+     "text": "F(k, c) = S(k, c1 XOR c2)"
+    }
+   ],
+   "answer": [
+    "B",
+    "C"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "is-quiz-07",
+     "pages": [
+      2
+     ],
+     "no": 6,
+     "platform_id": "#0b0e49"
+    }
+   ]
+  }
+ ]
+}

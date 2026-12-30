@@ -1,0 +1,396 @@
+{
+ "doc": "cn-quiz-08",
+ "source": "computer-networks/exercises/quizzz hằng tuần/Quiz _ Quiz 8_ Giao thức IPv4 (3) _ Chương trình học của IT3080 _ MOOC daotao.ai.pdf",
+ "questions": [
+  {
+   "id": "cn-quiz-08:01",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "IPv4 (3)",
+   "type": "single",
+   "stem": "Ý nghĩa của trường TTL(Time-to-live) trong tiêu đề gói tin IPv4 là gì?\\",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thời điểm gói tin được gửi đi"
+    },
+    {
+     "key": "B",
+     "text": "Số chặng tối đa mà gói tin có thể được chuyển tiếp qua"
+    },
+    {
+     "key": "C",
+     "text": "Số chặng mà gói tin đã đi qua"
+    },
+    {
+     "key": "D",
+     "text": "Gốc thời gian để đồng bộ giữa hai bên"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-08",
+     "pages": [
+      1
+     ],
+     "no": 1,
+     "platform_id": "#863588"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-08:02",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "IPv4 (3)",
+   "type": "single",
+   "stem": "Một gói tin IP có kích thước phần dữ liệu (payload) là 1200 byte bị phân thành 3 mảnh có giá trị Fragment Offset lần lượt là 0, 69, 138. Phần dữ liệu trong các mảnh này có kích thước lần lượt là bao nhiêu byte?",
+   "options": [
+    {
+     "key": "A",
+     "text": "552, 552, 96"
+    },
+    {
+     "key": "B",
+     "text": "50, 50, 50"
+    },
+    {
+     "key": "C",
+     "text": "400, 400, 400"
+    },
+    {
+     "key": "D",
+     "text": "96, 552, 552"
+    },
+    {
+     "key": "E",
+     "text": "0, 69, 138"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-08",
+     "pages": [
+      1
+     ],
+     "no": 2,
+     "platform_id": "#cfb9ad"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-08:03",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "IPv4 (3)",
+   "type": "multiple",
+   "stem": "Giao thức IP thực hiện những quá trình nào sau đây tại phía nhận?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Phát gói tin báo nhận thành công"
+    },
+    {
+     "key": "B",
+     "text": "Kiểm tra checksum để phát hiện lỗi"
+    },
+    {
+     "key": "C",
+     "text": "Hợp mảnh các gói tin nếu cần"
+    },
+    {
+     "key": "D",
+     "text": "Thêm thông tin phần tiêu đề trước khi chuyển cho giao thức tầng trên"
+    }
+   ],
+   "answer": [
+    "B",
+    "C"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-08",
+     "pages": [
+      1
+     ],
+     "no": 3,
+     "platform_id": "#90f24e"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-08:04",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "IPv4 (3)",
+   "type": "single",
+   "stem": "Nếu không tìm được cổng để chuyển tiếp gói tin IP đi, router xử lý như thế nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Gửi lại gói tin cho nút nguồn"
+    },
+    {
+     "key": "B",
+     "text": "Gửi gói tin ra tất cả các cổng"
+    },
+    {
+     "key": "C",
+     "text": "Hủy gói tin và báo lỗi cho nút nguồn"
+    },
+    {
+     "key": "D",
+     "text": "Thực hiện quá trình định tuyến để tìm đường đi cho gói tin này"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-08",
+     "pages": [
+      2
+     ],
+     "no": 4,
+     "platform_id": "#5eb83c"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-08:05",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "IPv4 (3)",
+   "type": "single",
+   "stem": "Bộ định tuyến KHÔNG thực hiện bước xử lý nào sau đây khi chuyển tiếp một gói tin IPv4?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Kiểm tra lỗi bit cho phần tiêu đề"
+    },
+    {
+     "key": "B",
+     "text": "Bổ sung địa chỉ đích vào bảng chuyển tiếp nếu chưa biết"
+    },
+    {
+     "key": "C",
+     "text": "Tìm kiếm lối ra dựa trên địa chỉ đích"
+    },
+    {
+     "key": "D",
+     "text": "Phân mảnh gói tin nếu kích thước lớn hơn giá trị MTU của đường truyền"
+    },
+    {
+     "key": "E",
+     "text": "Kiểm tra giá trị TTL của gói tin"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-08",
+     "pages": [
+      2
+     ],
+     "no": 5,
+     "platform_id": "#4f8642"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-08:06",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "IPv4 (3)",
+   "type": "multiple",
+   "stem": "Trong hoạt động chuyển tiếp gói tin IPv4 trên router, lý do nào sau đây khiến gói tin bị loại bỏ?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Gói tin bị phân mảnh"
+    },
+    {
+     "key": "B",
+     "text": "Phát hiện lỗi thông qua trường checksum"
+    },
+    {
+     "key": "C",
+     "text": "Giá trị TTL = 0"
+    },
+    {
+     "key": "D",
+     "text": "Không tìm thấy cổng ra trên bảng chuyển tiếp"
+    },
+    {
+     "key": "E",
+     "text": "Hàng đợi trên router bị đầy"
+    }
+   ],
+   "answer": [
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-08",
+     "pages": [
+      2
+     ],
+     "no": 6,
+     "platform_id": "#108ec3"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-08:07",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "IPv4 (3)",
+   "type": "single",
+   "stem": "Gói tin IP có địa chỉ đích 67.125.90.13 sẽ được router chuyển tiếp tới mạng nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "67.125.96.0 /19"
+    },
+    {
+     "key": "B",
+     "text": "67.125.64.0 /19"
+    },
+    {
+     "key": "C",
+     "text": "67.125.128.0 /17"
+    },
+    {
+     "key": "D",
+     "text": "67.125.0.0 /17"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-08",
+     "pages": [
+      2,
+      3
+     ],
+     "no": 7,
+     "platform_id": "#859865"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-08:08",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "IPv4 (3)",
+   "type": "single",
+   "stem": "Chế độ NAT nào nên được sử dụng để chuyển đổi địa chỉ IP cho một máy chủ nằm trong mạng nội bộ cung cấp dịch vụ tới mạng công cộng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "PAT"
+    },
+    {
+     "key": "B",
+     "text": "Static NAT"
+    },
+    {
+     "key": "C",
+     "text": "Dynamic NAT"
+    },
+    {
+     "key": "D",
+     "text": "Tất cả các chế độ đều phù hợp"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-08",
+     "pages": [
+      3
+     ],
+     "no": 8,
+     "platform_id": "#19a9fd"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-08:09",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "IPv4 (3)",
+   "type": "single",
+   "stem": "Bảng chuyển đổi địa chỉ NAT trên một bộ định tuyến như sau. Bộ định tuyến nhận được một gói tin IP có địa chỉ nguồn là 192.168.1.10 và địa chỉ đích là 8.8.8.8. Địa chỉ trên gói tin này thay đổi như thế nào?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Địa chỉ nguồn được thay thế bằng 192.168.2.20"
+    },
+    {
+     "key": "B",
+     "text": "Địa chỉ nguồn được thay thế bằng 112.24.11.203"
+    },
+    {
+     "key": "C",
+     "text": "Địa chỉ đích được thay thế bằng 192.168.2.20"
+    },
+    {
+     "key": "D",
+     "text": "Địa chỉ đích được thay thế bằng 112.24.11.203"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-08",
+     "pages": [
+      3
+     ],
+     "no": 9,
+     "platform_id": "#7b1d24"
+    }
+   ],
+   "images": [
+    "assets/questions/cn-quiz-08_09.webp"
+   ],
+   "source_feedback": "T ảlời đú (1/1 điể )"
+  }
+ ]
+}

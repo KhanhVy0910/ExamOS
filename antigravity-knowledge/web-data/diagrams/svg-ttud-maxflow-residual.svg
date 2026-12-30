@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450" width="900" height="450" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arr-flow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-aug" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-res" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <rect width="900" height="450" fill="#f8fafc" rx="12"/>
+  <rect x="0" y="0" width="900" height="58" fill="#0f172a" rx="12"/>
+  <rect x="0" y="38" width="900" height="20" fill="#0f172a"/>
+  <text x="450" y="28" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="700">Luồng cực đại (Max-Flow) &amp; Đồ thị phần dư (Residual Graph)</text>
+  <text x="450" y="48" text-anchor="middle" fill="#cbd5e1" font-size="12">Định lý Max-Flow = Min-Cut  |  Ford-Fulkerson / Edmonds-Karp: O(V·E²)</text>
+
+  <!-- Left Panel: Flow Network -->
+  <rect x="24" y="76" width="414" height="296" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="231" y="102" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">Mạng luồng G (flow / capacity)</text>
+
+  <!-- Min-Cut line -->
+  <line x1="258" y1="118" x2="220" y2="356" stroke="#f59e0b" stroke-width="2.5" stroke-dasharray="8,5"/>
+  <text x="278" y="130" fill="#b45309" font-size="11" font-weight="700">Min-Cut (S, T)</text>
+
+  <!-- Edges in G -->
+  <line x1="94" y1="218" x2="178" y2="156" stroke="#1e293b" stroke-width="2" marker-end="url(#arr-flow)"/>
+  <text x="122" y="176" fill="#0f172a" font-size="11" font-weight="600">5/10</text>
+
+  <line x1="94" y1="242" x2="178" y2="306" stroke="#1e293b" stroke-width="2" marker-end="url(#arr-flow)"/>
+  <text x="122" y="294" fill="#0f172a" font-size="11" font-weight="600">3/8</text>
+
+  <line x1="196" y1="172" x2="196" y2="288" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arr-flow)"/>
+  <text x="204" y="234" fill="#0f172a" font-size="11" font-weight="600">2/4</text>
+
+  <line x1="216" y1="154" x2="342" y2="218" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arr-aug)"/>
+  <text x="284" y="176" fill="#b91c1c" font-size="11" font-weight="700">3/5</text>
+
+  <line x1="216" y1="308" x2="342" y2="244" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arr-aug)"/>
+  <text x="284" y="294" fill="#b91c1c" font-size="11" font-weight="700">5/7</text>
+
+  <!-- Nodes in G -->
+  <circle cx="76" cy="230" r="22" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.4"/>
+  <text x="76" y="235" text-anchor="middle" fill="#1e3a8a" font-size="14" font-weight="700">s</text>
+
+  <circle cx="196" cy="146" r="20" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text x="196" y="151" text-anchor="middle" fill="#78350f" font-size="13" font-weight="700">u</text>
+
+  <circle cx="196" cy="316" r="20" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text x="196" y="321" text-anchor="middle" fill="#78350f" font-size="13" font-weight="700">v</text>
+
+  <circle cx="362" cy="230" r="22" fill="#d1fae5" stroke="#047857" stroke-width="2.4"/>
+  <text x="362" y="235" text-anchor="middle" fill="#064e3b" font-size="14" font-weight="700">t</text>
+
+  <text x="231" y="352" text-anchor="middle" fill="#475569" font-size="11">Đang có luồng |f| = 8  (có thể tăng thêm Δ = 2 qua s→u→t hoặc s→v→t)</text>
+
+  <!-- Right Panel: Residual Edge Rule -->
+  <rect x="462" y="76" width="414" height="296" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="669" y="102" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">Cạnh phần dư (Residual Edge) cho (u, v)</text>
+
+  <!-- Original edge diagram -->
+  <circle cx="534" cy="166" r="20" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+  <text x="534" y="171" text-anchor="middle" fill="#0f172a" font-size="13" font-weight="700">u</text>
+  <circle cx="804" cy="166" r="20" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+  <text x="804" y="171" text-anchor="middle" fill="#0f172a" font-size="13" font-weight="700">v</text>
+  <line x1="556" y1="166" x2="782" y2="166" stroke="#1e293b" stroke-width="2.2" marker-end="url(#arr-flow)"/>
+  <text x="669" y="156" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">G:  f(u,v) / c(u,v)</text>
+
+  <!-- Residual forward & backward -->
+  <circle cx="534" cy="264" r="20" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="534" y="269" text-anchor="middle" fill="#1e3a8a" font-size="13" font-weight="700">u</text>
+  <circle cx="804" cy="264" r="20" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="804" y="269" text-anchor="middle" fill="#1e3a8a" font-size="13" font-weight="700">v</text>
+
+  <path d="M554,252 Q669,214 784,252" fill="none" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arr-res)"/>
+  <text x="669" y="226" text-anchor="middle" fill="#1d4ed8" font-size="11.5" font-weight="700">Xuôi: c_f(u,v) = c(u,v) - f(u,v)</text>
+
+  <path d="M784,276 Q669,314 554,276" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="6,4" marker-end="url(#arr-aug)"/>
+  <text x="669" y="312" text-anchor="middle" fill="#b91c1c" font-size="11.5" font-weight="700">Ngược: c_f(v,u) = f(u,v)  (cho phép "hủy" luồng)</text>
+
+  <text x="669" y="352" text-anchor="middle" fill="#475569" font-size="11">Mỗi bước đẩy thêm Δ = min c_f trên đường tăng luồng s ⇝ t</text>
+
+  <!-- Summary Bar -->
+  <rect x="24" y="388" width="852" height="44" rx="8" fill="#e2e8f0"/>
+  <text x="450" y="408" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">Cập nhật khi tăng Δ trên (u,v):  f(u,v) += Δ   ;   c_f(u,v) -= Δ   ;   c_f(v,u) += Δ</text>
+  <text x="450" y="424" text-anchor="middle" fill="#334155" font-size="11">Dừng khi không còn đường đi từ s đến t trên G_f → S là tập đỉnh đi tới được từ s, T = V \ S.</text>
+</svg>

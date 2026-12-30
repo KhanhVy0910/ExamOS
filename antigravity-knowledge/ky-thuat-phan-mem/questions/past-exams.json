@@ -1,0 +1,3222 @@
+{
+  "schema_version": "1.0.0",
+  "subject": "ktpm",
+  "collection": "past-exams",
+  "summary": {
+    "total_entries": 83,
+    "exams_covered": [
+      "20191 cuối kỳ (7p)",
+      "20211 cuối kỳ (25p)",
+      "20221 cuối kỳ kíp 3.1 (19p)",
+      "20221 thi thử (22p)",
+      "20231 giữa kỳ (7p)",
+      "20231/20232 tự luận cuối kỳ + lời giải DOCX (2p + 3 hình)"
+    ],
+    "entries_with_images": 53
+  },
+  "questions": [
+    {
+      "id": "q-ktpm-exam20191-p01",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20191",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20191 — Trang 1",
+      "question_text": "Điền đầy đủ thông tin vào chỗ trống trong đề thi. Không sử dụng máy tính, điện thoại di động, thiết bị điện tử. Cán bộ coi thi không giải thích gì thêm. Nộp bài kèm theo đề. Phần 1 .(4 điểm ) Trắc nghiệm: sinh viên làm bài vào đề thi . Tô đen (●) vào phương án bạn lựa chọn cho mỗi câu hỏi trong bảng sau. (Chú ý: chỉ tính điểm các câu trả lời được đánh dấu trong bảng) 1. Lựa chọn nào sau đây là giải thích phù hợp nhất với mô hình thác nước “WaterFall Model”? a. Ứng dụng được chia ra thành các đơn vị nhỏ. Sau đó từng đơn vị trong chúng được thiết kế và lập trình tuần tự cái nọ tiếp cái kia. b. Việc phát triển hệ thống sẽ được làm theo thứ tự các pha trong tiến trình phần mềm, không quay trở lại công việc ở pha trước của tiến trình. c. Một sản phẩm thực nghiệm được sinh ra, và việc kiểm tra các đặc tả yêu cầu và ước lượng được thực hiện trong giai đoạn sớm. d. Thời gian phát triển được rút ngắn bởi sự tham gia của người dùng, bằng việc phát triển với ít kĩ sư hơn và bằng việc dùng có hiệu quả các công cụ phát triển. 2. Trong các giai đoạn phát triển phần mềm, thứ tự kiểm thử nào sau đây phù hợp nhất? a. Kiểm thử hệ thống Kiểm thử tích hợp Kiểm thử đơn vị b. Kiểm thử hệ thống Kiểm thử đơn vị Kiểm thử tích hợp c. Kiểm thử đơn vị Kiểm thử tích hợp Kiểm thử hệ thống d. Kiểm thử đơn vị Kiểm thử hệ thống Kiểm thử tích hợp 3. Trong quá trình phát triển phần mềm, giai đoạn thiết kế phần mềm có nghĩa là? a. Xây dựng giải pháp cho vấn đề. b. Nhận biết vấn đề, bài toán thực tế, các yêu cầu mà người dùng đặt ra. c. Xây dựng một hệ thống thực thi được dựa vào thiết kế. d. Thẩm định lại tính đúng đắn của giải pháp theo yêu cầu ban đầu đã đặt ra. 4. Mô tả nào phù hợp nhất với mô hình Agile? a. Công việc được thực hiện theo trình tự: lập kế hoạch cơ bản, thiết kế ngoài, thiết kế trong, thiết kế chương trình, lâp trình, kiểm thử. b. Tập trung vào xây dựng các tài liệu trong tiến trình phát triển. c. Nhấn mạnh đặc điểm toán học của yêu cầu. d. Dễ dàng thích nghi với các thay đổi xảy ra. 5. Lý do khiến nhóm phát triển phần mềm nên tạo nguyên mẫu (prototype)? a. Tạo nguyên mẫu làm sơ sở cho việc viết đặc tả cho sản phẩm. b. Tạo nguyên mẫu dùng làm bản kiểm thử cho phần mềm sau này. c. Tạo nguyên mẫu giúp hạ thấp chi phí sửa lỗi. d. Tấ t cả các phương án đều đúng. 6. Trong các tính chất sau, tính chất nào là đặc trưng của thiết kế hướng đối tượng? a. Các đối tượng liên lạc với nhau thông qua các biến dùng chung. b. Các đối tượng liên lạc với nhau thông qua trao đổi thông báo. c. Các đối tượng độc lập với nhau và không liên lạc. d. Các đối tượng chia sẻ với nhau thông qua trạng thái hệ thống tập trung. (Đề 1) - Trang 1 BỘ MÔN CÔNG NGHỆ PHẦN MỀM ĐỀ THI HỌC KỲ 1 NĂM HỌC 2019-2020 Thời gian: 90 phút Ngày thi: 13/01/2020 Mã học phần: IT3180 Tên học phần: Nhập môn công nghệ phần mềm Đề 1 Họ và tên sinh viên:………………………………………………………………………. Mã số sinh viên:…………………… …………………… Mã lớp: …………………… 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 A ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ B ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ C ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ D ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪ ⚪",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [],
+      "tags": [
+        "past-exam",
+        "20191",
+        "cuoi-ky",
+        "page-bundle"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20191",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20191.pdf",
+        "pages": [
+          1
+        ],
+        "extraction_method": "direct_text",
+        "confidence": "high",
+        "notes": "Đề thi cuối kỳ 20191 gốc (không kèm đáp án chính thức)."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20191-p02",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20191",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20191 — Trang 2",
+      "question_text": "7. Các dự án phần mềm có đặc trưng nào cơ bản nhất? a. Người quản lý không cần chuyên môn. b. Các thành viên trong đội dự án phải có cùng ý tưởng. c. Rất khó tiêu tiền nên thường không giải ngân được. d. Phức tạp và sản phẩm ít hữu hình. 8. Phát biểu nào là phù hợp nhất cho usecases? a. Mô tả sự biến đổi trạng thái của hệ thống. b. Nguyên mẫu được phát triển để xác định yêu cầu tốt hơn. c. Tậ p hợp các kịch bản mô tả việc sử dụng hệ thống dưới góc nhìn của tác nhân. d. Mô tả về môi trường kĩ thuật của hệ thống. 9. Phát biểu nào phù hợp với mô hình phát triển phần mềm xoắn ốc? a. Kết thúc với việc xuất xưởng sản phẩm phần mềm b. Nhiều hỗn độn hơn với mô hình gia tăng c. Bao gồm việc đánh giá những rủi ro phần mềm trong mỗi vòng lặp d. Chỉ phù hợp cho thiết kế phần cứng máy tính 10. Thành phần của một kế hoạch quản lý cấu hình cho phép thiết lập phạm vi và hướng dẫn cho phiên bản hiện tại của phần mềm? a. Phạm vi (Scope of Software) b. Tài liệu tham chiếu (References) c. Thành phần cấu hình (Configuration Item) d. Cấ u hình cơ bản (Baseline) 11. Phát biểu nào dưới đây mô tả phù hợp nhất cho nguyên lý mở-đóng (OCP) trong các nguyên lý thiết kế cơ bản ? a. Các lớp con nên được thiết kế để thay thế được các lớp cha. b. Các lớp không được tái sử dụng cùng nhau thì không nên nhóm lại với nhau. c. Nhiều giao diện con cụ thể thì tốt hơn một giao diện lớn tổng quát. d. Một mô-đun (thành phần) nên được thiết kế thuận tiện cho việc mở rộng nhưng nên đóng cho việc hiệu chỉnh. 12. Điều gì kết hợp các thủ tục và công cụ để quản lý các phiên bản khác nhau của các đối tượng cấu hình được tạo ra trong quy trình phát triển phần mềm? a. Quản lý thay đổi (Change Control) b. Quản lý phiên bản (Version Control) c. SCIs d. Không có đáp án nào đúng 13. Đáp án nào trong các đáp án sau không phải là một nhiệm cụ của quản lý cấu hình phần mềm? a. Xác định các thành phần cấu hình b. Quản lý rủi ro c. Quản lý phiên bản bàn giao d. Quản lý nhánh phát triển 14. Việc kết hợp các mã nguồn chương trình, thư viện và dữ liệu, biên dịch sau đó liên kết để tạo ra một hệ thống thực thi được là: a. Xây dựng hệ thống b. Quản lý phiên bản bàn giao c. Quản lý thay đổi d. Quản lý cấu hình 15. Điều gì trong các điều sau là phát biểu không đúng về thiết kế cấu trúc? a. Thiết kế cấu trúc tập trung vào việc phân rã các thủ tục b. Ưu điểm là biểu diễn được luồng dữ liệu c. Thiết kế cấu trúc tuân theo biểu đồ cấu trúc d. Không có đáp án nào sai 16. Đâu là giải pháp cho thiết kế cấu trúc? a. Mô hình đặc tả theo sơ đồ luồng dữ liệu b. Các thủ tục được thể hiện dưới dạng các bubbles c. Mô hình đặc tả là biểu đồ cấu trúc hiển thị phân cấp gọi và phân luồng dữ liệu đến và đi của các thủ tục d. Nhấn mạnh vào phân rã các thủ tục 17. Đáp án nào sau đây không đại diện cho thiết kế hướng đối tượng? a. Các thủ tục trong thiết kế cấu trúc được phân rã dưới dạng các lớp và đối tượng b. Chương trình được xem như là một tập hợp các đối tượng c. Biểu diễn bằng các biểu đồ lớp cho biết một chương trình tạo ra từ những lớp nào và quan hệ giữa chúng d. Phương pháp hướng đối tượng kết hợp cả phương pháp hướng cấu trúc 18. Thiết kế phần mềm là: a. Một hoạt động phải chịu các ràng buộc b. Chỉ định bản chất và thành phần của sản phẩm phần mềm c. Đáp ứng nhu cầu và mong đợi của khách hàng d. Tất cả những đáp án trên 19. Đâu là các loại yêu cầu phần mềm? a. Tính sẵn có b. Độ tin cậy c. Tính khả dụng d. Tất cả các đáp án trên 20. Các yêu cầu phần mềm nhìn từ quan điểm của người phát triển? a. Tính khả chuyển b. Khả năng bảo trì c. Tính sẵn có d. Cả tính khả chuyển và khả năng bảo trì Phần 2. (6 điểm ) Tự luận. Đọc mô tả Casestudy dưới đây và trả lời các câu hỏi kèm theo: (Đề 1) - Trang 2",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [],
+      "tags": [
+        "past-exam",
+        "20191",
+        "cuoi-ky",
+        "page-bundle"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20191",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20191.pdf",
+        "pages": [
+          2
+        ],
+        "extraction_method": "direct_text",
+        "confidence": "high",
+        "notes": "Đề thi cuối kỳ 20191 gốc (không kèm đáp án chính thức)."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20191-p03",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20191",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20191 — Trang 3",
+      "question_text": "Cửa hàng BKStore cần xây dựng một hệthống bán hàng trên nền tảng Web. Hệthống cho phép khách hàng có thểtruy cập xem thông tin các sản phẩm được bày bán và đặt mua hàng trực tuyến vào mọi thời điểm trong ngày 24/7. Với mục tiêu tạo sựtiện lợi cho khách hàng, hệthống cho phép mọi khách hàng đều có thểxem thông tin sản phẩm. Chỉkhi thanh toán đơn hàng thì mới yêu cầu đăng nhập tài khoản hoặc đăng ký thành viên. Giao diện Web cần được thiết kếđểtương thích tốt với các kích thước màn hình hiển thịkhác nhau bao gồm cảmàn hình điện thoại di động. Các sản phẩm bày bán được sắp xếp theo danh mục và được trình bày bằng hình ảnh kèm theo mô tảchi tiết. Khách hàng đặt mua sản phẩm bằng cách chọn các sản phẩm mong muốn vào giỏhàng. Khách hàng có thểtìm kiếm sản phẩm theo nhiều tiêu chí khác nhau như: tên sản phẩm, chủng loại, giá thành. Đểphục vụcho các khách hàng là người nước ngoài hệthống cần cung cấp chức năng chuyển đổi ngôn ngữ hiển thị với hai ngôn ngữ là tiếng Việt và tiếng Anh. Sau khi chọn xong giỏhàng, khách hàng sẽthực hiện các bước thanh toán. Khách hàng được yêu cầu cung cấp các thông tin các nhân như: họtên, sốđiện thoại liên hệ, địa chỉ, email đểdùng cho việc giao hàng. Khách hàng có thểlựa chọn phương thức thanh toán: thanh toán khi giao hàng hoặc thanh toán trực tuyến. Nếu chọn thanh toán trực tuyến, khách hàng cần cung cấp các thông tin: ngân hàng, sốtài khoản/số thẻ, họtên chủtài khoản. Hệthống sẽkết nối với hệthống thanh toán của ngân hàng đểkiểm tra thông tin tài khoản và thực hiện thanh toán. Tất cảnhững thông tin do khách hàng cung cấp đều được hệthống mã hoá trước khi lưu trữhoặc truyền tải nhằm đảm bảo tính bảo mật. Trong trường hợp khách hàng có cung cấp địa chỉemail, hệthống sẽgửi thông tin đơn đặt hàng cùng với ngày dựkiến giao hàng cho khách hàng. Hệthống cũng cung cấp chức năng tích luỹđiểm thưởng cho khách hàng (dựa trên giá trịđơn hàng đặt mua) phục vụ cho các chương trình khuyến mãi hoặc đổi quà. Bộphận giao hàng sẽtruy cập vào hệthống đểxác nhận các đơn đặt hàng của khách hàng. Mỗi đơn hàng sau khi xác nhận sẽđược xem xét xửlý trong khoảng thời gian từ1 đến 3 ngày. Hệthống hỗtrợkết xuất danh sách đơn hàng theo nhiều tiêu chí khác nhau: ngày đặt hàng, khu vực giao hàng, loại mặt hàng, trạng thái. Dựa vào danh sách kết xuất, bộphận giao hàng sẽphân chia lực lượng giao hàng sao cho hiệu quảnhất. Những đơn đặt hàng đã được giao nhận xong sẽđược bộphận giao hàng cập nhật lại tình trạng là hoàn tất. Vào cuối mỗi ngày, sau khi tiến hành kiểm kê các sản phẩm tồn kho, bộphận bán hàng chịu trách nhiệm cập nhật lại danh sách các sản phẩm được bày bán. Công việc bao gồm: cập nhật lại sốlượng sản phẩm tồn, thêm vào thông tin các sản phẩm mới nhập, ẩn đi các sản phẩm hết hàng. Ngoài ra bộphận bán hàng cũng tiến hành thống kê doanh thu của từng loại sản phẩm vào cuối mỗi tháng. Các nhân viên sau khi xác thực tài khoản thành công mới được phép truy cập vào hệthống đểthực hiện công việc nghiệp vụcủa mình. Thông tin tài khoản và các cấu hình của website được quản lý bởi bộ phận quản trị hệ thống. a) (2 điểm) Yêu cầu của quản lý của hàng cần phải nhanh chóng quảng bá thông tin các sản phẩm đang bày bán. Nhóm phát triển đưa ra đềxuất một phiên bản tạm của hệthống được xây dựng và cài đặt trên một máy chủthửnghiệm. Việc phát triển tiếp theo của hệthống sẽthông qua các kinh nghiệm thu được từquá trình hoạt động của phiên bản tạm và phản hồi của khách hàng và các bộphận. Em hãy phân tích ưu nhược điểm của chiến lược phát triển nói trên trong việc xây dựng hệ thống phần mềm này? b) (2 điểm) Các quy tắc cơ bản trong thiết kếgiao diện người dùng? Hãy thiết kếchi tiết giao diện màn hình hỗ trợ bộ phận giao hàng kết xuất danh sách đơn hàng theo các tiêu chí: ● Trạng thái đơn hàng ● Loại mặt hàng ● Ngày đặt hàng: trong một khoảng nào đó ● Khu vực giao hàng: các quận huyện trong thành phố c) (2 điểm) Chức năng quy đổi điểm thưởng tích luỹ được xác định như sau: - Nếu đơn hàng có ít hơn 3 loại sản phẩm thì được tích luỹ 1 điểm - Nếu đơn hàng có từ 3 loại sản phẩm trở lên: + Nếu giá trị đơn hàng < 500.000đ thì được tính 2 điểm + Nếu giá trị đơn hàng >= 500.000đ đến dưới 1.600.000đ thì được tính 3 điểm (Đề 1) - Trang 3",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [],
+      "tags": [
+        "past-exam",
+        "20191",
+        "cuoi-ky",
+        "page-bundle"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20191",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20191.pdf",
+        "pages": [
+          3
+        ],
+        "extraction_method": "direct_text",
+        "confidence": "high",
+        "notes": "Đề thi cuối kỳ 20191 gốc (không kèm đáp án chính thức)."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20191-p04",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20191",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20191 — Trang 4",
+      "question_text": "+ Nếu giá trị đơn hàng >= 1.600.000đ thì được tính 4 điểm Hãy áp dụng phương pháp phân lớp tương đương trong kỹthuật kiểm thửhộp đen đưa ra các trường hợp kiểm thửtối thiểu cho mô đun tính điểm tích luỹ. Em thấy phương pháp phân lớp tương đương có nhược điểm gì trong trường hợp này? (Đề 1) - Trang 4",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [],
+      "tags": [
+        "past-exam",
+        "20191",
+        "cuoi-ky",
+        "page-bundle"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20191",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20191.pdf",
+        "pages": [
+          4
+        ],
+        "extraction_method": "direct_text",
+        "confidence": "high",
+        "notes": "Đề thi cuối kỳ 20191 gốc (không kèm đáp án chính thức)."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20191-p05",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20191",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20191 — Trang 5",
+      "question_text": "(Đề 1) - Trang 1 BỘ MÔN CÔNG NGHỆ PHẦN MỀM ĐỀ THI HỌC KỲ 1 NĂM HỌC 2019-2020 Thời gian: 90 phút Ngày thi: 13/01/2020 Mã học phần: IT3180 Tên học phần: Nhập môn công nghệ phần mềm Đề 2 Họ và tên sinh viên:………………………………………………………………………. Mã số sinh viên:…………………… …………………… Mã lớp: …………………… Điền đầy đủ thông tin vào chỗ trống trong đề thi. Không sử dụng máy tính, điện thoại di động, thiết bị điện tử. Cán bộ coi thi không giải thích gì thêm. Nộp bài kèm theo đề. Phần 1.(4 điểm) Trắc nghiệm: sinh viên làm bài vào đề thi. Tô đen (⚫) vào phương án bạn lựa chọn cho mỗi câu hỏi trong bảng sau. (Chú ý: chỉ tính điểm các câu trả lời được đánh dấu trong bảng) 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 A                     B                     C                     D                     1. Mô tả nào phù hợp nhất với mô hình Agile? a. Tập trung vào xây dựng các tài liệu trong tiến trình phát triển. b. Nhấn mạnh đặc điểm toán học của yêu cầu. c. Công việc được thực hiện theo trình tự: lập kế hoạch cơ bản, thiết kế ngoài, thiết kế trong, thiết kế chương trình, lâp trình, kiểm thử. d. Dễ dàng thích nghi với các thay đổi xảy ra. 2. Đáp án nào sau đây không đại diện cho thiết kế hướng đối tượng? a. Các thủ tục trong thiết kế cấu trúc được phân rã dưới dạng các lớp và đối tượng b. Chương trình được xem như là một tập hợp các đối tượng c. Biểu diễn bằng các biểu đồ lớp cho biết một chương trình tạo ra từ những lớp nào và quan hệ giữa chúng d. Phương pháp hướng đối tượng kết hợp cả phương pháp hướng cấu trúc 3. Thành phần của một kế hoạch quản lý cấu hình cho phép thiết lập phạm vi và hướng dẫn cho phiên bản hiện tại của phần mềm? a. Phạm vi (Scope of Software) b. Tài liệu tham chiếu (References) c. Thành phần cấu hình (Configuration Item) d. Cấu hình cơ bản (Baseline) 4. Đâu là các loại yêu cầu phần mềm? a. Tính sẵn có b. Độ tin cậy c. Tính khả dụng d. Tất cả các đáp án trên 5. Điều gì kết hợp các thủ tục và công cụ để quản lý các phiên bản khác nhau của các đối tượng cấu hình được tạo ra trong quy trình phát triển phần mềm? a. Quản lý thay đổi (Change Control) b. Quản lý phiên bản (Version Control) c. SCIs d. Không có đáp án nào đúng 6. Các dự án phần mềm có đặc trưng nào cơ bản nhất? a. Các thành viên trong đội dự án phải có cùng ý tưởng. b. Phức tạp và sản phẩm ít hữu hình. c. Rất khó tiêu tiền nên thường không giải ngân được. d. Người quản lý không cần chuyên môn. 7. Trong quá trình phát triển phần mềm, giai đoạn thiết kế phần mềm có nghĩa là? a. Xây dựng một hệ thống thực thi được dựa vào thiết kế. b. Thẩm định lại tính đúng đắn của giải pháp theo yêu cầu ban đầu đã đặt ra. c. Xây dựng giải pháp cho vấn đề. d. Nhận biết vấn đề, bài toán thực tế, các yêu cầu mà người dùng đặt ra. 8. Thiết kế phần mềm là: a. Một hoạt động phải chịu các ràng buộc b. Chỉ định bản chất và thành phần của sản phẩm phần mềm c. Đáp ứng nhu cầu và mong đợi của khách hàng d. Tất cả những đáp án trên 9. Phát biểu nào phù hợp với mô hình phát triển phần mềm xoắn ốc? a. Bao gồm việc đánh giá những rủi ro phần mềm trong mỗi vòng lặp b. Nhiều hỗn độn hơn với mô hình gia tăng c. Kết thúc với việc xuất xưởng sản phẩm phần mềm d. Chỉ phù hợp cho thiết kế phần cứng máy tính 10. Các yêu cầu phần mềm nhìn từ quan điểm của người phát triển? a. Tính khả chuyển b. Khả năng bảo trì",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [],
+      "tags": [
+        "past-exam",
+        "20191",
+        "cuoi-ky",
+        "page-bundle"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20191",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20191.pdf",
+        "pages": [
+          5
+        ],
+        "extraction_method": "direct_text",
+        "confidence": "high",
+        "notes": "Đề thi cuối kỳ 20191 gốc (không kèm đáp án chính thức)."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20191-p06",
+      "subject": "ktpm",
+      "type": "essay",
+      "exam_term": "20191",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20191 — Trang 6",
+      "question_text": "(Đề 1) - Trang 2 c. Tính sẵn có d. Cả tính khả chuyển và khả năng bảo trì 11. Phát biểu nào dưới đây mô tả phù hợp nhất cho nguyên lý mở-đóng (OCP) trong các nguyên lý thiết kế cơ bản ? a. Nhiều giao diện con cụ thể thì tốt hơn một giao diện lớn tổng quát. b. Một mô-đun (thành phần) nên được thiết kế thuận tiện cho việc mở rộng nhưng nên đóng cho việc hiệu chỉnh. c. Các lớp không được tái sử dụng cùng nhau thì không nên nhóm lại với nhau. d. Các lớp con nên được thiết kế để thay thế được các lớp cha. 12. Đáp án nào trong các đáp án sau không phải là một nhiệm cụ của quản lý cấu hình phần mềm? a. Xác định các thành phần cấu hình b. Quản lý rủi ro c. Quản lý phiên bản bàn giao d. Quản lý nhánh phát triển 13. Việc kết hợp các mã nguồn chương trình, thư viện và dữ liệu, biên dịch sau đó liên kết để tạo ra một hệ thống thực thi được là: a. Xây dựng hệ thống b. Quản lý phiên bản bàn giao c. Quản lý thay đổi d. Quản lý cấu hình 14. Lựa chọn nào sau đây là giải thích phù hợp nhất với mô hình thác nước “WaterFall Model”? a. Một sản phẩm thực nghiệm được sinh ra, và việc kiểm tra các đặc tả yêu cầu và ước lượng được thực hiện trong giai đoạn sớm. b. Ứng dụng được chia ra thành các đơn vị nhỏ. Sau đó từng đơn vị trong chúng được thiết kế và lập trình tuần tự cái nọ tiếp cái kia. c. Thời gian phát triển được rút ngắn bởi sự tham gia của người dùng, bằng việc phát triển với ít kĩ sư hơn và bằng việc dùng có hiệu quả các công cụ phát triển. d. Việc phát triển hệ thống sẽ được làm theo thứ tự các pha trong tiến trình phần mềm, không quay trở lại công việc ở pha trước của tiến trình. 15. Điều gì trong các điều sau là phát biểu không đúng về thiết kế cấu trúc? a. Thiết kế cấu trúc tập trung vào việc phân rã các thủ tục b. Ưu điểm là biểu diễn được luồng dữ liệu c. Thiết kế cấu trúc tuân theo biểu đồ cấu trúc d. Không có đáp án nào sai 16. Lý do khiến nhóm phát triển phần mềm nên tạo nguyên mẫu (prototype)? a. Tạo nguyên mẫu dùng làm bản kiểm thử cho phần mềm sau này. b. Tạo nguyên mẫu làm sơ sở cho việc viết đặc tả cho sản phẩm. c. Tạo nguyên mẫu giúp hạ thấp chi phí sửa lỗi. d. Tất cả các phương án đều đúng. 17. Trong các tính chất sau, tính chất nào là đặc trưng của thiết kế hướng đối tượng? a. Các đối tượng liên lạc với nhau thông qua trao đổi thông báo. b. Các đối tượng độc lập với nhau và không liên lạc. c. Các đối tượng liên lạc với nhau thông qua các biến dùng chung. d. Các đối tượng chia sẻ với nhau thông qua trạng thái hệ thống tập trung. 18. Đâu là giải pháp cho thiết kế cấu trúc? a. Mô hình đặc tả theo sơ đồ luồng dữ liệu b. Các thủ tục được thể hiện dưới dạng các bubbles c. Mô hình đặc tả là biểu đồ cấu trúc hiển thị phân cấp gọi và phân luồng dữ liệu đến và đi của các thủ tục d. Nhấn mạnh vào phân rã các thủ tục 19. Phát biểu nào là phù hợp nhất cho usecases? a. Nguyên mẫu được phát triển để xác định yêu cầu tốt hơn. b. Tập hợp các kịch bản mô tả việc sử dụng hệ thống dưới góc nhìn của tác nhân. c. Mô tả sự biến đổi trạng thái của hệ thống. d. Mô tả về môi trường kĩ thuật của hệ thống. 20. Trong các giai đoạn phát triển phần mềm, thứ tự kiểm thử nào sau đây phù hợp nhất? a. Kiểm thử hệ thống → Kiểm thử đơn vị → Kiểm thử tích hợp b. Kiểm thử đơn vị → Kiểm thử tích hợp → Kiểm thử hệ thống c. Kiểm thử hệ thống → Kiểm thử tích hợp → Kiểm thử đơn vị d. Kiểm thử đơn vị → Kiểm thử hệ thống → Kiểm thử tích hợp Phần 2. (6 điểm) Tự luận. Đọc mô tả Casestudy dưới đây và trả lời các câu hỏi kèm theo: Cửa hàng BKStore cần xây dựng một hệ thống bán hàng trên nền tảng Web. Hệ thống cho phép khách hàng có thể truy cập xem thông tin các sản phẩm được bày bán và đặt mua hàng trực tuyến vào mọi thời điểm trong ngày 24/7. Với mục tiêu tạo sự tiện lợi cho khách hàng, hệ thống cho phép mọi khách hàng đều có thể xem thông tin sản phẩm. Chỉ khi thanh toán đơn hàng thì mới yêu cầu đăng nhập tài khoản hoặc đăng ký thành viên.Giao diện Web cần được thiết kế để tương thích tốt với các kích thước màn hình hiển thị khác nhau",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [],
+      "tags": [
+        "past-exam",
+        "20191",
+        "cuoi-ky",
+        "page-bundle"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20191",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20191.pdf",
+        "pages": [
+          6
+        ],
+        "extraction_method": "direct_text",
+        "confidence": "high",
+        "notes": "Đề thi cuối kỳ 20191 gốc (không kèm đáp án chính thức)."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20191-p07",
+      "subject": "ktpm",
+      "type": "essay",
+      "exam_term": "20191",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20191 — Trang 7",
+      "question_text": "(Đề 1) - Trang 3 bao gồm cả màn hình điện thoại di động. Các sản phẩm bày bán được sắp xếp theo danh mục và được trình bày bằng hình ảnh kèm theo mô tả chi tiết. Khách hàng đặt mua sản phẩm bằng cách chọn các sản phẩm mong muốn vào giỏ hàng. Khách hàng có thể tìm kiếm sản phẩm theo nhiều tiêu chí khác nhau như: tên sản phẩm, chủng loại, giá thành. Để phục vụ cho các khách hàng là người nước ngoài hệ thống cần cung cấp chức năng chuyển đổi ngôn ngữ hiển thị với hai ngôn ngữ là tiếng Việt và tiếng Anh. Sau khi chọn xong giỏ hàng, khách hàng sẽ thực hiện các bước thanh toán. Khách hàng được yêu cầu cung cấp các thông tin các nhân như: họ tên, số điện thoại liên hệ, địa chỉ, email để dùng cho việc giao hàng. Khách hàng có thể lựa chọn phương thức thanh toán: thanh toán khi giao hàng hoặc thanh toán trực tuyến. Nếu chọn thanh toán trực tuyến, khách hàng cần cung cấp các thông tin: ngân hàng, số tài khoản/số thẻ, họ tên chủ tài khoản. Hệ thống sẽ kết nối với hệ thống thanh toán của ngân hàng để kiểm tra thông tin tài khoản và thực hiện thanh toán. Tất cả những thông tin do khách hàng cung cấp đều được hệ thống mã hoá trước khi lưu trữ hoặc truyền tải nhằm đảm bảo tính bảo mật. Trong trường hợp khách hàng có cung cấp địa chỉ email, hệ thống sẽ gửi thông tin đơn đặt hàng cùng với ngày dự kiến giao hàng cho khách hàng. Hệ thống cũng cung cấp chức năng tích luỹ điểm thưởng cho khách hàng (dựa trên giá trị đơn hàng đặt mua) phục vụ cho các chương trình khuyến mãi hoặc đổi quà. Bộ phận giao hàng sẽ truy cập vào hệ thống để xác nhận các đơn đặt hàng của khách hàng. Mỗi đơn hàng sau khi xác nhận sẽ được xem xét xử lý trong khoảng thời gian từ 1 đến 3 ngày. Hệ thống hỗ trợ kết xuất danh sách đơn hàng theo nhiều tiêu chí khác nhau: ngày đặt hàng, khu vực giao hàng, loại mặt hàng, trạng thái. Dựa vào danh sách kết xuất, bộ phận giao hàng sẽ phân chia lực lượng giao hàng sao cho hiệu quả nhất. Những đơn đặt hàng đã được giao nhận xong sẽ được bộ phận giao hàng cập nhật lại tình trạng là hoàn tất. Vào cuối mỗi ngày, sau khi tiến hành kiểm kê các sản phẩm tồn kho, bộ phận bán hàng chịu trách nhiệm cập nhật lại danh sách các sản phẩm được bày bán. Công việc bao gồm: cập nhật lại số lượng sản phẩm tồn, thêm vào thông tin các sản phẩm mới nhập, ẩn đi các sản phẩm hết hàng. Ngoài ra bộ phận bán hàng cũng tiến hành thống kê doanh thu của từng loại sản phẩm vào cuối mỗi tháng. Các nhân viên sau khi xác thực tài khoản thành công mới được phép truy cập vào hệ thống để thực hiện công việc nghiệp vụ của mình. Thông tin tài khoản và các cấu hình của website được quản lý bởi bộ phận quản trị hệ thống. a) (2 điểm) Phân biệt yêu cầu chức năng (functional reqquirements) và yêu cầu phi chức năng (nonfunctional reqquirements)? Hãy xác định các tác nhân của hệ thống bán hàng được mô tả ở trên và xác định các yêu cầu chức năng và phi chức năng của hệ thống này? b) (2 điểm) Phân biệt hai giải pháp mô hình các yêu cầu: phân tích cấu trúc và phân tích hướng đối tượng? Hãy xây dựng biểu đồ hoạt động (activity diagram) cho chức năng thanh toán đơn hàng theo mô tả của hệ thống trên. c) (2 điểm) Trong một module xử lý có xây dựng một phương thức như sau:: int process(int n,int a) { int t=0; if (n%2==0){ switch (a){ case 4: t = 2; break; case 6: t = 3; break; } } else { for(int i =1; i<=n; i++) t = t+(i%2); } return t; } Hãy áp dụng phương pháp Basis path testing trong kỹ thuật kiểm thử hộp trắng đưa ra các trường hợp kiểm thử tối thiểu cho phương thức trên.",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [],
+      "tags": [
+        "past-exam",
+        "20191",
+        "cuoi-ky",
+        "page-bundle"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20191",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20191.pdf",
+        "pages": [
+          7
+        ],
+        "extraction_method": "direct_text",
+        "confidence": "high",
+        "notes": "Đề thi cuối kỳ 20191 gốc (không kèm đáp án chính thức)."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20221-p01",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20221",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20221 (kíp 3.1) — Trang 1",
+      "question_text": "3/8/23, 1:20 PM Lý thuyết | Đề thi kíp 3.1 | IT3180 Courseware | MOOC daotao.ai https://study.soict.ai/courses/course-v1:SoICT+IT3180+2022-1/courseware/91f106f199df438d9fb03d010148e8c3/8eee5829596f4ccf83a6f65a023d15a8/?activate_block_id=block-v1%3ASoICT%2BIT3180%2B2022… 1/19 End My Exam 0:10:46  You are taking \"Đề thi kíp 3.1\" as a timed exam. Show More Answer submitted. Answer submitted. Lý thuyết #3ee9a9 1 point possible (ungraded, results hidden) Lựa chọn nào dưới đây để chỉ một yêu cầu chức năng của hệ thống? Submit #756462 1 point possible (ungraded, results hidden) Chọn phát biểu đúng nhất của Kho dữ liệu trong mô hình hướng luồng dữ liệu DFD Submit  Course  Thi cuối kỳ 2022-1  Đề thi kíp 3.1  Lý thuyết Khả năng bảo trì được Tính khả chuyển của hệ thống Không lựa chọn nào đúng Tính đúng đắn của hệ thống  Là tiền đề để xây dựng các thực thể dữ liệu khi PT Hệ thống về dữ liệu Là 1 trong 5 thành phần của mô hình DFD Là nơi lưu trữ dữ liệu cần thiết, lâu dài cho các tiến trình xử lý của hệ thống Là nơi lưu trữ dữ liệu cho Hệ thống ",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [],
+      "tags": [
+        "past-exam",
+        "20221",
+        "cuoi-ky",
+        "page-bundle"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20221",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20221.pdf",
+        "pages": [
+          1
+        ],
+        "extraction_method": "direct_text",
+        "confidence": "high",
+        "notes": "Xuất từ MOOC daotao.ai (results hidden — không kèm đáp án chính thức)."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20221-p02",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20221",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20221 (kíp 3.1) — Trang 2",
+      "question_text": "3/8/23, 1:20 PM Lý thuyết | Đề thi kíp 3.1 | IT3180 Courseware | MOOC daotao.ai https://study.soict.ai/courses/course-v1:SoICT+IT3180+2022-1/courseware/91f106f199df438d9fb03d010148e8c3/8eee5829596f4ccf83a6f65a023d15a8/?activate_block_id=block-v1%3ASoICT%2BIT3180%2B2022… 2/19 Answer submitted. Answer submitted. #f2b8f5 1 point possible (ungraded, results hidden) Mục tiêu của bước phân tích yêu cầu trong quy trình xây dựng phần mềm là: Submit #d75b98 1 point possible (ungraded, results hidden) Phát biểu nào sau đây đúng cho mô hình thác nước? Submit #a9b44d 1 point possible (ungraded, results hidden) Chọn phát biểu đúng nhất về dự án: Chuyển các yêu cầu của hệ thống thành mã nguồn chương trình Trực quan hóa các module chương trình Kiểm tra độ chính xác của chương trình so với yêu cầu Xác định xem hệ thống hiện tại đã làm được những gì, làm như thế nào, còn tồn tại các vấn đề gì  Vòng đời phát triển liên quan đến khách hàng để cải thiện năng suất và giảm rủi ro thay đổi Vòng đời phát triển là một chuỗi các giai đoạn tuyến tính , trong đó đầu ra của giai đoạn trước được sử dụng làm đầu vào của giai đoạn hiện tại và có thể quay lại các giai đoạn trước để sửa đổi hoặc sửa lỗi (nếu có) Việc phát triển phần mềm được thực hiện tuần tự, kết quả của giai đoạn trước được sử dụng làm đầu vào cho giai đoạn tiếp theo và không thể quay lại các giai đoạn trước Một ứng dụng được chia thành nhiều phần khác nhau, mỗi phần được phát triển độc lập với nhau, các bản phát hành của sản phẩm được taọ ra bởi sự tích hợp dần dần của các bộ phận này  Một dự án là một tập công việc có thời hạn nhằm tạo ra một sản phẩm, dịch vụ hay kết quả duy nhất. Dự án là quá trình làm ra sản phẩm là phần mềm. Một dự án là một tập công việc có thời hạn nhằm tạo ra một sản phẩm, dịch vụ hay kết quả duy nhất và luôn thành công.",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [],
+      "tags": [
+        "past-exam",
+        "20221",
+        "cuoi-ky",
+        "page-bundle"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20221",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20221.pdf",
+        "pages": [
+          2
+        ],
+        "extraction_method": "direct_text",
+        "confidence": "high",
+        "notes": "Xuất từ MOOC daotao.ai (results hidden — không kèm đáp án chính thức)."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20221-p03",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20221",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20221 (kíp 3.1) — Trang 3",
+      "question_text": "3/8/23, 1:20 PM Lý thuyết | Đề thi kíp 3.1 | IT3180 Courseware | MOOC daotao.ai https://study.soict.ai/courses/course-v1:SoICT+IT3180+2022-1/courseware/91f106f199df438d9fb03d010148e8c3/8eee5829596f4ccf83a6f65a023d15a8/?activate_block_id=block-v1%3ASoICT%2BIT3180%2B2022… 3/19 Answer submitted. Answer submitted. Submit #74e4e2 1 point possible (ungraded, results hidden) Phát biểu nào sau đây là đúng với biểu đồ lớp sau đây? Submit #474445 1 point possible (ungraded, results hidden) Nhiệm vụ của thiết kế chi tiết: Một dự án là một tập công việc nhằm tạo ra một sản phẩm, dịch vụ hay kết quả duy nhất thỏa mãn các ràng buộc về chất lượng, thời hạn và kinh phí  Một Tenant có thể liên kết với cùng 1 Flat nhiều lần qua các Leasing Contract khác nhau Một Flat có thể liên kết với nhiều Tenant thông qua cùng 1 Leasing Contract Nếu 1 Flat bị xoá thì toàn bộ Leasing Contract liên kết với nó cũng bị xoá theo Nếu 1 Tenant bị xoá thì toàn bộ Leasing Contract liên kết với nó cũng bị xoá theo Một Flat có thể liên kết với nhiều Tenant thông qua các Leasing Contract khác nhau  Là thiết kế đi sau thiết kế tổng thể chuẩn bị cho bước cài đặt Là thiết các lớp/mô đun cùng với giải thuật và cấu trúc dữ liệu; thiết kế giao diện Là thiết kế cơ sở dữ liệu Tất cả các mục trên",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20221-p003-01",
+          "file": "assets/img-ktpm-exam20221-p003-01.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20221-p003-01.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20221.pdf",
+          "page": 3,
+          "role": "question_figure",
+          "caption": "Hình minh họa đề thi cuối kỳ 20221 trang 3"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20221",
+        "cuoi-ky",
+        "page-bundle",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20221",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20221.pdf",
+        "pages": [
+          3
+        ],
+        "extraction_method": "mixed",
+        "confidence": "high",
+        "notes": "Xuất từ MOOC daotao.ai (results hidden — không kèm đáp án chính thức)."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20221-p04",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20221",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20221 (kíp 3.1) — Trang 4",
+      "question_text": "3/8/23, 1:20 PM Lý thuyết | Đề thi kíp 3.1 | IT3180 Courseware | MOOC daotao.ai https://study.soict.ai/courses/course-v1:SoICT+IT3180+2022-1/courseware/91f106f199df438d9fb03d010148e8c3/8eee5829596f4ccf83a6f65a023d15a8/?activate_block_id=block-v1%3ASoICT%2BIT3180%2B2022… 4/19 Answer submitted. Answer submitted. Answer submitted. Submit #a37ae3 1 point possible (ungraded, results hidden) Mô hình Agile dựa trên các mô hình nào sau đây? Submit #d98a0d 1 point possible (ungraded, results hidden) Một chu trình động (dynamic process) cho phép kiểm tra xem liệu chúng ta đã phát triển một sản phẩm theo các yêu cầu của khách hàng hay không. Submit #1aba9a 1 point possible (ungraded, results hidden) Mô hình phần mềm nào sau đây nên được lựa chọn nếu đội phát triển có ít kinh nghiệm về dự án tương tự?  Tuyến tính - Linear Incremental & Iterative Lặp - Iterative Tăng dần - Incremental  Đảm bảo chất lượng Quản lý chất lượng Verification - Xác minh Validation - Kiểm chứng  Waterfall",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [],
+      "tags": [
+        "past-exam",
+        "20221",
+        "cuoi-ky",
+        "page-bundle"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20221",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20221.pdf",
+        "pages": [
+          4
+        ],
+        "extraction_method": "direct_text",
+        "confidence": "high",
+        "notes": "Xuất từ MOOC daotao.ai (results hidden — không kèm đáp án chính thức)."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20221-p05",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20221",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20221 (kíp 3.1) — Trang 5",
+      "question_text": "3/8/23, 1:20 PM Lý thuyết | Đề thi kíp 3.1 | IT3180 Courseware | MOOC daotao.ai https://study.soict.ai/courses/course-v1:SoICT+IT3180+2022-1/courseware/91f106f199df438d9fb03d010148e8c3/8eee5829596f4ccf83a6f65a023d15a8/?activate_block_id=block-v1%3ASoICT%2BIT3180%2B2022… 5/19 Answer submitted. Answer submitted. Answer submitted. Submit #bc259d 1 point possible (ungraded, results hidden) Trong mô hình Agile Scrum, đâu là vai trò của kĩ sư kiểm thử phần mềm? Submit #108001 1 point possible (ungraded, results hidden) Công nghệ phần mềm được hiểu là một lĩnh vực ...... nhằm phát triển phần mềm. Submit #2062fd 1 point possible (ungraded, results hidden) RAD Prototype Spiral  Tạo kịch bản kiểm thử tự động Trong Scrum không có vai trò Kĩ sư kiểm thử (Tester) Gửi báo cáo thực hiện kiểm thử cho các bên liên quan (người phát triển, quản lý dự án, khách hàng, đối tác,...) Tìm lỗi của thành phần phát triển trong sprint hiện tại  Nghiên cứu các quy trình mới, các phương pháp và kỹ thuật liên quan Áp dụng các phương pháp luận và các kỹ thuật Áp dụng các quy trình một cách có hệ thống Tất cả các đáp án ",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [],
+      "tags": [
+        "past-exam",
+        "20221",
+        "cuoi-ky",
+        "page-bundle"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20221",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20221.pdf",
+        "pages": [
+          5
+        ],
+        "extraction_method": "direct_text",
+        "confidence": "high",
+        "notes": "Xuất từ MOOC daotao.ai (results hidden — không kèm đáp án chính thức)."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20221-p06",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20221",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20221 (kíp 3.1) — Trang 6",
+      "question_text": "3/8/23, 1:20 PM Lý thuyết | Đề thi kíp 3.1 | IT3180 Courseware | MOOC daotao.ai https://study.soict.ai/courses/course-v1:SoICT+IT3180+2022-1/courseware/91f106f199df438d9fb03d010148e8c3/8eee5829596f4ccf83a6f65a023d15a8/?activate_block_id=block-v1%3ASoICT%2BIT3180%2B2022… 6/19 Answer submitted. Answer submitted. Theo định nghĩa về baseline trong quản lý cấu hình phần mềm, phát biểu nào sau đây là đúng? Submit #410076 1 point possible (ungraded, results hidden) Một cấu hình PM thường gồm: Submit #539a74 1 point possible (ungraded, results hidden) Mô hình tăng dần (incremental) khác với mô hình xoáy ốc (spiral) ở điểm nào? Submit Khi có một thay đổi được tạo ra, có thể cập nhật trực tiếp vào baseline và thông báo cho các bên có liên quan về thay đổi này một cách chính thống Baseline chứa tất cả các yếu tố khác nhau được biết đến với tên chúng là yếu tố cấu hình phần mềm (software configuration items) Baseline là cơ sở để phát triển hệ thống tại các cột mốc của quá trình phát triển, khi một thay đổi được tạo ra cần phải có sự đồng thuận của tất cả các bên trong dự án mới được cập nhật vào baseline.  Chương trình (code) Tất cả các thành phần trên Tài liệu (Document) Dữ liệu Data  Tiến độ dự án có thể ước tính được với mô hình tăng dần Tất cả các lựa chọn trên đều đúng Khách hàng có thể nhìn thấy toàn bộ hệ thống từ các pha sớm trong mô hình tăng dần Thay đổi yêu cầu phần mềm có thể được thêm vào trong mô hình tăng dần",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [],
+      "tags": [
+        "past-exam",
+        "20221",
+        "cuoi-ky",
+        "page-bundle"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20221",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20221.pdf",
+        "pages": [
+          6
+        ],
+        "extraction_method": "direct_text",
+        "confidence": "high",
+        "notes": "Xuất từ MOOC daotao.ai (results hidden — không kèm đáp án chính thức)."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20221-p07",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20221",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20221 (kíp 3.1) — Trang 7",
+      "question_text": "3/8/23, 1:20 PM Lý thuyết | Đề thi kíp 3.1 | IT3180 Courseware | MOOC daotao.ai https://study.soict.ai/courses/course-v1:SoICT+IT3180+2022-1/courseware/91f106f199df438d9fb03d010148e8c3/8eee5829596f4ccf83a6f65a023d15a8/?activate_block_id=block-v1%3ASoICT%2BIT3180%2B2022… 7/19 Answer submitted. Answer submitted. Answer submitted. #16c395 1 point possible (ungraded, results hidden) Nhược điểm lớn nhất của mô hình xoắn ốc là gì? Submit #8cc5d3 1 point possible (ungraded, results hidden) Lựa chọn nào sau đây đúng là một giá trị trong những Tuyên ngôn về Agile? Submit #d35307 1 point possible (ungraded, results hidden) Trong những vấn đề sau, vấn đề nào không thuộc phạm vi quản trị dự án?  Làm việc không tốt lắm với các dự án vừa và nhỏ Tài liệu hoá mỗi giai đoạn và đảm bảo sự đồng thuận giữa các bên liên quan Các chức năng mới có thể được thêm vào dự án ở các pha muộn Phân tích rủi ro quá nhiều mà đây là một hoạt động tương đối phức tạp  Đáp ứng sự thay đổi dựa trên tài liệu toàn diện Các cá nhân và tương tác giữa các cá nhân để tuân thủ kế hoạch Cộng tác với khách hàng trong quá trình đàm phán hợp Phần mềm làm việc dựa trên các quy trình và công cụ  Lập kế hoạch dự án Tất cả các vấn đề liệt kê ở đây đều thuộc phạm vi quản trị dự án Đảm bảo chất lượng Kiểm tra phạm vi",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [],
+      "tags": [
+        "past-exam",
+        "20221",
+        "cuoi-ky",
+        "page-bundle"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20221",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20221.pdf",
+        "pages": [
+          7
+        ],
+        "extraction_method": "direct_text",
+        "confidence": "high",
+        "notes": "Xuất từ MOOC daotao.ai (results hidden — không kèm đáp án chính thức)."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20221-p08",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20221",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20221 (kíp 3.1) — Trang 8",
+      "question_text": "3/8/23, 1:20 PM Lý thuyết | Đề thi kíp 3.1 | IT3180 Courseware | MOOC daotao.ai https://study.soict.ai/courses/course-v1:SoICT+IT3180+2022-1/courseware/91f106f199df438d9fb03d010148e8c3/8eee5829596f4ccf83a6f65a023d15a8/?activate_block_id=block-v1%3ASoICT%2BIT3180%2B2022… 8/19 Answer submitted. Answer submitted. Answer submitted. Submit #8b11d1 1 point possible (ungraded, results hidden) Thông báo cho kỹ sư phát triển loại bug nào cần được sửa chữa trước được gọi là ...... Submit #c7bb04 1 point possible (ungraded, results hidden) Lựa chọn nào sau đây không phải là một quy tắc cơ bản của phong cách lập trình tốt? Submit #116180 1 point possible (ungraded, results hidden) Trong các liệt kê sau, liệt kê nào chỉ chứa các ứng dụng hệ thống?  thiết lập mức độ nghiêm trọng của bug thiết lập mức độ ưu tiên của bug khả năng có thể sửa chữa được của bug khả năng theo vết bug  Chú thích cho từng dòng lệnh trong mã nguồn Cấu trúc chương trình rõ ràng, dễ hiểu, khúc triết Mỗi function/method phải có một nhiệm vụ rõ ràng Tuân thủ quy tắc đặt tên nhất quán, gợi nhớ, có tính miêu tả  MySQL, Access, Python Windows, Office, Unikey",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [],
+      "tags": [
+        "past-exam",
+        "20221",
+        "cuoi-ky",
+        "page-bundle"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20221",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20221.pdf",
+        "pages": [
+          8
+        ],
+        "extraction_method": "direct_text",
+        "confidence": "high",
+        "notes": "Xuất từ MOOC daotao.ai (results hidden — không kèm đáp án chính thức)."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20221-p09",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20221",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20221 (kíp 3.1) — Trang 9",
+      "question_text": "3/8/23, 1:20 PM Lý thuyết | Đề thi kíp 3.1 | IT3180 Courseware | MOOC daotao.ai https://study.soict.ai/courses/course-v1:SoICT+IT3180+2022-1/courseware/91f106f199df438d9fb03d010148e8c3/8eee5829596f4ccf83a6f65a023d15a8/?activate_block_id=block-v1%3ASoICT%2BIT3180%2B2022… 9/19 Answer submitted. Answer submitted. Answer submitted. Submit #99ee31 1 point possible (ungraded, results hidden) Đâu là phát biểu đúng về mức độ kiểm thử? Submit #2dff5e 1 point possible (ungraded, results hidden) Khái niệm về thiết kế phần mềm: Submit #a6b301 1 point possible (ungraded, results hidden) Windows, Partition Magic, Antivirus, File Management Tất cả các lựa chọn trên đều đúng  Kiểm thử hệ thống và kiểm thử tích hợp Kiểm thử đơn vị và kiểm thử cấu trúc Kiểm thử hồi quy Kiểm thử vận hành  Là các thiết kế tổng thể và thiết kế chi tiết Thiết kế chương trình, dữ liệu và giao diện Là 1 trong các giai đoạn của vòng đời phần mềm Là giai đoạn tiếp theo của PT nhằm xây dựng mô hình vật lý của PM về xử lý, dữ liệu, giao diện ",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [],
+      "tags": [
+        "past-exam",
+        "20221",
+        "cuoi-ky",
+        "page-bundle"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20221",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20221.pdf",
+        "pages": [
+          9
+        ],
+        "extraction_method": "direct_text",
+        "confidence": "high",
+        "notes": "Xuất từ MOOC daotao.ai (results hidden — không kèm đáp án chính thức)."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20221-p10",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20221",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20221 (kíp 3.1) — Trang 10",
+      "question_text": "3/8/23, 1:20 PM Lý thuyết | Đề thi kíp 3.1 | IT3180 Courseware | MOOC daotao.ai https://study.soict.ai/courses/course-v1:SoICT+IT3180+2022-1/courseware/91f106f199df438d9fb03d010148e8c3/8eee5829596f4ccf83a6f65a023d15a8/?activate_block_id=block-v1%3ASoICT%2BIT3180%2B202… 10/19 Answer submitted. Answer submitted. Kiểm thử được thực hiện bằng cách xác thực mã nguồn được gọi là gì?. Submit #7874fe 1 point possible (ungraded, results hidden) Hình vẽ sau đây mô tả loại mô hình chế thử nào? Submit #d8f768 1 point possible (ungraded, results hidden) Thực hiện kiểm thử lại toàn bộ hệ thống phần mềm sau khi một thay đổi được tạo ra được gọi là gì? Kiểm thử hộp trắng Kiểm thử đơn vị Kiểm thử hộp đen Kiểm thử hồi quy  Throwaway Prototype Evolutionary Prototype Requirement Prototype Incremental Prototype  Kiểm thử hệ thống",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20221-p010-01",
+          "file": "assets/img-ktpm-exam20221-p010-01.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20221-p010-01.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20221.pdf",
+          "page": 10,
+          "role": "question_figure",
+          "caption": "Hình minh họa đề thi cuối kỳ 20221 trang 10"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20221",
+        "cuoi-ky",
+        "page-bundle",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20221",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20221.pdf",
+        "pages": [
+          10
+        ],
+        "extraction_method": "mixed",
+        "confidence": "high",
+        "notes": "Xuất từ MOOC daotao.ai (results hidden — không kèm đáp án chính thức)."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20221-p11",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20221",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20221 (kíp 3.1) — Trang 11",
+      "question_text": "3/8/23, 1:20 PM Lý thuyết | Đề thi kíp 3.1 | IT3180 Courseware | MOOC daotao.ai https://study.soict.ai/courses/course-v1:SoICT+IT3180+2022-1/courseware/91f106f199df438d9fb03d010148e8c3/8eee5829596f4ccf83a6f65a023d15a8/?activate_block_id=block-v1%3ASoICT%2BIT3180%2B202… 11/19 Answer submitted. Answer submitted. Submit #3cb884 1 point possible (ungraded, results hidden) Hình ảnh sau đây mô tả kiến trúc đơn giản của một hệ điều hành, hãy cho biết hình ảnh phù hợp với kiểu kiến trúc nào? Submit #3d1748 1 point possible (ungraded, results hidden) Mục đích của lược đồ Burndown Chart là gì? Kiểm thử tích hợp Kiểm thử lại (retesting) Kiểm thử hồi quy  Kiến trúc lấy dữ liệu làm trung tâm Kiến trúc luồng dữ liệu (đường ống và bộ lọc) Kiến trúc phân lớp Kiến trúc gọi và trả về  Hiển thị tiến độ của dự án Đánh giá lượng công việc còn lại theo thời gian Tốc độ hoàn thành công việc của các thành viên trong Sprint",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20221-p011-01",
+          "file": "assets/img-ktpm-exam20221-p011-01.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20221-p011-01.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20221.pdf",
+          "page": 11,
+          "role": "question_figure",
+          "caption": "Hình minh họa đề thi cuối kỳ 20221 trang 11"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20221",
+        "cuoi-ky",
+        "page-bundle",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20221",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20221.pdf",
+        "pages": [
+          11
+        ],
+        "extraction_method": "mixed",
+        "confidence": "high",
+        "notes": "Xuất từ MOOC daotao.ai (results hidden — không kèm đáp án chính thức)."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20221-p12",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20221",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20221 (kíp 3.1) — Trang 12",
+      "question_text": "3/8/23, 1:20 PM Lý thuyết | Đề thi kíp 3.1 | IT3180 Courseware | MOOC daotao.ai https://study.soict.ai/courses/course-v1:SoICT+IT3180+2022-1/courseware/91f106f199df438d9fb03d010148e8c3/8eee5829596f4ccf83a6f65a023d15a8/?activate_block_id=block-v1%3ASoICT%2BIT3180%2B202… 12/19 Answer submitted. Answer submitted. Answer submitted. Submit #d47b4b 1 point possible (ungraded, results hidden) Trong mô hình Agile Scrum, đâu là vai trò của kĩ sư kiểm thử phần mềm? Submit #0e7fa 1 point possible (ungraded, results hidden) Hai mô hình phần mềm cho phép các yêu cầu phần mềm chưa cần xác định rõ ràng ở các giai đoạn sớm của dự án? Submit #182e 1 point possible (ungraded, results hidden) Kĩ thuật cho phép tính toán ngày bắt đầu sớm và ngày kết thúc sớm trong mạng lịch trình? Đánh giá mức độ hoàn thành công việc theo thời gian  Gửi báo cáo thực hiện kiểm thử cho các bên liên quan (người phát triển, quản lý dự án, khách hàng, đối tác,...) Tạo kịch bản kiểm thử tự động Tìm lỗi của thành phần phát triển trong sprint hiện tại Trong Scrum không có vai trò Kĩ sư kiểm thử (Tester)  Waterfall & Spiral Spiral & Prototype Incremental & Prototype Waterfall & RAD  Forward Pass - thực hiện từ node đầu tiên đến node cuối cùng trong mạng",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [],
+      "tags": [
+        "past-exam",
+        "20221",
+        "cuoi-ky",
+        "page-bundle"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20221",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20221.pdf",
+        "pages": [
+          12
+        ],
+        "extraction_method": "direct_text",
+        "confidence": "high",
+        "notes": "Xuất từ MOOC daotao.ai (results hidden — không kèm đáp án chính thức)."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20221-p13",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20221",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20221 (kíp 3.1) — Trang 13",
+      "question_text": "3/8/23, 1:20 PM Lý thuyết | Đề thi kíp 3.1 | IT3180 Courseware | MOOC daotao.ai https://study.soict.ai/courses/course-v1:SoICT+IT3180+2022-1/courseware/91f106f199df438d9fb03d010148e8c3/8eee5829596f4ccf83a6f65a023d15a8/?activate_block_id=block-v1%3ASoICT%2BIT3180%2B202… 13/19 Answer submitted. Answer submitted. Answer submitted. Submit #ea2 1 point possible (ungraded, results hidden) Lựa chọn nào chỉ ra ưu điểm quan trọng nhất của mô hình tăng dần? Submit #17 1 point possible (ungraded, results hidden) Lựa chọn nào sau đây không phải là một mục tiêu của việc xây dựng phần mềm? Submit #1 1 point possible (ungraded, results hidden) Kỹ thuật phân tích Backward Pass - thực hiện ngược từ node cuối cùng trở về node đầu tiên trong mạng Kỹ thuật ước lượng 3 điểm  Dễ dàng kiểm thử và sửa lỗi Mô hình này thường được dùng khi muốn phát triển một sản phẩm nhanh chóng đẩy ra thị trường Dễ dàng kiểm thử và sửa lỗi, nhanh chóng đẩy sản phẩm ra thị trường Khách hàng có thể phản hồi về từng phiên bản ”tăng dần”  Thực hiện các tác vụ theo chỉ định của thiết kế Làm cho mã nguồn dễ đọc, dễ hiểu hơn Giảm chi phí của các giai đoạn kiểm thử và bảo trì Biên soạn tài liệu đi kèm với mã nguồn ",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [],
+      "tags": [
+        "past-exam",
+        "20221",
+        "cuoi-ky",
+        "page-bundle"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20221",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20221.pdf",
+        "pages": [
+          13
+        ],
+        "extraction_method": "direct_text",
+        "confidence": "high",
+        "notes": "Xuất từ MOOC daotao.ai (results hidden — không kèm đáp án chính thức)."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20221-p14",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20221",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20221 (kíp 3.1) — Trang 14",
+      "question_text": "3/8/23, 1:20 PM Lý thuyết | Đề thi kíp 3.1 | IT3180 Courseware | MOOC daotao.ai https://study.soict.ai/courses/course-v1:SoICT+IT3180+2022-1/courseware/91f106f199df438d9fb03d010148e8c3/8eee5829596f4ccf83a6f65a023d15a8/?activate_block_id=block-v1%3ASoICT%2BIT3180%2B202… 14/19 Answer submitted. Answer submitted. Phát biểu nào sau đây là đúng với biểu đồ lớp sau đây Submit #ce86db 1 point possible (ungraded, results hidden) Hình vẽ sau mô tả loại mô hình chế thử nào? Submit #612cf8 1 point possible (ungraded, results hidden) Tồn tại các thể hiện của lớp B không liên kết với bất kỳ một thể hiện nào của lớp A1 và A2 Tồn tại các thể hiện của lớp B không liên kết với bất kỳ một thể hiện nào của lớp A1 Một thể hiện không trực tiếp của lớp A có thể liên kết với một thể hiện của lớp A2 Một đối tượng của lớp A1 có quan hệ với lớp A thông qua quan hệ ”là một phần”  Incremental Prototype Throwaway Prototype Requirement Prototype Evolutionary Prototype ",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20221-p014-01",
+          "file": "assets/img-ktpm-exam20221-p014-01.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20221-p014-01.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20221.pdf",
+          "page": 14,
+          "role": "question_figure",
+          "caption": "Hình minh họa đề thi cuối kỳ 20221 trang 14"
+        },
+        {
+          "id": "img-ktpm-exam20221-p014-02",
+          "file": "assets/img-ktpm-exam20221-p014-02.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20221-p014-02.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20221.pdf",
+          "page": 14,
+          "role": "question_figure",
+          "caption": "Hình minh họa đề thi cuối kỳ 20221 trang 14"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20221",
+        "cuoi-ky",
+        "page-bundle",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20221",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20221.pdf",
+        "pages": [
+          14
+        ],
+        "extraction_method": "mixed",
+        "confidence": "high",
+        "notes": "Xuất từ MOOC daotao.ai (results hidden — không kèm đáp án chính thức)."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20221-p15",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20221",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20221 (kíp 3.1) — Trang 15",
+      "question_text": "3/8/23, 1:20 PM Lý thuyết | Đề thi kíp 3.1 | IT3180 Courseware | MOOC daotao.ai https://study.soict.ai/courses/course-v1:SoICT+IT3180+2022-1/courseware/91f106f199df438d9fb03d010148e8c3/8eee5829596f4ccf83a6f65a023d15a8/?activate_block_id=block-v1%3ASoICT%2BIT3180%2B202… 15/19 Answer submitted. Hãy mô hình hoá tình huống sau đây bằng biểu đồ UML usecase (2.0): {\\it A mother cooks dinner together with her daughter. In the course of that, the mother always has to mix the cocktail - Một người mẹ nấu bữa tối cùng với con gái, trong quá trình thực hiện điều đó, người mẹ luôn luôn là người thực hiện việc pha chế cốc-tai}. Submit #def710 1 point possible (ungraded, results hidden) Công cụ đặc tả hình thức các yêu cầu chức năng của phần mềm theo tiếp cận cấu trúc. Chọn phát biểu đúng nhất.  Tất cả các mục trên Biểu đồ luồng dữ liệu DFD, Máy trạng thái hữu hạn FSM, Mạng Petri, ngôn ngữ đặc tả Z",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20221-p015-01",
+          "file": "assets/img-ktpm-exam20221-p015-01.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20221-p015-01.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20221.pdf",
+          "page": 15,
+          "role": "question_figure",
+          "caption": "Hình minh họa đề thi cuối kỳ 20221 trang 15"
+        },
+        {
+          "id": "img-ktpm-exam20221-p015-02",
+          "file": "assets/img-ktpm-exam20221-p015-02.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20221-p015-02.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20221.pdf",
+          "page": 15,
+          "role": "question_figure",
+          "caption": "Hình minh họa đề thi cuối kỳ 20221 trang 15"
+        },
+        {
+          "id": "img-ktpm-exam20221-p015-03",
+          "file": "assets/img-ktpm-exam20221-p015-03.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20221-p015-03.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20221.pdf",
+          "page": 15,
+          "role": "question_figure",
+          "caption": "Hình minh họa đề thi cuối kỳ 20221 trang 15"
+        },
+        {
+          "id": "img-ktpm-exam20221-p015-04",
+          "file": "assets/img-ktpm-exam20221-p015-04.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20221-p015-04.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20221.pdf",
+          "page": 15,
+          "role": "question_figure",
+          "caption": "Hình minh họa đề thi cuối kỳ 20221 trang 15"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20221",
+        "cuoi-ky",
+        "page-bundle",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20221",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20221.pdf",
+        "pages": [
+          15
+        ],
+        "extraction_method": "mixed",
+        "confidence": "high",
+        "notes": "Xuất từ MOOC daotao.ai (results hidden — không kèm đáp án chính thức)."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20221-p16",
+      "subject": "ktpm",
+      "type": "essay",
+      "exam_term": "20221",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20221 (kíp 3.1) — Trang 16",
+      "question_text": "3/8/23, 1:20 PM Lý thuyết | Đề thi kíp 3.1 | IT3180 Courseware | MOOC daotao.ai https://study.soict.ai/courses/course-v1:SoICT+IT3180+2022-1/courseware/91f106f199df438d9fb03d010148e8c3/8eee5829596f4ccf83a6f65a023d15a8/?activate_block_id=block-v1%3ASoICT%2BIT3180%2B202… 16/19 Answer submitted. Answer submitted. Answer submitted. Submit #7dbd63 1 point possible (ungraded, results hidden) Lựa chọn nào là quá trình cải thiện mã nguồn mà không cần viết thêm các chức năng mới, làm cho mã nguồn sạch hơn và chuyển đổi thiết kế phức tạp khó hiểu thành đơn giản. Submit #58c8f8 1 point possible (ungraded, results hidden) Theo Pressman, công nghệ phần mềm là bộ môn tích hợp … để phát triển phần mềm máy tính. Submit #8acdde 1 point possible (ungraded, results hidden) Đặc tả bằng ngôn ngữ tự nhiên có cấu trúc Biểu đồ luồng dữ liệu DFD, Máy trạng thái hữu hạn FSM, Mạng Petri  Rà soát mã nguồn Gỡ lỗi mã nguồn Biên soạn tài liệu đi kèm mã nguồn Tái cấu trúc mã nguồn  các kỹ thuật, phương pháp luận công nghệ học quy trình, các phương pháp, các công cụ các nguyên tắc công nghệ các phương pháp tiếp cận có hệ thống ",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [],
+      "tags": [
+        "past-exam",
+        "20221",
+        "cuoi-ky",
+        "page-bundle"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20221",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20221.pdf",
+        "pages": [
+          16
+        ],
+        "extraction_method": "direct_text",
+        "confidence": "high",
+        "notes": "Xuất từ MOOC daotao.ai (results hidden — không kèm đáp án chính thức)."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20221-p17",
+      "subject": "ktpm",
+      "type": "essay",
+      "exam_term": "20221",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20221 (kíp 3.1) — Trang 17",
+      "question_text": "3/8/23, 1:20 PM Lý thuyết | Đề thi kíp 3.1 | IT3180 Courseware | MOOC daotao.ai https://study.soict.ai/courses/course-v1:SoICT+IT3180+2022-1/courseware/91f106f199df438d9fb03d010148e8c3/8eee5829596f4ccf83a6f65a023d15a8/?activate_block_id=block-v1%3ASoICT%2BIT3180%2B202… 17/19 Answer submitted. Answer submitted. Sự cần thiết của QL cấu hình phần mềm: Submit #470016 1 point possible (ungraded, results hidden) Mô tả nào sau đây không phải là một hoạt động chính trong quy trình thiết kế giao diện người dùng? Submit #79cacd 1 point possible (ungraded, results hidden) Đâu không là định nghĩa của công nghệ phần mềm? Submit Giúp xác định các tác động của thay đổi và kiểm soát trong pha “Xác định yêu cầu, PT Hệ thống và TK Hệ thống” Giúp xác định các tác động của thay đổi và kiểm soát trong tất cả các pha trong vòng đời phần mềm. SCM ngăn ngừa các lỗi có thể tránh được phát sinh từ các thay đổi xung đột Giúp xác định các tác động của thay đổi và kiểm soát trong pha “Xác định yêu cầu và PT Hệ thống”  System prototyping (Phát triển một loạt các bản mẫu để thử nghiệm) User analysis (Tìm hiểu người dùng sẽ làm gì với hệ thống) Interface evaluation (Thử nghiệm các bản mẫu cùng với người dùng) Interface programming (Lập trình giao diện)  Là lĩnh vực liên quan đến lý thuyết, phương pháp và công cụ dùng cho phát triển phần mềm Là việc xây dựng phần mềm nhiều phiên bản bởi nhiều người Là lĩnh vực khoa học về các phương pháp luận, kỹ thuật và công cụ tích hợp trong quy trình sản xuất và vận hành phần mềm nhằm tạo ra phần mềm với những chất lượng mong muốn Là lĩnh vực khoa học để tạo ra chương trình máy tính, dữ liệu và các tài liệu liên quan",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [],
+      "tags": [
+        "past-exam",
+        "20221",
+        "cuoi-ky",
+        "page-bundle"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20221",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20221.pdf",
+        "pages": [
+          17
+        ],
+        "extraction_method": "direct_text",
+        "confidence": "high",
+        "notes": "Xuất từ MOOC daotao.ai (results hidden — không kèm đáp án chính thức)."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20221-p18",
+      "subject": "ktpm",
+      "type": "essay",
+      "exam_term": "20221",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20221 (kíp 3.1) — Trang 18",
+      "question_text": "3/8/23, 1:20 PM Lý thuyết | Đề thi kíp 3.1 | IT3180 Courseware | MOOC daotao.ai https://study.soict.ai/courses/course-v1:SoICT+IT3180+2022-1/courseware/91f106f199df438d9fb03d010148e8c3/8eee5829596f4ccf83a6f65a023d15a8/?activate_block_id=block-v1%3ASoICT%2BIT3180%2B202… 18/19 Answer submitted. Answer submitted. Answer submitted. #102482 1 point possible (ungraded, results hidden) Câu lệnh cho phép chuyển tới một nhánh tên {\\it new-email} là gì? Submit #e62904 1 point possible (ungraded, results hidden) Nhóm phát triển phần mềm cần phải hiểu ....... Submit #4903d0 1 point possible (ungraded, results hidden) Hoạt động nhằm đảm bảo rằng sự phát triển của hệ thống là một quá trình được quản lý và ưu tiên dành cho những thay đổi cấp bách nhất và tiết kiệm chi phí.  git branch new-email git checkout branch new-email git checkout new-email git branch -move new-email  Mong đợi của người dùng về phần mềm Mong đợi của khách hàng và tổ chức của khách hàng nơi họ làm việc về phần mềm Mong đợi của khách hàng, tổ chức của khách hàng, của người dùng cuối sản phẩm phần mềm về phần mềm Mong đợi của khách hàng về phần mềm  Nhận dạng mục cấu hình Quản lý thay đổi Quản lý phiên bản",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [],
+      "tags": [
+        "past-exam",
+        "20221",
+        "cuoi-ky",
+        "page-bundle"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20221",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20221.pdf",
+        "pages": [
+          18
+        ],
+        "extraction_method": "direct_text",
+        "confidence": "high",
+        "notes": "Xuất từ MOOC daotao.ai (results hidden — không kèm đáp án chính thức)."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20221-p19",
+      "subject": "ktpm",
+      "type": "essay",
+      "exam_term": "20221",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20221 (kíp 3.1) — Trang 19",
+      "question_text": "3/8/23, 1:20 PM Lý thuyết | Đề thi kíp 3.1 | IT3180 Courseware | MOOC daotao.ai https://study.soict.ai/courses/course-v1:SoICT+IT3180+2022-1/courseware/91f106f199df438d9fb03d010148e8c3/8eee5829596f4ccf83a6f65a023d15a8/?activate_block_id=block-v1%3ASoICT%2BIT3180%2B202… 19/19 Answer submitted. Submit Kiểm toán cấu hình ",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [],
+      "tags": [
+        "past-exam",
+        "20221",
+        "cuoi-ky",
+        "page-bundle"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20221",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20221.pdf",
+        "pages": [
+          19
+        ],
+        "extraction_method": "direct_text",
+        "confidence": "high",
+        "notes": "Xuất từ MOOC daotao.ai (results hidden — không kèm đáp án chính thức)."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20231-gk-p01",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20231",
+      "exam_kind": "giua_ky",
+      "chapter": "ch06",
+      "topic": "Đề thi giữa kỳ 20231 (NMCNPM-144913) — Trang 1",
+      "question_text": "Lớp: NMCNPM-20231-144913 Họ tên: MSSV: I. Trắc nghiệm (45p) Q-1. Which of the following statements allow to describe exactly the UML use- case view? 1) The use-case view describes the functionality of the system from the perspective of developers. 2) The use-case view represents the functionality of the system which are perceived by external actors. 3) The use-case view provides a brief description about what a user can do with the system. 4) The desired functionality of the system is described as a number of use cases, sometimes with support from the activity diagrams. 5) The system’s functional requirements are captured by use cases and dynamic behaviors through sequence diagrams. 6) The designed use cases in use case view should conform to other views of the system such as logical view, deployment view. Options to be chosen: a) 1 and 4 b) 2 and 3 c) 3 and 5 d) 3 and 6 e) 2 and 5 f) 4 and 5 g) 2 and 4 h) 5 and 6 i) None of the above Q-2. The following <<include>> relationship means that … 1) … B cannot be executed without A. 2) … the behavior of A might or might not be inserted into the behavior of B. 3) … the behavior of B always has to be inserted into the behavior of A. 4) … the behavior of A always has to be inserted into the behavior of B. 5) … A cannot be executed without B. 6) … A might or might not invoke use case B. 7) … B can be executed instead of A. 8) … the behavior of B might or might not be inserted into the behavior of A. Options to be chosen: a) 1 and 4 b) 2 and 6 c) 3 and 5 d) 4 and 5 e) 1 and 6 f) 2 and 7 g) 1 and 8 h) None of the above Câu hỏi 1 2 3 4 5 6 7 8 9 Đáp án",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20231-gk-p001",
+          "file": "assets/img-ktpm-exam20231-gk-p001.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20231-gk-p001.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-giữa-kì-20231.pdf",
+          "page": 1,
+          "role": "full_page_scan",
+          "caption": "Trang 1/7 đề giữa kỳ 20231 (bảo toàn đầy đủ sơ đồ UML)"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20231",
+        "giua-ky",
+        "uml",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20231-gk",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-giữa-kì-20231.pdf",
+        "pages": [
+          1
+        ],
+        "extraction_method": "mixed",
+        "confidence": "high",
+        "notes": "Đề giữa kỳ 20231 (lớp 144913); render đầy đủ trang để bảo toàn toàn bộ biểu đồ UML."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20231-gk-p02",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20231",
+      "exam_kind": "giua_ky",
+      "chapter": "ch06",
+      "topic": "Đề thi giữa kỳ 20231 (NMCNPM-144913) — Trang 2",
+      "question_text": "Q-3. The following <<extend>> relationship means that … 1) … A might or might not invoke B. 2) … B can extend A. 3) … A can extend B. 4) … B always has to invoke A. 5) … A cannot be executed without B. 6) … B might or might not invoke A 7) … B can be executed instead of A. 8) … A can be executed instead of B. Options to be chosen: a) 1 and 2 b) 2 and 6 c) 3 and 5 d) 4 and 7 e) 1 and 6 f) 3 and 6 g) 1 and 8 h) None of the above Q-4. Which of the following statements about the given diagram clipping are correct? 1) X and Y can execute B together 2) X and Y can execute A together 3) X and Y can execute A separately 4) X and Y can execute B separately 5) Y cannot communicate with B as there is no association between actor Y and use case B 6) X cannot communicate with B as there is no association between actor X and use case B 7) X can either execute A or B 8) Y can either execute A or B Options to be chosen: a) 1 and 2 b) 3 and 4 c) 5 and 6 d) 7 and 8 e) 3, 4, 7 and 8 f) None of the above",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20231-gk-p002",
+          "file": "assets/img-ktpm-exam20231-gk-p002.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20231-gk-p002.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-giữa-kì-20231.pdf",
+          "page": 2,
+          "role": "full_page_scan",
+          "caption": "Trang 2/7 đề giữa kỳ 20231 (bảo toàn đầy đủ sơ đồ UML)"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20231",
+        "giua-ky",
+        "uml",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20231-gk",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-giữa-kì-20231.pdf",
+        "pages": [
+          2
+        ],
+        "extraction_method": "mixed",
+        "confidence": "high",
+        "notes": "Đề giữa kỳ 20231 (lớp 144913); render đầy đủ trang để bảo toàn toàn bộ biểu đồ UML."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20231-gk-p03",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20231",
+      "exam_kind": "giua_ky",
+      "chapter": "ch06",
+      "topic": "Đề thi giữa kỳ 20231 (NMCNPM-144913) — Trang 3",
+      "question_text": "Q-5. Which of the following statements about the given diagram clipping are true? 1) Y and Z can execute A separately. 2) Y or Z can execute B. 3) B inherits from A, it is a specialized A and can be executed by sub actors (descendants) of X. 4) Y and Z inherit the behavior of X, they are specialized X and can execute A. 5) Y and Z can execute A together. 6) Y and Z can execute B together. 7) X can execute either A or B. Options to be chosen: a) 1 and 2 b) 1,2,3 and 4 c) 3 and 4 d) 5 and 6 e) 3, 4 and 7 f) 4 and 7 Q-6. How do you model the following situation with a UML2 use case diagram? “In an insurance company, either a seller SD or a seller MD can make contract with a customer, but nobody else. During this course, the customer needs to sign and approve the contract. The contract is finally confirmed by the director of the insurance company.” 1) 2) 3) 4)",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20231-gk-p003",
+          "file": "assets/img-ktpm-exam20231-gk-p003.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20231-gk-p003.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-giữa-kì-20231.pdf",
+          "page": 3,
+          "role": "full_page_scan",
+          "caption": "Trang 3/7 đề giữa kỳ 20231 (bảo toàn đầy đủ sơ đồ UML)"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20231",
+        "giua-ky",
+        "uml",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20231-gk",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-giữa-kì-20231.pdf",
+        "pages": [
+          3
+        ],
+        "extraction_method": "mixed",
+        "confidence": "high",
+        "notes": "Đề giữa kỳ 20231 (lớp 144913); render đầy đủ trang để bảo toàn toàn bộ biểu đồ UML."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20231-gk-p04",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20231",
+      "exam_kind": "giua_ky",
+      "chapter": "ch06",
+      "topic": "Đề thi giữa kỳ 20231 (NMCNPM-144913) — Trang 4",
+      "question_text": "5) Option to be chosen: a) 1 b) 2 c) 3 d) 4 e) 5 Q-7. Given the following use case diagram using UML2 standard. Which of the following statements are correct about the use-case Y? 1) Only one actor of role A and one actor of role B can do Y together. 2) Two actors of the same role A can communicate with Y, together. 3) One actor of role B and two actors of role A can communicate with Y at the same time. 4) Three actors of the same role A can communicate with Y at the same time. 5) Y inherits from X the communication with A, therefore there are two actors of role A can communicate with Y at the same time. 6) Two actors of role B and one actor of role A can communicate with Y, together. Options to be chosen: a) 1 b) 2 c) 2 and 5 d) 3 e) 4 f) 6 Q-8. Given the following use case diagram using UML2 standard. Which of the following statements are correct? 1) Because A communicates with X, B inherits from A then B can communicate with X too. 2) Because Y inherits from X, Y can communicate with A through communication of X. Moreover, Y includes Z therefore A or B can communicate with Z. 3) Because Z inherits from W, Z can communicate with C through communication of W. Consequently, there are two actors of the same role C can communicate with Z at the same time. 4) A and B can communicate with X or Y together. Options to be chosen: a) 1 b) 1 and 2 c) 2 and 3 d) 1 and 3 e) 3 f) 4",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20231-gk-p004",
+          "file": "assets/img-ktpm-exam20231-gk-p004.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20231-gk-p004.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-giữa-kì-20231.pdf",
+          "page": 4,
+          "role": "full_page_scan",
+          "caption": "Trang 4/7 đề giữa kỳ 20231 (bảo toàn đầy đủ sơ đồ UML)"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20231",
+        "giua-ky",
+        "uml",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20231-gk",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-giữa-kì-20231.pdf",
+        "pages": [
+          4
+        ],
+        "extraction_method": "mixed",
+        "confidence": "high",
+        "notes": "Đề giữa kỳ 20231 (lớp 144913); render đầy đủ trang để bảo toàn toàn bộ biểu đồ UML."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20231-gk-p05",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20231",
+      "exam_kind": "giua_ky",
+      "chapter": "ch06",
+      "topic": "Đề thi giữa kỳ 20231 (NMCNPM-144913) — Trang 5",
+      "question_text": "Q-9. Given the following use case diagram using UML2 standard. Which of the following statements are correct? 1) As Z extends X, during the course of X, Z might or might not be invoked. Since Z communicates with C, therefore C might or might not communicate with X. 2) B communicates with Y, C inherits from B therefore C can also communicate with Y. B or C can communicate with Y, separately. Y inherits from X and X communicates with A then A can communicate with Y. A and B can communicate with Y together. 3) C inherits from B, B communicates with Y then C can communicate with Y. A communicates with X, Y inherits from X then A can communicate with Y. A and C can communicate with Y together. 4) C or B can communicate with Z. Options to be chosen: a) 1 b) 2 c) 1 and 4 d) 1 and 2 e) 2 and 3 f) 2 g) 3",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20231-gk-p005",
+          "file": "assets/img-ktpm-exam20231-gk-p005.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20231-gk-p005.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-giữa-kì-20231.pdf",
+          "page": 5,
+          "role": "full_page_scan",
+          "caption": "Trang 5/7 đề giữa kỳ 20231 (bảo toàn đầy đủ sơ đồ UML)"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20231",
+        "giua-ky",
+        "uml",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20231-gk",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-giữa-kì-20231.pdf",
+        "pages": [
+          5
+        ],
+        "extraction_method": "mixed",
+        "confidence": "high",
+        "notes": "Đề giữa kỳ 20231 (lớp 144913); render đầy đủ trang để bảo toàn toàn bộ biểu đồ UML."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20231-gk-p06",
+      "subject": "ktpm",
+      "type": "essay",
+      "exam_term": "20231",
+      "exam_kind": "giua_ky",
+      "chapter": "ch06",
+      "topic": "Đề thi giữa kỳ 20231 (NMCNPM-144913) — Trang 6",
+      "question_text": "II. Tự luận (45p) Q-10. In an e-commerce system of a small store, the order management process is described as follows: The order management process is performed by the store administrator. The administrator must log into the system to manage and process orders. When a customer successfully creates an order, it is added to the system. Once the order is recorded, it will have the status \"RECEIVED,\" and this status applies to orders that have been successfully paid or for which the customer has chosen the \"CASH\" payment method. Orders that have not been successfully paid (using the \"MOMO\" and \"ZALO\" payment methods) will have the status \"PENDING,\" and this status will be recorded within 24 hours. If the order is paid during this time, the payment provider (ZALO or MOMO) will send information to the system, which will automatically update the status to \"RECEIVED.\" After 24 hours, if the status is still \"PENDING,\" the system will automatically cancel the order and change its status to \"CANCELED.\" Orders with the \"RECEIVED\" status will be updated by the administrator with the statuses \"CONFIRMED\" - \"PREPARED\" - \"SHIPPED.\" When the order reaches the \"SHIPPED\" status, the system's delivery partner (VIETTELPOST) will take over and manage the delivery process. The final status will be \"DELIVERED,\" confirmed by the system through the VIETTELPOST service. At this point, the order management process ends. Customers can cancel their orders that have just been recorded within an hour of a successful order. In this case, the order status will change to \"CANCELLED,\" and the process will end. Please provide the solution in the form of a UC (Use Case) diagram for the order management process.",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20231-gk-p006",
+          "file": "assets/img-ktpm-exam20231-gk-p006.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20231-gk-p006.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-giữa-kì-20231.pdf",
+          "page": 6,
+          "role": "full_page_scan",
+          "caption": "Trang 6/7 đề giữa kỳ 20231 (bảo toàn đầy đủ sơ đồ UML)"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20231",
+        "giua-ky",
+        "uml",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20231-gk",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-giữa-kì-20231.pdf",
+        "pages": [
+          6
+        ],
+        "extraction_method": "mixed",
+        "confidence": "high",
+        "notes": "Đề giữa kỳ 20231 (lớp 144913); render đầy đủ trang để bảo toàn toàn bộ biểu đồ UML."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20231-gk-p07",
+      "subject": "ktpm",
+      "type": "essay",
+      "exam_term": "20231",
+      "exam_kind": "giua_ky",
+      "chapter": "ch06",
+      "topic": "Đề thi giữa kỳ 20231 (NMCNPM-144913) — Trang 7",
+      "question_text": "II. Tự luận (45p) Q-10. In an e-commerce system of a small store, the order management process is described as follows: The order management process is performed by the store administrator. The administrator must log into the system to manage and process orders. When a customer successfully creates an order, it is added to the system. Once the order is recorded, it will have the status \"RECEIVED,\" and this status applies to orders that have been successfully paid or for which the customer has chosen the \"CASH\" payment method. Orders that have not been successfully paid (using the \"MOMO\" and \"ZALO\" payment methods) will have the status \"PENDING,\" and this status will be recorded within 24 hours. If the order is paid during this time, the payment provider (ZALO or MOMO) will send information to the system, which will automatically update the status to \"RECEIVED.\" After 24 hours, if the status is still \"PENDING,\" the system will automatically cancel the order and change its status to \"CANCELED.\" Orders with the \"RECEIVED\" status will be updated by the administrator with the statuses \"CONFIRMED\" - \"PREPARED\" - \"SHIPPED.\" When the order reaches the \"SHIPPED\" status, the system's delivery partner (VIETTELPOST) will take over and manage the delivery process. The final status will be \"DELIVERED,\" confirmed by the system through the VIETTELPOST service. At this point, the order management process ends. Customers can cancel their orders that have just been recorded within an hour of a successful order. In this case, the order status will change to \"CANCELLED,\" and the process will end. Please provide the solution in the form of a UC (Use Case) diagram for the order management process.",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20231-gk-p007",
+          "file": "assets/img-ktpm-exam20231-gk-p007.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20231-gk-p007.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-giữa-kì-20231.pdf",
+          "page": 7,
+          "role": "full_page_scan",
+          "caption": "Trang 7/7 đề giữa kỳ 20231 (bảo toàn đầy đủ sơ đồ UML)"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20231",
+        "giua-ky",
+        "uml",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20231-gk",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-giữa-kì-20231.pdf",
+        "pages": [
+          7
+        ],
+        "extraction_method": "mixed",
+        "confidence": "high",
+        "notes": "Đề giữa kỳ 20231 (lớp 144913); render đầy đủ trang để bảo toàn toàn bộ biểu đồ UML."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20232-tl-001",
+      "subject": "ktpm",
+      "type": "essay",
+      "exam_term": "20232 (tên file gốc: 20231)",
+      "exam_kind": "cuoi_ky",
+      "chapter": "ch06",
+      "topic": "Kế thừa Actor và Use Case trong UML (1.5 điểm)",
+      "question_text": "Q1 – Cho biểu đồ UC dưới đây (Actor Y kế thừa Actor X; UC B kế thừa UC A; X liên kết với A; Y liên kết với B). Những tác nhân nào sẽ giao tiếp với UC B. Hãy giải thích. (1.5đ)",
+      "options": [],
+      "correct_answer": "Chỉ có tác nhân Y giao tiếp với UC B. Giải thích (suy luận theo chuẩn UML 2): UC B là trường hợp chuyên biệt hóa của UC A, còn Y kế thừa X nên Y thực hiện được cả A và B; X KHÔNG kế thừa Y nên X chỉ giao tiếp với A, không thể giao tiếp với UC B.",
+      "answer_status": "inferred",
+      "explanation": "File lời giải giai_tluan_20232.docx không ghi rõ đáp án câu Q1; đáp án trên được suy luận trực tiếp theo ngữ nghĩa chuẩn UML 2 trong giáo trình IT3180 Chương 6 (hình 6-11, 6-12).",
+      "images": [
+        {
+          "id": "img-ktpm-exam20231-tl-p001",
+          "file": "assets/img-ktpm-exam20231-tl-p001.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20231-tl-p001.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-phần-tự-luận-cuối-kì-20231.pdf",
+          "page": 1,
+          "role": "full_page_scan",
+          "caption": "Ảnh scan trang 1 đề tự luận (in tiêu đề ĐỀ THI CUỐI KỲ 20232, ngày thi 18/01/2024)"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20232",
+        "essay",
+        "uml",
+        "use-case",
+        "visual-read",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20231-tl",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-phần-tự-luận-cuối-kì-20231.pdf",
+        "pages": [
+          1
+        ],
+        "extraction_method": "visual_read",
+        "confidence": "high",
+        "notes": "Đề đọc trực quan từ bản chụp. Tên file ghi 20231 nhưng tiêu đề in trên đề ghi ĐỀ THI CUỐI KỲ 20232 (18/01/2024, 30 phút, IT3180)."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20232-tl-002a",
+      "subject": "ktpm",
+      "type": "essay",
+      "exam_term": "20232 (tên file gốc: 20231)",
+      "exam_kind": "cuoi_ky",
+      "chapter": "ch06",
+      "topic": "Vẽ biểu đồ Use Case đặt hàng CD/DVD/Book (2.0 điểm)",
+      "question_text": "Q2a – Một cửa hàng bán các trang thiết bị nghe nhạc và sách (CD, DVD, Book) cho phép hai hình thức bán hàng: bán hàng trực tiếp tại cửa hàng hoặc đặt hàng online trên web. Khách hàng có thể tìm kiếm, thêm vào giỏ, thay đổi số lượng, đặt hàng (cung cấp thông tin giao hàng & thanh toán; tiền mặt hoặc thẻ ngân hàng online), đơn hàng được ghi nhận. Người quản lý cửa hàng xác nhận đơn và chuyển bộ phận giao nhận (ViettelPost). Mua trực tiếp thì người quản lý tạo đơn tương tự (khách nhận ngay). Vẽ biểu đồ UC cho chức năng đặt hàng nói trên. (2.0đ)",
+      "options": [],
+      "correct_answer": "Xem sơ đồ lời giải tham khảo từ giai_tluan_20232.docx (img-ktpm-exam20232-tl-01.png và sơ đồ mẫu AIMS img-ktpm-exam20232-tl-02.png). Lưu ý từ lời giải: phân biệt UC (chuỗi hành động) và Action (hành động đơn lẻ như \"Chọn hình thức thanh toán\"); hạn chế lạm dụng <<include>>/<<extend>> nếu chưa nắm rõ.",
+      "answer_status": "verified_from_source",
+      "explanation": "Tham khảo hình vẽ đính kèm trực tiếp từ file giai_tluan_20232.docx.",
+      "images": [
+        {
+          "id": "img-ktpm-exam20231-tl-p001",
+          "file": "assets/img-ktpm-exam20231-tl-p001.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20231-tl-p001.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-phần-tự-luận-cuối-kì-20231.pdf",
+          "page": 1,
+          "role": "full_page_scan",
+          "caption": "Đề bài gốc Q2a"
+        },
+        {
+          "id": "img-ktpm-exam20232-tl-01",
+          "file": "assets/img-ktpm-exam20232-tl-01.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20232-tl-01.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/giai_tluan_20232.docx",
+          "page": null,
+          "role": "answer_figure",
+          "caption": "Lời giải sơ đồ Use Case (giai_tluan_20232.docx)"
+        },
+        {
+          "id": "img-ktpm-exam20232-tl-02",
+          "file": "assets/img-ktpm-exam20232-tl-02.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20232-tl-02.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/giai_tluan_20232.docx",
+          "page": null,
+          "role": "reference",
+          "caption": "Sơ đồ UC AIMS tham khảo kèm theo lời giải"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20232",
+        "essay",
+        "uml",
+        "use-case",
+        "visual-read",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20231-tl",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-phần-tự-luận-cuối-kì-20231.pdf",
+        "pages": [
+          1
+        ],
+        "extraction_method": "visual_read",
+        "confidence": "high",
+        "notes": "Đề đọc trực quan từ PDF scan; lời giải lấy từ giai_tluan_20232.docx."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20232-tl-002b",
+      "subject": "ktpm",
+      "type": "essay",
+      "exam_term": "20232 (tên file gốc: 20231)",
+      "exam_kind": "cuoi_ky",
+      "chapter": "ch07",
+      "topic": "Xác định quan hệ trong biểu đồ lớp UML (1.5 điểm)",
+      "question_text": "Q2b – Cửa hàng bán DVD (DigitalVideoDisc), CD (CompactDisc), Book. Khi xem chi tiết, với DVD và CD khách hàng có thể xem/nghe thử (Playable); với sách có thể xem chi tiết và chương mẫu (Chapter). Khách có thể tự tạo CD từ các Track (tối đa 10 tracks/CD). Thể hiện các quan hệ giữa các class: Order, Aims, Media, Chapter, Disc, Book, DigitalVideoDisc, CompactDisc, Track, <<Interface>> Playable. (1.5đ)",
+      "options": [],
+      "correct_answer": "Xem sơ đồ lớp lời giải img-ktpm-exam20232-tl-03.png: Aims --(dependency)--> Order; Order --(association)-- Media; Disc, Book kế thừa Media; DigitalVideoDisc, CompactDisc kế thừa Disc; DigitalVideoDisc, CompactDisc --(realization)--|> Playable; Book ♦-->(composition) Chapter; CompactDisc ♦-->(composition) Track. Thứ tự độ chặt: Dependency < Association < Aggregation < Composition.",
+      "answer_status": "verified_from_source",
+      "explanation": "Tham khảo ghi chú phân biệt Association/Aggregation/Composition trong code Java trích từ giai_tluan_20232.docx.",
+      "images": [
+        {
+          "id": "img-ktpm-exam20231-tl-p002",
+          "file": "assets/img-ktpm-exam20231-tl-p002.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20231-tl-p002.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-phần-tự-luận-cuối-kì-20231.pdf",
+          "page": 2,
+          "role": "full_page_scan",
+          "caption": "Đề bài gốc Q2b (các lớp chưa nối quan hệ)"
+        },
+        {
+          "id": "img-ktpm-exam20232-tl-03",
+          "file": "assets/img-ktpm-exam20232-tl-03.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20232-tl-03.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/giai_tluan_20232.docx",
+          "page": null,
+          "role": "answer_figure",
+          "caption": "Lời giải sơ đồ lớp UML (giai_tluan_20232.docx)"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20232",
+        "essay",
+        "uml",
+        "class-diagram",
+        "visual-read",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20231-tl",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-phần-tự-luận-cuối-kì-20231.pdf",
+        "pages": [
+          2
+        ],
+        "extraction_method": "visual_read",
+        "confidence": "high",
+        "notes": "Đề đọc trực quan từ PDF scan; lời giải lấy từ giai_tluan_20232.docx."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20211-p01",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20211",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20211 — Trang 1",
+      "question_text": "[Câu hỏi dạng ảnh chụp màn hình — xem ảnh trang 1]",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20211-scan-p001",
+          "file": "assets/img-ktpm-exam20211-scan-p001.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20211-scan-p001.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+          "page": 1,
+          "role": "full_page_scan",
+          "caption": "Ảnh chụp màn hình đề thi cuối kỳ 20211 trang 1/25"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20211",
+        "cuoi-ky",
+        "scanned",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20211",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+        "pages": [
+          1
+        ],
+        "extraction_method": "visual_read",
+        "confidence": "medium",
+        "notes": "Ảnh chụp màn hình đề thi 20211 (không kèm đáp án chính thức); đã render và bảo toàn ảnh trang gốc."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20211-p02",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20211",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20211 — Trang 2",
+      "question_text": "[Câu hỏi dạng ảnh chụp màn hình — xem ảnh trang 2]",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20211-scan-p002",
+          "file": "assets/img-ktpm-exam20211-scan-p002.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20211-scan-p002.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+          "page": 2,
+          "role": "full_page_scan",
+          "caption": "Ảnh chụp màn hình đề thi cuối kỳ 20211 trang 2/25"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20211",
+        "cuoi-ky",
+        "scanned",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20211",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+        "pages": [
+          2
+        ],
+        "extraction_method": "visual_read",
+        "confidence": "medium",
+        "notes": "Ảnh chụp màn hình đề thi 20211 (không kèm đáp án chính thức); đã render và bảo toàn ảnh trang gốc."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20211-p03",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20211",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20211 — Trang 3",
+      "question_text": "[Câu hỏi dạng ảnh chụp màn hình — xem ảnh trang 3]",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20211-scan-p003",
+          "file": "assets/img-ktpm-exam20211-scan-p003.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20211-scan-p003.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+          "page": 3,
+          "role": "full_page_scan",
+          "caption": "Ảnh chụp màn hình đề thi cuối kỳ 20211 trang 3/25"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20211",
+        "cuoi-ky",
+        "scanned",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20211",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+        "pages": [
+          3
+        ],
+        "extraction_method": "visual_read",
+        "confidence": "medium",
+        "notes": "Ảnh chụp màn hình đề thi 20211 (không kèm đáp án chính thức); đã render và bảo toàn ảnh trang gốc."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20211-p04",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20211",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20211 — Trang 4",
+      "question_text": "[Câu hỏi dạng ảnh chụp màn hình — xem ảnh trang 4]",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20211-scan-p004",
+          "file": "assets/img-ktpm-exam20211-scan-p004.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20211-scan-p004.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+          "page": 4,
+          "role": "full_page_scan",
+          "caption": "Ảnh chụp màn hình đề thi cuối kỳ 20211 trang 4/25"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20211",
+        "cuoi-ky",
+        "scanned",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20211",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+        "pages": [
+          4
+        ],
+        "extraction_method": "visual_read",
+        "confidence": "medium",
+        "notes": "Ảnh chụp màn hình đề thi 20211 (không kèm đáp án chính thức); đã render và bảo toàn ảnh trang gốc."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20211-p05",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20211",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20211 — Trang 5",
+      "question_text": "[Câu hỏi dạng ảnh chụp màn hình — xem ảnh trang 5]",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20211-scan-p005",
+          "file": "assets/img-ktpm-exam20211-scan-p005.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20211-scan-p005.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+          "page": 5,
+          "role": "full_page_scan",
+          "caption": "Ảnh chụp màn hình đề thi cuối kỳ 20211 trang 5/25"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20211",
+        "cuoi-ky",
+        "scanned",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20211",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+        "pages": [
+          5
+        ],
+        "extraction_method": "visual_read",
+        "confidence": "medium",
+        "notes": "Ảnh chụp màn hình đề thi 20211 (không kèm đáp án chính thức); đã render và bảo toàn ảnh trang gốc."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20211-p06",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20211",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20211 — Trang 6",
+      "question_text": "[Câu hỏi dạng ảnh chụp màn hình — xem ảnh trang 6]",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20211-scan-p006",
+          "file": "assets/img-ktpm-exam20211-scan-p006.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20211-scan-p006.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+          "page": 6,
+          "role": "full_page_scan",
+          "caption": "Ảnh chụp màn hình đề thi cuối kỳ 20211 trang 6/25"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20211",
+        "cuoi-ky",
+        "scanned",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20211",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+        "pages": [
+          6
+        ],
+        "extraction_method": "visual_read",
+        "confidence": "medium",
+        "notes": "Ảnh chụp màn hình đề thi 20211 (không kèm đáp án chính thức); đã render và bảo toàn ảnh trang gốc."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20211-p07",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20211",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20211 — Trang 7",
+      "question_text": "[Câu hỏi dạng ảnh chụp màn hình — xem ảnh trang 7]",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20211-scan-p007",
+          "file": "assets/img-ktpm-exam20211-scan-p007.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20211-scan-p007.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+          "page": 7,
+          "role": "full_page_scan",
+          "caption": "Ảnh chụp màn hình đề thi cuối kỳ 20211 trang 7/25"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20211",
+        "cuoi-ky",
+        "scanned",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20211",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+        "pages": [
+          7
+        ],
+        "extraction_method": "visual_read",
+        "confidence": "medium",
+        "notes": "Ảnh chụp màn hình đề thi 20211 (không kèm đáp án chính thức); đã render và bảo toàn ảnh trang gốc."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20211-p08",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20211",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20211 — Trang 8",
+      "question_text": "[Câu hỏi dạng ảnh chụp màn hình — xem ảnh trang 8]",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20211-scan-p008",
+          "file": "assets/img-ktpm-exam20211-scan-p008.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20211-scan-p008.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+          "page": 8,
+          "role": "full_page_scan",
+          "caption": "Ảnh chụp màn hình đề thi cuối kỳ 20211 trang 8/25"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20211",
+        "cuoi-ky",
+        "scanned",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20211",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+        "pages": [
+          8
+        ],
+        "extraction_method": "visual_read",
+        "confidence": "medium",
+        "notes": "Ảnh chụp màn hình đề thi 20211 (không kèm đáp án chính thức); đã render và bảo toàn ảnh trang gốc."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20211-p09",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20211",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20211 — Trang 9",
+      "question_text": "[Câu hỏi dạng ảnh chụp màn hình — xem ảnh trang 9]",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20211-scan-p009",
+          "file": "assets/img-ktpm-exam20211-scan-p009.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20211-scan-p009.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+          "page": 9,
+          "role": "full_page_scan",
+          "caption": "Ảnh chụp màn hình đề thi cuối kỳ 20211 trang 9/25"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20211",
+        "cuoi-ky",
+        "scanned",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20211",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+        "pages": [
+          9
+        ],
+        "extraction_method": "visual_read",
+        "confidence": "medium",
+        "notes": "Ảnh chụp màn hình đề thi 20211 (không kèm đáp án chính thức); đã render và bảo toàn ảnh trang gốc."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20211-p10",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20211",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20211 — Trang 10",
+      "question_text": "[Câu hỏi dạng ảnh chụp màn hình — xem ảnh trang 10]",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20211-scan-p010",
+          "file": "assets/img-ktpm-exam20211-scan-p010.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20211-scan-p010.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+          "page": 10,
+          "role": "full_page_scan",
+          "caption": "Ảnh chụp màn hình đề thi cuối kỳ 20211 trang 10/25"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20211",
+        "cuoi-ky",
+        "scanned",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20211",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+        "pages": [
+          10
+        ],
+        "extraction_method": "visual_read",
+        "confidence": "medium",
+        "notes": "Ảnh chụp màn hình đề thi 20211 (không kèm đáp án chính thức); đã render và bảo toàn ảnh trang gốc."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20211-p11",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20211",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20211 — Trang 11",
+      "question_text": "[Câu hỏi dạng ảnh chụp màn hình — xem ảnh trang 11]",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20211-scan-p011",
+          "file": "assets/img-ktpm-exam20211-scan-p011.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20211-scan-p011.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+          "page": 11,
+          "role": "full_page_scan",
+          "caption": "Ảnh chụp màn hình đề thi cuối kỳ 20211 trang 11/25"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20211",
+        "cuoi-ky",
+        "scanned",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20211",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+        "pages": [
+          11
+        ],
+        "extraction_method": "visual_read",
+        "confidence": "medium",
+        "notes": "Ảnh chụp màn hình đề thi 20211 (không kèm đáp án chính thức); đã render và bảo toàn ảnh trang gốc."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20211-p12",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20211",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20211 — Trang 12",
+      "question_text": "[Câu hỏi dạng ảnh chụp màn hình — xem ảnh trang 12]",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20211-scan-p012",
+          "file": "assets/img-ktpm-exam20211-scan-p012.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20211-scan-p012.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+          "page": 12,
+          "role": "full_page_scan",
+          "caption": "Ảnh chụp màn hình đề thi cuối kỳ 20211 trang 12/25"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20211",
+        "cuoi-ky",
+        "scanned",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20211",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+        "pages": [
+          12
+        ],
+        "extraction_method": "visual_read",
+        "confidence": "medium",
+        "notes": "Ảnh chụp màn hình đề thi 20211 (không kèm đáp án chính thức); đã render và bảo toàn ảnh trang gốc."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20211-p13",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20211",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20211 — Trang 13",
+      "question_text": "[Câu hỏi dạng ảnh chụp màn hình — xem ảnh trang 13]",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20211-scan-p013",
+          "file": "assets/img-ktpm-exam20211-scan-p013.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20211-scan-p013.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+          "page": 13,
+          "role": "full_page_scan",
+          "caption": "Ảnh chụp màn hình đề thi cuối kỳ 20211 trang 13/25"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20211",
+        "cuoi-ky",
+        "scanned",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20211",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+        "pages": [
+          13
+        ],
+        "extraction_method": "visual_read",
+        "confidence": "medium",
+        "notes": "Ảnh chụp màn hình đề thi 20211 (không kèm đáp án chính thức); đã render và bảo toàn ảnh trang gốc."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20211-p14",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20211",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20211 — Trang 14",
+      "question_text": "[Câu hỏi dạng ảnh chụp màn hình — xem ảnh trang 14]",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20211-scan-p014",
+          "file": "assets/img-ktpm-exam20211-scan-p014.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20211-scan-p014.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+          "page": 14,
+          "role": "full_page_scan",
+          "caption": "Ảnh chụp màn hình đề thi cuối kỳ 20211 trang 14/25"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20211",
+        "cuoi-ky",
+        "scanned",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20211",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+        "pages": [
+          14
+        ],
+        "extraction_method": "visual_read",
+        "confidence": "medium",
+        "notes": "Ảnh chụp màn hình đề thi 20211 (không kèm đáp án chính thức); đã render và bảo toàn ảnh trang gốc."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20211-p15",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20211",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20211 — Trang 15",
+      "question_text": "[Câu hỏi dạng ảnh chụp màn hình — xem ảnh trang 15]",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20211-scan-p015",
+          "file": "assets/img-ktpm-exam20211-scan-p015.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20211-scan-p015.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+          "page": 15,
+          "role": "full_page_scan",
+          "caption": "Ảnh chụp màn hình đề thi cuối kỳ 20211 trang 15/25"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20211",
+        "cuoi-ky",
+        "scanned",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20211",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+        "pages": [
+          15
+        ],
+        "extraction_method": "visual_read",
+        "confidence": "medium",
+        "notes": "Ảnh chụp màn hình đề thi 20211 (không kèm đáp án chính thức); đã render và bảo toàn ảnh trang gốc."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20211-p16",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20211",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20211 — Trang 16",
+      "question_text": "[Câu hỏi dạng ảnh chụp màn hình — xem ảnh trang 16]",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20211-scan-p016",
+          "file": "assets/img-ktpm-exam20211-scan-p016.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20211-scan-p016.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+          "page": 16,
+          "role": "full_page_scan",
+          "caption": "Ảnh chụp màn hình đề thi cuối kỳ 20211 trang 16/25"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20211",
+        "cuoi-ky",
+        "scanned",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20211",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+        "pages": [
+          16
+        ],
+        "extraction_method": "visual_read",
+        "confidence": "medium",
+        "notes": "Ảnh chụp màn hình đề thi 20211 (không kèm đáp án chính thức); đã render và bảo toàn ảnh trang gốc."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20211-p17",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20211",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20211 — Trang 17",
+      "question_text": "[Câu hỏi dạng ảnh chụp màn hình — xem ảnh trang 17]",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20211-scan-p017",
+          "file": "assets/img-ktpm-exam20211-scan-p017.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20211-scan-p017.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+          "page": 17,
+          "role": "full_page_scan",
+          "caption": "Ảnh chụp màn hình đề thi cuối kỳ 20211 trang 17/25"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20211",
+        "cuoi-ky",
+        "scanned",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20211",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+        "pages": [
+          17
+        ],
+        "extraction_method": "visual_read",
+        "confidence": "medium",
+        "notes": "Ảnh chụp màn hình đề thi 20211 (không kèm đáp án chính thức); đã render và bảo toàn ảnh trang gốc."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20211-p18",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20211",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20211 — Trang 18",
+      "question_text": "[Câu hỏi dạng ảnh chụp màn hình — xem ảnh trang 18]",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20211-scan-p018",
+          "file": "assets/img-ktpm-exam20211-scan-p018.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20211-scan-p018.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+          "page": 18,
+          "role": "full_page_scan",
+          "caption": "Ảnh chụp màn hình đề thi cuối kỳ 20211 trang 18/25"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20211",
+        "cuoi-ky",
+        "scanned",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20211",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+        "pages": [
+          18
+        ],
+        "extraction_method": "visual_read",
+        "confidence": "medium",
+        "notes": "Ảnh chụp màn hình đề thi 20211 (không kèm đáp án chính thức); đã render và bảo toàn ảnh trang gốc."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20211-p19",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20211",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20211 — Trang 19",
+      "question_text": "[Câu hỏi dạng ảnh chụp màn hình — xem ảnh trang 19]",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20211-scan-p019",
+          "file": "assets/img-ktpm-exam20211-scan-p019.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20211-scan-p019.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+          "page": 19,
+          "role": "full_page_scan",
+          "caption": "Ảnh chụp màn hình đề thi cuối kỳ 20211 trang 19/25"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20211",
+        "cuoi-ky",
+        "scanned",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20211",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+        "pages": [
+          19
+        ],
+        "extraction_method": "visual_read",
+        "confidence": "medium",
+        "notes": "Ảnh chụp màn hình đề thi 20211 (không kèm đáp án chính thức); đã render và bảo toàn ảnh trang gốc."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20211-p20",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20211",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20211 — Trang 20",
+      "question_text": "[Câu hỏi dạng ảnh chụp màn hình — xem ảnh trang 20]",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20211-scan-p020",
+          "file": "assets/img-ktpm-exam20211-scan-p020.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20211-scan-p020.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+          "page": 20,
+          "role": "full_page_scan",
+          "caption": "Ảnh chụp màn hình đề thi cuối kỳ 20211 trang 20/25"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20211",
+        "cuoi-ky",
+        "scanned",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20211",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+        "pages": [
+          20
+        ],
+        "extraction_method": "visual_read",
+        "confidence": "medium",
+        "notes": "Ảnh chụp màn hình đề thi 20211 (không kèm đáp án chính thức); đã render và bảo toàn ảnh trang gốc."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20211-p21",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20211",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20211 — Trang 21",
+      "question_text": "[Câu hỏi dạng ảnh chụp màn hình — xem ảnh trang 21]",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20211-scan-p021",
+          "file": "assets/img-ktpm-exam20211-scan-p021.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20211-scan-p021.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+          "page": 21,
+          "role": "full_page_scan",
+          "caption": "Ảnh chụp màn hình đề thi cuối kỳ 20211 trang 21/25"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20211",
+        "cuoi-ky",
+        "scanned",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20211",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+        "pages": [
+          21
+        ],
+        "extraction_method": "visual_read",
+        "confidence": "medium",
+        "notes": "Ảnh chụp màn hình đề thi 20211 (không kèm đáp án chính thức); đã render và bảo toàn ảnh trang gốc."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20211-p22",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20211",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20211 — Trang 22",
+      "question_text": "[Câu hỏi dạng ảnh chụp màn hình — xem ảnh trang 22]",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20211-scan-p022",
+          "file": "assets/img-ktpm-exam20211-scan-p022.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20211-scan-p022.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+          "page": 22,
+          "role": "full_page_scan",
+          "caption": "Ảnh chụp màn hình đề thi cuối kỳ 20211 trang 22/25"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20211",
+        "cuoi-ky",
+        "scanned",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20211",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+        "pages": [
+          22
+        ],
+        "extraction_method": "visual_read",
+        "confidence": "medium",
+        "notes": "Ảnh chụp màn hình đề thi 20211 (không kèm đáp án chính thức); đã render và bảo toàn ảnh trang gốc."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20211-p23",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20211",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20211 — Trang 23",
+      "question_text": "[Câu hỏi dạng ảnh chụp màn hình — xem ảnh trang 23]",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20211-scan-p023",
+          "file": "assets/img-ktpm-exam20211-scan-p023.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20211-scan-p023.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+          "page": 23,
+          "role": "full_page_scan",
+          "caption": "Ảnh chụp màn hình đề thi cuối kỳ 20211 trang 23/25"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20211",
+        "cuoi-ky",
+        "scanned",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20211",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+        "pages": [
+          23
+        ],
+        "extraction_method": "visual_read",
+        "confidence": "medium",
+        "notes": "Ảnh chụp màn hình đề thi 20211 (không kèm đáp án chính thức); đã render và bảo toàn ảnh trang gốc."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20211-p24",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20211",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20211 — Trang 24",
+      "question_text": "(IT3180- Final Exam) - Page 1 Software Engineering Department SOICT, HUST Final Exam Time: 90 minutes Date: Course Code: IT3180 Course Name: Introduction to Software Engineering 20211 Student Name : …………………………………………………………………………. Student ID. :…………………… …………………… Class Code: …………………… (Không được sử dụng tài liệu, không trao đổi và làm việc nhóm, bài giống nhau đều 0). Phần 1.(4đ) Sinh viên thi trực tiếp trên hệ thống thi của trường, thời gian 30p, 4 điểm (20 câu) Thời gian: 18h30-19h00 Phần 2 – Viết trực tiếp lên giấy thi (6đ) – Thời gian: 60p (Từ 19h10-20h10). Yêu cầu giấy thi: giấy A4 hoặc giấy từ vở ghi chép, ghi rõ các thông tin sau: - Họ tên sinh viên: - MSSV Cho một case study được mô tả như dưới đây: Một cửa hàng bán đồ ăn nhanh FastFood muốn xây dựng một hệ thống bán hàng và đặt hàng online cho phép người dùng có thể sử dụng trình duyệt web để thực hiện đặt hàng các món ăn và giao về nhà. Để đặt hàng, người dùng sẽ tìm kiếm các sản phẩm mình cần để đặt hàng, khi tìm kiếm theo keyword (pizza, coca, spagheti,…) thì hệ thống sẽ hiển thị ra các sản phẩm có cùng từ khoá trong tên, người dùng có thể xem chi tiết từng sản phẩm, thêm sản phẩm vào giỏ hàng. Nếu không muốn tìm kiếm theo từ khoá, có thể từ menu của trang chủ, lựa chọn các hạng mục sản phẩm mình muốn và xem danh sách các sản phẩm có trong hạng mục đó, rồi thêm sản phẩm vào giỏ hàng giống như trường hợp trên. Giả sử rằng, hệ thống phân chia ra 3 hạng mục chính: món khai vị, món chính, món tráng miệng. Trong từng hạng mục sẽ có các sản phẩm tương ứng. Khi khách hàng đã chọn xong các sản phẩm và tiến hành đặt hàng, sẽ cần điền các thông tin liên quan: địa chỉ giao hàng (họ tên, số điện thoại, email, địa chỉ chi tiết) và lựa chọn phương thức thanh toán: (i) bằng tiền mặt (2) bằng thẻ tín dụng. Tuỳ phương thức thanh toán mà sau đó khách hàng sẽ điền tiếp các thông tin liên quan. Hệ thống cũng cho phép khách hàng có thể tạo tài khoản mới để lưu trữ các thông tin của khách hàng phục vụ cho các lần đặt hàng tiếp theo. Questions: 1. (1.5 points) Hãy vẽ biểu đồ usecase mô tả cho use-case đặt hàng, đặt tên là PlaceOrder. Sinh viên cần phải vẽ được quan hệ với các usecase khác RegisterCustomer – cho phép khách hàng tạo tài khoản mới và đăng nhập hệ thống và Payment cho phép khách hàng có thể thực hiện một trong 2 phương án thanh toán (i) Cash (ii) CreditCard. 2. (1.5 points) Bằng kinh nghiệm của mình đối với việc sử dụng các hệ thống thương mại điện tử hiện có trên thị trường, hãy vẽ bảng mô tả chi tiết usecase PlaceOrder. 3. (2.0 points) Để phát triển module PlaceOrder, các class sau được xem xét trong hệ: OrderInfo, OrderItem, Pizza, Drink, User and PlaceOrderControl.",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [],
+      "tags": [
+        "past-exam",
+        "20211",
+        "cuoi-ky",
+        "scanned"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20211",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+        "pages": [
+          24
+        ],
+        "extraction_method": "direct_text",
+        "confidence": "medium",
+        "notes": "Ảnh chụp màn hình đề thi 20211 (không kèm đáp án chính thức); đã render và bảo toàn ảnh trang gốc."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20211-p25",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20211",
+      "exam_kind": "cuoi_ky",
+      "chapter": null,
+      "topic": "Đề thi cuối kỳ 20211 — Trang 25",
+      "question_text": "(IT3180- Final Exam) - Page 2 Hãy xây dựng chi tiết biểu đồ class cho module này bằng cách thêm các quan hệ giữa các class, các thuộc tính, các phương thức hoặc các class khác nếu cần thiết. 4. (1.0 points) Đối với phương thức thanh toán, hiện tại đang có 2 hình thức được cho phép là PayByCash và PayByCreditCard. Tuy nhiên, trong tương lai, cần phải xem xét thêm các hình thức thanh toán khác là PayByMoMo, PayByZalopay etc. Dựa trên các kinh nghiệm đã làm với project môn học và ý tưởng của chính mình, em hãy thử đưa ra giải pháp để có thể xem xét các loại phương pháp thanh toán nói trên. --------------------HẾT--------------------",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [],
+      "tags": [
+        "past-exam",
+        "20211",
+        "cuoi-ky",
+        "scanned"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20211",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-cuối-kì-20211.pdf",
+        "pages": [
+          25
+        ],
+        "extraction_method": "direct_text",
+        "confidence": "medium",
+        "notes": "Ảnh chụp màn hình đề thi 20211 (không kèm đáp án chính thức); đã render và bảo toàn ảnh trang gốc."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20221-mock-p01",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20221-mock",
+      "exam_kind": "thi_thu",
+      "chapter": null,
+      "topic": "Đề thi thử kỳ 20221 — Trang 1",
+      "question_text": "[Trang scan có khoanh tay của sinh viên — xem ảnh trang 1]",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20221-mock-p001",
+          "file": "assets/img-ktpm-exam20221-mock-p001.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20221-mock-p001.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-thi-thử-kì-20221.pdf",
+          "page": 1,
+          "role": "full_page_scan",
+          "caption": "Trang scan đề thi thử 20221 trang 1/22 (chứa khoanh tay chưa kiểm chứng)"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20221",
+        "mock",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20221-mock",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-thi-thử-kì-20221.pdf",
+        "pages": [
+          1
+        ],
+        "extraction_method": "mixed",
+        "confidence": "medium",
+        "notes": "Lưu ý: vòng tròn đỏ trên bản scan là ghi chú tay của thí sinh, KHÔNG phải đáp án chính thức nên answer_status để not_provided."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20221-mock-p02",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20221-mock",
+      "exam_kind": "thi_thu",
+      "chapter": null,
+      "topic": "Đề thi thử kỳ 20221 — Trang 2",
+      "question_text": "[Trang scan có khoanh tay của sinh viên — xem ảnh trang 2]",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20221-mock-p002",
+          "file": "assets/img-ktpm-exam20221-mock-p002.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20221-mock-p002.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-thi-thử-kì-20221.pdf",
+          "page": 2,
+          "role": "full_page_scan",
+          "caption": "Trang scan đề thi thử 20221 trang 2/22 (chứa khoanh tay chưa kiểm chứng)"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20221",
+        "mock",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20221-mock",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-thi-thử-kì-20221.pdf",
+        "pages": [
+          2
+        ],
+        "extraction_method": "mixed",
+        "confidence": "medium",
+        "notes": "Lưu ý: vòng tròn đỏ trên bản scan là ghi chú tay của thí sinh, KHÔNG phải đáp án chính thức nên answer_status để not_provided."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20221-mock-p03",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20221-mock",
+      "exam_kind": "thi_thu",
+      "chapter": null,
+      "topic": "Đề thi thử kỳ 20221 — Trang 3",
+      "question_text": "[Trang scan có khoanh tay của sinh viên — xem ảnh trang 3]",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20221-mock-p003",
+          "file": "assets/img-ktpm-exam20221-mock-p003.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20221-mock-p003.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-thi-thử-kì-20221.pdf",
+          "page": 3,
+          "role": "full_page_scan",
+          "caption": "Trang scan đề thi thử 20221 trang 3/22 (chứa khoanh tay chưa kiểm chứng)"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20221",
+        "mock",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20221-mock",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-thi-thử-kì-20221.pdf",
+        "pages": [
+          3
+        ],
+        "extraction_method": "mixed",
+        "confidence": "medium",
+        "notes": "Lưu ý: vòng tròn đỏ trên bản scan là ghi chú tay của thí sinh, KHÔNG phải đáp án chính thức nên answer_status để not_provided."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20221-mock-p04",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20221-mock",
+      "exam_kind": "thi_thu",
+      "chapter": null,
+      "topic": "Đề thi thử kỳ 20221 — Trang 4",
+      "question_text": "[Trang scan có khoanh tay của sinh viên — xem ảnh trang 4]",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20221-mock-p004",
+          "file": "assets/img-ktpm-exam20221-mock-p004.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20221-mock-p004.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-thi-thử-kì-20221.pdf",
+          "page": 4,
+          "role": "full_page_scan",
+          "caption": "Trang scan đề thi thử 20221 trang 4/22 (chứa khoanh tay chưa kiểm chứng)"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20221",
+        "mock",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20221-mock",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-thi-thử-kì-20221.pdf",
+        "pages": [
+          4
+        ],
+        "extraction_method": "mixed",
+        "confidence": "medium",
+        "notes": "Lưu ý: vòng tròn đỏ trên bản scan là ghi chú tay của thí sinh, KHÔNG phải đáp án chính thức nên answer_status để not_provided."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20221-mock-p05",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20221-mock",
+      "exam_kind": "thi_thu",
+      "chapter": null,
+      "topic": "Đề thi thử kỳ 20221 — Trang 5",
+      "question_text": "[Trang scan có khoanh tay của sinh viên — xem ảnh trang 5]",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20221-mock-p005",
+          "file": "assets/img-ktpm-exam20221-mock-p005.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20221-mock-p005.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-thi-thử-kì-20221.pdf",
+          "page": 5,
+          "role": "full_page_scan",
+          "caption": "Trang scan đề thi thử 20221 trang 5/22 (chứa khoanh tay chưa kiểm chứng)"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20221",
+        "mock",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20221-mock",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-thi-thử-kì-20221.pdf",
+        "pages": [
+          5
+        ],
+        "extraction_method": "mixed",
+        "confidence": "medium",
+        "notes": "Lưu ý: vòng tròn đỏ trên bản scan là ghi chú tay của thí sinh, KHÔNG phải đáp án chính thức nên answer_status để not_provided."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20221-mock-p06",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20221-mock",
+      "exam_kind": "thi_thu",
+      "chapter": null,
+      "topic": "Đề thi thử kỳ 20221 — Trang 6",
+      "question_text": "[Trang scan có khoanh tay của sinh viên — xem ảnh trang 6]",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20221-mock-p006",
+          "file": "assets/img-ktpm-exam20221-mock-p006.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20221-mock-p006.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-thi-thử-kì-20221.pdf",
+          "page": 6,
+          "role": "full_page_scan",
+          "caption": "Trang scan đề thi thử 20221 trang 6/22 (chứa khoanh tay chưa kiểm chứng)"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20221",
+        "mock",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20221-mock",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-thi-thử-kì-20221.pdf",
+        "pages": [
+          6
+        ],
+        "extraction_method": "mixed",
+        "confidence": "medium",
+        "notes": "Lưu ý: vòng tròn đỏ trên bản scan là ghi chú tay của thí sinh, KHÔNG phải đáp án chính thức nên answer_status để not_provided."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20221-mock-p07",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20221-mock",
+      "exam_kind": "thi_thu",
+      "chapter": null,
+      "topic": "Đề thi thử kỳ 20221 — Trang 7",
+      "question_text": "[Trang scan có khoanh tay của sinh viên — xem ảnh trang 7]",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20221-mock-p007",
+          "file": "assets/img-ktpm-exam20221-mock-p007.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20221-mock-p007.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-thi-thử-kì-20221.pdf",
+          "page": 7,
+          "role": "full_page_scan",
+          "caption": "Trang scan đề thi thử 20221 trang 7/22 (chứa khoanh tay chưa kiểm chứng)"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20221",
+        "mock",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20221-mock",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-thi-thử-kì-20221.pdf",
+        "pages": [
+          7
+        ],
+        "extraction_method": "mixed",
+        "confidence": "medium",
+        "notes": "Lưu ý: vòng tròn đỏ trên bản scan là ghi chú tay của thí sinh, KHÔNG phải đáp án chính thức nên answer_status để not_provided."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20221-mock-p08",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20221-mock",
+      "exam_kind": "thi_thu",
+      "chapter": null,
+      "topic": "Đề thi thử kỳ 20221 — Trang 8",
+      "question_text": "[Trang scan có khoanh tay của sinh viên — xem ảnh trang 8]",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20221-mock-p008",
+          "file": "assets/img-ktpm-exam20221-mock-p008.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20221-mock-p008.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-thi-thử-kì-20221.pdf",
+          "page": 8,
+          "role": "full_page_scan",
+          "caption": "Trang scan đề thi thử 20221 trang 8/22 (chứa khoanh tay chưa kiểm chứng)"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20221",
+        "mock",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20221-mock",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-thi-thử-kì-20221.pdf",
+        "pages": [
+          8
+        ],
+        "extraction_method": "mixed",
+        "confidence": "medium",
+        "notes": "Lưu ý: vòng tròn đỏ trên bản scan là ghi chú tay của thí sinh, KHÔNG phải đáp án chính thức nên answer_status để not_provided."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20221-mock-p09",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20221-mock",
+      "exam_kind": "thi_thu",
+      "chapter": null,
+      "topic": "Đề thi thử kỳ 20221 — Trang 9",
+      "question_text": "[Trang scan có khoanh tay của sinh viên — xem ảnh trang 9]",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20221-mock-p009",
+          "file": "assets/img-ktpm-exam20221-mock-p009.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20221-mock-p009.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-thi-thử-kì-20221.pdf",
+          "page": 9,
+          "role": "full_page_scan",
+          "caption": "Trang scan đề thi thử 20221 trang 9/22 (chứa khoanh tay chưa kiểm chứng)"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20221",
+        "mock",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20221-mock",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-thi-thử-kì-20221.pdf",
+        "pages": [
+          9
+        ],
+        "extraction_method": "mixed",
+        "confidence": "medium",
+        "notes": "Lưu ý: vòng tròn đỏ trên bản scan là ghi chú tay của thí sinh, KHÔNG phải đáp án chính thức nên answer_status để not_provided."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20221-mock-p10",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20221-mock",
+      "exam_kind": "thi_thu",
+      "chapter": null,
+      "topic": "Đề thi thử kỳ 20221 — Trang 10",
+      "question_text": "[Trang scan có khoanh tay của sinh viên — xem ảnh trang 10]",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20221-mock-p010",
+          "file": "assets/img-ktpm-exam20221-mock-p010.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20221-mock-p010.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-thi-thử-kì-20221.pdf",
+          "page": 10,
+          "role": "full_page_scan",
+          "caption": "Trang scan đề thi thử 20221 trang 10/22 (chứa khoanh tay chưa kiểm chứng)"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20221",
+        "mock",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20221-mock",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-thi-thử-kì-20221.pdf",
+        "pages": [
+          10
+        ],
+        "extraction_method": "mixed",
+        "confidence": "medium",
+        "notes": "Lưu ý: vòng tròn đỏ trên bản scan là ghi chú tay của thí sinh, KHÔNG phải đáp án chính thức nên answer_status để not_provided."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20221-mock-p11",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20221-mock",
+      "exam_kind": "thi_thu",
+      "chapter": null,
+      "topic": "Đề thi thử kỳ 20221 — Trang 11",
+      "question_text": "[Trang scan có khoanh tay của sinh viên — xem ảnh trang 11]",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20221-mock-p011",
+          "file": "assets/img-ktpm-exam20221-mock-p011.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20221-mock-p011.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-thi-thử-kì-20221.pdf",
+          "page": 11,
+          "role": "full_page_scan",
+          "caption": "Trang scan đề thi thử 20221 trang 11/22 (chứa khoanh tay chưa kiểm chứng)"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20221",
+        "mock",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20221-mock",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-thi-thử-kì-20221.pdf",
+        "pages": [
+          11
+        ],
+        "extraction_method": "mixed",
+        "confidence": "medium",
+        "notes": "Lưu ý: vòng tròn đỏ trên bản scan là ghi chú tay của thí sinh, KHÔNG phải đáp án chính thức nên answer_status để not_provided."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20221-mock-p12",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20221-mock",
+      "exam_kind": "thi_thu",
+      "chapter": null,
+      "topic": "Đề thi thử kỳ 20221 — Trang 12",
+      "question_text": "[Trang scan có khoanh tay của sinh viên — xem ảnh trang 12]",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20221-mock-p012",
+          "file": "assets/img-ktpm-exam20221-mock-p012.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20221-mock-p012.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-thi-thử-kì-20221.pdf",
+          "page": 12,
+          "role": "full_page_scan",
+          "caption": "Trang scan đề thi thử 20221 trang 12/22 (chứa khoanh tay chưa kiểm chứng)"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20221",
+        "mock",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20221-mock",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-thi-thử-kì-20221.pdf",
+        "pages": [
+          12
+        ],
+        "extraction_method": "mixed",
+        "confidence": "medium",
+        "notes": "Lưu ý: vòng tròn đỏ trên bản scan là ghi chú tay của thí sinh, KHÔNG phải đáp án chính thức nên answer_status để not_provided."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20221-mock-p13",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20221-mock",
+      "exam_kind": "thi_thu",
+      "chapter": null,
+      "topic": "Đề thi thử kỳ 20221 — Trang 13",
+      "question_text": "[Trang scan có khoanh tay của sinh viên — xem ảnh trang 13]",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20221-mock-p013",
+          "file": "assets/img-ktpm-exam20221-mock-p013.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20221-mock-p013.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-thi-thử-kì-20221.pdf",
+          "page": 13,
+          "role": "full_page_scan",
+          "caption": "Trang scan đề thi thử 20221 trang 13/22 (chứa khoanh tay chưa kiểm chứng)"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20221",
+        "mock",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20221-mock",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-thi-thử-kì-20221.pdf",
+        "pages": [
+          13
+        ],
+        "extraction_method": "mixed",
+        "confidence": "medium",
+        "notes": "Lưu ý: vòng tròn đỏ trên bản scan là ghi chú tay của thí sinh, KHÔNG phải đáp án chính thức nên answer_status để not_provided."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20221-mock-p14",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20221-mock",
+      "exam_kind": "thi_thu",
+      "chapter": null,
+      "topic": "Đề thi thử kỳ 20221 — Trang 14",
+      "question_text": "[Trang scan có khoanh tay của sinh viên — xem ảnh trang 14]",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20221-mock-p014",
+          "file": "assets/img-ktpm-exam20221-mock-p014.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20221-mock-p014.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-thi-thử-kì-20221.pdf",
+          "page": 14,
+          "role": "full_page_scan",
+          "caption": "Trang scan đề thi thử 20221 trang 14/22 (chứa khoanh tay chưa kiểm chứng)"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20221",
+        "mock",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20221-mock",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-thi-thử-kì-20221.pdf",
+        "pages": [
+          14
+        ],
+        "extraction_method": "mixed",
+        "confidence": "medium",
+        "notes": "Lưu ý: vòng tròn đỏ trên bản scan là ghi chú tay của thí sinh, KHÔNG phải đáp án chính thức nên answer_status để not_provided."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20221-mock-p15",
+      "subject": "ktpm",
+      "type": "mcq",
+      "exam_term": "20221-mock",
+      "exam_kind": "thi_thu",
+      "chapter": null,
+      "topic": "Đề thi thử kỳ 20221 — Trang 15",
+      "question_text": "[Trang scan có khoanh tay của sinh viên — xem ảnh trang 15]",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [
+        {
+          "id": "img-ktpm-exam20221-mock-p015",
+          "file": "assets/img-ktpm-exam20221-mock-p015.png",
+          "repo_path": "antigravity-knowledge/ky-thuat-phan-mem/assets/img-ktpm-exam20221-mock-p015.png",
+          "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-thi-thử-kì-20221.pdf",
+          "page": 15,
+          "role": "full_page_scan",
+          "caption": "Trang scan đề thi thử 20221 trang 15/22 (chứa khoanh tay chưa kiểm chứng)"
+        }
+      ],
+      "tags": [
+        "past-exam",
+        "20221",
+        "mock",
+        "has-image"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20221-mock",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-thi-thử-kì-20221.pdf",
+        "pages": [
+          15
+        ],
+        "extraction_method": "mixed",
+        "confidence": "medium",
+        "notes": "Lưu ý: vòng tròn đỏ trên bản scan là ghi chú tay của thí sinh, KHÔNG phải đáp án chính thức nên answer_status để not_provided."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20221-mock-p16",
+      "subject": "ktpm",
+      "type": "essay",
+      "exam_term": "20221-mock",
+      "exam_kind": "thi_thu",
+      "chapter": null,
+      "topic": "Đề thi thử kỳ 20221 — Trang 16",
+      "question_text": "16:40 06/03/2023 Trắc nghiệm | Thi thử | Chương trình học của IT3180 | MOOC daotao.ai https://study.soict.ai/courses/course-v1:SoICT+IT3180+2022-1/courseware/1e6e67f7fc334f5e9f1771fa857cdb57/9696266a7ab549248b71f5fbddd4eba3/?child=first&fbclid=IwAR31tFy8GpGkp5gBNfql7imPPT4NZnB3… 1/7 Kết Thúc Bài Thi Của Tôi 0:20:03  Bạn đang tham gia \"Thi thử\" là một kỳ thi tính giờ. Đồng hồ ở bên phải hiển thị thời gian còn lại trong bài thi. Để nhận được điểm cho các câu hỏi, bạn phải chọn \"Gửi\" cho từng câu hỏi trước khi bạn chọn \"Kết thúc bài thi của tôi\". Hiển thị rút gọn Trắc nghiệm #6c09ca 1.0 điểm (không tích lũy, không hiển thị kết quả Trong lược đồ DFDs, các tương tác giữa người dùng với hệ thống được biểu thị bằng: #9c4e09 1.0 điểm (không tích lũy, không hiển thị kết quả Lựa chọn nào sau đây không phải là đặc trưng của sản phẩm phần mềm? #83a090 1.0 điểm (không tích lũy, không hiển thị kết quả  Khóa học  Tổng kết và ôn tập  Thi thử  Trắc nghiệm Khoanh tròn Tam giác Mũi tên Hình chữ nhật Gửi Phần mềm có chi phí phát triển rất cao Phần mềm không bị thoái hoá như phần cứng và các thiết bị vật lý khác Phần mềm là hàng hoá vô hình, được phát triển theo nhóm Phần mềm thường xuyên phải đối mặt với sự thay đổi Gửi",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [],
+      "tags": [
+        "past-exam",
+        "20221",
+        "mock"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20221-mock",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-thi-thử-kì-20221.pdf",
+        "pages": [
+          16
+        ],
+        "extraction_method": "direct_text",
+        "confidence": "medium",
+        "notes": "Lưu ý: vòng tròn đỏ trên bản scan là ghi chú tay của thí sinh, KHÔNG phải đáp án chính thức nên answer_status để not_provided."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20221-mock-p17",
+      "subject": "ktpm",
+      "type": "essay",
+      "exam_term": "20221-mock",
+      "exam_kind": "thi_thu",
+      "chapter": null,
+      "topic": "Đề thi thử kỳ 20221 — Trang 17",
+      "question_text": "16:40 06/03/2023 Trắc nghiệm | Thi thử | Chương trình học của IT3180 | MOOC daotao.ai https://study.soict.ai/courses/course-v1:SoICT+IT3180+2022-1/courseware/1e6e67f7fc334f5e9f1771fa857cdb57/9696266a7ab549248b71f5fbddd4eba3/?child=first&fbclid=IwAR31tFy8GpGkp5gBNfql7imPPT4NZnB3… 2/7 Các kết quả trong giai đoạn thiết kế biểu diễn một bức tranh hoàn chỉnh của phần mềm, bao gồm: #c6b23a 1.0 điểm (không tích lũy, không hiển thị kết quả Thời gian muộn nhất có thể mà một hoạt động có thể hoàn thành mà không làm chậm dự án được gọi là: #6804ed 1.0 điểm (không tích lũy, không hiển thị kết quả Sản phẩm nào được bàn giao vào cuối mỗi sprint trong mô hình Agile? #8c2fc4 1.0 điểm (không tích lũy, không hiển thị kết quả Kiến trúc Giao diện Tất cả các đáp án Dữ liệu Gửi LFT EST EFT LST Gửi Một tài liệu chứa các trường hợp kiểm thử của sprint hiện tại Một thành phần gia tăng của phần mềm đang phát triển Các wireframes thiết kế giao diện người dùng Một tài liệu kiến trúc giải pháp Gửi",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [],
+      "tags": [
+        "past-exam",
+        "20221",
+        "mock"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20221-mock",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-thi-thử-kì-20221.pdf",
+        "pages": [
+          17
+        ],
+        "extraction_method": "direct_text",
+        "confidence": "medium",
+        "notes": "Lưu ý: vòng tròn đỏ trên bản scan là ghi chú tay của thí sinh, KHÔNG phải đáp án chính thức nên answer_status để not_provided."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20221-mock-p18",
+      "subject": "ktpm",
+      "type": "essay",
+      "exam_term": "20221-mock",
+      "exam_kind": "thi_thu",
+      "chapter": null,
+      "topic": "Đề thi thử kỳ 20221 — Trang 18",
+      "question_text": "16:40 06/03/2023 Trắc nghiệm | Thi thử | Chương trình học của IT3180 | MOOC daotao.ai https://study.soict.ai/courses/course-v1:SoICT+IT3180+2022-1/courseware/1e6e67f7fc334f5e9f1771fa857cdb57/9696266a7ab549248b71f5fbddd4eba3/?child=first&fbclid=IwAR31tFy8GpGkp5gBNfql7imPPT4NZnB3… 3/7 Đâu là bước đầu tiên trong quá trình phân tích yêu cầu phần mềm? #0a4b92 1.0 điểm (không tích lũy, không hiển thị kết quả Git Pull là sự kết hợp của: #de66cb 1.0 điểm (không tích lũy, không hiển thị kết quả Yếu tố nào là cần thiết cho việc xây dựng được đường trọng yếu (critical path) trong quản lý dự án? #6f5d68 1.0 điểm (không tích lũy, không hiển thị kết quả Thu thập các yêu cầu Tất cả các lựa chọn trên đều đúng Liệt kê các yêu cầu Xác định các bên liên quan trong hệ thống Gửi branch và checkout fetch và merge add và commit commit và merge Gửi Ngày kết thúc dự án và ước lượng thời gian hoàn thành công việc Đồ thị mạng và ma trận trách nhiệm của các thành viên Chỉ cần ước lượng về thời gian hoàn thành các công việc Ước lượng thời gian hoàn thành các công việc và đồ thị mạng (Network diagram) Gửi",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [],
+      "tags": [
+        "past-exam",
+        "20221",
+        "mock"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20221-mock",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-thi-thử-kì-20221.pdf",
+        "pages": [
+          18
+        ],
+        "extraction_method": "direct_text",
+        "confidence": "medium",
+        "notes": "Lưu ý: vòng tròn đỏ trên bản scan là ghi chú tay của thí sinh, KHÔNG phải đáp án chính thức nên answer_status để not_provided."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20221-mock-p19",
+      "subject": "ktpm",
+      "type": "essay",
+      "exam_term": "20221-mock",
+      "exam_kind": "thi_thu",
+      "chapter": null,
+      "topic": "Đề thi thử kỳ 20221 — Trang 19",
+      "question_text": "16:40 06/03/2023 Trắc nghiệm | Thi thử | Chương trình học của IT3180 | MOOC daotao.ai https://study.soict.ai/courses/course-v1:SoICT+IT3180+2022-1/courseware/1e6e67f7fc334f5e9f1771fa857cdb57/9696266a7ab549248b71f5fbddd4eba3/?child=first&fbclid=IwAR31tFy8GpGkp5gBNfql7imPPT4NZnB3… 4/7 Lựa chọn đáp án không phải là ràng buộc của một dự án. #b14ed4 1.0 điểm (không tích lũy, không hiển thị kết quả Rủi ro của quá trình phát triển phần mềm đến từ việc ....... #5280ec 1.0 điểm (không tích lũy, không hiển thị kết quả Mô hình Agile dựa trên các mô hình nào sau đây? #875e14 1.0 điểm (không tích lũy, không hiển thị kết quả Phạm vi dự án Tài nguyên dự án Ngân sách dự án Đội nhóm phát triển Gửi Một yếu tố đến từ việc thay đổi hoặc cập nhật của các công cụ hoặc thư viện được sử dụng trong quá trình phát triển phần mềm Phần mềm đáp ứng chậm với một yêu cầu (request) của người dùng Giao diện của phần mềm gây khó hiểu cho người dùng Một chức năng nào đó của phần mềm không chạy đúng như trong đặc tả yêu cầu của khách hàng hoặc một tác vụ nào đó vượt quá thời gian dự đoán ban đầu Gửi Tăng dần - Incremental Lặp - Iterative Incremental & Iterative Tuyến tính - Linear Gửi",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [],
+      "tags": [
+        "past-exam",
+        "20221",
+        "mock"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20221-mock",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-thi-thử-kì-20221.pdf",
+        "pages": [
+          19
+        ],
+        "extraction_method": "direct_text",
+        "confidence": "medium",
+        "notes": "Lưu ý: vòng tròn đỏ trên bản scan là ghi chú tay của thí sinh, KHÔNG phải đáp án chính thức nên answer_status để not_provided."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20221-mock-p20",
+      "subject": "ktpm",
+      "type": "essay",
+      "exam_term": "20221-mock",
+      "exam_kind": "thi_thu",
+      "chapter": null,
+      "topic": "Đề thi thử kỳ 20221 — Trang 20",
+      "question_text": "16:40 06/03/2023 Trắc nghiệm | Thi thử | Chương trình học của IT3180 | MOOC daotao.ai https://study.soict.ai/courses/course-v1:SoICT+IT3180+2022-1/courseware/1e6e67f7fc334f5e9f1771fa857cdb57/9696266a7ab549248b71f5fbddd4eba3/?child=first&fbclid=IwAR31tFy8GpGkp5gBNfql7imPPT4NZnB3… 5/7 Kỹ thuật kiểm thử dựa trên bao phủ các câu lệnh mã nguồn cho phép kiểm chứng được tất cả mọi câu lệnh trong chương trình hay không? #12e544 1.0 điểm (không tích lũy, không hiển thị kết quả Nhiệm vụ Quản lý cấu hình phần mềm (Software Configuration Management (SCM)) #8c4c04 1.0 điểm (không tích lũy, không hiển thị kết quả Đâu là mô tả đúng về qui trình đánh giá giao diện người dùng? #bc4cd5 1.0 điểm (không tích lũy, không hiển thị kết quả Trong các liệt kê sau, liệt kê nào chỉ chứa các ứng dụng hệ thống? Đúng Sai Gửi Là quản lý con ngừoi Quản lý các hệ thống đang phát triển và kiểm soát các chi phí liên quan Quản lý tất cả các yếu tố trên Quản lý các phiển bản của hệ thống (versions) Gửi Đánh giá tuần tự Tuần tự và lặp kiểu tăng trưởng Đánh giá bởi các kỹ thuật khác nhau tùy theo giai đoạn xây dựng giao diện người dùng Giao diện người dùng được đánh giá lặp qua nhiều vòng Gửi MySQL, Access, Python",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [],
+      "tags": [
+        "past-exam",
+        "20221",
+        "mock"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20221-mock",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-thi-thử-kì-20221.pdf",
+        "pages": [
+          20
+        ],
+        "extraction_method": "direct_text",
+        "confidence": "medium",
+        "notes": "Lưu ý: vòng tròn đỏ trên bản scan là ghi chú tay của thí sinh, KHÔNG phải đáp án chính thức nên answer_status để not_provided."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20221-mock-p21",
+      "subject": "ktpm",
+      "type": "essay",
+      "exam_term": "20221-mock",
+      "exam_kind": "thi_thu",
+      "chapter": null,
+      "topic": "Đề thi thử kỳ 20221 — Trang 21",
+      "question_text": "16:40 06/03/2023 Trắc nghiệm | Thi thử | Chương trình học của IT3180 | MOOC daotao.ai https://study.soict.ai/courses/course-v1:SoICT+IT3180+2022-1/courseware/1e6e67f7fc334f5e9f1771fa857cdb57/9696266a7ab549248b71f5fbddd4eba3/?child=first&fbclid=IwAR31tFy8GpGkp5gBNfql7imPPT4NZnB3… 6/7 #13c3b2 1.0 điểm (không tích lũy, không hiển thị kết quả Hai mô hình phần mềm cho phép các yêu cầu phần mềm chưa cần xác định rõ ràng ở các giai đoạn sớm của dự án? #51a095 1.0 điểm (không tích lũy, không hiển thị kết quả Một hoạt động cho phép kiểm tra xem liệu chúng ta đã phát triển một sản phẩm đúng hay không. #762843 1.0 điểm (không tích lũy, không hiển thị kết quả Mô hình phần mềm nào sau đây nên được lựa chọn nếu đội phát triển có ít kinh nghiệm về dự án tương tự? Tất cả các lựa chọn trên đều đúng Windows, Partition Magic, Antivirus, File Management Windows, Office, Unikey Gửi Spiral & Prototype Waterfall & RAD Incremental & Prototype Waterfall & Spiral Gửi Đảm bảo chất lượng Verification - Xác minh Validation - Kiểm chứng Quản lý chất lượng Gửi Spiral Prototype",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [],
+      "tags": [
+        "past-exam",
+        "20221",
+        "mock"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20221-mock",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-thi-thử-kì-20221.pdf",
+        "pages": [
+          21
+        ],
+        "extraction_method": "direct_text",
+        "confidence": "medium",
+        "notes": "Lưu ý: vòng tròn đỏ trên bản scan là ghi chú tay của thí sinh, KHÔNG phải đáp án chính thức nên answer_status để not_provided."
+      }
+    },
+    {
+      "id": "q-ktpm-exam20221-mock-p22",
+      "subject": "ktpm",
+      "type": "essay",
+      "exam_term": "20221-mock",
+      "exam_kind": "thi_thu",
+      "chapter": null,
+      "topic": "Đề thi thử kỳ 20221 — Trang 22",
+      "question_text": "16:40 06/03/2023 Trắc nghiệm | Thi thử | Chương trình học của IT3180 | MOOC daotao.ai https://study.soict.ai/courses/course-v1:SoICT+IT3180+2022-1/courseware/1e6e67f7fc334f5e9f1771fa857cdb57/9696266a7ab549248b71f5fbddd4eba3/?child=first&fbclid=IwAR31tFy8GpGkp5gBNfql7imPPT4NZnB3… 7/7 #12a98f 1.0 điểm (không tích lũy, không hiển thị kết quả Phát biểu nào sau đây đúng về Scrum Master trong mô hình Agile Scrum khi phát triển phần mềm #1c042f 1.0 điểm (không tích lũy, không hiển thị kết quả Tuỳ lệnh cho phép khi chuyển đến một nhánh, nếu nhánh đó không tồn tại thì tạo nhánh mới tương ứng? RAD Waterfall Gửi Là QA Leader Là một thành viên của đội dự án, có am hiểu về quy trình Agile Scrum, đóng vai trò điều phối, tương tác với các thành viên khác để hoàn thành kế hoạch Là người quản lý dự án (PM) Là đại diện từ phía khách hàng Gửi -b -new -n -new-branch Gửi",
+      "options": [],
+      "correct_answer": null,
+      "answer_status": "not_provided",
+      "explanation": null,
+      "images": [],
+      "tags": [
+        "past-exam",
+        "20221",
+        "mock"
+      ],
+      "provenance": {
+        "source_id": "src-ktpm-exam-20221-mock",
+        "source_path": "input-materials/ky-thuat-phan-mem/past-exam/Công-nghệ-phần-mềm-thi-thử-kì-20221.pdf",
+        "pages": [
+          22
+        ],
+        "extraction_method": "direct_text",
+        "confidence": "medium",
+        "notes": "Lưu ý: vòng tròn đỏ trên bản scan là ghi chú tay của thí sinh, KHÔNG phải đáp án chính thức nên answer_status để not_provided."
+      }
+    }
+  ]
+}

@@ -1,0 +1,559 @@
+{
+ "doc": "cn-quiz-07",
+ "source": "computer-networks/exercises/quizzz hằng tuần/Quiz 7_ Giao thức IPv4 (2) _ Quiz 7_ Giao thức IPv4 (2) _ Chương trình học của IT3080 _ MOOC daotao.ai.pdf",
+ "questions": [
+  {
+   "id": "cn-quiz-07:01",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "IPv4 (2)",
+   "type": "multiple",
+   "stem": "Địa chỉ nào sau đây là địa chỉ mạng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "100.4.0.0 /11"
+    },
+    {
+     "key": "B",
+     "text": "202.191.56.64 /27"
+    },
+    {
+     "key": "C",
+     "text": "140.31.32.0 /18"
+    },
+    {
+     "key": "D",
+     "text": "24.2.128.0 /17"
+    }
+   ],
+   "answer": [
+    "B",
+    "D"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-07",
+     "pages": [
+      1
+     ],
+     "no": 1,
+     "platform_id": "#6fa4ba"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-07:02",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "IPv4 (2)",
+   "type": "multiple",
+   "stem": "Địa chỉ nào sau đây địa chỉ quảng bá?",
+   "options": [
+    {
+     "key": "A",
+     "text": "80.63.255.255 /8"
+    },
+    {
+     "key": "B",
+     "text": "134.25.14.255 /24"
+    },
+    {
+     "key": "C",
+     "text": "80.63.255.255 /12"
+    },
+    {
+     "key": "D",
+     "text": "134.25.14.255 /20"
+    },
+    {
+     "key": "E",
+     "text": "195.34.1.159 /28"
+    }
+   ],
+   "answer": [
+    "B",
+    "C",
+    "E"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-07",
+     "pages": [
+      1
+     ],
+     "no": 2,
+     "platform_id": "#bc89af"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-07:03",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "IPv4 (2)",
+   "type": "single",
+   "stem": "Địa chỉ IP nào sau đây có thể gán được cho một nút mạng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "192.168.1.0 /24"
+    },
+    {
+     "key": "B",
+     "text": "230.146.21.45 /28"
+    },
+    {
+     "key": "C",
+     "text": "172.16.3.255 /22"
+    },
+    {
+     "key": "D",
+     "text": "172.16.3.255 /21"
+    },
+    {
+     "key": "E",
+     "text": "10.64.0.0 /12"
+    },
+    {
+     "key": "F",
+     "text": "10.64.0.0 /10"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-07",
+     "pages": [
+      1,
+      2
+     ],
+     "no": 3,
+     "platform_id": "#fe0032"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-07:04",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "IPv4 (2)",
+   "type": "single",
+   "stem": "Địa chỉ IP nào sau đây là một địa chỉ multicast?",
+   "options": [
+    {
+     "key": "A",
+     "text": "127.0.0.1"
+    },
+    {
+     "key": "B",
+     "text": "224.0.0.25"
+    },
+    {
+     "key": "C",
+     "text": "8.8.8.8"
+    },
+    {
+     "key": "D",
+     "text": "192.168.1.1"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-07",
+     "pages": [
+      2
+     ],
+     "no": 4,
+     "platform_id": "#282f02"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-07:05",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "IPv4 (2)",
+   "type": "multiple",
+   "stem": "Địa chỉ nào sau đây thuộc phân lớp B?",
+   "options": [
+    {
+     "key": "A",
+     "text": "120.37.145.208"
+    },
+    {
+     "key": "B",
+     "text": "132.34.41.13"
+    },
+    {
+     "key": "C",
+     "text": "115.3.197.31"
+    },
+    {
+     "key": "D",
+     "text": "180.201.1.3"
+    },
+    {
+     "key": "E",
+     "text": "198.37.12.5"
+    }
+   ],
+   "answer": [
+    "B",
+    "D"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-07",
+     "pages": [
+      2
+     ],
+     "no": 5,
+     "platform_id": "#cdd9c1"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-07:06",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "IPv4 (2)",
+   "type": "multiple",
+   "stem": "Địa chỉ nào sau đây thuộc phân lớp C?",
+   "options": [
+    {
+     "key": "A",
+     "text": "230.16.4.118"
+    },
+    {
+     "key": "B",
+     "text": "95.246.13.1"
+    },
+    {
+     "key": "C",
+     "text": "194.56.129.56"
+    },
+    {
+     "key": "D",
+     "text": "208.67.222.222"
+    },
+    {
+     "key": "E",
+     "text": "154.23.87.119"
+    }
+   ],
+   "answer": [
+    "C",
+    "D"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-07",
+     "pages": [
+      2,
+      3
+     ],
+     "no": 6,
+     "platform_id": "#39ef58"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-07:07",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "IPv4 (2)",
+   "type": "multiple",
+   "stem": "Phát biểu nào sau đây là đúng về địa chỉ IP 116.12.34.113 /28?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nằm trong mạng có địa chỉ 116.12.34.128 /28"
+    },
+    {
+     "key": "B",
+     "text": "Có thể gán cho một nút mạng"
+    },
+    {
+     "key": "C",
+     "text": "Phần địa chỉ mạng (Network ID) có 28 bit"
+    },
+    {
+     "key": "D",
+     "text": "Chỉ dùng trong mạng LAN"
+    }
+   ],
+   "answer": [
+    "B",
+    "C"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-07",
+     "pages": [
+      3
+     ],
+     "no": 7,
+     "platform_id": "#c900b0"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-07:08",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "IPv4 (2)",
+   "type": "multiple",
+   "stem": "Những địa chỉ IP nào sau đây KHÔNG dùng trên mạng Internet?",
+   "options": [
+    {
+     "key": "A",
+     "text": "12.34.56.78 /8"
+    },
+    {
+     "key": "B",
+     "text": "192.168.1.1 /24"
+    },
+    {
+     "key": "C",
+     "text": "203.147.12.156 /24"
+    },
+    {
+     "key": "D",
+     "text": "169.254.1.1 /16"
+    },
+    {
+     "key": "E",
+     "text": "127.0.0.1 /8"
+    },
+    {
+     "key": "F",
+     "text": "172.12.101.57 /16"
+    }
+   ],
+   "answer": [
+    "B",
+    "D",
+    "E"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-07",
+     "pages": [
+      3
+     ],
+     "no": 8,
+     "platform_id": "#41c035"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-07:09",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "IPv4 (2)",
+   "type": "multiple",
+   "stem": "Các địa chỉ IP nào sau đây có cùng NetworkID?",
+   "options": [
+    {
+     "key": "A",
+     "text": "172.16.150.1 /21"
+    },
+    {
+     "key": "B",
+     "text": "172.16.140.1 /21"
+    },
+    {
+     "key": "C",
+     "text": "172.16.130.1 /21"
+    },
+    {
+     "key": "D",
+     "text": "172.16.120.1 /20"
+    },
+    {
+     "key": "E",
+     "text": "172.16.100.1 /20"
+    },
+    {
+     "key": "F",
+     "text": "172.16.110.1 /20"
+    }
+   ],
+   "answer": [
+    "E",
+    "F"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-07",
+     "pages": [
+      3,
+      4
+     ],
+     "no": 9,
+     "platform_id": "#35ae88"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-07:10",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "IPv4 (2)",
+   "type": "single",
+   "stem": "Sử dụng mặt nạ 255.255.252.0 để chia mạng 160.12.64.0 /19 thành các mạng con. Số mạng con thành lập được là bao nhiêu?",
+   "options": [
+    {
+     "key": "A",
+     "text": "8"
+    },
+    {
+     "key": "B",
+     "text": "6"
+    },
+    {
+     "key": "C",
+     "text": "19"
+    },
+    {
+     "key": "D",
+     "text": "22"
+    },
+    {
+     "key": "E",
+     "text": "3"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-07",
+     "pages": [
+      4
+     ],
+     "no": 10,
+     "platform_id": "#d86871"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-07:11",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "IPv4 (2)",
+   "type": "single",
+   "stem": "Sử dụng mặt nạ 255.255.252.0 để chia mạng 160.12.64.0 /19 thành các mạng con. Mỗi mạng con có thể có tối đa bao nhiêu nút mạng?",
+   "options": [
+    {
+     "key": "A",
+     "text": "3"
+    },
+    {
+     "key": "B",
+     "text": "1022"
+    },
+    {
+     "key": "C",
+     "text": "8"
+    },
+    {
+     "key": "D",
+     "text": "22"
+    },
+    {
+     "key": "E",
+     "text": "1024"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-07",
+     "pages": [
+      4
+     ],
+     "no": 11,
+     "platform_id": "#8fd173"
+    }
+   ]
+  },
+  {
+   "id": "cn-quiz-07:12",
+   "subject": "computer-networks",
+   "chapter": 4,
+   "topic": "IPv4 (2)",
+   "type": "multiple",
+   "stem": "Sử dụng mặt nạ 255.255.252.0 để chia mạng 160.12.64.0 /19 thành các mạng con. Địa chỉ nào sau đây KHÔNG phải là một địa chỉ mạng con có được từ cách chia trên?",
+   "options": [
+    {
+     "key": "A",
+     "text": "160.12.72.0 /22"
+    },
+    {
+     "key": "B",
+     "text": "160.12.76.0 /22"
+    },
+    {
+     "key": "C",
+     "text": "160.12.74.0 /22"
+    },
+    {
+     "key": "D",
+     "text": "160.12.70.0 /22"
+    },
+    {
+     "key": "E",
+     "text": "160.12.68.0 /22"
+    }
+   ],
+   "answer": [
+    "C",
+    "D"
+   ],
+   "answer_source": "graded",
+   "origin": "extracted",
+   "occurrences": [
+    {
+     "doc": "cn-quiz-07",
+     "pages": [
+      4
+     ],
+     "no": 12,
+     "platform_id": "#2ad893"
+    }
+   ]
+  }
+ ]
+}

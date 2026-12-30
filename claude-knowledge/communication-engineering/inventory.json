@@ -1,0 +1,337 @@
+[
+ {
+  "id": "ce-bt02b",
+  "kind": "exercise-slides",
+  "source": "input-materials/communication-engineering/exercises/(bổ sung) BT_KTTT_20261_02.pdf",
+  "status": "PROCESSED",
+  "pages": 7,
+  "unprocessed": [],
+  "questions": 5,
+  "note": "",
+  "outputs": [
+   "sources/ce-bt02b.md",
+   "questions/ce-bt02b.json"
+  ]
+ },
+ {
+  "id": "ce-bt02",
+  "kind": "exercise-slides",
+  "source": "input-materials/communication-engineering/exercises/(updated)_BT_KTTT_20261_02.pdf",
+  "status": "PROCESSED",
+  "pages": 17,
+  "unprocessed": [],
+  "questions": 15,
+  "note": "",
+  "outputs": [
+   "sources/ce-bt02.md",
+   "questions/ce-bt02.json"
+  ]
+ },
+ {
+  "id": "ce-bt01",
+  "kind": "exercise-slides",
+  "source": "input-materials/communication-engineering/exercises/BT01_KTTT_20261.pdf",
+  "status": "PROCESSED",
+  "pages": 27,
+  "unprocessed": [],
+  "questions": 25,
+  "note": "",
+  "outputs": [
+   "sources/ce-bt01.md",
+   "questions/ce-bt01.json"
+  ]
+ },
+ {
+  "id": "ce-bt03",
+  "kind": "exercise-slides",
+  "source": "input-materials/communication-engineering/exercises/BT03_KTTT_20261.pdf",
+  "status": "PROCESSED",
+  "pages": 19,
+  "unprocessed": [],
+  "questions": 17,
+  "note": "",
+  "outputs": [
+   "sources/ce-bt03.md",
+   "questions/ce-bt03.json"
+  ]
+ },
+ {
+  "id": "ce-bt04",
+  "kind": "exercise-slides",
+  "source": "input-materials/communication-engineering/exercises/BT04_KTTT_20261.pdf",
+  "status": "PROCESSED",
+  "pages": 13,
+  "unprocessed": [],
+  "questions": 11,
+  "note": "",
+  "outputs": [
+   "sources/ce-bt04.md",
+   "questions/ce-bt04.json"
+  ]
+ },
+ {
+  "id": "ce-bt05",
+  "kind": "exercise-slides",
+  "source": "input-materials/communication-engineering/exercises/BT05_KTTT_20261.pdf",
+  "status": "PROCESSED",
+  "pages": 14,
+  "unprocessed": [],
+  "questions": 12,
+  "note": "",
+  "outputs": [
+   "sources/ce-bt05.md",
+   "questions/ce-bt05.json"
+  ]
+ },
+ {
+  "id": "ce-ontap",
+  "kind": "question-bank",
+  "source": "input-materials/communication-engineering/exercises/Bản sao của Kỹ thuật truyền thông - ôn tập.pdf",
+  "status": "PROCESSED",
+  "pages": 3,
+  "unprocessed": [],
+  "questions": 24,
+  "note": "",
+  "outputs": [
+   "sources/ce-ontap.md",
+   "questions/ce-ontap.json"
+  ]
+ },
+ {
+  "id": "ce-ex-ch1-3",
+  "kind": "exercise",
+  "source": "input-materials/communication-engineering/exercises/Exercise_Chap1-Chap3 (1).pdf",
+  "status": "PROCESSED",
+  "pages": 4,
+  "unprocessed": [],
+  "questions": 24,
+  "note": "Bản tiếng Anh của bài tập chương 1–3, tham chiếu tới câu đã nhập",
+  "outputs": [
+   "sources/ce-ex-ch1-3.md",
+   "questions/ce-ex-ch1-3.json"
+  ]
+ },
+ {
+  "id": "ce-bank-md",
+  "kind": "question-bank",
+  "source": "input-materials/communication-engineering/exercises/IT4593_Ngan_hang_cau_hoi_tong_hop.md",
+  "status": "PROCESSED",
+  "pages": null,
+  "unprocessed": [],
+  "questions": 0,
+  "note": "Bản tổng hợp từ quiz MOOC và đề thi đã nhập; không có câu mới",
+  "outputs": [
+   "sources/ce-bank-md.md"
+  ]
+ },
+ {
+  "id": "ce-quiz-c4",
+  "kind": "mooc-quiz",
+  "source": "input-materials/communication-engineering/exercises/Quiz 4 _ Bài tập luyện tập Chương 4 _ Chương trình học của IT4593 _ MOOC daotao.ai.pdf",
+  "status": "PROCESSED",
+  "pages": 6,
+  "unprocessed": [],
+  "questions": 16,
+  "note": "",
+  "outputs": [
+   "sources/ce-quiz-c4.md",
+   "questions/ce-quiz-c4.json"
+  ]
+ },
+ {
+  "id": "ce-quiz-c2",
+  "kind": "mooc-quiz",
+  "source": "input-materials/communication-engineering/exercises/Quiz C2 _ Bài tập luyện tập Chương 2 _ Chương trình học của IT4593 _ MOOC daotao.ai.pdf",
+  "status": "PROCESSED",
+  "pages": 5,
+  "unprocessed": [],
+  "questions": 18,
+  "note": "",
+  "outputs": [
+   "sources/ce-quiz-c2.md",
+   "questions/ce-quiz-c2.json"
+  ]
+ },
+ {
+  "id": "ce-quiz-c7",
+  "kind": "mooc-quiz",
+  "source": "input-materials/communication-engineering/exercises/Quiz C7 _ Quiz luyện tập _ Chương trình học của IT4593 _ MOOC daotao.ai.pdf",
+  "status": "PROCESSED",
+  "pages": 4,
+  "unprocessed": [],
+  "questions": 10,
+  "note": "",
+  "outputs": [
+   "sources/ce-quiz-c7.md",
+   "questions/ce-quiz-c7.json"
+  ]
+ },
+ {
+  "id": "ce-quiz-c5",
+  "kind": "mooc-quiz",
+  "source": "input-materials/communication-engineering/exercises/Quiz _ Quiz luyện tập _ Chương trình học của IT4593 _ MOOC daotao.ai.pdf",
+  "status": "PROCESSED",
+  "pages": 4,
+  "unprocessed": [],
+  "questions": 12,
+  "note": "",
+  "outputs": [
+   "sources/ce-quiz-c5.md",
+   "questions/ce-quiz-c5.json"
+  ]
+ },
+ {
+  "id": "ce-quiz-c1",
+  "kind": "mooc-quiz",
+  "source": "input-materials/communication-engineering/exercises/Quiz-1-_-Bài-tập-luyện-tập-Chương-1-_-IT4593-Courseware-_-MOOC-daotao.ai.pdf",
+  "status": "PROCESSED",
+  "pages": 6,
+  "unprocessed": [],
+  "questions": 18,
+  "note": "",
+  "outputs": [
+   "sources/ce-quiz-c1.md",
+   "questions/ce-quiz-c1.json"
+  ]
+ },
+ {
+  "id": "ce-quiz-c3",
+  "kind": "mooc-quiz",
+  "source": "input-materials/communication-engineering/exercises/Quiz_w3.pdf",
+  "status": "PROCESSED",
+  "pages": 5,
+  "unprocessed": [],
+  "questions": 16,
+  "note": "",
+  "outputs": [
+   "sources/ce-quiz-c3.md",
+   "questions/ce-quiz-c3.json"
+  ]
+ },
+ {
+  "id": "ce-lec",
+  "kind": "lecture-notes",
+  "source": "input-materials/communication-engineering/lectures/IT4593_LectureNotes_Nhap_mon_ky_thuat_truyen_thong (2).pdf",
+  "status": "PROCESSED",
+  "pages": 286,
+  "unprocessed": [],
+  "questions": 247,
+  "note": "",
+  "outputs": [
+   "sources/ce-lec.md",
+   "questions/ce-lec.json"
+  ]
+ },
+ {
+  "id": "ce-exam-chua-de",
+  "kind": "scan-exam",
+  "source": "input-materials/communication-engineering/past-exams/Bản sao của Kỹ thuật truyền thông - chữa đề các kì.pdf",
+  "status": "PROCESSED",
+  "pages": 12,
+  "unprocessed": [],
+  "questions": 75,
+  "note": "",
+  "outputs": [
+   "sources/ce-exam-chua-de.md",
+   "questions/ce-exam-chua-de.json"
+  ]
+ },
+ {
+  "id": "ce-exam-ck20211",
+  "kind": "scan-exam",
+  "source": "input-materials/communication-engineering/past-exams/Bản sao của Kỹ thuật truyền thông - cuối kì 20211.pdf",
+  "status": "PROCESSED",
+  "pages": 13,
+  "unprocessed": [],
+  "questions": 35,
+  "note": "",
+  "outputs": [
+   "sources/ce-exam-ck20211.md",
+   "questions/ce-exam-ck20211.json"
+  ]
+ },
+ {
+  "id": "ce-exam-ck20221",
+  "kind": "scan-exam",
+  "source": "input-materials/communication-engineering/past-exams/Bản sao của Kỹ thuật truyền thông - cuối kì 20221.pdf",
+  "status": "PROCESSED",
+  "pages": 44,
+  "unprocessed": [],
+  "questions": 23,
+  "note": "",
+  "outputs": [
+   "sources/ce-exam-ck20221.md",
+   "questions/ce-exam-ck20221.json"
+  ]
+ },
+ {
+  "id": "ce-exam-ck20231",
+  "kind": "scan-exam",
+  "source": "input-materials/communication-engineering/past-exams/Bản sao của Kỹ thuật truyền thông - cuối kì 20231.pdf",
+  "status": "PROCESSED",
+  "pages": 21,
+  "unprocessed": [],
+  "questions": 22,
+  "note": "",
+  "outputs": [
+   "sources/ce-exam-ck20231.md",
+   "questions/ce-exam-ck20231.json"
+  ]
+ },
+ {
+  "id": "ce-exam-ck20232",
+  "kind": "scan-exam",
+  "source": "input-materials/communication-engineering/past-exams/Bản sao của Kỹ thuật truyền thông - cuối kì 20232.pdf",
+  "status": "PROCESSED",
+  "pages": 16,
+  "unprocessed": [],
+  "questions": 13,
+  "note": "",
+  "outputs": [
+   "sources/ce-exam-ck20232.md",
+   "questions/ce-exam-ck20232.json"
+  ]
+ },
+ {
+  "id": "ce-exam-ck20241",
+  "kind": "scan-exam",
+  "source": "input-materials/communication-engineering/past-exams/Bản sao của Kỹ thuật truyền thông - cuối kì 20241.pdf",
+  "status": "PROCESSED",
+  "pages": 54,
+  "unprocessed": [],
+  "questions": 27,
+  "note": "",
+  "outputs": [
+   "sources/ce-exam-ck20241.md",
+   "questions/ce-exam-ck20241.json"
+  ]
+ },
+ {
+  "id": "ce-exam-gk20221",
+  "kind": "scan-exam",
+  "source": "input-materials/communication-engineering/past-exams/Bản sao của Kỹ thuật truyền thông - giữa kì 20221.pdf",
+  "status": "PROCESSED",
+  "pages": 8,
+  "unprocessed": [],
+  "questions": 25,
+  "note": "",
+  "outputs": [
+   "sources/ce-exam-gk20221.md",
+   "questions/ce-exam-gk20221.json"
+  ]
+ },
+ {
+  "id": "ce-exam-gk20231",
+  "kind": "scan-exam",
+  "source": "input-materials/communication-engineering/past-exams/Bản sao của Kỹ thuật truyền thông - giữa kì 20231.pdf",
+  "status": "PROCESSED",
+  "pages": 4,
+  "unprocessed": [],
+  "questions": 49,
+  "note": "",
+  "outputs": [
+   "sources/ce-exam-gk20231.md",
+   "questions/ce-exam-gk20231.json"
+  ]
+ }
+]

@@ -1,0 +1,403 @@
+[
+  {
+    "id": "formula-ttud-001",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch02",
+    "lesson_id": "lesson-ttud-ch02-ctdl-nang-cao",
+    "name": "Mảng cộng dồn 1D (Prefix Sum)",
+    "latex": "S[k] = S[k-1] + a[k], \\quad \\sum_{t=i}^{j} a[t] = S[j] - S[i-1]",
+    "variables": [
+      "S[k]: tổng tiền tố đến k",
+      "S[0] = 0"
+    ],
+    "conditions": "Xây O(n), mỗi truy vấn tổng đoạn O(1).",
+    "example": "Dùng long long để tránh tràn số khi giá trị lớn.",
+    "origin": "curated_from_source"
+  },
+  {
+    "id": "formula-ttud-002",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch02",
+    "lesson_id": "lesson-ttud-ch02-ctdl-nang-cao",
+    "name": "Mảng cộng dồn 2D (2D Prefix Sum)",
+    "latex": "S[i,j] = S[i-1,j] + S[i,j-1] - S[i-1,j-1] + a[i,j]",
+    "variables": [
+      "(a,b): góc trên trái",
+      "(c,d): góc dưới phải"
+    ],
+    "conditions": "Truy vấn HCN: S[c,d] - S[c,b-1] - S[a-1,d] + S[a-1,b-1] trong O(1).",
+    "example": "Tiền xử lý O(nm). Slide gốc W2 s7 ghi nhầm cận lặp j.",
+    "origin": "curated_from_source"
+  },
+  {
+    "id": "formula-ttud-003",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch02",
+    "lesson_id": "lesson-ttud-ch02-ctdl-nang-cao",
+    "name": "RMQ — Sparse Table (Xây bảng & Truy vấn)",
+    "latex": "M[k,j] = \\arg\\min(a[M[k-1,j]],\\; a[M[k-1,j+2^{k-1}]]), \\quad k = \\lfloor \\log_2(j-i+1) \\rfloor",
+    "variables": [
+      "M[k,j]: chỉ số min trên đoạn [j, j+2^k-1]"
+    ],
+    "conditions": "Mảng tĩnh (không cập nhật điểm). Tiền xử lý O(N log N), truy vấn O(1).",
+    "example": "ans = argmin(a[M[k,i]], a[M[k, j - 2^k + 1]]).",
+    "origin": "curated_from_source"
+  },
+  {
+    "id": "formula-ttud-004",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch02",
+    "lesson_id": "lesson-ttud-ch02-ctdl-nang-cao",
+    "name": "Fenwick Tree (BIT) — Bit thấp nhất",
+    "latex": "\\text{lowbit}(i) = i \\ \\& \\ (-i)",
+    "variables": [
+      "i: chỉ số 1-based (1 ≤ i ≤ n)"
+    ],
+    "conditions": "Cập nhật: i += lowbit(i); truy vấn prefix: i -= lowbit(i). Cả hai O(log n).",
+    "example": "Bắt buộc đánh số từ 1 (i=0 gây lặp vô hạn).",
+    "origin": "curated_from_source"
+  },
+  {
+    "id": "formula-ttud-005",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch02",
+    "lesson_id": "lesson-ttud-ch02-ctdl-nang-cao",
+    "name": "Segment Tree — Kích thước & Con",
+    "latex": "\\text{size} \\le 4n, \\quad \\text{left}(id)=2\\cdot id, \\quad \\text{right}(id)=2\\cdot id+1",
+    "variables": [
+      "id: chỉ số nút gốc = 1"
+    ],
+    "conditions": "Cập nhật điểm/đoạn (lazy) và truy vấn đoạn đều O(log n).",
+    "example": "Chú ý truyền Lazy Propagation xuống nút con trước khi đệ quy.",
+    "origin": "curated_from_source"
+  },
+  {
+    "id": "formula-ttud-006",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch04b",
+    "lesson_id": "lesson-ttud-ch04b-chia-de-tri",
+    "name": "Định lý thợ (Master Theorem)",
+    "latex": "T(n) = aT\\!\\left(\\frac{n}{b}\\right) + f(n)",
+    "variables": [
+      "a ≥ 1: số bài toán con",
+      "b > 1: hệ số chia nhỏ",
+      "f(n): chi phí chia & trộn"
+    ],
+    "conditions": "So sánh f(n) với n^{log_b a}: Case 1 nhỏ hơn đa thức → Θ(n^{log_b a}); Case 2 bằng → Θ(n^{log_b a} log n); Case 3 lớn hơn đa thức → Θ(f(n)).",
+    "example": "Merge Sort: a=2, b=2, f(n)=n → Θ(n log n).",
+    "origin": "curated_from_source"
+  },
+  {
+    "id": "formula-ttud-007",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch04b",
+    "lesson_id": "lesson-ttud-ch04b-chia-de-tri",
+    "name": "Lũy thừa nhanh (Binary Exponentiation)",
+    "latex": "a^n = \\begin{cases} 1 & n=0 \\\\ (a^{n/2})^2 & n \\text{ chẵn} \\\\ a \\cdot (a^{\\lfloor n/2 \\rfloor})^2 & n \\text{ lẻ} \\end{cases}",
+    "variables": [
+      "a: cơ số",
+      "n: số mũ nguyên không âm"
+    ],
+    "conditions": "Tính a^n mod M trong O(log n).",
+    "example": "Nhớ lấy mod sau mỗi phép nhân tránh tràn số.",
+    "origin": "curated_from_source"
+  },
+  {
+    "id": "formula-ttud-008",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch04c",
+    "lesson_id": "lesson-ttud-ch04c-quy-hoach-dong",
+    "name": "Dãy con chung dài nhất (LCS)",
+    "latex": "dp[i][j] = \\begin{cases} dp[i-1][j-1] + 1 & x_i = y_j \\\\ \\max(dp[i-1][j], dp[i][j-1]) & x_i \\ne y_j \\end{cases}",
+    "variables": [
+      "dp[i][j]: độ dài LCS của x[1..i] và y[1..j]"
+    ],
+    "conditions": "Thời gian O(nm), bộ nhớ O(nm) (tối ưu O(min(n,m)) nếu chỉ cần độ dài).",
+    "example": "Cơ sở: dp[0][j] = dp[i][0] = 0.",
+    "origin": "curated_from_source"
+  },
+  {
+    "id": "formula-ttud-009",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch04c",
+    "lesson_id": "lesson-ttud-ch04c-quy-hoach-dong",
+    "name": "Cái túi 0/1 (0/1 Knapsack)",
+    "latex": "dp[w] = \\max(dp[w],\\; dp[w - w_i] + v_i) \\quad (w: W \\downarrow w_i)",
+    "variables": [
+      "w_i: trọng lượng",
+      "v_i: giá trị",
+      "W: sức chứa"
+    ],
+    "conditions": "Duyệt ngược w từ W về w_i để mỗi đồ chỉ chọn tối đa 1 lần. O(nW).",
+    "example": "Duyệt xuôi từ w_i đến W sẽ thành cái túi vô hạn (Unbounded).",
+    "origin": "curated_from_source"
+  },
+  {
+    "id": "formula-ttud-010",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch04c",
+    "lesson_id": "lesson-ttud-ch04c-quy-hoach-dong",
+    "name": "Dãy con tăng dài nhất (LIS — O(n log n))",
+    "latex": "\\text{tail}[k] = \\min\\text{ phần tử cuối của dãy tăng độ dài } k",
+    "variables": [
+      "tail: mảng luôn tăng chặt"
+    ],
+    "conditions": "Dùng lower_bound cho tăng chặt, upper_bound cho không giảm. O(n log n).",
+    "example": "tail không nhất thiết là dãy con hợp lệ thực tế — chỉ có độ dài là chính xác.",
+    "origin": "curated_from_source"
+  },
+  {
+    "id": "formula-ttud-011",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch04c",
+    "lesson_id": "lesson-ttud-ch04c-quy-hoach-dong",
+    "name": "TSP với QHĐ Bitmask (Held-Karp)",
+    "latex": "dp[mask][u] = \\min_{v \\notin mask} \\big(dp[mask \\cup \\{v\\}][v] + c[u][v]\\big)",
+    "variables": [
+      "mask: tập đỉnh đã thăm",
+      "u: đỉnh hiện tại"
+    ],
+    "conditions": "Khởi tạo tại đỉnh 0: O(n² · 2ⁿ) thời gian, O(n · 2ⁿ) bộ nhớ.",
+    "example": "Thực tế chạy tốt khi n ≤ 20.",
+    "origin": "curated_from_source"
+  },
+  {
+    "id": "formula-ttud-012",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch05a",
+    "lesson_id": "lesson-ttud-ch05a-do-thi-dfs-cay",
+    "name": "Phân loại cạnh DFS theo thời gian thăm",
+    "latex": "\\text{Back edge: } tin[v] < tin[u] < tout[u] < tout[v]",
+    "variables": [
+      "tin[u]: thời điểm vào u",
+      "tout[u]: thời điểm rời u"
+    ],
+    "conditions": "Đồ thị có hướng có chu trình ⇔ tồn tại Back Edge.",
+    "example": "Vô hướng chỉ có Tree Edge và Back Edge.",
+    "origin": "curated_from_source"
+  },
+  {
+    "id": "formula-ttud-013",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch05a",
+    "lesson_id": "lesson-ttud-ch05a-do-thi-dfs-cay",
+    "name": "Tarjan — Cầu, Khớp & SCC",
+    "latex": "\\text{Bridge }(u,v): low[v] > num[u]; \\quad \\text{SCC root}: low[u] = num[u]",
+    "variables": [
+      "num[u]: thứ tự thăm DFS",
+      "low[u]: num nhỏ nhất chạm được từ cây con u"
+    ],
+    "conditions": "Khớp (u không phải gốc): tồn tại con v với low[v] ≥ num[u]. O(V + E).",
+    "example": "Gốc cây DFS là khớp ⇔ có ≥ 2 con trong cây DFS.",
+    "origin": "curated_from_source"
+  },
+  {
+    "id": "formula-ttud-014",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch05a",
+    "lesson_id": "lesson-ttud-ch05a-do-thi-dfs-cay",
+    "name": "Đường đi ngắn nhất — Độ phức tạp",
+    "latex": "\\text{Dijkstra: } O((V+E)\\log V), \\quad \\text{Bellman-Ford: } O(VE), \\quad \\text{Floyd: } O(V^3)",
+    "variables": [
+      "V: số đỉnh",
+      "E: số cạnh"
+    ],
+    "conditions": "Dijkstra yêu cầu trọng số không âm (w ≥ 0). Bellman-Ford phát hiện chu trình âm.",
+    "example": "BFS cho đồ thị không trọng số: O(V + E).",
+    "origin": "curated_from_source"
+  },
+  {
+    "id": "formula-ttud-015",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch05b",
+    "lesson_id": "lesson-ttud-ch05b-luong-cuc-dai-cap-ghep",
+    "name": "Định lý Max-Flow = Min-Cut",
+    "latex": "|f^*| = \\min_{(S,T)} c(S,T) = \\min_{(S,T)} \\sum_{u \\in S,\\, v \\in T} c(u,v)",
+    "variables": [
+      "s ∈ S, t ∈ T",
+      "c(u,v): sức chứa cạnh"
+    ],
+    "conditions": "Không còn đường tăng luồng s ⇝ t trên G_f ⇔ luồng cực đại.",
+    "example": "Cạnh phần dư: c_f(u,v) = c(u,v) - f(u,v), c_f(v,u) = f(u,v).",
+    "origin": "curated_from_source"
+  },
+  {
+    "id": "formula-ttud-016",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch05b",
+    "lesson_id": "lesson-ttud-ch05b-luong-cuc-dai-cap-ghep",
+    "name": "Độ phức tạp Ford-Fulkerson / Edmonds-Karp",
+    "latex": "\\text{FF: } O(E \\cdot |f^*|), \\quad \\text{EK (BFS): } O(V E^2), \\quad \\text{Dinic: } O(V^2 E)",
+    "variables": [
+      "|f^*|: giá trị luồng cực đại"
+    ],
+    "conditions": "Trên mạng đơn vị (cặp ghép cực đại đồ thị hai phía), Dinic chạy O(E √V).",
+    "example": "Theo định lý Kőnig: Max Matching = Min Vertex Cover trên đồ thị 2 phía.",
+    "origin": "curated_from_source"
+  },
+  {
+    "id": "formula-ttud-017",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch06",
+    "lesson_id": "lesson-ttud-ch06-hinh-hoc",
+    "name": "Tích có hướng (Cross Product) 2D",
+    "latex": "\\overrightarrow{AB} \\times \\overrightarrow{AC} = (x_B - x_A)(y_C - y_A) - (y_B - y_A)(x_C - x_A)",
+    "variables": [
+      "A, B, C: 3 điểm 2D"
+    ],
+    "conditions": "> 0: rẽ trái (CCW); < 0: rẽ phải (CW); = 0: thẳng hàng.",
+    "example": "Dùng số nguyên 64-bit (__int128 nếu tọa độ ~10^9) để tránh sai số dấu phẩy động.",
+    "origin": "curated_from_source"
+  },
+  {
+    "id": "formula-ttud-018",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch06",
+    "lesson_id": "lesson-ttud-ch06-hinh-hoc",
+    "name": "Diện tích đa giác (Công thức Shoelace)",
+    "latex": "S = \\frac{1}{2} \\left| \\sum_{i=0}^{n-1} (x_i y_{i+1} - x_{i+1} y_i) \\right|",
+    "variables": [
+      "(x_n, y_n) = (x_0, y_0)"
+    ],
+    "conditions": "Áp dụng cho mọi đa giác đơn (lồi hoặc lõm), đánh số theo thứ tự vòng quanh.",
+    "example": "Tính 2S bằng số nguyên trước khi chia 2.",
+    "origin": "curated_from_source"
+  },
+  {
+    "id": "formula-ttud-019",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch06",
+    "lesson_id": "lesson-ttud-ch06-hinh-hoc",
+    "name": "Kiểm tra điểm trong đa giác lồi",
+    "latex": "O(\\log n): \\text{binary search } i \\text{ sao cho } \\text{cross}(P_0, P_i, T) \\ge 0",
+    "variables": [
+      "P0..Pn-1 xếp CCW"
+    ],
+    "conditions": "Kiểm tra nằm trong góc [P0P1, P0Pn-1], sau đó kiểm tra cross(Pi, Pi+1, T) ≥ 0.",
+    "example": "Xử lý riêng biên khi n < 3 hoặc điểm nằm trên cạnh.",
+    "origin": "curated_from_source"
+  },
+  {
+    "id": "formula-ttud-020",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch07",
+    "lesson_id": "lesson-ttud-ch07-xu-ly-xau",
+    "name": "Polynomial Rolling Hash",
+    "latex": "H(s[0..k]) = \\left(\\sum_{i=0}^{k} c(s_i) \\cdot B^{k-i}\\right) \\bmod M",
+    "variables": [
+      "B: cơ số (vd 31, 131, 256)",
+      "M: số nguyên tố lớn (vd 10^9+7)"
+    ],
+    "conditions": "Hash đoạn con [l..r]: (H[r+1] - H[l] · B^{r-l+1}) mod M trong O(1).",
+    "example": "Dùng double-hash để giảm tối đa xác suất đụng độ (collision).",
+    "origin": "curated_from_source"
+  },
+  {
+    "id": "formula-ttud-021",
+    "subject_id": "ttud",
+    "chapter_id": "ttud-ch07",
+    "lesson_id": "lesson-ttud-ch07-xu-ly-xau",
+    "name": "KMP — Hàm tiền tố π[i]",
+    "latex": "\\pi[i] = \\max\\{k < i+1 : s[0..k-1] = s[i-k+1..i]\\}",
+    "variables": [
+      "π[i]: độ dài prefix dài nhất đồng thời là suffix thực sự của s[0..i]"
+    ],
+    "conditions": "Tìm mẫu P độ dài m trong văn bản T độ dài n: O(n + m).",
+    "example": "Cũng dùng để tìm chu kỳ nhỏ nhất của xâu: p = n - π[n-1] nếu p | n.",
+    "origin": "curated_from_source"
+  },
+  {
+    "id": "formula-ktpm-001",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch04",
+    "lesson_id": "lesson-ktpm-ch04-quan-ly-du-an",
+    "name": "Giá trị phơi nhiễm rủi ro (Risk Exposure)",
+    "latex": "RE = P \\times I",
+    "variables": [
+      "P: xác suất xảy ra rủi ro",
+      "I: mức độ tác động / thiệt hại"
+    ],
+    "conditions": "Dùng để xếp hạng ưu tiên rủi ro trong kế hoạch quản lý rủi ro.",
+    "example": "Bộ bài tập IT3180 Ch.4 dùng thang điểm 1–3 cho cả P và I.",
+    "origin": "curated_from_source"
+  },
+  {
+    "id": "formula-ktpm-002",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch04",
+    "lesson_id": "lesson-ktpm-ch04-quan-ly-du-an",
+    "name": "Ước lượng 3 điểm PERT",
+    "latex": "E = \\frac{O + 4M + P}{6}, \\quad \\sigma = \\frac{P - O}{6}",
+    "variables": [
+      "O: lạc quan (Optimistic)",
+      "M: khả dĩ nhất (Most likely)",
+      "P: bi quan (Pessimistic)"
+    ],
+    "conditions": "Ước lượng thời lượng công việc khi có yếu tố bất định trong lập lịch.",
+    "example": "Phương sai: Var = σ² = ((P - O)/6)².",
+    "origin": "curated_from_source"
+  },
+  {
+    "id": "formula-ktpm-003",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch04",
+    "lesson_id": "lesson-ktpm-ch04-quan-ly-du-an",
+    "name": "CPM — Forward Pass, Backward Pass & Slack",
+    "latex": "EF = ES + D, \\quad LS = LF - D, \\quad \\text{Slack} = LS - ES = LF - EF",
+    "variables": [
+      "ES/EF: bắt đầu/kết thúc sớm",
+      "LS/LF: bắt đầu/kết thúc muộn",
+      "D: thời lượng"
+    ],
+    "conditions": "Công việc trên đường găng (Critical Path) có Slack = 0.",
+    "example": "Chậm bất kỳ task nào trên đường găng sẽ làm chậm toàn bộ dự án.",
+    "origin": "curated_from_source"
+  },
+  {
+    "id": "formula-ktpm-004",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch09",
+    "lesson_id": "lesson-ktpm-ch09-dam-bao-chat-luong-kiem-thu",
+    "name": "Độ phức tạp Cyclomatic (McCabe)",
+    "latex": "V(G) = E - N + 2P = D + 1",
+    "variables": [
+      "E: số cạnh CFG",
+      "N: số nút",
+      "P: số thành phần liên thông (thường P=1)",
+      "D: số nút rẽ nhánh"
+    ],
+    "conditions": "Cho biết số lượng đường đi độc lập tuyến tính tối thiểu cần kiểm thử (Branch/Basis Path).",
+    "example": "Dùng trong kiểm thử hộp trắng (White-box testing).",
+    "origin": "curated_from_source"
+  },
+  {
+    "id": "formula-ktpm-005",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch09",
+    "lesson_id": "lesson-ktpm-ch09-dam-bao-chat-luong-kiem-thu",
+    "name": "Độ sẵn sàng hệ thống (Availability)",
+    "latex": "A = \\frac{MTBF}{MTBF + MTTR}",
+    "variables": [
+      "MTBF: thời gian trung bình giữa các lỗi",
+      "MTTR: thời gian trung bình để khôi phục"
+    ],
+    "conditions": "Đo lường yêu cầu phi chức năng về độ tin cậy / vận hành liên tục.",
+    "example": "Ví dụ SLA 99.9% tương ứng ~8.76 giờ downtime/năm.",
+    "origin": "curated_from_source"
+  },
+  {
+    "id": "formula-ktpm-006",
+    "subject_id": "ktpm",
+    "chapter_id": "ktpm-ch09",
+    "lesson_id": "lesson-ktpm-ch09-dam-bao-chat-luong-kiem-thu",
+    "name": "Mật độ lỗi (Defect Density)",
+    "latex": "DD = \\frac{\\text{Số lỗi}}{\\text{Kích thước phần mềm (KLOC hoặc FP)}}",
+    "variables": [
+      "KLOC: nghìn dòng mã lệnh",
+      "FP: điểm chức năng (Function Point)"
+    ],
+    "conditions": "Đánh giá chất lượng phần mềm và so sánh hiệu quả giữa các module/dự án.",
+    "example": "Nên chuẩn hóa cùng một định nghĩa đếm LOC/FP khi so sánh.",
+    "origin": "curated_from_source"
+  }
+]

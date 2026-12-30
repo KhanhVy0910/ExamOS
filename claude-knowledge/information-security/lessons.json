@@ -1,0 +1,65 @@
+[
+ {
+  "id": "lesson-is-ch01",
+  "chapter": 1,
+  "title": "Tổng quan về an toàn an ninh thông tin",
+  "file": "theory/ch01.md",
+  "source": "is-lec-b01"
+ },
+ {
+  "id": "lesson-is-ch02",
+  "chapter": 2,
+  "title": "Các hệ mật mã",
+  "file": "theory/ch02.md",
+  "source": "is-lec-b02"
+ },
+ {
+  "id": "lesson-is-ch03",
+  "chapter": 3,
+  "title": "Xác thực thông điệp",
+  "file": "theory/ch03.md",
+  "source": "is-lec-b03"
+ },
+ {
+  "id": "lesson-is-ch04",
+  "chapter": 4,
+  "title": "Quản lý và phân phối khóa",
+  "file": "theory/ch04.md",
+  "source": "is-lec-b04"
+ },
+ {
+  "id": "lesson-is-ch05",
+  "chapter": 5,
+  "title": "Xác thực danh tính",
+  "file": "theory/ch05.md",
+  "source": "is-lec-b05"
+ },
+ {
+  "id": "lesson-is-ch06",
+  "chapter": 6,
+  "title": "Phân quyền truy cập",
+  "file": "theory/ch06.md",
+  "source": "is-lec-b06"
+ },
+ {
+  "id": "lesson-is-ch07",
+  "chapter": 7,
+  "title": "An toàn cho tiến trình",
+  "file": "theory/ch07.md",
+  "source": "is-lec-b07"
+ },
+ {
+  "id": "lesson-is-ch08",
+  "chapter": 8,
+  "title": "Phần mềm độc hại",
+  "file": "theory/ch08.md",
+  "source": "is-lec-b08"
+ },
+ {
+  "id": "lesson-is-ch09",
+  "chapter": 9,
+  "title": "An toàn an ninh mạng",
+  "file": "theory/ch09.md",
+  "source": "is-lec-b09"
+ }
+]

@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" width="680" height="420">
+  <rect x="0" y="0" width="680" height="420" fill="#ffffff"/>
+  
+  <defs>
+    <style>
+      .title { font-family: "Segoe UI", Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #1e293b; }
+      .sub { font-family: "Segoe UI", Arial, sans-serif; font-size: 11px; fill: #475569; }
+      .label { font-family: "Segoe UI", Arial, sans-serif; font-size: 11.5px; fill: #0f172a; }
+      .label-b { font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #0f172a; }
+      .label-sm { font-family: "Segoe UI", Arial, sans-serif; font-size: 10px; fill: #1e293b; }
+      .stereo { font-family: "Segoe UI", Arial, sans-serif; font-size: 9.5px; font-style: italic; fill: #334155; }
+      .mult { font-family: "Segoe UI", Arial, sans-serif; font-size: 11px; font-weight: 600; fill: #0f172a; }
+      .annot { font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #b91c1c; }
+      .cls-box { fill: #f8fafc; stroke: #1e293b; stroke-width: 1.5; }
+      .cls-blue { fill: #e0f2fe; stroke: #0369a1; stroke-width: 1.5; }
+      .uc { fill: #f1f5f9; stroke: #334155; stroke-width: 1.4; }
+      .boundary { fill: #ffffff; stroke: #475569; stroke-width: 1.3; }
+      .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.2; rx: 6; }
+      .line { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+      .dashed { stroke: #334155; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+      .annot-line { stroke: #b91c1c; stroke-width: 1.6; stroke-dasharray: 6,4; fill: none; }
+    </style>
+    <marker id="arrow-open" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M1,1 L9,5 L1,9" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+    </marker>
+    <marker id="arrow-solid" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arrow-red" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,1 L8,4.5 L0,8 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="gen" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#1e293b" stroke-width="1.4"/>
+    </marker>
+    <marker id="agg-start" markerWidth="16" markerHeight="12" refX="1" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M1,6 L8,1 L15,6 L8,11 z" fill="#ffffff" stroke="#1e293b" stroke-width="1.4"/>
+    </marker>
+    <marker id="comp-start" markerWidth="16" markerHeight="12" refX="1" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M1,6 L8,1 L15,6 L8,11 z" fill="#1e293b" stroke="#1e293b" stroke-width="1.2"/>
+    </marker>
+    <marker id="agg-end" markerWidth="16" markerHeight="12" refX="15" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M1,6 L8,1 L15,6 L8,11 z" fill="#ffffff" stroke="#1e293b" stroke-width="1.4"/>
+    </marker>
+    <marker id="comp-end" markerWidth="16" markerHeight="12" refX="15" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M1,6 L8,1 L15,6 L8,11 z" fill="#1e293b" stroke="#1e293b" stroke-width="1.2"/>
+    </marker>
+  </defs>
+
+  <text x="340" y="22" text-anchor="middle" class="title">Q17: Staff / department head – cancel booking (4 phương án)</text>
+  <rect x="20" y="38" width="310" height="175" rx="6" class="card"/>
+  <text x="30" y="56" class="label-b" fill="#0f766e">Option A (Sai)</text>
+  <rect x="180" y="64" width="134" height="130" class="boundary"/>
+  <circle cx="94" cy="64.3" r="6.3" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="94" y1="70.6" x2="94" y2="83.9" class="line"/>
+  <line x1="84.9" y1="74.8" x2="103.1" y2="74.8" class="line"/>
+  <line x1="94" y1="83.9" x2="87.0" y2="93.0" class="line"/>
+  <line x1="94" y1="83.9" x2="101.0" y2="93.0" class="line"/>
+  <text x="94" y="106.0" text-anchor="middle" class="stereo">{abstract}</text>
+  <text x="94" y="118.0" text-anchor="middle" class="label-sm">staff</text>
+  <circle cx="56" cy="144.1" r="6.1" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="56" y1="150.2" x2="56" y2="163.2" class="line"/>
+  <line x1="47.2" y1="154.3" x2="64.8" y2="154.3" class="line"/>
+  <line x1="56" y1="163.2" x2="49.2" y2="172.0" class="line"/>
+  <line x1="56" y1="163.2" x2="62.8" y2="172.0" class="line"/>
+  <text x="56" y="185.0" text-anchor="middle" class="label-sm">staff</text>
+  <circle cx="130" cy="144.1" r="6.1" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="130" y1="150.2" x2="130" y2="163.2" class="line"/>
+  <line x1="121.2" y1="154.3" x2="138.8" y2="154.3" class="line"/>
+  <line x1="130" y1="163.2" x2="123.2" y2="172.0" class="line"/>
+  <line x1="130" y1="163.2" x2="136.8" y2="172.0" class="line"/>
+  <text x="130" y="185.0" text-anchor="middle" class="label-sm">dept.</text>
+  <text x="130" y="196.0" text-anchor="middle" class="label-sm">head</text>
+  <ellipse cx="247" cy="118" rx="52" ry="26" class="uc"/>
+  <text x="247" y="115.5" text-anchor="middle" class="label-sm">cancel</text>
+  <text x="247" y="128.5" text-anchor="middle" class="label-sm">booking</text>
+  <line x1="110" y1="80" x2="196" y2="108" class="line"/>
+  <line x1="64" y1="136" x2="82" y2="112" class="line" marker-end="url(#gen)"/>
+  <line x1="122" y1="136" x2="104" y2="112" class="line" marker-end="url(#gen)"/>
+  <rect x="350" y="38" width="310" height="175" rx="6" class="card"/>
+  <text x="360" y="56" class="label-b" fill="#0f766e">Option B (Sai)</text>
+  <rect x="504" y="64" width="140" height="130" class="boundary"/>
+  <circle cx="422" cy="68.5" r="6.5" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="422" y1="75.0" x2="422" y2="88.6" class="line"/>
+  <line x1="412.6" y1="79.3" x2="431.4" y2="79.3" class="line"/>
+  <line x1="422" y1="88.6" x2="414.8" y2="98.0" class="line"/>
+  <line x1="422" y1="88.6" x2="429.2" y2="98.0" class="line"/>
+  <text x="422" y="111.0" text-anchor="middle" class="label-sm">dept. head</text>
+  <circle cx="422" cy="146.5" r="6.5" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="422" y1="153.0" x2="422" y2="166.6" class="line"/>
+  <line x1="412.6" y1="157.3" x2="431.4" y2="157.3" class="line"/>
+  <line x1="422" y1="166.6" x2="414.8" y2="176.0" class="line"/>
+  <line x1="422" y1="166.6" x2="429.2" y2="176.0" class="line"/>
+  <text x="422" y="189.0" text-anchor="middle" class="label-sm">staff</text>
+  <ellipse cx="574" cy="118" rx="54" ry="26" class="uc"/>
+  <text x="574" y="115.5" text-anchor="middle" class="label-sm">cancel</text>
+  <text x="574" y="128.5" text-anchor="middle" class="label-sm">booking</text>
+  <line x1="440" y1="84" x2="522" y2="108" class="line"/>
+  <line x1="422" y1="138" x2="422" y2="118" class="line" marker-end="url(#gen)"/>
+  <rect x="20" y="228" width="310" height="175" rx="6" class="card"/>
+  <text x="30" y="246" class="label-b" fill="#0f766e">Option C ★ Đúng</text>
+  <rect x="174" y="254" width="140" height="130" class="boundary"/>
+  <circle cx="92" cy="258.5" r="6.5" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="92" y1="265.0" x2="92" y2="278.6" class="line"/>
+  <line x1="82.6" y1="269.3" x2="101.4" y2="269.3" class="line"/>
+  <line x1="92" y1="278.6" x2="84.8" y2="288.0" class="line"/>
+  <line x1="92" y1="278.6" x2="99.2" y2="288.0" class="line"/>
+  <text x="92" y="301.0" text-anchor="middle" class="label-sm">staff</text>
+  <circle cx="92" cy="336.5" r="6.5" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="92" y1="343.0" x2="92" y2="356.6" class="line"/>
+  <line x1="82.6" y1="347.3" x2="101.4" y2="347.3" class="line"/>
+  <line x1="92" y1="356.6" x2="84.8" y2="366.0" class="line"/>
+  <line x1="92" y1="356.6" x2="99.2" y2="366.0" class="line"/>
+  <text x="92" y="379.0" text-anchor="middle" class="label-sm">dept. head</text>
+  <ellipse cx="244" cy="308" rx="54" ry="26" class="uc"/>
+  <text x="244" y="305.5" text-anchor="middle" class="label-sm">cancel</text>
+  <text x="244" y="318.5" text-anchor="middle" class="label-sm">booking</text>
+  <line x1="110" y1="274" x2="192" y2="298" class="line"/>
+  <line x1="92" y1="328" x2="92" y2="308" class="line" marker-end="url(#gen)"/>
+  <rect x="350" y="228" width="310" height="175" rx="6" class="card"/>
+  <text x="360" y="246" class="label-b" fill="#0f766e">Option D (Sai)</text>
+  <rect x="504" y="254" width="140" height="130" class="boundary"/>
+  <circle cx="422" cy="264.5" r="6.5" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="422" y1="271.0" x2="422" y2="284.6" class="line"/>
+  <line x1="412.6" y1="275.3" x2="431.4" y2="275.3" class="line"/>
+  <line x1="422" y1="284.6" x2="414.8" y2="294.0" class="line"/>
+  <line x1="422" y1="284.6" x2="429.2" y2="294.0" class="line"/>
+  <text x="422" y="307.0" text-anchor="middle" class="label-sm">dept. head</text>
+  <circle cx="422" cy="336.5" r="6.5" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="422" y1="343.0" x2="422" y2="356.6" class="line"/>
+  <line x1="412.6" y1="347.3" x2="431.4" y2="347.3" class="line"/>
+  <line x1="422" y1="356.6" x2="414.8" y2="366.0" class="line"/>
+  <line x1="422" y1="356.6" x2="429.2" y2="366.0" class="line"/>
+  <text x="422" y="379.0" text-anchor="middle" class="label-sm">staff</text>
+  <ellipse cx="574" cy="308" rx="54" ry="26" class="uc"/>
+  <text x="574" y="305.5" text-anchor="middle" class="label-sm">cancel</text>
+  <text x="574" y="318.5" text-anchor="middle" class="label-sm">booking</text>
+  <line x1="440" y1="280" x2="522" y2="298" class="line"/>
+  <line x1="440" y1="348" x2="522" y2="320" class="line"/>
+</svg>
