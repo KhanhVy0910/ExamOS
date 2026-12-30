@@ -24,7 +24,7 @@ export default {
     const e = await idb('events'); assert.equal(e.length, 1); assert.equal(e[0].id, 'lo'); assert.equal(hm(e[0].start), '09:00'); assert.equal(e[0].end - e[0].start, 27e5); await p.getByText('Không có buổi nào bị lỡ').waitFor()
   },
   async 'cai-dat-lich-thi'({ p, U, assert, idb }) {
-    await p.goto(U + '/cai-dat'); await p.getByRole('button', { name: /Mạng máy tính/ }).click(); await p.getByLabel('Giờ thi (nếu biết)').fill('09:30'); await p.getByRole('button', { name: 'Lưu', exact: true }).click(); await p.getByText(/09:30/).waitFor(); await p.getByText('Đã sửa').waitFor()
+    await p.goto(U + '/cai-dat'); await p.getByRole('button', { name: /Mạng máy tính/ }).click(); await p.getByLabel('Giờ thi (nếu biết)').fill('09:30'); await p.getByRole('button', { name: 'Lưu', exact: true }).click(); await p.getByText(/09:30/).waitFor(); await p.getByText('Đã sửa', { exact: true }).waitFor()
     await p.getByRole('button', { name: /Nhật ngành/ }).click(); await p.getByRole('button', { name: 'Ẩn khỏi lịch' }).click(); await p.getByRole('button', { name: /hiện lại/ }).click(); await p.getByRole('button', { name: /Nhật ngành/ }).waitFor()
     await p.getByRole('radio', { name: 'Tối' }).click(); await p.getByRole('radio', { name: 'Lớn', exact: true }).click(); await p.reload(); assert.ok(await p.evaluate(() => document.documentElement.classList.contains('dark') && getComputedStyle(document.documentElement).fontSize === '17.6px')); assert.equal((await idb('examDates')).length, 1)
   },

@@ -25,4 +25,9 @@ export default {
     await p.getByText('Test mẫu').waitFor(); await p.getByRole('button', { name: 'Tự chấm' }).click(); await p.getByRole('button', { name: 'Qua cả 5 test' }).click(); await p.waitForTimeout(300)
     assert.equal((await idb('attempts'))[0].score, 1)
   },
+  // Thẻ UML như <include>, <extend> phải hiện thành chữ, không bị nuốt như HTML
+  async 'the-uml'({ p, U, assert }) {
+    const Q = await (await fetch(U + '/kb/q-ktpm.json')).json(), L = Q.filter(q => /<(include|extend|Interface)>/.test(q.text)); assert.ok(L.length >= 4)
+    for (const q of L) { await p.goto(U + '/luyen?mon=ktpm'); await p.getByLabel('Tìm câu hỏi').fill(q.text.replace(/[*`$]/g, '').split(/[<\n]/)[0].trim().slice(0, 60)); const tag = q.text.match(/<(include|extend|Interface)>/)[0]; await p.locator('.md', { hasText: tag }).first().waitFor() }
+  },
 }
