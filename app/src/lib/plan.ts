@@ -24,7 +24,7 @@ export function suggest(core: Pick<Core, 'chapters' | 'lessons'>, exams: Upcomin
   }
   out.sort((a, b) => b.score - a.score || a.id.localeCompare(b.id))
   const cnt = new Map<string, number>()
-  return out.filter(s => { const n = cnt.get(s.sid) || 0; cnt.set(s.sid, n + 1); return n < 3 }).slice(0, max)
+  return out.filter(s => { const n = cnt.get(s.sid) || 0; cnt.set(s.sid, n + 1); return n < (max <= 4 ? 2 : 3) }).slice(0, max)
 }
 export const KIND_LABEL: Record<string, string> = { lesson: 'Học lý thuyết', practice: 'Luyện câu hỏi', exam: 'Thi thử', review: 'Ôn thẻ', other: 'Việc khác' }
 export function kindLink(e: { kind: string; sid: string | null; cid: string | null }, chapters: Chapter[]) {

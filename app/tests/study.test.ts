@@ -26,3 +26,10 @@ describe('sao lưu', () => {
   it('gộp: giữ bản mới hơn', async () => { await db.attempts.put(at('1', 1)); const b = await exportAll(); await db.attempts.put({ ...at('1', 5), score: 0 }); await db.attempts.put(at('3', 3)); await restore(b, 'merge'); expect((await db.attempts.get('1'))!.score).toBe(0); expect(await db.attempts.count()).toBe(2) })
   it('từ chối tệp lạ, hỏng, mới hơn', () => { expect(() => parseBackup('x')).toThrow(/JSON/); expect(() => parseBackup('{"a":1}')).toThrow(/không phải/); expect(() => parseBackup('{"app":"examos","version":99,"data":{}}')).toThrow(/mới hơn/); expect(() => parseBackup('{"app":"examos","version":1,"data":{"attempts":[{"no":1}]}}')).toThrow(/hỏng/) })
 })
+import { daily, sessionScore, streak } from '../src/lib/stats'
+describe('thống kê', () => {
+  const t = (date: string, seconds: number) => ({ id: date, date, sid: 'is', kind: 'lesson' as const, seconds })
+  it('gom theo ngày địa phương, qua năm mới', () => { const r = daily([t('2026-12-31', 600), t('2026-12-01', 60)], [{ at: new Date(2027, 0, 1, 0, 5).getTime(), score: 1 }, { at: new Date(2027, 0, 1, 23, 55).getTime(), score: 0 }] as Attempt[], '2027-01-01', 3); expect(r.map(x => [x.date, x.minutes, x.n, x.acc])).toEqual([['2026-12-30', 0, 0, null], ['2026-12-31', 10, 0, null], ['2027-01-01', 0, 2, 50]]) })
+  it('chuỗi ngày không mất khi hôm nay chưa học', () => { const L = [t('2026-12-30', 90), t('2026-12-31', 90)]; expect(streak(L, [], '2027-01-01')).toBe(2); expect(streak(L, [], '2027-01-02')).toBe(0); expect(streak([...L, t('2027-01-01', 90)], [], '2027-01-01')).toBe(3) })
+  it('điểm bỏ qua câu chờ chấm', () => { expect(sessionScore({ scores: { a: 1, b: 0, c: null, d: 1 } } as never)).toBe(6.7); expect(sessionScore({ scores: {} } as never)).toBeNull() })
+})
