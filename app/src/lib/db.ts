@@ -1,5 +1,6 @@
 // Dữ liệu cá nhân (IndexedDB). Chỉ tham chiếu kiến thức qua id nên cập nhật Knowledge Base không làm mất tiến độ.
 import Dexie, { type EntityTable, type Table } from 'dexie'
+import { profileKey } from './profiles'
 
 export type Answer = string[] | string
 export type Attempt = { id: string; qid: string; sid: string; cid: string | null; at: number; score: number; auto: boolean; ms: number; mode: 'practice' | 'exam' | 'review'; session: string | null; answer: Answer }
@@ -38,7 +39,7 @@ export class ExamOSDB extends Dexie {
     })
   }
 }
-export const db = new ExamOSDB()
+export const db = new ExamOSDB(profileKey('examos'))
 export const uid = () => crypto.randomUUID()
 
 /** Cộng thời gian học vào dòng ngày + môn + loại. */

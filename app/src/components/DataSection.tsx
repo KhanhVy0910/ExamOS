@@ -3,16 +3,17 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { Download, Upload } from 'lucide-react'
 import { countBackup, exportAll, parseBackup, restore, wipe, type Backup } from '@/lib/backup'
 import { db, isoDate } from '@/lib/db'
+import { profileKey } from '@/lib/profiles'
 import { Button, Card, Dialog, input, Section } from '@/ui/ui'
 export async function downloadBackup() {
   const b = await exportAll(), url = URL.createObjectURL(new Blob([JSON.stringify(b)], { type: 'application/json' })), a = document.createElement('a')
   a.href = url; a.download = `examos-sao-luu-${isoDate(new Date())}.json`; a.click(); setTimeout(() => URL.revokeObjectURL(url), 10_000)
-  localStorage.setItem('examos-backup', String(Date.now()))
+  localStorage.setItem(profileKey('examos-backup'), String(Date.now()))
 }
 /** Sao lưu, khôi phục, xóa. Khôi phục luôn cho xem nội dung tệp trước khi ghi. */
 export function DataSection() {
   const file = useRef<HTMLInputElement>(null), [b, setB] = useState<Backup | null>(null), [err, setErr] = useState(''), [msg, setMsg] = useState(''), [mode, setMode] = useState<'merge' | 'replace'>('merge'), [del, setDel] = useState(false), [word, setWord] = useState(''), [busy, setBusy] = useState(false)
-  const cur = useLiveQuery(async () => countBackup(await exportAll()), []), last = Number(localStorage.getItem('examos-backup')) || 0
+  const cur = useLiveQuery(async () => countBackup(await exportAll()), []), last = Number(localStorage.getItem(profileKey('examos-backup'))) || 0
   const read = async (f?: File) => { setErr(''); setMsg(''); if (!f) return; try { setB(parseBackup(await f.text())); setMode('merge') } catch (e) { setErr((e as Error).message) } if (file.current) file.current.value = '' }
   const run = async () => { if (!b) return; setBusy(true); try { await restore(b, mode); setMsg('Đã khôi phục dữ liệu.'); setB(null) } catch (e) { setErr('Không khôi phục được, dữ liệu cũ vẫn giữ nguyên. ' + (e as Error).message); setB(null) } finally { setBusy(false) } }
   const list = (L: { t: string; label: string; n: number }[]) => <ul className="grid gap-x-6 gap-y-1 sm:grid-cols-2">{L.map(x => <li key={x.t} className="flex justify-between gap-3"><span className="text-soft">{x.label}</span><b className="font-medium tabular-nums">{x.n.toLocaleString('vi-VN')}</b></li>)}</ul>

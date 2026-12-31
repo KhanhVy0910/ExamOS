@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quản trị ExamOS</title>
+<style>
+  :root { color-scheme: light dark }
+  body { font: 16px system-ui, sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 16px }
+  h1 { font-size: 1.5rem }
+  #tong { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 20px }
+  #tong div, li { border: 1px solid #8884; border-radius: 10px; padding: 12px 16px }
+  #tong b { display: block; font-size: 2rem }
+  ul { list-style: none; padding: 0; display: grid; gap: 8px }
+  li { display: flex; align-items: center; gap: 12px }
+  li span { flex: 1; min-width: 0 }
+  small { display: block; opacity: .7; overflow-wrap: anywhere }
+  button { font: inherit; padding: 8px 14px; border-radius: 8px; border: 1px solid #8886; cursor: pointer }
+  .chan { background: #c62f3b; color: #fff; border-color: transparent }
+  #loi { color: #c62f3b }
+</style>
+<h1>Thiết bị đang dùng web</h1>
+<div id="tong"></div>
+<p id="loi" role="alert"></p>
+<ul id="ds"></ul>
+<script>
+  const el = (tag, text, props) => Object.assign(document.createElement(tag), { textContent: text ?? '' }, props)
+  const name = ua => [
+    [/iPhone/, 'iPhone'], [/iPad/, 'iPad'], [/Android/, 'Android'], [/Windows/, 'Máy Windows'], [/Mac OS/, 'Máy Mac'], [/Linux/, 'Máy Linux'],
+  ].find(x => x[0].test(ua))?.[1] || 'Thiết bị khác'
+  const browser = ua => [[/Edg/, 'Edge'], [/OPR/, 'Opera'], [/coc_coc/, 'Cốc Cốc'], [/Firefox|FxiOS/, 'Firefox'], [/Chrome|CriOS/, 'Chrome'], [/Safari/, 'Safari']].find(x => x[0].test(ua))?.[1] || 'Trình duyệt khác'
+
+  async function load() {
+    try {
+      const r = await fetch('/admin/api/devices')
+      if (!r.ok) throw new Error('Máy chủ trả lỗi ' + r.status)
+      const L = await r.json()
+      tong.replaceChildren(...[['Tổng thiết bị', L.length], ['Đang mở web', L.filter(d => d.online).length], ['Đang bị chặn', L.filter(d => d.blocked).length]].map(([t, n]) => {
+        const box = el('div', t); box.prepend(el('b', n)); return box
+      }))
+      ds.replaceChildren(...L.map(d => {
+        const info = el('span'), title = name(d.ua) + ' · ' + browser(d.ua) + (d.me ? ' (thiết bị này)' : '')
+        info.append(el('strong', (d.online ? '🟢 ' : '') + title), el('small', (d.blocked ? 'Đã chặn · ' : '') + 'Lần cuối ' + new Date(d.last).toLocaleString('vi-VN') + ' · IP ' + d.ip + ' · mã ' + d.id.slice(0, 8)))
+        const li = el('li'), b = el('button', d.blocked ? 'Gỡ chặn' : 'Chặn', { className: d.blocked ? '' : 'chan', onclick: () => block(d, title) })
+        li.append(info, b); return li
+      }))
+      if (!L.length) ds.replaceChildren(el('li', 'Chưa có thiết bị nào truy cập.'))
+      loi.textContent = ''
+    } catch (e) { loi.textContent = 'Không tải được danh sách. ' + e.message }
+  }
+
+  async function block(d, title) {
+    if (!d.blocked && !confirm('Chặn ' + title + '?')) return
+    const r = await fetch('/admin/api/block', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id: d.id, blocked: !d.blocked }) })
+    await load()
+    if (!r.ok) loi.textContent = 'Không đổi được trạng thái, thử lại.'
+  }
+
+  load()
+  setInterval(load, 15000)
+</script>

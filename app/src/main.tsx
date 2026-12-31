@@ -4,9 +4,11 @@ import { createBrowserRouter, isRouteErrorResponse, Link, RouterProvider, useRou
 import { MotionConfig } from 'motion/react'
 import { Shell } from './components/Shell'
 import { initTheme } from './lib/theme'
+import { startPing } from './lib/ping'
 import { btn } from './ui/ui'
 import './index.css'
 initTheme()
+if (import.meta.env.PROD) startPing()
 const page = (f: () => Promise<{ default: ComponentType }>) => ({ lazy: async () => ({ Component: (await f()).default }) })
 function Oops() {
   const e = useRouteError(), lost = isRouteErrorResponse(e) && e.status === 404

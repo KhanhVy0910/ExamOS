@@ -3,3 +3,4 @@ dist/
 .generated/
 tests/shots/
 *.log
+.data/

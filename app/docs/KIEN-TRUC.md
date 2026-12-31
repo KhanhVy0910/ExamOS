@@ -73,3 +73,11 @@ Hình vẽ bằng khối mã trong Markdown: `song` (dạng sóng mã đường 
 `npm start` chạy bản hoàn chỉnh · `npm run dev` khi sửa mã · `npm test` kiểm thử logic · `npm run scan` quét công thức, ảnh, sơ đồ của toàn bộ nội dung · `npm run e2e` kiểm thử trên Edge/Chrome, thêm tên ca để chạy riêng.
 
 Kiểm nội dung khi sửa `content/`: `node tests/mermaid.mjs` dựng thử mọi sơ đồ, `python -X utf8 tests/code-cpp.py` biên dịch mã C++ và chấm bằng test của đề, `python -X utf8 tests/code-loigiai.py` chạy thử mã Python. Chụp để xem bằng mắt: `node tests/shot-bai.mjs <môn>/<id bài>`, `node tests/shot-sol.mjs <môn>:<chữ trong đề>`, `node tests/shot-hinh.mjs <ra.png> <tệp.md>`.
+
+## Bản đưa lên mạng (Railway)
+
+- `railway.json` chạy `scripts/prod.mjs`. Bản chạy trên máy vẫn dùng `scripts/start.mjs`, không có trang quản trị.
+- Trang `/admin` đếm, chặn, gỡ chặn thiết bị. Mật khẩu là biến `ADMIN_PASSWORD`, tên đăng nhập gõ gì cũng được. Không đặt biến thì trang tắt.
+- Danh sách thiết bị nằm ở `devices.json` trong volume (hoặc `DATA_DIR`). Không gắn volume thì mất sau mỗi lần triển khai.
+- Thiết bị được nhận ra bằng cookie, nên xóa dữ liệu duyệt web hoặc đổi trình duyệt sẽ thành thiết bị mới.
+- Tài khoản (`src/lib/profiles.ts`) không có mật khẩu, mỗi tài khoản một kho IndexedDB trên thiết bị đó.
