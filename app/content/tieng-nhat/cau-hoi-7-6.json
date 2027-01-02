@@ -1,0 +1,408 @@
+[
+ {
+  "id": "q-jp-76-01",
+  "section": "7-6",
+  "source": "book",
+  "term": "平成25年春",
+  "page": 27,
+  "question": "IPv4アドレス{表記:ひょうき}として、{正:ただ}しくないものはどれか。",
+  "question_vi": "Cách viết địa chỉ IPv4 nào không hợp lệ?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "10.0.0.0"
+   },
+   {
+    "key": "イ",
+    "text": "10.10.10.256"
+   },
+   {
+    "key": "ウ",
+    "text": "192.168.0.1"
+   },
+   {
+    "key": "エ",
+    "text": "224.0.1.1"
+   }
+  ],
+  "answer": "イ",
+  "explanation": "Mỗi nhóm 8 bit của địa chỉ IPv4 được viết dưới dạng số thập phân từ 0 đến 255. Giá trị 256 ở phương án イ vượt phạm vi này."
+ },
+ {
+  "id": "q-jp-76-02",
+  "section": "7-6",
+  "source": "book",
+  "term": "平成30年秋",
+  "page": 28,
+  "question": "TCP/IPネットワークでDNSが{果:は}たす{役割:やくわり}はどれか。",
+  "question_vi": "DNS đảm nhiệm vai trò nào trong mạng TCP/IP?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "PCやプリンタなどからのIPアドレス{付与:ふよ}の{要求:ようきゅう}に{対:たい}して、サーバに{登録:とうろく}してあるIPアドレスの{中:なか}から{使用:しよう}されていないIPアドレスを{割:わ}り{当:あ}てる。"
+   },
+   {
+    "key": "イ",
+    "text": "サーバにあるプログラムを、サーバのIPアドレスを{意識:いしき}することなく、プログラム{名:めい}の{指定:してい}だけで{呼:よ}び{出:だ}すようにする。"
+   },
+   {
+    "key": "ウ",
+    "text": "{社内:しゃない}のプライベートIPアドレスをグローバルIPアドレスに{変換:へんかん}し、インターネットへのアクセスを{可能:かのう}にする。"
+   },
+   {
+    "key": "エ",
+    "text": "ドメイン{名:めい}やホスト{名:めい}などとIPアドレスとを{対応付:たいおうづ}ける。"
+   }
+  ],
+  "answer": "エ",
+  "explanation": "DNS ánh xạ địa chỉ IP với tên miền và tên máy (hostname)."
+ },
+ {
+  "id": "q-jp-76-03",
+  "section": "7-6",
+  "source": "book",
+  "term": "平成27年春",
+  "page": 28,
+  "question": "IPv4のグローバルIPアドレスはどれか。",
+  "question_vi": "Địa chỉ IPv4 nào là địa chỉ IP công cộng?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "118.151.146.138"
+   },
+   {
+    "key": "イ",
+    "text": "127.158.32.134"
+   },
+   {
+    "key": "ウ",
+    "text": "172.22.151.43"
+   },
+   {
+    "key": "エ",
+    "text": "192.168.38.158"
+   }
+  ],
+  "answer": "ア",
+  "explanation": "ウ và エ nằm trong các dải IP riêng. イ có byte đầu tiên bằng 127 nên là địa chỉ loopback."
+ },
+ {
+  "id": "q-jp-76-04",
+  "section": "7-6",
+  "source": "book",
+  "term": "平成28年春",
+  "page": 29,
+  "question": "プライベートIPアドレスの{複数:ふくすう}の{端末:たんまつ}が、{一:ひと}つのグローバルIPアドレスを{使:つか}ってインターネット{接続:せつぞく}を{利用:りよう}する{仕組:しく}みを{実現:じつげん}するものはどれか。",
+  "question_vi": "Cơ chế nào cho phép nhiều thiết bị có địa chỉ IP riêng dùng chung một địa chỉ IP công cộng để kết nối Internet?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "DHCP"
+   },
+   {
+    "key": "イ",
+    "text": "DNS"
+   },
+   {
+    "key": "ウ",
+    "text": "NAPT"
+   },
+   {
+    "key": "エ",
+    "text": "RADIUS"
+   }
+  ],
+  "answer": "ウ",
+  "explanation": "NAPT ánh xạ nhiều địa chỉ IP riêng vào một địa chỉ IP công cộng."
+ },
+ {
+  "id": "q-jp-76-05",
+  "section": "7-6",
+  "source": "book",
+  "term": "平成27年秋",
+  "page": 29,
+  "question": "LANに{接続:せつぞく}されたPCに{対:たい}して、そのIPアドレスをPCの{起動時:きどうじ}などに{自動設定:じどうせってい}するために{用:もち}いるプロトコルはどれか。",
+  "question_vi": "Giao thức nào dùng để tự động thiết lập địa chỉ IP cho máy tính nối LAN, chẳng hạn khi máy khởi động?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "DHCP"
+   },
+   {
+    "key": "イ",
+    "text": "DNS"
+   },
+   {
+    "key": "ウ",
+    "text": "FTP"
+   },
+   {
+    "key": "エ",
+    "text": "PPP"
+   }
+  ],
+  "answer": "ア",
+  "explanation": "DHCP là giao thức tự động cấp địa chỉ IP."
+ },
+ {
+  "id": "q-jp-76-06",
+  "section": "7-6",
+  "source": "book",
+  "term": "平成27年春",
+  "page": 29,
+  "question": "IPv6のIPアドレスは{何:なん}ビットか。",
+  "question_vi": "Địa chỉ IP của IPv6 dài bao nhiêu bit?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "32"
+   },
+   {
+    "key": "イ",
+    "text": "64"
+   },
+   {
+    "key": "ウ",
+    "text": "128"
+   },
+   {
+    "key": "エ",
+    "text": "256"
+   }
+  ],
+  "answer": "ウ",
+  "explanation": "Địa chỉ IPv6 dài 128 bit."
+ },
+ {
+  "id": "q-jp-76-07",
+  "section": "7-6",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "PCからWebサーバへのパケットでは、{送信元:そうしんもと}ポートが51000、{宛先:あてさき}ポートが80である。{戻:もど}りパケットの{送信元:そうしんもと}ポートと{宛先:あてさき}ポートの{組合:くみあわ}せはどれか。",
+  "question_vi": "Gói tin từ PC đến máy chủ Web có cổng nguồn 51000 và cổng đích 80. Cặp cổng nguồn và cổng đích của gói phản hồi là gì?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "51000、80"
+   },
+   {
+    "key": "イ",
+    "text": "80、80"
+   },
+   {
+    "key": "ウ",
+    "text": "80、51000"
+   },
+   {
+    "key": "エ",
+    "text": "51000、51000"
+   }
+  ],
+  "answer": "ウ",
+  "explanation": "Gói phản hồi đi theo chiều ngược lại nên cổng nguồn là 80 và cổng đích là 51000."
+ },
+ {
+  "id": "q-jp-76-08",
+  "section": "7-6",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "2{進数:しんすう}で 11000000 10101000 00000001 00001010 と{表:あらわ}されるIPv4アドレスの10{進数表記:しんすうひょうき}はどれか。",
+  "question_vi": "Dạng thập phân có dấu chấm nào tương ứng với địa chỉ IPv4 nhị phân 11000000 10101000 00000001 00001010?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "168.192.1.10"
+   },
+   {
+    "key": "イ",
+    "text": "192.168.1.10"
+   },
+   {
+    "key": "ウ",
+    "text": "192.168.10.1"
+   },
+   {
+    "key": "エ",
+    "text": "192.160.1.10"
+   }
+  ],
+  "answer": "イ",
+  "explanation": "Đổi từng nhóm 8 bit theo thứ tự cho kết quả 192, 168, 1 và 10."
+ },
+ {
+  "id": "q-jp-76-09",
+  "section": "7-6",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "{次:つぎ}のIPv4アドレスのうち、プライベートIPアドレスはどれか。",
+  "question_vi": "Địa chỉ IPv4 nào sau đây là địa chỉ IP riêng?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "172.31.0.10"
+   },
+   {
+    "key": "イ",
+    "text": "127.0.0.10"
+   },
+   {
+    "key": "ウ",
+    "text": "172.32.0.10"
+   },
+   {
+    "key": "エ",
+    "text": "192.169.0.10"
+   }
+  ],
+  "answer": "ア",
+  "explanation": "172.31.0.10 nằm trong dải riêng 172.16.0.0–172.31.255.255. Địa chỉ bắt đầu bằng 127 thuộc dải loopback."
+ },
+ {
+  "id": "q-jp-76-10",
+  "section": "7-6",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "ネットワーク{上:じょう}の{相手:あいて}に{確認用:かくにんよう}のデータを{送:おく}り、{応答:おうとう}によって{接続性:せつぞくせい}を{確認:かくにん}するコマンドはどれか。",
+  "question_vi": "Lệnh nào gửi dữ liệu kiểm tra đến máy đích và dựa vào phản hồi để xác nhận khả năng kết nối?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "DHCP"
+   },
+   {
+    "key": "イ",
+    "text": "NAPT"
+   },
+   {
+    "key": "ウ",
+    "text": "ping"
+   },
+   {
+    "key": "エ",
+    "text": "DNS"
+   }
+  ],
+  "answer": "ウ",
+  "explanation": "ping gửi dữ liệu kiểm tra và dùng phản hồi để xác nhận khả năng liên lạc với đích."
+ },
+ {
+  "id": "q-jp-76-11",
+  "section": "7-6",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "TCPやUDPを{使:つか}う{複数:ふくすう}のアプリケーションが1{台:だい}のコンピュータで{通信:つうしん}している。{受信:じゅしん}したパケットがどのアプリケーション{用:よう}かを{識別:しきべつ}する{情報:じょうほう}はどれか。",
+  "question_vi": "Nhiều ứng dụng trên cùng một máy tính đang giao tiếp qua TCP hoặc UDP. Thông tin nào cho biết gói tin nhận được dành cho ứng dụng nào?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "ドメイン{名:めい}"
+   },
+   {
+    "key": "イ",
+    "text": "IPアドレス"
+   },
+   {
+    "key": "ウ",
+    "text": "プロトコル{名:めい}"
+   },
+   {
+    "key": "エ",
+    "text": "ポート{番号:ばんごう}"
+   }
+  ],
+  "answer": "エ",
+  "explanation": "Trong TCP và UDP, số cổng dùng để xác định ứng dụng gửi hoặc nhận dữ liệu."
+ },
+ {
+  "id": "q-jp-76-12",
+  "section": "7-6",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "プライベートIPアドレスとグローバルIPアドレスを{変換:へんかん}する{際:さい}、NATとNAPTの{対応関係:たいおうかんけい}の{組合:くみあわ}せとして{正:ただ}しいものはどれか。",
+  "question_vi": "Khi chuyển đổi IP riêng sang IP công cộng, cặp mô tả nào đúng về ánh xạ của NAT và NAPT?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "NAT：1{対:たい}1、NAPT：{多:た}{対:たい}1"
+   },
+   {
+    "key": "イ",
+    "text": "NAT：1{対:たい}1、NAPT：1{対:たい}1"
+   },
+   {
+    "key": "ウ",
+    "text": "NAT：{多:た}{対:たい}1、NAPT：{多:た}{対:たい}1"
+   },
+   {
+    "key": "エ",
+    "text": "NAT：{多:た}{対:たい}1、NAPT：1{対:たい}1"
+   }
+  ],
+  "answer": "ア",
+  "explanation": "Theo cách dùng thuật ngữ trong bài, NAT chuyển đổi một-một, còn NAPT cho nhiều địa chỉ riêng dùng chung một địa chỉ công cộng."
+ },
+ {
+  "id": "q-jp-76-13",
+  "section": "7-6",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "IPv6アドレスの16{進数表記:しんすうひょうき}で、コロンで{区切:くぎ}った4{文字:もじ}の{各組:かくくみ}は{何:なん}ビットに{相当:そうとう}するか。",
+  "question_vi": "Trong cách viết IPv6 ở hệ thập lục phân, mỗi nhóm bốn ký tự được phân cách bằng dấu hai chấm tương ứng với bao nhiêu bit?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "4"
+   },
+   {
+    "key": "イ",
+    "text": "8"
+   },
+   {
+    "key": "ウ",
+    "text": "16"
+   },
+   {
+    "key": "エ",
+    "text": "12"
+   }
+  ],
+  "answer": "ウ",
+  "explanation": "Mỗi chữ số thập lục phân biểu diễn 4 bit, nên 4 chữ số biểu diễn 16 bit."
+ },
+ {
+  "id": "q-jp-76-14",
+  "section": "7-6",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "コンピュータAが{接続:せつぞく}を{終了:しゅうりょう}し、DHCPサーバが{割当:わりあ}て{済:ず}みのIPアドレスを{回収:かいしゅう}した。そのアドレスについて{正:ただ}しいものはどれか。",
+  "question_vi": "Máy tính A ngắt kết nối và máy chủ DHCP đã thu hồi địa chỉ IP từng cấp cho máy A. Phát biểu nào đúng về địa chỉ đó?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "DNSで{変換:へんかん}するまで{再割当:さいわりあ}てできない。"
+   },
+   {
+    "key": "イ",
+    "text": "{別:べつ}のコンピュータに{割:わ}り{当:あ}てることができる。"
+   },
+   {
+    "key": "ウ",
+    "text": "{回収:かいしゅう}した{時点:じてん}でループバックアドレスになる。"
+   },
+   {
+    "key": "エ",
+    "text": "{以後:いご}はコンピュータAだけに{割:わ}り{当:あ}てられる。"
+   }
+  ],
+  "answer": "イ",
+  "explanation": "DHCP có thể cấp lại một địa chỉ đã thu hồi cho máy khác khi máy đó kết nối mạng."
+ }
+]

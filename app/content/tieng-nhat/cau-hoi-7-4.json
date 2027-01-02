@@ -1,0 +1,350 @@
+[
+ {
+  "id": "q-jp-74-01",
+  "section": "7-4",
+  "source": "book",
+  "term": "平成23年秋",
+  "page": 15,
+  "question": "TCP/IP{階層:かいそう}モデルにおいて、TCPが{属:ぞく}する{層:そう}はどれか。",
+  "question_vi": "Trong mô hình phân tầng TCP/IP, TCP thuộc tầng nào?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "アプリケーション{層:そう}"
+   },
+   {
+    "key": "イ",
+    "text": "インターネット{層:そう}"
+   },
+   {
+    "key": "ウ",
+    "text": "トランスポート{層:そう}"
+   },
+   {
+    "key": "エ",
+    "text": "リンク{層:そう}"
+   }
+  ],
+  "answer": "ウ",
+  "explanation": "TCP thuộc tầng giao vận."
+ },
+ {
+  "id": "q-jp-74-02",
+  "section": "7-4",
+  "source": "book",
+  "term": "平成23年特別",
+  "page": 15,
+  "question": "TCP/IPネットワークで{利用:りよう}されるプロトコルのうち、ホストにリモートログインし、{遠隔操作:えんかくそうさ}ができる{仮想端末機能:かそうたんまつきのう}を{提供:ていきょう}するものはどれか。",
+  "question_vi": "Trong các giao thức dùng trên mạng TCP/IP, giao thức nào cung cấp chức năng thiết bị đầu cuối ảo để đăng nhập vào máy chủ và thao tác từ xa?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "FTP"
+   },
+   {
+    "key": "イ",
+    "text": "HTTP"
+   },
+   {
+    "key": "ウ",
+    "text": "SMTP"
+   },
+   {
+    "key": "エ",
+    "text": "TELNET"
+   }
+  ],
+  "answer": "エ",
+  "explanation": "TELNET dùng để đăng nhập và thao tác từ xa."
+ },
+ {
+  "id": "q-jp-74-03",
+  "section": "7-4",
+  "source": "book",
+  "term": "平成31年春",
+  "page": 16,
+  "question": "トランスポート{層:そう}のプロトコルであり、{信頼性:しんらいせい}よりもリアルタイム{性:せい}が{重視:じゅうし}される{場合:ばあい}に{用:もち}いられるものはどれか。",
+  "question_vi": "Giao thức tầng giao vận nào được dùng khi tính thời gian thực được ưu tiên hơn độ tin cậy?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "HTTP"
+   },
+   {
+    "key": "イ",
+    "text": "IP"
+   },
+   {
+    "key": "ウ",
+    "text": "TCP"
+   },
+   {
+    "key": "エ",
+    "text": "UDP"
+   }
+  ],
+  "answer": "エ",
+  "explanation": "UDP là giao thức tầng giao vận được dùng khi ưu tiên tính thời gian thực."
+ },
+ {
+  "id": "q-jp-74-04",
+  "section": "7-4",
+  "source": "book",
+  "term": "平成30年秋",
+  "page": 16,
+  "question": "インターネットにおける{電子:でんし}メールの{規約:きやく}で、ヘッダフィールドの{拡張:かくちょう}を{行:おこな}い、テキストだけでなく、{音声:おんせい}、{画像:がぞう}なども{扱:あつか}えるようにしたものはどれか。",
+  "question_vi": "Chuẩn thư điện tử Internet nào mở rộng các trường phần đầu thư để xử lý được cả văn bản, âm thanh và hình ảnh?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "HTML"
+   },
+   {
+    "key": "イ",
+    "text": "MHS"
+   },
+   {
+    "key": "ウ",
+    "text": "MIME"
+   },
+   {
+    "key": "エ",
+    "text": "SMTP"
+   }
+  ],
+  "answer": "ウ",
+  "explanation": "MIME là chuẩn quốc tế về thư điện tử cho phép xử lý âm thanh và hình ảnh cùng với văn bản."
+ },
+ {
+  "id": "q-jp-74-05",
+  "section": "7-4",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "ファイル{転送:てんそう}で、データ{用:よう}と{制御用:せいぎょよう}に{異:こと}なるポート{番号:ばんごう}を{使用:しよう}するプロトコルはどれか。",
+  "question_vi": "Giao thức truyền tệp nào dùng số cổng khác nhau cho dữ liệu và điều khiển?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "SMTP"
+   },
+   {
+    "key": "イ",
+    "text": "FTP"
+   },
+   {
+    "key": "ウ",
+    "text": "NTP"
+   },
+   {
+    "key": "エ",
+    "text": "SNMP"
+   }
+  ],
+  "answer": "イ",
+  "explanation": "FTP sử dụng cổng truyền dữ liệu và cổng điều khiển riêng."
+ },
+ {
+  "id": "q-jp-74-06",
+  "section": "7-4",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "メールサーバ{間:かん}で{電子:でんし}メールを{転送:てんそう}するプロトコルはどれか。",
+  "question_vi": "Giao thức nào chuyển tiếp thư điện tử giữa các máy chủ thư?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "HTTP"
+   },
+   {
+    "key": "イ",
+    "text": "SMTP"
+   },
+   {
+    "key": "ウ",
+    "text": "NTP"
+   },
+   {
+    "key": "エ",
+    "text": "POP3"
+   }
+  ],
+  "answer": "イ",
+  "explanation": "SMTP đảm nhiệm chuyển thư giữa các máy chủ."
+ },
+ {
+  "id": "q-jp-74-07",
+  "section": "7-4",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "メーラが{受信側:じゅしんがわ}のメールサーバから{電子:でんし}メールを{取:と}り{出:だ}すときに{使:つか}うプロトコルはどれか。",
+  "question_vi": "Ứng dụng thư dùng giao thức nào để lấy thư từ máy chủ phía nhận?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "SMTP"
+   },
+   {
+    "key": "イ",
+    "text": "TELNET"
+   },
+   {
+    "key": "ウ",
+    "text": "SNMP"
+   },
+   {
+    "key": "エ",
+    "text": "POP3"
+   }
+  ],
+  "answer": "エ",
+  "explanation": "POP3 cho phép ứng dụng thư nhận thư từ máy chủ."
+ },
+ {
+  "id": "q-jp-74-08",
+  "section": "7-4",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "{複数:ふくすう}のコンピュータの{時刻:じこく}を{同期:どうき}させるプロトコルはどれか。",
+  "question_vi": "Giao thức nào đồng bộ thời gian giữa nhiều máy tính?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "HTTP"
+   },
+   {
+    "key": "イ",
+    "text": "FTP"
+   },
+   {
+    "key": "ウ",
+    "text": "SNMP"
+   },
+   {
+    "key": "エ",
+    "text": "NTP"
+   }
+  ],
+  "answer": "エ",
+  "explanation": "NTP đồng bộ thời gian giữa các máy tính và sử dụng UDP."
+ },
+ {
+  "id": "q-jp-74-09",
+  "section": "7-4",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "{電子:でんし}メールを{送信:そうしん}するときに、{送信側:そうしんがわ}のメールサーバで{送信者:そうしんしゃ}を{認証:にんしょう}する{仕組:しく}みはどれか。",
+  "question_vi": "Cơ chế nào cho phép máy chủ thư phía gửi xác thực người gửi khi gửi thư?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "NTP"
+   },
+   {
+    "key": "イ",
+    "text": "POP3"
+   },
+   {
+    "key": "ウ",
+    "text": "MIME"
+   },
+   {
+    "key": "エ",
+    "text": "SMTP-AUTH"
+   }
+  ],
+  "answer": "エ",
+  "explanation": "SMTP-AUTH xác thực người gửi tại máy chủ thư phía gửi."
+ },
+ {
+  "id": "q-jp-74-10",
+  "section": "7-4",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "{電子:でんし}メールの{暗号化:あんごうか}とディジタル{署名:しょめい}を{行:おこな}うための{規格:きかく}はどれか。",
+  "question_vi": "Chuẩn nào hỗ trợ mã hóa và ký số thư điện tử?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "S/MIME"
+   },
+   {
+    "key": "イ",
+    "text": "MIME"
+   },
+   {
+    "key": "ウ",
+    "text": "TELNET"
+   },
+   {
+    "key": "エ",
+    "text": "FTP"
+   }
+  ],
+  "answer": "ア",
+  "explanation": "S/MIME bổ sung mã hóa và chữ ký số cho thư điện tử."
+ },
+ {
+  "id": "q-jp-74-11",
+  "section": "7-4",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "OSIの{物理層:ぶつりそう}とデータリンク{層:そう}に{対応:たいおう}するTCP/IPの{層:そう}はどれか。",
+  "question_vi": "Tầng TCP/IP nào tương ứng với tầng vật lý và tầng liên kết dữ liệu của OSI?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "インターネット{層:そう}"
+   },
+   {
+    "key": "イ",
+    "text": "トランスポート{層:そう}"
+   },
+   {
+    "key": "ウ",
+    "text": "ネットワークインタフェース{層:そう}"
+   },
+   {
+    "key": "エ",
+    "text": "アプリケーション{層:そう}"
+   }
+  ],
+  "answer": "ウ",
+  "explanation": "Tầng giao diện mạng của TCP/IP tương ứng với tầng 1 và 2 của OSI."
+ },
+ {
+  "id": "q-jp-74-12",
+  "section": "7-4",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "ネットワークの{管理:かんり}を{行:おこな}うプロトコルはどれか。",
+  "question_vi": "Giao thức nào dùng để quản lý mạng?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "HTTP"
+   },
+   {
+    "key": "イ",
+    "text": "POP3"
+   },
+   {
+    "key": "ウ",
+    "text": "NTP"
+   },
+   {
+    "key": "エ",
+    "text": "SNMP"
+   }
+  ],
+  "answer": "エ",
+  "explanation": "SNMP là giao thức quản lý mạng."
+ }
+]

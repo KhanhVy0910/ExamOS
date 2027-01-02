@@ -2,6 +2,7 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync, statSync, readdirSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { readJapanese } from './tieng-nhat.mjs'
 import { composeLesson, makeRelated, readFixes, readForms, readLessons, readSolutions, splitSteps, tidy } from './solutions.mjs'
 
 /** Dòng "@nhớ …" trong content/bai-hoc thay cho khung trọng tâm của bài gốc. */
@@ -16,10 +17,12 @@ export function buildData({ force = false, quiet = false } = {}) {
   const sol = readSolutions(join(ROOT, 'content/loi-giai'))
   const fix = readFixes(join(ROOT, 'content/sua-de.md'))
   const add = readLessons(join(ROOT, 'content/bai-hoc'))
-  const newest = Math.max(sol.mtime, add.mtime, fix.mtime, statSync(DANG).mtimeMs, statSync(fileURLToPath(new URL('./solutions.mjs', import.meta.url))).mtimeMs, statSync(fileURLToPath(import.meta.url)).mtimeMs, ...readdirSync(src).map(f => statSync(join(src, f)).mtimeMs))
+  const jp = readJapanese(join(ROOT, 'content/tieng-nhat'))
+  const newest = Math.max(jp.mtime, statSync(fileURLToPath(new URL('./tieng-nhat.mjs', import.meta.url))).mtimeMs, sol.mtime, add.mtime, fix.mtime, statSync(DANG).mtimeMs, statSync(fileURLToPath(new URL('./solutions.mjs', import.meta.url))).mtimeMs, statSync(fileURLToPath(import.meta.url)).mtimeMs, ...readdirSync(src).map(f => statSync(join(src, f)).mtimeMs))
   if (!force && existsSync(stamp) && statSync(stamp).mtimeMs > newest) return false
   const J = f => JSON.parse(readFileSync(join(src, f + '.json'), 'utf8'))
   const subjects = J('subjects').filter(s => s.kind === 'course'), chapters = J('chapters'), lessons = J('lessons'), concepts = J('concepts'), formulas = J('formulas'), flashcards = J('flashcards'), questions = J('questions'), exams = J('exams'), assets = J('assets'), sources = J('sources'), schedule = J('schedule')
+  if (jp.subject) { subjects.push(jp.subject); chapters.push(...jp.chapters); lessons.push(...jp.lessons); flashcards.push(...jp.flashcards); questions.push(...jp.questions); exams.push(...jp.exams) }
   const err = [], sid = new Set(subjects.map(s => s.id)), cid = new Set(chapters.map(c => c.id)), aid = new Map(assets.map(a => [a.id, a])), qid = new Set(questions.map(q => q.id)), srcId = new Set(sources.map(s => s.id))
   for (const [n, L] of Object.entries({ chapters, lessons, concepts, formulas, flashcards, questions, exams })) {
     const seen = new Set()
@@ -59,7 +62,7 @@ export function buildData({ force = false, quiet = false } = {}) {
       id: q.id, sid: q.subject_id, cid: q.chapter_id, topic: q.topic, type: q.type, no: q.question_number, text: mdImg(fix.out.get(q.id)?.text ?? q.question_text),
       options: q.options.map(o => ({ key: o.key, text: o.text, img: o.image_id ? img(o.image_id) : undefined })),
       answer: q.correct_answer == null ? [] : [].concat(q.correct_answer), answerText: sol.out.has(q.id) && /^(Có hướng dẫn lời giải|Xem hình)/.test(q.correct_answer_text || '') ? null : splitSteps(q.correct_answer_text), any: q.accept_any || undefined, status: q.answer_status === 'not_provided' && !q.options.length && sol.out.has(q.id) && !/^\*\*Đề bị cắt/.test(sol.out.get(q.id).md) ? 'inferred' : q.answer_status,
-      why: splitSteps(q.explanation), whyBy: q.explanation_origin, whyNot: q.option_explanations || {}, refs: own(q) || refs(q.lecture_refs), sol: sol.out.has(q.id) ? mdImg(sol.out.get(q.id).md) : undefined, know: s.id === 'tthcm' ? [] : know(q), refNote: q.ref_note, srcWhy: q.source_explanation && q.source_explanation !== q.explanation ? q.source_explanation : null,
+      why: splitSteps(q.explanation), whyBy: q.explanation_origin, whyNot: q.option_explanations || {}, refs: own(q) || refs(q.lecture_refs), sol: sol.out.has(q.id) ? mdImg(sol.out.get(q.id).md) : q.sol, examOnly: q.exam_only, know: s.id === 'tthcm' ? [] : know(q), refNote: q.ref_note, srcWhy: q.source_explanation && q.source_explanation !== q.explanation ? q.source_explanation : null,
       conflict: q.conflict_with_source || undefined, srcAnswer: q.conflict_with_source ? q.source_answer : undefined, note: q.provenance?.notes || null, noteUser: s.data_origin === 'claude-knowledge' || undefined,
       imgs: shown(q).map(img), alt: (q.alt_answers || []).map(a => a.text ?? String(a)), generated: q.content_origin === 'generated' || undefined,
       diff: q.difficulty, practice: q.practice, past: inPast.get(q.id) || 0, seen: (q.occurrences || []).filter(o => srcId.has(o.source_id)).map(o => ({ s: o.source_id, p: o.pages || [], no: o.no })),
@@ -69,7 +72,7 @@ export function buildData({ force = false, quiet = false } = {}) {
       lessons: f(lessons).map(l => ({ id: l.id, sid: l.subject_id, cid: l.chapter_id, order: l.order, title: l.title, overview: l.is_overview, md: mdImg(composeLesson(l.content_md, add.out.get(l.id)?.replace(NHO, ''))), keyPoints: keyPoints(l, add.out.get(l.id)), minutes: l.estimated_read_minutes })),
       concepts: f(concepts).map(c => ({ id: c.id, cid: c.chapter_id, term: c.term, def: c.definition, refs: refs(c.source_refs) })),
       formulas: f(formulas).map(c => ({ id: c.id, cid: c.chapter_id, name: c.name, latex: c.latex, vars: c.variables || [], cond: c.conditions?.replace(' do Claude viết', ', không có trong slide'), ex: c.example, refs: refs(c.source_refs) })),
-      cards: f(flashcards).map(c => ({ id: c.id, sid: c.subject_id, cid: c.chapter_id, front: c.front, back: c.back?.replace(' do Claude viết', ', không có trong slide'), hint: c.hint, refs: refs(c.source_refs) })),
+      cards: f(flashcards).map(c => ({ id: c.id, sid: c.subject_id, cid: c.chapter_id, front: c.front, back: c.back?.replace(' do Claude viết', ', không có trong slide'), hint: c.hint, refs: refs(c.source_refs), jp: c.jp })),
     })
   }
   const stat = {}
@@ -79,7 +82,7 @@ export function buildData({ force = false, quiet = false } = {}) {
     subjects: subjects.map(s => ({ id: s.id, name: s.name, short: s.short_name, questions: s.question_count, lessons: s.lesson_count, cards: s.flashcard_count, formulas: s.formula_count })),
     chapters: chapters.map(c => ({ id: c.id, sid: c.subject_id, order: c.order, title: c.title, lessonId: c.lesson_id, questions: c.question_count, cards: c.flashcard_count, past: stat[c.id]?.past || 0, gradable: stat[c.id]?.gradable || 0 })),
     lessons: lessons.map(l => ({ id: l.id, sid: l.subject_id, cid: l.chapter_id, order: l.order, title: l.title, overview: l.is_overview, minutes: l.estimated_read_minutes })),
-    exams: exams.map(e => ({ id: e.id, sid: e.subject_id, title: e.title, term: e.term, kind: e.kind, minutes: e.duration_minutes, qids: e.question_ids, notes: e.notes })),
+    exams: exams.map(e => ({ id: e.id, sid: e.subject_id, title: e.title, term: e.term, kind: e.kind, minutes: e.duration_minutes, qids: e.question_ids, notes: e.notes, group: e.group })),
     sources: Object.fromEntries(sources.map(s => { const p = s.source_path || ''; const open = /\.pdf$/i.test(p) && !p.includes('!/') && existsSync(join(ROOT, '..', p)); return [s.id, { name: p.split('/').pop(), url: open ? '/materials/' + p.replace(/^input-materials\//, '').split('/').map(encodeURIComponent).join('/') : null }] })),
     schedule: {
       exams: schedule.exams.map(e => ({ id: e.id, name: e.subject_name, sid: e.kb_subject_id, type: e.exam_type, date: e.exam_date_iso, time: e.exam_time, priority: e.priority, plan: e.preparation_plan })),

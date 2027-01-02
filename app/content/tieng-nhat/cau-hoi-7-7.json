@@ -1,0 +1,321 @@
+[
+ {
+  "id": "q-jp-77-01",
+  "section": "7-7",
+  "source": "book",
+  "term": "平成29年春",
+  "page": 34,
+  "question": "IPv4アドレス128.0.0.0を{含:ふく}むアドレスクラスはどれか。",
+  "question_vi": "Địa chỉ IPv4 128.0.0.0 thuộc lớp địa chỉ nào?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "クラスA"
+   },
+   {
+    "key": "イ",
+    "text": "クラスB"
+   },
+   {
+    "key": "ウ",
+    "text": "クラスC"
+   },
+   {
+    "key": "エ",
+    "text": "クラスD"
+   }
+  ],
+  "answer": "イ",
+  "explanation": "Octet đầu tiên 128 viết ở hệ nhị phân là 10000000. Hai bit đầu là 10 nên đây là lớp B."
+ },
+ {
+  "id": "q-jp-77-02",
+  "section": "7-7",
+  "source": "book",
+  "term": "平成31年春",
+  "page": 34,
+  "question": "192.168.0.0/23（サブネットマスク255.255.254.0）のIPv4ネットワークにおいて、ホストとして{使用:しよう}できるアドレスの{個数:こすう}の{上限:じょうげん}はどれか。",
+  "question_vi": "Mạng IPv4 192.168.0.0/23 (mặt nạ 255.255.254.0) có thể cấp tối đa bao nhiêu địa chỉ cho host?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "23"
+   },
+   {
+    "key": "イ",
+    "text": "24"
+   },
+   {
+    "key": "ウ",
+    "text": "254"
+   },
+   {
+    "key": "エ",
+    "text": "510"
+   }
+  ],
+  "answer": "エ",
+  "explanation": "/23 dành 23 bit cho phần mạng, còn 32 − 23 = 9 bit cho host. Trừ địa chỉ mạng và địa chỉ quảng bá, còn 2⁹ − 2 = 510 địa chỉ."
+ },
+ {
+  "id": "q-jp-77-03",
+  "section": "7-7",
+  "source": "book",
+  "term": "平成29年秋",
+  "page": 35,
+  "question": "{次:つぎ}のIPアドレスとサブネットマスクをもつPCがある。このPCのネットワークアドレスとして、{適切:てきせつ}なものはどれか。\n\nIPアドレス：10.170.70.19\nサブネットマスク：255.255.255.240",
+  "question_vi": "Một PC có địa chỉ IP và mặt nạ mạng con sau. Địa chỉ mạng của PC là địa chỉ nào?\n\nĐịa chỉ IP: 10.170.70.19\nMặt nạ mạng con: 255.255.255.240",
+  "options": [
+   {
+    "key": "ア",
+    "text": "10.170.70.0"
+   },
+   {
+    "key": "イ",
+    "text": "10.170.70.16"
+   },
+   {
+    "key": "ウ",
+    "text": "10.170.70.31"
+   },
+   {
+    "key": "エ",
+    "text": "10.170.70.255"
+   }
+  ],
+  "answer": "イ",
+  "explanation": "Địa chỉ IP 10.170.70.19 đổi sang nhị phân là `00001010 10101010 01000110 00010011`. Mặt nạ 255.255.255.240 đổi sang nhị phân là `11111111 11111111 11111111 11110000`.\n\n| Giá trị | Phần mạng | Phần host |\n| --- | --- | --- |\n| Địa chỉ IP | `00001010 10101010 01000110 0001` | `0011` |\n| Mặt nạ mạng con | `11111111 11111111 11111111 1111` | `0000` |\n| Địa chỉ mạng | `00001010 10101010 01000110 0001` | `0000` |\n\nGiữ nguyên các bit phần mạng và đặt toàn bộ bit phần host thành 0. Đổi kết quả từ hệ nhị phân sang hệ thập phân được 10.170.70.16."
+ },
+ {
+  "id": "q-jp-77-04",
+  "section": "7-7",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "クラスCのIPv4アドレスの{先頭:せんとう}3ビットはどれか。",
+  "question_vi": "Ba bit đầu của một địa chỉ IPv4 lớp C là gì?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "110"
+   },
+   {
+    "key": "イ",
+    "text": "100"
+   },
+   {
+    "key": "ウ",
+    "text": "101"
+   },
+   {
+    "key": "エ",
+    "text": "111"
+   }
+  ],
+  "answer": "ア",
+  "explanation": "Lớp C bắt đầu bằng 110. Lớp B bắt đầu bằng 10, bao gồm cả hai mẫu 100 và 101."
+ },
+ {
+  "id": "q-jp-77-05",
+  "section": "7-7",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "クラスAのIPv4アドレスで、クラスによって{決:き}まるホスト{部:ぶ}の{長:なが}さはどれか。",
+  "question_vi": "Theo cấu trúc phân lớp, phần host của địa chỉ IPv4 lớp A dài bao nhiêu bit?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "8ビット"
+   },
+   {
+    "key": "イ",
+    "text": "24ビット"
+   },
+   {
+    "key": "ウ",
+    "text": "16ビット"
+   },
+   {
+    "key": "エ",
+    "text": "32ビット"
+   }
+  ],
+  "answer": "イ",
+  "explanation": "Lớp A dành 8 bit đầu cho mạng, để lại 24 bit cho host."
+ },
+ {
+  "id": "q-jp-77-06",
+  "section": "7-7",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "サブネットマスク255.255.255.192をプレフィックス{長:ちょう}で{表記:ひょうき}したものはどれか。",
+  "question_vi": "Độ dài tiền tố của mặt nạ 255.255.255.192 là bao nhiêu?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "/26"
+   },
+   {
+    "key": "イ",
+    "text": "/28"
+   },
+   {
+    "key": "ウ",
+    "text": "/25"
+   },
+   {
+    "key": "エ",
+    "text": "/24"
+   }
+  ],
+  "answer": "ア",
+  "explanation": "Ba octet 255 có tổng cộng 24 bit 1. Octet 192 là 11000000, thêm hai bit 1. Kết quả là /26."
+ },
+ {
+  "id": "q-jp-77-07",
+  "section": "7-7",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "IPv4アドレス192.168.5.70/26をもつホストのネットワークアドレスはどれか。",
+  "question_vi": "Địa chỉ mạng của host 192.168.5.70/26 là gì?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "192.168.5.64"
+   },
+   {
+    "key": "イ",
+    "text": "192.168.5.70"
+   },
+   {
+    "key": "ウ",
+    "text": "192.168.5.127"
+   },
+   {
+    "key": "エ",
+    "text": "192.168.5.0"
+   }
+  ],
+  "answer": "ア",
+  "explanation": "/26 để lại sáu bit host. Octet 70 có dạng 01000110. Đặt sáu bit cuối thành 0 sẽ được 01000000, tức 64."
+ },
+ {
+  "id": "q-jp-77-08",
+  "section": "7-7",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "ネットワークアドレス192.168.5.64/26のブロードキャストアドレスはどれか。",
+  "question_vi": "Địa chỉ quảng bá của mạng 192.168.5.64/26 là gì?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "192.168.5.126"
+   },
+   {
+    "key": "イ",
+    "text": "192.168.5.127"
+   },
+   {
+    "key": "ウ",
+    "text": "192.168.5.255"
+   },
+   {
+    "key": "エ",
+    "text": "192.168.5.63"
+   }
+  ],
+  "answer": "イ",
+  "explanation": "Địa chỉ mạng kết thúc bằng 01000000. Đặt sáu bit host thành 1 được 01111111, tức 127."
+ },
+ {
+  "id": "q-jp-77-09",
+  "section": "7-7",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "サブネットマスクが255.255.255.248であるIPv4ネットワークで、ホストに{割:わ}り{当:あ}てられるアドレスは{最大:さいだい}{何:なん}{個:こ}か。",
+  "question_vi": "Mạng IPv4 có mặt nạ 255.255.255.248 cấp được tối đa bao nhiêu địa chỉ cho host?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "6"
+   },
+   {
+    "key": "イ",
+    "text": "8"
+   },
+   {
+    "key": "ウ",
+    "text": "5"
+   },
+   {
+    "key": "エ",
+    "text": "3"
+   }
+  ],
+  "answer": "ア",
+  "explanation": "248 là 11111000, nên có ba bit host. Sau khi dành hai địa chỉ cho mạng và quảng bá, còn 2³ − 2 = 6 địa chỉ."
+ },
+ {
+  "id": "q-jp-77-10",
+  "section": "7-7",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "サブネットマスクを{使:つか}ってIPv4アドレスを{分:わ}けるとき、マスクのビットが0の{位置:いち}に{対応:たいおう}するのはどれか。",
+  "question_vi": "Khi chia địa chỉ IPv4 theo mặt nạ mạng con, các vị trí có bit mặt nạ bằng 0 tương ứng với phần nào?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "ネットワーク{部:ぶ}"
+   },
+   {
+    "key": "イ",
+    "text": "IPアドレスに{含:ふく}まれない{部分:ぶぶん}"
+   },
+   {
+    "key": "ウ",
+    "text": "ホスト{部:ぶ}"
+   },
+   {
+    "key": "エ",
+    "text": "クラスを{表:あらわ}す{先頭:せんとう}ビット"
+   }
+  ],
+  "answer": "ウ",
+  "explanation": "Các bit 1 của mặt nạ ứng với phần mạng và các bit 0 ứng với phần host."
+ },
+ {
+  "id": "q-jp-77-11",
+  "section": "7-7",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "10.0.3.255/24の{用途:ようと}として、{適切:てきせつ}なものはどれか。",
+  "question_vi": "Cách sử dụng địa chỉ 10.0.3.255/24 nào là phù hợp?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "10.0.3.0/24の{特定:とくてい}の1{台:だい}に{割:わ}り{当:あ}てる。"
+   },
+   {
+    "key": "イ",
+    "text": "10.0.4.0/24{内:ない}のすべてのホストに{一斉:いっせい}{送信:そうしん}する。"
+   },
+   {
+    "key": "ウ",
+    "text": "10.0.3.0/24{内:ない}のすべてのホストに{一斉:いっせい}{送信:そうしん}する。"
+   },
+   {
+    "key": "エ",
+    "text": "ネットワーク{自体:じたい}を{識別:しきべつ}する。"
+   }
+  ],
+  "answer": "ウ",
+  "explanation": "Với /24, octet cuối là phần host. Giá trị 255 có tám bit 1, nên đây là địa chỉ quảng bá của mạng 10.0.3.0/24."
+ }
+]

@@ -14,14 +14,14 @@
   color-scheme: light;
   --bg: #eef1f3; --panel: #ffffff; --sunk: #e6eaed; --line: #d5dce1; --ink: #17242e; --soft: #51616e; --faint: #586773;
   --main: #0b6b5b; --main-ink: #ffffff; --main-soft: #d9ece7; --red: #bf2c37; --red-soft: #f9e2e2; --ok: #18794e; --ok-soft: #dcf1e5; --warn: #8f5a00; --warn-soft: #fbeccb;
-  --s-ce: #c2571a; --s-cn: #2467c4; --s-is: #8a3fb0; --s-os: #0f7f86; --s-ktpm: #b8345f; --s-ttud: #4b7d1f; --s-tthcm: #a67200; --s-other: #64748b;
+  --s-ce: #c2571a; --s-cn: #2467c4; --s-is: #8a3fb0; --s-os: #0f7f86; --s-ktpm: #b8345f; --s-ttud: #4b7d1f; --s-tthcm: #a67200; --s-jp: #c22f2f; --s-other: #64748b;
   --shadow: 0 1px 2px rgb(20 40 55 / .06), 0 6px 20px -12px rgb(20 40 55 / .22);
 }
 .dark {
   color-scheme: dark;
   --bg: #0f171e; --panel: #17222b; --sunk: #111b23; --line: #2a3843; --ink: #e6edf1; --soft: #a5b4bf; --faint: #8898a5;
   --main: #4fc4a9; --main-ink: #06251f; --main-soft: #17392f; --red: #f27c80; --red-soft: #43222a; --ok: #62cf98; --ok-soft: #173a2a; --warn: #efb64f; --warn-soft: #3c2f14;
-  --s-ce: #f0915a; --s-cn: #74a8f5; --s-is: #c890ea; --s-os: #55c4cb; --s-ktpm: #f083a6; --s-ttud: #9aca68; --s-tthcm: #e2b552; --s-other: #94a3b8;
+  --s-ce: #f0915a; --s-cn: #74a8f5; --s-is: #c890ea; --s-os: #55c4cb; --s-ktpm: #f083a6; --s-ttud: #9aca68; --s-tthcm: #e2b552; --s-jp: #f28b8b; --s-other: #94a3b8;
   --shadow: 0 1px 2px rgb(0 0 0 / .3), 0 8px 24px -12px rgb(0 0 0 / .6);
 }
 @theme inline {
@@ -51,6 +51,16 @@
 .md code { font-family: var(--font-mono); font-size: .87em; font-variant-ligatures: none; background: var(--sunk); padding: .12em .36em; border-radius: 4px; }
 .md pre { background: var(--sunk); border: 1px solid var(--line); border-radius: 8px; padding: .9em 1em; overflow-x: auto; line-height: 1.5; } .md pre code { background: none; padding: 0; font-size: .84em; }
 .md blockquote { background: var(--main-soft); border-radius: 8px; padding: .7em 1em; } .md blockquote > * { margin: .25em 0; }
+.md ruby { position: relative; }
+/* rt nằm ngoài dòng để chữ không bị giãn theo độ dài cách đọc */
+.md ruby rt { display: block; position: absolute; left: 50%; bottom: calc(100% - .15em); transform: translateX(-50%); visibility: hidden; white-space: nowrap; pointer-events: none; z-index: 5; font-size: max(.72em, .75rem); font-weight: 400; line-height: 1.5; padding: 0 .35em; background: var(--ink); color: var(--panel); border-radius: 4px; }
+.md ruby:hover rt, .md ruby:focus rt { visibility: visible; }
+.md ruby:hover { background: var(--main-soft); }
+/* Bài song ngữ: bản dịch (khối trích dẫn) ẩn đến khi bấm */
+.bi .md blockquote { cursor: pointer; }
+.bi:not(.vi-all) .md blockquote:not(.open) { background: none; padding: 0; margin-top: -.3em; }
+.bi:not(.vi-all) .md blockquote:not(.open) > * { display: none; }
+.bi:not(.vi-all) .md blockquote:not(.open)::after { content: 'Xem bản dịch'; font-size: .8rem; color: var(--faint); }
 .md hr { margin: 1.6em 0; border-color: var(--line); }
 .md .tbl { overflow-x: auto; margin: .8em 0; } .md table { border-collapse: collapse; font-size: .92em; margin: 0; font-variant-numeric: tabular-nums; } .md th, .md td { border: 1px solid var(--line); padding: .42em .7em; text-align: left; vertical-align: top; overflow-wrap: normal; min-width: 4.5rem; } .md th { background: var(--sunk); font-weight: 600; }
 .md .katex-display { overflow-x: auto; overflow-y: hidden; padding: .3em 0; } .md .katex { font-size: 1.08em; } .md .katex-error { color: var(--red) !important; }

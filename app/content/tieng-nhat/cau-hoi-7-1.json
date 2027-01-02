@@ -1,0 +1,263 @@
+[
+ {
+  "id": "q-jp-71-01",
+  "section": "7-1",
+  "source": "book",
+  "term": "平成27年春",
+  "page": 4,
+  "question": "CSMA/CD{方式:ほうしき}のLANに{接続:せつぞく}されたノードの{送信動作:そうしんどうさ}として、{適切:てきせつ}なものはどれか。",
+  "question_vi": "Hành vi gửi nào phù hợp với một nút nối vào LAN dùng CSMA/CD?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "{各:かく}ノードに{論理的:ろんりてき}な{順位付:じゅんいづ}けを{行:おこな}い、{送信権:そうしんけん}を{順次:じゅんじ}{受:う}け{渡:わた}し、これを{受:う}け{取:と}ったノードだけが{送信:そうしん}を{行:おこな}う。"
+   },
+   {
+    "key": "イ",
+    "text": "{各:かく}ノードは{伝送媒体:でんそうばいたい}が{使用中:しようちゅう}かどうかを{調:しら}べ、{使用中:しようちゅう}でなければ{送信:そうしん}を{行:おこな}う。{衝突:しょうとつ}を{検出:けんしゅつ}したらランダムな{時間経過後:じかんけいかご}に{再度:さいど}{送信:そうしん}を{行:おこな}う。"
+   },
+   {
+    "key": "ウ",
+    "text": "{各:かく}ノードを{環状:かんじょう}に{接続:せつぞく}して、{送信権:そうしんけん}を{制御:せいぎょ}するための{特殊:とくしゅ}なフレームを{巡回:じゅんかい}させ、これを{受:う}け{取:と}ったノードだけが{送信:そうしん}を{行:おこな}う。"
+   },
+   {
+    "key": "エ",
+    "text": "タイムスロットを{割:わ}り{当:あ}てられたノードだけが{送信:そうしん}を{行:おこな}う。"
+   }
+  ],
+  "answer": "イ",
+  "explanation": "CSMA/CD chỉ gửi khi môi trường truyền rảnh. Khi phát hiện va chạm, nút đợi một khoảng thời gian ngẫu nhiên rồi gửi lại."
+ },
+ {
+  "id": "q-jp-71-02",
+  "section": "7-1",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "{同:おな}じ{建物内:たてものない}のPCとプリンタを{接続:せつぞく}する{小規模:しょうきぼ}ネットワークはどれか。",
+  "question_vi": "Mạng quy mô nhỏ nối PC và máy in trong cùng tòa nhà là gì?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "CSMA/CD"
+   },
+   {
+    "key": "イ",
+    "text": "WAN"
+   },
+   {
+    "key": "ウ",
+    "text": "LAN"
+   },
+   {
+    "key": "エ",
+    "text": "FTTH"
+   }
+  ],
+  "answer": "ウ",
+  "explanation": "LAN là mạng cục bộ, chẳng hạn mạng trong một tòa nhà."
+ },
+ {
+  "id": "q-jp-71-03",
+  "section": "7-1",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "CSMA/CDで{端末数:たんまつすう}が{増:ふ}えると{処理速度:しょりそくど}が{低下:ていか}しやすい{理由:りゆう}はどれか。",
+  "question_vi": "Vì sao tốc độ xử lý của CSMA/CD dễ giảm khi số thiết bị đầu cuối tăng?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "{信号:しんごう}の{衝突:しょうとつ}と{待:ま}ち{時間:じかん}が{増:ふ}える。"
+   },
+   {
+    "key": "イ",
+    "text": "{通信回線:つうしんかいせん}が{端末:たんまつ}ごとに{専用:せんよう}になる。"
+   },
+   {
+    "key": "ウ",
+    "text": "{送信:そうしん}の{許可:きょか}が{常:つね}に{一台:いちだい}に{固定:こてい}される。"
+   },
+   {
+    "key": "エ",
+    "text": "フレームの{宛先:あてさき}がなくなる。"
+   }
+  ],
+  "answer": "ア",
+  "explanation": "Nhiều thiết bị cùng tranh đường truyền, nên dễ va chạm và phải chờ nhiều hơn."
+ },
+ {
+  "id": "q-jp-71-04",
+  "section": "7-1",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "{離:はな}れた{都市:とし}にある{拠点:きょてん}のLAN{同士:どうし}をつなぐ{広域:こういき}ネットワークはどれか。",
+  "question_vi": "Mạng diện rộng nối các LAN ở những thành phố cách xa nhau gọi là gì?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "CSMA/CD"
+   },
+   {
+    "key": "イ",
+    "text": "FTTH"
+   },
+   {
+    "key": "ウ",
+    "text": "LAN"
+   },
+   {
+    "key": "エ",
+    "text": "WAN"
+   }
+  ],
+  "answer": "エ",
+  "explanation": "WAN kết nối các LAN ở những vị trí cách xa nhau về địa lý."
+ },
+ {
+  "id": "q-jp-71-05",
+  "section": "7-1",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "{固定:こてい}の{取引先:とりひきさき}との{大量:たいりょう}データ{交換:こうかん}で、{回線:かいせん}を{独占:どくせん}したい。{適切:てきせつ}な{方式:ほうしき}はどれか。",
+  "question_vi": "Cần dùng riêng đường truyền để trao đổi nhiều dữ liệu với một đối tác cố định. Chọn phương thức nào?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "{専用線方式:せんようせんほうしき}"
+   },
+   {
+    "key": "イ",
+    "text": "タイムスロット{割当方式:わりあてほうしき}"
+   },
+   {
+    "key": "ウ",
+    "text": "パケット{交換方式:こうかんほうしき}"
+   },
+   {
+    "key": "エ",
+    "text": "CSMA/CD{方式:ほうしき}"
+   }
+  ],
+  "answer": "ア",
+  "explanation": "Đường truyền riêng nối hai điểm và cho phép hai bên sử dụng riêng đường truyền."
+ },
+ {
+  "id": "q-jp-71-06",
+  "section": "7-1",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "パケット{交換方式:こうかんほうしき}で{伝送前:でんそうまえ}にデータをどのように{扱:あつか}うか。",
+  "question_vi": "Chuyển mạch gói xử lý dữ liệu thế nào trước khi truyền?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "{回線:かいせん}を{端末:たんまつ}ごとに{固定:こてい}する。"
+   },
+   {
+    "key": "イ",
+    "text": "パケットという{小:ちい}さな{単位:たんい}に{分割:ぶんかつ}する。"
+   },
+   {
+    "key": "ウ",
+    "text": "{受信先:じゅしんさき}を{削除:さくじょ}する。"
+   },
+   {
+    "key": "エ",
+    "text": "すべてのデータを{必:かなら}ず{一:ひと}つの{塊:かたまり}で{送:おく}る。"
+   }
+  ],
+  "answer": "イ",
+  "explanation": "Dữ liệu được chia thành các gói nhỏ để truyền qua đường dùng chung."
+ },
+ {
+  "id": "q-jp-71-07",
+  "section": "7-1",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "{専用線方式:せんようせんほうしき}の{通信料金:つうしんりょうきん}を{決:き}める{要素:ようそ}の{組合:くみあわ}せはどれか。",
+  "question_vi": "Cặp yếu tố nào quyết định cước đường truyền riêng?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "パケット{数:すう}とプリンタ{台数:だいすう}"
+   },
+   {
+    "key": "イ",
+    "text": "メールの{件数:けんすう}とサイズ"
+   },
+   {
+    "key": "ウ",
+    "text": "{端末台数:たんまつだいすう}と{衝突回数:しょうとつかいすう}"
+   },
+   {
+    "key": "エ",
+    "text": "{距離:きょり}と{通信速度:つうしんそくど}"
+   }
+  ],
+  "answer": "エ",
+  "explanation": "Sách nêu hai yếu tố tính cước là khoảng cách và tốc độ truyền thông."
+ },
+ {
+  "id": "q-jp-71-08",
+  "section": "7-1",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "FTTHで{各家庭:かくかてい}まで{引:ひ}き{込:こ}むものはどれか。",
+  "question_vi": "FTTH kéo loại đường truyền nào đến từng hộ gia đình?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "{無線:むせん}LAN"
+   },
+   {
+    "key": "イ",
+    "text": "{赤外線:せきがいせん}リンク"
+   },
+   {
+    "key": "ウ",
+    "text": "{光:ひかり}ファイバー{回線:かいせん}"
+   },
+   {
+    "key": "エ",
+    "text": "{衛星回線:えいせいかいせん}"
+   }
+  ],
+  "answer": "ウ",
+  "explanation": "FTTH đưa cáp quang đến tận nhà để cung cấp dịch vụ truyền dữ liệu tốc độ cao."
+ },
+ {
+  "id": "q-jp-71-09",
+  "section": "7-1",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "LANのアクセス{制御方式:せいぎょほうしき}が{決:き}めるものはどれか。",
+  "question_vi": "Phương thức điều khiển truy cập LAN quyết định điều gì?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "どの{端末:たんまつ}に{優先:ゆうせん}して{送信:そうしん}させるか。"
+   },
+   {
+    "key": "イ",
+    "text": "{家庭:かてい}に{引:ひ}く{光:ひかり}ファイバーの{種類:しゅるい}"
+   },
+   {
+    "key": "ウ",
+    "text": "WANサービスの{料金:りょうきん}"
+   },
+   {
+    "key": "エ",
+    "text": "{記憶装置:きおくそうち}の{容量:ようりょう}"
+   }
+  ],
+  "answer": "ア",
+  "explanation": "Điều khiển truy cập đặt ra quy tắc về thiết bị nào được ưu tiên gửi trên đường truyền chung."
+ }
+]

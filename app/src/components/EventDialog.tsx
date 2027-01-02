@@ -9,7 +9,7 @@ import { Button, Dialog, Field, input, Select, Toggle } from '@/ui/ui'
 export type Draft = Omit<StudyEvent, 'id'> & { id?: string }
 export const newDraft = (start: number, minutes: number, p: Partial<Draft> = {}): Draft => ({ title: '', sid: null, cid: null, kind: 'practice', note: '', done: false, series: null, color: null, ...p, start, end: start + minutes * 60_000 })
 const hm = (t: number) => new Date(t).toTimeString().slice(0, 5)
-const COLORS = ['ce', 'cn', 'is', 'os', 'ktpm', 'ttud', 'tthcm', 'other'], CNAME = ['Cam', 'Xanh dương', 'Tím', 'Xanh ngọc', 'Hồng', 'Xanh lá', 'Vàng', 'Xám']
+const COLORS = ['ce', 'cn', 'is', 'os', 'ktpm', 'ttud', 'tthcm', 'jp', 'other'], CNAME = ['Cam', 'Xanh dương', 'Tím', 'Xanh ngọc', 'Hồng', 'Xanh lá', 'Vàng', 'Đỏ', 'Xám']
 export const eventColor = (e: Pick<StudyEvent, 'sid' | 'color'>) => e.color || (e.sid ? subjectColor(e.sid) : 'var(--s-other)')
 export function EventDialog({ draft, onClose }: { draft: Draft; onClose: () => void }) {
   const { subjects, chapters } = useCore(), nav = useNavigate(), [e, set] = useState(draft), [date, setDate] = useState(isoDate(draft.start)), [a, setA] = useState(hm(draft.start)), [b, setB] = useState(hm(draft.end)), [rep, setRep] = useState(false), [times, setTimes] = useState('4')

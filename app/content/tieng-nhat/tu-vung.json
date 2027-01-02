@@ -1,0 +1,4178 @@
+[
+{
+"sec": "0",
+"w": "A",
+"r": "エー",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "B",
+"r": "ビー",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "C",
+"r": "シー",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "D",
+"r": "ディー／デー",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "E",
+"r": "イー",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "F",
+"r": "エフ",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "G",
+"r": "ジー",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "H",
+"r": "エイチ",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "I",
+"r": "アイ",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "J",
+"r": "ジェー",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "K",
+"r": "ケー",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "L",
+"r": "エル",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "M",
+"r": "エム",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "N",
+"r": "エヌ",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "O",
+"r": "オー",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "P",
+"r": "ピー",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "Q",
+"r": "キュー",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "R",
+"r": "アール",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "S",
+"r": "エス",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "T",
+"r": "ティー",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "U",
+"r": "ユー",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "V",
+"r": "ブイ／ヴィ",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "W",
+"r": "ダブリュー",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "X",
+"r": "エックス",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "Y",
+"r": "ワイ",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "Z",
+"r": "ゼット／ズィー",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "授業",
+"r": "じゅぎょう",
+"m": "Giờ học",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "出席",
+"r": "しゅっせき",
+"m": "Có mặt",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "欠席",
+"r": "けっせき",
+"m": "Vắng mặt",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "遅刻",
+"r": "ちこく",
+"m": "Đi muộn",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "早退",
+"r": "そうたい",
+"m": "Về sớm",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "理由",
+"r": "りゆう",
+"m": "Lý do",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "合格",
+"r": "ごうかく",
+"m": "Đạt",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "不合格",
+"r": "ふごうかく",
+"m": "Không đạt",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "失格",
+"r": "しっかく",
+"m": "Trượt, không qua môn",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "成績",
+"r": "せいせき",
+"m": "Thành tích",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "評価",
+"r": "ひょうか",
+"m": "Đánh giá",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "シラバス",
+"r": "シラバス",
+"m": "Chương trình học",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "目的",
+"r": "もくてき",
+"m": "Mục đích",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "目標",
+"r": "もくひょう",
+"m": "Mục tiêu",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "報告",
+"r": "ほうこく",
+"m": "Báo cáo",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "連絡",
+"r": "れんらく",
+"m": "Liên lạc",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "相談",
+"r": "そうだん",
+"m": "Trao đổi",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "翻訳",
+"r": "ほんやく",
+"m": "Biên dịch",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "通訳",
+"r": "つうやく",
+"m": "Phiên dịch",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "理解",
+"r": "りかい",
+"m": "Hiểu",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "確認",
+"r": "かくにん",
+"m": "Xác nhận",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "宿題",
+"r": "しゅくだい",
+"m": "Bài tập về nhà",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "課題",
+"r": "かだい",
+"m": "Bài tập",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "提出",
+"r": "ていしゅつ",
+"m": "Nộp",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "期限",
+"r": "きげん",
+"m": "Thời hạn",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "予習",
+"r": "よしゅう",
+"m": "Chuẩn bị bài",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "復習",
+"r": "ふくしゅう",
+"m": "Ôn tập",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "発表",
+"r": "はっぴょう",
+"m": "Phát biểu",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "準備",
+"r": "じゅんび",
+"m": "Chuẩn bị",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "説明",
+"r": "せつめい",
+"m": "Giải thích",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "フィードバック",
+"r": "フィードバック",
+"m": "Nhận xét",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "単語",
+"r": "たんご",
+"m": "Từ vựng",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "アルファベット",
+"r": "アルファベット",
+"m": "Chữ cái alphabet",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "個人",
+"r": "こじん",
+"m": "Cá nhân",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "ペア",
+"r": "ペア",
+"m": "Cặp",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "チーム",
+"r": "チーム",
+"m": "Nhóm",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "役割",
+"r": "やくわり",
+"m": "Vai trò",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "リーダー",
+"r": "リーダー",
+"m": "Nhóm trưởng",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "サブリーダー",
+"r": "サブリーダー",
+"m": "Nhóm phó",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "メンバー",
+"r": "メンバー",
+"m": "Thành viên",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "スラック",
+"r": "スラック",
+"m": "Slack",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "スクーラー",
+"r": "スクーラー",
+"m": "Schooler",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "メール",
+"r": "メール",
+"m": "E - Mail",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "チャット",
+"r": "チャット",
+"m": "Chat",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "メッセージ",
+"r": "メッセージ",
+"m": "Tin nhắn",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "チャンネル",
+"r": "チャンネル",
+"m": "Kênh",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "送信",
+"r": "そうしん",
+"m": "Gửi",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "返信",
+"r": "へんしん",
+"m": "Trả lời (tin nhắn)",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "セクション",
+"r": "セクション",
+"m": "Phần",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "振り返り",
+"r": "ふりかえり",
+"m": "Tổng kết",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "コンピュータ",
+"r": "コンピュータ",
+"m": "Máy tính, Computer",
+"ex": "このコンピュータには最新のOSがインストールされています。",
+"exVi": "Máy tính này được cài đặt hệ điều hành mới nhất.",
+"star": ""
+},
+{
+"sec": "0",
+"w": "マウス",
+"r": "マウス",
+"m": "Chuột, Mouse",
+"ex": "マウスを使ってカーソルを移動します。",
+"exVi": "Sử dụng chuột để di chuyển con trỏ.",
+"star": ""
+},
+{
+"sec": "0",
+"w": "キーボード",
+"r": "キーボード",
+"m": "Bàn phím, Keyboard",
+"ex": "キーボードで文字を入力します。",
+"exVi": "Nhập văn bản bằng bàn phím.",
+"star": ""
+},
+{
+"sec": "0",
+"w": "モニタ",
+"r": "モニタ",
+"m": "Màn hình, Monitor",
+"ex": "モニタの解像度を変更できます。",
+"exVi": "Có thể thay đổi độ phân giải của màn hình.",
+"star": ""
+},
+{
+"sec": "0",
+"w": "プリンタ",
+"r": "プリンタ",
+"m": "Máy in, Printer",
+"ex": "プリンタで資料を印刷します。",
+"exVi": "In tài liệu bằng máy in.",
+"star": ""
+},
+{
+"sec": "0",
+"w": "USB",
+"r": "ユーエスビー",
+"m": "Cổng USB, USB",
+"ex": "ファイルをUSBメモリに保存します。",
+"exVi": "Lưu tệp vào bộ nhớ USB.",
+"star": ""
+},
+{
+"sec": "0",
+"w": "HDMI",
+"r": "エイチディーエムアイ",
+"m": "Cổng HDMI, HDMI",
+"ex": "HDMIでモニタとパソコンを接続します。",
+"exVi": "Kết nối màn hình và máy tính bằng cổng HDMI.",
+"star": ""
+},
+{
+"sec": "0",
+"w": "ケーブル",
+"r": "ケーブル",
+"m": "Dây cáp, Cable",
+"ex": "このケーブルは充電用です。",
+"exVi": "Dây cáp này dùng để sạc điện.",
+"star": ""
+},
+{
+"sec": "0",
+"w": "パソコン",
+"r": "パソコン",
+"m": "Máy tính cá nhân, Personal computer",
+"ex": "新しいパソコンを購入しました。",
+"exVi": "Tôi đã mua một máy tính cá nhân mới.",
+"star": ""
+},
+{
+"sec": "0",
+"w": "PC",
+"r": "ピーシー",
+"m": "Máy tính, PC",
+"ex": "このPCはゲームにも使えます。",
+"exVi": "Máy tính này có thể dùng để chơi game.",
+"star": ""
+},
+{
+"sec": "0",
+"w": "ノートPC",
+"r": "ノートピーシー",
+"m": "Máy tính xách tay, Laptop",
+"ex": "ノートPCは持ち運びに便利です。",
+"exVi": "Máy tính xách tay rất tiện mang theo.",
+"star": ""
+},
+{
+"sec": "0",
+"w": "ノートパソコン",
+"r": "ノートパソコン",
+"m": "Máy tính xách tay, Notebook computer",
+"ex": "ノートパソコンを教室に持っていきます。",
+"exVi": "Tôi mang máy tính xách tay đến lớp học.",
+"star": ""
+},
+{
+"sec": "0",
+"w": "デスクトップ",
+"r": "デスクトップ",
+"m": "Máy tính để bàn, Desktop computer",
+"ex": "デスクトップは作業スペースが必要です。",
+"exVi": "Máy tính để bàn cần không gian làm việc.",
+"star": ""
+},
+{
+"sec": "0",
+"w": "プロジェクタ",
+"r": "プロジェクタ",
+"m": "Máy chiếu, Projector",
+"ex": "プロジェクタで資料を投影します。",
+"exVi": "Trình chiếu tài liệu bằng máy chiếu.",
+"star": ""
+},
+{
+"sec": "0",
+"w": "スクリーン",
+"r": "スクリーン",
+"m": "Màn chiếu, Screen",
+"ex": "スクリーンに画像が映っています。",
+"exVi": "Hình ảnh đang hiển thị trên màn chiếu.",
+"star": ""
+},
+{
+"sec": "0",
+"w": "携帯電話",
+"r": "けいたいでんわ",
+"m": "Điện thoại di động, Mobile phone",
+"ex": "携帯電話で連絡を取ります。",
+"exVi": "Liên lạc bằng điện thoại di động.",
+"star": ""
+},
+{
+"sec": "0",
+"w": "スマートフォン",
+"r": "スマートフォン",
+"m": "Điện thoại thông minh, Smartphone",
+"ex": "スマートフォンでインターネットを使います。",
+"exVi": "Sử dụng Internet bằng điện thoại thông minh.",
+"star": ""
+},
+{
+"sec": "0",
+"w": "スマホ",
+"r": "スマホ",
+"m": "Điện thoại thông minh, Smartphone",
+"ex": "スマホの電池が切れました。",
+"exVi": "Điện thoại thông minh bị hết pin.",
+"star": ""
+},
+{
+"sec": "0",
+"w": "タブレット",
+"r": "タブレット",
+"m": "Máy tính bảng, Tablet",
+"ex": "授業ではタブレットを使用します。",
+"exVi": "Sử dụng máy tính bảng trong giờ học.",
+"star": ""
+},
+{
+"sec": "0",
+"w": "電源コード",
+"r": "でんげんコード",
+"m": "Dây nguồn, Power cord",
+"ex": "電源コードをコンセントに差し込みます。",
+"exVi": "Cắm dây nguồn vào ổ điện.",
+"star": ""
+},
+{
+"sec": "0",
+"w": "充電器",
+"r": "じゅうでんき",
+"m": "Bộ sạc, Charger",
+"ex": "携帯電話の充電器を忘れました。",
+"exVi": "Tôi đã quên bộ sạc điện thoại.",
+"star": ""
+},
+{
+"sec": "0",
+"w": "電池",
+"r": "でんち",
+"m": "Pin, Battery",
+"ex": "このリモコンの電池が切れています。",
+"exVi": "Pin của điều khiển từ xa này đã hết.",
+"star": ""
+},
+{
+"sec": "0",
+"w": "バッテリー",
+"r": "バッテリー",
+"m": "Pin sạc, Battery",
+"ex": "ノートPCのバッテリーが長持ちします。",
+"exVi": "Pin của máy tính xách tay dùng được lâu.",
+"star": ""
+},
+{
+"sec": "0",
+"w": "コンセント",
+"r": "コンセント",
+"m": "Ổ cắm, Power outlet",
+"ex": "充電するにはコンセントが必要です。",
+"exVi": "Cần có ổ cắm để sạc điện.",
+"star": ""
+},
+{
+"sec": "0",
+"w": "イヤホン",
+"r": "イヤホン",
+"m": "Tai nghe, Earphones",
+"ex": "音楽を聞くときはイヤホンを使います。",
+"exVi": "Sử dụng tai nghe khi nghe nhạc.",
+"star": ""
+},
+{
+"sec": "0",
+"w": "ヘッドホン",
+"r": "ヘッドホン",
+"m": "Tai nghe chụp tai, Headphones",
+"ex": "ヘッドホンで音をはっきり聞けます。",
+"exVi": "Có thể nghe rõ bằng tai nghe chụp tai.",
+"star": ""
+},
+{
+"sec": "0",
+"w": "マイク",
+"r": "マイク",
+"m": "Micro, Microphone",
+"ex": "オンライン会議でマイクを使います。",
+"exVi": "Sử dụng micro trong cuộc họp trực tuyến.",
+"star": ""
+},
+{
+"sec": "0",
+"w": "ヘッドセット",
+"r": "ヘッドセット",
+"m": "Tai nghe có mic, Headset",
+"ex": "ヘッドセットがあれば両手が自由になります。",
+"exVi": "Có tai nghe có mic sẽ rảnh tay hơn.",
+"star": ""
+},
+{
+"sec": "0",
+"w": "+ (Plus)",
+"r": "たす／プラス",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "- (Minus)",
+"r": "ひく／マイナス",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "x (Times)",
+"r": "かける",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "/ (Divided by)",
+"r": "わる",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "= (Equal)",
+"r": "は（WA）／イコール",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "1+2=3",
+"r": "いち たす に は さん",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "4x5=20",
+"r": "よん かける ご は にじゅう",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "6/3=2",
+"r": "ろく わる さん は に",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "<",
+"r": "小なり（しょうなり）",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "≦",
+"r": "小なりイコール（しょうなりイコール）",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": ">",
+"r": "大なり（だいなり）",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "≧",
+"r": "大なりイコール（だいなりイコール）",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "*",
+"r": "アスタリスク",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "/",
+"r": "スラッシュ",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "-",
+"r": "ハイフン",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "?",
+"r": "はてなマーク／クエスチョン",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "!",
+"r": "びっくりマーク",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "(   )",
+"r": "かっこ",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "~",
+"r": "チルダ",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "#",
+"r": "シャープ",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "$",
+"r": "ドル／ダラー",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": ".",
+"r": "ドット",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": ",",
+"r": "カンマ／コンマ",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "@",
+"r": "アットマーク",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "&",
+"r": "アンド／アンパサンド",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "%",
+"r": "パーセント／モジュロ",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "'",
+"r": "シングルクォーテーション／クォーテーション",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "\"",
+"r": "ダブルクォーテーション",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": ":",
+"r": "コロン",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": ";",
+"r": "セミコロン",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "0",
+"w": "_",
+"r": "アンダーバー／アンダースコア",
+"m": "",
+"ex": "",
+"exVi": "",
+"star": ""
+},
+{
+"sec": "1",
+"w": "小規模",
+"r": "しょうきぼ",
+"m": "Quy mô nhỏ, Small scale",
+"ex": "小規模ネットワークは家庭や小さな職場で使われます。",
+"exVi": "Mạng quy mô nhỏ được sử dụng trong gia đình và văn phòng nhỏ.",
+"star": ""
+},
+{
+"sec": "1",
+"w": "接続",
+"r": "せつぞく",
+"m": "Kết nối, Connection",
+"ex": "複数の機器をケーブルで接続してネットワークを作ります。",
+"exVi": "Kết nối nhiều thiết bị bằng cáp để tạo mạng.",
+"star": "〇"
+},
+{
+"sec": "1",
+"w": "ネットワーク",
+"r": "ネットワーク",
+"m": "Mạng, Network",
+"ex": "ネットワークは、データをやり取りするための接続構造です。",
+"exVi": "Mạng là cấu trúc kết nối dùng để trao đổi dữ liệu.",
+"star": "◎"
+},
+{
+"sec": "1",
+"w": "LAN",
+"r": "ラン",
+"m": "Mạng nội bộ, Local Area Network",
+"ex": "LANは限られた範囲で使用される小規模なネットワークです。",
+"exVi": "LAN là mạng nhỏ được dùng trong phạm vi giới hạn.",
+"star": "◎"
+},
+{
+"sec": "1",
+"w": "データ",
+"r": "データ",
+"m": "Dữ liệu, Data",
+"ex": "端末はネットワーク経由でデータを送受信します。",
+"exVi": "Thiết bị gửi và nhận dữ liệu qua mạng.",
+"star": "〇"
+},
+{
+"sec": "1",
+"w": "記憶装置",
+"r": "きおくそうち",
+"m": "Thiết bị lưu trữ, Storage device",
+"ex": "記憶装置はファイルとしてデータを保存します。",
+"exVi": "Thiết bị lưu trữ lưu dữ liệu dưới dạng tập tin.",
+"star": ""
+},
+{
+"sec": "1",
+"w": "共有",
+"r": "きょうゆう",
+"m": "Chia sẻ, Sharing",
+"ex": "ユーザーはフォルダを共有してファイルをやり取りします。",
+"exVi": "Người dùng chia sẻ thư mục để trao đổi tập tin.",
+"star": "〇"
+},
+{
+"sec": "1",
+"w": "入出力",
+"r": "にゅうしゅつりょく",
+"m": "Nhập xuất, Input/output",
+"ex": "入出力装置はデータの入力や出力を行います。",
+"exVi": "Thiết bị nhập xuất thực hiện việc nhập và xuất dữ liệu.",
+"star": "〇"
+},
+{
+"sec": "1",
+"w": "端末",
+"r": "たんまつ",
+"m": "Thiết bị đầu cuối, Terminal",
+"ex": "端末はネットワークに接続して通信を行います。",
+"exVi": "Thiết bị đầu cuối kết nối mạng để truyền thông.",
+"star": ""
+},
+{
+"sec": "1",
+"w": "送信",
+"r": "そうしん",
+"m": "Gửi, Transmission",
+"ex": "端末はサーバにデータを送信します。",
+"exVi": "Thiết bị gửi dữ liệu đến máy chủ.",
+"star": "〇"
+},
+{
+"sec": "1",
+"w": "伝送路",
+"r": "でんそうろ",
+"m": "Đường truyền, Transmission line",
+"ex": "伝送路はデータを送るための物理的な経路です。",
+"exVi": "Đường truyền là kênh vật lý để gửi dữ liệu.",
+"star": ""
+},
+{
+"sec": "1",
+"w": "通信",
+"r": "つうしん",
+"m": "Truyền thông, Communication",
+"ex": "通信はネットワークで情報を送受信することです。",
+"exVi": "Truyền thông là việc gửi và nhận thông tin qua mạng.",
+"star": "〇"
+},
+{
+"sec": "1",
+"w": "機器",
+"r": "きき",
+"m": "Thiết bị, Device",
+"ex": "ネットワーク機器はデータ通信に使われます。",
+"exVi": "Thiết bị mạng được dùng để truyền dữ liệu.",
+"star": ""
+},
+{
+"sec": "1",
+"w": "接続形態",
+"r": "せつぞくけいたい",
+"m": "Hình thức kết nối, Connection type",
+"ex": "ネットワークの接続形態にはスター型などがあります。",
+"exVi": "Có các hình thức kết nối mạng như dạng sao.",
+"star": ""
+},
+{
+"sec": "1",
+"w": "信号",
+"r": "しんごう",
+"m": "Tín hiệu, Signal",
+"ex": "ケーブルでは信号を電気的に送信します。",
+"exVi": "Tín hiệu được truyền dưới dạng điện qua cáp.",
+"star": ""
+},
+{
+"sec": "1",
+"w": "仕組み",
+"r": "しくみ",
+"m": "Cơ chế, Mechanism",
+"ex": "通信の仕組みではデータがルールに従って送られます。",
+"exVi": "Trong cơ chế truyền thông, dữ liệu được gửi theo quy tắc.",
+"star": "〇"
+},
+{
+"sec": "1",
+"w": "優先",
+"r": "ゆうせん",
+"m": "Ưu tiên, Priority",
+"ex": "重要な通信は優先して処理されます。",
+"exVi": "Giao tiếp quan trọng được xử lý ưu tiên.",
+"star": "〇"
+},
+{
+"sec": "1",
+"w": "アクセス制御方式",
+"r": "アクセスせいぎょほうしき",
+"m": "Phương pháp kiểm soát truy cập, Access control method",
+"ex": "アクセス制御方式は送信の順番や方法を制御します。",
+"exVi": "Phương pháp kiểm soát truy cập điều khiển thứ tự và cách gửi dữ liệu.",
+"star": "◎"
+},
+{
+"sec": "1",
+"w": "CSMA/CD方式",
+"r": "シーエスエムエーシーディーほうしき",
+"m": "Phương pháp CSMA/CD, CSMA/CD method",
+"ex": "CSMA/CD方式は送信の衝突を検出して再送します。",
+"exVi": "CSMA/CD phát hiện va chạm và gửi lại dữ liệu.",
+"star": "◎"
+},
+{
+"sec": "1",
+"w": "回線",
+"r": "かいせん",
+"m": "Đường truyền, Line",
+"ex": "通信回線はネットワーク間でデータを送ります。",
+"exVi": "Đường truyền gửi dữ liệu giữa các mạng.",
+"star": ""
+},
+{
+"sec": "1",
+"w": "バッティング",
+"r": "バッティング",
+"m": "Xung đột, Collision",
+"ex": "複数の端末が同時に送信するとバッティングが起きます。",
+"exVi": "Xung đột xảy ra nếu nhiều thiết bị gửi cùng lúc.",
+"star": ""
+},
+{
+"sec": "1",
+"w": "衝突",
+"r": "しょうとつ",
+"m": "Xung đột, Collision",
+"ex": "同時送信により信号が衝突し通信が失敗します。",
+"exVi": "Tín hiệu va chạm khi gửi đồng thời khiến truyền thông thất bại.",
+"star": ""
+},
+{
+"sec": "1",
+"w": "検出",
+"r": "けんしゅつ",
+"m": "Phát hiện, Detection",
+"ex": "機器は通信中の誤りや衝突を検出します。",
+"exVi": "Thiết bị phát hiện lỗi hoặc xung đột khi truyền dữ liệu.",
+"star": ""
+},
+{
+"sec": "1",
+"w": "タイミング",
+"r": "タイミング",
+"m": "Thời điểm, Timing",
+"ex": "送信タイミングが悪いとデータが衝突します。",
+"exVi": "Gửi không đúng thời điểm có thể gây va chạm dữ liệu.",
+"star": ""
+},
+{
+"sec": "1",
+"w": "再送",
+"r": "さいそう",
+"m": "Gửi lại, Retransmission",
+"ex": "データが失敗すると再送されます。",
+"exVi": "Dữ liệu được gửi lại nếu truyền không thành công.",
+"star": ""
+},
+{
+"sec": "1",
+"w": "処理速度",
+"r": "しょりそくど",
+"m": "Tốc độ xử lý, Processing speed",
+"ex": "処理速度が遅いと通信に時間がかかります。",
+"exVi": "Tốc độ xử lý thấp làm chậm truyền thông.",
+"star": "〇"
+},
+{
+"sec": "1",
+"w": "広域ネットワーク",
+"r": "こういきネットワーク",
+"m": "Mạng diện rộng, Wide area network",
+"ex": "広域ネットワークは地理的に離れた拠点を接続するネットワークです。",
+"exVi": "Mạng diện rộng kết nối các địa điểm cách xa nhau về mặt địa lý.",
+"star": ""
+},
+{
+"sec": "1",
+"w": "WAN",
+"r": "ワン",
+"m": "WAN, Wide Area Network",
+"ex": "WANは企業間や拠点間の通信に利用されます。",
+"exVi": "WAN được sử dụng cho liên lạc giữa các công ty hoặc văn phòng.",
+"star": "◎"
+},
+{
+"sec": "1",
+"w": "構築",
+"r": "こうちく",
+"m": "Xây dựng, Construction",
+"ex": "ネットワークを構築して社内のPCを接続します。",
+"exVi": "Xây dựng mạng để kết nối các máy tính trong công ty.",
+"star": ""
+},
+{
+"sec": "1",
+"w": "ケーブル",
+"r": "ケーブル",
+"m": "Dây cáp, Cable",
+"ex": "LANケーブルを使ってネットワークを構築します。",
+"exVi": "Xây dựng mạng bằng cách sử dụng cáp LAN.",
+"star": ""
+},
+{
+"sec": "1",
+"w": "敷設",
+"r": "ふせつ",
+"m": "Trải cáp, Installation",
+"ex": "新しいビルでは光ケーブルの敷設が行われています。",
+"exVi": "Cáp quang đang được lắp đặt trong các tòa nhà mới.",
+"star": ""
+},
+{
+"sec": "1",
+"w": "電気通信",
+"r": "でんきつうしん",
+"m": "Viễn thông, Telecommunications",
+"ex": "電気通信は音声やデータを遠距離に送信する技術です。",
+"exVi": "Viễn thông là công nghệ truyền âm thanh và dữ liệu từ xa.",
+"star": ""
+},
+{
+"sec": "1",
+"w": "電気通信事業者",
+"r": "でんきつうしんじぎょうしゃ",
+"m": "Nhà cung cấp viễn thông, Telecom provider",
+"ex": "インターネット接続は電気通信事業者が提供します。",
+"exVi": "Kết nối Internet được cung cấp bởi nhà mạng.",
+"star": ""
+},
+{
+"sec": "1",
+"w": "サービス",
+"r": "サービス",
+"m": "Dịch vụ, Service",
+"ex": "このサービスでは高速なデータ通信が可能です。",
+"exVi": "Dịch vụ này cho phép truyền dữ liệu tốc độ cao.",
+"star": "〇"
+},
+{
+"sec": "1",
+"w": "インターネット",
+"r": "インターネット",
+"m": "Internet, Internet",
+"ex": "インターネットを使って世界中と通信できます。",
+"exVi": "Có thể giao tiếp với toàn thế giới qua Internet.",
+"star": "〇"
+},
+{
+"sec": "1",
+"w": "形態",
+"r": "けいたい",
+"m": "Hình thức, Form",
+"ex": "通信の形態には有線と無線があります。",
+"exVi": "Có hai hình thức truyền thông: có dây và không dây.",
+"star": ""
+},
+{
+"sec": "1",
+"w": "分類",
+"r": "ぶんるい",
+"m": "Phân loại, Classification",
+"ex": "ネットワークは用途や構成に応じて分類されます。",
+"exVi": "Mạng được phân loại theo mục đích và cấu trúc.",
+"star": "〇"
+},
+{
+"sec": "1",
+"w": "専用線方式",
+"r": "せんようせんほうしき",
+"m": "Phương thức đường truyền riêng, Dedicated line method",
+"ex": "専用線方式は特定の通信相手とだけ接続します。",
+"exVi": "Phương thức đường truyền riêng chỉ kết nối với đối tượng cụ thể.",
+"star": "◎"
+},
+{
+"sec": "1",
+"w": "セキュリティ",
+"r": "セキュリティ",
+"m": "Bảo mật, Security",
+"ex": "ネットワークには高いセキュリティが求められます。",
+"exVi": "Mạng yêu cầu tính bảo mật cao.",
+"star": "〇"
+},
+{
+"sec": "1",
+"w": "通信速度",
+"r": "つうしんそくど",
+"m": "Tốc độ truyền thông, Communication speed",
+"ex": "光回線は通信速度が非常に速いです。",
+"exVi": "Cáp quang có tốc độ truyền thông rất cao.",
+"star": "〇"
+},
+{
+"sec": "1",
+"w": "通信料金",
+"r": "つうしんりょうきん",
+"m": "Phí truyền thông, Communication fee",
+"ex": "通信料金は利用時間やデータ量により異なります。",
+"exVi": "Phí truyền thông phụ thuộc vào thời gian và dung lượng sử dụng.",
+"star": "〇"
+},
+{
+"sec": "1",
+"w": "パケット交換方式",
+"r": "パケットこうかんほうしき",
+"m": "Phương thức chuyển mạch gói, Packet switching method",
+"ex": "パケット交換方式ではデータが分割されて送信されます。",
+"exVi": "Trong phương thức chuyển mạch gói, dữ liệu được chia nhỏ và gửi đi.",
+"star": "◎"
+},
+{
+"sec": "1",
+"w": "パケット",
+"r": "パケット",
+"m": "Gói dữ liệu, Packet",
+"ex": "データはパケット単位でネットワーク上を送信されます。",
+"exVi": "Dữ liệu được gửi theo từng gói trên mạng.",
+"star": "〇"
+},
+{
+"sec": "1",
+"w": "単位",
+"r": "たんい",
+"m": "Đơn vị, Unit",
+"ex": "通信ではパケットが基本の単位になります。",
+"exVi": "Gói dữ liệu là đơn vị cơ bản trong truyền thông.",
+"star": "〇"
+},
+{
+"sec": "1",
+"w": "分割",
+"r": "ぶんかつ",
+"m": "Chia nhỏ, Division",
+"ex": "大きなデータはパケットに分割されて送信されます。",
+"exVi": "Dữ liệu lớn được chia thành các gói nhỏ để gửi.",
+"star": "〇"
+},
+{
+"sec": "1",
+"w": "共有回線",
+"r": "きょうゆうかいせん",
+"m": "Đường truyền chia sẻ, Shared line",
+"ex": "共有回線では複数のユーザーが同時に通信を行います。",
+"exVi": "Trong đường truyền chia sẻ, nhiều người dùng cùng giao tiếp.",
+"star": ""
+},
+{
+"sec": "1",
+"w": "経由",
+"r": "けいゆ",
+"m": "Thông qua, Via",
+"ex": "通信はルータを経由してインターネットに接続されます。",
+"exVi": "Truyền thông kết nối Internet thông qua router.",
+"star": ""
+},
+{
+"sec": "1",
+"w": "従量制",
+"r": "じゅうりょうせい",
+"m": "Tính theo mức sử dụng, Pay-as-you-go",
+"ex": "従量制では使用したデータ量に応じて料金が発生します。",
+"exVi": "Đối với hình thức tính phí theo mức sử dụng, cước phí phát sinh dựa trên lượng dữ liệu đã dùng.",
+"star": "〇"
+},
+{
+"sec": "1",
+"w": "固定料金制",
+"r": "こていりょうきんせい",
+"m": "Phí cố định, Flat rate system",
+"ex": "固定料金制では定額で通信が使い放題です。",
+"exVi": "Phí cố định cho phép sử dụng không giới hạn.",
+"star": "〇"
+},
+{
+"sec": "1",
+"w": "FTTH",
+"r": "エフティーティーエイチ",
+"m": "FTTH, Fiber To The Home",
+"ex": "FTTHは家庭に直接光ファイバーを引く方式です。",
+"exVi": "FTTH là phương thức kéo cáp quang trực tiếp đến nhà.",
+"star": "◎"
+},
+{
+"sec": "1",
+"w": "光ファイバー",
+"r": "ひかりファイバー",
+"m": "Cáp quang, Optical fiber",
+"ex": "光ファイバーは高速で大量のデータを送信できます。",
+"exVi": "Cáp quang có thể truyền nhiều dữ liệu với tốc độ cao.",
+"star": ""
+},
+{
+"sec": "1",
+"w": "高速データ通信",
+"r": "こうそくデータつうしん",
+"m": "Truyền dữ liệu tốc độ cao, High-speed data communication",
+"ex": "動画配信では高速データ通信が求められます。",
+"exVi": "Truyền video yêu cầu truyền dữ liệu tốc độ cao.",
+"star": "〇"
+},
+{
+"sec": "2",
+"w": "プロトコル",
+"r": "プロトコル",
+"m": "Giao thức, Protocol",
+"ex": "通信プロトコルに従ってデータが送信されます。",
+"exVi": "Dữ liệu được truyền theo giao thức truyền thông.",
+"star": "〇"
+},
+{
+"sec": "2",
+"w": "通信プロトコル",
+"r": "つうしんプロトコル",
+"m": "Giao thức truyền thông, Communication protocol",
+"ex": "通信プロトコルが異なると通信できません。",
+"exVi": "Không thể truyền nếu khác giao thức.",
+"star": "◎"
+},
+{
+"sec": "2",
+"w": "手順",
+"r": "てじゅん",
+"m": "Thủ tục, Procedure",
+"ex": "通信手順に従って接続と送信を行います。",
+"exVi": "Kết nối và gửi dữ liệu theo thủ tục truyền thông.",
+"star": ""
+},
+{
+"sec": "2",
+"w": "メーカ",
+"r": "メーカ",
+"m": "Nhà sản xuất, Manufacturer",
+"ex": "メーカによって機器の仕様が異なります。",
+"exVi": "Thông số kỹ thuật thiết bị khác nhau theo nhà sản xuất.",
+"star": ""
+},
+{
+"sec": "2",
+"w": "機種",
+"r": "きしゅ",
+"m": "Loại thiết bị, Model",
+"ex": "異なる機種でも同じプロトコルなら通信できます。",
+"exVi": "Các thiết bị khác loại có thể giao tiếp nếu dùng cùng giao thức.",
+"star": "〇"
+},
+{
+"sec": "2",
+"w": "機能",
+"r": "きのう",
+"m": "Chức năng, Function",
+"ex": "このルータにはファイアウォール機能があります。",
+"exVi": "Router này có chức năng tường lửa.",
+"star": "〇"
+},
+{
+"sec": "2",
+"w": "OSI基本参照モデル",
+"r": "オーエスアイきほんさんしょうモデル",
+"m": "Mô hình tham chiếu OSI, OSI reference model",
+"ex": "OSI基本参照モデルは通信を7階層に分けます。",
+"exVi": "Mô hình OSI chia giao tiếp thành 7 tầng.",
+"star": "◎"
+},
+{
+"sec": "2",
+"w": "共通",
+"r": "きょうつう",
+"m": "Chung, Common",
+"ex": "プロトコルは通信相手との共通のルールです。",
+"exVi": "Giao thức là quy tắc chung giữa các thiết bị.",
+"star": "〇"
+},
+{
+"sec": "2",
+"w": "ISO",
+"r": "アイエスオー",
+"m": "Tổ chức ISO, ISO",
+"ex": "ISOは国際的な標準化を行う団体です。",
+"exVi": "ISO là tổ chức thiết lập tiêu chuẩn quốc tế.",
+"star": "〇"
+},
+{
+"sec": "2",
+"w": "ソフトウェア",
+"r": "ソフトウェア",
+"m": "Phần mềm, Software",
+"ex": "ネットワーク機器はソフトウェアで制御されます。",
+"exVi": "Thiết bị mạng được điều khiển bằng phần mềm.",
+"star": "〇"
+},
+{
+"sec": "2",
+"w": "開発",
+"r": "かいはつ",
+"m": "Phát triển, Development",
+"ex": "アプリケーションはソフトウェア開発で作られます。",
+"exVi": "Ứng dụng được tạo ra trong quá trình phát triển phần mềm.",
+"star": "〇"
+},
+{
+"sec": "2",
+"w": "スムーズ",
+"r": "スムーズ",
+"m": "Mượt mà, Smooth",
+"ex": "通信がスムーズに行えるように設定を確認します。",
+"exVi": "Kiểm tra cài đặt để truyền thông mượt mà.",
+"star": ""
+},
+{
+"sec": "2",
+"w": "階層",
+"r": "かいそう",
+"m": "Tầng, Layer",
+"ex": "OSIモデルは7つの階層から構成されます。",
+"exVi": "Mô hình OSI gồm 7 tầng.",
+"star": ""
+},
+{
+"sec": "2",
+"w": "名称",
+"r": "めいしょう",
+"m": "Tên gọi, Name",
+"ex": "各階層にはそれぞれの名称と役割があります。",
+"exVi": "Mỗi tầng có tên gọi và vai trò riêng.",
+"star": ""
+},
+{
+"sec": "2",
+"w": "役割",
+"r": "やくわり",
+"m": "Vai trò, Role",
+"ex": "データの送信では階層ごとに役割があります。",
+"exVi": "Mỗi tầng có vai trò riêng trong việc gửi dữ liệu.",
+"star": "〇"
+},
+{
+"sec": "2",
+"w": "アプリケーション層",
+"r": "アプリケーションそう",
+"m": "Tầng ứng dụng, Application layer",
+"ex": "アプリケーション層はメールやWebなどを処理します。",
+"exVi": "Tầng ứng dụng xử lý email, web, v.v.",
+"star": "◎"
+},
+{
+"sec": "2",
+"w": "プレゼンテーション層",
+"r": "プレゼンテーションそう",
+"m": "Tầng trình bày, Presentation layer",
+"ex": "プレゼンテーション層はデータの形式を変換します。",
+"exVi": "Tầng trình bày chuyển đổi định dạng dữ liệu.",
+"star": "◎"
+},
+{
+"sec": "2",
+"w": "セション層",
+"r": "セションそう",
+"m": "Tầng phiên, Session layer",
+"ex": "セション層は通信の開始と終了を管理します。",
+"exVi": "Tầng phiên quản lý việc bắt đầu và kết thúc phiên giao tiếp.",
+"star": "◎"
+},
+{
+"sec": "2",
+"w": "トランスポート層",
+"r": "トランスポートそう",
+"m": "Tầng truyền tải, Transport layer",
+"ex": "トランスポート層はデータを信頼性高く送信します。",
+"exVi": "Tầng truyền tải đảm bảo truyền dữ liệu đáng tin cậy.",
+"star": "◎"
+},
+{
+"sec": "2",
+"w": "ネットワーク層",
+"r": "ネットワークそう",
+"m": "Tầng mạng, Network layer",
+"ex": "ネットワーク層は最適な経路を選択します。",
+"exVi": "Tầng mạng chọn đường đi tối ưu cho dữ liệu.",
+"star": "◎"
+},
+{
+"sec": "2",
+"w": "データリンク層",
+"r": "データリンクそう",
+"m": "Tầng liên kết dữ liệu, Data link layer",
+"ex": "データリンク層は隣接する機器との通信を行います。",
+"exVi": "Tầng liên kết dữ liệu truyền với thiết bị kế cận.",
+"star": "◎"
+},
+{
+"sec": "2",
+"w": "物理層",
+"r": "ぶつりそう",
+"m": "Tầng vật lý, Physical layer",
+"ex": "物理層は電気信号としてデータを送信します。",
+"exVi": "Tầng vật lý truyền dữ liệu dưới dạng tín hiệu điện.",
+"star": "◎"
+},
+{
+"sec": "2",
+"w": "ファイル",
+"r": "ファイル",
+"m": "Tập tin, File",
+"ex": "ユーザーはネットワーク上でファイルを共有します。",
+"exVi": "Người dùng chia sẻ tập tin qua mạng.",
+"star": "〇"
+},
+{
+"sec": "2",
+"w": "転送",
+"r": "てんそう",
+"m": "Chuyển, Transfer",
+"ex": "ファイルはFTPで他の端末に転送されます。",
+"exVi": "Tập tin được chuyển qua FTP đến thiết bị khác.",
+"star": "〇"
+},
+{
+"sec": "2",
+"w": "閲覧",
+"r": "えつらん",
+"m": "Xem, Viewing",
+"ex": "Webページの閲覧にはHTTPプロトコルを使用します。",
+"exVi": "Xem trang web sử dụng giao thức HTTP.",
+"star": "〇"
+},
+{
+"sec": "2",
+"w": "規定",
+"r": "きてい",
+"m": "Quy định, Regulation",
+"ex": "通信プロトコルはデータのやり取り方法を規定します。",
+"exVi": "Giao thức truyền thông quy định cách trao đổi dữ liệu.",
+"star": "〇"
+},
+{
+"sec": "2",
+"w": "文字",
+"r": "もじ",
+"m": "Ký tự, Character",
+"ex": "チャットアプリでは、ユーザーが文字でメッセージを送信します。",
+"exVi": "Trong ứng dụng chat, người dùng gửi tin nhắn bằng ký tự.",
+"star": "〇"
+},
+{
+"sec": "2",
+"w": "文字コード",
+"r": "もじコード",
+"m": "Mã ký tự, Character code",
+"ex": "文字コードを統一しないと文字化けします。",
+"exVi": "Nếu không thống nhất mã ký tự sẽ gây lỗi hiển thị.",
+"star": "〇"
+},
+{
+"sec": "2",
+"w": "暗号",
+"r": "あんごう",
+"m": "Mã hóa, Encryption",
+"ex": "通信内容を暗号化して安全性を高めます。",
+"exVi": "Mã hóa nội dung truyền để tăng tính bảo mật.",
+"star": "〇"
+},
+{
+"sec": "2",
+"w": "形式",
+"r": "けいしき",
+"m": "Định dạng, Format",
+"ex": "データは決まった形式で送信されます。",
+"exVi": "Dữ liệu được gửi theo định dạng quy định.",
+"star": "〇"
+},
+{
+"sec": "2",
+"w": "信頼性",
+"r": "しんらいせい",
+"m": "Độ tin cậy, Reliability",
+"ex": "トランスポート層は通信の信頼性を確保します。",
+"exVi": "Tầng truyền tải đảm bảo độ tin cậy của giao tiếp.",
+"star": "〇"
+},
+{
+"sec": "2",
+"w": "確保",
+"r": "かくほ",
+"m": "Bảo đảm, Ensure",
+"ex": "通信の品質と安定性を確保する必要があります。",
+"exVi": "Cần đảm bảo chất lượng và sự ổn định của truyền thông.",
+"star": ""
+},
+{
+"sec": "2",
+"w": "経路",
+"r": "けいろ",
+"m": "Đường đi, Route",
+"ex": "ルータはデータの経路を決定します。",
+"exVi": "Router xác định đường đi của dữ liệu.",
+"star": ""
+},
+{
+"sec": "2",
+"w": "選択",
+"r": "せんたく",
+"m": "Lựa chọn, Selection",
+"ex": "ネットワーク層は最適なルートを選択します。",
+"exVi": "Tầng mạng chọn đường đi tối ưu.",
+"star": ""
+},
+{
+"sec": "2",
+"w": "ルーティング",
+"r": "ルーティング",
+"m": "Định tuyến, Routing",
+"ex": "ルーティングはデータの転送経路を選びます。",
+"exVi": "Định tuyến chọn đường đi để chuyển dữ liệu.",
+"star": ""
+},
+{
+"sec": "2",
+"w": "中継",
+"r": "ちゅうけい",
+"m": "Trung chuyển, Relay",
+"ex": "データは複数のルータで中継されて目的地に届きます。",
+"exVi": "Dữ liệu được chuyển qua nhiều router để đến nơi đích.",
+"star": ""
+},
+{
+"sec": "2",
+"w": "誤り",
+"r": "あやまり",
+"m": "Lỗi, Error",
+"ex": "通信中に誤りが発生すると、再送が必要になります。",
+"exVi": "Khi lỗi xảy ra trong quá trình truyền, cần phải gửi lại dữ liệu.",
+"star": ""
+},
+{
+"sec": "2",
+"w": "要求",
+"r": "ようきゅう",
+"m": "Yêu cầu, Request",
+"ex": "クライアントはサーバにファイル送信を要求します。",
+"exVi": "Client yêu cầu gửi tệp đến máy chủ.",
+"star": "〇"
+},
+{
+"sec": "2",
+"w": "コネクタ",
+"r": "コネクタ",
+"m": "Đầu nối, Connector",
+"ex": "LANケーブルの両端にはコネクタが取り付けられています。",
+"exVi": "Hai đầu cáp LAN được gắn đầu nối.",
+"star": ""
+},
+{
+"sec": "2",
+"w": "レベル",
+"r": "レベル",
+"m": "Mức độ, Level",
+"ex": "ネットワークのセキュリティレベルは設定で変更できます。",
+"exVi": "Mức độ bảo mật mạng có thể thay đổi bằng cài đặt.",
+"star": ""
+},
+{
+"sec": "2",
+"w": "エンドシステム",
+"r": "エンドシステム",
+"m": "Hệ thống đầu cuối, End system",
+"ex": "エンドシステムはデータ通信を行うパソコンやスマートフォンなどの機器です。",
+"exVi": "Hệ thống đầu cuối là các thiết bị thực hiện truyền dữ liệu như máy tính cá nhân hay điện thoại thông minh.",
+"star": ""
+},
+{
+"sec": "3",
+"w": "ネットワーク機器",
+"r": "ネットワークきき",
+"m": "Thiết bị mạng, Network device",
+"ex": "ネットワーク機器はデータ通信のために使われる装置です。",
+"exVi": "Thiết bị mạng được sử dụng để truyền dữ liệu.",
+"star": ""
+},
+{
+"sec": "3",
+"w": "リピータ",
+"r": "リピータ",
+"m": "Bộ lặp, Repeater",
+"ex": "リピータは信号を増幅して遠くまで届けます。",
+"exVi": "Repeater khuếch đại tín hiệu để truyền xa hơn.",
+"star": "◎"
+},
+{
+"sec": "3",
+"w": "波形",
+"r": "はけい",
+"m": "Dạng sóng, Waveform",
+"ex": "波形は信号の形状を表し、通信の品質に影響します。",
+"exVi": "Dạng sóng thể hiện hình dạng tín hiệu và ảnh hưởng đến chất lượng truyền thông.",
+"star": ""
+},
+{
+"sec": "3",
+"w": "増幅",
+"r": "ぞうふく",
+"m": "Khuếch đại, Amplification",
+"ex": "信号が弱まった場合、リピータで増幅されます。",
+"exVi": "Khi tín hiệu yếu, nó được khuếch đại bằng repeater.",
+"star": ""
+},
+{
+"sec": "3",
+"w": "距離",
+"r": "きょり",
+"m": "Khoảng cách, Distance",
+"ex": "通信距離が長いと信号が劣化しやすくなります。",
+"exVi": "Khi khoảng cách truyền xa, tín hiệu dễ bị suy giảm.",
+"star": ""
+},
+{
+"sec": "3",
+"w": "延長",
+"r": "えんちょう",
+"m": "Mở rộng, Extension",
+"ex": "中継機を使うことで通信距離を延長できます。",
+"exVi": "Có thể mở rộng khoảng cách truyền bằng bộ tiếp sóng.",
+"star": "〇"
+},
+{
+"sec": "3",
+"w": "ブリッジ",
+"r": "ブリッジ",
+"m": "Cầu nối, Bridge",
+"ex": "ブリッジはセグメント間のデータを転送します。",
+"exVi": "Bridge chuyển dữ liệu giữa các phân đoạn mạng.",
+"star": "◎"
+},
+{
+"sec": "3",
+"w": "MACアドレス",
+"r": "マックアドレス",
+"m": "Địa chỉ MAC, MAC address",
+"ex": "MACアドレスは機器固有の識別番号です。",
+"exVi": "Địa chỉ MAC là mã nhận dạng riêng của thiết bị.",
+"star": "◎"
+},
+{
+"sec": "3",
+"w": "接続ポート",
+"r": "せつぞくポート",
+"m": "Cổng kết nối, Connection port",
+"ex": "スイッチには複数の接続ポートがあります。",
+"exVi": "Switch có nhiều cổng kết nối.",
+"star": ""
+},
+{
+"sec": "3",
+"w": "宛先",
+"r": "あてさき",
+"m": "Địa chỉ đích, Destination",
+"ex": "パケットは宛先アドレスに向けて送信されます。",
+"exVi": "Gói tin được gửi đến địa chỉ đích.",
+"star": "〇"
+},
+{
+"sec": "3",
+"w": "LANポート",
+"r": "ランポート",
+"m": "Cổng LAN, LAN port",
+"ex": "LANポートにケーブルを挿してネットワークに接続します。",
+"exVi": "Kết nối mạng bằng cách cắm cáp vào cổng LAN.",
+"star": "〇"
+},
+{
+"sec": "3",
+"w": "スイッチングハブ",
+"r": "スイッチングハブ",
+"m": "Hub chuyển mạch, Switching hub",
+"ex": "スイッチングハブは宛先MACアドレスに応じて転送します。",
+"exVi": "Switching hub chuyển tiếp theo địa chỉ MAC đích.",
+"star": "◎"
+},
+{
+"sec": "3",
+"w": "レイヤ2スイッチ",
+"r": "レイヤツースイッチ",
+"m": "Layer 2 switch, Layer 2 switch",
+"ex": "レイヤ2スイッチはMACアドレスでデータを転送します。",
+"exVi": "Layer 2 switch chuyển dữ liệu dựa trên địa chỉ MAC.",
+"star": "◎"
+},
+{
+"sec": "3",
+"w": "出荷",
+"r": "しゅっか",
+"m": "Xuất hàng, Shipment",
+"ex": "ネットワーク機器は出荷時にMACアドレスが設定されています。",
+"exVi": "Địa chỉ MAC được gán khi thiết bị mạng được xuất xưởng.",
+"star": ""
+},
+{
+"sec": "3",
+"w": "ビット",
+"r": "ビット",
+"m": "Bit, Bit",
+"ex": "MACアドレスは48ビットで構成されています。",
+"exVi": "Địa chỉ MAC gồm 48 bit.",
+"star": "〇"
+},
+{
+"sec": "3",
+"w": "番号",
+"r": "ばんごう",
+"m": "Số, Number",
+"ex": "識別番号としてMACアドレスが使用されます。",
+"exVi": "Địa chỉ MAC được sử dụng như mã số định danh.",
+"star": "〇"
+},
+{
+"sec": "3",
+"w": "識別",
+"r": "しきべつ",
+"m": "Nhận diện, Identification",
+"ex": "MACアドレスにより端末を識別します。",
+"exVi": "Thiết bị đầu cuối được nhận diện qua địa chỉ MAC.",
+"star": "〇"
+},
+{
+"sec": "3",
+"w": "先頭",
+"r": "せんとう",
+"m": "Đầu tiên, First",
+"ex": "MACアドレスの先頭はベンダを示します。",
+"exVi": "Phần đầu địa chỉ MAC biểu thị nhà sản xuất.",
+"star": "〇"
+},
+{
+"sec": "3",
+"w": "固有",
+"r": "こゆう",
+"m": "Riêng biệt, Unique",
+"ex": "MACアドレスは機器ごとに固有です。",
+"exVi": "Địa chỉ MAC là duy nhất cho từng thiết bị.",
+"star": "〇"
+},
+{
+"sec": "3",
+"w": "後続",
+"r": "こうぞく",
+"m": "Tiếp theo, Subsequent",
+"ex": "MACアドレスの後続部は製品を識別します。",
+"exVi": "Phần sau địa chỉ MAC nhận diện sản phẩm.",
+"star": ""
+},
+{
+"sec": "3",
+"w": "OUI",
+"r": "オー ユー アイ",
+"m": "OUI, Organizationally Unique Identifier",
+"ex": "OUIはMACアドレスの前半部分です。",
+"exVi": "OUI là phần đầu của địa chỉ MAC.",
+"star": ""
+},
+{
+"sec": "3",
+"w": "ベンダ",
+"r": "ベンダ",
+"m": "Nhà cung cấp, Vendor",
+"ex": "ベンダはOUIで識別されます。",
+"exVi": "Nhà cung cấp được nhận diện bằng OUI.",
+"star": ""
+},
+{
+"sec": "3",
+"w": "ID",
+"r": "アイディー",
+"m": "Mã định danh, ID",
+"ex": "各機器に一意のIDが付与されます。",
+"exVi": "Mỗi thiết bị có một mã ID duy nhất.",
+"star": "〇"
+},
+{
+"sec": "3",
+"w": "ルータ",
+"r": "ルータ",
+"m": "Bộ định tuyến, Router",
+"ex": "ルータはネットワーク間の通信を中継します。",
+"exVi": "Router chuyển tiếp dữ liệu giữa các mạng.",
+"star": "◎"
+},
+{
+"sec": "3",
+"w": "IPアドレス",
+"r": "アイピーアドレス",
+"m": "Địa chỉ IP, IP address",
+"ex": "IPアドレスは通信相手を指定するために使います。",
+"exVi": "Địa chỉ IP được dùng để chỉ định thiết bị truyền dữ liệu.",
+"star": "〇"
+},
+{
+"sec": "3",
+"w": "ハードウェア",
+"r": "ハードウェア",
+"m": "Phần cứng, Hardware",
+"ex": "ルータやスイッチは代表的なネットワーク用ハードウェアです。",
+"exVi": "Router và switch là phần cứng mạng điển hình.",
+"star": "〇"
+},
+{
+"sec": "3",
+"w": "レイヤ3スイッチ",
+"r": "レイヤスリースイッチ",
+"m": "Layer 3 switch, Layer 3 switch",
+"ex": "レイヤ3スイッチはIPアドレスを見て転送先を決定します。",
+"exVi": "Layer 3 switch xác định nơi gửi bằng địa chỉ IP.",
+"star": "◎"
+},
+{
+"sec": "3",
+"w": "処理能力",
+"r": "しょりのうりょく",
+"m": "Năng lực xử lý, Processing capacity",
+"ex": "ルータの処理能力によって通信速度が変わります。",
+"exVi": "Tốc độ truyền phụ thuộc vào khả năng xử lý của router.",
+"star": "〇"
+},
+{
+"sec": "3",
+"w": "ゲートウェイ",
+"r": "ゲートウェイ",
+"m": "Cổng kết nối, Gateway",
+"ex": "ゲートウェイは異なるネットワークを接続します。",
+"exVi": "Gateway kết nối các mạng khác nhau.",
+"star": "◎"
+},
+{
+"sec": "3",
+"w": "変換",
+"r": "へんかん",
+"m": "Chuyển đổi, Conversion",
+"ex": "ゲートウェイはプロトコルの変換を行います。",
+"exVi": "Gateway thực hiện chuyển đổi giao thức.",
+"star": "〇"
+},
+{
+"sec": "3",
+"w": "ARP",
+"r": "エーアールピー",
+"m": "ARP, Address Resolution Protocol",
+"ex": "ARPはIPアドレスからMACアドレスを取得します。",
+"exVi": "ARP lấy địa chỉ MAC từ địa chỉ IP.",
+"star": "◎"
+},
+{
+"sec": "3",
+"w": "RARP",
+"r": "アールエーアールピー",
+"m": "RARP, Reverse ARP",
+"ex": "RARPはMACアドレスからIPアドレスを取得します。",
+"exVi": "RARP lấy địa chỉ IP từ địa chỉ MAC.",
+"star": "◎"
+},
+{
+"sec": "3",
+"w": "取得",
+"r": "しゅとく",
+"m": "Thu nhận, Acquisition",
+"ex": "ARPでMACアドレスを取得します。",
+"exVi": "Lấy địa chỉ MAC bằng ARP.",
+"star": "〇"
+},
+{
+"sec": "3",
+"w": "コマンド",
+"r": "コマンド",
+"m": "Lệnh, Command",
+"ex": "ARPコマンドを使ってアドレス情報を確認します。",
+"exVi": "Dùng lệnh ARP để kiểm tra thông tin địa chỉ.",
+"star": "〇"
+},
+{
+"sec": "3",
+"w": "参照",
+"r": "さんしょう",
+"m": "Tham chiếu, Reference",
+"ex": "MACアドレス表を参照して通信先を判断します。",
+"exVi": "Tham chiếu bảng MAC để xác định điểm đến truyền dữ liệu.",
+"star": "〇"
+},
+{
+"sec": "4",
+"w": "TCP/IP",
+"r": "ティーシーピーアイピー",
+"m": "Giao thức TCP/IP, TCP/IP protocol",
+"ex": "TCP/IPはインターネットで最も広く使われている通信プロトコルです。",
+"exVi": "TCP/IP là giao thức truyền thông phổ biến nhất trên Internet.",
+"star": "◎"
+},
+{
+"sec": "4",
+"w": "デファクトスタンダード",
+"r": "デファクトスタンダード",
+"m": "Tiêu chuẩn thực tế, De facto standard",
+"ex": "TCP/IPはインターネットのデファクトスタンダードです。",
+"exVi": "TCP/IP là tiêu chuẩn thực tế của Internet.",
+"star": ""
+},
+{
+"sec": "4",
+"w": "ネットワークインタフェース層",
+"r": "ネットワークインタフェースそう",
+"m": "Lớp giao diện mạng, Network interface layer",
+"ex": "ネットワークインタフェース層はデータを物理的に送受信します。",
+"exVi": "Lớp giao diện mạng truyền và nhận dữ liệu ở tầng vật lý.",
+"star": ""
+},
+{
+"sec": "4",
+"w": "HTTP",
+"r": "エイチティーティーピー",
+"m": "Giao thức truyền siêu văn bản, HyperText Transfer Protocol",
+"ex": "HTTPはWebページを取得するためのプロトコルです。",
+"exVi": "HTTP là giao thức dùng để truy xuất trang web.",
+"star": "◎"
+},
+{
+"sec": "4",
+"w": "FTP",
+"r": "エフティーピー",
+"m": "Giao thức truyền tệp, File Transfer Protocol",
+"ex": "FTPはサーバとの間でファイルを送受信します。",
+"exVi": "FTP dùng để gửi và nhận tệp giữa máy chủ và máy khách.",
+"star": "◎"
+},
+{
+"sec": "4",
+"w": "TELNET",
+"r": "テルネット",
+"m": "Telnet, Telnet",
+"ex": "TELNETは遠隔地のコンピュータを操作するためのプロトコルです。",
+"exVi": "TELNET là giao thức dùng để điều khiển máy tính từ xa.",
+"star": "◎"
+},
+{
+"sec": "4",
+"w": "SMTP",
+"r": "エスエムティーピー",
+"m": "Giao thức gửi thư, Simple Mail Transfer Protocol",
+"ex": "SMTPはメールを送信するためのプロトコルです。",
+"exVi": "SMTP là giao thức gửi email.",
+"star": "◎"
+},
+{
+"sec": "4",
+"w": "POP3",
+"r": "ポップスリー",
+"m": "Giao thức nhận thư POP3, Post Office Protocol version 3",
+"ex": "POP3はメールをサーバから受信する際に使います。",
+"exVi": "POP3 được dùng để nhận email từ máy chủ.",
+"star": "◎"
+},
+{
+"sec": "4",
+"w": "NTP",
+"r": "エヌティーピー",
+"m": "Giao thức đồng bộ thời gian, Network Time Protocol",
+"ex": "NTPは時刻の同期に使用されます。",
+"exVi": "NTP dùng để đồng bộ thời gian.",
+"star": "◎"
+},
+{
+"sec": "4",
+"w": "SNMP",
+"r": "エスエヌエムピー",
+"m": "Giao thức quản lý mạng đơn giản, Simple Network Management Protocol",
+"ex": "SNMPはネットワーク機器の管理に使われます。",
+"exVi": "SNMP được sử dụng để quản lý thiết bị mạng.",
+"star": "◎"
+},
+{
+"sec": "4",
+"w": "TCP",
+"r": "ティーシーピー",
+"m": "Giao thức điều khiển truyền vận, Transmission Control Protocol",
+"ex": "TCPは信頼性の高い通信を実現します。",
+"exVi": "TCP đảm bảo truyền thông tin đáng tin cậy.",
+"star": "◎"
+},
+{
+"sec": "4",
+"w": "UDP",
+"r": "ユーディーピー",
+"m": "Giao thức datagram người dùng, User Datagram Protocol",
+"ex": "UDPは高速だが信頼性の保証がありません。",
+"exVi": "UDP nhanh nhưng không đảm bảo độ tin cậy.",
+"star": "◎"
+},
+{
+"sec": "4",
+"w": "IP",
+"r": "アイピー",
+"m": "Giao thức Internet, Internet Protocol",
+"ex": "IPはデータを目的地まで届ける役割をします。",
+"exVi": "IP có vai trò chuyển dữ liệu đến địa chỉ đích.",
+"star": "〇"
+},
+{
+"sec": "4",
+"w": "PPP",
+"r": "ピーピーピー",
+"m": "Giao thức điểm-điểm, Point-to-Point Protocol",
+"ex": "PPPは2点間でデータを送受信するために使われます。",
+"exVi": "PPP được dùng để truyền dữ liệu giữa hai điểm.",
+"star": ""
+},
+{
+"sec": "4",
+"w": "イーサネット",
+"r": "イーサネット",
+"m": "Ethernet, Ethernet",
+"ex": "EthernetはLANでよく使われる通信方式です。",
+"exVi": "Ethernet là phương thức truyền thông phổ biến trong mạng LAN.",
+"star": "〇"
+},
+{
+"sec": "4",
+"w": "電子メール",
+"r": "でんしメール",
+"m": "Thư điện tử, Email",
+"ex": "電子メールはインターネットを使って送信されます。",
+"exVi": "Thư điện tử được gửi qua Internet.",
+"star": "◎"
+},
+{
+"sec": "4",
+"w": "Webサイト",
+"r": "ウェブサイト",
+"m": "Trang web, Website",
+"ex": "WebサイトはHTMLなどで構成されています。",
+"exVi": "Website được tạo thành từ HTML và các thành phần khác.",
+"star": "〇"
+},
+{
+"sec": "4",
+"w": "Webページ",
+"r": "ウェブページ",
+"m": "Trang web con, Web page",
+"ex": "WebページはWebサイトの一部であり、リンクで移動できます。",
+"exVi": "Web page là một phần của website và có thể điều hướng bằng liên kết.",
+"star": "〇"
+},
+{
+"sec": "4",
+"w": "ポート番号",
+"r": "ポートばんごう",
+"m": "Số hiệu cổng, Port number",
+"ex": "ポート番号で通信サービスの種類を区別します。",
+"exVi": "Số hiệu cổng phân biệt các loại dịch vụ truyền thông.",
+"star": "〇"
+},
+{
+"sec": "4",
+"w": "ログイン",
+"r": "ログイン",
+"m": "Đăng nhập, Login",
+"ex": "ユーザーはパスワードを入力してシステムにログインします。",
+"exVi": "Người dùng nhập mật khẩu để đăng nhập hệ thống.",
+"star": "〇"
+},
+{
+"sec": "4",
+"w": "遠隔操作",
+"r": "えんかくそうさ",
+"m": "Điều khiển từ xa, Remote control",
+"ex": "遠隔操作でサーバの設定を変更できます。",
+"exVi": "Có thể thay đổi cấu hình máy chủ từ xa.",
+"star": ""
+},
+{
+"sec": "4",
+"w": "メールサーバ",
+"r": "メールサーバ",
+"m": "Máy chủ thư, Mail server",
+"ex": "メールサーバはメールの送受信を管理します。",
+"exVi": "Máy chủ thư quản lý việc gửi và nhận email.",
+"star": "〇"
+},
+{
+"sec": "4",
+"w": "メーラ",
+"r": "メーラ",
+"m": "Phần mềm gửi nhận thư, Mail client",
+"ex": "メーラはメールを閲覧・作成するために使われます。",
+"exVi": "Mail client dùng để xem và soạn email.",
+"star": ""
+},
+{
+"sec": "4",
+"w": "受信",
+"r": "じゅしん",
+"m": "Nhận, Reception",
+"ex": "メーラはサーバから新着メールを受信します。",
+"exVi": "Mail client nhận thư mới từ máy chủ.",
+"star": "〇"
+},
+{
+"sec": "4",
+"w": "時刻",
+"r": "じこく",
+"m": "Thời điểm, Specific time",
+"ex": "NTPを使って正確な時刻を取得します。",
+"exVi": "Lấy thời gian chính xác bằng NTP.",
+"star": "〇"
+},
+{
+"sec": "4",
+"w": "同期",
+"r": "どうき",
+"m": "Đồng bộ, Synchronization",
+"ex": "NTPは複数の機器の時刻を同期させます。",
+"exVi": "NTP đồng bộ thời gian giữa các thiết bị.",
+"star": "〇"
+},
+{
+"sec": "4",
+"w": "配信",
+"r": "はいしん",
+"m": "Phân phối, Delivery",
+"ex": "メールはSMTPで配信されます。",
+"exVi": "Email được phân phối bằng SMTP.",
+"star": "〇"
+},
+{
+"sec": "4",
+"w": "未読",
+"r": "みどく",
+"m": "Chưa đọc, Unread",
+"ex": "メーラでは未読メールにマークが付きます。",
+"exVi": "Trong mail client, email chưa đọc được đánh dấu.",
+"star": "〇"
+},
+{
+"sec": "4",
+"w": "削除",
+"r": "さくじょ",
+"m": "Xoá, Deletion",
+"ex": "不要なメールは削除してください。",
+"exVi": "Hãy xóa các email không cần thiết.",
+"star": "〇"
+},
+{
+"sec": "4",
+"w": "操作",
+"r": "そうさ",
+"m": "Thao tác, Operation",
+"ex": "GUIを使って簡単にメールを操作できます。",
+"exVi": "Có thể thao tác email dễ dàng bằng giao diện GUI.",
+"star": "〇"
+},
+{
+"sec": "4",
+"w": "迷惑メール",
+"r": "めいわくメール",
+"m": "Thư rác, Spam mail",
+"ex": "迷惑メールはフィルタで自動的に分類されます。",
+"exVi": "Thư rác được phân loại tự động bằng bộ lọc.",
+"star": ""
+},
+{
+"sec": "4",
+"w": "防止",
+"r": "ぼうし",
+"m": "Ngăn chặn, Prevention",
+"ex": "迷惑メールを防止するために認証を行います。",
+"exVi": "Xác thực được thực hiện để ngăn chặn thư rác.",
+"star": ""
+},
+{
+"sec": "4",
+"w": "認証",
+"r": "にんしょう",
+"m": "Xác thực, Authentication",
+"ex": "SMTP-AUTHで送信者の認証を行います。",
+"exVi": "SMTP-AUTH xác thực người gửi.",
+"star": "〇"
+},
+{
+"sec": "4",
+"w": "SMTP-AUTH",
+"r": "エスエムティーピーオース",
+"m": "Giao thức xác thực SMTP, SMTP Authentication",
+"ex": "SMTP-AUTHはスパム対策として用いられます。",
+"exVi": "SMTP-AUTH được dùng để chống thư rác.",
+"star": "◎"
+},
+{
+"sec": "4",
+"w": "MIME",
+"r": "マイム",
+"m": "Tiêu chuẩn MIME, Multipurpose Internet Mail Extensions",
+"ex": "MIMEにより画像や音声もメールで送信できます。",
+"exVi": "MIME cho phép gửi hình ảnh và âm thanh qua email.",
+"star": "◎"
+},
+{
+"sec": "4",
+"w": "本文",
+"r": "ほんぶん",
+"m": "Nội dung chính, Body",
+"ex": "メールの本文にメッセージを入力します。",
+"exVi": "Nhập nội dung tin nhắn vào phần thân email.",
+"star": "〇"
+},
+{
+"sec": "4",
+"w": "ヘッダ",
+"r": "ヘッダ",
+"m": "Phần đầu, Header",
+"ex": "メールのヘッダには送信元情報が含まれます。",
+"exVi": "Phần đầu email chứa thông tin người gửi.",
+"star": "〇"
+},
+{
+"sec": "4",
+"w": "拡張",
+"r": "かくちょう",
+"m": "Mở rộng, Extension",
+"ex": "MIMEはメール機能の拡張を可能にします。",
+"exVi": "MIME cho phép mở rộng chức năng email.",
+"star": ""
+},
+{
+"sec": "4",
+"w": "テキスト",
+"r": "テキスト",
+"m": "Văn bản, Text",
+"ex": "テキスト形式のメールは軽量で互換性があります。",
+"exVi": "Email dạng văn bản nhẹ và tương thích cao.",
+"star": "〇"
+},
+{
+"sec": "4",
+"w": "音声",
+"r": "おんせい",
+"m": "Âm thanh, Audio",
+"ex": "音声ファイルを添付して送信できます。",
+"exVi": "Có thể gửi file âm thanh kèm email.",
+"star": "〇"
+},
+{
+"sec": "4",
+"w": "画像",
+"r": "がぞう",
+"m": "Hình ảnh, Image",
+"ex": "メールに画像ファイルを添付できます。",
+"exVi": "Có thể đính kèm hình ảnh trong email.",
+"star": "〇"
+},
+{
+"sec": "4",
+"w": "規格",
+"r": "きかく",
+"m": "Tiêu chuẩn, Standard",
+"ex": "MIMEはインターネットの国際的な規格です。",
+"exVi": "MIME là tiêu chuẩn quốc tế của Internet.",
+"star": "〇"
+},
+{
+"sec": "4",
+"w": "強化",
+"r": "きょうか",
+"m": "Tăng cường, Enhancement",
+"ex": "S/MIMEはセキュリティを強化します。",
+"exVi": "S/MIME tăng cường bảo mật.",
+"star": ""
+},
+{
+"sec": "4",
+"w": "暗号化",
+"r": "あんごうか",
+"m": "Mã hóa, Encryption",
+"ex": "暗号化されたメールは内容を第三者に読まれません。",
+"exVi": "Email được mã hóa không thể bị đọc bởi người khác.",
+"star": "〇"
+},
+{
+"sec": "4",
+"w": "ディジタル署名",
+"r": "デジタルしょめい",
+"m": "Chữ ký số, Digital signature",
+"ex": "ディジタル署名で送信者の正当性を確認します。",
+"exVi": "Chữ ký số xác nhận tính xác thực của người gửi.",
+"star": ""
+},
+{
+"sec": "4",
+"w": "S/MIME",
+"r": "エスマイム",
+"m": "Chuẩn bảo mật S/MIME, Secure/Multipurpose Internet Mail Extensions",
+"ex": "S/MIMEはメールを暗号化し署名します。",
+"exVi": "S/MIME mã hóa và ký tên email.",
+"star": "◎"
+},
+{
+"sec": "4",
+"w": "リモート",
+"r": "リモート",
+"m": "Từ xa, Remote",
+"ex": "リモート作業ではVPNがよく使われます。",
+"exVi": "Công việc từ xa thường dùng VPN.",
+"star": "〇"
+},
+{
+"sec": "4",
+"w": "即時性",
+"r": "そくじせい",
+"m": "Tính tức thời, Immediacy",
+"ex": "チャットは即時性が求められます。",
+"exVi": "Tin nhắn cần tính tức thời cao.",
+"star": "〇"
+},
+{
+"sec": "4",
+"w": "仮想",
+"r": "かそう",
+"m": "Ảo, Virtual",
+"ex": "仮想サーバは物理機器を共有します。",
+"exVi": "Máy chủ ảo chia sẻ tài nguyên với thiết bị vật lý.",
+"star": "〇"
+},
+{
+"sec": "4",
+"w": "仮想端末",
+"r": "かそうたんまつ",
+"m": "Thiết bị đầu cuối ảo, Virtual terminal",
+"ex": "仮想端末はリモート接続で使われます。",
+"exVi": "Thiết bị đầu cuối ảo được dùng trong kết nối từ xa.",
+"star": ""
+},
+{
+"sec": "4",
+"w": "リアルタイム",
+"r": "リアルタイム",
+"m": "Thời gian thực, Real-time",
+"ex": "リアルタイム通信では遅延が少ないことが重要です。",
+"exVi": "Trong giao tiếp thời gian thực, độ trễ thấp là rất quan trọng.",
+"star": "〇"
+},
+{
+"sec": "4",
+"w": "規約",
+"r": "きやく",
+"m": "Quy ước, Convention",
+"ex": "通信プロトコルは通信の規約です。",
+"exVi": "Giao thức truyền thông là quy ước trong giao tiếp.",
+"star": ""
+},
+{
+"sec": "4",
+"w": "ヘッダフィールド",
+"r": "ヘッダフィールド",
+"m": "Trường tiêu đề, Header field",
+"ex": "ヘッダフィールドに受信者や件名が記載されます。",
+"exVi": "Trường tiêu đề chứa thông tin người nhận và tiêu đề.",
+"star": ""
+},
+{
+"sec": "6",
+"w": "IPアドレス",
+"r": "アイピーアドレス",
+"m": "Địa chỉ IP, IP address",
+"ex": "IPアドレスはネットワーク上で機器を識別するために使われます。",
+"exVi": "Địa chỉ IP được dùng để định danh thiết bị trong mạng.",
+"star": "◎"
+},
+{
+"sec": "6",
+"w": "一意",
+"r": "いちい",
+"m": "Duy nhất, Unique",
+"ex": "グローバルIPアドレスはインターネット上で一意です。",
+"exVi": "Địa chỉ IP công cộng là duy nhất trên Internet.",
+"star": "〇"
+},
+{
+"sec": "6",
+"w": "認識番号",
+"r": "にんしきばんごう",
+"m": "Mã nhận diện, Identification number",
+"ex": "IPアドレスは機器に割り当てられた認識番号です。",
+"exVi": "Địa chỉ IP là mã nhận diện được gán cho thiết bị.",
+"star": ""
+},
+{
+"sec": "6",
+"w": "2進数",
+"r": "にしんすう",
+"m": "Hệ nhị phân, Binary number",
+"ex": "IPアドレスは内部的には2進数で処理されます。",
+"exVi": "Địa chỉ IP được xử lý nội bộ dưới dạng nhị phân.",
+"star": "〇"
+},
+{
+"sec": "6",
+"w": "桁",
+"r": "けた",
+"m": "Số chữ số, Digit",
+"ex": "IPv4は8ビット×4の32桁の2進数で構成されます。",
+"exVi": "IPv4 bao gồm 32 chữ số nhị phân chia thành 4 nhóm 8 bit.",
+"star": "〇"
+},
+{
+"sec": "6",
+"w": "IPv4",
+"r": "アイピーブイフォー",
+"m": "Giao thức IPv4, IPv4 protocol",
+"ex": "IPv4は最も一般的に使われるIPアドレスの形式です。",
+"exVi": "IPv4 là định dạng địa chỉ IP phổ biến nhất.",
+"star": "◎"
+},
+{
+"sec": "6",
+"w": "ドット",
+"r": "ドット",
+"m": "Dấu chấm, Dot",
+"ex": "IPv4アドレスは4つの数をドットで区切って表します。",
+"exVi": "Địa chỉ IPv4 được biểu diễn bằng bốn số cách nhau bởi dấu chấm.",
+"star": "〇"
+},
+{
+"sec": "6",
+"w": "10進数",
+"r": "じっしんすう",
+"m": "Hệ thập phân, Decimal number",
+"ex": "IPv4は2進数を10進数に変換して表示されます。",
+"exVi": "IPv4 được hiển thị bằng cách chuyển từ nhị phân sang thập phân.",
+"star": "〇"
+},
+{
+"sec": "6",
+"w": "計算",
+"r": "けいさん",
+"m": "Tính toán, Calculation",
+"ex": "IPアドレスの範囲は2進数で計算されます。",
+"exVi": "Phạm vi địa chỉ IP được tính bằng hệ nhị phân.",
+"star": "〇"
+},
+{
+"sec": "6",
+"w": "数字",
+"r": "すうじ",
+"m": "Con số, Number",
+"ex": "IPアドレスは0〜255の数字で構成されます。",
+"exVi": "Địa chỉ IP bao gồm các số từ 0 đến 255.",
+"star": "〇"
+},
+{
+"sec": "6",
+"w": "ping",
+"r": "ピング",
+"m": "Lệnh ping, Ping",
+"ex": "Pingコマンドで相手のIPアドレスに通信できるか確認します。",
+"exVi": "Lệnh ping kiểm tra khả năng kết nối với địa chỉ IP.",
+"star": "◎"
+},
+{
+"sec": "6",
+"w": "応答",
+"r": "おうとう",
+"m": "Phản hồi, Response",
+"ex": "pingに対して応答があれば接続は成功です。",
+"exVi": "Nếu có phản hồi từ lệnh ping, kết nối thành công.",
+"star": "〇"
+},
+{
+"sec": "6",
+"w": "正常",
+"r": "せいじょう",
+"m": "Bình thường, Normal",
+"ex": "応答があればネットワークは正常です。",
+"exVi": "Nếu có phản hồi, mạng hoạt động bình thường.",
+"star": "〇"
+},
+{
+"sec": "6",
+"w": "到達不能",
+"r": "とうたつふのう",
+"m": "Không thể đến được, Unreachable",
+"ex": "pingで到達不能と表示された場合、ネットワークに障害があります。",
+"exVi": "Nếu ping báo không thể đến, có thể có lỗi mạng.",
+"star": ""
+},
+{
+"sec": "6",
+"w": "障害",
+"r": "しょうがい",
+"m": "Sự cố, Failure",
+"ex": "回線障害によりIPアドレスに到達できません。",
+"exVi": "Không thể truy cập địa chỉ IP do sự cố đường truyền.",
+"star": "〇"
+},
+{
+"sec": "6",
+"w": "ポート番号",
+"r": "ポートばんごう",
+"m": "Số cổng, Port number",
+"ex": "TCPやUDPでは通信ごとにポート番号を使用します。",
+"exVi": "TCP và UDP sử dụng số cổng cho mỗi phiên giao tiếp.",
+"star": "◎"
+},
+{
+"sec": "6",
+"w": "ウェルノウンポート",
+"r": "ウェルノウンポート",
+"m": "Cổng phổ biến, Well-known port",
+"ex": "HTTPはウェルノウンポートの80番を使用します。",
+"exVi": "HTTP sử dụng cổng nổi tiếng số 80.",
+"star": "◎"
+},
+{
+"sec": "6",
+"w": "クライアント",
+"r": "クライアント",
+"m": "Máy khách, Client",
+"ex": "クライアントはサーバのIPとポート番号に接続します。",
+"exVi": "Máy khách kết nối đến IP và cổng của máy chủ.",
+"star": "〇"
+},
+{
+"sec": "6",
+"w": "送信元",
+"r": "そうしんもと",
+"m": "Nguồn gửi, Source",
+"ex": "パケットには送信元IPとポート番号が含まれます。",
+"exVi": "Gói tin chứa địa chỉ IP và cổng của nguồn gửi.",
+"star": "〇"
+},
+{
+"sec": "6",
+"w": "ポートスキャナ",
+"r": "ポートスキャナ",
+"m": "Công cụ quét cổng, Port scanner",
+"ex": "ポートスキャナで開いているポートを検査できます。",
+"exVi": "Có thể kiểm tra các cổng đang mở bằng công cụ quét cổng.",
+"star": "◎"
+},
+{
+"sec": "6",
+"w": "有効",
+"r": "ゆうこう",
+"m": "Có hiệu lực, Active",
+"ex": "サーバが有効なポートで待機しています。",
+"exVi": "Máy chủ đang lắng nghe ở cổng hợp lệ.",
+"star": "〇"
+},
+{
+"sec": "6",
+"w": "稼働",
+"r": "かどう",
+"m": "Đang chạy, Active operation",
+"ex": "ポートが稼働中かどうかを確認します。",
+"exVi": "Kiểm tra xem cổng có đang hoạt động không.",
+"star": "〇"
+},
+{
+"sec": "6",
+"w": "攻撃",
+"r": "こうげき",
+"m": "Tấn công, Attack",
+"ex": "開いているポートが攻撃の対象になることがあります。",
+"exVi": "Các cổng mở có thể trở thành mục tiêu tấn công.",
+"star": ""
+},
+{
+"sec": "6",
+"w": "設定",
+"r": "せってい",
+"m": "Cài đặt, Configuration",
+"ex": "ポート番号はアプリケーション側で設定できます。",
+"exVi": "Số cổng có thể được cấu hình từ ứng dụng.",
+"star": "〇"
+},
+{
+"sec": "6",
+"w": "検査",
+"r": "けんさ",
+"m": "Kiểm tra, Inspection",
+"ex": "ネットワーク管理者は定期的にポートを検査します。",
+"exVi": "Quản trị mạng kiểm tra cổng định kỳ.",
+"star": ""
+},
+{
+"sec": "6",
+"w": "DNS",
+"r": "ディーエヌエス",
+"m": "Hệ thống phân giải tên miền, Domain Name System",
+"ex": "DNSはドメイン名をIPアドレスに変換します。",
+"exVi": "DNS chuyển tên miền thành địa chỉ IP.",
+"star": "◎"
+},
+{
+"sec": "6",
+"w": "ドメイン",
+"r": "ドメイン",
+"m": "Tên miền, Domain",
+"ex": "ドメインはインターネット上の住所のようなものです。",
+"exVi": "Tên miền giống như địa chỉ trên Internet.",
+"star": "〇"
+},
+{
+"sec": "6",
+"w": "ドメイン名",
+"r": "ドメインめい",
+"m": "Tên miền, Domain name",
+"ex": "www.example.comはドメイン名です。",
+"exVi": "www.example.com là một tên miền.",
+"star": "◎"
+},
+{
+"sec": "6",
+"w": "DNSサーバ",
+"r": "ディーエヌエスサーバ",
+"m": "Máy chủ DNS, DNS server",
+"ex": "DNSサーバはドメイン名をIPに変換します。",
+"exVi": "Máy chủ DNS chuyển tên miền thành địa chỉ IP.",
+"star": "〇"
+},
+{
+"sec": "6",
+"w": "ホスト名",
+"r": "ホストめい",
+"m": "Tên host, Hostname",
+"ex": "ホスト名はコンピュータごとに割り当てられます。",
+"exVi": "Tên host được gán cho từng máy tính.",
+"star": "〇"
+},
+{
+"sec": "6",
+"w": "グローバルIPアドレス",
+"r": "グローバルアイピーアドレス",
+"m": "Địa chỉ IP công cộng, Global IP address",
+"ex": "グローバルIPアドレスはインターネット上で一意に割り当てられます。",
+"exVi": "Địa chỉ IP công cộng được gán duy nhất trên Internet.",
+"star": "◎"
+},
+{
+"sec": "6",
+"w": "プライベートIPアドレス",
+"r": "プライベートアイピーアドレス",
+"m": "Địa chỉ IP nội bộ, Private IP address",
+"ex": "プライベートIPアドレスはLAN内で使用されます。",
+"exVi": "Địa chỉ IP nội bộ được sử dụng trong mạng LAN.",
+"star": "◎"
+},
+{
+"sec": "6",
+"w": "節約",
+"r": "せつやく",
+"m": "Tiết kiệm, Saving",
+"ex": "NATはグローバルIPアドレスの節約に役立ちます。",
+"exVi": "NAT giúp tiết kiệm địa chỉ IP công cộng.",
+"star": ""
+},
+{
+"sec": "6",
+"w": "NIC",
+"r": "ニック／エヌアイシー",
+"m": "Card mạng, Network Interface Card",
+"ex": "NICはコンピュータをネットワークに接続する装置です。",
+"exVi": "NIC là thiết bị kết nối máy tính với mạng.",
+"star": ""
+},
+{
+"sec": "6",
+"w": "重複",
+"r": "ちょうふく",
+"m": "Trùng lặp, Duplication",
+"ex": "IPアドレスの重複は通信エラーの原因になります。",
+"exVi": "Trùng lặp địa chỉ IP có thể gây lỗi truyền dữ liệu.",
+"star": "〇"
+},
+{
+"sec": "6",
+"w": "発行",
+"r": "はっこう",
+"m": "Cấp phát, Issuance",
+"ex": "グローバルIPアドレスはプロバイダから発行されます。",
+"exVi": "Địa chỉ IP công cộng được cấp phát bởi nhà cung cấp.",
+"star": "〇"
+},
+{
+"sec": "6",
+"w": "範囲",
+"r": "はんい",
+"m": "Phạm vi, Range",
+"ex": "プライベートIPアドレスには使用できる範囲が決まっています。",
+"exVi": "Địa chỉ IP nội bộ có phạm vi sử dụng nhất định.",
+"star": "〇"
+},
+{
+"sec": "6",
+"w": "クラスＡ",
+"r": "クラスエー",
+"m": "Lớp A, Class A",
+"ex": "クラスAはアドレス数が非常に多く、大規模ネットワークに適しています。",
+"exVi": "Lớp A có số lượng địa chỉ rất lớn, phù hợp với mạng quy mô lớn.",
+"star": "◎"
+},
+{
+"sec": "6",
+"w": "クラスＢ",
+"r": "クラスビー",
+"m": "Lớp B, Class B",
+"ex": "クラスBはアドレス数が中程度で、中規模ネットワークに使われます。",
+"exVi": "Lớp B có số lượng địa chỉ trung bình, được sử dụng cho mạng quy mô trung bình.",
+"star": "◎"
+},
+{
+"sec": "6",
+"w": "クラスＣ",
+"r": "クラスシー",
+"m": "Lớp C, Class C",
+"ex": "クラスCはアドレス数が少なく、小規模ネットワークに向いています。",
+"exVi": "Lớp C có ít địa chỉ hơn, phù hợp với mạng quy mô nhỏ.",
+"star": "◎"
+},
+{
+"sec": "6",
+"w": "ループバックアドレス",
+"r": "ループバックアドレス",
+"m": "Địa chỉ loopback, Loopback address",
+"ex": "127.0.0.1は自分自身を示すループバックアドレスです。",
+"exVi": "127.0.0.1 là địa chỉ loopback biểu thị chính thiết bị đó.",
+"star": "◎"
+},
+{
+"sec": "6",
+"w": "バイト",
+"r": "バイト",
+"m": "Byte, Byte",
+"ex": "IPv4アドレスは4バイトで構成されます。",
+"exVi": "Địa chỉ IPv4 được cấu tạo từ 4 byte.",
+"star": "〇"
+},
+{
+"sec": "6",
+"w": "NAT",
+"r": "ナット",
+"m": "Chuyển địa chỉ mạng, Network Address Translation",
+"ex": "NATはプライベートIPとグローバルIPを変換します。",
+"exVi": "NAT chuyển đổi giữa địa chỉ IP nội bộ và công cộng.",
+"star": "◎"
+},
+{
+"sec": "6",
+"w": "NAPT",
+"r": "ナプト",
+"m": "Chuyển địa chỉ và cổng, Network Address Port Translation",
+"ex": "NAPTでは複数の端末が1つのIPアドレスを共有できます。",
+"exVi": "NAPT cho phép nhiều thiết bị dùng chung một địa chỉ IP.",
+"star": "◎"
+},
+{
+"sec": "6",
+"w": "相互交換",
+"r": "そうごこうかん",
+"m": "Trao đổi lẫn nhau, Mutual exchange",
+"ex": "相互交換によりネットワーク間でデータがやり取りされます。",
+"exVi": "Trao đổi lẫn nhau cho phép chia sẻ dữ liệu giữa các mạng.",
+"star": ""
+},
+{
+"sec": "6",
+"w": "IPマスカレード",
+"r": "アイピーマスカレード",
+"m": "Che giấu địa chỉ IP, IP masquerade",
+"ex": "IPマスカレードは送信元のIPアドレスを1つに見せかけます。",
+"exVi": "IP masquerade làm cho địa chỉ gửi đi trông như đến từ một địa chỉ duy nhất.",
+"star": "◎"
+},
+{
+"sec": "6",
+"w": "1対1",
+"r": "いったいいち",
+"m": "Một-một, One-to-one",
+"ex": "1対1のNATでは1つのIPに1つの端末が対応します。",
+"exVi": "NAT một-một gán một địa chỉ IP cho một thiết bị.",
+"star": ""
+},
+{
+"sec": "6",
+"w": "多対1",
+"r": "たたいいち",
+"m": "Nhiều-một, Many-to-one",
+"ex": "多対1のNAPTでは複数の端末が1 IPを共有します。",
+"exVi": "Trong NAPT nhiều-một, nhiều thiết bị dùng chung một IP.",
+"star": ""
+},
+{
+"sec": "6",
+"w": "動的",
+"r": "どうてき",
+"m": "Động, Dynamic",
+"ex": "動的IPはDHCPで一時的に割り当てられます。",
+"exVi": "IP động được cấp phát tạm thời qua DHCP.",
+"star": "〇"
+},
+{
+"sec": "6",
+"w": "自動的",
+"r": "じどうてき",
+"m": "Tự động, Automatically",
+"ex": "DHCPはIPアドレスを自動的に割り当てます。",
+"exVi": "DHCP tự động cấp phát địa chỉ IP.",
+"star": ""
+},
+{
+"sec": "6",
+"w": "回収",
+"r": "かいしゅう",
+"m": "Thu hồi, Reclamation",
+"ex": "使わなくなったIPアドレスは回収されます。",
+"exVi": "Địa chỉ IP không dùng nữa sẽ được thu hồi.",
+"star": ""
+},
+{
+"sec": "6",
+"w": "DHCP",
+"r": "ディーエイチシーピー",
+"m": "Giao thức cấp phát IP động, Dynamic Host Configuration Protocol",
+"ex": "DHCPはネットワーク機器にIPアドレスを動的に割り当てます。",
+"exVi": "DHCP cấp phát địa chỉ IP động cho thiết bị mạng.",
+"star": "◎"
+},
+{
+"sec": "6",
+"w": "手動",
+"r": "しゅどう",
+"m": "Thủ công, Manual",
+"ex": "一部のサーバにはIPアドレスを手動で設定します。",
+"exVi": "Một số máy chủ được gán địa chỉ IP bằng tay.",
+"star": "〇"
+},
+{
+"sec": "6",
+"w": "返却",
+"r": "へんきゃく",
+"m": "Hoàn trả, Return",
+"ex": "一時使用のIPアドレスは使用後に返却されます。",
+"exVi": "Địa chỉ IP tạm thời được trả lại sau khi sử dụng xong.",
+"star": "〇"
+},
+{
+"sec": "6",
+"w": "割り当て",
+"r": "わりあて",
+"m": "Phân bổ, Allocation",
+"ex": "IPアドレスの割り当てはDHCPサーバによって管理されます。",
+"exVi": "Việc phân bổ địa chỉ IP được quản lý bởi máy chủ DHCP.",
+"star": ""
+},
+{
+"sec": "6",
+"w": "DHCPサーバ",
+"r": "ディーエイチシーピーサーバ",
+"m": "Máy chủ DHCP, DHCP server",
+"ex": "DHCPサーバはIPアドレスをネットワーク機器に自動配布します。",
+"exVi": "Máy chủ DHCP phân phối địa chỉ IP tự động cho thiết bị mạng.",
+"star": "〇"
+},
+{
+"sec": "6",
+"w": "IPv6",
+"r": "アイピーブイシックス",
+"m": "Giao thức IPv6, IPv6 protocol",
+"ex": "IPv6は新しいバージョンのIPアドレス規格です。",
+"exVi": "IPv6 là chuẩn địa chỉ IP phiên bản mới.",
+"star": "◎"
+},
+{
+"sec": "6",
+"w": "次世代",
+"r": "じせだい",
+"m": "Thế hệ tiếp theo, Next generation",
+"ex": "IPv6は次世代のインターネット通信を支えます。",
+"exVi": "IPv6 hỗ trợ cho giao tiếp Internet thế hệ tiếp theo.",
+"star": ""
+},
+{
+"sec": "6",
+"w": "16進数",
+"r": "じゅうろくしんすう",
+"m": "Hệ thập lục phân, Hexadecimal",
+"ex": "IPv6アドレスは16進数で表記されます。",
+"exVi": "Địa chỉ IPv6 được biểu diễn bằng hệ thập lục phân.",
+"star": "〇"
+},
+{
+"sec": "6",
+"w": "コロン",
+"r": "コロン",
+"m": "Dấu hai chấm, Colon",
+"ex": "IPv6アドレスではブロックをコロンで区切ります。",
+"exVi": "Trong địa chỉ IPv6, các khối được phân cách bằng dấu hai chấm.",
+"star": "〇"
+},
+{
+"sec": "7",
+"w": "ネットワーク部",
+"r": "ネットワークぶ",
+"m": "Phần mạng, Network part",
+"ex": "ネットワーク部は、IPアドレスのうちネットワーク全体を識別する部分です。",
+"exVi": "Phần mạng là phần của địa chỉ IP dùng để nhận dạng toàn bộ mạng.",
+"star": "◎"
+},
+{
+"sec": "7",
+"w": "ホスト部",
+"r": "ホストぶ",
+"m": "Phần host, Host part",
+"ex": "ホスト部は、IPアドレスのうちネットワーク内の端末を識別する部分です。",
+"exVi": "Phần host là phần của địa chỉ IP dùng để nhận dạng thiết bị trong mạng.",
+"star": "◎"
+},
+{
+"sec": "7",
+"w": "ホスト",
+"r": "ホスト",
+"m": "Thiết bị host, Host",
+"ex": "ホストはネットワークに接続されたコンピュータやプリンタなどの端末を指します。",
+"exVi": "Host là thiết bị như máy tính hoặc máy in được kết nối với mạng.",
+"star": "〇"
+},
+{
+"sec": "7",
+"w": "クラス",
+"r": "クラス",
+"m": "Lớp, Class",
+"ex": "IPアドレスはクラスによってネットワーク部とホスト部の長さが異なります。",
+"exVi": "Độ dài của phần mạng và phần host trong địa chỉ IP khác nhau tùy theo lớp.",
+"star": "◎"
+},
+{
+"sec": "7",
+"w": "大規模",
+"r": "だいきぼ",
+"m": "Quy mô lớn, Large scale",
+"ex": "大規模ネットワークでは、多数のホストを管理する必要があります。",
+"exVi": "Mạng quy mô lớn cần quản lý số lượng lớn host.",
+"star": ""
+},
+{
+"sec": "7",
+"w": "クラスＡ",
+"r": "クラスエー",
+"m": "Lớp A, Class A",
+"ex": "クラスAはアドレス数が非常に多く、大規模ネットワークに適しています。",
+"exVi": "Lớp A có số lượng địa chỉ rất lớn, phù hợp với mạng quy mô lớn.",
+"star": "◎"
+},
+{
+"sec": "7",
+"w": "中規模",
+"r": "ちゅうきぼ",
+"m": "Quy mô trung bình, Medium scale",
+"ex": "中規模ネットワークでは、数百台程度の端末が接続されます。",
+"exVi": "Mạng quy mô trung bình có khoảng vài trăm thiết bị được kết nối.",
+"star": ""
+},
+{
+"sec": "7",
+"w": "クラスＢ",
+"r": "クラスビー",
+"m": "Lớp B, Class B",
+"ex": "クラスBはアドレス数が中程度で、中規模ネットワークに使われます。",
+"exVi": "Lớp B có số lượng địa chỉ trung bình, được sử dụng cho mạng quy mô trung bình.",
+"star": "◎"
+},
+{
+"sec": "7",
+"w": "小規模",
+"r": "しょうきぼ",
+"m": "Quy mô nhỏ, Small scale",
+"ex": "小規模ネットワークは家庭や小さな事務所で使用されます。",
+"exVi": "Mạng quy mô nhỏ được sử dụng trong gia đình hoặc văn phòng nhỏ.",
+"star": ""
+},
+{
+"sec": "7",
+"w": "クラスＣ",
+"r": "クラスシー",
+"m": "Lớp C, Class C",
+"ex": "クラスCはアドレス数が少なく、小規模ネットワークに向いています。",
+"exVi": "Lớp C có ít địa chỉ hơn, phù hợp với mạng quy mô nhỏ.",
+"star": "◎"
+},
+{
+"sec": "7",
+"w": "内訳",
+"r": "うちわけ",
+"m": "Phân chia, Breakdown",
+"ex": "IPアドレスの内訳はネットワーク部とホスト部で構成されています。",
+"exVi": "Cấu trúc địa chỉ IP bao gồm phần mạng và phần host.",
+"star": "〇"
+},
+{
+"sec": "7",
+"w": "サブネットマスク",
+"r": "サブネットマスク",
+"m": "Mặt nạ mạng con, Subnet mask",
+"ex": "サブネットマスクはネットワーク部とホスト部の境界を示します。",
+"exVi": "Mặt nạ mạng con cho biết ranh giới giữa phần mạng và phần host.",
+"star": "◎"
+},
+{
+"sec": "7",
+"w": "膨大",
+"r": "ぼうだい",
+"m": "Khổng lồ, Enormous",
+"ex": "インターネットには膨大な数の端末が接続されています。",
+"exVi": "Mạng Internet kết nối với số lượng thiết bị rất lớn.",
+"star": ""
+},
+{
+"sec": "7",
+"w": "やり取り",
+"r": "やりとり",
+"m": "Trao đổi, Exchange",
+"ex": "サーバとクライアント間でデータのやり取りが行われます。",
+"exVi": "Việc trao đổi dữ liệu được thực hiện giữa máy chủ và máy khách.",
+"star": "〇"
+},
+{
+"sec": "7",
+"w": "サブネットワーク",
+"r": "サブネットワーク",
+"m": "Mạng con, Subnetwork",
+"ex": "サブネットワークは、大きなネットワークを複数の小さなネットワークに分割したものです。",
+"exVi": "Mạng con là phần nhỏ hơn được chia ra từ một mạng lớn.",
+"star": ""
+},
+{
+"sec": "7",
+"w": "細分化",
+"r": "さいぶんか",
+"m": "Chia nhỏ, Subdivision",
+"ex": "ネットワークは管理しやすくするために細分化されます。",
+"exVi": "Mạng được chia nhỏ để dễ quản lý hơn.",
+"star": ""
+},
+{
+"sec": "7",
+"w": "境界",
+"r": "きょうかい",
+"m": "Ranh giới, Boundary",
+"ex": "ネットワーク部とホスト部の境界はサブネットマスクで決まります。",
+"exVi": "Ranh giới giữa phần mạng và phần host được xác định bởi subnet mask.",
+"star": ""
+},
+{
+"sec": "7",
+"w": "数値",
+"r": "すうち",
+"m": "Giá trị số, Numeric value",
+"ex": "IPアドレスは数値の組み合わせで構成されています。",
+"exVi": "Địa chỉ IP được tạo từ các giá trị số.",
+"star": "〇"
+},
+{
+"sec": "7",
+"w": "固定",
+"r": "こてい",
+"m": "Cố định, Fixed",
+"ex": "固定IPアドレスは常に同じアドレスを使います。",
+"exVi": "Địa chỉ IP cố định luôn giữ nguyên không thay đổi.",
+"star": "〇"
+},
+{
+"sec": "7",
+"w": "変更",
+"r": "へんこう",
+"m": "Thay đổi, Change",
+"ex": "IPアドレスは設定で手動変更も可能です。",
+"exVi": "Địa chỉ IP có thể được thay đổi bằng cách thiết lập thủ công.",
+"star": "〇"
+},
+{
+"sec": "7",
+"w": "スラッシュ",
+"r": "スラッシュ",
+"m": "Dấu gạch chéo, Slash",
+"ex": "IPアドレスとサブネットを「/24」のようにスラッシュで表記します。",
+"exVi": "Địa chỉ IP và subnet thường được viết với dấu slash như “/24”.",
+"star": "〇"
+},
+{
+"sec": "7",
+"w": "短縮",
+"r": "たんしゅく",
+"m": "Rút gọn, Shortening",
+"ex": "サブネット表記はスラッシュで短縮して書けます。",
+"exVi": "Cách viết subnet bằng dấu slash là dạng viết rút gọn.",
+"star": ""
+},
+{
+"sec": "7",
+"w": "ネットワークアドレス",
+"r": "ネットワークアドレス",
+"m": "Địa chỉ mạng, Network address",
+"ex": "ネットワークアドレスは、ネットワークの識別やルーティングに使われます。",
+"exVi": "Địa chỉ mạng được sử dụng để định danh mạng và thực hiện định tuyến.",
+"star": "◎"
+},
+{
+"sec": "7",
+"w": "ブロードキャストアドレス",
+"r": "ブロードキャストアドレス",
+"m": "Địa chỉ quảng bá, Broadcast address",
+"ex": "ブロードキャストアドレスを使うと、同じネットワーク内のすべての端末に一斉送信できます。",
+"exVi": "Sử dụng địa chỉ broadcast có thể gửi dữ liệu đồng thời đến tất cả thiết bị trong cùng mạng.",
+"star": "◎"
+},
+{
+"sec": "7",
+"w": "一斉",
+"r": "いっせい",
+"m": "Đồng loạt, Simultaneous",
+"ex": "サーバは一斉にメッセージを配信することがあります。",
+"exVi": "Máy chủ đôi khi gửi tin nhắn đến nhiều thiết bị cùng lúc.",
+"star": ""
+},
+{
+"sec": "7",
+"w": "一斉送信",
+"r": "いっせいそうしん",
+"m": "Gửi đồng loạt, Broadcast transmission",
+"ex": "一斉送信では、1回の操作で複数の相手にメッセージを送れます。",
+"exVi": "Gửi đồng loạt cho phép gửi tin đến nhiều đối tượng cùng lúc.",
+"star": ""
+},
+{
+"sec": "7",
+"w": "ホストアドレス",
+"r": "ホストアドレス",
+"m": "Địa chỉ host, Host address",
+"ex": "ホストアドレスは同一ネットワーク内の各端末を識別します。",
+"exVi": "Địa chỉ host nhận dạng từng thiết bị trong cùng mạng.",
+"star": "〇"
+},
+{
+"sec": "7",
+"w": "所属",
+"r": "しょぞく",
+"m": "Thuộc về, Belonging",
+"ex": "IPアドレスによって端末がどのネットワークに所属するかが決まります。",
+"exVi": "Địa chỉ IP xác định thiết bị thuộc về mạng nào.",
+"star": ""
+},
+{
+"sec": "7",
+"w": "上位ビット",
+"r": "じょういビット",
+"m": "Bit cao, High-order bit",
+"ex": "クラスはIPアドレスの上位ビットによって判別されます。",
+"exVi": "Lớp của địa chỉ IP được xác định bằng các bit cao nhất.",
+"star": "〇"
+},
+{
+"sec": "7",
+"w": "連続",
+"r": "れんぞく",
+"m": "Liên tiếp, Consecutive",
+"ex": "連続したアドレスを割り当てると、管理が簡単になります。",
+"exVi": "Gán địa chỉ liên tiếp giúp dễ dàng quản lý hơn.",
+"star": "〇"
+},
+{
+"sec": "7",
+"w": "区別",
+"r": "くべつ",
+"m": "Phân biệt, Distinction",
+"ex": "IPアドレスのネットワーク部とホスト部は構造で区別されます。",
+"exVi": "Phần mạng và phần host của địa chỉ IP được phân biệt bằng cấu trúc.",
+"star": "〇"
+},
+{
+"sec": "8",
+"w": "データ伝送速度",
+"r": "データでんそうそくど",
+"m": "Tốc độ truyền dữ liệu, Data transmission speed",
+"ex": "データ伝送速度は1秒間に送信できるデータ量を表します。",
+"exVi": "Tốc độ truyền dữ liệu biểu thị lượng dữ liệu có thể gửi trong một giây.",
+"star": "◎"
+},
+{
+"sec": "8",
+"w": "ビット／秒",
+"r": "ビットびょう",
+"m": "Bit trên giây, Bit per second",
+"ex": "ネットワークの速度は通常ビット／秒で表されます。",
+"exVi": "Tốc độ mạng thường được biểu thị bằng bit/giây.",
+"star": "◎"
+},
+{
+"sec": "8",
+"w": "bps",
+"r": "ビー・ピー・エス",
+"m": "bps, bps",
+"ex": "1bpsは1秒間に1ビットを送信する速度です。",
+"exVi": "1bps là tốc độ truyền 1 bit mỗi giây.",
+"star": "〇"
+},
+{
+"sec": "8",
+"w": "1Mbps",
+"r": "イチメガビーピーエス",
+"m": "1 Megabit trên giây, 1 Megabit per second",
+"ex": "1Mbpsは100万ビット／秒の速度です。",
+"exVi": "1Mbps là tốc độ 1 triệu bit mỗi giây.",
+"star": "〇"
+},
+{
+"sec": "8",
+"w": "データ伝送時間",
+"r": "データでんそうじかん",
+"m": "Thời gian truyền dữ liệu, Data transmission time",
+"ex": "データ伝送時間はファイルの大きさと速度から計算されます。",
+"exVi": "Thời gian truyền dữ liệu được tính từ kích thước tệp và tốc độ mạng.",
+"star": "◎"
+},
+{
+"sec": "8",
+"w": "画像ファイル",
+"r": "がぞうファイル",
+"m": "Tệp hình ảnh, Image file",
+"ex": "画像ファイルはサイズが大きいため、伝送に時間がかかります。",
+"exVi": "Tệp hình ảnh có kích thước lớn nên mất thời gian để truyền.",
+"star": "〇"
+},
+{
+"sec": "8",
+"w": "換算",
+"r": "かんさん",
+"m": "Chuyển đổi, Conversion",
+"ex": "速度や容量は単位を換算して比較されます。",
+"exVi": "Tốc độ và dung lượng được chuyển đổi đơn vị để so sánh.",
+"star": ""
+},
+{
+"sec": "8",
+"w": "エラー",
+"r": "エラー",
+"m": "Lỗi, Error",
+"ex": "通信中にエラーが発生するとデータが正しく送信されません。",
+"exVi": "Nếu xảy ra lỗi trong quá trình truyền, dữ liệu sẽ không được gửi chính xác.",
+"star": "〇"
+},
+{
+"sec": "8",
+"w": "エラーチェック",
+"r": "エラーチェック",
+"m": "Kiểm tra lỗi, Error check",
+"ex": "受信側はエラーチェックでデータの正確性を確認します。",
+"exVi": "Phía nhận xác minh độ chính xác của dữ liệu bằng cách kiểm tra lỗi.",
+"star": ""
+},
+{
+"sec": "8",
+"w": "制御情報",
+"r": "せいぎょじょうほう",
+"m": "Thông tin điều khiển, Control information",
+"ex": "通信にはデータの他に制御情報も含まれます。",
+"exVi": "Truyền thông bao gồm cả dữ liệu và thông tin điều khiển.",
+"star": ""
+},
+{
+"sec": "8",
+"w": "データ量",
+"r": "データりょう",
+"m": "Lượng dữ liệu, Data amount",
+"ex": "送信にかかる時間はデータ量によって変わります。",
+"exVi": "Thời gian gửi thay đổi tùy theo lượng dữ liệu.",
+"star": "〇"
+},
+{
+"sec": "8",
+"w": "応答",
+"r": "おうとう",
+"m": "Phản hồi, Response",
+"ex": "クライアントはサーバからの応答を待ちます。",
+"exVi": "Client sẽ chờ phản hồi từ server.",
+"star": "〇"
+},
+{
+"sec": "8",
+"w": "応答確認",
+"r": "おうとうかくにん",
+"m": "Xác nhận phản hồi, Response confirmation",
+"ex": "応答確認によって通信の成功が確認されます。",
+"exVi": "Việc xác nhận phản hồi giúp kiểm tra sự thành công của việc truyền.",
+"star": ""
+},
+{
+"sec": "8",
+"w": "容量",
+"r": "ようりょう",
+"m": "Dung lượng, Capacity",
+"ex": "回線の容量によって同時に送信できるデータ量が決まります。",
+"exVi": "Dung lượng đường truyền quyết định lượng dữ liệu có thể gửi cùng lúc.",
+"star": "〇"
+},
+{
+"sec": "8",
+"w": "回線容量",
+"r": "かいせんようりょう",
+"m": "Dung lượng đường truyền, Line capacity",
+"ex": "回線容量が大きいほど多くのデータを送信できます。",
+"exVi": "Dung lượng đường truyền càng lớn thì càng có thể gửi nhiều dữ liệu.",
+"star": "〇"
+},
+{
+"sec": "8",
+"w": "回線利用率",
+"r": "かいせんりようりつ",
+"m": "Tỷ lệ sử dụng đường truyền, Line utilization rate",
+"ex": "回線利用率が高いと混雑が発生しやすくなります。",
+"exVi": "Tỷ lệ sử dụng đường truyền cao dễ gây tắc nghẽn.",
+"star": "◎"
+},
+{
+"sec": "8",
+"w": "考慮",
+"r": "こうりょ",
+"m": "Xem xét, Consideration",
+"ex": "ネットワーク設計では伝送時間や容量を考慮します。",
+"exVi": "Trong thiết kế mạng cần xem xét thời gian truyền và dung lượng.",
+"star": ""
+},
+{
+"sec": "8",
+"w": "データ伝送量",
+"r": "データでんそうりょう",
+"m": "Khối lượng dữ liệu truyền, Data transmission volume",
+"ex": "一定時間に送信されるデータ伝送量を計測します。",
+"exVi": "Khối lượng dữ liệu truyền được đo trong một khoảng thời gian nhất định.",
+"star": ""
+},
+{
+"sec": "8",
+"w": "回線速度",
+"r": "かいせんそくど",
+"m": "Tốc độ đường truyền, Line speed",
+"ex": "回線速度が遅いとファイルの転送に時間がかかります。",
+"exVi": "Tốc độ đường truyền thấp sẽ làm mất thời gian khi truyền tệp.",
+"star": ""
+},
+{
+"sec": "9",
+"w": "電磁波",
+"r": "でんじは",
+"m": "Sóng điện từ, Electromagnetic wave",
+"ex": "電磁波はケーブルの外に漏れると、他の機器に影響を与えることがあります。",
+"exVi": "Nếu sóng điện từ rò rỉ khỏi cáp, nó có thể ảnh hưởng đến thiết bị khác.",
+"star": ""
+},
+{
+"sec": "9",
+"w": "影響",
+"r": "えいきょう",
+"m": "Ảnh hưởng, Influence",
+"ex": "外部からの電磁的な影響により、データ通信が不安定になることがあります。",
+"exVi": "Tác động điện từ bên ngoài có thể làm mất ổn định truyền dữ liệu.",
+"star": "〇"
+},
+{
+"sec": "9",
+"w": "値",
+"r": "あたい",
+"m": "Giá trị, Value",
+"ex": "ビットの値が変化すると、誤った情報が伝わる可能性があります。",
+"exVi": "Nếu giá trị bit thay đổi, có thể truyền sai thông tin.",
+"star": "〇"
+},
+{
+"sec": "9",
+"w": "ビット誤り",
+"r": "ビットあやまり",
+"m": "Lỗi bit, Bit error",
+"ex": "伝送中にビット誤りが発生すると、データの内容が変わってしまいます。",
+"exVi": "Nếu lỗi bit xảy ra trong quá trình truyền, nội dung dữ liệu sẽ bị thay đổi.",
+"star": "◎"
+},
+{
+"sec": "9",
+"w": "訂正",
+"r": "ていせい",
+"m": "Sửa, Correction",
+"ex": "受信側は誤ったデータを検出して訂正することができます。",
+"exVi": "Bên nhận có thể phát hiện và sửa dữ liệu bị lỗi.",
+"star": "〇"
+},
+{
+"sec": "9",
+"w": "パリティ",
+"r": "パリティ",
+"m": "Parity, Parity",
+"ex": "パリティビットは、通信中の誤りを検出するために使われます。",
+"exVi": "Bit parity được sử dụng để phát hiện lỗi trong quá trình truyền.",
+"star": "◎"
+},
+{
+"sec": "9",
+"w": "パリティチェック",
+"r": "パリティチェック",
+"m": "Kiểm tra parity, Parity check",
+"ex": "パリティチェックで、1ビットの誤りを簡単に見つけることができます。",
+"exVi": "Có thể dễ dàng phát hiện lỗi 1 bit bằng kiểm tra parity.",
+"star": "◎"
+},
+{
+"sec": "9",
+"w": "ハミング符号方式",
+"r": "ハミングふごうほうしき",
+"m": "Phương pháp mã Hamming, Hamming code method",
+"ex": "ハミング符号方式は、誤りの検出と訂正の両方が可能な方法です。",
+"exVi": "Phương pháp mã Hamming có thể vừa phát hiện vừa sửa lỗi.",
+"star": "◎"
+},
+{
+"sec": "9",
+"w": "CRC",
+"r": "シーアールシー",
+"m": "Kiểm tra dư thừa vòng, Cyclic Redundancy Check",
+"ex": "CRCは、通信エラーの検出に広く使われている技術です。",
+"exVi": "CRC là kỹ thuật phổ biến để phát hiện lỗi truyền thông.",
+"star": "◎"
+},
+{
+"sec": "9",
+"w": "奇数",
+"r": "きすう",
+"m": "Số lẻ, Odd number",
+"ex": "1のビット数が奇数なら、奇数パリティではパリティビットを0にします。",
+"exVi": "Nếu số bit 1 là lẻ, parity lẻ sẽ thêm bit parity là 0.",
+"star": "〇"
+},
+{
+"sec": "9",
+"w": "奇数パリティ",
+"r": "きすうパリティ",
+"m": "Parity lẻ, Odd parity",
+"ex": "送信側は、ビット列中の1の数が奇数になるようにパリティビットを付けて送信します。",
+"exVi": "Bên gửi thêm bit parity sao cho số bit 1 trong chuỗi là số lẻ rồi gửi đi.",
+"star": "◎"
+},
+{
+"sec": "9",
+"w": "偶数",
+"r": "ぐうすう",
+"m": "Số chẵn, Even number",
+"ex": "1のビット数が偶数なら、偶数パリティではパリティビットを0にします。",
+"exVi": "Nếu số bit 1 là chẵn, parity chẵn sẽ thêm bit parity là 0.",
+"star": "〇"
+},
+{
+"sec": "9",
+"w": "偶数パリティ",
+"r": "ぐうすうパリティ",
+"m": "Parity chẵn, Even parity",
+"ex": "送信側は、ビット列中の1の数が偶数になるようにパリティビットを付けて送信します。",
+"exVi": "Bên gửi thêm bit parity sao cho số bit 1 trong chuỗi là số chẵn rồi gửi đi.",
+"star": "◎"
+},
+{
+"sec": "9",
+"w": "ビット列",
+"r": "ビットれつ",
+"m": "Dãy bit, Bit sequence",
+"ex": "ビット列は、通信や符号化の基本単位として使われます。",
+"exVi": "Chuỗi bit được dùng làm đơn vị cơ bản trong truyền và mã hóa.",
+"star": ""
+},
+{
+"sec": "9",
+"w": "パリティビット",
+"r": "パリティビット",
+"m": "Bit parity, Parity bit",
+"ex": "パリティビットは、誤り検出のためにビット列の末尾に付加されます。",
+"exVi": "Bit parity được thêm vào cuối chuỗi bit để phát hiện lỗi.",
+"star": ""
+},
+{
+"sec": "9",
+"w": "適用",
+"r": "てきよう",
+"m": "Áp dụng, Application",
+"ex": "誤り検出技術は、通信だけでなく記憶装置にも適用されます。",
+"exVi": "Công nghệ phát hiện lỗi được áp dụng không chỉ trong truyền thông mà còn trong thiết bị lưu trữ.",
+"star": ""
+},
+{
+"sec": "9",
+"w": "垂直パリティ",
+"r": "すいちょくパリティ",
+"m": "Parity dọc, Vertical parity",
+"ex": "垂直パリティは、複数行のデータに対して列ごとにパリティビットを付加します。",
+"exVi": "Parity dọc thêm bit parity theo cột cho nhiều dòng dữ liệu.",
+"star": "◎"
+},
+{
+"sec": "9",
+"w": "水平パリティ",
+"r": "すいへいパリティ",
+"m": "Parity ngang, Horizontal parity",
+"ex": "水平パリティは、各行のビット列の誤りを検出するために使われます。",
+"exVi": "Parity ngang được dùng để phát hiện lỗi trong từng dòng bit.",
+"star": "◎"
+},
+{
+"sec": "9",
+"w": "水平垂直パリティ",
+"r": "すいへいすいちょくパリティ",
+"m": "Parity ngang dọc, Horizontal-vertical parity",
+"ex": "水平垂直パリティは、複数の誤り位置を特定するのに有効です。",
+"exVi": "Parity ngang dọc có hiệu quả trong việc xác định vị trí lỗi.",
+"star": "◎"
+},
+{
+"sec": "9",
+"w": "ブロック",
+"r": "ブロック",
+"m": "Khối, Block",
+"ex": "データを一定の大きさのブロックに分けて誤り制御を行います。",
+"exVi": "Dữ liệu được chia thành các khối để kiểm soát lỗi.",
+"star": "〇"
+},
+{
+"sec": "9",
+"w": "位置",
+"r": "いち",
+"m": "Vị trí, Position",
+"ex": "誤りのあるビットの位置を特定することが訂正の第一歩です。",
+"exVi": "Xác định vị trí bit bị lỗi là bước đầu tiên để sửa lỗi.",
+"star": "〇"
+},
+{
+"sec": "9",
+"w": "誤り位置",
+"r": "あやまりいち",
+"m": "Vị trí lỗi, Error position",
+"ex": "誤り位置を正確に把握すれば、正しい値に訂正できます。",
+"exVi": "Nếu xác định đúng vị trí lỗi, có thể sửa thành giá trị đúng.",
+"star": ""
+},
+{
+"sec": "9",
+"w": "特定",
+"r": "とくてい",
+"m": "Xác định, Identify",
+"ex": "ハミング符号方式では、誤りのあるビットを特定できます。",
+"exVi": "Phương pháp mã Hamming có thể xác định bit bị lỗi.",
+"star": "〇"
+},
+{
+"sec": "9",
+"w": "チェックコード",
+"r": "チェックコード",
+"m": "Mã kiểm tra, Check code",
+"ex": "チェックコードは、データの誤りを検出するために付加されます。",
+"exVi": "Mã kiểm tra được thêm để phát hiện lỗi trong dữ liệu.",
+"star": ""
+},
+{
+"sec": "9",
+"w": "メモリ",
+"r": "メモリ",
+"m": "Bộ nhớ, Memory",
+"ex": "ECC付きのメモリは、自動的に誤りを検出・訂正します。",
+"exVi": "Bộ nhớ có ECC tự động phát hiện và sửa lỗi.",
+"star": "〇"
+},
+{
+"sec": "9",
+"w": "誤り制御",
+"r": "あやまりせいぎょ",
+"m": "Kiểm soát lỗi, Error control",
+"ex": "誤り制御は、通信中に発生した誤りを検出・訂正する仕組みです。",
+"exVi": "Kiểm soát lỗi là cơ chế phát hiện và sửa lỗi trong quá trình truyền.",
+"star": ""
+},
+{
+"sec": "9",
+"w": "誤り検出",
+"r": "あやまりけんしゅつ",
+"m": "Phát hiện lỗi, Error detection",
+"ex": "CRCは誤り検出に優れた方式の一つです。",
+"exVi": "CRC là một trong những phương pháp phát hiện lỗi hiệu quả.",
+"star": ""
+},
+{
+"sec": "9",
+"w": "誤り訂正",
+"r": "あやまりていせい",
+"m": "Sửa lỗi, Error correction",
+"ex": "ハミング符号は誤りの訂正まで可能な技術です。",
+"exVi": "Mã Hamming là kỹ thuật có thể sửa lỗi.",
+"star": ""
+},
+{
+"sec": "9",
+"w": "生成多項式",
+"r": "せいせいたこうしき",
+"m": "Đa thức sinh, Generator polynomial",
+"ex": "CRCでは生成多項式を使ってチェックコードを作成します。",
+"exVi": "Trong CRC, đa thức sinh được dùng để tạo mã kiểm tra.",
+"star": ""
+},
+{
+"sec": "9",
+"w": "バースト誤り",
+"r": "バーストあやまり",
+"m": "Lỗi chùm, Burst error",
+"ex": "バースト誤りは、連続したビットがまとめて壊れる現象です。",
+"exVi": "Lỗi chùm là hiện tượng nhiều bit liên tiếp bị lỗi cùng lúc.",
+"star": ""
+},
+{
+"sec": "9",
+"w": "ランダム誤り",
+"r": "ランダムあやまり",
+"m": "Lỗi ngẫu nhiên, Random error",
+"ex": "ランダム誤りは、通信中に不規則に発生する単発の誤りです。",
+"exVi": "Lỗi ngẫu nhiên là lỗi đơn xảy ra một cách không đều trong truyền thông.",
+"star": ""
+},
+{
+"sec": "9",
+"w": "チェックディジット",
+"r": "チェックディジット",
+"m": "Số kiểm tra, Check digit",
+"ex": "システムは入力ミスを検出するためにチェックディジットを使います。",
+"exVi": "Hệ thống dùng số kiểm tra để phát hiện lỗi nhập liệu.",
+"star": "◎"
+},
+{
+"sec": "9",
+"w": "商品コード",
+"r": "しょうひんコード",
+"m": "Mã sản phẩm, Product code",
+"ex": "商品コードは商品を識別するための番号です。",
+"exVi": "Mã sản phẩm là số dùng để nhận diện sản phẩm.",
+"star": ""
+},
+{
+"sec": "9",
+"w": "バーコード",
+"r": "バーコード",
+"m": "Mã vạch, Barcode",
+"ex": "バーコードは数字や記号を機械で読み取るためのコードです。",
+"exVi": "Mã vạch là mã dùng để máy đọc các số và ký hiệu.",
+"star": ""
+},
+{
+"sec": "9",
+"w": "コード",
+"r": "コード",
+"m": "Mã, Code",
+"ex": "このコードは誤り検出のために特別に設計されています。",
+"exVi": "Mã này được thiết kế đặc biệt để phát hiện lỗi.",
+"star": "〇"
+},
+{
+"sec": "9",
+"w": "入力値",
+"r": "にゅうりょくち",
+"m": "Giá trị đầu vào, Input value",
+"ex": "入力値に誤りがあると、正しい出力が得られません。",
+"exVi": "Nếu giá trị đầu vào sai, sẽ không thu được kết quả đúng.",
+"star": "〇"
+},
+{
+"sec": "9",
+"w": "付加",
+"r": "ふか",
+"m": "Thêm vào, Addition",
+"ex": "データに誤り検出用のビットを付加します。",
+"exVi": "Thêm bit để phát hiện lỗi vào dữ liệu.",
+"star": ""
+},
+{
+"sec": "9",
+"w": "一致",
+"r": "いっち",
+"m": "Khớp, Match",
+"ex": "受信側でチェックコードと一致すれば、データは正しいと判断されます。",
+"exVi": "Nếu mã kiểm tra khớp tại bên nhận, dữ liệu được cho là đúng.",
+"star": "〇"
+}
+]

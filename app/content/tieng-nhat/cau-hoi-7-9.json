@@ -1,0 +1,321 @@
+[
+ {
+  "id": "q-jp-79-01",
+  "section": "7-9",
+  "source": "book",
+  "term": "平成25年春",
+  "page": 42,
+  "question": "{通信:つうしん}{回線:かいせん}の{伝送:でんそう}{誤:あやま}りに{対処:たいしょ}するパリティチェック{方式:ほうしき}（{垂直:すいちょく}パリティ）の{記述:きじゅつ}として、{適切:てきせつ}なものはどれか。",
+  "question_vi": "Phát biểu nào đúng về phương pháp kiểm tra parity dọc dùng để xử lý lỗi truyền trên đường truyền thông?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "1ビットの{誤:あやま}りを{検出:けんしゅつ}できる。"
+   },
+   {
+    "key": "イ",
+    "text": "1ビットの{誤:あやま}りを{訂正:ていせい}でき、2ビットの{誤:あやま}りを{検出:けんしゅつ}できる。"
+   },
+   {
+    "key": "ウ",
+    "text": "{奇数:きすう}パリティならば1ビットの{誤:あやま}りを{検出:けんしゅつ}できるが、{偶数:ぐうすう}パリティでは1ビットの{誤:あやま}りも{検出:けんしゅつ}できない。"
+   },
+   {
+    "key": "エ",
+    "text": "{奇数:きすう}パリティならば{奇数:きすう}{個:こ}のビット{誤:あやま}りを、{偶数:ぐうすう}パリティならば{偶数:ぐうすう}{個:こ}のビット{誤:あやま}りを{検出:けんしゅつ}できる。"
+   }
+  ],
+  "answer": "ア",
+  "explanation": "Parity dọc phát hiện lỗi một bit vì một bit bị lật làm đổi tính chẵn lẻ của tổng số bit 1, dù dùng parity chẵn hay lẻ."
+ },
+ {
+  "id": "q-jp-79-02",
+  "section": "7-9",
+  "source": "book",
+  "term": "平成29年秋",
+  "page": 42,
+  "question": "{送信:そうしん}{側:がわ}では、ビット{列:れつ}をある{生成:せいせい}{多項式:たこうしき}で{割:わ}った{余:あま}りをそのビット{列:れつ}に{付加:ふか}して{送信:そうしん}し、{受信:じゅしん}{側:がわ}では、{受信:じゅしん}したビット{列:れつ}が{同:おな}じ{生成:せいせい}{多項式:たこうしき}で{割:わ}り{切:き}れるか{否:いな}かで{誤:あやま}りの{発生:はっせい}を{判断:はんだん}する{誤:あやま}り{検査:けんさ}{方式:ほうしき}はどれか。",
+  "question_vi": "Bên gửi gắn phần dư khi chia chuỗi bit cho một đa thức sinh rồi gửi đi. Bên nhận kiểm tra chuỗi nhận được có chia hết cho cùng đa thức sinh hay không để xác định lỗi. Đây là phương pháp nào?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "CRC{方式:ほうしき}"
+   },
+   {
+    "key": "イ",
+    "text": "{垂直:すいちょく}パリティチェック{方式:ほうしき}"
+   },
+   {
+    "key": "ウ",
+    "text": "{水平:すいへい}パリティチェック{方式:ほうしき}"
+   },
+   {
+    "key": "エ",
+    "text": "ハミング{符号:ふごう}{方式:ほうしき}"
+   }
+  ],
+  "answer": "ア",
+  "explanation": "Phương pháp dùng phần dư của phép chia chuỗi bit cho đa thức sinh để kiểm tra lỗi là CRC."
+ },
+ {
+  "id": "q-jp-79-03",
+  "section": "7-9",
+  "source": "book",
+  "term": "平成24年春",
+  "page": 43,
+  "question": "チェックディジットを{利用:りよう}する{目的:もくてき}として、{適切:てきせつ}なものはどれか。",
+  "question_vi": "Mục đích nào phù hợp với việc sử dụng ký tự kiểm tra (check digit)?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "{数値:すうち}{項目:こうもく}へ{入力:にゅうりょく}したデータに、{英字:えいじ}や{記号:きごう}が{混入:こんにゅう}した{誤:あやま}りを{検出:けんしゅつ}する。"
+   },
+   {
+    "key": "イ",
+    "text": "{入力:にゅうりょく}したコードの{値:あたい}の{誤:あやま}りを{検出:けんしゅつ}する。"
+   },
+   {
+    "key": "ウ",
+    "text": "{入力:にゅうりょく}したコードの{桁数:けたすう}の{誤:あやま}りを{検出:けんしゅつ}する。"
+   },
+   {
+    "key": "エ",
+    "text": "{入力:にゅうりょく}したデータ{値:ち}が、{定:さだ}められた{範囲:はんい}{内:ない}に{収:おさ}まっていない{誤:あやま}りを{検出:けんしゅつ}する。"
+   }
+  ],
+  "answer": "イ",
+  "explanation": "Dùng công thức quy định để tính lại ký tự kiểm tra và đối chiếu với ký tự cuối đã nhập. Qua đó có thể phát hiện sai giá trị của mã nhập."
+ },
+ {
+  "id": "q-jp-79-04",
+  "section": "7-9",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "7ビットのデータ1011000の{末尾:まつび}に{偶数:ぐうすう}パリティビットを{付加:ふか}したビット{列:れつ}はどれか。",
+  "question_vi": "Chuỗi nào thu được khi thêm bit parity chẵn vào cuối dữ liệu 7 bit 1011000?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "11011000"
+   },
+   {
+    "key": "イ",
+    "text": "01011000"
+   },
+   {
+    "key": "ウ",
+    "text": "10110001"
+   },
+   {
+    "key": "エ",
+    "text": "10110000"
+   }
+  ],
+  "answer": "ウ",
+  "explanation": "Dữ liệu có ba bit 1. Thêm 1 ở cuối để tổng số bit 1 thành bốn, cho kết quả 10110001."
+ },
+ {
+  "id": "q-jp-79-05",
+  "section": "7-9",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "7ビットのデータ1100100に{奇数:きすう}パリティを{適用:てきよう}する。{付加:ふか}するパリティビットはどれか。",
+  "question_vi": "Áp dụng parity lẻ cho dữ liệu 7 bit 1100100. Cần thêm bit parity nào?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "3"
+   },
+   {
+    "key": "イ",
+    "text": "0"
+   },
+   {
+    "key": "ウ",
+    "text": "2"
+   },
+   {
+    "key": "エ",
+    "text": "1"
+   }
+  ],
+  "answer": "イ",
+  "explanation": "Chuỗi đã có ba bit 1. Thêm 0 để giữ tổng số bit 1 là số lẻ."
+ },
+ {
+  "id": "q-jp-79-06",
+  "section": "7-9",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "{偶数:ぐうすう}パリティを{利用:りよう}して8ビットのデータを{受信:じゅしん}した。パリティチェックで{誤:あやま}りと{判定:はんてい}されるビット{列:れつ}はどれか。",
+  "question_vi": "Bên nhận kiểm tra các chuỗi 8 bit bằng parity chẵn. Chuỗi nào bị báo lỗi?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "00110000"
+   },
+   {
+    "key": "イ",
+    "text": "00000000"
+   },
+   {
+    "key": "ウ",
+    "text": "11110000"
+   },
+   {
+    "key": "エ",
+    "text": "11100000"
+   }
+  ],
+  "answer": "エ",
+  "explanation": "11100000 có ba bit 1, vi phạm parity chẵn. Các chuỗi còn lại có lần lượt 0, 2 và 4 bit 1."
+ },
+ {
+  "id": "q-jp-79-07",
+  "section": "7-9",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "{水平:すいへい}パリティにおいて、{一:ひと}つのパリティビットを{計算:けいさん}する{対象:たいしょう}はどれか。",
+  "question_vi": "Trong parity ngang, một bit parity được tính trên nhóm bit nào?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "{一:ひと}つの{文字:もじ}に{含:ふく}まれるすべてのビット"
+   },
+   {
+    "key": "イ",
+    "text": "{各:かく}{文字:もじ}の{同:おな}じ{位置:いち}にあるビット"
+   },
+   {
+    "key": "ウ",
+    "text": "ブロックの{先頭:せんとう}の{文字:もじ}のビットだけ"
+   },
+   {
+    "key": "エ",
+    "text": "{各:かく}{文字:もじ}の{異:こと}なる{位置:いち}から{一:ひと}つずつ{取:と}ったビット"
+   }
+  ],
+  "answer": "イ",
+  "explanation": "Parity ngang nhóm các bit ở cùng vị trí từ mọi ký tự trong khối. Parity dọc tính bit kiểm tra theo từng ký tự."
+ },
+ {
+  "id": "q-jp-79-08",
+  "section": "7-9",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "{水平:すいへい}{垂直:すいちょく}パリティを{使:つか}い、{検査:けんさ}の{結果:けっか}、データの2{行:ぎょう}{目:め}と3{列:れつ}{目:め}だけがパリティ{不一致:ふいっち}だった。データ{部:ぶ}の1ビットだけに{誤:あやま}りがあるとき、その{位置:いち}はどこか。",
+  "question_vi": "Kiểm tra parity hai chiều cho thấy chỉ hàng 2 và cột 3 sai parity. Nếu đúng một bit trong phần dữ liệu bị lỗi, nó ở đâu?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "3{行:ぎょう}{目:め}の2{列:れつ}{目:め}"
+   },
+   {
+    "key": "イ",
+    "text": "1{行:ぎょう}{目:め}の3{列:れつ}{目:め}"
+   },
+   {
+    "key": "ウ",
+    "text": "2{行:ぎょう}{目:め}の3{列:れつ}{目:め}"
+   },
+   {
+    "key": "エ",
+    "text": "2{行:ぎょう}{目:め}の2{列:れつ}{目:め}"
+   }
+  ],
+  "answer": "ウ",
+  "explanation": "Một lỗi bit làm sai parity của đúng hàng và cột chứa nó. Giao điểm là hàng 2, cột 3."
+ },
+ {
+  "id": "q-jp-79-09",
+  "section": "7-9",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "1ビットの{誤:あやま}り{訂正:ていせい}と2ビットの{誤:あやま}り{検出:けんしゅつ}を{行:おこな}うメモリの{誤:あやま}り{制御:せいぎょ}に、{本文:ほんぶん}で{挙:あ}げられている{方式:ほうしき}はどれか。",
+  "question_vi": "Bài học nêu phương pháp nào dùng trong bộ nhớ để sửa lỗi một bit và phát hiện lỗi hai bit?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "{垂直:すいちょく}パリティ"
+   },
+   {
+    "key": "イ",
+    "text": "ハミング{符号:ふごう}{方式:ほうしき}"
+   },
+   {
+    "key": "ウ",
+    "text": "CRC"
+   },
+   {
+    "key": "エ",
+    "text": "チェックディジット"
+   }
+  ],
+  "answer": "イ",
+  "explanation": "Bài học nêu mã Hamming dùng trong kiểm soát lỗi bộ nhớ. Biến thể mở rộng hỗ trợ sửa lỗi một bit và phát hiện lỗi hai bit."
+ },
+ {
+  "id": "q-jp-79-10",
+  "section": "7-9",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "CRCでチェックコードとしてデータに{付加:ふか}するものはどれか。",
+  "question_vi": "Trong CRC, giá trị nào được gắn vào dữ liệu làm mã kiểm tra?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "{生成:せいせい}{多項式:たこうしき}で{割:わ}った{余:あま}り"
+   },
+   {
+    "key": "イ",
+    "text": "データの{最後:さいご}の1ビット"
+   },
+   {
+    "key": "ウ",
+    "text": "{生成:せいせい}{多項式:たこうしき}で{割:わ}った{商:しょう}"
+   },
+   {
+    "key": "エ",
+    "text": "データの1の{個数:こすう}"
+   }
+  ],
+  "answer": "ア",
+  "explanation": "CRC dùng phần dư của phép chia dữ liệu cho đa thức sinh làm mã kiểm tra."
+ },
+ {
+  "id": "q-jp-79-11",
+  "section": "7-9",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "チェックディジット{付:つ}きの{商品:しょうひん}コードの{入力:にゅうりょく}を{確認:かくにん}する{方法:ほうほう}として、{適切:てきせつ}なものはどれか。",
+  "question_vi": "Cách nào phù hợp để kiểm tra mã sản phẩm có kèm ký tự kiểm tra khi nhập?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "コードの{桁数:けたすう}だけを{確認:かくにん}する。"
+   },
+   {
+    "key": "イ",
+    "text": "コードを{逆順:ぎゃくじゅん}に{並:なら}べてチェックディジットと{比:くら}べる。"
+   },
+   {
+    "key": "ウ",
+    "text": "チェックディジットが{必:かなら}ず0であることを{確認:かくにん}する。"
+   },
+   {
+    "key": "エ",
+    "text": "{規定:きてい}の{計算式:けいさんしき}で{求:もと}めた{値:あたい}と、{入力:にゅうりょく}されたチェックディジットを{比:くら}べる。"
+   }
+  ],
+  "answer": "エ",
+  "explanation": "Tính lại ký tự kiểm tra theo công thức quy định rồi so với ký tự đã nhập. Nếu hai giá trị khác nhau thì mã đã nhập có lỗi."
+ }
+]

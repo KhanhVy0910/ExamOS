@@ -10,6 +10,20 @@ import { cn } from '@/lib/util'
 import { figure } from '@/lib/figures'
 
 let seq = 0
+/** "{漢字:かんじ}" → chữ có furigana, chỉ hiện khi rê chuột hoặc chạm vào (xem index.css). */
+const RUBY = /\{([^{}:]+):([ぁ-ゖァ-ヺー・]+)\}/
+type Node = { type: string; value?: string; children?: Node[]; data?: unknown }
+const furigana = () => function walk(n: Node) {
+  n.children = n.children?.flatMap(c => {
+    if (c.type !== 'text') { walk(c); return c }
+    const p = c.value!.split(new RegExp(RUBY, 'g')), out: Node[] = []
+    for (let i = 0; i < p.length; i += 3) {
+      if (p[i]) out.push({ type: 'text', value: p[i] })
+      if (p[i + 1]) out.push({ type: 'ruby', data: { hName: 'ruby', hProperties: { tabIndex: -1 }, hChildren: [{ type: 'text', value: p[i + 1] }, { type: 'element', tagName: 'rt', properties: {}, children: [{ type: 'text', value: p[i + 2] }] }] } })
+    }
+    return out
+  })
+}
 /** Sơ đồ rộng hơn khung thì co lại, tối đa còn 60% để chữ vẫn đọc được, quá nữa mới cuộn ngang. */
 const fit = (s: string) => { const w = +(/viewBox="\S+ \S+ (\S+)/.exec(s)?.[1] || 0); return w ? s.replace('<svg ', `<svg data-fit style="width:${w}px;height:auto;max-width:max(100%,${Math.round(w * .6)}px)" `) : s }
 function Mermaid({ code }: { code: string }) {
@@ -29,11 +43,11 @@ const comps = {
   h2: ({ children }: { children?: ReactNode }) => <h2 id={slug(text(children))}>{children}</h2>,
   h3: ({ children }: { children?: ReactNode }) => <h3 id={slug(text(children))}>{children}</h3>,
   table: ({ children }: { children?: ReactNode }) => <div className="tbl"><table>{children}</table></div>,
-  img: ({ src, alt }: { src?: string; alt?: string }) => <Zoomable src={src || ''} caption={alt || ''} />,
+  img: ({ src, alt }: { src?: string; alt?: string }) => <Zoomable src={src || ''} caption={(alt || '').replace(new RegExp(RUBY, 'g'), '$1')} />,
   a: ({ href, children }: { href?: string; children?: ReactNode }) => /^(https?:)?\/\//.test(href || '') ? <a href={href} target="_blank" rel="noreferrer">{children}</a> : <span>{children}</span>,
   pre: ({ children }: { children?: ReactNode }) => { const p = (children as { props?: { className?: string; children?: ReactNode } })?.props; const lang = /language-(\w+)/.exec(p?.className || '')?.[1]; if (lang === 'mermaid') return <Mermaid code={text(p!.children)} />; const f = lang && figure(lang, text(p!.children)); return f ? <div className="fig" tabIndex={0} dangerouslySetInnerHTML={{ __html: lang === 'uc' || lang === 'dothi' ? fit(f) : f }} /> : <pre tabIndex={0}>{children}</pre> },
 }
-const R = [gfm, [math, { singleDollarTextMath: true }]] as never[], RB = [...R, breaks] as never[], H = [[katex, { strict: false, throwOnError: false }], [hl, { plainText: ['mermaid', 'text', 'song', 'mang', 'uc', 'dothi', 'svg'] }]] as never[]
+const R = [furigana, gfm, [math, { singleDollarTextMath: true }]] as never[], RB = [...R, breaks] as never[], H = [[katex, { strict: false, throwOnError: false }], [hl, { plainText: ['mermaid', 'text', 'song', 'mang', 'uc', 'dothi', 'svg'] }]] as never[]
 /** Nội dung là tệp của ExamOS trên máy, không phải dữ liệu người lạ nhập, nên khối svg được chèn thẳng.
  * Hiển thị Markdown + LaTeX + bảng + mã + sơ đồ. `br` giữ xuống dòng đơn (đề thi). */
 export const Md = memo(function Md({ children, br, inline, className }: { children: string; br?: boolean; inline?: boolean; className?: string }) {

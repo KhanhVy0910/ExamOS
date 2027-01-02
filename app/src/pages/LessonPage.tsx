@@ -16,7 +16,8 @@ export default function LessonPage() {
   const L = useMemo(() => [...data.lessons].sort((a, b) => +b.overview - +a.overview || a.order - b.order), [data]), i = L.findIndex(l => l.id === lid), l = L[i]
   if (!l) throw new Response('', { status: 404 })
   const p = useLiveQuery(() => db.lessons.get(lid), [lid]), [read, setRead] = useState(0), [cur, setCur] = useState('')
-  const md = useMemo(() => clean(l.md), [l]), toc = useMemo(() => [...md.replace(/```[\s\S]*?```/g, '').matchAll(/^## (.+)$/gm)].map(m => ({ t: m[1].replace(/[*`$]/g, ''), id: slug(m[1].replace(/[*`$]/g, '')) })), [md])
+  const md = useMemo(() => clean(l.md), [l]), toc = useMemo(() => [...md.replace(/```[\s\S]*?```/g, '').replace(/\{([^{}:]+):[^{}:]+\}/g, '$1').matchAll(/^## (.+)$/gm)].map(m => ({ t: m[1].replace(/[*`$]/g, ''), id: slug(m[1].replace(/[*`$]/g, '')) })), [md])
+  const bi = sid === 'jp', [vi, setVi] = useState(false)
   const bt = toc.find(t => t.t.startsWith('Bài tập'))
   useStudyTimer(sid, 'lesson')
   useEffect(() => {
@@ -42,8 +43,9 @@ export default function LessonPage() {
       <Link to={`/hoc/${sid}`} className="inline-flex items-center gap-1.5 text-sm text-soft hover:text-ink"><ArrowLeft className="size-4" />{subjects.find(s => s.id === sid)?.name}</Link>
       <h1 className="mt-2 mb-6 text-[1.8rem] leading-tight font-bold">{l.title}</h1>
       {bt && <a href={'#' + bt.id} className="-mt-3 mb-6 inline-flex items-center gap-1.5 text-sm font-medium text-main hover:underline"><ArrowRight className="size-4" />Đến phần bài tập: công thức, dạng bài và ví dụ</a>}
-      {!l.overview && l.keyPoints.length > 0 && <Card className="mb-7 p-5"><h2 className="mb-2 font-semibold">Trọng tâm cần nhớ</h2><ul className="grid gap-1.5">{l.keyPoints.map((k, n) => <li key={n} className="flex gap-2.5"><span aria-hidden className="mt-2.5 size-1.5 shrink-0 rounded-full bg-main" /><Md>{k}</Md></li>)}</ul></Card>}
-      <Md className="text-[1.04rem] leading-[1.75]">{md}</Md>
+      {bi && <div className="mb-6 flex flex-wrap items-center gap-3"><Button aria-pressed={vi} onClick={() => setVi(!vi)}>{vi ? 'Ẩn tiếng Việt' : 'Hiện tất cả tiếng Việt'}</Button><span className="text-sm text-soft">Rê chuột vào kanji để xem furigana, bấm “Xem bản dịch” để dịch từng đoạn.</span></div>}
+      {!bi && !l.overview && l.keyPoints.length > 0 && <Card className="mb-7 p-5"><h2 className="mb-2 font-semibold">Trọng tâm cần nhớ</h2><ul className="grid gap-1.5">{l.keyPoints.map((k, n) => <li key={n} className="flex gap-2.5"><span aria-hidden className="mt-2.5 size-1.5 shrink-0 rounded-full bg-main" /><Md>{k}</Md></li>)}</ul></Card>}
+      <div className={cn(bi && 'bi', vi && 'vi-all')} onClick={e => { if (bi) (e.target as HTMLElement).closest('blockquote')?.classList.toggle('open') }}><Md className={cn('text-[1.04rem] leading-[1.75]', bi && 'leading-[2.1]!')}>{md}</Md></div>
       <div className="mt-10 grid gap-5 border-t pt-6"><NoteBox refId={lid} kind="lesson" sid={sid} title={l.title} /><div className="flex flex-wrap items-center gap-2"><Button v={done ? 'soft' : 'main'} onClick={mark}><Check className="size-4" />{done ? 'Đã học xong' : 'Đánh dấu đã học'}</Button>{l.cid && <Link className={btn()} to={`/luyen?mon=${sid}&chuong=${l.cid}`}>Luyện câu của chương này</Link>}</div>
         <div className="flex justify-between gap-4 text-[.94rem]">{prev ? <Link to={`/hoc/${sid}/${prev.id}`} className="flex items-center gap-2 text-soft hover:text-ink"><ArrowLeft className="size-4 shrink-0" />{prev.title}</Link> : <span />}{next && <Link to={`/hoc/${sid}/${next.id}`} className="flex items-center gap-2 text-right font-medium text-main">{next.title}<ArrowRight className="size-4 shrink-0" /></Link>}</div></div>
     </article>

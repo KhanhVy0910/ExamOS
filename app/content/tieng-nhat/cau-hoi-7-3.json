@@ -1,0 +1,321 @@
+[
+ {
+  "id": "q-jp-73-01",
+  "section": "7-3",
+  "source": "book",
+  "term": "平成29年春",
+  "page": 11,
+  "question": "ルータがパケットの{経路決定:けいろけってい}に{用:もち}いる{情報:じょうほう}として、{最:もっと}も{適切:てきせつ}なものはどれか。",
+  "question_vi": "Thông tin nào phù hợp nhất với dữ liệu mà bộ định tuyến dùng để quyết định đường đi của gói tin?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "{宛先:あてさき}IPアドレス"
+   },
+   {
+    "key": "イ",
+    "text": "{宛先:あてさき}MACアドレス"
+   },
+   {
+    "key": "ウ",
+    "text": "{発信元:はっしんもと}IPアドレス"
+   },
+   {
+    "key": "エ",
+    "text": "{発信元:はっしんもと}MACアドレス"
+   }
+  ],
+  "answer": "ア",
+  "explanation": "Bộ định tuyến tham chiếu địa chỉ IP đích để quyết định đường đi."
+ },
+ {
+  "id": "q-jp-73-02",
+  "section": "7-3",
+  "source": "book",
+  "term": "平成31年春",
+  "page": 11,
+  "question": "OSI{基本参照:きほんさんしょう}モデルのトランスポート{層以上:そういじょう}が{異:こと}なるLANシステム{相互間:そうごかん}でプロトコル{変換:へんかん}を{行:おこな}う{機器:きき}はどれか。",
+  "question_vi": "Thiết bị nào chuyển đổi giao thức giữa các hệ thống LAN có giao thức khác nhau từ tầng giao vận trở lên của mô hình OSI?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "ゲートウェイ"
+   },
+   {
+    "key": "イ",
+    "text": "ブリッジ"
+   },
+   {
+    "key": "ウ",
+    "text": "リピータ"
+   },
+   {
+    "key": "エ",
+    "text": "ルータ"
+   }
+  ],
+  "answer": "ア",
+  "explanation": "Cổng chuyển đổi xử lý giao thức từ tầng giao vận trở lên. Bộ lặp, cầu nối và bộ định tuyến lần lượt hoạt động ở tầng vật lý, liên kết dữ liệu và mạng."
+ },
+ {
+  "id": "q-jp-73-03",
+  "section": "7-3",
+  "source": "book",
+  "term": "平成30年春",
+  "page": 11,
+  "question": "LANに{接続:せつぞく}されているプリンタのMACアドレスを、{同一:どういつ}LAN{上:じょう}のPCから{調:しら}べるときに{使用:しよう}するコマンドはどれか。ここで、PCはこのプリンタを{直前:ちょくぜん}に{使用:しよう}しており、プリンタのIPアドレスは{分:わ}かっているものとする。",
+  "question_vi": "Dùng lệnh nào trên PC trong cùng LAN để tra địa chỉ MAC của máy in? Giả sử PC vừa sử dụng máy in và đã biết địa chỉ IP của máy in.",
+  "options": [
+   {
+    "key": "ア",
+    "text": "arp"
+   },
+   {
+    "key": "イ",
+    "text": "ipconfig"
+   },
+   {
+    "key": "ウ",
+    "text": "netstat"
+   },
+   {
+    "key": "エ",
+    "text": "ping"
+   }
+  ],
+  "answer": "ア",
+  "explanation": "ARP tìm địa chỉ MAC từ địa chỉ IP. Lệnh arp trên PC xem bảng ánh xạ IP–MAC, nhờ đó có thể tra địa chỉ MAC của máy in vừa sử dụng."
+ },
+ {
+  "id": "q-jp-73-04",
+  "section": "7-3",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "OSI{基本参照:きほんさんしょう}モデルで、{弱:よわ}くなった{信号:しんごう}を{増幅:ぞうふく}するリピータはどの{層:そう}で{動作:どうさ}するか。",
+  "question_vi": "Trong OSI, bộ lặp khuếch đại tín hiệu đã suy yếu hoạt động ở tầng nào?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "{物理層:ぶつりそう}"
+   },
+   {
+    "key": "イ",
+    "text": "セション{層:そう}"
+   },
+   {
+    "key": "ウ",
+    "text": "データリンク{層:そう}"
+   },
+   {
+    "key": "エ",
+    "text": "ネットワーク{層:そう}"
+   }
+  ],
+  "answer": "ア",
+  "explanation": "Bộ lặp xử lý tín hiệu ở tầng vật lý, tầng 1 của OSI."
+ },
+ {
+  "id": "q-jp-73-05",
+  "section": "7-3",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "{同一:どういつ}LAN{内:ない}で{宛先:あてさき}MACアドレスに{対応:たいおう}するポートだけに{転送:てんそう}する{機器:きき}はどれか。",
+  "question_vi": "Thiết bị nào chỉ chuyển tiếp đến cổng ứng với địa chỉ MAC đích trong cùng LAN?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "ルータ"
+   },
+   {
+    "key": "イ",
+    "text": "リピータ"
+   },
+   {
+    "key": "ウ",
+    "text": "レイヤ2スイッチ"
+   },
+   {
+    "key": "エ",
+    "text": "ゲートウェイ"
+   }
+  ],
+  "answer": "ウ",
+  "explanation": "Bộ chuyển mạch tầng 2 dựa vào địa chỉ MAC đích để chọn cổng LAN chuyển tiếp."
+ },
+ {
+  "id": "q-jp-73-06",
+  "section": "7-3",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "MACアドレスの{先頭:せんとう}24ビットを{表:あらわ}す{識別子:しきべつし}はどれか。",
+  "question_vi": "Mã định danh nào nằm ở 24 bit đầu của địa chỉ MAC?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "{固有製造番号:こゆうせいぞうばんごう}"
+   },
+   {
+    "key": "イ",
+    "text": "ポート{番号:ばんごう}"
+   },
+   {
+    "key": "ウ",
+    "text": "OUI"
+   },
+   {
+    "key": "エ",
+    "text": "IPアドレス"
+   }
+  ],
+  "answer": "ウ",
+  "explanation": "24 bit đầu là OUI của nhà cung cấp. 24 bit sau là số sản xuất do nhà cung cấp gán."
+ },
+ {
+  "id": "q-jp-73-07",
+  "section": "7-3",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "MACアドレスだけが{分:わ}かっているとき、そこからIPアドレスを{取得:しゅとく}するプロトコルはどれか。",
+  "question_vi": "Khi chỉ biết địa chỉ MAC, giao thức nào lấy địa chỉ IP từ địa chỉ đó?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "RARP"
+   },
+   {
+    "key": "イ",
+    "text": "IP"
+   },
+   {
+    "key": "ウ",
+    "text": "TCP"
+   },
+   {
+    "key": "エ",
+    "text": "ARP"
+   }
+  ],
+  "answer": "ア",
+  "explanation": "RARP ánh xạ từ địa chỉ MAC sang địa chỉ IP."
+ },
+ {
+  "id": "q-jp-73-08",
+  "section": "7-3",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "{専用:せんよう}のハードウェアで{異:こと}なるネットワークへの{中継:ちゅうけい}を{処理:しょり}する{機器:きき}はどれか。",
+  "question_vi": "Thiết bị nào sử dụng phần cứng chuyên dụng để xử lý chuyển tiếp sang mạng khác?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "レイヤ3スイッチ"
+   },
+   {
+    "key": "イ",
+    "text": "リピータ"
+   },
+   {
+    "key": "ウ",
+    "text": "レイヤ2スイッチ"
+   },
+   {
+    "key": "エ",
+    "text": "ブリッジ"
+   }
+  ],
+  "answer": "ア",
+  "explanation": "Bộ chuyển mạch tầng 3 xử lý việc chuyển tiếp giữa các mạng bằng phần cứng chuyên dụng."
+ },
+ {
+  "id": "q-jp-73-09",
+  "section": "7-3",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "IPアドレスからMACアドレスを{取得:しゅとく}するプロトコルはどれか。",
+  "question_vi": "Giao thức nào lấy địa chỉ MAC từ địa chỉ IP?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "ARP"
+   },
+   {
+    "key": "イ",
+    "text": "RARP"
+   },
+   {
+    "key": "ウ",
+    "text": "IP"
+   },
+   {
+    "key": "エ",
+    "text": "TCP"
+   }
+  ],
+  "answer": "ア",
+  "explanation": "ARP ánh xạ từ IP sang MAC, còn RARP đi theo chiều ngược lại."
+ },
+ {
+  "id": "q-jp-73-10",
+  "section": "7-3",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "ブリッジが{動作:どうさ}するOSI{基本参照:きほんさんしょう}モデルの{階層:かいそう}はどれか。",
+  "question_vi": "Cầu nối hoạt động ở tầng nào của mô hình tham chiếu OSI?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "{第:だい}4{層:そう}"
+   },
+   {
+    "key": "イ",
+    "text": "{第:だい}3{層:そう}"
+   },
+   {
+    "key": "ウ",
+    "text": "{第:だい}2{層:そう}"
+   },
+   {
+    "key": "エ",
+    "text": "{第:だい}1{層:そう}"
+   }
+  ],
+  "answer": "ウ",
+  "explanation": "Cầu nối sử dụng địa chỉ MAC ở tầng 2, tầng liên kết dữ liệu."
+ },
+ {
+  "id": "q-jp-73-11",
+  "section": "7-3",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "MACアドレス{全体:ぜんたい}の{長:なが}さはどれか。",
+  "question_vi": "Độ dài toàn bộ địa chỉ MAC là bao nhiêu?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "64ビット"
+   },
+   {
+    "key": "イ",
+    "text": "24ビット"
+   },
+   {
+    "key": "ウ",
+    "text": "48ビット"
+   },
+   {
+    "key": "エ",
+    "text": "32ビット"
+   }
+  ],
+  "answer": "ウ",
+  "explanation": "Địa chỉ MAC gồm 24 bit OUI và 24 bit số sản xuất, tổng cộng 48 bit."
+ }
+]

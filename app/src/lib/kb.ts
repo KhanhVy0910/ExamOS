@@ -30,7 +30,7 @@ export const useForms = (sid: string) => use(load<FormData>('d-' + sid))
 export const useQuestionsOf = (sids: string[]) => use(loadQuestionsOf(sids))
 
 /** Màu nhận diện môn, dùng chung cho mọi biểu đồ và nhãn. */
-export const SUBJECT_COLOR: Record<string, string> = { ce: 'var(--s-ce)', cn: 'var(--s-cn)', is: 'var(--s-is)', os: 'var(--s-os)', ktpm: 'var(--s-ktpm)', ttud: 'var(--s-ttud)', tthcm: 'var(--s-tthcm)' }
+export const SUBJECT_COLOR: Record<string, string> = { ce: 'var(--s-ce)', cn: 'var(--s-cn)', is: 'var(--s-is)', os: 'var(--s-os)', ktpm: 'var(--s-ktpm)', ttud: 'var(--s-ttud)', tthcm: 'var(--s-tthcm)', jp: 'var(--s-jp)' }
 export const subjectColor = (sid?: string | null) => (sid && SUBJECT_COLOR[sid]) || 'var(--s-other)'
 export const chapterShort = (t: string) => t.replace(/^Chương\s+(\d+)\s*[:.]\s*/i, 'C$1 · ')
 export const EXAM_KIND: Record<string, string> = { cuoi_ky: 'Cuối kỳ', giua_ky: 'Giữa kỳ', past_exam: 'Đề cũ', thi_thu: 'Thi thử', photo_exam: 'Đề chụp ảnh', lms_quiz: 'Quiz LMS', question_bank: 'Ngân hàng câu', exercise_set: 'Bài tập', practice_set: 'Bộ luyện', problem_bank: 'Bài code', essay_bank: 'Tự luận' }

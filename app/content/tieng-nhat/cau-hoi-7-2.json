@@ -1,0 +1,292 @@
+[
+ {
+  "id": "q-jp-72-01",
+  "section": "7-2",
+  "source": "book",
+  "term": "平成25年春",
+  "page": 7,
+  "question": "OSI{基本参照:きほんさんしょう}モデルにおけるネットワーク{層:そう}の{説明:せつめい}として、{適切:てきせつ}なものはどれか。",
+  "question_vi": "Mô tả nào đúng về tầng mạng trong mô hình tham chiếu OSI?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "エンドシステム{間:かん}のデータ{伝送:でんそう}を{実現:じつげん}するために、ルーティングや{中継:ちゅうけい}などを{行:おこな}う。"
+   },
+   {
+    "key": "イ",
+    "text": "{各層:かくそう}のうち、{最:もっと}も{利用者:りようしゃ}に{近:ちか}い{部分:ぶぶん}であり、ファイル{転送:てんそう}や{電子:でんし}メールなどの{機能:きのう}が{実現:じつげん}されている。"
+   },
+   {
+    "key": "ウ",
+    "text": "{物理的:ぶつりてき}な{通信媒体:つうしんばいたい}の{特性:とくせい}の{差:さ}を{吸収:きゅうしゅう}し、{上位:じょうい}の{層:そう}に{透過的:とうかてき}な{伝送路:でんそうろ}を{提供:ていきょう}する。"
+   },
+   {
+    "key": "エ",
+    "text": "{隣接:りんせつ}ノード{間:かん}の{伝送制御手順:でんそうせいぎょてじゅん}（{誤:あやま}り{検出:けんしゅつ}、{再送制御:さいそうせいぎょ}など）を{提供:ていきょう}する。"
+   }
+  ],
+  "answer": "ア",
+  "explanation": "Tầng mạng thực hiện định tuyến và chuyển tiếp."
+ },
+ {
+  "id": "q-jp-72-02",
+  "section": "7-2",
+  "source": "book",
+  "term": "平成24年秋",
+  "page": 7,
+  "question": "OSI{基本参照:きほんさんしょう}モデルにおいて、エンドシステム{間:かん}のデータ{伝送:でんそう}の{中継:ちゅうけい}と{経路制御:けいろせいぎょ}の{機能:きのう}をもつ{層:そう}はどれか。",
+  "question_vi": "Trong mô hình tham chiếu OSI, tầng nào có chức năng chuyển tiếp và điều khiển đường đi khi truyền dữ liệu giữa các hệ thống đầu cuối?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "セション{層:そう}"
+   },
+   {
+    "key": "イ",
+    "text": "データリンク{層:そう}"
+   },
+   {
+    "key": "ウ",
+    "text": "トランスポート{層:そう}"
+   },
+   {
+    "key": "エ",
+    "text": "ネットワーク{層:そう}"
+   }
+  ],
+  "answer": "エ",
+  "explanation": "Tầng mạng quy định giao thức chọn đường và chuyển tiếp dữ liệu từ một hệ thống đầu cuối đến hệ thống đầu cuối khác."
+ },
+ {
+  "id": "q-jp-72-03",
+  "section": "7-2",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "OSI{基本参照:きほんさんしょう}モデルを{定:さだ}めた{機関:きかん}はどれか。",
+  "question_vi": "Tổ chức nào quy định mô hình tham chiếu OSI?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "KDDI"
+   },
+   {
+    "key": "イ",
+    "text": "NTT"
+   },
+   {
+    "key": "ウ",
+    "text": "ISO"
+   },
+   {
+    "key": "エ",
+    "text": "LAN"
+   }
+  ],
+  "answer": "ウ",
+  "explanation": "ISO là Tổ chức Tiêu chuẩn hóa Quốc tế."
+ },
+ {
+  "id": "q-jp-72-04",
+  "section": "7-2",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "コネクタの{形状:けいじょう}や{電気信号:でんきしんごう}に{関:かん}する{規定:きてい}はどの{層:そう}に{属:ぞく}するか。",
+  "question_vi": "Quy định về hình dạng đầu nối và tín hiệu điện thuộc tầng nào?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "{物理層:ぶつりそう}"
+   },
+   {
+    "key": "イ",
+    "text": "アプリケーション{層:そう}"
+   },
+   {
+    "key": "ウ",
+    "text": "セション{層:そう}"
+   },
+   {
+    "key": "エ",
+    "text": "ネットワーク{層:そう}"
+   }
+  ],
+  "answer": "ア",
+  "explanation": "Tầng vật lý quy định các đặc tính vật lý và điện của kết nối."
+ },
+ {
+  "id": "q-jp-72-05",
+  "section": "7-2",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "{隣接機器間:りんせつききかん}の{誤:あやま}り{制御:せいぎょ}を{扱:あつか}う{層:そう}はどれか。",
+  "question_vi": "Tầng nào xử lý kiểm soát lỗi giữa các thiết bị liền kề?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "セション{層:そう}"
+   },
+   {
+    "key": "イ",
+    "text": "プレゼンテーション{層:そう}"
+   },
+   {
+    "key": "ウ",
+    "text": "ネットワーク{層:そう}"
+   },
+   {
+    "key": "エ",
+    "text": "データリンク{層:そう}"
+   }
+  ],
+  "answer": "エ",
+  "explanation": "Tầng liên kết dữ liệu phụ trách điều khiển truyền dẫn giữa thiết bị liền kề."
+ },
+ {
+  "id": "q-jp-72-06",
+  "section": "7-2",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "データの{文字:もじ}コードを{扱:あつか}う{層:そう}はどれか。",
+  "question_vi": "Tầng nào xử lý mã ký tự của dữ liệu?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "プレゼンテーション{層:そう}"
+   },
+   {
+    "key": "イ",
+    "text": "トランスポート{層:そう}"
+   },
+   {
+    "key": "ウ",
+    "text": "{物理層:ぶつりそう}"
+   },
+   {
+    "key": "エ",
+    "text": "アプリケーション{層:そう}"
+   }
+  ],
+  "answer": "ア",
+  "explanation": "Mã ký tự là một dạng biểu diễn dữ liệu thuộc tầng trình diễn."
+ },
+ {
+  "id": "q-jp-72-07",
+  "section": "7-2",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "{通信:つうしん}の{開始:かいし}と{終了:しゅうりょう}の{手順:てじゅん}を{規定:きてい}する{層:そう}はどれか。",
+  "question_vi": "Tầng nào quy định thủ tục bắt đầu và kết thúc liên lạc?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "{物理層:ぶつりそう}"
+   },
+   {
+    "key": "イ",
+    "text": "データリンク{層:そう}"
+   },
+   {
+    "key": "ウ",
+    "text": "セション{層:そう}"
+   },
+   {
+    "key": "エ",
+    "text": "ネットワーク{層:そう}"
+   }
+  ],
+  "answer": "ウ",
+  "explanation": "Tầng phiên quy định các thủ tục mở và đóng phiên liên lạc."
+ },
+ {
+  "id": "q-jp-72-08",
+  "section": "7-2",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "OSI{基本参照:きほんさんしょう}モデルで、{第:だい}4{層:そう}の{役割:やくわり}はどれか。",
+  "question_vi": "Vai trò của tầng 4 trong mô hình OSI là gì?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "データが{相手:あいて}に{正:ただ}しく{届:とど}くよう{通信:つうしん}の{信頼性:しんらいせい}を{確保:かくほ}する。"
+   },
+   {
+    "key": "イ",
+    "text": "メールなどのサービスを{直接:ちょくせつ}{扱:あつか}う。"
+   },
+   {
+    "key": "ウ",
+    "text": "ケーブルの{電気的:でんきてき}{特性:とくせい}を{規定:きてい}する。"
+   },
+   {
+    "key": "エ",
+    "text": "{文字:もじ}コードなどの{表現形式:ひょうげんけいしき}を{扱:あつか}う。"
+   }
+  ],
+  "answer": "ア",
+  "explanation": "Tầng 4 là tầng giao vận, phụ trách độ tin cậy khi chuyển dữ liệu đến bên nhận."
+ },
+ {
+  "id": "q-jp-72-09",
+  "section": "7-2",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "Webの{閲覧:えつらん}などの{具体的:ぐたいてき}なサービスに{対応:たいおう}する{層:そう}はどれか。",
+  "question_vi": "Tầng nào hỗ trợ các dịch vụ cụ thể như duyệt web?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "{物理層:ぶつりそう}"
+   },
+   {
+    "key": "イ",
+    "text": "ネットワーク{層:そう}"
+   },
+   {
+    "key": "ウ",
+    "text": "アプリケーション{層:そう}"
+   },
+   {
+    "key": "エ",
+    "text": "トランスポート{層:そう}"
+   }
+  ],
+  "answer": "ウ",
+  "explanation": "Tầng ứng dụng quy định giao thức cho các dịch vụ như duyệt web và thư điện tử."
+ },
+ {
+  "id": "q-jp-72-10",
+  "section": "7-2",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "{通信:つうしん}プロトコルの{説明:せつめい}として{適切:てきせつ}なものはどれか。",
+  "question_vi": "Mô tả nào đúng về giao thức truyền thông?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "{接続:せつぞく}するコンピュータの{製品名:せいひんめい}である。"
+   },
+   {
+    "key": "イ",
+    "text": "ネットワークで{使用:しよう}するケーブルの{本数:ほんすう}である。"
+   },
+   {
+    "key": "ウ",
+    "text": "{通信:つうしん}サービスの{利用料金:りようりょうきん}である。"
+   },
+   {
+    "key": "エ",
+    "text": "{通信:つうしん}の{手順:てじゅん}や{使用:しよう}する{信号:しんごう}などの{約束事:やくそくごと}である。"
+   }
+  ],
+  "answer": "エ",
+  "explanation": "Giao thức là tập các quy tắc mà các bên thống nhất để liên lạc."
+ }
+]

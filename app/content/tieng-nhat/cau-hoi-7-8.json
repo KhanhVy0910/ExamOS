@@ -1,0 +1,263 @@
+[
+ {
+  "id": "q-jp-78-01",
+  "section": "7-8",
+  "source": "book",
+  "term": "平成30年秋",
+  "page": 37,
+  "question": "1.5Mビット／{秒:びょう}の{伝送路:でんそうろ}を{用:もち}いて12Mバイトのデータを{転送:てんそう}するのに{必要:ひつよう}な{伝送:でんそう}{時間:じかん}は{何:なん}{秒:びょう}か。ここで、{伝送路:でんそうろ}の{伝送:でんそう}{効率:こうりつ}を50％とする。",
+  "question_vi": "Cần bao nhiêu giây để truyền 12 MB qua đường truyền 1,5 Mbit/s với hiệu suất truyền 50%?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "16"
+   },
+   {
+    "key": "イ",
+    "text": "32"
+   },
+   {
+    "key": "ウ",
+    "text": "64"
+   },
+   {
+    "key": "エ",
+    "text": "128"
+   }
+  ],
+  "answer": "エ",
+  "explanation": "Thời gian truyền dữ liệu bằng lượng dữ liệu chia cho tích của tốc độ đường truyền và tỷ lệ sử dụng. Thay số được (12 × 1.000.000 × 8 bit) ÷ (1,5 × 1.000.000 bit/giây × 0,5) = 128 giây."
+ },
+ {
+  "id": "q-jp-78-02",
+  "section": "7-8",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "データ{伝送:でんそう}{速度:そくど}を{表:あらわ}す1Mbpsは、1{秒間:びょうかん}に{何:なん}ビットを{伝送:でんそう}できる{速:はや}さか。",
+  "question_vi": "Tốc độ 1 Mbps cho phép truyền bao nhiêu bit trong một giây?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "8,000,000"
+   },
+   {
+    "key": "イ",
+    "text": "1,000,000"
+   },
+   {
+    "key": "ウ",
+    "text": "1,000,000,000"
+   },
+   {
+    "key": "エ",
+    "text": "1,000"
+   }
+  ],
+  "answer": "イ",
+  "explanation": "M là tiền tố mega, bằng 1.000.000. Mbps đo số megabit mỗi giây."
+ },
+ {
+  "id": "q-jp-78-03",
+  "section": "7-8",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "3Mバイトのデータは、{何:なん}Mビットか。",
+  "question_vi": "3 MB bằng bao nhiêu Mbit?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "24"
+   },
+   {
+    "key": "イ",
+    "text": "32"
+   },
+   {
+    "key": "ウ",
+    "text": "8"
+   },
+   {
+    "key": "エ",
+    "text": "3"
+   }
+  ],
+  "answer": "ア",
+  "explanation": "Một byte bằng tám bit, nên 3 MB bằng 3 × 8 = 24 Mbit."
+ },
+ {
+  "id": "q-jp-78-04",
+  "section": "7-8",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "20Mビット／{秒:びょう}の{回線:かいせん}の{回線:かいせん}{利用:りよう}{率:りつ}が75％であるとき、データを{伝送:でんそう}できる{実質的:じっしつてき}な{速度:そくど}は{何:なん}Mビット／{秒:びょう}か。",
+  "question_vi": "Đường truyền 20 Mbit/s có tỷ lệ sử dụng 75%. Tốc độ truyền dữ liệu hữu hiệu là bao nhiêu Mbit/s?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "5"
+   },
+   {
+    "key": "イ",
+    "text": "12"
+   },
+   {
+    "key": "ウ",
+    "text": "20"
+   },
+   {
+    "key": "エ",
+    "text": "15"
+   }
+  ],
+  "answer": "エ",
+  "explanation": "Tốc độ hữu hiệu bằng 20 × 0,75 = 15 Mbit/s."
+ },
+ {
+  "id": "q-jp-78-05",
+  "section": "7-8",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "8Mビット／{秒:びょう}の{回線:かいせん}で4Mバイトのデータを{送:おく}る。{回線:かいせん}{利用:りよう}{率:りつ}が80％であるとき、{伝送:でんそう}{時間:じかん}は{何:なん}{秒:びょう}か。",
+  "question_vi": "Truyền 4 MB qua đường truyền 8 Mbit/s với tỷ lệ sử dụng 80% mất bao nhiêu giây?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "4"
+   },
+   {
+    "key": "イ",
+    "text": "6.4"
+   },
+   {
+    "key": "ウ",
+    "text": "0.5"
+   },
+   {
+    "key": "エ",
+    "text": "5"
+   }
+  ],
+  "answer": "エ",
+  "explanation": "Dữ liệu có 4 × 8 = 32 Mbit. Tốc độ hữu hiệu là 8 × 0,8 = 6,4 Mbit/s, nên thời gian là 32 ÷ 6,4 = 5 giây."
+ },
+ {
+  "id": "q-jp-78-06",
+  "section": "7-8",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "{回線:かいせん}{速度:そくど}が12Mビット／{秒:びょう}、{回線:かいせん}{利用:りよう}{率:りつ}が50％である。8{秒間:びょうかん}に{送:おく}れるデータ{量:りょう}は{何:なん}Mバイトか。",
+  "question_vi": "Đường truyền có tốc độ 12 Mbit/s và tỷ lệ sử dụng 50%. Trong 8 giây có thể gửi bao nhiêu MB?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "3"
+   },
+   {
+    "key": "イ",
+    "text": "12"
+   },
+   {
+    "key": "ウ",
+    "text": "6"
+   },
+   {
+    "key": "エ",
+    "text": "48"
+   }
+  ],
+  "answer": "ウ",
+  "explanation": "Tốc độ hữu hiệu là 6 Mbit/s. Trong 8 giây gửi được 48 Mbit, tương đương 6 MB."
+ },
+ {
+  "id": "q-jp-78-07",
+  "section": "7-8",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "{同:おな}じ{量:りょう}のデータを{同:おな}じ{回線:かいせん}{速度:そくど}で{送:おく}る。{回線:かいせん}{利用:りよう}{率:りつ}が80％から40％に{下:さ}がると、{伝送:でんそう}{時間:じかん}はもとの{何:なん}{倍:ばい}になるか。",
+  "question_vi": "Với lượng dữ liệu và tốc độ đường truyền giữ nguyên, tỷ lệ sử dụng giảm từ 80% xuống 40%. Thời gian truyền gấp mấy lần ban đầu?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "2{倍:ばい}"
+   },
+   {
+    "key": "イ",
+    "text": "0.5{倍:ばい}"
+   },
+   {
+    "key": "ウ",
+    "text": "0.8{倍:ばい}"
+   },
+   {
+    "key": "エ",
+    "text": "4{倍:ばい}"
+   }
+  ],
+  "answer": "ア",
+  "explanation": "Tốc độ hữu hiệu giảm còn một nửa. Với cùng lượng dữ liệu, thời gian truyền tăng gấp đôi."
+ },
+ {
+  "id": "q-jp-78-08",
+  "section": "7-8",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "{回線:かいせん}{容量:ようりょう}のすべてを{送:おく}りたいデータだけに{使:つか}えない{理由:りゆう}として、{適切:てきせつ}なものはどれか。",
+  "question_vi": "Vì sao dung lượng đường truyền không thể dành toàn bộ cho dữ liệu cần gửi?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "{回線:かいせん}{速度:そくど}をbpsで{表:あらわ}すから。"
+   },
+   {
+    "key": "イ",
+    "text": "データ{量:りょう}をMバイトで{表:あらわ}すから。"
+   },
+   {
+    "key": "ウ",
+    "text": "{制御:せいぎょ}{情報:じょうほう}や{応答:おうとう}{確認:かくにん}のデータも{伝送:でんそう}するから。"
+   },
+   {
+    "key": "エ",
+    "text": "1バイトが8ビットだから。"
+   }
+  ],
+  "answer": "ウ",
+  "explanation": "Thông tin điều khiển, chẳng hạn địa chỉ đích và dữ liệu xác nhận khi nhận, cũng chiếm dung lượng đường truyền."
+ },
+ {
+  "id": "q-jp-78-09",
+  "section": "7-8",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "9Mバイトのデータを、{回線:かいせん}{利用:りよう}{率:りつ}60％の{回線:かいせん}で12{秒:びょう}{以内:いない}に{伝送:でんそう}したい。{必要:ひつよう}な{最小:さいしょう}の{回線:かいせん}{速度:そくど}は{何:なん}Mビット／{秒:びょう}か。",
+  "question_vi": "Muốn truyền 9 MB trong tối đa 12 giây với tỷ lệ sử dụng đường truyền 60%. Tốc độ đường truyền tối thiểu là bao nhiêu Mbit/s?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "10"
+   },
+   {
+    "key": "イ",
+    "text": "4.5"
+   },
+   {
+    "key": "ウ",
+    "text": "6"
+   },
+   {
+    "key": "エ",
+    "text": "7.2"
+   }
+  ],
+  "answer": "ア",
+  "explanation": "9 MB bằng 72 Mbit. Tốc độ hữu hiệu tối thiểu là 72 ÷ 12 = 6 Mbit/s. Đường truyền phải có tốc độ ít nhất 6 ÷ 0,6 = 10 Mbit/s."
+ }
+]

@@ -17,17 +17,17 @@ import type { Question } from '@/lib/types'
 export default function Practice() {
   const [sp, setSp] = useSearchParams(), { subjects } = useCore(), sid = subjects.some(s => s.id === sp.get('mon')) ? sp.get('mon')! : (localStorage.getItem('examos-mon') || 'ce')
   useEffect(() => localStorage.setItem('examos-mon', sid), [sid])
-  const kieu = sp.get('kieu') === 'loc' || sp.get('chuong') ? 'loc' : 'dang'
+  const kieu = sid === 'jp' || sp.get('kieu') === 'loc' || sp.get('chuong') ? 'loc' : 'dang'
   const open = useLiveQuery(() => db.sessions.where('kind').equals('practice').filter(s => !s.finishedAt).reverse().sortBy('startedAt'), []) || []
   return <Page title="Luyện tập" sub="Chọn phần muốn luyện. Mỗi câu chấm ngay và có giải thích." actions={<Link className="text-sm font-medium text-main hover:underline" to="/on?tab=sai">Câu từng sai</Link>}>
     {open.length > 0 && <Card className="mb-6 divide-y">{open.slice(0, 3).map(s => { const n = Object.keys(s.scores).length; return <div key={s.id} className="flex flex-wrap items-center gap-3 px-5 py-3"><Dot color={subjectColor(s.sids[0])} /><span className="min-w-0 flex-1 truncate"><b className="font-medium">{s.title}</b> <span className="text-soft">đã làm {n}/{s.qids.length}, {dateVi(s.startedAt)}</span></span><Button size="sm" v="ghost" onClick={() => void db.sessions.update(s.id, { finishedAt: Date.now() })}>Kết thúc</Button><Link className="text-sm font-semibold text-main hover:underline" to={`/luyen/s/${s.id}`}>Làm tiếp</Link></div> })}</Card>}
     <div className="mb-5 flex flex-wrap gap-2">{subjects.map(s => <Chip key={s.id} on={s.id === sid} onClick={() => setSp(kieu === 'loc' ? { mon: s.id, kieu } : { mon: s.id })}><Dot color={subjectColor(s.id)} />{s.short}</Chip>)}</div>
-    <div className="mb-6"><Segmented label="Cách luyện" value={kieu} onChange={k => setSp(k === 'loc' ? { mon: sid, kieu: k } : { mon: sid })} items={[{ k: 'dang', t: 'Theo dạng hay thi' }, { k: 'loc', t: 'Tự lọc câu' }]} /></div>
+    <div className="mb-6" hidden={sid === 'jp'}><Segmented label="Cách luyện" value={kieu} onChange={k => setSp(k === 'loc' ? { mon: sid, kieu: k } : { mon: sid })} items={[{ k: 'dang', t: 'Theo dạng hay thi' }, { k: 'loc', t: 'Tự lọc câu' }]} /></div>
     {kieu === 'dang' ? <Forms key={sid} sid={sid} /> : <Bank key={sid + (sp.get('chuong') || '')} sid={sid} cid={sp.get('chuong')} />}
   </Page>
 }
 function Bank({ sid, cid }: { sid: string; cid: string | null }) {
-  const qs = useQuestions(sid), { chapters, subjects } = useCore(), C = chapters.filter(c => c.sid === sid), hist = useHistory([sid]), marks = useMarks(), nav = useNavigate()
+  const all = useQuestions(sid), qs = useMemo(() => all.filter(q => !q.examOnly), [all]), { chapters, subjects } = useCore(), C = chapters.filter(c => c.sid === sid), hist = useHistory([sid]), marks = useMarks(), nav = useNavigate()
   const [f, setF] = useState<Filter>({ ...emptyFilter, cids: cid ? [cid] : [] }), [n, setN] = useState(20), [order, setOrder] = useState<'mix' | 'seq'>('mix'), [show, setShow] = useState(30), [view, setView] = useState<Question | null>(null), [busy, setBusy] = useState(false), [instant, setInstant] = useSetting('instant', true)
   const df = useDeferredValue(f), set = (p: Partial<Filter>) => { setF({ ...f, ...p }); setShow(30) }, tog = (k: 'cids' | 'types' | 'diffs', v: string) => set({ [k]: f[k].includes(v) ? f[k].filter(x => x !== v) : [...f[k], v], ...(k === 'cids' ? { topics: [] } : {}) })
   const list = useMemo(() => applyFilter(qs, df, hist || new Map(), marks || new Set()), [qs, df, hist, marks])

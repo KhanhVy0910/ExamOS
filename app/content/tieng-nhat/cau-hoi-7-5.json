@@ -1,0 +1,321 @@
+[
+ {
+  "id": "q-jp-75-01",
+  "section": "7-5",
+  "source": "book",
+  "term": "平成24年秋",
+  "page": 21,
+  "question": "Webページのスタイルを{定義:ていぎ}する{仕組:しく}みはどれか。",
+  "question_vi": "Cơ chế nào định nghĩa kiểu trình bày của trang Web?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "CMS"
+   },
+   {
+    "key": "イ",
+    "text": "CSS"
+   },
+   {
+    "key": "ウ",
+    "text": "PNG"
+   },
+   {
+    "key": "エ",
+    "text": "SVG"
+   }
+  ],
+  "answer": "イ",
+  "explanation": "CSS là ngôn ngữ định nghĩa kiểu trình bày của trang Web, chẳng hạn thiết kế và bố cục."
+ },
+ {
+  "id": "q-jp-75-02",
+  "section": "7-5",
+  "source": "book",
+  "term": "平成30年春",
+  "page": 21,
+  "question": "Webサーバにおいて、クライアントからの{要求:ようきゅう}に{応:おう}じてアプリケーションプログラムを{実行:じっこう}して、その{結果:けっか}をWebブラウザに{返:かえ}すなどのインタラクティブなページを{実現:じつげん}するために、Webサーバと{外部:がいぶ}プログラムを{連携:れんけい}させる{仕組:しく}みはどれか。",
+  "question_vi": "Cơ chế nào liên kết máy chủ Web với chương trình bên ngoài để tạo trang tương tác, chẳng hạn chạy chương trình ứng dụng theo yêu cầu của máy khách rồi trả kết quả về trình duyệt?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "CGI"
+   },
+   {
+    "key": "イ",
+    "text": "HTML"
+   },
+   {
+    "key": "ウ",
+    "text": "MIME"
+   },
+   {
+    "key": "エ",
+    "text": "URL"
+   }
+  ],
+  "answer": "ア",
+  "explanation": "CGI là cơ chế để máy chủ Web chạy chương trình bên ngoài, tạo trang Web và gửi trang cho người dùng."
+ },
+ {
+  "id": "q-jp-75-03",
+  "section": "7-5",
+  "source": "book",
+  "term": "平成24年春",
+  "page": 21,
+  "question": "Web{環境:かんきょう}での{動的処理:どうてきしょり}を{実現:じつげん}するプログラムであって、Webサーバ{上:じょう}だけで{動作:どうさ}するものはどれか。",
+  "question_vi": "Chương trình nào thực hiện xử lý động trong môi trường Web và chỉ chạy trên máy chủ Web?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "JavaScript"
+   },
+   {
+    "key": "イ",
+    "text": "Javaアプレット"
+   },
+   {
+    "key": "ウ",
+    "text": "Javaサーブレット"
+   },
+   {
+    "key": "エ",
+    "text": "VBScript"
+   }
+  ],
+  "answer": "ウ",
+  "explanation": "Java Servlet là ứng dụng Web chạy ở phía máy chủ."
+ },
+ {
+  "id": "q-jp-75-04",
+  "section": "7-5",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "Webページに{画像:がぞう}を{表示:ひょうじ}し、{別:べつ}のページへのリンクを{設定:せってい}したい。この{目的:もくてき}でタグを{記述:きじゅつ}する{言語:げんご}はどれか。",
+  "question_vi": "Muốn hiển thị ảnh trên trang Web và tạo liên kết đến một trang khác, cần viết thẻ bằng ngôn ngữ nào?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "Ajax"
+   },
+   {
+    "key": "イ",
+    "text": "CSS"
+   },
+   {
+    "key": "ウ",
+    "text": "HTML"
+   },
+   {
+    "key": "エ",
+    "text": "HTTPS"
+   }
+  ],
+  "answer": "ウ",
+  "explanation": "HTML cung cấp các thẻ để hiển thị ảnh và đặt liên kết đến tài liệu khác."
+ },
+ {
+  "id": "q-jp-75-05",
+  "section": "7-5",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "Webサーバとブラウザの{間:あいだ}で{送受信:そうじゅしん}するデータを{暗号化:あんごうか}するプロトコルはどれか。",
+  "question_vi": "Giao thức nào mã hóa dữ liệu trao đổi giữa máy chủ Web và trình duyệt?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "HTTPS"
+   },
+   {
+    "key": "イ",
+    "text": "XML"
+   },
+   {
+    "key": "ウ",
+    "text": "HTTP"
+   },
+   {
+    "key": "エ",
+    "text": "CGI"
+   }
+  ],
+  "answer": "ア",
+  "explanation": "HTTPS mã hóa liên lạc giữa máy chủ Web và trình duyệt."
+ },
+ {
+  "id": "q-jp-75-06",
+  "section": "7-5",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "{異:こと}なるシステム{間:かん}でデータを{交換:こうかん}するため、{利用者:りようしゃ}が{項目:こうもく}に{応:おう}じた{独自:どくじ}のタグを{定義:ていぎ}したい。{適:てき}したマークアップ{言語:げんご}はどれか。",
+  "question_vi": "Để trao đổi dữ liệu giữa các hệ thống, người dùng muốn tự định nghĩa thẻ theo từng trường dữ liệu. Ngôn ngữ đánh dấu nào phù hợp?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "CSS"
+   },
+   {
+    "key": "イ",
+    "text": "XML"
+   },
+   {
+    "key": "ウ",
+    "text": "HTML"
+   },
+   {
+    "key": "エ",
+    "text": "JavaScript"
+   }
+  ],
+  "answer": "イ",
+  "explanation": "XML cho phép người dùng tự định nghĩa thẻ để mô tả cấu trúc và thuộc tính của dữ liệu."
+ },
+ {
+  "id": "q-jp-75-07",
+  "section": "7-5",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "あるWebページに「ホーム → {商品:しょうひん} → パソコン」と{表示:ひょうじ}され、サイトのトップページから{現在:げんざい}のページまでの{階層:かいそう}が{分:わ}かる。この{表示:ひょうじ}はどれか。",
+  "question_vi": "Một trang Web hiển thị “Trang chủ → Sản phẩm → Máy tính” để người dùng biết đường dẫn phân cấp từ trang chủ đến trang hiện tại. Thành phần đó gọi là gì?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "CGI"
+   },
+   {
+    "key": "イ",
+    "text": "パンくずリスト"
+   },
+   {
+    "key": "ウ",
+    "text": "Ajax"
+   },
+   {
+    "key": "エ",
+    "text": "Webアプリケーション"
+   }
+  ],
+  "answer": "イ",
+  "explanation": "Breadcrumb cho biết vị trí của trang hiện tại trong cấu trúc phân cấp của website."
+ },
+ {
+  "id": "q-jp-75-08",
+  "section": "7-5",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "Javaで{書:か}かれ、HTMLファイルと{一緒:いっしょ}にダウンロードされた{後:あと}、ユーザのブラウザで{動作:どうさ}するものはどれか。",
+  "question_vi": "Thành phần nào được viết bằng Java, tải xuống cùng tệp HTML rồi chạy trong trình duyệt của người dùng?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "Javaアプレット"
+   },
+   {
+    "key": "イ",
+    "text": "CGI"
+   },
+   {
+    "key": "ウ",
+    "text": "Javaサーブレット"
+   },
+   {
+    "key": "エ",
+    "text": "CSS"
+   }
+  ],
+  "answer": "ア",
+  "explanation": "Java Applet là chương trình Java được tải về để chạy trong trình duyệt."
+ },
+ {
+  "id": "q-jp-75-09",
+  "section": "7-5",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "HTMLファイルに{書:か}き{込:こ}まれたスクリプトをブラウザで{実行:じっこう}して、Webページに{動:うご}きを{付:つ}けるための{言語:げんご}はどれか。",
+  "question_vi": "Ngôn ngữ nào dùng để viết tập lệnh trong tệp HTML, chạy trong trình duyệt và thêm hành vi động cho trang Web?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "CSS"
+   },
+   {
+    "key": "イ",
+    "text": "JavaScript"
+   },
+   {
+    "key": "ウ",
+    "text": "HTTPS"
+   },
+   {
+    "key": "エ",
+    "text": "XML"
+   }
+  ],
+  "answer": "イ",
+  "explanation": "JavaScript là ngôn ngữ kịch bản có thể viết trong tệp HTML và thực thi trong trình duyệt."
+ },
+ {
+  "id": "q-jp-75-10",
+  "section": "7-5",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "{地図:ちず}を{移動:いどう}すると、ブラウザがサーバと{非同期:ひどうき}に{通信:つうしん}し、ページ{全体:ぜんたい}を{読:よ}み{込:こ}み{直:なお}さずに{地図:ちず}を{更新:こうしん}する。この{技術:ぎじゅつ}はどれか。",
+  "question_vi": "Khi di chuyển bản đồ, trình duyệt trao đổi bất đồng bộ với máy chủ rồi cập nhật bản đồ mà không tải lại toàn bộ trang. Đó là kỹ thuật nào?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "XML"
+   },
+   {
+    "key": "イ",
+    "text": "HTTPS"
+   },
+   {
+    "key": "ウ",
+    "text": "Ajax"
+   },
+   {
+    "key": "エ",
+    "text": "パンくずリスト"
+   }
+  ],
+  "answer": "ウ",
+  "explanation": "Ajax dùng giao tiếp HTTP bất đồng bộ để cập nhật giao diện mà không cần tải lại toàn bộ trang."
+ },
+ {
+  "id": "q-jp-75-11",
+  "section": "7-5",
+  "source": "own",
+  "term": null,
+  "page": null,
+  "question": "{利用者:りようしゃ}の{要求:ようきゅう}を{受:う}けるたびにプログラムがWebページを{生成:せいせい}する。その{動作:どうさ}を{表:あらわ}すものはどれか。",
+  "question_vi": "Mỗi lần nhận được yêu cầu của người dùng, chương trình tạo một trang Web. Mô tả nào phù hợp với cơ chế đó?",
+  "options": [
+   {
+    "key": "ア",
+    "text": "CSSが{文字:もじ}の{色:いろ}を{指定:してい}する。"
+   },
+   {
+    "key": "イ",
+    "text": "パンくずリストがページの{階層:かいそう}を{示:しめ}す。"
+   },
+   {
+    "key": "ウ",
+    "text": "Webアプリケーションがページを{自動生成:じどうせいせい}する。"
+   },
+   {
+    "key": "エ",
+    "text": "HTMLのタグが{画像:がぞう}を{表示:ひょうじ}する。"
+   }
+  ],
+  "answer": "ウ",
+  "explanation": "Trong cơ chế ứng dụng Web được mô tả, chương trình tạo trang tự động theo yêu cầu."
+ }
+]
